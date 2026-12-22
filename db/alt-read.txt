@@ -13057,3 +13057,5 @@ gyarados-call-of-legends-holo-7 | MACHINE-FAIL | 2026-12-23 | no exact match in 
 charmander-evolutions-reverse-holo-9 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 175 from Alt; pop 32 grades
 xerneas-steam-siege-holo-81 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 18 grades
 venusaur-ex-japanese-expansion-pack-20th-anniversary-1st-edition-88 | ONEREAD-DONE | 2026-12-23 | replaced 22 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 24 grades
+mega-garchomp-ex-star-premium-collection-promo-holo-xy168 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 22 grades
+charizard-spirit-link-evolutions-reverse-holo-75 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 25 grades

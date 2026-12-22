@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 511997 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 512198 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105397,12 +105397,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-01-24 at $175
 
 ## 2016 Pokémon XY Black Star Promo Premium Collection Holo Mega Garchomp Ex #XY168
-`mega-garchomp-ex-star-premium-collection-promo-holo-xy168` · checked 2026-12-22 · https://alt.xyz/itm/0646cd4f-30e6-4a85-9acf-9efd202e0cdf/sold
+`mega-garchomp-ex-star-premium-collection-promo-holo-xy168` · checked 2026-12-23 · https://alt.xyz/itm/0646cd4f-30e6-4a85-9acf-9efd202e0cdf/sold, https://alt.xyz/itm/60275cb6-2201-4111-b9d3-289eb94c09ed/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-26 at $1,000
-- **PSA 8**: 2 sales, newest 2026-09-28 at $265
-- **PSA 7**: 2 sales, newest 2026-10-28 at $220
-- **PSA 6**: 1 sale, newest 2026-09-24 at $140
+- **PSA 9**: 16 sales, newest 2026-11-26 at $1,000
+- **PSA 8**: 16 sales, newest 2026-09-28 at $385
+- **PSA 7**: 16 sales, newest 2026-10-28 at $220
+- **PSA 6**: 16 sales, newest 2026-12-20 at $90
+- **PSA 5**: 12 sales, newest 2026-07-25 at $34
+- **PSA 4**: 5 sales, newest 2026-12-21 at $40
+- **PSA 3**: 2 sales, newest 2026-08-03 at $52
+- **PSA 1**: 4 sales, newest 2026-10-13 at $100
+- **CGC 8.5**: 3 sales, newest 2026-06-18 at $347
+- **CGC 8**: 5 sales, newest 2026-08-16 at $79
+- **CGC 7**: 2 sales, newest 2026-08-26 at $257
+- **CGC 3**: 1 sale, newest 2025-10-26 at $22
+- **CGC 6**: 1 sale, newest 2024-11-04 at $56
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $41
+- **SGC 8**: 1 sale, newest 2024-07-14 at $40
+- **SGC 8.5**: 1 sale, newest 2025-06-02 at $71
 
 ## 2016 Pokémon XY Black Star Promo Premium Collection M Beedrill Ex #XY158
 `m-beedrill-ex-star-promo-xy158` · checked 2026-12-23 · https://alt.xyz/itm/5eea211c-3820-45a5-8a50-e2f48b01d4a6/sold, https://alt.xyz/itm/7fcc372d-624f-4ad7-81f0-e6e6140e5f99/sold
@@ -107549,11 +107561,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 15 sales, newest 2026-09-26 at $200
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charizard Spirit Link #75
-`charizard-spirit-link-evolutions-reverse-holo-75` · checked 2026-12-22 · https://alt.xyz/itm/7cdcc555-b00f-4e74-a027-e8102bb030a6/sold
+`charizard-spirit-link-evolutions-reverse-holo-75` · checked 2026-12-23 · https://alt.xyz/itm/7cdcc555-b00f-4e74-a027-e8102bb030a6/sold, https://alt.xyz/itm/ff333f36-513a-4c9e-b74d-3f54795b18f9/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-16 at $853
-- **PSA 9**: 7 sales, newest 2026-12-13 at $170
-- **CGC 10**: 3 sales, newest 2026-12-16 at $238
+- **PSA 10**: 13 sales, newest 2026-12-16 at $853
+- **PSA 9**: 15 sales, newest 2026-12-13 at $170
+- **PSA 8**: 15 sales, newest 2026-12-19 at $20
+- **PSA 7**: 16 sales, newest 2026-12-22 at $33
+- **PSA 6**: 10 sales, newest 2026-11-08 at $28
+- **PSA 5**: 3 sales, newest 2026-06-05 at $40
+- **PSA 4**: 3 sales, newest 2026-11-28 at $10
+- **CGC 10**: 7 sales, newest 2026-12-16 at $238
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $19
+- **CGC 9**: 7 sales, newest 2026-09-06 at $24
+- **CGC 8.5**: 7 sales, newest 2026-10-02 at $23
+- **CGC 8**: 3 sales, newest 2026-12-12 at $10
+- **CGC 7**: 1 sale, newest 2026-01-04 at $10
+- **BGS 9.5**: 4 sales, newest 2026-08-05 at $29
+- **BGS 8.5**: 1 sale, newest 2022-08-22 at $3
+- **CGC 5**: 1 sale, newest 2026-04-05 at $25
+- **CGC 6**: 1 sale, newest 2026-09-24 at $5
+- **CGC 6.5**: 3 sales, newest 2026-12-07 at $19
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $20
+- **PSA 8.5**: 1 sale, newest 2026-06-30 at $150
+- **SGC 10**: 1 sale, newest 2025-07-19 at $26
+- **SGC 9**: 1 sale, newest 2022-03-15 at $9
+- **SGC 9.5**: 3 sales, newest 2026-12-11 at $35
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charmander #9
 `charmander-evolutions-reverse-holo-9` · checked 2026-12-23 · https://alt.xyz/itm/75a33976-b7b1-43b8-b946-46efc673c906/sold, https://alt.xyz/itm/909665f8-5181-486e-a74d-b8f64af1f8f2/sold
