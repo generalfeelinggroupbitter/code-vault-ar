@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471007 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471056 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96320,11 +96320,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-03 at $6
 
 ## 2015 Pokémon XY Ancient Origins Cosmos Holo Triple Effect Tin Vaporeon #22
-`vaporeon-ancient-origins-cosmos-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/e2ea3c2d-6c92-4d05-ba79-450a75604fdf/sold
+`vaporeon-ancient-origins-cosmos-holo-22` · checked 2026-12-22 · https://alt.xyz/itm/e2ea3c2d-6c92-4d05-ba79-450a75604fdf/sold, https://alt.xyz/itm/a5a3edd3-90b5-4c5a-906c-52e470569eec/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-01 at $621
-- **PSA 8**: 1 sale, newest 2026-10-13 at $75
-- **PSA 7**: 1 sale, newest 2026-11-22 at $150
+- **PSA 10**: 1 sale, newest 2026-09-13 at $18,600
+- **PSA 9**: 8 sales, newest 2026-11-01 at $621
+- **PSA 8**: 12 sales, newest 2026-12-18 at $46
+- **PSA 7**: 4 sales, newest 2026-11-22 at $150
+- **PSA 6**: 2 sales, newest 2025-04-17 at $22
 
 ## 2015 Pokémon XY Ancient Origins Flareon-Reverse #13
 `flareon-reverse-ancient-origins-reverse-holo-13` · checked 2026-12-22 · https://alt.xyz/itm/7f63e0ea-2d53-4a3f-bf2b-7a7fecb7603f/sold, https://alt.xyz/itm/d7cb6e79-9028-49f7-8502-c5b7803f74a9/sold
@@ -99831,10 +99833,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-12 at $29,400
 
 ## 2015 Pokémon XY Promos Japanese Hoopa's Appearance Latias #145XYP
-`latias-japanese-promo-145` · checked 2026-12-20 · https://alt.xyz/itm/e0285b41-f2b7-476c-954e-61d91c4779a2/sold
+`latias-japanese-promo-145` · checked 2026-12-22 · https://alt.xyz/itm/e0285b41-f2b7-476c-954e-61d91c4779a2/sold, https://alt.xyz/itm/af54dfbd-ad5f-4d39-adb2-fd82ea607b7e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $401
-- **PSA 9**: 1 sale, newest 2026-10-25 at $73
+- **PSA 10**: 15 sales, newest 2026-12-12 at $401
+- **PSA 9**: 6 sales, newest 2026-10-25 at $73
+- **PSA 8**: 3 sales, newest 2026-07-22 at $44
+- **PSA 7**: 3 sales, newest 2025-10-04 at $30
+- **PSA 6**: 1 sale, newest 2026-12-16 at $31
+- **CGC 9**: 1 sale, newest 2026-06-15 at $40
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $47
+- **CGC 7**: 1 sale, newest 2025-12-13 at $18
 - **BGS 9**: 1 sale, newest 2026-11-25 at $55
 
 ## 2015 Pokémon XY Promos Japanese Pokémon Center Steven #121XYP
