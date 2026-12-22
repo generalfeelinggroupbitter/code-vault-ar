@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 499929 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 499992 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106763,11 +106763,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-10-15 at $144
 
 ## 2016 Pokémon XY Fates Collide Holo Fco 2017 Knock Out Collection Lucario #63
-`lucario-fates-collide-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/a893c128-58e3-48a5-93f1-d0d408aa61e4/sold
+`lucario-fates-collide-holo-63` · checked 2026-12-23 · https://alt.xyz/itm/a893c128-58e3-48a5-93f1-d0d408aa61e4/sold, https://alt.xyz/itm/cdb3e968-5389-4e0c-b057-7879c89907cd/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $3,240
-- **PSA 9**: 10 sales, newest 2026-12-21 at $180
+- **PSA 10**: 11 sales, newest 2026-11-22 at $3,240
+- **PSA 9**: 16 sales, newest 2026-12-21 at $180
+- **PSA 8**: 12 sales, newest 2026-10-17 at $70
+- **PSA 7**: 7 sales, newest 2026-10-15 at $25
+- **PSA 6**: 4 sales, newest 2026-08-15 at $24
+- **CGC 10**: 2 sales, newest 2025-08-03 at $38
+- **CGC 9.5**: 1 sale, newest 2023-09-21 at $15
+- **CGC 9**: 2 sales, newest 2026-05-31 at $13
+- **CGC 8.5**: 6 sales, newest 2026-12-05 at $21
+- **CGC 8**: 3 sales, newest 2026-08-11 at $13
+- **CGC 7**: 1 sale, newest 2026-02-23 at $15
 - **BGS 9.5**: 1 sale, newest 2026-11-16 at $116
+- **CGC 7.5**: 2 sales, newest 2026-06-04 at $16
+- **CGC Authentic**: 7 sales, newest 2026-10-28 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-11-10 at $2,000
 
 ## 2016 Pokémon XY Fates Collide Holo Kingdra Ex #73
 `kingdra-ex-fates-collide-holo-73` · checked 2026-12-22 · https://alt.xyz/itm/d4731457-0d58-47a0-95b7-50b6adf3191e/sold
