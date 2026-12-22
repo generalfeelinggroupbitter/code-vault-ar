@@ -30,8 +30,55 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/d0a2e70c-1c17-4b85-84eb-fc6a2570a701/sold"
+  "https://alt.xyz/itm/d0a2e70c-1c17-4b85-84eb-fc6a2570a701/sold",
+  "https://alt.xyz/itm/2ceb287a-da0a-4e5b-b32e-efc2faf620cc/sold"
  ],
  "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
- "asOf": "2026-12-22"
+ "asOf": "2026-12-23",
+ "pop": [
+  [
+   "BGS 10",
+   45
+  ],
+  [
+   "BGS 9.5",
+   239
+  ],
+  [
+   "BGS 9",
+   93
+  ],
+  [
+   "BGS 8.5",
+   14
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "BGS 7.5",
+   4
+  ],
+  [
+   "BGS 7",
+   3
+  ],
+  [
+   "BGS 6",
+   1
+  ],
+  [
+   "BGS 5.5",
+   3
+  ],
+  [
+   "BGS 5",
+   1
+  ],
+  [
+   "BGS Black Label 10",
+   5
+  ]
+ ]
 }

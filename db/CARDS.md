@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 503338 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 503423 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107910,10 +107910,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-02-17 at $450
 
 ## 2016 Pokémon XY Generations Radiant Collection Yveltal #RC16
-`yveltal-generations-radiant-collection-rc16` · checked 2026-12-22 · https://alt.xyz/itm/5b914ba9-6d88-48fe-b3ac-ea6799439a29/sold
+`yveltal-generations-radiant-collection-rc16` · checked 2026-12-23 · https://alt.xyz/itm/5b914ba9-6d88-48fe-b3ac-ea6799439a29/sold, https://alt.xyz/itm/7cda1faa-dc3e-49ff-a3f1-bdfcd2a20010/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $3,977
-- **CGC 10**: 1 sale, newest 2026-09-27 at $199
+- **PSA 10**: 10 sales, newest 2026-10-29 at $3,977
+- **PSA 9**: 16 sales, newest 2026-12-07 at $50
+- **PSA 8**: 15 sales, newest 2026-11-15 at $50
+- **PSA 7**: 13 sales, newest 2026-10-23 at $22
+- **PSA 6**: 5 sales, newest 2026-11-13 at $24
+- **CGC 10**: 2 sales, newest 2026-09-27 at $199
+- **CGC 9.5**: 1 sale, newest 2025-04-20 at $20
+- **CGC 9**: 4 sales, newest 2026-11-16 at $18
+- **CGC 8.5**: 6 sales, newest 2026-11-21 at $18
+- **CGC 8**: 4 sales, newest 2026-06-19 at $14
+- **BGS 9**: 1 sale, newest 2026-01-14 at $40
+- **CGC Authentic**: 10 sales, newest 2026-11-11 at $7
+- **TAG 7.5**: 1 sale, newest 2026-08-13 at $16
 
 ## 2016 Pokémon XY Generations Reverse Holo Gengar #35
 `gengar-generations-reverse-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/c553905e-5819-4ae4-91c9-b1ee2b47b6ea/sold, https://alt.xyz/itm/e84fa1e1-aaf0-4bd2-b036-4599aab301e7/sold
@@ -108709,7 +108720,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-09 at $170
 
 ## 2016 Pokémon Xy-P Black Star Promo Japanese Pokémon Art Collection Issue Insert Charizard Ex #276XYP
-`charizard-ex-japanese-p-star-promo-276` · checked 2026-12-22 · https://alt.xyz/itm/d0a2e70c-1c17-4b85-84eb-fc6a2570a701/sold
+`charizard-ex-japanese-p-star-promo-276` · checked 2026-12-23 · https://alt.xyz/itm/d0a2e70c-1c17-4b85-84eb-fc6a2570a701/sold, https://alt.xyz/itm/2ceb287a-da0a-4e5b-b32e-efc2faf620cc/sold
 
 - **BGS 9**: 2 sales, newest 2026-12-11 at $2,960
 

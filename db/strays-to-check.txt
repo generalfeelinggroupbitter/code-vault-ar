@@ -3208,3 +3208,4 @@ gardevoir-ex-steam-siege-116 | CGC 9.5 | $37 | 2024-12-16 | Alt-reported eBay (a
 swirlix-generations-rc19 | PSA 9 | $5 | 2025-03-22 | Alt-reported eBay (auction) | grade median $25 | OPEN
 swirlix-generations-rc19 | CGC 9.5 | $5 | 2025-02-21 | Alt-reported eBay (auction) | grade median $45 | OPEN
 swirlix-generations-rc19 | PSA 9 | $2 | 2024-07-09 | Alt-reported eBay (auction) | grade median $25 | OPEN
+yveltal-generations-radiant-collection-rc16 | PSA 9 | $4 | 2023-10-14 | Alt-reported eBay (auction) | grade median $32 | OPEN
