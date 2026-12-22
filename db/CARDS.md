@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479142 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479172 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95297,9 +95297,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-06-24 at $28
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Zorua #35
-`zorua-japanese-blue-shock-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/7111561a-cdbc-4847-aade-a6abe83405a9/sold
+`zorua-japanese-blue-shock-1st-edition-35` · checked 2026-12-22 · https://alt.xyz/itm/7111561a-cdbc-4847-aade-a6abe83405a9/sold, https://alt.xyz/itm/12692539-49b7-44f7-840d-aac23099d439/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $75
+- **PSA 10**: 3 sales, newest 2026-12-13 at $75
+- **CGC 9**: 1 sale, newest 2026-03-15 at $7
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition Cyndaquil #9
 `cyndaquil-japanese-blue-shock-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/c495b6ed-5136-4b63-9ad5-db622f9298d9/sold, https://alt.xyz/itm/6f66ecba-4b28-493b-aa19-7a9a749baf56/sold
@@ -101293,9 +101294,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-17 at $1,346
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese 1st Edition Holo Meganium #003
-`meganium-japanese-rage-of-broken-heavens-1st-edition-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/6df18167-f59f-400a-8beb-e87b9d7c2912/sold
+`meganium-japanese-rage-of-broken-heavens-1st-edition-holo-3` · checked 2026-12-22 · https://alt.xyz/itm/6df18167-f59f-400a-8beb-e87b9d7c2912/sold, https://alt.xyz/itm/8d12d5a3-2698-4156-a3d0-054190008888/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $52
+- **PSA 10**: 16 sales, newest 2026-12-13 at $52
+- **PSA 9**: 1 sale, newest 2026-07-17 at $33
+- **CGC 10**: 4 sales, newest 2026-07-02 at $11
+- **CGC 9.5**: 1 sale, newest 2025-05-18 at $8
+- **CGC 9**: 3 sales, newest 2026-10-04 at $10
+- **BGS Black Label 10**: 1 sale, newest 2024-12-26 at $64
+- **CGC Pristine 10**: 4 sales, newest 2026-10-31 at $100
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese 1st Edition Manaphy Ex #83
 `manaphy-ex-japanese-rage-of-broken-heavens-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/97972764-8cb9-44e1-81f4-875e9fffe512/sold, https://alt.xyz/itm/0aee9e68-7eab-43c8-be19-47feee63d61b/sold
