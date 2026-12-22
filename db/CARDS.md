@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509552 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509604 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103828,9 +103828,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-27 at $183
 
 ## 2016 Pokémon Japanese XY Cruel Traitor Full Art/Gardevoir Ex-Secret #59
-`full-art-gardevoir-ex-secret-japanese-cruel-traitor-59` · checked 2026-12-22 · https://alt.xyz/itm/a5fa3ed9-3ff2-4ebe-b950-228cb91c356d/sold
+`full-art-gardevoir-ex-secret-japanese-cruel-traitor-59` · checked 2026-12-23 · https://alt.xyz/itm/a5fa3ed9-3ff2-4ebe-b950-228cb91c356d/sold, https://alt.xyz/itm/28fa0156-33af-4155-aecd-32b365777834/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $1,273
+- **PSA 10**: 7 sales, newest 2026-11-15 at $1,273
 - **CGC 10**: 1 sale, newest 2026-10-04 at $455
 
 ## 2016 Pokémon Japanese XY Cruel Traitor Full Art/M Gardevoir Ex #57
@@ -103916,12 +103916,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-30 at $414
 
 ## 2016 Pokémon Japanese XY Promo Daiichi Pan Snorlax #261
-`snorlax-japanese-promo-261` · checked 2026-12-22 · https://alt.xyz/itm/54dce789-1ecd-4a5b-af87-4175d9079660/sold
+`snorlax-japanese-promo-261` · checked 2026-12-23 · https://alt.xyz/itm/54dce789-1ecd-4a5b-af87-4175d9079660/sold, https://alt.xyz/itm/ed96656b-82fc-482c-9469-9e33d3809005/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $2,000
-- **PSA 9**: 1 sale, newest 2026-10-09 at $462
-- **PSA 8**: 5 sales, newest 2026-12-16 at $203
-- **CGC 8.5**: 1 sale, newest 2026-09-24 at $121
+- **PSA 10**: 12 sales, newest 2026-11-30 at $2,000
+- **PSA 9**: 16 sales, newest 2026-10-09 at $462
+- **PSA 8**: 16 sales, newest 2026-12-16 at $203
+- **PSA 7**: 3 sales, newest 2026-05-27 at $30
+- **PSA 6**: 2 sales, newest 2024-07-03 at $25
+- **PSA 5**: 2 sales, newest 2026-09-16 at $69
+- **PSA 4**: 1 sale, newest 2024-07-03 at $53
+- **PSA 3**: 1 sale, newest 2026-07-10 at $66
+- **PSA 1**: 1 sale, newest 2026-04-14 at $270
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $96
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $1,830
 
 ## 2016 Pokémon Japanese XY Promo Ho-Oh/Lugia Special Set Ho-Oh #224
 `ho-oh-japanese-promo-224` · checked 2026-12-22 · https://alt.xyz/itm/8efcd035-4dce-46dd-af8e-91e5984061f9/sold
