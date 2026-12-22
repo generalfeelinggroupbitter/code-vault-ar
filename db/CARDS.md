@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474098 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474131 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99480,9 +99480,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-11 at $70
 
 ## 2015 Pokémon XY Emerald Break Japanese Latios Ex #48
-`latios-ex-japanese-emerald-break-48` · checked 2026-12-20 · https://alt.xyz/itm/9b28128d-9f7d-4264-8adc-d074fb8ed977/sold
+`latios-ex-japanese-emerald-break-48` · checked 2026-12-22 · https://alt.xyz/itm/9b28128d-9f7d-4264-8adc-d074fb8ed977/sold, https://alt.xyz/itm/fed15492-91e6-4904-a7e3-f9582a554954/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-07 at $286
+- **PSA 10**: 16 sales, newest 2026-12-07 at $286
+- **PSA 9**: 3 sales, newest 2026-08-23 at $30
+- **PSA 8**: 2 sales, newest 2026-11-15 at $18
+- **CGC 10**: 1 sale, newest 2026-04-08 at $50
+- **CGC Pristine 10**: 2 sales, newest 2026-10-28 at $106
 
 ## 2015 Pokémon XY Emerald Break Japanese Latios Ex #82
 `latios-ex-japanese-emerald-break-82` · checked 2026-12-22 · https://alt.xyz/itm/d55cb45d-8efc-4055-bda2-6cb728a0f74c/sold, https://alt.xyz/itm/1482443f-e7b0-473f-9b52-ab521643cd16/sold
@@ -99598,11 +99602,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-06-29 at $750
 
 ## 2015 Pokémon XY M Master Deck Japanese Build Power Style Box Primal Groudon Ex #017
-`primal-groudon-ex-japanese-m-master-deck-17` · checked 2026-12-20 · https://alt.xyz/itm/820c8e1f-4ccc-4a4a-b447-de335b28445e/sold
+`primal-groudon-ex-japanese-m-master-deck-17` · checked 2026-12-22 · https://alt.xyz/itm/820c8e1f-4ccc-4a4a-b447-de335b28445e/sold, https://alt.xyz/itm/c667a9f4-f9ee-4868-b5fc-6349fb4ee053/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-09 at $238
-- **PSA 9**: 1 sale, newest 2026-10-07 at $76
+- **PSA 10**: 16 sales, newest 2026-11-09 at $238
+- **PSA 9**: 3 sales, newest 2026-10-07 at $76
+- **PSA 8**: 1 sale, newest 2023-10-30 at $9
 - **CGC 10**: 1 sale, newest 2026-10-05 at $150
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $26
+- **CGC Pristine 10**: 1 sale, newest 2025-12-27 at $185
 
 ## 2015 Pokémon XY M Mewtwo Ex Special Jumbo Card Pack Blue Shock Rage of the Broken Heavens Mewtwo Ex #190XYP
 `mewtwo-ex-m-special-jumbo-card-pack-blue-shock-rage-of-broken-heavens-190` · checked 2026-12-22 · https://alt.xyz/itm/4b523031-3511-48a4-a5fc-583df30b9c7f/sold, https://alt.xyz/itm/f9e90743-b976-4624-aff9-2a7994ed090f/sold
