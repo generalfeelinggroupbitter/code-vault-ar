@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509116 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509278 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105698,11 +105698,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-22 at $760
 
 ## 2016 Pokémon XY Black Star Promo Triple Power Tin Mewtwo Ex #XY107
-`mewtwo-ex-star-promo-xy107` · checked 2026-12-22 · https://alt.xyz/itm/bdf12d20-38fc-4ee3-8c48-0ffce832b783/sold
+`mewtwo-ex-star-promo-xy107` · checked 2026-12-23 · https://alt.xyz/itm/bdf12d20-38fc-4ee3-8c48-0ffce832b783/sold, https://alt.xyz/itm/2c15f0dd-7958-4abc-ae9c-4dca6398fe8f/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-26 at $1,100
-- **PSA 9**: 7 sales, newest 2026-10-21 at $203
-- **PSA 8**: 1 sale, newest 2026-10-25 at $143
+- **PSA 10**: 15 sales, newest 2026-11-26 at $1,100
+- **PSA 9**: 16 sales, newest 2026-12-14 at $113
+- **PSA 8**: 15 sales, newest 2026-10-27 at $79
+- **PSA 7**: 14 sales, newest 2026-12-12 at $50
+- **PSA 5**: 7 sales, newest 2026-09-06 at $52
+- **PSA 4**: 1 sale, newest 2025-05-28 at $9
+- **PSA 3**: 1 sale, newest 2026-01-09 at $12
+- **PSA 1**: 2 sales, newest 2026-09-30 at $50
+- **BGS 9.5**: 1 sale, newest 2026-07-01 at $100
 
 ## 2016 Pokémon XY Black Star Promo Triple Power Tin Mewtwo Ex #XY107
 `mewtwo-ex-star-triple-power-tin-promo-xy107` · checked 2026-12-22 · https://alt.xyz/itm/b060ad2d-e805-4710-86de-20903332472e/sold
@@ -109293,11 +109299,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-04-19 at $6
 
 ## 2016 Pokémon XY Steam Siege Gardevoir Ex #111
-`gardevoir-ex-steam-siege-111` · checked 2026-12-22 · https://alt.xyz/itm/70335dbe-ecf9-43de-b596-73082f2fecd0/sold
+`gardevoir-ex-steam-siege-111` · checked 2026-12-23 · https://alt.xyz/itm/70335dbe-ecf9-43de-b596-73082f2fecd0/sold, https://alt.xyz/itm/ce4ac049-3ff9-4109-ac14-585e25c0187e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $660
-- **PSA 9**: 10 sales, newest 2026-12-07 at $200
-- **CGC 10**: 1 sale, newest 2026-10-25 at $204
+- **PSA 10**: 12 sales, newest 2026-12-16 at $660
+- **PSA 9**: 15 sales, newest 2026-12-20 at $80
+- **PSA 8**: 12 sales, newest 2026-12-18 at $29
+- **PSA 7**: 14 sales, newest 2026-12-02 at $37
+- **PSA 6**: 15 sales, newest 2026-12-03 at $36
+- **PSA 5**: 4 sales, newest 2026-08-02 at $38
+- **PSA 4**: 2 sales, newest 2026-05-31 at $20
+- **PSA 1**: 2 sales, newest 2026-03-14 at $42
+- **CGC 10**: 6 sales, newest 2026-10-25 at $204
+- **CGC 9.5**: 5 sales, newest 2026-10-04 at $72
+- **CGC 9**: 16 sales, newest 2026-12-10 at $25
+- **CGC 8.5**: 16 sales, newest 2026-12-10 at $27
+- **CGC 8**: 5 sales, newest 2026-09-22 at $24
+- **CGC 7**: 3 sales, newest 2026-05-10 at $13
+- **BGS 9**: 1 sale, newest 2026-05-20 at $40
+- **CGC 5**: 1 sale, newest 2026-11-15 at $12
+- **CGC 6**: 1 sale, newest 2026-09-20 at $18
+- **CGC 6.5**: 1 sale, newest 2025-10-26 at $20
+- **CGC 7.5**: 4 sales, newest 2026-11-08 at $23
+- **CGC Authentic**: 3 sales, newest 2026-10-14 at $200
+- **PSA 6.5**: 1 sale, newest 2026-08-23 at $18
+- **SGC 10**: 1 sale, newest 2024-01-18 at $35
+- **SGC 9.5**: 1 sale, newest 2026-12-21 at $100
 
 ## 2016 Pokémon XY Steam Siege Gardevoir Ex #78
 `gardevoir-ex-steam-siege-78` · checked 2026-12-22 · https://alt.xyz/itm/58fdd98f-27c6-4fc1-9ddc-c848d3527b45/sold

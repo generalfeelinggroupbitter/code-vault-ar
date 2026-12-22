@@ -13015,3 +13015,5 @@ gyarados-evolutions-staff-prerelease-holo-34 | ONEREAD-DONE | 2026-12-23 | repla
 blastoise-ex-japanese-expansion-pack-20th-anniversary-1st-edition-92 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 23 grades
 mew-evolutions-reverse-holo-53 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 175 from Alt; pop 37 grades
 sapporos-pikachu-japanese-promo-5 | ONEREAD-DONE | 2026-12-23 | replaced 36 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 29 grades
+mewtwo-ex-star-promo-xy107 | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 14 grades
+gardevoir-ex-steam-siege-111 | ONEREAD-DONE | 2026-12-23 | replaced 27 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 32 grades
