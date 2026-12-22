@@ -12231,3 +12231,5 @@ m-sceptile-ex-japanese-bandit-ring-1st-edition-83 | ONEREAD-DONE | 2026-12-22 | 
 m-glalie-ex-breakthrough-35 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 30 grades
 gengar-ex-japanese-card-game-m-master-deck-10 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 18 grades
 sharpedo-ex-primal-clash-152 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 29 grades
+champions-festival-star-promo-xy91 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
+rayquaza-ex-japanese-emerald-break-promo-122 | ONEREAD-DONE | 2026-12-22 | replaced 37 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 26 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471313 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471414 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97672,10 +97672,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-12-16 at $173
 
 ## 2015 Pokémon XY Black Star Promos Worlds 15 Top Thirty Two Champions Festival #XY91
-`champions-festival-star-promo-xy91` · checked 2026-12-20 · https://alt.xyz/itm/05eaf67a-11eb-4fd1-b07e-0d0d881301a8/sold, https://alt.xyz/itm/9d5c1074-3761-43db-bfd3-642a181bb067/sold
+`champions-festival-star-promo-xy91` · checked 2026-12-22 · https://alt.xyz/itm/05eaf67a-11eb-4fd1-b07e-0d0d881301a8/sold, https://alt.xyz/itm/9d5c1074-3761-43db-bfd3-642a181bb067/sold, https://alt.xyz/itm/f0364b88-b4d3-416a-84fd-407d63c4e1cf/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-08 at $576
-- **CGC 8.5**: 1 sale, newest 2026-10-14 at $375
+- **PSA 10**: 1 sale, newest 2022-11-06 at $2,312
+- **PSA 9**: 5 sales, newest 2026-11-08 at $576
+- **PSA 8**: 3 sales, newest 2025-03-20 at $172
+- **PSA 7**: 3 sales, newest 2025-10-15 at $300
 
 ## 2015 Pokémon XY Black Star Promos Zekrom #XY76
 `zekrom-star-promo-xy76` · checked 2026-12-22 · https://alt.xyz/itm/6525ed3d-f40d-49ea-8ef0-f64be19e7e2f/sold, https://alt.xyz/itm/06cbcf17-c819-4125-b38c-a9d875fc9bb7/sold
@@ -99705,13 +99707,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2025-03-30 at $456
 
 ## 2015 Pokémon XY Promo Emerald Break Japanese Rayquaza Ex #122
-`rayquaza-ex-japanese-emerald-break-promo-122` · checked 2026-12-20 · https://alt.xyz/itm/06824523-9b8e-4246-83be-5e68d8ce89f1/sold
+`rayquaza-ex-japanese-emerald-break-promo-122` · checked 2026-12-22 · https://alt.xyz/itm/06824523-9b8e-4246-83be-5e68d8ce89f1/sold, https://alt.xyz/itm/a5a4a394-b5b1-436e-8aa3-ecf1122ed5ba/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $296
-- **PSA 9**: 14 sales, newest 2026-12-13 at $149
-- **PSA 8**: 3 sales, newest 2026-12-19 at $63
-- **CGC 9**: 1 sale, newest 2026-10-02 at $130
-- **CGC 8**: 3 sales, newest 2026-11-11 at $70
+- **PSA 10**: 16 sales, newest 2026-12-20 at $338
+- **PSA 9**: 15 sales, newest 2026-12-13 at $149
+- **PSA 8**: 16 sales, newest 2026-12-19 at $63
+- **PSA 7**: 6 sales, newest 2025-09-21 at $43
+- **PSA 6**: 10 sales, newest 2026-09-08 at $108
+- **PSA 5**: 5 sales, newest 2026-12-06 at $37
+- **PSA 1**: 1 sale, newest 2026-07-05 at $118
+- **CGC 10**: 6 sales, newest 2026-07-14 at $388
+- **CGC 9.5**: 1 sale, newest 2025-09-21 at $77
+- **CGC 9**: 8 sales, newest 2026-10-02 at $130
+- **CGC 8.5**: 7 sales, newest 2026-08-19 at $95
+- **CGC 8**: 4 sales, newest 2026-11-11 at $70
+- **BGS 10**: 1 sale, newest 2024-11-27 at $99
+- **BGS 9.5**: 8 sales, newest 2026-06-28 at $399
+- **BGS Black Label 10**: 1 sale, newest 2022-02-06 at $1,380
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $56
+- **CGC Authentic**: 3 sales, newest 2026-10-31 at $58
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $500
+- **Factory Sealed**: 3 sales, newest 2026-12-11 at $250
 
 ## 2015 Pokémon XY Promo Japanese Bandit Ring Celebi #142
 `celebi-japanese-promo-142` · checked 2026-12-20 · https://alt.xyz/itm/273bc104-177c-436f-a361-d012e9bb98be/sold
