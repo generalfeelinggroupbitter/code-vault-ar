@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474992 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475020 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95508,9 +95508,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $220
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Shuppet #26
-`shuppet-japanese-emerald-break-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/0897c85b-fec8-4fdb-9b92-c64328c8f3a9/sold
+`shuppet-japanese-emerald-break-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/0897c85b-fec8-4fdb-9b92-c64328c8f3a9/sold, https://alt.xyz/itm/4aa686be-57d4-4eb6-be2b-f8b77a672ee7/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-11 at $230
+- **PSA 9**: 1 sale, newest 2026-08-21 at $30
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Swellow #58
 `swellow-japanese-emerald-break-1st-edition-58` · checked 2026-12-20 · https://alt.xyz/itm/32a40b35-8fe3-4787-8766-f83d3770a4e3/sold
@@ -95800,9 +95801,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 3 sales, newest 2026-10-27 at $58
 
 ## 2015 Pokémon Japanese XY Promo Fire/Lightning Battle Jolteon Ex #195
-`jolteon-ex-japanese-promo-195` · checked 2026-12-20 · https://alt.xyz/itm/3fb955d6-4ca2-4b88-97dc-110cc42c9ec4/sold
+`jolteon-ex-japanese-promo-195` · checked 2026-12-22 · https://alt.xyz/itm/3fb955d6-4ca2-4b88-97dc-110cc42c9ec4/sold, https://alt.xyz/itm/c367beb5-6940-4fe7-9b20-74a55d441386/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-19 at $150
+- **PSA 10**: 16 sales, newest 2026-12-19 at $150
+- **PSA 9**: 9 sales, newest 2026-02-26 at $36
+- **PSA 8**: 2 sales, newest 2025-08-27 at $30
+- **CGC 10**: 1 sale, newest 2026-05-28 at $60
+- **CGC 9**: 2 sales, newest 2026-11-15 at $36
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $36
+- **CGC 8**: 2 sales, newest 2026-03-01 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-05-06 at $298
 
 ## 2015 Pokémon Japanese XY Promo Grass/Fighting Battle Leafeon Ex #192
 `leafeon-ex-japanese-promo-192` · checked 2026-12-20 · https://alt.xyz/itm/32c8f19b-a3e1-4fad-aa07-c62f53c3c8e6/sold

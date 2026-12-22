@@ -12357,3 +12357,5 @@ lugia-ex-japanese-bandit-ring-1st-edition-68 | ONEREAD-DONE | 2026-12-22 | repla
 pikachu-card-game-raichu-break-evolution-pack-1 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 19 grades
 m-tyranitar-ex-japanese-bandit-ring-1st-edition-43 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades
 cyndaquil-japanese-blue-shock-1st-edition-9 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
+shuppet-japanese-emerald-break-1st-edition-26 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
+jolteon-ex-japanese-promo-195 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 21 grades
