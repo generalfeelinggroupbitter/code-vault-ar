@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 502492 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 502689 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105835,15 +105835,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $288
 
 ## 2016 Pokémon XY Breakpoint Ho-Oh Ex #121
-`ho-oh-ex-breakpoint-121` · checked 2026-12-22 · https://alt.xyz/itm/34efa0f7-bac3-4563-9123-42ae9944f955/sold
+`ho-oh-ex-breakpoint-121` · checked 2026-12-23 · https://alt.xyz/itm/34efa0f7-bac3-4563-9123-42ae9944f955/sold, https://alt.xyz/itm/a89d90d6-c786-4cee-b1ea-7bac5cdc8cf4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,230
+- **PSA 10**: 15 sales, newest 2026-12-19 at $1,200
 - **PSA 9**: 16 sales, newest 2026-12-19 at $190
-- **PSA 8**: 6 sales, newest 2026-12-15 at $125
-- **CGC 10**: 2 sales, newest 2026-12-07 at $600
-- **CGC 9**: 2 sales, newest 2026-11-07 at $131
-- **BGS 9**: 1 sale, newest 2026-11-01 at $175
-- **SGC 10**: 1 sale, newest 2026-09-28 at $331
+- **PSA 8**: 16 sales, newest 2026-12-21 at $103
+- **PSA 7**: 14 sales, newest 2026-11-16 at $79
+- **PSA 6**: 12 sales, newest 2026-12-10 at $36
+- **PSA 5**: 3 sales, newest 2026-04-30 at $28
+- **PSA 4**: 1 sale, newest 2025-04-13 at $17
+- **PSA 3**: 1 sale, newest 2024-04-18 at $17
+- **PSA 2**: 1 sale, newest 2026-05-02 at $144
+- **PSA 1**: 10 sales, newest 2026-11-12 at $100
+- **CGC 10**: 8 sales, newest 2026-12-07 at $600
+- **CGC 9.5**: 3 sales, newest 2026-03-10 at $105
+- **CGC 9**: 15 sales, newest 2026-11-07 at $131
+- **CGC 8.5**: 16 sales, newest 2026-11-01 at $62
+- **CGC 8**: 6 sales, newest 2026-03-07 at $35
+- **CGC 7**: 1 sale, newest 2026-03-13 at $25
+- **BGS 9.5**: 3 sales, newest 2026-05-22 at $298
+- **BGS 9**: 5 sales, newest 2026-11-01 at $175
+- **BGS 8.5**: 1 sale, newest 2021-10-24 at $25
+- **BGS 7.5**: 1 sale, newest 2024-10-22 at $16
+- **CGC 2.5**: 1 sale, newest 2026-01-25 at $16
+- **CGC 6**: 2 sales, newest 2026-03-15 at $22
+- **CGC 6.5**: 3 sales, newest 2025-10-19 at $24
+- **CGC 7.5**: 4 sales, newest 2025-09-05 at $43
+- **CGC Authentic**: 3 sales, newest 2025-08-04 at $31
+- **CGC Pristine 10**: 1 sale, newest 2024-08-10 at $300
+- **SGC 10**: 5 sales, newest 2026-09-28 at $331
+- **SGC 8.5**: 2 sales, newest 2025-06-13 at $19
+- **SGC 9.5**: 1 sale, newest 2024-03-03 at $30
 
 ## 2016 Pokémon XY Breakpoint Holo Gyarados Ex #26
 `gyarados-ex-breakpoint-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/43484706-6605-4e35-b6e3-75be4cfd41a3/sold
@@ -106905,11 +106927,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-28 at $125
 
 ## 2016 Pokémon XY Fates Collide Altaria Ex #123
-`altaria-ex-fates-collide-123` · checked 2026-12-22 · https://alt.xyz/itm/4bbcf19f-5202-4c51-b3e0-24165b319dc1/sold
+`altaria-ex-fates-collide-123` · checked 2026-12-23 · https://alt.xyz/itm/4bbcf19f-5202-4c51-b3e0-24165b319dc1/sold, https://alt.xyz/itm/105576f6-cc40-468a-a3ac-f7ae3ef80035/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $1,000
-- **PSA 9**: 13 sales, newest 2026-12-19 at $174
-- **CGC 10**: 1 sale, newest 2026-11-07 at $399
+- **PSA 10**: 14 sales, newest 2026-12-10 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-19 at $174
+- **PSA 8**: 16 sales, newest 2026-12-06 at $24
+- **PSA 7**: 11 sales, newest 2026-10-10 at $37
+- **PSA 6**: 8 sales, newest 2026-09-02 at $35
+- **PSA 4**: 1 sale, newest 2026-06-11 at $15
+- **PSA 3**: 2 sales, newest 2023-03-04 at $6
+- **PSA 1**: 1 sale, newest 2026-10-26 at $60
+- **CGC 10**: 8 sales, newest 2026-11-07 at $399
+- **CGC 9**: 7 sales, newest 2026-11-01 at $55
+- **CGC 8.5**: 6 sales, newest 2026-04-11 at $20
+- **CGC 8**: 1 sale, newest 2026-11-02 at $34
+- **BGS 9.5**: 1 sale, newest 2026-05-24 at $31
+- **BGS 9**: 1 sale, newest 2024-01-22 at $11
+- **BGS 8.5**: 1 sale, newest 2025-07-09 at $40
+- **CGC 6.5**: 1 sale, newest 2026-09-01 at $10
+- **CGC 7.5**: 2 sales, newest 2026-11-10 at $9
+- **CGC Authentic**: 3 sales, newest 2025-11-30 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $516
 
 ## 2016 Pokémon XY Fates Collide Bronzong Break #62
 `bronzong-break-fates-collide-62` · checked 2026-12-22 · https://alt.xyz/itm/d0818473-0f67-43c8-9626-b65b0571df0e/sold
