@@ -2984,3 +2984,6 @@ arceus-platinum-holo-ar5 | PSA 5 | $4 | 2025-02-19 | Alt-reported eBay (auction)
 gengar-arceus-reverse-holo-16 | PSA 6 | $60 | 2024-12-25 | Alt-reported eBay (best offer) | grade median $270 | OPEN
 gengar-arceus-reverse-holo-16 | PSA 6 | $18 | 2023-09-28 | Alt-reported eBay (best offer) | grade median $270 | OPEN
 gengar-arceus-reverse-holo-16 | PSA 9 | $51 | 2022-06-05 | Alt-reported eBay (auction) | grade median $250 | OPEN
+arceus-lv-x-japanese-advent-of-holo-77 | PSA 10 | $100 | 2025-03-29 | Alt-reported eBay (best offer) | grade median $574 | OPEN
+arceus-lv-x-japanese-advent-of-holo-77 | PSA 10 | $98 | 2025-02-17 | Alt-reported eBay (auction) | grade median $574 | OPEN
+arceus-lv-x-japanese-advent-of-holo-77 | PSA 10 | $123 | 2024-10-21 | Alt-reported eBay (auction) | grade median $574 | OPEN

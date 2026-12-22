@@ -12745,3 +12745,5 @@ drifblim-fb-supreme-victors-holo-3 | ONEREAD-DONE | 2026-12-22 | replaced 4 sale
 arceus-platinum-holo-ar5 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 166 from Alt; pop 34 grades
 ho-oh-lugia-legend-japanese-promo | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades
 gengar-arceus-reverse-holo-16 | ONEREAD-DONE | 2026-12-22 | replaced 25 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 28 grades
+pikachu-japanese-collection-1st-edition-reverse-holo-32 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 23 grades
+arceus-lv-x-japanese-advent-of-holo-77 | ONEREAD-DONE | 2026-12-22 | replaced 24 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 17 grades

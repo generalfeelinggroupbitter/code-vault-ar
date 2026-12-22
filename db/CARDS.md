@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489387 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489459 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59871,11 +59871,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-11-23 at $19
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus Lv X #77
-`arceus-lv-x-japanese-advent-of-holo-77` · checked 2026-12-16 · -
+`arceus-lv-x-japanese-advent-of-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/8a05c46b-bd14-4e8b-9dc4-5b890fe8de37/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-13 at $1,590
-- **PSA 9**: 7 sales, newest 2026-11-27 at $315
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,590
+- **PSA 9**: 2 sales, newest 2026-10-08 at $351
 - **PSA 8**: 2 sales, newest 2026-12-08 at $225
+- **CGC 10**: 10 sales, newest 2026-08-27 at $228
+- **CGC 9.5**: 3 sales, newest 2026-03-22 at $104
+- **CGC 9**: 4 sales, newest 2026-09-30 at $199
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $120
+- **CGC 8**: 3 sales, newest 2026-08-09 at $70
+- **CGC 7**: 1 sale, newest 2025-05-27 at $15
+- **CGC 3.5**: 1 sale, newest 2026-08-09 at $31
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Charizard #17
 `charizard-japanese-advent-of-arceus-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/f602a01d-5670-4629-a271-0dca777dc2ef/sold
@@ -66384,9 +66391,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 3 sales, newest 2026-12-07 at $100
 
 ## 2009 Pokémon Soulsilver Collection Japanese 1st Edition Reverse Holo Pikachu #32
-`pikachu-japanese-collection-1st-edition-reverse-holo-32` · checked 2026-12-16 · -
+`pikachu-japanese-collection-1st-edition-reverse-holo-32` · checked 2026-12-22 · https://alt.xyz/itm/23502e0b-46cb-446f-b489-01da9fe43cd2/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-07 at $955
+- **PSA 10**: 16 sales, newest 2026-12-07 at $955
+- **PSA 9**: 16 sales, newest 2026-10-25 at $192
+- **PSA 8**: 6 sales, newest 2026-07-19 at $105
+- **CGC 10**: 5 sales, newest 2026-11-23 at $103
+- **CGC 9.5**: 2 sales, newest 2025-08-24 at $24
+- **CGC 9**: 2 sales, newest 2025-10-12 at $34
+- **CGC 8.5**: 4 sales, newest 2026-08-05 at $44
+- **CGC 8**: 1 sale, newest 2025-11-04 at $14
+- **BGS 10**: 1 sale, newest 2024-04-27 at $141
+- **CGC 6**: 1 sale, newest 2026-09-13 at $17
+- **CGC Authentic**: 2 sales, newest 2026-07-11 at $250
+- **CGC Pristine 10**: 4 sales, newest 2026-07-19 at $264
 
 ## 2009 Pokémon Soulsilver Collection Japanese Holo 1st Edition Crobat #37
 `crobat-japanese-collection-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/495d1572-4ce7-47c3-a574-4aa0a40fe468/sold
