@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 506621 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 506562 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107468,10 +107468,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-06-01 at $55
 
 ## 2016 Pokémon XY Fates Collide Holo Tyranitar #56
-`tyranitar-fates-collide-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/7117241f-49d2-4605-8f8d-a05ef439f700/sold
+`tyranitar-fates-collide-holo-56` · checked 2026-12-23 · https://alt.xyz/itm/7117241f-49d2-4605-8f8d-a05ef439f700/sold, https://alt.xyz/itm/37a31232-5dbd-4726-89d9-e9903acb73d1/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $1,864
-- **PSA 9**: 1 sale, newest 2026-12-06 at $150
+- **SGC 7**: 1 sale, newest 2026-12-21 at $14
 
 ## 2016 Pokémon XY Fates Collide Kingdra Ex #122
 `kingdra-ex-fates-collide-122` · checked 2026-12-23 · https://alt.xyz/itm/09cee0f6-4040-4495-b150-287c0e67206a/sold, https://alt.xyz/itm/982dada1-c6a0-426c-9e1d-adfb70e09d1b/sold
@@ -108633,18 +108632,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-16 at $195
 
 ## 2016 Pokémon XY Promo Japanese Cracked Ice Pokémon Center Skytree Town Rayquaza #232XYP
-`rayquaza-japanese-promo-cracked-ice-232` · checked 2026-12-22 · https://alt.xyz/itm/ba188aad-c284-412f-b8b8-d4599e0cfafd/sold
+`rayquaza-japanese-promo-cracked-ice-232` · checked 2026-12-23 · https://alt.xyz/itm/ba188aad-c284-412f-b8b8-d4599e0cfafd/sold, https://alt.xyz/itm/43c31405-d09e-4d13-bf88-73ffb212cbc2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $1,550
-- **PSA 9**: 16 sales, newest 2026-12-21 at $450
-- **PSA 8**: 10 sales, newest 2026-12-16 at $340
-- **PSA 7**: 2 sales, newest 2026-11-11 at $451
-- **PSA 6**: 4 sales, newest 2026-12-16 at $259
-- **PSA 5**: 3 sales, newest 2026-12-04 at $340
-- **PSA 4**: 1 sale, newest 2026-10-04 at $153
-- **CGC 10**: 2 sales, newest 2026-10-26 at $1,700
-- **CGC 9**: 2 sales, newest 2026-11-08 at $410
-- **CGC 8**: 1 sale, newest 2026-10-25 at $528
+- **BGS 9.5**: 1 sale, newest 2022-11-12 at $225
+- **SGC 9**: 1 sale, newest 2022-03-20 at $77
 
 ## 2016 Pokémon XY Promo Japanese Daiichi Pan Pikachu #259
 `pikachu-japanese-promo-259` · checked 2026-12-22 · https://alt.xyz/itm/8e4161e8-4afc-4193-a790-8c3744b50f29/sold

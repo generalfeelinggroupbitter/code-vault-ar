@@ -12983,3 +12983,5 @@ ash-greninja-ex-japanese-promo-290 | ONEREAD-DONE | 2026-12-23 | replaced 15 sal
 bisharp-steam-siege-holo-64 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 22 grades
 scizor-ex-breakpoint-holo-76 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 29 grades
 charizard-evolutions-reverse-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 85 sales (last 12 months + Alt's span per grade) with 459 from Alt; pop 51 grades
+rayquaza-japanese-promo-cracked-ice-232 | ONEREAD-DONE | 2026-12-23 | replaced 57 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 4 grades
+tyranitar-fates-collide-holo-56 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 1 from Alt
