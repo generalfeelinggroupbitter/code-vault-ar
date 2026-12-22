@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489905 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489917 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62503,9 +62503,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-13 at $21
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ursaring #060
-`ursaring-japanese-legend-collection-1st-edition-reverse-holo-60` · checked 2026-12-16 · -
+`ursaring-japanese-legend-collection-1st-edition-reverse-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/b8ee9e48-df3b-4add-8c0e-b6b4b60262aa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $350
+- **PSA 10**: 7 sales, newest 2026-11-14 at $350
+- **PSA 9**: 2 sales, newest 2023-11-05 at $13
+- **CGC 9**: 1 sale, newest 2026-09-18 at $18
+- **CGC Pristine 10**: 4 sales, newest 2026-12-01 at $80
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Wooper #026
 `wooper-japanese-legend-collection-1st-edition-reverse-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/71d25664-1785-498a-a17a-66af157dc44a/sold
