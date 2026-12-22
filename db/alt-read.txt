@@ -12865,3 +12865,5 @@ poncho-wearing-pikachu-japanese-special-box-promo-230 | ONEREAD-DONE | 2026-12-2
 raichu-evolutions-holo-36 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 35 grades
 tyranitar-star-promo-staff-prerelease-xy130 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 14 grades
 keldeo-star-promo-holo-xy118 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 27 grades
+zapdos-generations-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 32 grades
+darkrai-star-promo-xy114 | ONEREAD-DONE | 2026-12-23 | replaced 49 sales (last 12 months + Alt's span per grade) with 178 from Alt; pop 34 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 495009 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 495249 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103185,17 +103185,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-22 at $216
 
 ## 2016 Pokémon Black Star Promo Mythical Pokémon Collection Darkrai #XY114
-`darkrai-star-promo-xy114` · checked 2026-12-22 · https://alt.xyz/itm/c5c28c39-df6a-4e57-afbc-b75c0de9e074/sold
+`darkrai-star-promo-xy114` · checked 2026-12-23 · https://alt.xyz/itm/c5c28c39-df6a-4e57-afbc-b75c0de9e074/sold, https://alt.xyz/itm/313dec41-6ae7-4ff3-8373-92be3ed35e18/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $8,819
-- **PSA 9**: 12 sales, newest 2026-12-19 at $985
-- **PSA 8**: 16 sales, newest 2026-12-21 at $165
-- **PSA 7**: 3 sales, newest 2026-11-16 at $128
-- **PSA 1**: 2 sales, newest 2026-10-10 at $125
-- **CGC 10**: 2 sales, newest 2026-10-03 at $1,499
-- **CGC 9**: 6 sales, newest 2026-12-18 at $160
-- **CGC 8.5**: 3 sales, newest 2026-10-25 at $118
-- **CGC 8**: 1 sale, newest 2026-10-14 at $174
+- **PSA 10**: 13 sales, newest 2026-12-03 at $8,819
+- **PSA 9**: 15 sales, newest 2026-12-19 at $985
+- **PSA 8**: 14 sales, newest 2026-12-21 at $165
+- **PSA 7**: 15 sales, newest 2026-12-20 at $83
+- **PSA 6**: 16 sales, newest 2026-12-09 at $66
+- **PSA 5**: 12 sales, newest 2026-11-29 at $62
+- **PSA 1**: 15 sales, newest 2026-10-31 at $91
+- **CGC 10**: 6 sales, newest 2026-10-03 at $1,667
+- **CGC 9.5**: 1 sale, newest 2025-01-10 at $40
+- **CGC 9**: 16 sales, newest 2026-12-18 at $160
+- **CGC 8.5**: 16 sales, newest 2026-11-08 at $103
+- **CGC 8**: 13 sales, newest 2026-11-15 at $89
+- **CGC 7**: 5 sales, newest 2026-05-24 at $55
+- **BGS 8**: 1 sale, newest 2024-06-30 at $11
+- **CGC 5**: 3 sales, newest 2026-11-11 at $32
+- **CGC 6**: 2 sales, newest 2026-06-01 at $46
+- **CGC 6.5**: 1 sale, newest 2025-09-19 at $22
+- **CGC 7.5**: 4 sales, newest 2026-10-25 at $90
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $77
+- **PSA 1.5**: 4 sales, newest 2026-09-19 at $140
+- **PSA 8.5**: 1 sale, newest 2024-06-23 at $11
+- **SGC 10**: 2 sales, newest 2023-09-04 at $45
+- **SGC 6**: 1 sale, newest 2025-10-11 at $50
+- **SGC 8.5**: 1 sale, newest 2022-05-07 at $35
 
 ## 2016 Pokémon Black Star Promos Break Evolution Box Holo Ho-Oh #XY153
 `ho-oh-star-promo-holo-xy153` · checked 2026-12-23 · https://alt.xyz/itm/f2186eda-96b1-41e2-a3b8-4fe48e1c370b/sold, https://alt.xyz/itm/fbc8719f-2a59-4995-a262-e1b499216e08/sold
@@ -103504,11 +103519,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-03-22 at $45
 
 ## 2016 Pokémon Generations Holo Zapdos #29
-`zapdos-generations-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/5b7e38c2-737c-473d-bee8-ffff050fca61/sold
+`zapdos-generations-holo-29` · checked 2026-12-23 · https://alt.xyz/itm/5b7e38c2-737c-473d-bee8-ffff050fca61/sold, https://alt.xyz/itm/00fc2427-dd04-400f-9038-09da0afdfb79/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $4,575
-- **PSA 9**: 12 sales, newest 2026-12-20 at $415
-- **PSA 8**: 10 sales, newest 2026-12-08 at $195
+- **PSA 10**: 16 sales, newest 2026-11-29 at $4,575
+- **PSA 9**: 14 sales, newest 2026-12-20 at $415
+- **PSA 8**: 13 sales, newest 2026-12-08 at $195
+- **PSA 7**: 15 sales, newest 2026-12-09 at $58
+- **PSA 6**: 16 sales, newest 2026-08-20 at $33
+- **PSA 5**: 4 sales, newest 2026-12-04 at $45
+- **PSA 4**: 2 sales, newest 2023-03-24 at $9
+- **PSA 2**: 2 sales, newest 2026-10-11 at $37
+- **PSA 1**: 5 sales, newest 2026-12-16 at $80
+- **CGC 10**: 1 sale, newest 2024-10-10 at $150
+- **CGC 9.5**: 1 sale, newest 2026-11-12 at $103
+- **CGC 9**: 10 sales, newest 2026-12-12 at $62
+- **CGC 8.5**: 16 sales, newest 2026-11-12 at $31
+- **CGC 8**: 8 sales, newest 2026-12-21 at $76
+- **CGC 7**: 1 sale, newest 2026-10-18 at $50
+- **BGS 9**: 3 sales, newest 2025-11-30 at $77
+- **BGS 8.5**: 1 sale, newest 2025-09-28 at $43
+- **CGC 4.5**: 1 sale, newest 2025-08-25 at $24
+- **CGC 6**: 2 sales, newest 2026-03-09 at $20
+- **CGC 7.5**: 1 sale, newest 2026-08-27 at $37
+- **CGC Authentic**: 5 sales, newest 2026-10-04 at $20
+- **PSA 7.5**: 1 sale, newest 2025-03-07 at $22
+- **PSA 8.5**: 2 sales, newest 2025-01-03 at $30
+- **SGC 8**: 1 sale, newest 2024-09-29 at $11
 
 ## 2016 Pokémon Generations Jolteon Ex #28
 `jolteon-ex-generations-28` · checked 2026-12-22 · https://alt.xyz/itm/4b318b13-06ab-4102-a608-af5a4771cd35/sold
