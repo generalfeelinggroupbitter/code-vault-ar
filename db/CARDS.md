@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 512363 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 512774 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104611,11 +104611,58 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-11 at $45
 
 ## 2016 Pokémon TCG XY Black Star Promos Pikachu Ex #XY124
-`pikachu-ex-star-promo-xy124` · checked 2026-12-22 · https://alt.xyz/itm/446a8ef3-3454-4945-b356-6aeae636cf19/sold
+`pikachu-ex-star-promo-xy124` · checked 2026-12-23 · https://alt.xyz/itm/446a8ef3-3454-4945-b356-6aeae636cf19/sold, https://alt.xyz/itm/6688c29e-0e04-4c9a-a866-b9e27936df05/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-10 at $1,450
-- **PSA 5**: 1 sale, newest 2026-11-26 at $242
-- **BGS 6**: 2 sales, newest 2026-12-08 at $215
+- **PSA 10**: 15 sales, newest 2026-11-15 at $62,000
+- **PSA 9**: 13 sales, newest 2026-12-21 at $3,975
+- **PSA 8**: 15 sales, newest 2026-12-13 at $1,104
+- **PSA 7**: 15 sales, newest 2026-12-21 at $480
+- **PSA 6**: 15 sales, newest 2026-12-18 at $356
+- **PSA 5**: 14 sales, newest 2026-12-20 at $268
+- **PSA 4**: 16 sales, newest 2026-12-12 at $229
+- **PSA 3**: 15 sales, newest 2026-12-16 at $350
+- **PSA 2**: 16 sales, newest 2026-11-24 at $238
+- **PSA 1**: 16 sales, newest 2026-12-16 at $200
+- **CGC 9.5**: 3 sales, newest 2026-10-17 at $5,000
+- **CGC 9**: 9 sales, newest 2026-12-01 at $1,345
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $850
+- **CGC 8**: 13 sales, newest 2026-12-13 at $718
+- **CGC 7**: 15 sales, newest 2026-12-10 at $435
+- **BGS 9**: 2 sales, newest 2025-10-26 at $1,135
+- **BGS 8.5**: 15 sales, newest 2026-11-19 at $760
+- **BGS 8**: 5 sales, newest 2026-12-09 at $750
+- **BGS 6**: 3 sales, newest 2026-11-12 at $330
+- **BGS 6.5**: 1 sale, newest 2025-07-01 at $208
+- **BGS 7**: 1 sale, newest 2024-04-08 at $68
+- **BGS 7.5**: 6 sales, newest 2026-11-01 at $525
+- **CGC 1**: 1 sale, newest 2026-03-29 at $82
+- **CGC 1.5**: 1 sale, newest 2025-10-07 at $143
+- **CGC 2**: 2 sales, newest 2026-12-13 at $86
+- **CGC 3**: 1 sale, newest 2026-12-13 at $106
+- **CGC 3.5**: 5 sales, newest 2026-11-22 at $132
+- **CGC 4**: 2 sales, newest 2026-05-20 at $163
+- **CGC 4.5**: 3 sales, newest 2026-12-06 at $144
+- **CGC 5**: 4 sales, newest 2026-12-06 at $192
+- **CGC 5.5**: 3 sales, newest 2026-08-26 at $145
+- **CGC 6**: 10 sales, newest 2026-12-14 at $238
+- **CGC 6.5**: 11 sales, newest 2026-11-29 at $275
+- **CGC 7.5**: 15 sales, newest 2026-12-05 at $450
+- **CGC Authentic**: 9 sales, newest 2026-12-13 at $192
+- **PSA 1.5**: 3 sales, newest 2026-11-14 at $300
+- **PSA 7.5**: 3 sales, newest 2026-07-28 at $656
+- **PSA 8.5**: 5 sales, newest 2025-11-25 at $700
+- **PSA Authentic**: 6 sales, newest 2026-10-20 at $1,700
+- **SGC 10**: 3 sales, newest 2026-10-02 at $4,499
+- **SGC 2**: 1 sale, newest 2025-09-11 at $50
+- **SGC 5**: 1 sale, newest 2026-03-07 at $214
+- **SGC 6**: 2 sales, newest 2026-03-07 at $203
+- **SGC 7**: 3 sales, newest 2025-02-23 at $150
+- **SGC 8**: 2 sales, newest 2025-10-01 at $405
+- **SGC 8.5**: 1 sale, newest 2025-02-23 at $220
+- **SGC 9**: 3 sales, newest 2024-10-18 at $220
+- **SGC 9.5**: 2 sales, newest 2026-05-21 at $1,800
+- **TAG**: 2 sales, newest 2026-04-16 at $212
+- **TAG 6**: 1 sale, newest 2026-08-20 at $468
 
 ## 2016 Pokémon Usa, Inc. Evolutions Foil Pack F/P-Mega Venusaur Evolutions
 `evolutions-usa-inc-pack` · checked 2026-12-22 · https://alt.xyz/itm/d85efe7c-96fb-4e29-a83e-177e2b935679/sold
@@ -108495,9 +108542,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $771
 
 ## 2016 Pokémon XY Generations Holo Venusaur Ex #1
-`venusaur-ex-generations-holo-1` · checked 2026-12-22 · https://alt.xyz/itm/4f68a93f-2f93-437a-82b9-ccce171428f3/sold
+`venusaur-ex-generations-holo-1` · checked 2026-12-23 · https://alt.xyz/itm/4f68a93f-2f93-437a-82b9-ccce171428f3/sold, https://alt.xyz/itm/920e490e-1e09-4b4b-94d2-dbdb8943e107/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $470
+- **PSA 10**: 16 sales, newest 2026-11-22 at $470
+- **PSA 9**: 16 sales, newest 2026-11-15 at $46
+- **PSA 8**: 16 sales, newest 2026-09-17 at $20
+- **PSA 7**: 9 sales, newest 2026-09-07 at $24
+- **PSA 6**: 2 sales, newest 2022-06-20 at $6
+- **PSA 5**: 2 sales, newest 2023-02-06 at $27
+- **PSA 4**: 1 sale, newest 2022-06-19 at $8
+- **CGC 9**: 1 sale, newest 2025-06-28 at $10
+- **CGC 8.5**: 5 sales, newest 2026-11-11 at $22
+- **CGC 8**: 3 sales, newest 2026-03-06 at $9
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $8
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $13
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $8
 
 ## 2016 Pokémon XY Generations Leafeon Ex #10
 `leafeon-ex-generations-10` · checked 2026-12-23 · https://alt.xyz/itm/4ff23cb0-11e1-4f5e-816c-c29dc5b3a405/sold, https://alt.xyz/itm/f1539c3e-96fd-45d3-84ee-56c3963de1ba/sold

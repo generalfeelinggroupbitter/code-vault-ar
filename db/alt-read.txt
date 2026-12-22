@@ -13061,3 +13061,5 @@ mega-garchomp-ex-star-premium-collection-promo-holo-xy168 | ONEREAD-DONE | 2026-
 charizard-spirit-link-evolutions-reverse-holo-75 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 25 grades
 zapdos-evolutions-reverse-holo-42 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 34 grades
 zygarde-ex-star-promo-xy151 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 25 grades
+venusaur-ex-generations-holo-1 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 26 grades
+pikachu-ex-star-promo-xy124 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 344 from Alt; pop 52 grades
