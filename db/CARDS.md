@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 500712 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 500897 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104996,10 +104996,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-21 at $120
 
 ## 2016 Pokémon XY Black Star Promo Portuguese Breakpoint 3 Pack Cosmos Holo Umbreon #XY96
-`umbreon-star-portuguese-promo-cosmos-holo-xy96` · checked 2026-12-22 · https://alt.xyz/itm/4ad26cd5-c9c7-4a38-8058-7c95e0c3db9c/sold
+`umbreon-star-portuguese-promo-cosmos-holo-xy96` · checked 2026-12-23 · https://alt.xyz/itm/4ad26cd5-c9c7-4a38-8058-7c95e0c3db9c/sold, https://alt.xyz/itm/9c6382b3-af34-456a-916b-ba7b202b4bc3/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $5,506
-- **PSA 9**: 2 sales, newest 2026-12-02 at $698
+- **PSA 10**: 4 sales, newest 2026-12-10 at $5,506
+- **PSA 9**: 4 sales, newest 2026-12-02 at $698
+- **PSA 8**: 4 sales, newest 2026-05-17 at $450
 
 ## 2016 Pokémon XY Black Star Promo Portuguese Red and Blue Collection Pikachu Ex #XY124
 `pikachu-ex-star-portuguese-promo-xy124` · checked 2026-12-23 · https://alt.xyz/itm/4f711318-da27-4bda-9abf-e692065f00de/sold, https://alt.xyz/itm/56dd178e-6584-4310-9d29-7bb18c6e8ac7/sold
@@ -107245,15 +107246,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-01-18 at $430
 
 ## 2016 Pokémon XY Generations Radiant Collection Flareon Ex #RC6
-`flareon-ex-generations-radiant-collection-rc6` · checked 2026-12-22 · https://alt.xyz/itm/316e298e-5d60-4f32-b9eb-55bcfba44c9e/sold
+`flareon-ex-generations-radiant-collection-rc6` · checked 2026-12-23 · https://alt.xyz/itm/316e298e-5d60-4f32-b9eb-55bcfba44c9e/sold, https://alt.xyz/itm/ffec7ac8-7bcf-448a-99da-5d9bbe505cd6/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $2,945
-- **PSA 9**: 16 sales, newest 2026-12-18 at $258
-- **PSA 8**: 16 sales, newest 2026-12-17 at $120
-- **CGC 10**: 3 sales, newest 2026-12-13 at $1,230
-- **CGC 9**: 5 sales, newest 2026-11-11 at $187
-- **CGC 8.5**: 1 sale, newest 2026-11-22 at $120
-- **BGS 9**: 2 sales, newest 2026-12-08 at $220
+- **PSA 10**: 13 sales, newest 2026-12-03 at $2,945
+- **PSA 9**: 15 sales, newest 2026-12-18 at $258
+- **PSA 8**: 15 sales, newest 2026-12-20 at $98
+- **PSA 7**: 12 sales, newest 2026-12-15 at $70
+- **PSA 6**: 14 sales, newest 2026-12-10 at $68
+- **PSA 5**: 16 sales, newest 2026-12-07 at $57
+- **PSA 4**: 5 sales, newest 2026-12-05 at $47
+- **PSA 3**: 1 sale, newest 2021-06-28 at $19
+- **PSA 1**: 12 sales, newest 2026-11-05 at $91
+- **CGC 10**: 11 sales, newest 2026-12-13 at $1,230
+- **CGC 9.5**: 4 sales, newest 2026-08-25 at $560
+- **CGC 9**: 14 sales, newest 2026-11-12 at $114
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $82
+- **CGC 8**: 15 sales, newest 2026-12-14 at $100
+- **CGC 7**: 5 sales, newest 2026-10-07 at $67
+- **BGS 9**: 15 sales, newest 2026-12-08 at $220
+- **BGS 8.5**: 7 sales, newest 2026-12-18 at $110
+- **BGS 8**: 4 sales, newest 2026-11-08 at $81
+- **BGS 7**: 1 sale, newest 2025-12-19 at $29
+- **CGC 5.5**: 3 sales, newest 2025-12-21 at $29
+- **CGC 6**: 2 sales, newest 2026-05-18 at $31
+- **CGC 6.5**: 5 sales, newest 2026-12-12 at $50
+- **CGC 7.5**: 7 sales, newest 2026-10-19 at $83
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $79
+- **CGC Pristine 10**: 1 sale, newest 2026-06-03 at $2,500
+- **PSA 6.5**: 1 sale, newest 2025-11-26 at $68
+- **PSA 8.5**: 2 sales, newest 2022-02-18 at $2
+- **SGC 4**: 1 sale, newest 2026-09-01 at $33
+- **SGC 8**: 1 sale, newest 2025-09-11 at $50
+- **SGC 9**: 2 sales, newest 2025-06-17 at $85
 
 ## 2016 Pokémon XY Generations Radiant Collection Floette #RC18
 `floette-generations-rc18` · checked 2026-12-22 · https://alt.xyz/itm/4ed63961-6b4d-4a59-8061-bda4b6770985/sold
