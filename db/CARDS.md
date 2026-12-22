@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 496934 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 497089 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107135,12 +107135,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-12-08 at $129
 
 ## 2016 Pokémon XY Japanese Promos Pokémon Center Mega Battle Poncho Wearing Pikachu #274XYP
-`poncho-wearing-pikachu-japanese-promo-274` · checked 2026-12-22 · https://alt.xyz/itm/0df644a7-17f6-40da-a7f8-7476a2d07676/sold
+`poncho-wearing-pikachu-japanese-promo-274` · checked 2026-12-23 · https://alt.xyz/itm/0df644a7-17f6-40da-a7f8-7476a2d07676/sold, https://alt.xyz/itm/c85f85ab-b20b-47bb-9bf6-771570df4036/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-16 at $8,400
-- **PSA 8**: 1 sale, newest 2026-10-21 at $4,200
-- **BGS 9**: 1 sale, newest 2026-10-08 at $3,001
-- **PSA 8.5**: 1 sale, newest 2026-09-27 at $2,640
+- **PSA 10**: 16 sales, newest 2026-12-16 at $8,400
+- **PSA 9**: 15 sales, newest 2026-07-22 at $3,301
+- **PSA 8**: 8 sales, newest 2026-10-21 at $4,200
+- **PSA 7**: 2 sales, newest 2023-03-22 at $600
+- **PSA 6**: 1 sale, newest 2025-07-09 at $700
+- **CGC 9**: 1 sale, newest 2026-04-12 at $4,000
+- **CGC 8.5**: 2 sales, newest 2025-06-22 at $840
+- **CGC 8**: 2 sales, newest 2025-06-22 at $810
+- **BGS 9.5**: 1 sale, newest 2024-11-20 at $1,000
+- **BGS 9**: 2 sales, newest 2026-10-08 at $3,001
+- **PSA 8.5**: 2 sales, newest 2026-09-27 at $2,640
 
 ## 2016 Pokémon XY Noctowl Break Battle Top 3 Prize Noctowl Break #216XYP
 `noctowl-break-battle-top-3-prize-216` · checked 2026-12-22 · https://alt.xyz/itm/7bb2c97d-2911-4d8d-9f9d-9cff670b098d/sold
@@ -107422,12 +107429,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2025-11-06 at $3,376
 
 ## 2016 Pokémon XY Promo Mythical Collection Meloetta #XY120
-`meloetta-promo-xy120` · checked 2026-12-22 · https://alt.xyz/itm/2a025d47-6529-49e1-ae1d-bef36adfe70a/sold
+`meloetta-promo-xy120` · checked 2026-12-23 · https://alt.xyz/itm/2a025d47-6529-49e1-ae1d-bef36adfe70a/sold, https://alt.xyz/itm/e3ee53a4-269a-4364-96df-a9237193f2e0/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $11,818
-- **PSA 9**: 6 sales, newest 2026-12-19 at $213
-- **PSA 8**: 1 sale, newest 2026-12-13 at $275
+- **PSA 10**: 7 sales, newest 2026-12-03 at $11,818
+- **PSA 9**: 16 sales, newest 2026-12-19 at $213
+- **PSA 8**: 16 sales, newest 2026-12-19 at $51
+- **PSA 7**: 16 sales, newest 2026-12-19 at $36
+- **PSA 6**: 15 sales, newest 2026-12-19 at $23
+- **PSA 5**: 16 sales, newest 2026-08-19 at $13
+- **PSA 3**: 1 sale, newest 2026-09-08 at $30
+- **CGC 10**: 1 sale, newest 2025-04-01 at $68
+- **CGC 9**: 3 sales, newest 2026-10-05 at $90
+- **CGC 8.5**: 6 sales, newest 2026-11-18 at $40
+- **CGC 8**: 6 sales, newest 2026-02-24 at $15
+- **CGC 7**: 1 sale, newest 2025-08-04 at $24
 - **BGS 8.5**: 1 sale, newest 2026-10-06 at $650
+- **BGS 4.5**: 1 sale, newest 2026-09-27 at $108
+- **CGC 2.5**: 3 sales, newest 2024-09-12 at $7
+- **CGC 5.5**: 1 sale, newest 2026-10-17 at $14
+- **CGC 6**: 1 sale, newest 2025-09-07 at $12
+- **CGC 6.5**: 2 sales, newest 2026-11-07 at $4
+- **CGC 7.5**: 5 sales, newest 2026-01-12 at $10
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $19
 
 ## 2016 Pokémon XY Promo Pokémon Center Kyoto Booster Pack Purchase Japanese Okuge-Sama and Maiko-Han Pikachu #221XYP
 `okuge-sama-and-maiko-han-pikachu-jp-center-kyoto-booster-pack-purchase-promo-221` · checked 2026-12-22 · https://alt.xyz/itm/0976892a-35b3-4bc3-9861-8b5e1b2be2b2/sold
