@@ -12841,3 +12841,5 @@ magneton-evolutions-holo-38 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last
 pikachu-japanese-pokekyun-collection-1st-edition-10 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
 victini-star-promo-xy117 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 28 grades
 gengar-generations-holo-35 | ONEREAD-DONE | 2026-12-23 | replaced 27 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 30 grades
+mewtwo-evolutions-staff-prerelease-holo-51 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 24 grades
+pikachu-ex-star-portuguese-promo-xy124 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 10 grades

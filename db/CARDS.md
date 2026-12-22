@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 492751 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 492828 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104735,13 +104735,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-02 at $698
 
 ## 2016 Pokémon XY Black Star Promo Portuguese Red and Blue Collection Pikachu Ex #XY124
-`pikachu-ex-star-portuguese-promo-xy124` · checked 2026-12-22 · https://alt.xyz/itm/4f711318-da27-4bda-9abf-e692065f00de/sold
+`pikachu-ex-star-portuguese-promo-xy124` · checked 2026-12-23 · https://alt.xyz/itm/4f711318-da27-4bda-9abf-e692065f00de/sold, https://alt.xyz/itm/56dd178e-6584-4310-9d29-7bb18c6e8ac7/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-21 at $30,000
-- **PSA 9**: 5 sales, newest 2026-12-16 at $3,000
-- **PSA 8**: 3 sales, newest 2026-11-05 at $1,301
-- **PSA 7**: 2 sales, newest 2026-10-26 at $580
+- **PSA 10**: 16 sales, newest 2026-12-21 at $30,000
+- **PSA 9**: 15 sales, newest 2026-12-16 at $3,000
+- **PSA 8**: 12 sales, newest 2026-11-05 at $1,301
+- **PSA 7**: 5 sales, newest 2026-10-26 at $580
 - **PSA 6**: 1 sale, newest 2026-11-30 at $585
+- **PSA 5**: 1 sale, newest 2024-11-03 at $38
+- **PSA 4**: 1 sale, newest 2026-01-24 at $175
 
 ## 2016 Pokémon XY Black Star Promo Premium Collection Holo Mega Garchomp Ex #XY168
 `mega-garchomp-ex-star-premium-collection-promo-holo-xy168` · checked 2026-12-22 · https://alt.xyz/itm/0646cd4f-30e6-4a85-9acf-9efd202e0cdf/sold
@@ -105833,15 +105835,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-12-06 at $675
 
 ## 2016 Pokémon XY Evolutions Prerelease Staff Holo Mewtwo #51
-`mewtwo-evolutions-staff-prerelease-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/f04c8342-e371-443a-a1d3-ece02632138f/sold
+`mewtwo-evolutions-staff-prerelease-holo-51` · checked 2026-12-23 · https://alt.xyz/itm/f04c8342-e371-443a-a1d3-ece02632138f/sold, https://alt.xyz/itm/4b6e9aed-aeeb-4a6a-826e-427da96dcc77/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-25 at $30,507
-- **PSA 9**: 9 sales, newest 2026-12-07 at $965
-- **PSA 8**: 2 sales, newest 2026-12-19 at $459
-- **PSA 7**: 1 sale, newest 2026-12-07 at $700
-- **PSA 5**: 1 sale, newest 2026-11-07 at $750
-- **CGC 8.5**: 1 sale, newest 2026-11-15 at $492
+- **PSA 9**: 14 sales, newest 2026-12-07 at $965
+- **PSA 8**: 16 sales, newest 2026-12-19 at $459
+- **PSA 7**: 7 sales, newest 2026-12-07 at $700
+- **PSA 6**: 3 sales, newest 2025-01-31 at $300
+- **PSA 5**: 2 sales, newest 2026-11-07 at $750
+- **PSA 4**: 2 sales, newest 2023-04-22 at $227
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $492
+- **CGC 8**: 1 sale, newest 2025-11-03 at $600
+- **BGS 9**: 1 sale, newest 2024-04-09 at $324
+- **BGS 8.5**: 1 sale, newest 2025-03-24 at $314
 - **CGC 4**: 1 sale, newest 2026-11-23 at $550
+- **CGC 6.5**: 1 sale, newest 2025-04-02 at $330
+- **CGC 7.5**: 3 sales, newest 2026-06-21 at $372
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $444
 
 ## 2016 Pokémon XY Evolutions Promo Cosmos Holo Toys R US Electabuzz #41
 `electabuzz-evolutions-promo-cosmos-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/38aa42c2-6d91-4b22-9f14-51c5f1fc3466/sold
