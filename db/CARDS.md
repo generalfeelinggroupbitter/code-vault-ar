@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 514709 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 514881 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106334,9 +106334,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-04-08 at $8
 
 ## 2016 Pokémon XY Breakpoint Golduck Break #18
-`golduck-break-breakpoint-18` · checked 2026-12-22 · https://alt.xyz/itm/dd177532-36c4-45b5-9f02-348824e63931/sold
+`golduck-break-breakpoint-18` · checked 2026-12-23 · https://alt.xyz/itm/dd177532-36c4-45b5-9f02-348824e63931/sold, https://alt.xyz/itm/6f61a8a5-1461-486e-8db3-fc098e809314/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $1,025
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,025
+- **PSA 9**: 14 sales, newest 2026-12-13 at $41
+- **PSA 8**: 16 sales, newest 2026-12-20 at $17
+- **PSA 7**: 3 sales, newest 2026-11-20 at $10
+- **PSA 6**: 2 sales, newest 2026-12-05 at $15
+- **CGC 10**: 4 sales, newest 2026-11-15 at $51
+- **CGC 9.5**: 2 sales, newest 2026-11-08 at $22
+- **CGC 9**: 3 sales, newest 2026-08-18 at $24
+- **CGC 8.5**: 4 sales, newest 2026-10-02 at $10
+- **CGC 8**: 2 sales, newest 2026-10-05 at $16
+- **CGC 7**: 1 sale, newest 2025-08-10 at $14
+- **BGS 9**: 1 sale, newest 2026-11-10 at $16
+- **CGC 6**: 1 sale, newest 2026-08-09 at $10
+- **CGC 7.5**: 1 sale, newest 2024-04-28 at $7
+- **CGC Authentic**: 3 sales, newest 2026-08-26 at $9
 
 ## 2016 Pokémon XY Breakpoint Greninja Break #41
 `greninja-break-breakpoint-41` · checked 2026-12-23 · https://alt.xyz/itm/a4a8d7f5-a578-40e5-b466-de35646f5462/sold, https://alt.xyz/itm/9381030c-0dcb-4ea2-a312-1c54ada9984f/sold
@@ -107730,9 +107744,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-05 at $560
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Chansey #70
-`chansey-evolutions-reverse-holo-70` · checked 2026-12-22 · https://alt.xyz/itm/a12bba8e-69c5-4b90-8277-eda8971b6196/sold
+`chansey-evolutions-reverse-holo-70` · checked 2026-12-23 · https://alt.xyz/itm/a12bba8e-69c5-4b90-8277-eda8971b6196/sold, https://alt.xyz/itm/ae557043-54f0-4760-a813-f260726a5751/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $480
+- **PSA 10**: 16 sales, newest 2026-12-10 at $480
+- **PSA 9**: 16 sales, newest 2026-12-19 at $23
+- **PSA 8**: 15 sales, newest 2026-11-24 at $22
+- **PSA 7**: 10 sales, newest 2026-05-10 at $9
+- **PSA 6**: 1 sale, newest 2026-07-12 at $4
+- **PSA 5**: 2 sales, newest 2026-02-04 at $4
+- **CGC 10**: 9 sales, newest 2026-12-10 at $52
+- **CGC 9.5**: 3 sales, newest 2026-04-26 at $16
+- **CGC 9**: 14 sales, newest 2026-10-03 at $13
+- **CGC 8.5**: 10 sales, newest 2026-12-07 at $43
+- **CGC 8**: 2 sales, newest 2026-12-18 at $11
+- **CGC 7**: 1 sale, newest 2025-03-16 at $8
+- **BGS 9.5**: 1 sale, newest 2022-10-01 at $17
+- **BGS 9**: 2 sales, newest 2026-02-08 at $11
+- **CGC 7.5**: 5 sales, newest 2026-09-15 at $18
+- **CGC Authentic**: 3 sales, newest 2026-09-13 at $8
+- **PSA 8.5**: 1 sale, newest 2026-02-21 at $16
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charizard #11
 `charizard-evolutions-reverse-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/ac64a57f-7b23-4862-9af7-060eb7ec987d/sold, https://alt.xyz/itm/7e45289f-4d0a-49db-b135-5faf7bf7b95a/sold

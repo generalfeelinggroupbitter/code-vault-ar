@@ -13089,3 +13089,5 @@ ho-oh-break-star-promo-xy154 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (las
 kingdra-ex-fates-collide-holo-73 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 29 grades
 charizard-ex-japanese-promo-213 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 25 grades
 beedrill-ex-star-promo-holo-xy157 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 8 grades
+chansey-evolutions-reverse-holo-70 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 26 grades
+golduck-break-breakpoint-18 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 25 grades

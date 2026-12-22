@@ -3319,3 +3319,7 @@ ho-oh-break-star-promo-xy154 | PSA 8 | $12 | 2023-05-04 | Alt-reported eBay (auc
 kingdra-ex-fates-collide-holo-73 | PSA 5 | $5 | 2024-06-29 | Alt-reported eBay (auction) | grade median $22 | OPEN
 kingdra-ex-fates-collide-holo-73 | CGC 8.5 | $1 | 2023-12-10 | Alt-reported eBay (auction) | grade median $10 | OPEN
 beedrill-ex-star-promo-holo-xy157 | PSA 10 | $16 | 2022-08-30 | Alt-reported eBay (auction) | grade median $115 | OPEN
+chansey-evolutions-reverse-holo-70 | CGC 8.5 | $3 | 2026-08-04 | Alt-reported eBay (auction) | grade median $12 | OPEN
+chansey-evolutions-reverse-holo-70 | PSA 8 | $4 | 2026-02-08 | Alt-reported eBay (auction) | grade median $17 | OPEN
+golduck-break-breakpoint-18 | PSA 7 | $1 | 2025-02-01 | Alt-reported eBay (auction) | grade median $8 | OPEN
+golduck-break-breakpoint-18 | PSA 8 | $2 | 2024-06-13 | Alt-reported eBay (auction) | grade median $14 | OPEN
