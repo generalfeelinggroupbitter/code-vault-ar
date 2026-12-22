@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 507092 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 507289 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103712,13 +103712,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-10 at $215
 
 ## 2016 Pokémon Generations Promos Toys R US Clefairy #50
-`clefairy-generations-promo-50` · checked 2026-12-22 · https://alt.xyz/itm/7ad83d2f-41c5-4b4c-b0d8-4870b406b9ca/sold, https://alt.xyz/itm/0eb4a6d8-83fd-4f98-b19f-b737f4489e87/sold
+`clefairy-generations-promo-50` · checked 2026-12-23 · https://alt.xyz/itm/7ad83d2f-41c5-4b4c-b0d8-4870b406b9ca/sold, https://alt.xyz/itm/0eb4a6d8-83fd-4f98-b19f-b737f4489e87/sold, https://alt.xyz/itm/758ce3c3-7030-4717-ba95-fb2dc41bb202/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-25 at $1,630
-- **PSA 9**: 7 sales, newest 2026-11-30 at $119
-- **PSA 8**: 2 sales, newest 2026-12-11 at $120
-- **CGC 9.5**: 1 sale, newest 2026-09-26 at $200
-- **CGC 9**: 1 sale, newest 2026-10-20 at $150
+- **PSA 10**: 15 sales, newest 2026-11-25 at $1,630
+- **PSA 9**: 15 sales, newest 2026-11-30 at $119
+- **PSA 8**: 16 sales, newest 2026-12-11 at $120
+- **PSA 7**: 8 sales, newest 2026-09-30 at $56
+- **PSA 6**: 3 sales, newest 2026-12-03 at $42
+- **CGC 10**: 3 sales, newest 2026-08-09 at $125
+- **CGC 9.5**: 2 sales, newest 2026-10-24 at $65
+- **CGC 9**: 15 sales, newest 2026-10-20 at $150
+- **CGC 8.5**: 15 sales, newest 2026-11-12 at $38
+- **CGC 8**: 11 sales, newest 2026-04-20 at $9
+- **CGC 7**: 2 sales, newest 2026-12-03 at $36
+- **BGS 8.5**: 1 sale, newest 2026-06-03 at $30
+- **CGC 7.5**: 1 sale, newest 2026-09-04 at $35
+- **Factory Sealed**: 10 sales, newest 2026-12-17 at $50
+- **SGC 9.5**: 1 sale, newest 2023-10-05 at $11
 
 ## 2016 Pokémon Hanafuda Japanese Mario Pikachu March Luigi Pikachu
 `luigi-pikachu-japanese-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/432489d5-e55b-4b16-bac2-56ab816de271/sold
@@ -106087,10 +106097,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-07 at $153
 
 ## 2016 Pokémon XY Breakpoint Holo Suicune #30
-`suicune-breakpoint-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/0ae645d1-3327-42f2-9c84-cacd7db181ea/sold
+`suicune-breakpoint-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/0ae645d1-3327-42f2-9c84-cacd7db181ea/sold, https://alt.xyz/itm/bcd544e7-7bed-4b69-9e4b-2eae9bfd66dc/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-07 at $2,650
-- **PSA 9**: 5 sales, newest 2026-11-23 at $200
+- **PSA 10**: 15 sales, newest 2026-11-07 at $2,650
+- **PSA 9**: 14 sales, newest 2026-12-07 at $103
+- **PSA 8**: 15 sales, newest 2026-12-15 at $100
+- **PSA 7**: 11 sales, newest 2026-11-27 at $25
+- **PSA 6**: 6 sales, newest 2026-10-16 at $17
+- **PSA 5**: 3 sales, newest 2025-01-24 at $12
+- **PSA 3**: 1 sale, newest 2022-07-04 at $11
+- **CGC 10**: 2 sales, newest 2025-08-17 at $44
+- **CGC 9.5**: 2 sales, newest 2025-03-28 at $20
+- **CGC 9**: 4 sales, newest 2026-11-07 at $80
+- **CGC 8.5**: 7 sales, newest 2026-11-13 at $19
+- **CGC 8**: 4 sales, newest 2026-12-02 at $18
+- **BGS 9.5**: 2 sales, newest 2023-05-10 at $14
+- **BGS 9**: 5 sales, newest 2025-07-13 at $10
+- **BGS 8**: 1 sale, newest 2023-10-15 at $10
+- **BGS Authentic**: 1 sale, newest 2026-06-24 at $50
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $7
+- **CGC Authentic**: 2 sales, newest 2026-05-31 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-10-15 at $1,032
+- **PSA 6.5**: 1 sale, newest 2024-07-26 at $10
+- **PSA Authentic**: 2 sales, newest 2023-08-29 at $910
+- **SGC 9**: 1 sale, newest 2026-01-07 at $10
 
 ## 2016 Pokémon XY Breakpoint Holo Togekiss Ex #83
 `togekiss-ex-breakpoint-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/969fe299-ce6d-4d9d-8c70-88c925f8a2c1/sold
