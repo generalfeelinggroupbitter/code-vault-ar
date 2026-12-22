@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474741 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474818 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96332,10 +96332,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $100
 
 ## 2015 Pokémon Red Flash Japanese 1st Edition Mewtwo Ex #27
-`mewtwo-ex-japanese-red-flash-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/a7146975-401b-415e-9707-a215fbb1bec7/sold
+`mewtwo-ex-japanese-red-flash-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/a7146975-401b-415e-9707-a215fbb1bec7/sold, https://alt.xyz/itm/42d735d9-7bbc-47c3-bbfa-d8e5b66ef6b6/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-17 at $78
-- **PSA 9**: 1 sale, newest 2026-10-18 at $76
+- **PSA 10**: 16 sales, newest 2026-12-20 at $134
+- **PSA 9**: 15 sales, newest 2026-11-20 at $28
+- **PSA 8**: 8 sales, newest 2026-07-29 at $50
+- **PSA 7**: 2 sales, newest 2026-10-17 at $14
+- **PSA 6**: 2 sales, newest 2025-09-19 at $20
+- **CGC 10**: 11 sales, newest 2026-08-18 at $21
+- **CGC 9.5**: 1 sale, newest 2026-01-18 at $23
+- **CGC 8.5**: 2 sales, newest 2026-06-16 at $35
+- **BGS 10**: 4 sales, newest 2025-02-02 at $49
+- **BGS 9.5**: 1 sale, newest 2026-05-24 at $57
+- **BGS Black Label 10**: 1 sale, newest 2025-08-24 at $823
+- **CGC Pristine 10**: 7 sales, newest 2026-10-20 at $120
+- **SGC 10**: 2 sales, newest 2024-06-21 at $20
 
 ## 2015 Pokémon Red Flash Japanese 1st Edition Secret Rare Mewtwo Ex #65
 `mewtwo-ex-japanese-red-flash-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/f388596a-489a-4584-9729-542fca41af95/sold, https://alt.xyz/itm/67a0668b-16b4-4de8-b113-3e595d0b2351/sold
@@ -101491,9 +101502,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-26 at $705
 
 ## 2015 XY & XY Break Promo Japanese Feb. - April 2015 Gym Pack Flygon Ex #114
-`flygon-ex-japanese-break-promo-114` · checked 2026-12-20 · https://alt.xyz/itm/8e66c243-bdc3-4178-9dac-4f264969ff31/sold
+`flygon-ex-japanese-break-promo-114` · checked 2026-12-22 · https://alt.xyz/itm/8e66c243-bdc3-4178-9dac-4f264969ff31/sold, https://alt.xyz/itm/71429b7e-3752-47ee-9f2b-50346426a7c9/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-02 at $153
+- **PSA 10**: 16 sales, newest 2026-12-02 at $153
+- **PSA 9**: 4 sales, newest 2026-07-12 at $65
+- **PSA 8**: 2 sales, newest 2025-12-17 at $22
+- **CGC 10**: 1 sale, newest 2024-10-13 at $22
 
 ## 2015 XY & XY Break Promo Japanese Feb. - April 2015 Gym Pack Rhydon #113
 `rhydon-japanese-break-promo-113` · checked 2026-12-20 · https://alt.xyz/itm/f8644057-f358-44f8-841c-c7ddc3735ad5/sold
