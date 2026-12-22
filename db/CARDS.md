@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 513674 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 513771 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103255,10 +103255,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-01-10 at $3,000
 
 ## 2016 Pokémon Awakening Psychic King Japanese Umbreon Ex #42
-`umbreon-ex-japanese-awakening-psychic-king-42` · checked 2026-12-22 · https://alt.xyz/itm/75f49468-a32a-49ce-84cc-7199076f5efe/sold
+`umbreon-ex-japanese-awakening-psychic-king-42` · checked 2026-12-23 · https://alt.xyz/itm/75f49468-a32a-49ce-84cc-7199076f5efe/sold, https://alt.xyz/itm/3670d1df-c0ad-4e1a-a052-f73e9f46ae2e/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $1,260
-- **PSA 9**: 1 sale, newest 2026-10-07 at $750
+- **PSA 10**: 8 sales, newest 2026-12-03 at $1,260
+- **PSA 9**: 5 sales, newest 2026-10-07 at $750
+- **CGC 10**: 2 sales, newest 2026-04-27 at $500
 
 ## 2016 Pokémon Awakening Psychic King Unlimited Japanese M Alakazam Ex #81
 `m-alakazam-ex-japanese-awakening-psychic-king-81` · checked 2026-12-22 · https://alt.xyz/itm/770e9f5b-db31-4787-90f6-ddc58147b5ff/sold
@@ -103457,10 +103458,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-20 at $120
 
 ## 2016 Pokémon Evolutions Reverse Holo Clefairy #63
-`clefairy-evolutions-reverse-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/71ce50bd-74e0-42a5-83e3-8fdbf89948ff/sold
+`clefairy-evolutions-reverse-holo-63` · checked 2026-12-23 · https://alt.xyz/itm/71ce50bd-74e0-42a5-83e3-8fdbf89948ff/sold, https://alt.xyz/itm/e9942c62-aa0b-4b1b-82af-e7b36aa611bf/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-19 at $700
-- **CGC 10**: 1 sale, newest 2026-10-28 at $215
+- **PSA 10**: 15 sales, newest 2026-12-19 at $700
+- **PSA 9**: 15 sales, newest 2026-10-31 at $84
+- **PSA 8**: 16 sales, newest 2026-12-21 at $24
+- **PSA 7**: 6 sales, newest 2026-08-02 at $14
+- **CGC 10**: 9 sales, newest 2026-10-28 at $215
+- **CGC 9.5**: 4 sales, newest 2026-11-08 at $30
+- **CGC 9**: 12 sales, newest 2026-12-05 at $24
+- **CGC 8.5**: 5 sales, newest 2026-07-10 at $15
+- **CGC 8**: 1 sale, newest 2025-03-09 at $12
+- **BGS 9.5**: 1 sale, newest 2025-03-27 at $18
+- **BGS 9**: 1 sale, newest 2026-02-22 at $15
+- **CGC Authentic**: 6 sales, newest 2026-09-13 at $11
+- **SGC 10**: 1 sale, newest 2026-11-04 at $50
 
 ## 2016 Pokémon Evolutions Reverse Holo Mewtwo #51
 `mewtwo-evolutions-reverse-holo-51` · checked 2026-12-23 · https://alt.xyz/itm/18609de8-50b9-490f-9b80-842ffc393d6b/sold, https://alt.xyz/itm/7badb730-902e-444d-899e-183181627f21/sold
