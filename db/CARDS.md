@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474395 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474454 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94946,10 +94946,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2023-09-17 at $47
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Tyranitar Ex #42
-`tyranitar-ex-japanese-bandit-ring-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/014beb10-ff23-40f9-8793-ba8e6ef847c4/sold
+`tyranitar-ex-japanese-bandit-ring-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/014beb10-ff23-40f9-8793-ba8e6ef847c4/sold, https://alt.xyz/itm/6990216c-210f-442a-b2f3-ed653baef5e3/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $105
-- **CGC 10**: 1 sale, newest 2026-11-05 at $75
+- **PSA 10**: 16 sales, newest 2026-12-13 at $105
+- **PSA 9**: 11 sales, newest 2026-10-06 at $27
+- **CGC 10**: 3 sales, newest 2026-11-05 at $75
+- **BGS 9.5**: 2 sales, newest 2026-08-05 at $41
+- **CGC 7.5**: 1 sale, newest 2025-08-24 at $7
+- **CGC Pristine 10**: 6 sales, newest 2026-07-25 at $56
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Vaporeon #22
 `vaporeon-japanese-bandit-ring-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/aced142c-e3cc-4413-b0c7-30139b68a42d/sold
@@ -99407,10 +99411,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $100
 
 ## 2015 Pokémon XY Double Mega Break Set Shinx #178XYP
-`shinx-double-mega-break-set-178` · checked 2026-12-20 · https://alt.xyz/itm/9b58b274-7f71-48ec-941a-e08d266b68fe/sold
+`shinx-double-mega-break-set-178` · checked 2026-12-22 · https://alt.xyz/itm/9b58b274-7f71-48ec-941a-e08d266b68fe/sold, https://alt.xyz/itm/45d3c892-b77d-4830-b7e7-0ec70c1c810b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $147
-- **PSA 9**: 2 sales, newest 2026-12-09 at $100
+- **PSA 10**: 15 sales, newest 2026-12-06 at $147
+- **PSA 9**: 8 sales, newest 2026-12-09 at $100
+- **CGC 10**: 2 sales, newest 2026-08-20 at $75
+- **CGC 9**: 2 sales, newest 2026-03-09 at $14
+- **CGC 7**: 1 sale, newest 2026-01-16 at $14
+- **CGC Pristine 10**: 5 sales, newest 2026-02-17 at $36
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition Articuno #16
 `articuno-japanese-emerald-break-1st-edition-16` · checked 2026-12-22 · https://alt.xyz/itm/7eab7748-40f2-4c6d-a18e-1b127db41abb/sold, https://alt.xyz/itm/78e5b5ab-46c5-45b0-9315-55e8785f4f5f/sold
