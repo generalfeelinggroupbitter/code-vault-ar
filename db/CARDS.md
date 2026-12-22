@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489570 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489665 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62333,10 +62333,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2025-12-06 at $695
 
 ## 2009 Pokémon Legend Promos Electabuzz #069LP
-`electabuzz-legend-promo-69` · checked 2026-12-16 · -
+`electabuzz-legend-promo-69` · checked 2026-12-22 · https://alt.xyz/itm/a000f472-ae6a-4dd9-9eab-220216d8fab6/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-03 at $910
-- **PSA 9**: 2 sales, newest 2026-12-03 at $206
+- **PSA 10**: 12 sales, newest 2026-12-03 at $910
+- **PSA 9**: 16 sales, newest 2026-12-03 at $206
+- **PSA 8**: 5 sales, newest 2026-02-11 at $79
+- **PSA 7**: 3 sales, newest 2026-06-21 at $110
+- **CGC 10**: 3 sales, newest 2026-09-13 at $350
+- **CGC 9**: 4 sales, newest 2025-11-23 at $58
+- **CGC 8.5**: 1 sale, newest 2025-10-23 at $90
+- **CGC 8**: 2 sales, newest 2026-10-16 at $180
+- **BGS 9**: 1 sale, newest 2026-07-29 at $203
+- **CGC 6**: 1 sale, newest 2026-03-13 at $69
+- **CGC 7.5**: 1 sale, newest 2026-06-14 at $65
+- **PSA Authentic**: 1 sale, newest 2024-07-19 at $500
 
 ## 2009 Pokémon Legend Promos Heartgold and Soulsilver Collection Mareep #008LP
 `mareep-legend-promo-8` · checked 2026-12-17 · https://alt.xyz/itm/4ad444c5-7b96-46d1-ba1f-e119c3f0ae62/sold
@@ -66858,9 +66868,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-10-23 at $352
 
 ## 2009 World Championships Decks Queengar Gengar #NNO
-`gengar-world-championships-decks-queengar` · checked 2026-12-16 · -
+`gengar-world-championships-decks-queengar` · checked 2026-12-22 · https://alt.xyz/itm/02747649-22b5-4fb7-bcb7-f601c0141a3f/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $499
+- **PSA 10**: 4 sales, newest 2026-02-20 at $6,500
+- **PSA 9**: 14 sales, newest 2026-11-23 at $800
+- **PSA 8**: 13 sales, newest 2026-10-03 at $150
+- **PSA 7**: 5 sales, newest 2026-11-01 at $50
+- **PSA 6**: 6 sales, newest 2026-11-26 at $70
+- **PSA 5**: 3 sales, newest 2026-08-08 at $63
+- **PSA 3**: 1 sale, newest 2026-03-19 at $75
+- **CGC 9**: 1 sale, newest 2025-07-18 at $125
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $66
+- **CGC 7**: 3 sales, newest 2026-10-14 at $35
+- **BGS 8.5**: 2 sales, newest 2026-08-18 at $100
+- **CGC 4**: 1 sale, newest 2026-11-09 at $40
+- **CGC 6**: 1 sale, newest 2026-09-16 at $20
+- **CGC 7.5**: 3 sales, newest 2026-01-30 at $38
 
 ## 2010 Arceus English Crosshatch Holo (Cross. Holo) Pokémon League Expert Belt #87
 `expert-belt-arceus-holo-87` · checked 2026-12-18 · https://alt.xyz/itm/b7b6f507-68b5-4add-abd2-2df60931952f/sold, https://alt.xyz/itm/67e84aaf-720b-4c5a-ada1-c515ba391fbe/sold
