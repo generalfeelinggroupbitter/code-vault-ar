@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477463 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477473 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94568,9 +94568,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-01-22 at $22
 
 ## 2015 Emerald Break - Xy6 - Japanese Latios Spirit Link #074
-`latios-spirit-link-japanese-emerald-break-xy6-74` · checked 2026-12-20 · https://alt.xyz/itm/fced98c3-f460-434b-80d0-19cfb769e2d1/sold
+`latios-spirit-link-japanese-emerald-break-xy6-74` · checked 2026-12-22 · https://alt.xyz/itm/fced98c3-f460-434b-80d0-19cfb769e2d1/sold, https://alt.xyz/itm/659aa383-9d6f-4188-8adc-2186c284407e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-14 at $61
+- **PSA 10**: 6 sales, newest 2026-12-14 at $61
+- **CGC 10**: 3 sales, newest 2026-10-04 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-02-22 at $21
 
 ## 2015 Emerald Break - Xy6 Japanese 1st Edition Super Rare Wally #89
 `wally-japanese-emerald-break-xy6-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/78993b85-7620-4deb-b78e-15f87f3997ff/sold, https://alt.xyz/itm/af19cc2b-04b6-4e22-875a-524949f06f78/sold
@@ -99880,9 +99882,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $76
 
 ## 2015 Pokémon XY Double Mega Break Set Mawile Spirit Link #188XYP
-`mawile-spirit-link-double-mega-break-set-188` · checked 2026-12-20 · https://alt.xyz/itm/f6364b17-121c-4e50-898e-58f93a36f9a4/sold
+`mawile-spirit-link-double-mega-break-set-188` · checked 2026-12-22 · https://alt.xyz/itm/f6364b17-121c-4e50-898e-58f93a36f9a4/sold, https://alt.xyz/itm/be2e5933-76dd-4dae-ac1c-fe9e9225f0d5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $100
+- **PSA 10**: 4 sales, newest 2026-11-05 at $100
+- **PSA 9**: 2 sales, newest 2026-11-05 at $25
 
 ## 2015 Pokémon XY Double Mega Break Set Shinx #178XYP
 `shinx-double-mega-break-set-178` · checked 2026-12-22 · https://alt.xyz/itm/9b58b274-7f71-48ec-941a-e08d266b68fe/sold, https://alt.xyz/itm/45d3c892-b77d-4830-b7e7-0ec70c1c810b/sold
