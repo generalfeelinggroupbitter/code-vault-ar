@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477473 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477488 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -101826,9 +101826,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-08 at $55
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Xerneas #022
-`xerneas-japanese-power-22` · checked 2026-12-20 · https://alt.xyz/itm/dd97e3ff-52ba-4586-b65a-97d5375ee687/sold
+`xerneas-japanese-power-22` · checked 2026-12-22 · https://alt.xyz/itm/dd97e3ff-52ba-4586-b65a-97d5375ee687/sold, https://alt.xyz/itm/2dda3665-822e-470c-a025-a41845ff7a2a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $130
+- **PSA 10**: 7 sales, newest 2026-12-17 at $46
 
 ## 2015 Primal Clash English Camerupt Ex #29
 `camerupt-ex-primal-clash-29` · checked 2026-12-22 · https://alt.xyz/itm/6f08feff-1121-4a10-a83e-a9a63ebf87bd/sold, https://alt.xyz/itm/dc80e4f8-143b-45d7-aaa3-1f435d322526/sold
@@ -102041,10 +102041,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-02 at $100
 
 ## 2015 XY & XY Break Promo Japanese Feb. - April 2015 Gym Pack Swablu #116
-`swablu-japanese-break-promo-116` · checked 2026-12-20 · https://alt.xyz/itm/a96e0b0a-81e0-4051-bec7-1dc5e21e762b/sold
+`swablu-japanese-break-promo-116` · checked 2026-12-22 · https://alt.xyz/itm/a96e0b0a-81e0-4051-bec7-1dc5e21e762b/sold, https://alt.xyz/itm/a33b1e5d-d21d-48e7-9347-bde79d254506/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-25 at $135
-- **PSA 9**: 1 sale, newest 2026-11-17 at $50
+- **PSA 10**: 7 sales, newest 2026-09-25 at $135
+- **PSA 9**: 3 sales, newest 2026-11-17 at $50
+- **PSA 8**: 1 sale, newest 2026-09-13 at $29
+- **CGC 9**: 1 sale, newest 2025-07-27 at $8
 
 ## 2015 XY & XY Break Promo Japanese May - July 2015 Gym Pack Dragonair #132
 `dragonair-japanese-break-promo-132` · checked 2026-12-22 · https://alt.xyz/itm/32fea809-25db-495e-abe2-e023d1cb2aae/sold, https://alt.xyz/itm/613f4cab-7a78-4e72-ba33-2473ee699cf5/sold
