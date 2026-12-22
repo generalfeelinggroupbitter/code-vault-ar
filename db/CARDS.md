@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 488720 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 488774 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50830,7 +50830,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-10-18 at $79
 
 ## 2008 Pokémon 11th Movie Commemoration Promos Japanese Giratina Holo Signed Kagemaru Himeno #005
-`kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5` · checked 2026-12-16 · -
+`kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5` · checked 2026-12-22 · https://alt.xyz/itm/c4a8f905-5e74-465e-890a-d135ab330f23/sold
 
 - **PSA 9**: 1 sale, newest 2026-09-24 at $1,876
 - **PSA 5**: 1 sale, newest 2026-11-12 at $1,061
@@ -58915,11 +58915,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-27 at $163
 
 ## 2008 Pokémon Stormfront Japanese Holo Raichu Lv X #26
-`raichu-lv-x-japanese-stormfront-holo-26` · checked 2026-12-16 · -
+`raichu-lv-x-japanese-stormfront-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/a89fa335-5f81-4bf7-a85d-bd4ce6aa42ef/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $1,930
-- **PSA 9**: 4 sales, newest 2026-11-08 at $430
-- **PSA 8**: 1 sale, newest 2026-11-11 at $191
+- **PSA 10**: 16 sales, newest 2026-11-22 at $1,930
+- **PSA 9**: 16 sales, newest 2026-11-08 at $430
+- **PSA 8**: 8 sales, newest 2026-11-11 at $191
+- **PSA 7**: 6 sales, newest 2026-09-05 at $85
+- **PSA 6**: 1 sale, newest 2024-11-17 at $15
+- **PSA 1**: 2 sales, newest 2026-02-11 at $60
+- **CGC 10**: 4 sales, newest 2026-10-31 at $680
+- **CGC 9**: 2 sales, newest 2026-01-14 at $43
+- **CGC 8.5**: 2 sales, newest 2025-03-01 at $49
+- **CGC 6.5**: 2 sales, newest 2024-10-11 at $25
+- **CGC 7.5**: 1 sale, newest 2024-04-21 at $14
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $16
 
 ## 2008 Pokémon TCG Diamond & Pearl Mysterious Treasures Promo Burger King Collection Happiny #52
 `happiny-mysterious-treasures-promo-52` · checked 2026-12-16 · https://alt.xyz/itm/d086e9c7-e76e-4c80-8c6d-5d0e42f19075/sold
