@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 491044 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 491308 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104708,35 +104708,58 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-10-11 at $228
 
 ## 2016 Pokémon XY Black Star Promo Red and Blue Collection Pikachu Ex #XY124
-`pikachu-ex-star-red-blue-collection-promo-xy124` · checked 2026-12-22 · https://alt.xyz/itm/0f45ca04-61e2-4bf0-a5c5-20f65fd50815/sold
+`pikachu-ex-star-red-blue-collection-promo-xy124` · checked 2026-12-23 · https://alt.xyz/itm/0f45ca04-61e2-4bf0-a5c5-20f65fd50815/sold, https://alt.xyz/itm/0bf01c0c-60d0-45e8-8a24-014c4d849f7b/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $62,000
-- **PSA 9**: 16 sales, newest 2026-12-20 at $3,000
-- **PSA 8**: 16 sales, newest 2026-12-13 at $900
-- **PSA 7**: 16 sales, newest 2026-12-21 at $480
-- **PSA 6**: 16 sales, newest 2026-12-18 at $356
-- **PSA 5**: 16 sales, newest 2026-12-20 at $268
-- **PSA 4**: 13 sales, newest 2026-12-12 at $229
-- **PSA 3**: 9 sales, newest 2026-12-16 at $350
-- **PSA 2**: 8 sales, newest 2026-11-24 at $238
+- **PSA 10**: 15 sales, newest 2026-11-15 at $62,000
+- **PSA 9**: 16 sales, newest 2026-12-21 at $3,975
+- **PSA 8**: 15 sales, newest 2026-12-13 at $1,104
+- **PSA 7**: 15 sales, newest 2026-12-21 at $480
+- **PSA 6**: 15 sales, newest 2026-12-18 at $356
+- **PSA 5**: 14 sales, newest 2026-12-20 at $268
+- **PSA 4**: 16 sales, newest 2026-12-12 at $229
+- **PSA 3**: 15 sales, newest 2026-12-16 at $350
+- **PSA 2**: 16 sales, newest 2026-11-24 at $238
 - **PSA 1**: 16 sales, newest 2026-12-16 at $200
-- **CGC 9.5**: 1 sale, newest 2026-10-17 at $5,000
-- **CGC 9**: 1 sale, newest 2026-12-01 at $1,345
-- **CGC 8.5**: 4 sales, newest 2026-12-02 at $850
-- **CGC 8**: 14 sales, newest 2026-12-20 at $504
-- **CGC 7**: 6 sales, newest 2026-12-10 at $435
-- **BGS 8.5**: 4 sales, newest 2026-11-19 at $760
-- **BGS 8**: 1 sale, newest 2026-12-09 at $750
-- **BGS 6**: 2 sales, newest 2026-11-12 at $330
-- **BGS 7.5**: 1 sale, newest 2026-11-01 at $525
-- **CGC 3.5**: 1 sale, newest 2026-11-22 at $132
-- **CGC 4.5**: 1 sale, newest 2026-12-06 at $144
-- **CGC 5**: 1 sale, newest 2026-12-06 at $192
-- **CGC 6**: 4 sales, newest 2026-12-14 at $238
-- **CGC 6.5**: 2 sales, newest 2026-11-29 at $275
-- **CGC 7.5**: 6 sales, newest 2026-12-05 at $450
-- **PSA 1.5**: 1 sale, newest 2026-11-14 at $300
-- **SGC 10**: 1 sale, newest 2026-10-02 at $4,499
+- **CGC 9.5**: 3 sales, newest 2026-10-17 at $5,000
+- **CGC 9**: 9 sales, newest 2026-12-01 at $1,345
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $850
+- **CGC 8**: 13 sales, newest 2026-12-13 at $718
+- **CGC 7**: 15 sales, newest 2026-12-10 at $435
+- **BGS 9**: 2 sales, newest 2025-10-26 at $1,135
+- **BGS 8.5**: 15 sales, newest 2026-11-19 at $760
+- **BGS 8**: 5 sales, newest 2026-12-09 at $750
+- **BGS 6**: 3 sales, newest 2026-11-12 at $330
+- **BGS 6.5**: 1 sale, newest 2025-07-01 at $208
+- **BGS 7**: 1 sale, newest 2024-04-08 at $68
+- **BGS 7.5**: 6 sales, newest 2026-11-01 at $525
+- **CGC 1**: 1 sale, newest 2026-03-29 at $82
+- **CGC 1.5**: 1 sale, newest 2025-10-07 at $143
+- **CGC 2**: 2 sales, newest 2026-12-13 at $86
+- **CGC 3**: 1 sale, newest 2026-12-13 at $106
+- **CGC 3.5**: 5 sales, newest 2026-11-22 at $132
+- **CGC 4**: 2 sales, newest 2026-05-20 at $163
+- **CGC 4.5**: 3 sales, newest 2026-12-06 at $144
+- **CGC 5**: 4 sales, newest 2026-12-06 at $192
+- **CGC 5.5**: 3 sales, newest 2026-08-26 at $145
+- **CGC 6**: 10 sales, newest 2026-12-14 at $238
+- **CGC 6.5**: 11 sales, newest 2026-11-29 at $275
+- **CGC 7.5**: 15 sales, newest 2026-12-05 at $450
+- **CGC Authentic**: 9 sales, newest 2026-12-13 at $192
+- **PSA 1.5**: 3 sales, newest 2026-11-14 at $300
+- **PSA 7.5**: 3 sales, newest 2026-07-28 at $656
+- **PSA 8.5**: 5 sales, newest 2025-11-25 at $700
+- **PSA Authentic**: 6 sales, newest 2026-10-20 at $1,700
+- **SGC 10**: 3 sales, newest 2026-10-02 at $4,499
+- **SGC 2**: 1 sale, newest 2025-09-11 at $50
+- **SGC 5**: 1 sale, newest 2026-03-07 at $214
+- **SGC 6**: 2 sales, newest 2026-03-07 at $203
+- **SGC 7**: 3 sales, newest 2025-02-23 at $150
+- **SGC 8**: 2 sales, newest 2025-10-01 at $405
+- **SGC 8.5**: 1 sale, newest 2025-02-23 at $220
+- **SGC 9**: 3 sales, newest 2024-10-18 at $220
+- **SGC 9.5**: 2 sales, newest 2026-05-21 at $1,800
+- **TAG**: 2 sales, newest 2026-04-16 at $212
+- **TAG 6**: 1 sale, newest 2026-08-20 at $468
 
 ## 2016 Pokémon XY Black Star Promo Red and Blue Collection Venusaur Ex #XY123
 `venusaur-ex-star-promo-xy123` · checked 2026-12-22 · https://alt.xyz/itm/a574aa79-3a35-49a7-ba80-434fc8f01d79/sold
@@ -106667,15 +106690,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-16 at $252
 
 ## 2016 Pokémon XY Promo Mega Charizard Y Special Box Japanese Poncho Wearing Pikachu #208
-`poncho-wearing-pikachu-japanese-mega-charizard-special-box-promo-208` · checked 2026-12-22 · https://alt.xyz/itm/ffd62de7-2efa-4f99-8126-a477126a9dea/sold
+`poncho-wearing-pikachu-japanese-mega-charizard-special-box-promo-208` · checked 2026-12-23 · https://alt.xyz/itm/ffd62de7-2efa-4f99-8126-a477126a9dea/sold, https://alt.xyz/itm/48ab41f3-7e96-4b6a-a2b0-55ae4a3116ad/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $16,000
-- **PSA 9**: 6 sales, newest 2026-12-19 at $7,100
-- **PSA 8**: 1 sale, newest 2026-11-04 at $5,295
+- **PSA 10**: 14 sales, newest 2026-12-20 at $16,000
+- **PSA 9**: 15 sales, newest 2026-12-19 at $7,100
+- **PSA 8**: 16 sales, newest 2026-11-04 at $5,295
+- **PSA 7**: 4 sales, newest 2026-09-05 at $5,762
+- **PSA 6**: 1 sale, newest 2026-08-28 at $5,000
+- **PSA 5**: 2 sales, newest 2025-11-21 at $2,849
+- **PSA 4**: 1 sale, newest 2022-09-06 at $441
 - **PSA 3**: 1 sale, newest 2026-11-22 at $3,550
 - **PSA 2**: 1 sale, newest 2026-12-13 at $2,318
-- **BGS 10**: 5 sales, newest 2026-12-03 at $19,249
-- **BBlack Label 10**: 2 sales, newest 2026-10-08 at $75,200
+- **CGC 10**: 9 sales, newest 2026-01-24 at $7,750
+- **CGC 8**: 2 sales, newest 2026-05-31 at $7,400
+- **BGS 10**: 16 sales, newest 2026-12-03 at $19,249
+- **BGS 9.5**: 12 sales, newest 2025-10-26 at $6,100
+- **BGS 9**: 1 sale, newest 2025-06-22 at $4,440
+- **BGS Black Label 10**: 16 sales, newest 2026-10-08 at $75,200
+- **CGC Authentic**: 1 sale, newest 2025-08-31 at $3,120
+- **CGC Pristine 10**: 13 sales, newest 2026-12-16 at $13,499
+- **PSA Authentic**: 5 sales, newest 2026-05-21 at $10,000
+- **SGC 10**: 2 sales, newest 2025-11-06 at $3,376
 
 ## 2016 Pokémon XY Promo Mythical Collection Meloetta #XY120
 `meloetta-promo-xy120` · checked 2026-12-22 · https://alt.xyz/itm/2a025d47-6529-49e1-ae1d-bef36adfe70a/sold

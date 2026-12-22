@@ -12823,3 +12823,5 @@ jolteon-japanese-bandit-ring-26 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (
 arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
 poncho-wearing-pikachu-japanese-star-promo-207 | ONEREAD-DONE | 2026-12-23 | replaced 33 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 39 grades
 lugia-holo-star-promo-holo-xy156 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
+poncho-wearing-pikachu-japanese-mega-charizard-special-box-promo-208 | ONEREAD-DONE | 2026-12-23 | replaced 32 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 32 grades
+pikachu-ex-star-red-blue-collection-promo-xy124 | ONEREAD-DONE | 2026-12-23 | replaced 183 sales (last 12 months + Alt's span per grade) with 347 from Alt; pop 52 grades
