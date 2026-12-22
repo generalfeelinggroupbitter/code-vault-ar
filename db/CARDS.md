@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477098 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477127 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95861,9 +95861,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-03-12 at $67
 
 ## 2015 Pokémon Japanese XY Bandit Ring M Sceptile Ex #8
-`m-sceptile-ex-japanese-bandit-ring-8` · checked 2026-12-20 · https://alt.xyz/itm/d37148f7-3e4b-4702-a113-480387449451/sold
+`m-sceptile-ex-japanese-bandit-ring-8` · checked 2026-12-22 · https://alt.xyz/itm/d37148f7-3e4b-4702-a113-480387449451/sold, https://alt.xyz/itm/b78b0530-cd70-413c-9ee3-b10e15e5419a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $90
+- **PSA 10**: 15 sales, newest 2026-11-24 at $90
+- **PSA 9**: 3 sales, newest 2026-10-27 at $29
 
 ## 2015 Pokémon Japanese XY Bandit Ring M Sceptile Ex #83
 `m-sceptile-ex-japanese-bandit-ring-83` · checked 2026-12-22 · https://alt.xyz/itm/1d734c1d-912e-49cf-89e5-55c8bd2d1560/sold, https://alt.xyz/itm/99448397-0809-44c2-8b9f-b3ca1894bd80/sold
@@ -100536,9 +100537,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-02 at $7
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Gorebyss #52
-`gorebyss-primal-clash-reverse-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/212e453d-9c04-4a33-a1b5-cb2270a74b45/sold
+`gorebyss-primal-clash-reverse-holo-52` · checked 2026-12-22 · https://alt.xyz/itm/212e453d-9c04-4a33-a1b5-cb2270a74b45/sold, https://alt.xyz/itm/433e85aa-95d6-49cf-be7a-5598fa167e14/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-09 at $150
+- **PSA 9**: 9 sales, newest 2026-12-20 at $199
+- **PSA 8**: 5 sales, newest 2026-09-09 at $57
+- **PSA 7**: 1 sale, newest 2026-05-17 at $16
+- **CGC Authentic**: 1 sale, newest 2025-12-28 at $35
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Groudon #84
 `groudon-primal-clash-reverse-holo-84` · checked 2026-12-22 · https://alt.xyz/itm/83abb096-4087-4e04-bf84-b7d10d3adf4f/sold, https://alt.xyz/itm/051bb1ac-d716-4d5e-a0bf-5140aade9235/sold
