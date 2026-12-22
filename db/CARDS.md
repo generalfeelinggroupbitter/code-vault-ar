@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 501032 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501172 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105004,12 +105004,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-17 at $170
 
 ## 2016 Pokémon XY Black Star Promo Pokémon League Holo Pikachu #XY202
-`pikachu-star-promo-holo-xy202` · checked 2026-12-22 · https://alt.xyz/itm/d51459c0-d488-421c-a666-cb2ac601a9be/sold
+`pikachu-star-promo-holo-xy202` · checked 2026-12-23 · https://alt.xyz/itm/d51459c0-d488-421c-a666-cb2ac601a9be/sold, https://alt.xyz/itm/0491bc0d-c7f3-4bfe-9738-fae00d3beb07/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $5,200
-- **PSA 9**: 4 sales, newest 2026-12-08 at $218
-- **PSA 8**: 8 sales, newest 2026-11-10 at $214
-- **CGC 8.5**: 1 sale, newest 2026-12-21 at $120
+- **PSA 10**: 10 sales, newest 2026-11-05 at $5,200
+- **PSA 9**: 16 sales, newest 2026-12-08 at $218
+- **PSA 8**: 14 sales, newest 2026-11-10 at $214
+- **PSA 7**: 16 sales, newest 2026-08-03 at $76
+- **PSA 6**: 12 sales, newest 2026-12-03 at $77
+- **PSA 5**: 1 sale, newest 2024-01-01 at $27
+- **CGC 10**: 1 sale, newest 2026-06-06 at $461
+- **CGC 9.5**: 1 sale, newest 2026-09-09 at $199
+- **CGC 9**: 6 sales, newest 2026-10-21 at $99
+- **CGC 8.5**: 9 sales, newest 2026-12-21 at $120
+- **CGC 8**: 3 sales, newest 2026-10-07 at $80
+- **CGC 7**: 3 sales, newest 2026-06-12 at $39
+- **CGC 7.5**: 2 sales, newest 2026-04-28 at $55
+- **PSA 7.5**: 1 sale, newest 2026-12-15 at $91
+- **PSA Authentic**: 1 sale, newest 2023-09-19 at $223
 
 ## 2016 Pokémon XY Black Star Promo Portuguese Breakpoint 3 Pack Cosmos Holo Umbreon #XY96
 `umbreon-star-portuguese-promo-cosmos-holo-xy96` · checked 2026-12-23 · https://alt.xyz/itm/4ad26cd5-c9c7-4a38-8058-7c95e0c3db9c/sold, https://alt.xyz/itm/9c6382b3-af34-456a-916b-ba7b202b4bc3/sold
@@ -105856,11 +105867,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-10 at $1,750
 
 ## 2016 Pokémon XY Breakpoint Reverse Foil Suicune #30
-`suicune-breakpoint-reverse-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/1f36cb20-8f11-421a-a898-414a32d295b9/sold
+`suicune-breakpoint-reverse-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/1f36cb20-8f11-421a-a898-414a32d295b9/sold, https://alt.xyz/itm/d5188c2d-6e5e-431b-972e-23bf7b5a1608/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-06 at $5,255
-- **PSA 9**: 1 sale, newest 2026-11-11 at $350
-- **CGC 10**: 1 sale, newest 2026-09-27 at $252
+- **PSA 10**: 16 sales, newest 2026-10-06 at $5,255
+- **PSA 9**: 16 sales, newest 2026-11-11 at $350
+- **PSA 8**: 15 sales, newest 2026-10-24 at $41
+- **PSA 7**: 2 sales, newest 2026-06-13 at $21
+- **CGC 10**: 4 sales, newest 2026-09-27 at $252
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $15
+- **CGC 8**: 1 sale, newest 2023-12-10 at $8
+- **BGS 9**: 2 sales, newest 2026-08-13 at $35
+- **CGC 6**: 1 sale, newest 2024-02-11 at $2
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $11
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Arcanine #11
 `arcanine-breakpoint-reverse-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/133e63ed-59d8-4925-96e7-d77e2eaba3c2/sold
