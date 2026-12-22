@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 508456 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 508678 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103449,11 +103449,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-28 at $215
 
 ## 2016 Pokémon Evolutions Reverse Holo Mewtwo #51
-`mewtwo-evolutions-reverse-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/18609de8-50b9-490f-9b80-842ffc393d6b/sold
+`mewtwo-evolutions-reverse-holo-51` · checked 2026-12-23 · https://alt.xyz/itm/18609de8-50b9-490f-9b80-842ffc393d6b/sold, https://alt.xyz/itm/7badb730-902e-444d-899e-183181627f21/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $1,075
-- **PSA 9**: 5 sales, newest 2026-11-06 at $116
-- **CGC 10**: 1 sale, newest 2026-10-30 at $500
+- **PSA 9**: 15 sales, newest 2026-12-07 at $101
+- **PSA 8**: 16 sales, newest 2026-12-20 at $48
+- **PSA 7**: 14 sales, newest 2026-11-07 at $50
+- **PSA 6**: 14 sales, newest 2026-11-16 at $25
+- **PSA 5**: 5 sales, newest 2026-05-10 at $18
+- **PSA 4**: 1 sale, newest 2022-03-29 at $3
+- **CGC 10**: 13 sales, newest 2026-10-30 at $500
+- **CGC 9.5**: 5 sales, newest 2026-12-05 at $55
+- **CGC 9**: 16 sales, newest 2026-12-16 at $21
+- **CGC 8.5**: 16 sales, newest 2026-09-02 at $17
+- **CGC 8**: 5 sales, newest 2026-12-05 at $22
+- **CGC 7**: 2 sales, newest 2026-11-16 at $26
+- **BGS 9.5**: 7 sales, newest 2025-01-19 at $40
+- **BGS 9**: 9 sales, newest 2026-03-08 at $34
+- **BGS 8.5**: 4 sales, newest 2026-05-20 at $30
+- **BGS 8**: 2 sales, newest 2026-12-02 at $25
+- **CGC 3.5**: 1 sale, newest 2026-11-08 at $18
+- **CGC 6**: 1 sale, newest 2026-10-13 at $27
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $9
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $50
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-08-08 at $700
+- **PSA 8.5**: 1 sale, newest 2022-11-16 at $17
+- **TAG**: 1 sale, newest 2026-04-09 at $48
 
 ## 2016 Pokémon Ex Expansion 20th Anniversary Japanese 1st Edition Pikachu Ex #094
 `pikachu-ex-japanese-expansion-20th-anniversary-1st-edition-94` · checked 2026-12-23 · https://alt.xyz/itm/3d8b6a01-a8c9-4ce0-83b2-097bc5ba2e23/sold, https://alt.xyz/itm/4e00203a-0524-4f35-b91f-f916f7dad3dd/sold
@@ -107788,12 +107810,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-07-02 at $68
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Mew #29
-`mew-fates-collide-reverse-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/f74078d4-30fb-4a18-bb76-7a5c5109705b/sold
+`mew-fates-collide-reverse-holo-29` · checked 2026-12-23 · https://alt.xyz/itm/f74078d4-30fb-4a18-bb76-7a5c5109705b/sold, https://alt.xyz/itm/17d65a63-52c2-466d-b948-f4999eb9093c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $2,400
-- **PSA 9**: 3 sales, newest 2026-10-20 at $375
-- **PSA 8**: 5 sales, newest 2026-12-20 at $138
-- **BGS 9**: 1 sale, newest 2026-12-17 at $204
+- **PSA 10**: 16 sales, newest 2026-11-15 at $2,400
+- **PSA 9**: 15 sales, newest 2026-10-20 at $375
+- **PSA 8**: 16 sales, newest 2026-12-20 at $138
+- **PSA 7**: 6 sales, newest 2026-10-05 at $45
+- **PSA 6**: 2 sales, newest 2026-09-30 at $38
+- **PSA 5**: 1 sale, newest 2023-03-10 at $16
+- **PSA 4**: 2 sales, newest 2026-11-27 at $26
+- **PSA 1**: 1 sale, newest 2026-03-26 at $60
+- **CGC 10**: 1 sale, newest 2024-12-26 at $20
+- **CGC 9**: 7 sales, newest 2026-04-27 at $70
+- **CGC 8.5**: 3 sales, newest 2026-09-20 at $17
+- **CGC 8**: 7 sales, newest 2026-12-16 at $32
+- **BGS 9**: 3 sales, newest 2026-12-17 at $204
+- **CGC 6**: 1 sale, newest 2025-12-04 at $8
+- **CGC 6.5**: 1 sale, newest 2026-11-28 at $16
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $17
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Snorlax #77
 `snorlax-fates-collide-reverse-holo-77` · checked 2026-12-23 · https://alt.xyz/itm/76693865-dd8f-4d7b-bc26-622d9442044f/sold, https://alt.xyz/itm/d9ba6544-ab6c-4949-9673-00844737c081/sold

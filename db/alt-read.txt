@@ -13007,3 +13007,5 @@ greninja-breakpoint-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 8 sal
 steelix-ex-steam-siege-108 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 37 grades
 alakazam-ex-japanese-awakening-psychic-king-1st-edition-88 | ONEREAD-DONE | 2026-12-23 | replaced 25 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades
 umbreon-ex-fates-collide-55 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales (last 12 months + Alt's span per grade) with 180 from Alt; pop 42 grades
+mewtwo-evolutions-reverse-holo-51 | ONEREAD-DONE | 2026-12-23 | replaced 22 sales (last 12 months + Alt's span per grade) with 171 from Alt; pop 36 grades
+mew-fates-collide-reverse-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 27 grades

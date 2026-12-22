@@ -3251,3 +3251,6 @@ greninja-breakpoint-reverse-holo-40 | PSA 8 | $60 | 2025-04-05 | Alt-reported eB
 greninja-breakpoint-reverse-holo-40 | PSA 8 | $60 | 2024-01-18 | Alt-reported eBay (auction) | grade median $288 | OPEN
 steelix-ex-steam-siege-108 | BGS 8.5 | $10 | 2023-11-07 | Alt-reported eBay (auction) | grade median $63 | OPEN
 alakazam-ex-japanese-awakening-psychic-king-1st-edition-88 | BGS 10 | $103 | 2022-04-18 | Alt-reported eBay (auction) | grade median $1,186 | OPEN
+mewtwo-evolutions-reverse-holo-51 | PSA 8 | $10 | 2026-10-03 | Alt-reported eBay (auction) | grade median $49 | OPEN
+mewtwo-evolutions-reverse-holo-51 | PSA 7 | $3 | 2024-08-26 | Alt-reported eBay (auction) | grade median $20 | OPEN
+mew-fates-collide-reverse-holo-29 | PSA 7 | $7 | 2022-09-21 | Alt-reported eBay (auction) | grade median $30 | OPEN
