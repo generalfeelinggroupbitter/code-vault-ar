@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465477 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465548 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98095,12 +98095,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-18 at $296
 
 ## 2015 Pokémon XY Double Crisis Portuguese Team Aqua's Kyogre Ex #6
-`team-aquas-kyogre-ex-double-crisis-portuguese-6` · checked 2026-12-20 · https://alt.xyz/itm/b3ded0f8-e185-4635-b5d3-efbda8c67525/sold
+`team-aquas-kyogre-ex-double-crisis-portuguese-6` · checked 2026-12-22 · https://alt.xyz/itm/b3ded0f8-e185-4635-b5d3-efbda8c67525/sold, https://alt.xyz/itm/38c943e4-eefd-4754-9d66-cf0aa7dd9892/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $3,050
-- **PSA 9**: 3 sales, newest 2026-11-19 at $521
-- **PSA 8**: 1 sale, newest 2026-10-06 at $650
-- **PSA 7**: 2 sales, newest 2026-11-15 at $650
+- **PSA 10**: 14 sales, newest 2026-11-17 at $3,050
+- **PSA 9**: 12 sales, newest 2026-11-19 at $521
+- **PSA 8**: 9 sales, newest 2026-10-06 at $650
+- **PSA 7**: 3 sales, newest 2026-11-15 at $650
+- **PSA 6**: 2 sales, newest 2026-07-23 at $380
+- **PSA 5**: 1 sale, newest 2026-03-03 at $270
+- **PSA 2**: 1 sale, newest 2025-11-06 at $100
+- **CGC 9**: 2 sales, newest 2026-07-27 at $405
+- **CGC 8.5**: 1 sale, newest 2026-09-02 at $385
+- **CGC Authentic**: 1 sale, newest 2025-06-29 at $62
 
 ## 2015 Pokémon XY Double Crisis Reverse Foil Team Aqua's Poochyena #16
 `team-aquas-poochyena-double-crisis-reverse-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/6f0a2ce8-d61f-437d-b7ed-f3c6b8631984/sold
@@ -98268,14 +98274,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $3,960
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition Rayquaza Ex #85
-`rayquaza-ex-japanese-emerald-break-1st-edition-85` · checked 2026-12-20 · https://alt.xyz/itm/95c2a2a0-39aa-4a78-9666-230f304f585c/sold
+`rayquaza-ex-japanese-emerald-break-1st-edition-85` · checked 2026-12-22 · https://alt.xyz/itm/95c2a2a0-39aa-4a78-9666-230f304f585c/sold, https://alt.xyz/itm/75da101f-01a0-4f8d-9eb5-b6bbcb85ba1a/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-22 at $1,917
-- **PSA 9**: 3 sales, newest 2026-11-22 at $533
-- **PSA 8**: 1 sale, newest 2026-09-27 at $455
-- **CGC 10**: 1 sale, newest 2026-10-08 at $1,746
-- **CGC 8**: 1 sale, newest 2026-11-13 at $255
+- **PSA 10**: 16 sales, newest 2026-11-22 at $2,095
+- **PSA 9**: 15 sales, newest 2026-11-22 at $533
+- **PSA 8**: 4 sales, newest 2026-09-27 at $455
+- **PSA 7**: 2 sales, newest 2026-09-01 at $350
+- **PSA 6**: 2 sales, newest 2026-08-15 at $185
+- **CGC 10**: 5 sales, newest 2026-10-08 at $1,746
+- **CGC 8**: 2 sales, newest 2026-11-13 at $255
 - **BGS 9**: 1 sale, newest 2026-10-08 at $709
+- **BGS 8.5**: 2 sales, newest 2026-05-27 at $255
+- **BGS 6**: 1 sale, newest 2026-05-26 at $150
+- **CGC 6.5**: 1 sale, newest 2024-04-28 at $37
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition Thundurus Ex #79
 `thundurus-ex-japanese-emerald-break-1st-edition-79` · checked 2026-12-20 · https://alt.xyz/itm/6b9301f1-1d0f-4b23-a9bc-beca153d6746/sold
