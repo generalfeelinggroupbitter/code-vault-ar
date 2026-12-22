@@ -2759,3 +2759,7 @@ shaymin-ex-roaring-skies-106 | PSA 5 | $6 | 2024-04-06 | Alt-reported eBay (auct
 shaymin-ex-roaring-skies-106 | BGS 8.5 | $6 | 2022-09-04 | Alt-reported eBay (auction) | grade median $26 | OPEN
 jirachi-roaring-skies-holo-42 | PSA 7 | $2 | 2024-06-13 | Alt-reported eBay (auction) | grade median $8 | OPEN
 jirachi-roaring-skies-holo-42 | CGC 9 | $3 | 2024-05-07 | Alt-reported eBay (auction) | grade median $14 | OPEN
+kyurem-ex-ancient-origins-86 | PSA 7 | $11 | 2024-10-07 | Alt-reported eBay (auction) | grade median $50 | OPEN
+kyurem-ex-ancient-origins-86 | PSA 7 | $10 | 2022-09-19 | Alt-reported eBay (auction) | grade median $50 | OPEN
+m-rayquaza-ex-japanese-emerald-break-1st-edition-86 | CGC Pristine 10 | $610 | 2024-06-14 | Alt-reported eBay (best offer) | grade median $2,575 | OPEN
+m-rayquaza-ex-japanese-emerald-break-1st-edition-86 | PSA 8 | $84 | 2023-11-16 | Alt-reported eBay (auction) | grade median $416 | OPEN

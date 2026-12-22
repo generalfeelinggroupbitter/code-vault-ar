@@ -12085,3 +12085,5 @@ shaymin-ex-roaring-skies-106 | ONEREAD-DONE | 2026-12-22 | replaced 23 sales (la
 jirachi-roaring-skies-holo-42 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 23 grades
 rayquaza-ex-japanese-emerald-break-85 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
 hoopa-ex-japanese-bandit-ring-1st-edition-87 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
+kyurem-ex-ancient-origins-86 | ONEREAD-DONE | 2026-12-22 | replaced 40 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 32 grades
+m-rayquaza-ex-japanese-emerald-break-1st-edition-86 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
