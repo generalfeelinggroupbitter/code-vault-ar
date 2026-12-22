@@ -13055,3 +13055,5 @@ pikachu-evolutions-reverse-holo-35 | ONEREAD-DONE | 2026-12-23 | replaced 18 sal
 moltres-star-fates-collide-promo-prerelease-xy127 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2016 Pokemon XY Black Star Promo Fates Collide Prerelease Staff Moltres #XY127 (failed on both queues)
 gyarados-call-of-legends-holo-7 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2011 Pokemon Call of Legends Reverse Holo Gyarados #7 (card already ONEREAD-DONE earlier)
 charmander-evolutions-reverse-holo-9 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 175 from Alt; pop 32 grades
+xerneas-steam-siege-holo-81 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 18 grades
+venusaur-ex-japanese-expansion-pack-20th-anniversary-1st-edition-88 | ONEREAD-DONE | 2026-12-23 | replaced 22 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 24 grades

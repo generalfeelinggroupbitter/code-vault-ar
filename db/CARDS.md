@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 511898 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 511997 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103592,13 +103592,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $321
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Venusaur Ex #88
-`venusaur-ex-japanese-expansion-pack-20th-anniversary-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/480893ce-dc05-4e53-b5db-be52e388b3d2/sold
+`venusaur-ex-japanese-expansion-pack-20th-anniversary-1st-edition-88` · checked 2026-12-23 · https://alt.xyz/itm/480893ce-dc05-4e53-b5db-be52e388b3d2/sold, https://alt.xyz/itm/3c26082b-830e-4318-877a-0790d69d3f9f/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $1,025
-- **PSA 9**: 2 sales, newest 2026-11-20 at $500
-- **PSA 8**: 2 sales, newest 2026-10-31 at $268
+- **PSA 9**: 16 sales, newest 2026-11-20 at $500
+- **PSA 8**: 6 sales, newest 2026-10-31 at $450
+- **PSA 7**: 2 sales, newest 2026-09-04 at $340
+- **PSA 6**: 2 sales, newest 2026-08-09 at $275
+- **PSA 5**: 2 sales, newest 2025-07-11 at $95
+- **CGC 10**: 3 sales, newest 2026-05-24 at $690
+- **CGC 9.5**: 1 sale, newest 2026-06-15 at $575
 - **CGC 8**: 1 sale, newest 2026-11-16 at $389
-- **BGS 9**: 1 sale, newest 2026-12-07 at $325
+- **CGC 7**: 1 sale, newest 2026-11-23 at $64
+- **BGS 9.5**: 10 sales, newest 2026-03-03 at $989
+- **BGS 9**: 5 sales, newest 2026-12-07 at $325
+- **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $826
 
 ## 2016 Pokémon Fates Collide M Audino Ex #85
 `m-audino-ex-fates-collide-85` · checked 2026-12-22 · https://alt.xyz/itm/41c37dc8-595c-43b6-9ee2-6907763ccefb/sold
@@ -109715,9 +109723,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-18 at $155
 
 ## 2016 Pokémon XY Steam Siege Holo Xerneas #81
-`xerneas-steam-siege-holo-81` · checked 2026-12-22 · https://alt.xyz/itm/180f836d-0aca-4f25-9c9d-fb7ede15c86e/sold
+`xerneas-steam-siege-holo-81` · checked 2026-12-23 · https://alt.xyz/itm/180f836d-0aca-4f25-9c9d-fb7ede15c86e/sold, https://alt.xyz/itm/4e428996-91f0-40ae-8bb2-5d17ac8acab8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $1,500
+- **PSA 10**: 15 sales, newest 2026-11-04 at $1,500
+- **PSA 9**: 15 sales, newest 2026-12-07 at $49
+- **PSA 8**: 8 sales, newest 2026-02-22 at $9
+- **PSA 7**: 1 sale, newest 2026-09-22 at $20
+- **CGC 8**: 4 sales, newest 2026-09-22 at $16
+- **CGC Authentic**: 7 sales, newest 2026-06-14 at $6
 
 ## 2016 Pokémon XY Steam Siege Holo Xerneas Break #82
 `xerneas-break-steam-siege-holo-82` · checked 2026-12-22 · https://alt.xyz/itm/0b53f418-edae-4eb5-afed-fc129a55af73/sold
