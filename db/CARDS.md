@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472316 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472396 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95989,11 +95989,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $794
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Holo Suicune #20
-`suicune-japanese-rage-of-broken-heavens-1st-edition-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/2e049aec-c85f-4066-a3ca-9593bf708d7b/sold
+`suicune-japanese-rage-of-broken-heavens-1st-edition-holo-20` · checked 2026-12-22 · https://alt.xyz/itm/2e049aec-c85f-4066-a3ca-9593bf708d7b/sold, https://alt.xyz/itm/a45ec468-3689-4779-a29a-16a4a3c7e1e0/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-17 at $198
-- **PSA 9**: 2 sales, newest 2026-11-19 at $110
-- **CGC 10**: 1 sale, newest 2026-09-24 at $425
+- **PSA 10**: 16 sales, newest 2026-12-20 at $167
+- **PSA 9**: 15 sales, newest 2026-11-19 at $110
+- **PSA 8**: 3 sales, newest 2026-11-11 at $20
+- **CGC 10**: 15 sales, newest 2026-12-13 at $25
+- **CGC 9.5**: 2 sales, newest 2026-06-04 at $79
+- **CGC 9**: 4 sales, newest 2026-09-09 at $35
+- **CGC 8.5**: 2 sales, newest 2026-01-31 at $1
+- **BGS 9.5**: 2 sales, newest 2026-04-26 at $71
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $6
+- **CGC Pristine 10**: 10 sales, newest 2026-09-13 at $126
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition M Gyarados Ex #019
 `m-gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/3b42bc39-3e1e-4d70-837d-ce63a77aaee8/sold, https://alt.xyz/itm/b6e6cbf6-94c9-4bc5-8f2c-d2c5badca896/sold
@@ -98464,10 +98471,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-04 at $59
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Haunter #59
-`haunter-breakthrough-reverse-holo-59` · checked 2026-12-20 · https://alt.xyz/itm/162a4cfe-c91d-4a28-9901-3c46cf88bfac/sold
+`haunter-breakthrough-reverse-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/162a4cfe-c91d-4a28-9901-3c46cf88bfac/sold, https://alt.xyz/itm/81b21e12-6991-4f7e-a984-1cf79200d6ee/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-11 at $480
+- **PSA 10**: 2 sales, newest 2024-12-22 at $31
+- **PSA 9**: 8 sales, newest 2026-12-11 at $480
+- **PSA 8**: 1 sale, newest 2026-02-21 at $22
+- **PSA 6**: 1 sale, newest 2026-12-05 at $21
+- **CGC 9**: 2 sales, newest 2026-05-10 at $18
 - **CGC 8.5**: 1 sale, newest 2026-11-04 at $67
+- **CGC 8**: 1 sale, newest 2025-07-05 at $10
+- **CGC 7**: 1 sale, newest 2025-07-04 at $6
+- **CGC 7.5**: 3 sales, newest 2026-11-05 at $17
+- **PSA Authentic**: 3 sales, newest 2025-12-13 at $750
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Pikachu #48
 `pikachu-breakthrough-reverse-holo-48` · checked 2026-12-22 · https://alt.xyz/itm/84032932-f3ab-457d-a413-2af536a92228/sold, https://alt.xyz/itm/898361a2-0339-44e9-ad7c-46d3a057ebb4/sold
