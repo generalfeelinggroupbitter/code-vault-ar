@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515470 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515639 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107975,10 +107975,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-12 at $903
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Hitmonchan #62
-`hitmonchan-evolutions-reverse-holo-62` · checked 2026-12-22 · https://alt.xyz/itm/0f4f84f2-09bd-48cd-94e5-f9aa990f51ce/sold
+`hitmonchan-evolutions-reverse-holo-62` · checked 2026-12-23 · https://alt.xyz/itm/0f4f84f2-09bd-48cd-94e5-f9aa990f51ce/sold, https://alt.xyz/itm/148289d2-f6ef-4bef-99d8-c8ab90f84d61/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-19 at $299
-- **CGC 10**: 1 sale, newest 2026-10-12 at $120
+- **PSA 10**: 13 sales, newest 2026-12-19 at $299
+- **PSA 9**: 11 sales, newest 2026-11-16 at $20
+- **PSA 8**: 15 sales, newest 2026-08-22 at $14
+- **PSA 7**: 5 sales, newest 2025-10-27 at $10
+- **PSA 6**: 1 sale, newest 2021-12-12 at $4
+- **CGC 10**: 6 sales, newest 2026-12-16 at $26
+- **CGC 9**: 11 sales, newest 2026-12-13 at $10
+- **CGC 8.5**: 8 sales, newest 2026-10-24 at $11
+- **CGC 8**: 5 sales, newest 2026-05-04 at $11
+- **BGS 9**: 4 sales, newest 2026-06-12 at $7
+- **CGC 6.5**: 1 sale, newest 2026-10-18 at $7
+- **CGC 7.5**: 1 sale, newest 2025-09-18 at $2
+- **CGC Authentic**: 2 sales, newest 2026-05-17 at $8
+- **PSA 8.5**: 1 sale, newest 2025-11-27 at $7
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Kakuna #6
 `kakuna-evolutions-reverse-holo-6` · checked 2026-12-22 · https://alt.xyz/itm/2f345239-a502-48dc-af11-f1ec9951d3b7/sold
@@ -110332,9 +110344,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-06 at $180
 
 ## 2016 Pokémon XY Steam Siege Magearna Ex #110
-`magearna-ex-steam-siege-110` · checked 2026-12-22 · https://alt.xyz/itm/b17d6b9b-4950-4dca-a6a9-8d89b4252671/sold
+`magearna-ex-steam-siege-110` · checked 2026-12-23 · https://alt.xyz/itm/b17d6b9b-4950-4dca-a6a9-8d89b4252671/sold, https://alt.xyz/itm/c91b40fb-b3cc-400f-a42f-fbb948867e2e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-07 at $699
+- **PSA 10**: 16 sales, newest 2026-12-21 at $440
+- **PSA 9**: 15 sales, newest 2026-12-17 at $52
+- **PSA 8**: 15 sales, newest 2026-10-09 at $40
+- **PSA 7**: 9 sales, newest 2026-12-19 at $33
+- **PSA 6**: 3 sales, newest 2026-02-22 at $7
+- **PSA 5**: 1 sale, newest 2021-06-06 at $3
+- **PSA 4**: 1 sale, newest 2023-10-22 at $7
+- **PSA 1**: 1 sale, newest 2021-06-28 at $15
+- **CGC 10**: 7 sales, newest 2026-12-06 at $69
+- **CGC 9.5**: 3 sales, newest 2026-05-25 at $45
+- **CGC 9**: 13 sales, newest 2026-11-09 at $22
+- **CGC 8.5**: 5 sales, newest 2026-08-26 at $6
+- **CGC 8**: 6 sales, newest 2026-12-13 at $11
+- **CGC 7**: 1 sale, newest 2025-10-19 at $8
+- **BGS 9.5**: 3 sales, newest 2025-08-05 at $70
+- **BGS 9**: 1 sale, newest 2026-08-02 at $26
+- **BGS 8.5**: 1 sale, newest 2026-03-08 at $38
+- **CGC 7.5**: 5 sales, newest 2026-11-22 at $18
+- **CGC Authentic**: 2 sales, newest 2026-07-03 at $14
+- **PSA 8.5**: 1 sale, newest 2022-10-16 at $15
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Azumarill #77
 `azumarill-steam-siege-reverse-holo-77` · checked 2026-12-23 · https://alt.xyz/itm/d59f5e1f-d9bc-417b-94df-7a3422fd3218/sold, https://alt.xyz/itm/f2de7bd4-1343-4d50-8501-93e869f952b6/sold

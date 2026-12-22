@@ -13103,3 +13103,5 @@ pikachu-japanese-promo-259 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 
 mistys-determination-japanese-expansion-pack-20th-anniversary-1st-edition-99 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 16 grades
 delphox-break-fates-collide-14 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 26 grades
 yveltal-ex-jp-break-dream-shine-1st-edition-37 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
+hitmonchan-evolutions-reverse-holo-62 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 25 grades
+magearna-ex-steam-siege-110 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 33 grades
