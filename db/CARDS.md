@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478343 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478387 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96640,9 +96640,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-07-05 at $60
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Marowak #35
-`marowak-japanese-red-flash-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/96c810ec-7232-4223-9c51-c9a200a5cf8b/sold
+`marowak-japanese-red-flash-1st-edition-35` · checked 2026-12-22 · https://alt.xyz/itm/96c810ec-7232-4223-9c51-c9a200a5cf8b/sold, https://alt.xyz/itm/c3d93569-0fef-4159-84b2-fc68a62d085b/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $71
+- **PSA 10**: 12 sales, newest 2026-11-01 at $71
+- **PSA 9**: 5 sales, newest 2026-10-22 at $25
+- **PSA 8**: 1 sale, newest 2026-07-05 at $15
+- **CGC 10**: 2 sales, newest 2026-08-03 at $55
+- **CGC 9**: 1 sale, newest 2026-05-10 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-02-04 at $60
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Marowak Break #36
 `marowak-break-japanese-red-flash-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/23a85d32-4b0a-4ad5-b0bb-f22552d7ba7f/sold
@@ -96683,9 +96688,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-13 at $86
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Yveltal #42
-`yveltal-japanese-red-flash-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/628d3215-981a-4bc9-b15c-6d7ad8b56f14/sold
+`yveltal-japanese-red-flash-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/628d3215-981a-4bc9-b15c-6d7ad8b56f14/sold, https://alt.xyz/itm/6f3b7473-8e8c-4d10-bbf0-bb72e0b333ba/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $100
+- **PSA 10**: 14 sales, newest 2026-11-30 at $100
+- **PSA 9**: 2 sales, newest 2026-11-04 at $24
+- **CGC 10**: 4 sales, newest 2026-11-01 at $19
+- **CGC 8.5**: 1 sale, newest 2024-10-13 at $6
+- **BGS 9.5**: 1 sale, newest 2023-10-02 at $17
+- **CGC 7.5**: 4 sales, newest 2026-11-23 at $9
+- **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $31
 
 ## 2015 Pokémon Red Flash Japanese 1st Edition Mewtwo Ex #27
 `mewtwo-ex-japanese-red-flash-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/a7146975-401b-415e-9707-a215fbb1bec7/sold, https://alt.xyz/itm/42d735d9-7bbc-47c3-bbfa-d8e5b66ef6b6/sold

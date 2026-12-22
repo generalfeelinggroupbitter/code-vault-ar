@@ -12502,3 +12502,5 @@ zoroark-breakthrough-holo-91 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (las
 togepi-japanese-emerald-break-1st-edition-36 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 6 grades
 electrode-japanese-emerald-break-1st-edition-20 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 2 grades
 yveltal-reverse-foil-breakthrough-reverse-holo-94 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
+yveltal-japanese-red-flash-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades
+marowak-japanese-red-flash-1st-edition-35 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 7 grades
