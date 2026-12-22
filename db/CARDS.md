@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 518179 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 518276 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108570,9 +108570,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-06-07 at $8
 
 ## 2016 Pokémon XY Fates Collide Diancie Ex #72
-`diancie-ex-fates-collide-72` · checked 2026-12-22 · https://alt.xyz/itm/8de3f312-5050-4b0c-9b48-06ef9be530ed/sold
+`diancie-ex-fates-collide-72` · checked 2026-12-23 · https://alt.xyz/itm/8de3f312-5050-4b0c-9b48-06ef9be530ed/sold, https://alt.xyz/itm/cd0ef9c1-2953-4d05-a780-95be9025e935/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-07 at $460
+- **PSA 10**: 16 sales, newest 2026-12-07 at $460
+- **PSA 9**: 16 sales, newest 2026-12-18 at $21
+- **PSA 8**: 9 sales, newest 2026-10-10 at $33
+- **PSA 7**: 3 sales, newest 2026-10-10 at $40
+- **PSA 6**: 3 sales, newest 2026-10-10 at $20
+- **PSA 1**: 2 sales, newest 2026-11-08 at $19
+- **CGC 9**: 4 sales, newest 2026-01-18 at $14
+- **CGC 8.5**: 2 sales, newest 2026-05-24 at $10
+- **CGC 6.5**: 2 sales, newest 2026-09-15 at $8
+- **CGC 7.5**: 1 sale, newest 2026-04-05 at $8
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-01-04 at $62
 
 ## 2016 Pokémon XY Fates Collide Genesect Ex #120
 `genesect-ex-fates-collide-120` · checked 2026-12-23 · https://alt.xyz/itm/b2b675c7-3389-483d-9834-41598193d622/sold, https://alt.xyz/itm/4fb0dd7e-1551-478d-a51a-8d83ba7e91f6/sold
@@ -111105,10 +111116,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $450
 
 ## 2016 XY & XY Break Promo Japanese World Hobby Fair Winter 2016 Ash-Greninja Ex #218
-`ash-greninja-ex-japanese-break-promo-218` · checked 2026-12-22 · https://alt.xyz/itm/0c37f0d7-7da1-4006-ac23-4037aee83371/sold
+`ash-greninja-ex-japanese-break-promo-218` · checked 2026-12-23 · https://alt.xyz/itm/0c37f0d7-7da1-4006-ac23-4037aee83371/sold, https://alt.xyz/itm/cb9202a6-8268-42ee-97fd-396ec8c2b474/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-09 at $350
-- **PSA 9**: 2 sales, newest 2026-12-21 at $150
+- **PSA 9**: 16 sales, newest 2026-12-21 at $150
+- **PSA 8**: 14 sales, newest 2026-12-18 at $58
+- **PSA 7**: 2 sales, newest 2025-04-27 at $14
+- **PSA 5**: 3 sales, newest 2026-10-29 at $66
+- **PSA 3**: 1 sale, newest 2026-07-15 at $54
+- **PSA 1**: 3 sales, newest 2026-11-11 at $42
+- **CGC 8.5**: 1 sale, newest 2026-12-20 at $46
+- **BGS 9**: 1 sale, newest 2024-11-28 at $36
+- **BGS 7.5**: 1 sale, newest 2026-09-06 at $38
+- **CGC Pristine 10**: 1 sale, newest 2024-06-07 at $194
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Rayquaza Ex #034
 `rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34` · checked 2026-12-23 · https://alt.xyz/itm/5a10ea32-af96-49dd-8aa9-bfee1bf61de6/sold, https://alt.xyz/itm/5c7d42ba-a0cf-4ba1-a792-69f6f9377096/sold

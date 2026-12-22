@@ -13150,3 +13150,5 @@ articuno-japanese-starter-pack-17 | ONEREAD-DONE | 2026-12-23 | replaced 13 sale
 rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
 m-alakazam-ex-japanese-awakening-psychic-king-81 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 14 grades
 gym-badge-brock-japanese-promo-holo-xyp | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 8 grades
+ash-greninja-ex-japanese-break-promo-218 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 25 grades
+diancie-ex-fates-collide-72 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 29 grades
