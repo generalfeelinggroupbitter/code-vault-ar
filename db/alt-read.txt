@@ -12777,3 +12777,5 @@ cubone-japanese-clash-at-summit-l3-1st-edition-reverse-holo-46 | ONEREAD-DONE | 
 pikachu-world-collection-portuguese-holo | ONEREAD-DONE | 2026-12-23 | replaced 37 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 22 grades
 zoroark-gx-japanese-collection-bw1-1st-edition-holo-37 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
 snorlax-call-of-legends-prerelease-holo-33 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 24 grades
+gardevoir-japanese-dark-rush-bw4-1st-edition-74 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 19 grades
+lucario-call-of-legends-reverse-holo-14 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 17 grades

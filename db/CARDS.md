@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490324 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490386 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74686,13 +74686,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $2,101
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Ultra Rare Gardevoir #74
-`gardevoir-japanese-dark-rush-bw4-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/2be4f86e-0208-406f-8016-7522abbffab2/sold
+`gardevoir-japanese-dark-rush-bw4-1st-edition-74` · checked 2026-12-23 · https://alt.xyz/itm/2be4f86e-0208-406f-8016-7522abbffab2/sold, https://alt.xyz/itm/0c63b557-dcf0-494d-8d44-cc001c1ce48f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $1,830
-- **PSA 9**: 1 sale, newest 2026-11-01 at $1,300
-- **PSA 8**: 1 sale, newest 2026-11-08 at $372
-- **PSA 6**: 1 sale, newest 2026-12-14 at $245
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,830
+- **PSA 9**: 9 sales, newest 2026-11-01 at $1,300
+- **PSA 8**: 2 sales, newest 2026-11-08 at $372
+- **PSA 7**: 1 sale, newest 2026-02-09 at $548
+- **PSA 6**: 3 sales, newest 2026-12-14 at $245
+- **PSA 5**: 1 sale, newest 2025-10-19 at $200
+- **PSA 4**: 2 sales, newest 2025-11-09 at $89
 - **CGC 7**: 1 sale, newest 2026-10-25 at $396
+- **BGS 9**: 1 sale, newest 2025-03-23 at $240
+- **BGS 8.5**: 1 sale, newest 2023-09-10 at $122
+- **BGS 7.5**: 1 sale, newest 2023-05-21 at $123
+- **CGC 7.5**: 1 sale, newest 2024-12-29 at $188
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $3,360
 
 ## 2011 Emerging Powers English Cr. Ice Holo Power Play Theme Deck Krookodile #62
 `krookodile-emerging-powers-holo-62` · checked 2026-12-21 · https://alt.xyz/itm/2a9e0a50-4158-487c-bf70-3bfe71825c18/sold, https://alt.xyz/itm/86dbbf6a-620e-4bf6-95cb-533a88b6b762/sold
@@ -77530,10 +77538,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-10-10 at $285
 
 ## 2011 Pokémon Call of Legends Reverse Holo Lucario #14
-`lucario-call-of-legends-reverse-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/a71893f1-c14e-4bb1-8218-6e76582893e1/sold
+`lucario-call-of-legends-reverse-holo-14` · checked 2026-12-23 · https://alt.xyz/itm/a71893f1-c14e-4bb1-8218-6e76582893e1/sold, https://alt.xyz/itm/261a8095-77bc-4c1e-a00f-a022e85b1cab/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-16 at $1,950
-- **PSA 8**: 2 sales, newest 2026-11-07 at $192
+- **PSA 10**: 6 sales, newest 2025-10-20 at $1,500
+- **PSA 9**: 12 sales, newest 2026-10-16 at $1,950
+- **PSA 8**: 7 sales, newest 2026-11-07 at $192
+- **PSA 7**: 3 sales, newest 2026-06-27 at $30
+- **CGC 9**: 2 sales, newest 2026-04-25 at $50
+- **CGC 8**: 2 sales, newest 2026-12-06 at $44
+- **BGS 8.5**: 1 sale, newest 2026-08-30 at $29
 
 ## 2011 Pokémon Call of Legends Reverse Holo Lugia #15
 `lugia-call-of-legends-reverse-holo-15` · checked 2026-12-20 · https://alt.xyz/itm/5784b1e8-c5c5-463d-b32f-aafa0478bbeb/sold, https://alt.xyz/itm/ef38dcd9-5ea4-4c85-b3fe-cd064e18d852/sold
