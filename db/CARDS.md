@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476016 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476079 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94614,10 +94614,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $90
 
 ## 2015 Origins Pokémon XY Ancient Reverse Foil Eevee #63
-`eevee-origins-reverse-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/f304e0d5-6c7f-4f43-9565-9bbaf6989c9b/sold
+`eevee-origins-reverse-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/f304e0d5-6c7f-4f43-9565-9bbaf6989c9b/sold, https://alt.xyz/itm/87dab77a-d1e0-44b0-8df3-52ff3f10609f/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $84
-- **CGC 10**: 1 sale, newest 2026-10-13 at $180
+- **PSA 10**: 6 sales, newest 2026-07-19 at $505
+- **PSA 9**: 15 sales, newest 2026-12-21 at $85
+- **PSA 8**: 9 sales, newest 2026-10-20 at $50
+- **PSA 7**: 2 sales, newest 2026-03-12 at $11
+- **PSA 6**: 1 sale, newest 2026-09-11 at $20
+- **CGC 10**: 3 sales, newest 2026-10-13 at $180
+- **CGC 9**: 2 sales, newest 2025-09-07 at $10
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $11
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $7
+- **CGC Authentic**: 6 sales, newest 2026-11-29 at $8
+- **PSA Authentic**: 1 sale, newest 2023-08-09 at $651
 
 ## 2015 Origins Pokémon XY Ancient Reverse Foil Golurk #35
 `golurk-origins-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/4d0bfc04-27a6-4774-aec0-6bae7046cc9a/sold, https://alt.xyz/itm/e50ff354-4582-4dac-ac7c-52b402823c16/sold
@@ -99362,9 +99371,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $76
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Mightyena #019
-`team-magmas-mightyena-japanese-double-crisis-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/404df949-5521-4690-bba2-2f4799de1f76/sold
+`team-magmas-mightyena-japanese-double-crisis-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/404df949-5521-4690-bba2-2f4799de1f76/sold, https://alt.xyz/itm/7d2d5fc8-9fca-4d45-8727-8342e709963a/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $114
+- **PSA 10**: 16 sales, newest 2026-12-10 at $114
+- **PSA 9**: 2 sales, newest 2026-10-11 at $33
+- **CGC 10**: 1 sale, newest 2026-10-18 at $16
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $16
+- **CGC 9**: 1 sale, newest 2026-09-28 at $28
+- **CGC 8.5**: 1 sale, newest 2026-01-04 at $11
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-07-23 at $174
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Poochyena #017
 `team-magmas-poochyena-japanese-double-crisis-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/93ccb058-e168-47d9-a026-817c5694a77d/sold
