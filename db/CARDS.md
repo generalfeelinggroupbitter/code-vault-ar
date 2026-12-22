@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 505087 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 505436 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107691,12 +107691,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-08 at $255
 
 ## 2016 Pokémon XY Generations Radiant Collection Charizard #RC5
-`charizard-generations-radiant-collection-rc5` · checked 2026-12-22 · https://alt.xyz/itm/da07b29b-f328-4519-b803-f1e9bfa13098/sold
+`charizard-generations-radiant-collection-rc5` · checked 2026-12-23 · https://alt.xyz/itm/da07b29b-f328-4519-b803-f1e9bfa13098/sold, https://alt.xyz/itm/342a150d-e4de-4680-9a5e-cecbb167bf21/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-18 at $1,950
-- **PSA 9**: 16 sales, newest 2026-12-20 at $121
-- **CGC 10**: 1 sale, newest 2026-10-08 at $490
-- **CGC 9**: 3 sales, newest 2026-12-12 at $236
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,950
+- **PSA 9**: 13 sales, newest 2026-12-20 at $121
+- **PSA 8**: 14 sales, newest 2026-12-18 at $70
+- **PSA 7**: 14 sales, newest 2026-12-19 at $37
+- **PSA 6**: 16 sales, newest 2026-12-20 at $42
+- **PSA 5**: 16 sales, newest 2026-08-23 at $31
+- **PSA 4**: 4 sales, newest 2026-10-20 at $19
+- **PSA 3**: 5 sales, newest 2026-12-13 at $20
+- **PSA 2**: 2 sales, newest 2026-08-29 at $40
+- **PSA 1**: 16 sales, newest 2026-12-13 at $62
+- **CGC 10**: 15 sales, newest 2026-10-08 at $490
+- **CGC 9.5**: 2 sales, newest 2025-05-18 at $86
+- **CGC 9**: 14 sales, newest 2026-12-12 at $236
+- **CGC 8.5**: 12 sales, newest 2026-12-20 at $38
+- **CGC 8**: 14 sales, newest 2026-12-21 at $43
+- **CGC 7**: 9 sales, newest 2026-10-18 at $25
+- **BGS 9.5**: 2 sales, newest 2022-10-23 at $125
+- **BGS 9**: 8 sales, newest 2026-08-09 at $125
+- **BGS 8.5**: 15 sales, newest 2026-08-05 at $58
+- **BGS 8**: 5 sales, newest 2026-12-05 at $46
+- **BGS 6**: 1 sale, newest 2023-08-22 at $15
+- **BGS 7.5**: 6 sales, newest 2025-11-09 at $22
+- **CGC 3.5**: 1 sale, newest 2025-01-29 at $15
+- **CGC 4**: 1 sale, newest 2024-12-08 at $8
+- **CGC 5**: 1 sale, newest 2026-09-14 at $40
+- **CGC 6**: 1 sale, newest 2024-09-23 at $10
+- **CGC 6.5**: 13 sales, newest 2026-10-25 at $20
+- **CGC 7.5**: 14 sales, newest 2026-12-13 at $32
+- **CGC Authentic**: 10 sales, newest 2026-11-08 at $56
+- **Factory Sealed**: 1 sale, newest 2026-12-03 at $40
+- **PSA 7.5**: 1 sale, newest 2025-12-31 at $23
+- **PSA 8.5**: 3 sales, newest 2025-09-30 at $60
+- **SGC 2**: 1 sale, newest 2023-10-03 at $15
+- **SGC 4**: 1 sale, newest 2024-02-14 at $6
+- **SGC 6**: 1 sale, newest 2024-03-27 at $8
+- **SGC 7**: 2 sales, newest 2026-06-20 at $27
+- **SGC 8**: 1 sale, newest 2026-02-24 at $28
+- **SGC 8.5**: 2 sales, newest 2024-12-04 at $14
+- **SGC 9**: 4 sales, newest 2024-05-17 at $15
+- **SGC 9.5**: 2 sales, newest 2025-08-28 at $66
+- **TAG 7.5**: 1 sale, newest 2026-04-02 at $43
 
 ## 2016 Pokémon XY Generations Radiant Collection Charmander #RC3
 `charmander-generations-rc3` · checked 2026-12-23 · https://alt.xyz/itm/9db6918b-e474-4125-8e1a-f80eb404b5c0/sold, https://alt.xyz/itm/bbb68dd3-d619-4a5f-aabf-e42abc43a4e2/sold
@@ -107717,10 +107754,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 9 sales, newest 2026-06-16 at $20
 
 ## 2016 Pokémon XY Generations Radiant Collection Charmeleon #RC4
-`charmeleon-generations-rc4` · checked 2026-12-22 · https://alt.xyz/itm/5fb2c5ff-3429-46dc-8086-f05e10b67ff0/sold
+`charmeleon-generations-rc4` · checked 2026-12-23 · https://alt.xyz/itm/5fb2c5ff-3429-46dc-8086-f05e10b67ff0/sold, https://alt.xyz/itm/720f07a5-a054-4f48-b117-f2440274b28d/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $1,860
-- **PSA 9**: 2 sales, newest 2026-10-16 at $130
+- **PSA 10**: 15 sales, newest 2026-11-19 at $1,860
+- **PSA 9**: 15 sales, newest 2026-10-16 at $130
+- **PSA 8**: 16 sales, newest 2026-11-27 at $85
+- **PSA 7**: 16 sales, newest 2026-11-27 at $30
+- **PSA 6**: 4 sales, newest 2025-07-13 at $11
+- **PSA 5**: 3 sales, newest 2023-04-11 at $2
+- **PSA 3**: 1 sale, newest 2025-06-12 at $7
+- **CGC 10**: 6 sales, newest 2026-09-21 at $238
+- **CGC 9**: 6 sales, newest 2026-09-19 at $49
+- **CGC 8.5**: 12 sales, newest 2026-12-07 at $15
+- **CGC 8**: 1 sale, newest 2026-05-10 at $12
+- **CGC 7**: 5 sales, newest 2026-12-13 at $12
+- **BGS 9**: 1 sale, newest 2026-06-18 at $125
+- **CGC 6.5**: 1 sale, newest 2026-07-19 at $7
+- **CGC Authentic**: 5 sales, newest 2026-06-08 at $39
+- **PSA 8.5**: 1 sale, newest 2025-04-20 at $20
 
 ## 2016 Pokémon XY Generations Radiant Collection Dedenne #RC10
 `dedenne-generations-rc10` · checked 2026-12-23 · https://alt.xyz/itm/9549410f-2867-4708-b8d3-7a30448e07b8/sold, https://alt.xyz/itm/67b862c1-cbd8-402f-94cc-897a45c0b27a/sold
