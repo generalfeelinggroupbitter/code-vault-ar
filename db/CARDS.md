@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473420 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473511 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95790,9 +95790,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-22 at $110
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens 1st Edition Greninja Break #30
-`greninja-break-japanese-rage-of-broken-heavens-1st-edition-30` · checked 2026-12-20 · https://alt.xyz/itm/f509a667-9d9b-4ef7-b4f7-f6f57d4a6751/sold
+`greninja-break-japanese-rage-of-broken-heavens-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/f509a667-9d9b-4ef7-b4f7-f6f57d4a6751/sold, https://alt.xyz/itm/b0b5f6e2-d714-4a3e-93fa-b70c945dabe3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-19 at $200
+- **PSA 10**: 16 sales, newest 2026-12-19 at $200
+- **PSA 9**: 9 sales, newest 2026-10-19 at $39
+- **PSA 8**: 1 sale, newest 2026-07-27 at $65
+- **CGC 9.5**: 2 sales, newest 2025-05-18 at $19
+- **BGS 9.5**: 1 sale, newest 2023-08-27 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-11-08 at $42
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens Ho-Oh Ex #88
 `ho-oh-ex-japanese-rage-of-broken-heavens-88` · checked 2026-12-22 · https://alt.xyz/itm/5de3f830-17ec-4599-9fc1-787ab370c020/sold, https://alt.xyz/itm/e3436a50-6d3e-4f86-bd1f-6a73792554e2/sold
@@ -101190,14 +101195,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2025-12-11 at $24
 
 ## 2015 Primal Clash English Ultra Rare Holo Wailord Ex #147
-`wailord-ex-primal-clash-holo-147` · checked 2026-12-20 · https://alt.xyz/itm/d2b53dfb-1f44-49a3-ba50-016411b8c07c/sold
+`wailord-ex-primal-clash-holo-147` · checked 2026-12-22 · https://alt.xyz/itm/d2b53dfb-1f44-49a3-ba50-016411b8c07c/sold, https://alt.xyz/itm/803b73d9-c097-420e-9ada-54f4619f614a/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-04 at $365
-- **PSA 8**: 4 sales, newest 2026-11-28 at $211
-- **PSA 7**: 6 sales, newest 2026-12-10 at $62
-- **PSA 6**: 1 sale, newest 2026-11-08 at $80
-- **PSA 1**: 1 sale, newest 2026-10-18 at $55
-- **CGC 8**: 2 sales, newest 2026-11-05 at $125
+- **PSA 10**: 1 sale, newest 2022-01-20 at $660
+- **PSA 9**: 16 sales, newest 2026-12-04 at $365
+- **PSA 8**: 14 sales, newest 2026-11-28 at $211
+- **PSA 7**: 16 sales, newest 2026-12-10 at $62
+- **PSA 6**: 7 sales, newest 2026-11-08 at $80
+- **PSA 5**: 2 sales, newest 2026-04-04 at $32
+- **PSA 1**: 4 sales, newest 2026-10-18 at $55
+- **CGC 9**: 3 sales, newest 2026-06-15 at $150
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $44
+- **CGC 8**: 6 sales, newest 2026-11-05 at $125
+- **CGC 7**: 3 sales, newest 2026-09-10 at $49
+- **CGC 3.5**: 1 sale, newest 2024-12-22 at $6
+- **CGC 6**: 1 sale, newest 2026-11-11 at $36
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $46
+- **CGC Authentic**: 3 sales, newest 2026-03-08 at $18
+- **SGC 8.5**: 1 sale, newest 2024-04-17 at $15
 
 ## 2015 Rage of the Broken Heavens - Xy9 Japanese 1st Edition M Gyarados Ex #82
 `m-gyarados-ex-japanese-rage-of-broken-heavens-xy9-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/33ba2575-2e89-4274-9198-40996037034d/sold, https://alt.xyz/itm/fdaffc45-a8c9-4131-911f-b0a004c321e8/sold

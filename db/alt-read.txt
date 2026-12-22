@@ -12301,3 +12301,5 @@ mega-blaziken-ex-rayquaza-battle-pack-voucher-exchange-138 | ONEREAD-DONE | 2026
 machamp-ex-japanese-bandit-ring-1st-edition-88 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 12 grades
 darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-55 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
 jirachi-japanese-emerald-break-1st-edition-holo-35 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 13 grades
+greninja-break-japanese-rage-of-broken-heavens-1st-edition-30 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
+wailord-ex-primal-clash-holo-147 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 27 grades
