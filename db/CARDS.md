@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 513590 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 513674 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103441,11 +103441,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-23 at $141
 
 ## 2016 Pokémon Cruel Traitor Xy11 Japanese Ultra Rare 1st Edition Gardevoir Ex #059
-`gardevoir-ex-japanese-cruel-traitor-xy11-1st-edition-59` · checked 2026-12-22 · https://alt.xyz/itm/4eea30d2-bbed-4622-bd7a-70c5f720af14/sold
+`gardevoir-ex-japanese-cruel-traitor-xy11-1st-edition-59` · checked 2026-12-23 · https://alt.xyz/itm/4eea30d2-bbed-4622-bd7a-70c5f720af14/sold, https://alt.xyz/itm/1e0d50fa-3174-44c5-a72e-7c216d1264a7/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-19 at $947
-- **PSA 9**: 2 sales, newest 2026-12-10 at $246
-- **PSA 8**: 1 sale, newest 2026-11-12 at $153
+- **PSA 10**: 14 sales, newest 2026-11-19 at $950
+- **PSA 9**: 16 sales, newest 2026-12-10 at $246
+- **PSA 8**: 3 sales, newest 2026-11-12 at $153
+- **PSA 5**: 1 sale, newest 2023-04-23 at $39
+- **CGC Authentic**: 1 sale, newest 2026-07-11 at $700
 
 ## 2016 Pokémon Dream Shine Collection Japanese 1st Edition Magearna #031
 `magearna-japanese-dream-shine-collection-1st-edition-31` · checked 2026-12-22 · https://alt.xyz/itm/3740a3f3-0a31-45e7-bc96-a2211e2e98fb/sold
@@ -105432,10 +105434,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-05-31 at $32
 
 ## 2016 Pokémon XY Black Star Promo Pokémon League Gym Badge Sabrina #XY208
-`gym-badge-sabrina-star-promo-xy208` · checked 2026-12-22 · https://alt.xyz/itm/55fce732-6c5c-4eaf-916f-00a6b14ea242/sold
+`gym-badge-sabrina-star-promo-xy208` · checked 2026-12-23 · https://alt.xyz/itm/55fce732-6c5c-4eaf-916f-00a6b14ea242/sold, https://alt.xyz/itm/9b5ced9d-6f9a-4815-b9be-fb386229f158/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $1,275
-- **PSA 9**: 1 sale, newest 2026-10-17 at $170
+- **PSA 10**: 5 sales, newest 2026-12-13 at $1,275
+- **PSA 9**: 16 sales, newest 2026-10-18 at $71
+- **PSA 8**: 16 sales, newest 2026-06-07 at $35
+- **PSA 7**: 6 sales, newest 2026-06-22 at $36
+- **PSA 6**: 3 sales, newest 2025-10-26 at $9
+- **CGC 9**: 4 sales, newest 2026-07-10 at $40
+- **CGC 8.5**: 1 sale, newest 2026-04-14 at $40
+- **CGC 8**: 10 sales, newest 2026-12-07 at $44
+- **CGC 7.5**: 3 sales, newest 2026-04-23 at $20
 
 ## 2016 Pokémon XY Black Star Promo Pokémon League Holo Pikachu #XY202
 `pikachu-star-promo-holo-xy202` · checked 2026-12-23 · https://alt.xyz/itm/d51459c0-d488-421c-a666-cb2ac601a9be/sold, https://alt.xyz/itm/0491bc0d-c7f3-4bfe-9738-fae00d3beb07/sold
