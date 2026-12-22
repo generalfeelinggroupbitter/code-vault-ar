@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 507032 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 507092 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107674,10 +107674,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-22 at $220
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Tyranitar #56
-`tyranitar-fates-collide-reverse-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/442fb5c8-d371-4ee1-a590-0fc197d4134e/sold
+`tyranitar-fates-collide-reverse-holo-56` · checked 2026-12-23 · https://alt.xyz/itm/442fb5c8-d371-4ee1-a590-0fc197d4134e/sold, https://alt.xyz/itm/375a10bc-d246-4422-b102-3304787fa42d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-20 at $2,700
-- **PSA 8**: 1 sale, newest 2026-10-31 at $179
+- **PSA 10**: 10 sales, newest 2026-11-20 at $2,700
+- **PSA 9**: 16 sales, newest 2026-11-18 at $113
+- **PSA 8**: 11 sales, newest 2026-11-09 at $78
+- **PSA 7**: 2 sales, newest 2025-10-25 at $14
+- **PSA 6**: 1 sale, newest 2026-11-25 at $10
+- **CGC 10**: 1 sale, newest 2025-12-06 at $21
+- **CGC 9**: 1 sale, newest 2026-10-03 at $23
+- **CGC 8.5**: 5 sales, newest 2026-08-08 at $15
+- **CGC 8**: 2 sales, newest 2026-09-22 at $17
+- **CGC 7**: 1 sale, newest 2026-01-18 at $7
+- **BGS 9**: 1 sale, newest 2025-12-04 at $9
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $11
 
 ## 2016 Pokémon XY Fates Collide Secret Rare Alakazam Ex #125
 `alakazam-ex-fates-collide-125` · checked 2026-12-23 · https://alt.xyz/itm/089473e5-a5b6-403c-96f9-7fec447624be/sold, https://alt.xyz/itm/6609b5a8-744b-403f-95d4-9318f9860ae4/sold
@@ -108770,11 +108780,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $222
 
 ## 2016 Pokémon XY Promo Japanese Premium Champion Pack Jirachi #235XYP
-`jirachi-japanese-promo-235` · checked 2026-12-22 · https://alt.xyz/itm/a40fb45d-ac6f-4365-812d-afa64d2d079b/sold
+`jirachi-japanese-promo-235` · checked 2026-12-23 · https://alt.xyz/itm/a40fb45d-ac6f-4365-812d-afa64d2d079b/sold, https://alt.xyz/itm/3c84120e-a0a0-4bf3-8aa1-b3d35b51092d/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $1,558
+- **PSA 9**: 1 sale, newest 2024-07-03 at $128
+- **PSA 8**: 4 sales, newest 2026-09-05 at $673
 - **PSA 7**: 1 sale, newest 2026-12-13 at $810
+- **PSA 2**: 1 sale, newest 2025-11-02 at $133
 - **CGC 8.5**: 1 sale, newest 2026-11-13 at $811
+- **BGS 10**: 1 sale, newest 2026-01-26 at $1,275
+- **BGS 9.5**: 1 sale, newest 2024-06-27 at $230
+- **BGS 9**: 1 sale, newest 2023-08-27 at $193
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $2,125
 
 ## 2016 Pokémon XY Promo Japanese Uniqlo Tshirt Campaign Charizard Ex #213XYP
 `charizard-ex-japanese-promo-213` · checked 2026-12-22 · https://alt.xyz/itm/aa44c87c-20d4-4cc9-958a-54a2c837eb51/sold
