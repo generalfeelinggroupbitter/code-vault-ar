@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 508910 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509116 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104404,17 +104404,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-21 at $180
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Pokémon Center Sapporo's Pikachu #005SMP
-`sapporos-pikachu-japanese-promo-5` · checked 2026-12-22 · https://alt.xyz/itm/2faf27dc-e19b-4c06-82e6-0f0724d6d902/sold
+`sapporos-pikachu-japanese-promo-5` · checked 2026-12-23 · https://alt.xyz/itm/2faf27dc-e19b-4c06-82e6-0f0724d6d902/sold, https://alt.xyz/itm/8f09dc71-ccee-4307-a4d5-925787749be6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,371
-- **PSA 9**: 8 sales, newest 2026-12-06 at $541
-- **PSA 8**: 6 sales, newest 2026-12-20 at $360
-- **PSA 3**: 1 sale, newest 2026-11-22 at $320
-- **CGC 9.5**: 1 sale, newest 2026-11-05 at $792
-- **CGC 9**: 1 sale, newest 2026-10-04 at $564
-- **CGC 8**: 1 sale, newest 2026-11-08 at $405
-- **BGS 9.5**: 1 sale, newest 2026-11-22 at $983
-- **BGS 9**: 1 sale, newest 2026-11-12 at $720
+- **PSA 10**: 15 sales, newest 2026-12-10 at $1,776
+- **PSA 9**: 16 sales, newest 2026-12-06 at $541
+- **PSA 8**: 16 sales, newest 2026-12-20 at $360
+- **PSA 7**: 7 sales, newest 2026-07-14 at $400
+- **PSA 6**: 3 sales, newest 2024-03-23 at $80
+- **PSA 3**: 3 sales, newest 2026-11-22 at $320
+- **PSA 2**: 4 sales, newest 2022-01-30 at $60
+- **PSA 1**: 1 sale, newest 2025-11-01 at $300
+- **CGC 10**: 2 sales, newest 2025-08-03 at $480
+- **CGC 9.5**: 3 sales, newest 2026-11-05 at $792
+- **CGC 9**: 11 sales, newest 2026-10-04 at $564
+- **CGC 8.5**: 1 sale, newest 2025-04-29 at $150
+- **CGC 8**: 2 sales, newest 2026-11-08 at $405
+- **BGS 9.5**: 3 sales, newest 2026-11-22 at $983
+- **BGS 9**: 8 sales, newest 2026-11-12 at $720
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Snorlax Gx #001/SM-P
 `snorlax-gx-japanese-promo-1` · checked 2026-12-22 · https://alt.xyz/itm/486d5ae4-2c02-45e9-8ae1-444b7f2bddb4/sold
@@ -107212,11 +107218,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2025-12-03 at $6
 
 ## 2016 Pokémon XY Evolutions Reverse Foil Mew #53
-`mew-evolutions-reverse-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/fa5e291e-3b7d-436a-bc74-f2a238728e2b/sold
+`mew-evolutions-reverse-holo-53` · checked 2026-12-23 · https://alt.xyz/itm/fa5e291e-3b7d-436a-bc74-f2a238728e2b/sold, https://alt.xyz/itm/eff453f9-3292-4a38-8ae7-39f87a85c56c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,350
-- **PSA 9**: 8 sales, newest 2026-11-15 at $152
-- **CGC 10**: 4 sales, newest 2026-12-17 at $118
+- **PSA 10**: 14 sales, newest 2026-12-20 at $1,350
+- **PSA 9**: 12 sales, newest 2026-12-17 at $71
+- **PSA 8**: 15 sales, newest 2026-12-20 at $35
+- **PSA 7**: 16 sales, newest 2026-12-09 at $40
+- **PSA 6**: 13 sales, newest 2026-12-17 at $32
+- **PSA 5**: 1 sale, newest 2023-04-26 at $6
+- **PSA 3**: 2 sales, newest 2026-09-05 at $11
+- **PSA 1**: 1 sale, newest 2026-10-07 at $44
+- **CGC 10**: 11 sales, newest 2026-12-17 at $118
+- **CGC 9.5**: 5 sales, newest 2026-05-17 at $23
+- **CGC 9**: 16 sales, newest 2026-12-16 at $23
+- **CGC 8.5**: 10 sales, newest 2026-10-05 at $21
+- **CGC 8**: 6 sales, newest 2026-08-05 at $22
+- **BGS 9.5**: 5 sales, newest 2023-08-31 at $20
+- **BGS 9**: 16 sales, newest 2026-10-04 at $24
+- **BGS 8.5**: 5 sales, newest 2026-05-10 at $25
+- **BGS 8**: 2 sales, newest 2026-09-04 at $19
+- **BGS 7.5**: 2 sales, newest 2023-06-03 at $5
+- **CGC 5.5**: 2 sales, newest 2026-12-13 at $10
+- **CGC 6.5**: 4 sales, newest 2026-12-13 at $12
+- **CGC 7.5**: 4 sales, newest 2026-12-13 at $18
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-12-16 at $559
+- **PSA 8.5**: 1 sale, newest 2022-10-05 at $15
+- **SGC 9**: 3 sales, newest 2025-12-13 at $25
+- **SGC 9.5**: 1 sale, newest 2026-04-08 at $21
+- **TAG**: 1 sale, newest 2026-04-09 at $36
 
 ## 2016 Pokémon XY Evolutions Reverse Foil Ninetales #15
 `ninetales-evolutions-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/304838a3-98b5-4992-bdab-838d621e368d/sold
