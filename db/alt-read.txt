@@ -12093,3 +12093,5 @@ entei-ancient-origins-holo-15 | ONEREAD-DONE | 2026-12-22 | replaced 28 sales (l
 kyogre-star-promo-error-holo-xy51 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 20 grades
 articuno-roaring-skies-cracked-ice-16 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 16 grades
 sceptile-primal-clash-holo-9 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 19 grades
+m-rayquaza-ex-japanese-bandit-ring-95 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 20 grades
+pikachu-japanese-break-promo-175 | ONEREAD-DONE | 2026-12-22 | replaced 31 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 30 grades

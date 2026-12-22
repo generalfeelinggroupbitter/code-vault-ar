@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 464385 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 464477 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96748,11 +96748,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-14 at $297
 
 ## 2015 Pokémon XY Bandit Ring Japanese M Rayquaza Ex #95
-`m-rayquaza-ex-japanese-bandit-ring-95` · checked 2026-12-20 · https://alt.xyz/itm/2650fd28-7185-407e-a00a-0ff00d5354e7/sold
+`m-rayquaza-ex-japanese-bandit-ring-95` · checked 2026-12-22 · https://alt.xyz/itm/2650fd28-7185-407e-a00a-0ff00d5354e7/sold, https://alt.xyz/itm/df8fc8e7-89fd-4c94-ba82-2e0f27990028/sold
 
 - **PSA 10**: 15 sales, newest 2026-11-29 at $3,000
-- **PSA 7**: 1 sale, newest 2026-10-19 at $720
+- **PSA 9**: 7 sales, newest 2026-07-12 at $1,530
+- **PSA 8**: 2 sales, newest 2024-05-12 at $130
+- **PSA 7**: 2 sales, newest 2026-10-19 at $720
 - **PSA 3**: 1 sale, newest 2026-10-17 at $271
+- **CGC 10**: 2 sales, newest 2026-06-20 at $2,284
+- **CGC 8.5**: 1 sale, newest 2026-04-03 at $695
+- **BGS 10**: 1 sale, newest 2025-01-29 at $750
+- **CGC Authentic**: 1 sale, newest 2026-03-15 at $396
+- **CGC Pristine 10**: 2 sales, newest 2025-10-26 at $2,700
 
 ## 2015 Pokémon XY Bandit Ring Japanese Primal Kyogre Ex #93
 `primal-kyogre-ex-japanese-bandit-ring-93` · checked 2026-12-20 · https://alt.xyz/itm/d7d5d96f-5c2e-467c-ac26-846b78fad24e/sold
@@ -97190,16 +97197,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-06 at $500
 
 ## 2015 Pokémon XY Break Promo Japanese Battle Festa Pikachu #175
-`pikachu-japanese-break-promo-175` · checked 2026-12-20 · https://alt.xyz/itm/4a150d63-6ca5-44a5-a899-b104050025e0/sold
+`pikachu-japanese-break-promo-175` · checked 2026-12-22 · https://alt.xyz/itm/4a150d63-6ca5-44a5-a899-b104050025e0/sold, https://alt.xyz/itm/eb8f1c2f-c02f-4dbc-a624-7d6f6b240a59/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $2,750
-- **PSA 9**: 5 sales, newest 2026-12-13 at $1,253
-- **PSA 8**: 3 sales, newest 2026-12-17 at $1,100
-- **PSA 6**: 1 sale, newest 2026-12-14 at $540
-- **PSA 4**: 3 sales, newest 2026-11-08 at $441
+- **PSA 10**: 16 sales, newest 2026-12-20 at $3,350
+- **PSA 9**: 14 sales, newest 2026-12-13 at $1,253
+- **PSA 8**: 14 sales, newest 2026-12-17 at $1,100
+- **PSA 7**: 9 sales, newest 2026-04-20 at $875
+- **PSA 6**: 9 sales, newest 2026-12-14 at $540
+- **PSA 5**: 5 sales, newest 2026-04-12 at $810
+- **PSA 4**: 4 sales, newest 2026-11-08 at $700
 - **PSA 1**: 1 sale, newest 2026-10-10 at $755
-- **BGS 9.5**: 1 sale, newest 2026-10-08 at $1,766
-- **PSA 8.5**: 1 sale, newest 2026-11-12 at $1,360
+- **CGC 10**: 3 sales, newest 2025-05-15 at $678
+- **CGC 9**: 1 sale, newest 2024-09-01 at $223
+- **CGC 8.5**: 2 sales, newest 2025-09-30 at $528
+- **CGC 8**: 1 sale, newest 2025-02-17 at $220
+- **BGS 10**: 1 sale, newest 2021-03-10 at $570
+- **BGS 9.5**: 4 sales, newest 2026-10-08 at $1,766
+- **BGS 9**: 1 sale, newest 2025-09-21 at $775
+- **BGS Black Label 10**: 2 sales, newest 2023-06-29 at $5,150
+- **CGC 6.5**: 1 sale, newest 2025-03-23 at $216
+- **CGC 7.5**: 5 sales, newest 2026-09-02 at $800
+- **CGC Pristine 10**: 6 sales, newest 2026-01-21 at $3,000
+- **PSA 8.5**: 3 sales, newest 2026-11-12 at $1,360
+- **SGC 4**: 1 sale, newest 2024-06-02 at $200
+- **SGC 9.5**: 3 sales, newest 2026-07-02 at $967
 
 ## 2015 Pokémon XY Break Promo Japanese Pokémon Center Booster Box Purchase Rayquaza Spirit Link #126
 `rayquaza-spirit-link-japanese-break-promo-126` · checked 2026-12-20 · https://alt.xyz/itm/ad578c76-de12-4db6-9862-9e884e25fce1/sold
