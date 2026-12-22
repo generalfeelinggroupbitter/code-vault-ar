@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 518092 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 518144 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103293,11 +103293,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-04-27 at $500
 
 ## 2016 Pokémon Awakening Psychic King Unlimited Japanese M Alakazam Ex #81
-`m-alakazam-ex-japanese-awakening-psychic-king-81` · checked 2026-12-22 · https://alt.xyz/itm/770e9f5b-db31-4787-90f6-ddc58147b5ff/sold
+`m-alakazam-ex-japanese-awakening-psychic-king-81` · checked 2026-12-23 · https://alt.xyz/itm/770e9f5b-db31-4787-90f6-ddc58147b5ff/sold, https://alt.xyz/itm/e4e1c181-d4cf-4e54-b4e7-dc7d2714b74a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $600
-- **PSA 9**: 3 sales, newest 2026-11-21 at $175
-- **CGC 10**: 1 sale, newest 2026-11-22 at $216
+- **PSA 10**: 16 sales, newest 2026-12-15 at $600
+- **PSA 9**: 16 sales, newest 2026-11-21 at $175
+- **PSA 8**: 1 sale, newest 2025-03-27 at $90
+- **PSA 2**: 1 sale, newest 2026-11-16 at $100
+- **CGC 10**: 5 sales, newest 2026-11-22 at $216
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $405
 
 ## 2016 Pokémon Black Star Promo Mythical Pokémon Collection Darkrai #XY114
 `darkrai-star-promo-xy114` · checked 2026-12-23 · https://alt.xyz/itm/c5c28c39-df6a-4e57-afbc-b75c0de9e074/sold, https://alt.xyz/itm/313dec41-6ae7-4ff3-8373-92be3ed35e18/sold
@@ -111106,11 +111109,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-21 at $150
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Rayquaza Ex #034
-`rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34` · checked 2026-12-22 · https://alt.xyz/itm/5a10ea32-af96-49dd-8aa9-bfee1bf61de6/sold
+`rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34` · checked 2026-12-23 · https://alt.xyz/itm/5a10ea32-af96-49dd-8aa9-bfee1bf61de6/sold, https://alt.xyz/itm/5c7d42ba-a0cf-4ba1-a792-69f6f9377096/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-29 at $405
-- **PSA 9**: 1 sale, newest 2026-12-12 at $150
-- **CGC 10**: 1 sale, newest 2026-12-07 at $279
+- **PSA 10**: 16 sales, newest 2026-11-29 at $405
+- **PSA 9**: 7 sales, newest 2026-12-12 at $150
+- **CGC 10**: 5 sales, newest 2026-12-07 at $279
+- **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $285
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Suicune #010
 `suicune-japanese-break-mythical-legendary-dream-shine-collection-10` · checked 2026-12-22 · https://alt.xyz/itm/8d00a1d0-3b69-4213-8223-5060134da531/sold
