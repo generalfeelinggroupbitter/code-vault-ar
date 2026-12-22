@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465716 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465900 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96447,22 +96447,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-03-01 at $175
 
 ## 2015 Pokémon XY Ancient Origins M Sceptile Ex #85
-`m-sceptile-ex-ancient-origins-85` · checked 2026-12-20 · https://alt.xyz/itm/ddc547c2-66c1-412e-b598-dfa826949d19/sold
+`m-sceptile-ex-ancient-origins-85` · checked 2026-12-22 · https://alt.xyz/itm/ddc547c2-66c1-412e-b598-dfa826949d19/sold, https://alt.xyz/itm/0f03fc1f-f771-4ca1-9c67-54d5e1fdee11/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $1,025
-- **PSA 9**: 16 sales, newest 2026-12-19 at $213
-- **PSA 8**: 9 sales, newest 2026-12-13 at $159
-- **PSA 7**: 2 sales, newest 2026-12-08 at $125
-- **PSA 6**: 4 sales, newest 2026-12-12 at $61
-- **PSA 5**: 1 sale, newest 2026-10-13 at $66
-- **PSA 2**: 1 sale, newest 2026-11-13 at $85
-- **PSA 1**: 3 sales, newest 2026-11-26 at $110
-- **CGC 10**: 1 sale, newest 2026-10-04 at $450
-- **CGC 8.5**: 2 sales, newest 2026-11-24 at $135
-- **CGC 8**: 2 sales, newest 2026-11-21 at $100
-- **BGS 8.5**: 1 sale, newest 2026-10-11 at $160
-- **BGS 8**: 2 sales, newest 2026-10-17 at $146
-- **CGC 6**: 1 sale, newest 2026-11-29 at $62
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,025
+- **PSA 9**: 12 sales, newest 2026-12-19 at $213
+- **PSA 8**: 15 sales, newest 2026-12-13 at $159
+- **PSA 7**: 15 sales, newest 2026-12-08 at $125
+- **PSA 6**: 14 sales, newest 2026-12-12 at $61
+- **PSA 5**: 9 sales, newest 2026-11-08 at $48
+- **PSA 2**: 4 sales, newest 2026-12-15 at $41
+- **PSA 1**: 11 sales, newest 2026-11-26 at $110
+- **CGC 10**: 9 sales, newest 2026-10-04 at $450
+- **CGC 9.5**: 1 sale, newest 2026-09-04 at $199
+- **CGC 9**: 2 sales, newest 2026-06-14 at $115
+- **CGC 8.5**: 6 sales, newest 2026-11-24 at $135
+- **CGC 8**: 10 sales, newest 2026-11-21 at $100
+- **CGC 7**: 1 sale, newest 2026-11-01 at $31
+- **BGS 9.5**: 2 sales, newest 2026-02-01 at $445
+- **BGS 9**: 6 sales, newest 2026-08-01 at $159
+- **BGS 8.5**: 4 sales, newest 2026-10-11 at $160
+- **BGS 8**: 3 sales, newest 2026-10-17 at $146
+- **BGS 7.5**: 1 sale, newest 2025-05-26 at $70
+- **BGS Authentic**: 1 sale, newest 2024-07-17 at $30
+- **CGC 4.5**: 1 sale, newest 2026-05-10 at $28
+- **CGC 5.5**: 1 sale, newest 2024-04-07 at $13
+- **CGC 6**: 2 sales, newest 2026-11-29 at $62
+- **CGC 6.5**: 1 sale, newest 2026-03-06 at $37
+- **CGC 7.5**: 3 sales, newest 2026-04-12 at $52
+- **CGC Pristine 10**: 4 sales, newest 2026-10-03 at $1,400
+- **PSA 7.5**: 1 sale, newest 2026-04-26 at $84
+- **PSA 8.5**: 2 sales, newest 2025-10-03 at $181
+- **SGC 7**: 1 sale, newest 2026-02-28 at $75
+- **SGC 9**: 1 sale, newest 2023-09-28 at $24
+- **TAG 5**: 1 sale, newest 2025-12-11 at $46
 
 ## 2015 Pokémon XY Ancient Origins M Tyranitar Ex #43
 `m-tyranitar-ex-ancient-origins-43` · checked 2026-12-20 · https://alt.xyz/itm/2ee0ee10-ef2c-4fdc-b907-c3f1ab7a4e14/sold
@@ -98043,19 +98060,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-27 at $71
 
 ## 2015 Pokémon XY Double Crisis Japanese 1st Edition Team Aqua's Kyogre Ex #6
-`team-aquas-kyogre-ex-japanese-double-crisis-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/96fe7d53-dd62-4b0a-ab87-511a9bd6fba3/sold
+`team-aquas-kyogre-ex-japanese-double-crisis-1st-edition-6` · checked 2026-12-22 · https://alt.xyz/itm/96fe7d53-dd62-4b0a-ab87-511a9bd6fba3/sold, https://alt.xyz/itm/cda19c25-3b2e-41b2-98cb-693f2b5863e0/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $2,283
-- **PSA 9**: 16 sales, newest 2026-12-14 at $825
-- **PSA 8**: 4 sales, newest 2026-12-13 at $375
-- **PSA 7**: 1 sale, newest 2026-11-08 at $395
-- **PSA 6**: 2 sales, newest 2026-12-06 at $300
-- **PSA 5**: 1 sale, newest 2026-12-18 at $203
-- **PSA 1**: 2 sales, newest 2026-12-11 at $180
+- **PSA 10**: 14 sales, newest 2026-12-13 at $2,283
+- **PSA 9**: 13 sales, newest 2026-12-14 at $825
+- **PSA 8**: 16 sales, newest 2026-12-13 at $375
+- **PSA 7**: 12 sales, newest 2026-11-08 at $395
+- **PSA 6**: 12 sales, newest 2026-12-06 at $300
+- **PSA 5**: 4 sales, newest 2026-12-18 at $203
+- **PSA 4**: 1 sale, newest 2022-11-06 at $40
+- **PSA 3**: 2 sales, newest 2026-07-04 at $203
+- **PSA 2**: 1 sale, newest 2022-12-05 at $25
+- **PSA 1**: 11 sales, newest 2026-12-20 at $163
+- **CGC 10**: 11 sales, newest 2026-07-31 at $1,400
+- **CGC 9**: 8 sales, newest 2026-02-10 at $550
 - **CGC 8**: 1 sale, newest 2026-11-08 at $360
-- **BGS 9.5**: 3 sales, newest 2026-10-25 at $818
+- **BGS 9.5**: 8 sales, newest 2026-10-25 at $818
+- **BGS 9**: 1 sale, newest 2026-01-10 at $536
 - **BGS 8**: 2 sales, newest 2026-11-19 at $592
+- **BGS 4**: 1 sale, newest 2025-12-14 at $136
 - **BGS 7.5**: 1 sale, newest 2026-12-11 at $700
+- **CGC 2**: 1 sale, newest 2026-02-24 at $200
+- **CGC 4.5**: 1 sale, newest 2025-11-18 at $250
+- **CGC 6**: 1 sale, newest 2025-10-19 at $252
+- **CGC Authentic**: 4 sales, newest 2026-09-13 at $456
+- **CGC Pristine 10**: 8 sales, newest 2026-10-11 at $3,136
+- **PSA 2.5**: 1 sale, newest 2026-07-15 at $173
 
 ## 2015 Pokémon XY Double Crisis Japanese 1st Edition Team Magma's Groudon Ex #015
 `team-magmas-groudon-ex-japanese-double-crisis-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/50ae945b-c444-461d-8354-6d8c64aff0fe/sold, https://alt.xyz/itm/89c36ef5-953b-4047-8cdc-f68227daecf7/sold

@@ -12113,3 +12113,5 @@ rayquaza-ex-japanese-emerald-break-1st-edition-85 | ONEREAD-DONE | 2026-12-22 | 
 team-aquas-kyogre-ex-double-crisis-portuguese-6 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 16 grades
 groudon-ex-primal-clash-85 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 30 grades
 rayquaza-ex-roaring-skies-75 | ONEREAD-DONE | 2026-12-22 | replaced 74 sales (last 12 months + Alt's span per grade) with 173 from Alt; pop 38 grades
+m-sceptile-ex-ancient-origins-85 | ONEREAD-DONE | 2026-12-22 | replaced 61 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 36 grades
+team-aquas-kyogre-ex-japanese-double-crisis-1st-edition-6 | ONEREAD-DONE | 2026-12-22 | replaced 49 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 38 grades
