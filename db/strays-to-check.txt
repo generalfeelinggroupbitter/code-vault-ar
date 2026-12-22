@@ -3205,3 +3205,6 @@ espeon-ex-breakpoint-52 | CGC 8 | $3 | 2024-12-08 | Alt-reported eBay (auction) 
 espeon-ex-breakpoint-52 | PSA 7 | $6 | 2024-07-30 | Alt-reported eBay (auction) | grade median $31 | OPEN
 gardevoir-ex-steam-siege-116 | CGC 8.5 | $20 | 2025-02-04 | Alt-reported eBay (best offer) | grade median $116 | OPEN
 gardevoir-ex-steam-siege-116 | CGC 9.5 | $37 | 2024-12-16 | Alt-reported eBay (auction) | grade median $150 | OPEN
+swirlix-generations-rc19 | PSA 9 | $5 | 2025-03-22 | Alt-reported eBay (auction) | grade median $25 | OPEN
+swirlix-generations-rc19 | CGC 9.5 | $5 | 2025-02-21 | Alt-reported eBay (auction) | grade median $45 | OPEN
+swirlix-generations-rc19 | PSA 9 | $2 | 2024-07-09 | Alt-reported eBay (auction) | grade median $25 | OPEN

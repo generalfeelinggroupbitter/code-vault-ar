@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 503250 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 503338 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104344,10 +104344,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 7 sales, newest 2026-07-08 at $5,100
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Toys R US Gx Starter Mimikyu #009
-`mimikyu-japanese-promo-9` · checked 2026-12-22 · https://alt.xyz/itm/ac2e28cc-8e2e-4a77-9017-42186727e44d/sold
+`mimikyu-japanese-promo-9` · checked 2026-12-23 · https://alt.xyz/itm/ac2e28cc-8e2e-4a77-9017-42186727e44d/sold, https://alt.xyz/itm/96f31e01-aea7-4119-8af0-2987f5dcd6c4/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $4,050
-- **PSA 9**: 1 sale, newest 2026-11-27 at $790
+- **PSA 10**: 16 sales, newest 2026-12-20 at $4,050
+- **PSA 9**: 2 sales, newest 2026-11-27 at $790
+- **CGC 10**: 3 sales, newest 2026-09-15 at $1,200
 
 ## 2016 Pokémon Sun and Moon Special Set Holo Pikachu #003SMP
 `pikachu-special-set-holo-3` · checked 2026-12-22 · https://alt.xyz/itm/043ee3da-e72a-4ca1-ad5e-73a1a6837e86/sold
@@ -107822,10 +107823,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-06-21 at $4
 
 ## 2016 Pokémon XY Generations Radiant Collection Swirlix #RC19
-`swirlix-generations-rc19` · checked 2026-12-22 · https://alt.xyz/itm/38ca19b2-13c7-4f55-90f6-401198c4a2c2/sold
+`swirlix-generations-rc19` · checked 2026-12-23 · https://alt.xyz/itm/38ca19b2-13c7-4f55-90f6-401198c4a2c2/sold, https://alt.xyz/itm/47e648fe-2e12-4f1c-a684-f097f5cb8824/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $4,032
-- **PSA 9**: 2 sales, newest 2026-11-01 at $150
+- **PSA 10**: 11 sales, newest 2026-10-29 at $4,032
+- **PSA 9**: 16 sales, newest 2026-11-01 at $150
+- **PSA 8**: 16 sales, newest 2026-12-20 at $45
+- **PSA 7**: 8 sales, newest 2026-11-11 at $20
+- **PSA 6**: 2 sales, newest 2024-08-24 at $5
+- **PSA 5**: 1 sale, newest 2025-10-21 at $10
+- **CGC 10**: 1 sale, newest 2025-02-19 at $18
+- **CGC 9.5**: 3 sales, newest 2026-10-26 at $45
+- **CGC 9**: 6 sales, newest 2026-11-12 at $11
+- **CGC 8.5**: 5 sales, newest 2026-11-20 at $81
+- **CGC 7**: 1 sale, newest 2025-12-21 at $7
+- **CGC 7.5**: 2 sales, newest 2026-08-09 at $10
+- **CGC Authentic**: 4 sales, newest 2026-08-16 at $10
 
 ## 2016 Pokémon XY Generations Radiant Collection Sylveon Ex #RC21
 `sylveon-ex-generations-radiant-collection-rc21` · checked 2026-12-23 · https://alt.xyz/itm/1bf0d1ba-b606-48e9-99d9-ba3ff3e2da11/sold, https://alt.xyz/itm/d0c44e71-0b1b-47d5-bb07-32cf75c81cb9/sold
