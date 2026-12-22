@@ -12783,3 +12783,5 @@ samurott-boundaries-crossed-holo-41 | ONEREAD-DONE | 2026-12-23 | replaced 2 sal
 ditto-japanese-cold-flare-bw6-orange-holo-42 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
 blastoise-japanese-cold-flare-14 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 7 grades
 hydreigon-legendary-treasures-holo-99 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 16 grades
+giratina-plasma-storm-holo-62 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 22 grades
+reshiram-legendary-treasures-reverse-holo-28 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 16 grades

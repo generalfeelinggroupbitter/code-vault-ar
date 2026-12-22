@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490488 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490522 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84879,13 +84879,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-12-14 at $48
 
 ## 2013 Plasma Storm English Cr. Ice Holo Plasma Shadow Theme Deck Giratina #62
-`giratina-plasma-storm-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/3305ddf2-7ba5-4b8f-8f7d-b8f7f2d27fef/sold
+`giratina-plasma-storm-holo-62` · checked 2026-12-23 · https://alt.xyz/itm/3305ddf2-7ba5-4b8f-8f7d-b8f7f2d27fef/sold, https://alt.xyz/itm/1ba64107-d1ec-4be7-bf66-905ec5a9fa9c/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-11 at $650
-- **PSA 7**: 1 sale, newest 2026-12-08 at $370
+- **PSA 9**: 3 sales, newest 2026-07-22 at $1,000
+- **PSA 8**: 8 sales, newest 2026-11-11 at $650
+- **PSA 7**: 5 sales, newest 2026-12-09 at $166
 - **PSA 2**: 1 sale, newest 2026-10-11 at $81
+- **CGC 8.5**: 1 sale, newest 2024-06-14 at $20
 - **CGC 8**: 1 sale, newest 2026-10-07 at $145
+- **CGC 6**: 1 sale, newest 2026-03-01 at $12
 - **CGC 6.5**: 2 sales, newest 2026-12-08 at $70
+- **CGC Authentic**: 4 sales, newest 2026-06-19 at $29
 
 ## 2013 Pokémon Black & White Legendary Treasures Cosmos-Mega Lucario Lucario #80
 `lucario-legendary-treasures-cosmos-80` · checked 2026-12-21 · https://alt.xyz/itm/cacfc62e-2125-46b1-bd74-afccb196567c/sold, https://alt.xyz/itm/28e57e5b-e15f-42d6-94e9-2c31455f3b16/sold
@@ -86319,12 +86323,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-06 at $300
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Reshiram #28
-`reshiram-legendary-treasures-reverse-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/3a810109-61ca-4b41-8b8c-f2c572d70979/sold
+`reshiram-legendary-treasures-reverse-holo-28` · checked 2026-12-23 · https://alt.xyz/itm/3a810109-61ca-4b41-8b8c-f2c572d70979/sold, https://alt.xyz/itm/52a91407-1023-45fd-83de-5db90097c62b/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-24 at $499
-- **CGC 9.5**: 1 sale, newest 2026-12-11 at $300
-- **CGC 9**: 2 sales, newest 2026-11-16 at $126
-- **CGC 7.5**: 1 sale, newest 2026-10-06 at $85
+- **PSA 10**: 3 sales, newest 2025-06-15 at $930
+- **PSA 9**: 4 sales, newest 2025-09-26 at $36
+- **PSA 8**: 4 sales, newest 2026-10-24 at $499
+- **PSA 6**: 1 sale, newest 2023-10-29 at $4
+- **CGC 9.5**: 3 sales, newest 2026-12-11 at $300
+- **CGC 9**: 3 sales, newest 2026-11-16 at $126
+- **CGC 7.5**: 2 sales, newest 2026-10-06 at $85
 
 ## 2013 Pokémon Black and White Legendary Treasures Terrakion #84
 `terrakion-legendary-treasures-84` · checked 2026-12-21 · https://alt.xyz/itm/fda15a50-59db-404a-be82-fe0a724a267b/sold, https://alt.xyz/itm/40b9ae2b-24fd-4b01-9c0e-1c6453b719b5/sold
