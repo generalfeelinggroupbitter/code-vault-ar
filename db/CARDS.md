@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467772 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467883 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94803,15 +94803,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-24 at $106
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Primal Groudon Ex #94
-`primal-groudon-ex-japanese-bandit-ring-1st-edition-94` · checked 2026-12-20 · https://alt.xyz/itm/cccec104-adcf-41e8-84ef-3e9899ecf757/sold
+`primal-groudon-ex-japanese-bandit-ring-1st-edition-94` · checked 2026-12-22 · https://alt.xyz/itm/cccec104-adcf-41e8-84ef-3e9899ecf757/sold, https://alt.xyz/itm/31abf830-e37e-4a70-8f01-420f94acc74f/sold
 
 - **PSA 10**: 13 sales, newest 2026-12-06 at $800
-- **PSA 9**: 7 sales, newest 2026-12-13 at $338
-- **PSA 8**: 1 sale, newest 2026-10-28 at $260
-- **PSA 7**: 1 sale, newest 2026-10-08 at $226
-- **PSA 5**: 1 sale, newest 2026-12-05 at $145
-- **CGC 10**: 2 sales, newest 2026-12-13 at $460
-- **BGS 10**: 1 sale, newest 2026-10-15 at $1,502
+- **PSA 9**: 16 sales, newest 2026-12-13 at $338
+- **PSA 8**: 10 sales, newest 2026-10-28 at $260
+- **PSA 7**: 2 sales, newest 2026-10-08 at $226
+- **PSA 6**: 3 sales, newest 2026-08-08 at $133
+- **PSA 5**: 5 sales, newest 2026-12-05 at $145
+- **PSA 4**: 2 sales, newest 2024-12-06 at $40
+- **CGC 10**: 7 sales, newest 2026-12-13 at $460
+- **CGC 9**: 1 sale, newest 2025-06-04 at $150
+- **CGC 8.5**: 2 sales, newest 2026-02-15 at $163
+- **CGC 7**: 1 sale, newest 2024-04-28 at $47
+- **BGS 10**: 2 sales, newest 2026-10-15 at $1,502
+- **BGS 9.5**: 8 sales, newest 2026-07-27 at $1,125
+- **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $1,223
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Primal Kyogre Ex #93
 `primal-kyogre-ex-japanese-bandit-ring-1st-edition-93` · checked 2026-12-20 · https://alt.xyz/itm/5f7e0d69-974e-4fb8-8eea-cfa2b6ad0e96/sold
@@ -97109,13 +97116,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-07-27 at $398
 
 ## 2015 Pokémon XY Black Star Promo Latios #XY65
-`latios-star-promo-xy65` · checked 2026-12-20 · https://alt.xyz/itm/f50a038b-9614-4c7f-99c2-126b9a9b45de/sold
+`latios-star-promo-xy65` · checked 2026-12-22 · https://alt.xyz/itm/f50a038b-9614-4c7f-99c2-126b9a9b45de/sold, https://alt.xyz/itm/23f8f04b-935e-4af2-baae-16a7adcfd27f/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-11 at $1,500
-- **PSA 8**: 1 sale, newest 2026-12-04 at $240
-- **PSA 6**: 1 sale, newest 2026-12-13 at $65
-- **CGC 8**: 1 sale, newest 2026-10-19 at $69
-- **CGC 7**: 1 sale, newest 2026-10-28 at $75
+- **PSA 10**: 2 sales, newest 2022-01-17 at $400
+- **PSA 9**: 13 sales, newest 2026-12-11 at $1,500
+- **PSA 8**: 16 sales, newest 2026-12-04 at $240
+- **PSA 7**: 8 sales, newest 2026-08-09 at $90
+- **PSA 6**: 3 sales, newest 2026-12-13 at $65
+- **PSA 5**: 2 sales, newest 2026-12-12 at $37
+- **PSA 4**: 1 sale, newest 2025-05-11 at $3
+- **CGC 9**: 1 sale, newest 2025-07-16 at $21
+- **CGC 8.5**: 2 sales, newest 2026-01-17 at $50
+- **CGC 8**: 4 sales, newest 2026-10-19 at $69
+- **CGC 7**: 2 sales, newest 2026-10-28 at $75
+- **CGC 4**: 1 sale, newest 2025-11-16 at $8
+- **CGC 5.5**: 2 sales, newest 2026-05-16 at $12
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $22
+- **CGC 7.5**: 4 sales, newest 2026-10-04 at $44
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $14
 
 ## 2015 Pokémon XY Black Star Promo Latios #XY79
 `latios-star-promo-xy79` · checked 2026-12-22 · https://alt.xyz/itm/4a129ce0-ecfe-4c58-9e15-cdc252040fc8/sold, https://alt.xyz/itm/1c07b7c3-3289-429e-8ffd-5d5614beed47/sold
