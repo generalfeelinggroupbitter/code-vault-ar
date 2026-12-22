@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 514650 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 514709 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105282,9 +105282,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6.5**: 1 sale, newest 2026-10-15 at $5,400
 
 ## 2016 Pokémon XY Black Star Promo Mega Beedrill Ex Premium Collection Holo Beedrill Ex #XY157
-`beedrill-ex-star-promo-holo-xy157` · checked 2026-12-22 · https://alt.xyz/itm/03f869cb-26a0-48a8-b80c-2db3f15b4ee6/sold
+`beedrill-ex-star-promo-holo-xy157` · checked 2026-12-23 · https://alt.xyz/itm/03f869cb-26a0-48a8-b80c-2db3f15b4ee6/sold, https://alt.xyz/itm/526b9412-2ad4-4716-98fd-ff5aab4dba45/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $1,200
+- **PSA 10**: 15 sales, newest 2026-11-08 at $1,200
+- **PSA 9**: 4 sales, newest 2026-03-07 at $18
+- **PSA 8**: 1 sale, newest 2026-02-08 at $40
+- **PSA 7**: 3 sales, newest 2026-10-31 at $15
+- **PSA 6**: 1 sale, newest 2026-06-14 at $11
+- **PSA 5**: 1 sale, newest 2025-12-18 at $10
+- **PSA 4**: 2 sales, newest 2026-05-11 at $10
+- **PSA 3**: 1 sale, newest 2026-02-25 at $8
 
 ## 2016 Pokémon XY Black Star Promo Mythical Collection Holo Keldeo #XY118
 `keldeo-star-promo-holo-xy118` · checked 2026-12-23 · https://alt.xyz/itm/9bd99cfc-99bd-4d83-a0ed-fb79612fbcd6/sold, https://alt.xyz/itm/cf3b5d1b-4f13-414e-991f-699783d73c55/sold
@@ -109805,11 +109812,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $2,125
 
 ## 2016 Pokémon XY Promo Japanese Uniqlo Tshirt Campaign Charizard Ex #213XYP
-`charizard-ex-japanese-promo-213` · checked 2026-12-22 · https://alt.xyz/itm/aa44c87c-20d4-4cc9-958a-54a2c837eb51/sold
+`charizard-ex-japanese-promo-213` · checked 2026-12-23 · https://alt.xyz/itm/aa44c87c-20d4-4cc9-958a-54a2c837eb51/sold, https://alt.xyz/itm/7a10f8de-f15d-4b94-a683-199a59c161a0/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-18 at $862
-- **PSA 9**: 2 sales, newest 2026-12-12 at $193
-- **PSA 1**: 1 sale, newest 2026-11-07 at $125
+- **PSA 10**: 16 sales, newest 2026-11-08 at $1,000
+- **PSA 9**: 9 sales, newest 2026-12-12 at $193
+- **PSA 8**: 2 sales, newest 2026-04-02 at $200
+- **PSA 7**: 3 sales, newest 2026-09-20 at $14
+- **PSA 6**: 1 sale, newest 2023-10-29 at $20
+- **PSA 1**: 2 sales, newest 2026-11-07 at $125
+- **CGC 9.5**: 1 sale, newest 2026-03-11 at $139
+- **CGC 8**: 1 sale, newest 2026-01-25 at $24
+- **CGC 7**: 1 sale, newest 2023-12-01 at $56
+- **BGS 4.5**: 1 sale, newest 2023-11-19 at $20
+- **CGC 5**: 1 sale, newest 2026-01-28 at $26
+- **CGC 6.5**: 2 sales, newest 2026-10-25 at $25
+- **CGC 7.5**: 2 sales, newest 2026-07-08 at $41
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $22
 
 ## 2016 Pokémon XY Promo Japanese Water Psychic Battle Strength Set Vaporeon Ex #194XYP
 `vaporeon-ex-japanese-promo-194` · checked 2026-12-22 · https://alt.xyz/itm/f508b81a-7ec9-40f7-9d5d-e377bbbe31ee/sold
