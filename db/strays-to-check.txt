@@ -3171,3 +3171,11 @@ darkrai-ex-breakpoint-118 | CGC 8.5 | $10 | 2024-06-18 | Alt-reported eBay (auct
 darkrai-ex-breakpoint-118 | CGC 10 | $61 | 2024-02-25 | Alt-reported eBay (auction) | grade median $366 | OPEN
 darkrai-ex-breakpoint-118 | PSA 6 | $11 | 2022-09-03 | Alt-reported eBay (auction) | grade median $48 | OPEN
 gyarados-ex-breakpoint-114 | PSA 5 | $5 | 2025-07-15 | Alt-reported eBay (auction) | grade median $44 | OPEN
+gyarados-ex-breakpoint-123 | BGS 7 | $22 | 2023-12-24 | Alt-reported eBay (auction) | grade median $147 | OPEN
+gyarados-ex-breakpoint-123 | PSA 3 | $16 | 2023-06-26 | Alt-reported eBay (auction) | grade median $85 | OPEN
+gyarados-ex-breakpoint-123 | BGS 8.5 | $32 | 2023-05-21 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $209 | OPEN
+sylveon-ex-generations-radiant-collection-rc21 | CGC 8 | $6 | 2024-05-30 | Alt-reported eBay (auction) | grade median $34 | OPEN
+sylveon-ex-generations-radiant-collection-rc21 | CGC 7.5 | $7 | 2024-05-14 | Alt-reported eBay (auction) | grade median $38 | OPEN
+sylveon-ex-generations-radiant-collection-rc21 | CGC 10 | $34 | 2024-01-14 | Alt-reported eBay (auction) | grade median $385 | OPEN
+sylveon-ex-generations-radiant-collection-rc21 | BGS 8.5 | $8 | 2023-04-02 | Alt-reported eBay (auction) | grade median $63 | OPEN
+sylveon-ex-generations-radiant-collection-rc21 | PSA 5 | $10 | 2022-05-23 | Alt-reported eBay (auction) | grade median $48 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 500370 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 500712 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105893,27 +105893,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-12-15 at $300
 
 ## 2016 Pokémon XY Breakpoint Secret Rare Gyarados Ex #123
-`gyarados-ex-breakpoint-123` · checked 2026-12-22 · https://alt.xyz/itm/2835138a-7680-4934-b3f9-f68225e0e28b/sold
+`gyarados-ex-breakpoint-123` · checked 2026-12-23 · https://alt.xyz/itm/2835138a-7680-4934-b3f9-f68225e0e28b/sold, https://alt.xyz/itm/df12d14f-5483-4f73-8dee-b9c908bdc3c6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $3,240
+- **PSA 10**: 14 sales, newest 2026-12-16 at $3,700
 - **PSA 9**: 16 sales, newest 2026-12-21 at $441
-- **PSA 8**: 16 sales, newest 2026-12-15 at $270
-- **PSA 7**: 11 sales, newest 2026-12-13 at $152
-- **PSA 6**: 14 sales, newest 2026-12-15 at $141
-- **PSA 5**: 5 sales, newest 2026-12-21 at $180
-- **PSA 3**: 1 sale, newest 2026-12-21 at $120
-- **PSA 1**: 8 sales, newest 2026-12-06 at $200
-- **CGC 10**: 10 sales, newest 2026-12-20 at $810
-- **CGC 9.5**: 3 sales, newest 2026-11-02 at $750
-- **CGC 9**: 6 sales, newest 2026-12-09 at $350
-- **CGC 8.5**: 4 sales, newest 2026-12-15 at $239
-- **CGC 8**: 4 sales, newest 2026-12-20 at $132
-- **BGS 9.5**: 3 sales, newest 2026-11-14 at $2,600
-- **BGS 9**: 1 sale, newest 2026-10-09 at $400
-- **BGS 8.5**: 3 sales, newest 2026-12-07 at $225
+- **PSA 8**: 15 sales, newest 2026-12-15 at $270
+- **PSA 7**: 10 sales, newest 2026-12-13 at $152
+- **PSA 6**: 16 sales, newest 2026-12-19 at $115
+- **PSA 5**: 16 sales, newest 2026-12-21 at $180
+- **PSA 4**: 16 sales, newest 2026-11-29 at $70
+- **PSA 3**: 13 sales, newest 2026-12-21 at $120
+- **PSA 2**: 10 sales, newest 2026-11-29 at $82
+- **PSA 1**: 14 sales, newest 2026-12-06 at $200
+- **CGC 10**: 16 sales, newest 2026-12-20 at $810
+- **CGC 9.5**: 9 sales, newest 2026-11-02 at $750
+- **CGC 9**: 16 sales, newest 2026-12-09 at $350
+- **CGC 8.5**: 15 sales, newest 2026-12-15 at $239
+- **CGC 8**: 15 sales, newest 2026-10-18 at $200
+- **CGC 7**: 10 sales, newest 2026-08-16 at $132
+- **BGS 10**: 3 sales, newest 2024-03-07 at $615
+- **BGS 9.5**: 13 sales, newest 2026-11-14 at $2,600
+- **BGS 9**: 15 sales, newest 2026-10-09 at $400
+- **BGS 8.5**: 14 sales, newest 2026-12-07 at $225
+- **BGS 8**: 4 sales, newest 2026-07-23 at $186
+- **BGS 5.5**: 1 sale, newest 2023-03-10 at $19
+- **BGS 6.5**: 1 sale, newest 2024-07-07 at $26
+- **BGS 7**: 3 sales, newest 2026-06-16 at $165
+- **BGS 7.5**: 2 sales, newest 2026-08-03 at $130
 - **CGC 4.5**: 1 sale, newest 2026-12-14 at $140
-- **CGC 6**: 1 sale, newest 2026-10-18 at $150
-- **CGC 7.5**: 2 sales, newest 2026-12-01 at $165
+- **CGC 5**: 3 sales, newest 2026-08-22 at $150
+- **CGC 5.5**: 6 sales, newest 2026-10-25 at $106
+- **CGC 6**: 3 sales, newest 2026-10-18 at $150
+- **CGC 6.5**: 4 sales, newest 2026-11-13 at $110
+- **CGC 7.5**: 13 sales, newest 2026-12-01 at $165
+- **CGC Authentic**: 5 sales, newest 2026-12-06 at $204
+- **CGC Pristine 10**: 7 sales, newest 2026-07-19 at $3,175
+- **PSA 1.5**: 1 sale, newest 2026-09-02 at $170
+- **PSA 8.5**: 3 sales, newest 2025-09-12 at $330
+- **PSA Authentic**: 2 sales, newest 2026-06-05 at $1,611
+- **SGC 10**: 2 sales, newest 2023-01-04 at $125
+- **SGC 7**: 1 sale, newest 2026-05-06 at $132
+- **SGC 8**: 1 sale, newest 2023-08-26 at $31
+- **SGC 9**: 3 sales, newest 2025-09-04 at $350
+- **SGC 9.5**: 1 sale, newest 2022-02-21 at $95
 
 ## 2016 Pokémon XY Breakpoint Skyla #122
 `skyla-breakpoint-122` · checked 2026-12-22 · https://alt.xyz/itm/1a4ef24e-2686-445a-bafc-5461be27cceb/sold
@@ -107437,14 +107459,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-01 at $150
 
 ## 2016 Pokémon XY Generations Radiant Collection Sylveon Ex #RC21
-`sylveon-ex-generations-radiant-collection-rc21` · checked 2026-12-22 · https://alt.xyz/itm/1bf0d1ba-b606-48e9-99d9-ba3ff3e2da11/sold
+`sylveon-ex-generations-radiant-collection-rc21` · checked 2026-12-23 · https://alt.xyz/itm/1bf0d1ba-b606-48e9-99d9-ba3ff3e2da11/sold, https://alt.xyz/itm/d0c44e71-0b1b-47d5-bb07-32cf75c81cb9/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $2,275
+- **PSA 10**: 13 sales, newest 2026-12-16 at $2,275
 - **PSA 9**: 16 sales, newest 2026-12-18 at $295
-- **PSA 8**: 16 sales, newest 2026-11-24 at $125
-- **CGC 10**: 2 sales, newest 2026-11-26 at $460
-- **CGC 9**: 5 sales, newest 2026-11-29 at $118
-- **BGS 9**: 1 sale, newest 2026-10-10 at $303
+- **PSA 8**: 12 sales, newest 2026-11-29 at $103
+- **PSA 7**: 14 sales, newest 2026-12-21 at $75
+- **PSA 6**: 14 sales, newest 2026-12-10 at $55
+- **PSA 5**: 6 sales, newest 2026-09-02 at $46
+- **PSA 4**: 5 sales, newest 2026-07-19 at $40
+- **PSA 3**: 3 sales, newest 2026-06-11 at $53
+- **PSA 2**: 1 sale, newest 2026-05-09 at $28
+- **PSA 1**: 6 sales, newest 2026-10-27 at $113
+- **CGC 10**: 8 sales, newest 2026-11-26 at $460
+- **CGC 9.5**: 1 sale, newest 2024-03-24 at $29
+- **CGC 9**: 14 sales, newest 2026-11-30 at $81
+- **CGC 8.5**: 14 sales, newest 2026-11-27 at $85
+- **CGC 8**: 15 sales, newest 2026-12-08 at $39
+- **CGC 7**: 1 sale, newest 2025-11-23 at $35
+- **BGS 9**: 3 sales, newest 2026-10-10 at $303
+- **BGS 8.5**: 5 sales, newest 2026-09-28 at $72
+- **BGS 8**: 1 sale, newest 2026-11-07 at $72
+- **CGC 4.5**: 1 sale, newest 2025-09-21 at $25
+- **CGC 5.5**: 1 sale, newest 2026-03-14 at $35
+- **CGC 6**: 2 sales, newest 2026-12-13 at $38
+- **CGC 6.5**: 2 sales, newest 2025-11-30 at $33
+- **CGC 7.5**: 10 sales, newest 2026-12-11 at $85
+- **CGC Authentic**: 7 sales, newest 2026-10-22 at $34
+- **PSA 1.5**: 1 sale, newest 2026-06-21 at $100
+- **PSA Authentic**: 3 sales, newest 2024-12-03 at $78
 
 ## 2016 Pokémon XY Generations Radiant Collection Sylveon Ex #RC32
 `sylveon-ex-generations-rc32` · checked 2026-12-23 · https://alt.xyz/itm/33ed9d04-b193-4efb-8878-bb0a92d5ded0/sold, https://alt.xyz/itm/1c653c54-b94f-4021-8a19-79a39d9d89a1/sold

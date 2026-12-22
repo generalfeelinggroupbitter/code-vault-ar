@@ -12913,3 +12913,5 @@ lillie-japanese-collection-66 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (l
 giratina-star-promo-prerelease-sm151 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
 darkrai-ex-breakpoint-118 | ONEREAD-DONE | 2026-12-23 | replaced 53 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 34 grades
 gyarados-ex-breakpoint-114 | ONEREAD-DONE | 2026-12-23 | replaced 58 sales (last 12 months + Alt's span per grade) with 188 from Alt; pop 40 grades
+gyarados-ex-breakpoint-123 | ONEREAD-DONE | 2026-12-23 | replaced 125 sales (last 12 months + Alt's span per grade) with 333 from Alt; pop 48 grades
+sylveon-ex-generations-radiant-collection-rc21 | ONEREAD-DONE | 2026-12-23 | replaced 45 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 38 grades
