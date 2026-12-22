@@ -12450,3 +12450,5 @@ ho-oh-ex-japanese-rage-of-broken-heavens-1st-edition-68 | ONEREAD-DONE | 2026-12
 sceptile-japanese-card-game-m-master-deck-speed-style-build-box-3 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 2 grades
 sableye-japanese-bandit-ring-1st-edition-44 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 9 grades
 sceptile-ex-japanese-bandit-ring-1st-edition-8 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 8 grades
+vulpix-japanese-promo-110 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 4 grades
+togekiss-japanese-6-emerald-break-39 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 11 grades

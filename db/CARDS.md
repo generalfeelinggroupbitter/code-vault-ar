@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477189 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477224 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96037,10 +96037,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-09-04 at $19
 
 ## 2015 Pokémon Japanese XY Promo Pokémon Card Gym Pack Vulpix #110
-`vulpix-japanese-promo-110` · checked 2026-12-20 · https://alt.xyz/itm/a09fe9d3-a1e2-4ccb-9f29-4b9da507a3b3/sold
+`vulpix-japanese-promo-110` · checked 2026-12-22 · https://alt.xyz/itm/a09fe9d3-a1e2-4ccb-9f29-4b9da507a3b3/sold, https://alt.xyz/itm/a6f5e9d3-35ea-4725-b9bd-85bc3b1bf7a8/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-08 at $145
-- **PSA 9**: 1 sale, newest 2026-10-20 at $55
+- **PSA 10**: 14 sales, newest 2026-12-08 at $145
+- **PSA 9**: 8 sales, newest 2026-11-19 at $27
+- **PSA 8**: 3 sales, newest 2026-03-10 at $45
+- **PSA 7**: 3 sales, newest 2026-06-08 at $34
 
 ## 2015 Pokémon Japanese XY Promo Pokémon Card Gym Tyranitar #287
 `tyranitar-japanese-promo-287` · checked 2026-12-22 · https://alt.xyz/itm/947cb882-12b7-4be0-9e8c-4fef16f4bfe2/sold, https://alt.xyz/itm/4133e308-19fa-4028-b1f0-dd7f75cad9e8/sold
@@ -96835,10 +96837,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-13 at $103
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Togekiss #39
-`togekiss-japanese-6-emerald-break-39` · checked 2026-12-20 · https://alt.xyz/itm/9179c399-1429-4c11-aead-4d5b41de4a01/sold
+`togekiss-japanese-6-emerald-break-39` · checked 2026-12-22 · https://alt.xyz/itm/9179c399-1429-4c11-aead-4d5b41de4a01/sold, https://alt.xyz/itm/4c1f1b06-6d6d-430f-b743-8f4543809af5/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $145
+- **PSA 10**: 9 sales, newest 2026-10-18 at $145
 - **PSA 9**: 1 sale, newest 2026-12-12 at $111
+- **PSA 8**: 1 sale, newest 2026-10-18 at $21
+- **CGC 10**: 2 sales, newest 2025-08-10 at $14
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC 7**: 2 sales, newest 2026-09-08 at $11
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Winona #88
 `winona-japanese-6-emerald-break-88` · checked 2026-12-22 · https://alt.xyz/itm/a73c35ed-cc83-4fad-9181-94982707300c/sold, https://alt.xyz/itm/f892cf6e-f96c-4a95-bca0-be11aee602d4/sold
