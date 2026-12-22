@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476833 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476863 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95053,10 +95053,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-27 at $50
 
 ## 2015 Pokémon Bandit Ring Japanese Holo Entei #15
-`entei-japanese-bandit-ring-holo-15` · checked 2026-12-20 · https://alt.xyz/itm/07d63bcd-a837-42e7-9262-bf44d5d4109c/sold
+`entei-japanese-bandit-ring-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/07d63bcd-a837-42e7-9262-bf44d5d4109c/sold, https://alt.xyz/itm/9d0f3f03-6cbb-4dc2-af42-e418ba3f6189/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $158
-- **PSA 9**: 1 sale, newest 2026-10-31 at $68
+- **PSA 10**: 15 sales, newest 2026-11-30 at $158
+- **PSA 9**: 5 sales, newest 2026-10-31 at $68
+- **CGC 10**: 2 sales, newest 2026-12-13 at $31
+- **CGC Pristine 10**: 2 sales, newest 2026-10-27 at $325
 
 ## 2015 Pokémon Bandit Ring Japanese Holo Gyarados #021
 `gyarados-japanese-bandit-ring-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/593c8435-1960-48e8-8208-ca7f36c23bdb/sold, https://alt.xyz/itm/8ae6bc8d-2502-447d-be7b-0ba2623b23ea/sold
@@ -96834,9 +96836,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-03-08 at $7
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Vivillon #8
-`vivillon-japanese-8-blue-shock-first-8` · checked 2026-12-20 · https://alt.xyz/itm/7bde1335-2ad1-4bd1-8a8b-b5048d297d79/sold
+`vivillon-japanese-8-blue-shock-first-8` · checked 2026-12-22 · https://alt.xyz/itm/7bde1335-2ad1-4bd1-8a8b-b5048d297d79/sold, https://alt.xyz/itm/6e41f4a0-3180-4e45-a22b-971b2c061f17/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $160
+- **PSA 10**: 4 sales, newest 2026-12-08 at $160
+- **PSA 9**: 2 sales, newest 2026-10-05 at $15
+- **CGC 10**: 4 sales, newest 2026-11-25 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-09-12 at $49
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Xerneas #44
 `xerneas-japanese-8-blue-shock-first-44` · checked 2026-12-20 · https://alt.xyz/itm/40ca1e7e-4564-48fb-84c1-748111c61c85/sold
