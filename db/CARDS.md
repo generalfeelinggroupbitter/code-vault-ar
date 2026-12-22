@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474607 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474683 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96257,10 +96257,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-10 at $110
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Cubone #34
-`cubone-japanese-red-flash-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/7dd1e20d-aeb3-4d11-8ac9-0948d0a5fcfd/sold
+`cubone-japanese-red-flash-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/7dd1e20d-aeb3-4d11-8ac9-0948d0a5fcfd/sold, https://alt.xyz/itm/c94ddad0-1bb5-48d1-b57c-1f98870af770/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-22 at $199
-- **PSA 9**: 1 sale, newest 2026-11-15 at $58
+- **PSA 10**: 16 sales, newest 2026-11-22 at $199
+- **PSA 9**: 9 sales, newest 2026-11-15 at $58
+- **CGC 10**: 1 sale, newest 2026-04-06 at $150
+- **CGC 8**: 2 sales, newest 2025-09-21 at $8
+- **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $98
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese M Houndoom Ex #61
 `m-houndoom-ex-japanese-red-flash-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/ed3550ac-1909-45b8-af35-71456bcaa694/sold, https://alt.xyz/itm/b52d4972-1775-40bf-9f1b-5eb8b584a801/sold
@@ -98301,10 +98304,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-04-05 at $7
 
 ## 2015 Pokémon XY Breakthrough Florges Break #104
-`florges-break-breakthrough-104` · checked 2026-12-20 · https://alt.xyz/itm/65b8a6df-b26d-4519-b29c-78e04a5530e8/sold
+`florges-break-breakthrough-104` · checked 2026-12-22 · https://alt.xyz/itm/65b8a6df-b26d-4519-b29c-78e04a5530e8/sold, https://alt.xyz/itm/4e56ed3b-e5c6-4e0c-9cad-9f9f41d3512a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $250
-- **CGC 10**: 1 sale, newest 2026-12-13 at $100
+- **PSA 10**: 14 sales, newest 2026-12-15 at $250
+- **PSA 9**: 15 sales, newest 2026-10-14 at $35
+- **PSA 8**: 8 sales, newest 2026-11-08 at $35
+- **PSA 7**: 2 sales, newest 2026-10-10 at $30
+- **PSA 6**: 2 sales, newest 2023-06-22 at $1
+- **PSA 5**: 1 sale, newest 2026-01-11 at $11
+- **CGC 10**: 3 sales, newest 2026-12-13 at $100
+- **CGC 9**: 3 sales, newest 2026-08-03 at $10
+- **CGC 8.5**: 4 sales, newest 2026-09-16 at $14
+- **CGC 7**: 2 sales, newest 2026-09-20 at $20
+- **CGC 3.5**: 3 sales, newest 2024-09-12 at $4
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $11
 
 ## 2015 Pokémon XY Breakthrough Holo Gengar #60
 `gengar-breakthrough-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/65264b83-5c03-4fc8-a88b-9ae04bccbf77/sold, https://alt.xyz/itm/407b483e-6f40-414f-a2c6-777a3debe9e0/sold, https://alt.xyz/itm/0a5a009f-c44e-401b-bc50-b21c364cc1a4/sold
