@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467733 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467772 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94403,9 +94403,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-11 at $131
 
 ## 2015 Bandit Ring - Xy7 Japanese Super Rare Holo Tyranitar Ex #89
-`tyranitar-ex-japanese-bandit-ring-xy7-holo-89` · checked 2026-12-20 · https://alt.xyz/itm/21642b6c-c0f7-4c29-8a88-c5a6ab6e4776/sold
+`tyranitar-ex-japanese-bandit-ring-xy7-holo-89` · checked 2026-12-22 · https://alt.xyz/itm/21642b6c-c0f7-4c29-8a88-c5a6ab6e4776/sold, https://alt.xyz/itm/b6c9134b-3800-4219-a248-adb1d54dbeff/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-19 at $1,550
+- **PSA 10**: 15 sales, newest 2026-10-19 at $1,550
+- **PSA 9**: 3 sales, newest 2026-07-14 at $350
+- **PSA 8**: 2 sales, newest 2025-12-03 at $80
 
 ## 2015 Bandit Ring Japanese 1st Edition M Sceptile Ex #83
 `m-sceptile-ex-japanese-bandit-ring-1st-edition-83` · checked 2026-12-20 · https://alt.xyz/itm/d171ee38-bfda-4544-ad93-14d0ce8b2c79/sold
@@ -94866,9 +94868,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $610
 
 ## 2015 Pokémon Bandit Ring Japanese Primal Groudon Ex #94
-`primal-groudon-ex-japanese-bandit-ring-94` · checked 2026-12-20 · https://alt.xyz/itm/a4969dc4-ccb5-412a-8f30-1c9d0b539e69/sold
+`primal-groudon-ex-japanese-bandit-ring-94` · checked 2026-12-22 · https://alt.xyz/itm/a4969dc4-ccb5-412a-8f30-1c9d0b539e69/sold, https://alt.xyz/itm/4e2f1d60-3f39-40e7-9e19-8530667be428/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-05 at $966
+- **PSA 10**: 16 sales, newest 2026-11-05 at $990
+- **PSA 9**: 2 sales, newest 2026-03-22 at $475
+- **PSA 8**: 2 sales, newest 2023-08-20 at $62
+- **PSA 7**: 1 sale, newest 2025-06-14 at $108
+- **CGC 10**: 1 sale, newest 2025-03-21 at $230
+- **CGC 9**: 1 sale, newest 2025-10-05 at $252
+- **BGS 9.5**: 4 sales, newest 2026-09-02 at $722
+- **CGC 4.5**: 1 sale, newest 2026-04-29 at $150
+- **CGC Pristine 10**: 2 sales, newest 2025-08-04 at $750
 
 ## 2015 Pokémon Bandit Ring Unlimited Japanese Giratina Ex #91
 `giratina-ex-japanese-bandit-ring-91` · checked 2026-12-22 · https://alt.xyz/itm/c3b55d30-9787-45b7-9faa-9dc2782c497e/sold, https://alt.xyz/itm/1656088f-e06b-4e91-b951-696bd0f58604/sold
