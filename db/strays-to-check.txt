@@ -2776,3 +2776,9 @@ m-rayquaza-ex-roaring-skies-76 | PSA 6 | $6 | 2023-09-13 | Alt-reported eBay (au
 m-rayquaza-ex-roaring-skies-76 | BGS 10 | $47 | 2023-03-12 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $289 | OPEN
 gyarados-ancient-origins-reverse-holo-21 | CGC 8.5 | $15 | 2024-10-20 | Alt-reported eBay (auction) | grade median $66 | OPEN
 latios-ex-roaring-skies-holo-58 | CGC 8 | $1 | 2024-11-09 | Alt-reported eBay (auction) | grade median $10 | OPEN
+gyarados-star-ancient-origins-promo-prerelease-holo-xy60 | CGC 9 | $139 | 2024-11-17 | Alt-reported eBay (best offer) | grade median $685 | OPEN
+gyarados-star-ancient-origins-promo-prerelease-holo-xy60 | CGC 8.5 | $73 | 2024-11-10 | Alt-reported eBay (auction) | grade median $400 | OPEN
+gyarados-star-ancient-origins-promo-prerelease-holo-xy60 | CGC 8.5 | $85 | 2024-07-24 | Alt-reported eBay (auction) | grade median $400 | OPEN
+gyarados-star-ancient-origins-promo-prerelease-holo-xy60 | CGC 8.5 | $81 | 2024-07-15 | Alt-reported eBay (auction) | grade median $400 | OPEN
+gyarados-star-ancient-origins-promo-prerelease-holo-xy60 | PSA 6 | $16 | 2023-11-13 | Alt-reported eBay (auction) | grade median $260 | OPEN
+m-ampharos-ex-ancient-origins-88 | PSA 7 | $8 | 2024-02-24 | Alt-reported eBay (auction) | grade median $39 | OPEN

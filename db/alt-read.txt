@@ -12105,3 +12105,5 @@ primal-groudon-ex-clash-86 | ONEREAD-DONE | 2026-12-22 | replaced 28 sales (last
 gyarados-ancient-origins-reverse-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 53 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 31 grades
 latios-ex-roaring-skies-holo-58 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 27 grades
 hoopa-ex-ancient-origins-89 | ONEREAD-DONE | 2026-12-22 | replaced 29 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 33 grades
+gyarados-star-ancient-origins-promo-prerelease-holo-xy60 | ONEREAD-DONE | 2026-12-22 | replaced 37 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 29 grades
+m-ampharos-ex-ancient-origins-88 | ONEREAD-DONE | 2026-12-22 | replaced 44 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 33 grades

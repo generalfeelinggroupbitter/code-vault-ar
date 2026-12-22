@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465204 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465366 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96359,14 +96359,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-08 at $90
 
 ## 2015 Pokémon XY Ancient Origins M Ampharos Ex #88
-`m-ampharos-ex-ancient-origins-88` · checked 2026-12-20 · https://alt.xyz/itm/073f305b-7669-47aa-86b7-f6169e83a5e7/sold
+`m-ampharos-ex-ancient-origins-88` · checked 2026-12-22 · https://alt.xyz/itm/073f305b-7669-47aa-86b7-f6169e83a5e7/sold, https://alt.xyz/itm/98cb392a-6ef5-46cd-a24f-2943591886fb/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-09 at $850
+- **PSA 10**: 15 sales, newest 2026-12-09 at $854
 - **PSA 9**: 16 sales, newest 2026-12-17 at $172
-- **PSA 8**: 8 sales, newest 2026-11-19 at $75
-- **CGC 10**: 2 sales, newest 2026-10-11 at $492
-- **CGC 9**: 1 sale, newest 2026-12-06 at $89
-- **CGC 8.5**: 1 sale, newest 2026-12-07 at $70
+- **PSA 8**: 16 sales, newest 2026-11-19 at $75
+- **PSA 7**: 16 sales, newest 2026-12-19 at $35
+- **PSA 6**: 9 sales, newest 2026-12-07 at $43
+- **PSA 5**: 4 sales, newest 2026-06-12 at $40
+- **PSA 3**: 1 sale, newest 2025-02-22 at $25
+- **PSA 1**: 1 sale, newest 2025-11-13 at $100
+- **CGC 10**: 5 sales, newest 2026-10-11 at $492
+- **CGC 9.5**: 1 sale, newest 2025-02-11 at $75
+- **CGC 9**: 5 sales, newest 2026-12-06 at $89
+- **CGC 8.5**: 6 sales, newest 2026-12-07 at $70
+- **CGC 8**: 5 sales, newest 2026-07-04 at $65
+- **CGC 7**: 1 sale, newest 2026-08-30 at $40
+- **BGS 8.5**: 1 sale, newest 2025-09-14 at $72
+- **CGC 5**: 1 sale, newest 2025-05-23 at $20
+- **CGC 6**: 1 sale, newest 2026-05-03 at $23
+- **CGC 7.5**: 2 sales, newest 2025-02-06 at $24
+- **CGC Pristine 10**: 2 sales, newest 2026-06-07 at $735
+- **PSA 7.5**: 1 sale, newest 2025-06-19 at $63
+- **SGC 8**: 1 sale, newest 2025-11-23 at $28
 
 ## 2015 Pokémon XY Ancient Origins M Rayquaza Ex #98
 `m-rayquaza-ex-ancient-origins-98` · checked 2026-12-22 · https://alt.xyz/itm/8543625f-faab-4ad6-a9f2-6569babbd7e6/sold, https://alt.xyz/itm/890c3489-daee-4ca3-bbbd-f9f48160e8bd/sold
@@ -96822,18 +96837,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-05 at $990
 
 ## 2015 Pokémon XY Black Star Promo Ancient Origins Prerelease Holo Gyarados #XY60
-`gyarados-star-ancient-origins-promo-prerelease-holo-xy60` · checked 2026-12-20 · https://alt.xyz/itm/bb27b2b8-00a0-43b4-ad0b-e1d36a4a3ab6/sold
+`gyarados-star-ancient-origins-promo-prerelease-holo-xy60` · checked 2026-12-22 · https://alt.xyz/itm/bb27b2b8-00a0-43b4-ad0b-e1d36a4a3ab6/sold, https://alt.xyz/itm/6717929d-0bd6-426d-95ea-1f7ea1264356/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-11 at $2,500
-- **PSA 8**: 13 sales, newest 2026-12-05 at $900
-- **PSA 7**: 9 sales, newest 2026-11-25 at $750
-- **PSA 6**: 3 sales, newest 2026-11-23 at $485
-- **PSA 5**: 1 sale, newest 2026-11-25 at $300
+- **PSA 9**: 16 sales, newest 2026-12-11 at $3,500
+- **PSA 8**: 15 sales, newest 2026-12-05 at $900
+- **PSA 7**: 16 sales, newest 2026-11-25 at $750
+- **PSA 6**: 13 sales, newest 2026-11-23 at $485
+- **PSA 5**: 5 sales, newest 2026-11-25 at $300
+- **PSA 4**: 3 sales, newest 2026-12-19 at $300
 - **PSA 1**: 1 sale, newest 2026-10-26 at $520
-- **CGC 9**: 3 sales, newest 2026-12-08 at $850
-- **CGC 8.5**: 1 sale, newest 2026-11-05 at $600
-- **BGS 9**: 2 sales, newest 2026-10-16 at $2,400
-- **CGC 7.5**: 2 sales, newest 2026-10-30 at $699
+- **CGC 10**: 1 sale, newest 2024-11-17 at $426
+- **CGC 9**: 11 sales, newest 2026-12-08 at $850
+- **CGC 8.5**: 15 sales, newest 2026-11-05 at $600
+- **CGC 8**: 5 sales, newest 2026-08-25 at $599
+- **CGC 7**: 1 sale, newest 2026-05-19 at $355
+- **BGS 9**: 6 sales, newest 2026-10-16 at $2,400
+- **BGS 8.5**: 2 sales, newest 2024-05-02 at $80
+- **CGC 6.5**: 1 sale, newest 2025-11-03 at $200
+- **CGC 7.5**: 6 sales, newest 2026-10-30 at $699
+- **PSA Authentic**: 15 sales, newest 2026-10-22 at $1,637
+- **SGC 6**: 1 sale, newest 2024-08-16 at $50
 
 ## 2015 Pokémon XY Black Star Promo Black Kyurem #XY80
 `black-kyurem-star-promo-xy80` · checked 2026-12-22 · https://alt.xyz/itm/291a69db-8449-4344-98c7-fb97ebac137b/sold, https://alt.xyz/itm/ef7ac10a-c33e-4423-b57d-d09306ac3689/sold
