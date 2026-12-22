@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509604 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509671 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103331,12 +103331,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-15 at $387
 
 ## 2016 Pokémon Center Playing Cards Queen of Hearts Mario/Luigi Pikachu
-`mario-luigi-pikachu-center-playing-cards` · checked 2026-12-22 · https://alt.xyz/itm/542f2234-8b26-456f-b480-36f89e579483/sold, https://alt.xyz/itm/81a81244-4214-4a24-b6c1-727f83ecf003/sold, https://alt.xyz/itm/0cae247d-85b5-4460-8af5-df1c9bc2ef21/sold
+`mario-luigi-pikachu-center-playing-cards` · checked 2026-12-23 · https://alt.xyz/itm/542f2234-8b26-456f-b480-36f89e579483/sold, https://alt.xyz/itm/81a81244-4214-4a24-b6c1-727f83ecf003/sold, https://alt.xyz/itm/0cae247d-85b5-4460-8af5-df1c9bc2ef21/sold, https://alt.xyz/itm/64732f78-f6e8-4e39-90cb-52c0d05350d1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $316
-- **BGS 10**: 5 sales, newest 2026-10-12 at $499
-- **BGS 9.5**: 1 sale, newest 2026-12-17 at $134
-- **BBlack Label 10**: 3 sales, newest 2026-12-18 at $2,000
+- **PSA 10**: 16 sales, newest 2026-12-06 at $271
+- **BGS 10**: 10 sales, newest 2026-10-12 at $499
+- **BGS Black Label 10**: 6 sales, newest 2026-12-18 at $2,000
+- **SGC 10**: 1 sale, newest 2026-03-05 at $139
 
 ## 2016 Pokémon Center XY Promo Japanese Mega Charizard X Pikachu Poncho Wearing Pikachu
 `poncho-wearing-pikachu-japanese-center-promo` · checked 2026-12-22 · https://alt.xyz/itm/e8d3995f-7f9d-4de8-a55e-cd99828ab3ab/sold
@@ -109227,10 +109227,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-28 at $830
 
 ## 2016 Pokémon XY Promo Xerneas Ex #XY149
-`xerneas-ex-promo-xy149` · checked 2026-12-22 · https://alt.xyz/itm/3024d180-3338-41ef-bfeb-c5515da038f9/sold
+`xerneas-ex-promo-xy149` · checked 2026-12-23 · https://alt.xyz/itm/3024d180-3338-41ef-bfeb-c5515da038f9/sold, https://alt.xyz/itm/159e1b39-e1ab-405e-a647-f1d3d48b600a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $1,700
-- **PSA 9**: 3 sales, newest 2026-12-01 at $120
+- **PSA 10**: 15 sales, newest 2026-11-30 at $1,700
+- **PSA 9**: 15 sales, newest 2026-12-01 at $120
+- **PSA 8**: 15 sales, newest 2026-09-28 at $35
+- **PSA 7**: 6 sales, newest 2026-11-19 at $100
+- **PSA 6**: 5 sales, newest 2026-09-28 at $20
+- **PSA 5**: 3 sales, newest 2026-10-17 at $30
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $13
+- **CGC 8**: 1 sale, newest 2025-11-23 at $12
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $8
+- **PSA 8.5**: 2 sales, newest 2025-12-27 at $10
+- **SGC 7**: 1 sale, newest 2024-05-05 at $7
 
 ## 2016 Pokémon XY Rayquaza Special Promo Japanese Rayquaza Poncho Wearing Pikachu Box Rayquaza Poncho Wearing Pikachu #231
 `rayquaza-poncho-wearing-pikachu-japanese-special-promo-231` · checked 2026-12-23 · https://alt.xyz/itm/eb8a91d6-e87a-4e92-8475-22332c7e8813/sold, https://alt.xyz/itm/9abbd656-a528-455d-9cfe-fd93a54307ed/sold

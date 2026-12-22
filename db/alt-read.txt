@@ -13023,3 +13023,5 @@ volcanion-ex-steam-siege-115 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (la
 mew-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-17 | ONEREAD-DONE | 2026-12-23 | replaced 42 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades
 full-art-gardevoir-ex-secret-japanese-cruel-traitor-59 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 12 grades
 snorlax-japanese-promo-261 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
+xerneas-ex-promo-xy149 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 29 grades
+mario-luigi-pikachu-center-playing-cards | ONEREAD-DONE | 2026-12-23 | replaced 25 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 7 grades
