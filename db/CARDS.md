@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473732 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473806 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95839,12 +95839,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-16 at $63
 
 ## 2015 Pokémon Legendary Shine Collection Japanese 1st Edition Black Kyurem #20
-`black-kyurem-japanese-legendary-shine-collection-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/0aa39c4f-3c3d-43dc-b0dc-89bb62713381/sold
+`black-kyurem-japanese-legendary-shine-collection-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/0aa39c4f-3c3d-43dc-b0dc-89bb62713381/sold, https://alt.xyz/itm/e54d86ab-2e51-45f1-b181-9a5b14f45559/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $203
-- **PSA 9**: 10 sales, newest 2026-12-19 at $62
-- **CGC 10**: 2 sales, newest 2026-10-27 at $80
-- **CGC 9**: 1 sale, newest 2026-10-27 at $70
+- **PSA 10**: 14 sales, newest 2026-12-13 at $203
+- **PSA 9**: 15 sales, newest 2026-12-19 at $62
+- **PSA 8**: 12 sales, newest 2026-01-22 at $41
+- **PSA 7**: 3 sales, newest 2026-12-13 at $37
+- **PSA 6**: 2 sales, newest 2026-02-20 at $56
+- **PSA 5**: 1 sale, newest 2023-12-31 at $11
+- **PSA 1**: 1 sale, newest 2026-04-14 at $100
+- **CGC 10**: 16 sales, newest 2026-10-27 at $80
+- **CGC 9.5**: 1 sale, newest 2024-11-17 at $16
+- **CGC 9**: 3 sales, newest 2026-10-27 at $70
+- **CGC 8**: 1 sale, newest 2026-11-15 at $34
+- **CGC 7**: 1 sale, newest 2026-04-12 at $18
+- **CGC 6**: 1 sale, newest 2025-02-23 at $11
+- **CGC 6.5**: 1 sale, newest 2025-12-23 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-06-28 at $252
+- **PSA 1.5**: 1 sale, newest 2026-05-17 at $125
+- **PSA Authentic**: 1 sale, newest 2024-04-02 at $700
 
 ## 2015 Pokémon Legendary Shine Collection Japanese 1st Edition Dialga #017
 `dialga-japanese-legendary-shine-collection-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/57df9a02-1311-4830-8789-27aa94dac996/sold, https://alt.xyz/itm/439935f9-b9b7-4b38-bad0-d9be252b5b3a/sold
@@ -96009,9 +96022,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-22 at $270
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Greninja #29
-`greninja-japanese-rage-of-broken-heavens-1st-edition-29` · checked 2026-12-20 · https://alt.xyz/itm/cfcf425f-c13f-4e22-8e97-1ec6f5d381fc/sold
+`greninja-japanese-rage-of-broken-heavens-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/cfcf425f-c13f-4e22-8e97-1ec6f5d381fc/sold, https://alt.xyz/itm/ee573531-7b1f-4fe1-8b74-d1960643c0a7/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-01 at $250
+- **PSA 10**: 14 sales, newest 2026-11-01 at $250
+- **PSA 9**: 4 sales, newest 2026-08-18 at $40
+- **PSA 8**: 1 sale, newest 2026-07-05 at $17
+- **CGC 10**: 3 sales, newest 2026-09-13 at $23
+- **CGC 9.5**: 2 sales, newest 2026-04-26 at $30
+- **CGC 8**: 2 sales, newest 2026-11-15 at $8
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-11-06 at $100
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Gyarados Ex #81
 `gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-81` · checked 2026-12-22 · https://alt.xyz/itm/2bb9a421-c8dd-4191-82a2-bf9c10389d6b/sold, https://alt.xyz/itm/92205290-6e5e-4fc2-bdb9-d76ef89acc57/sold
