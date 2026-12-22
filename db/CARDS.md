@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 518276 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 518596 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105770,11 +105770,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2024-10-06 at $115
 
 ## 2016 Pokémon XY Black Star Promo Red and Blue Collection Jumbo Blastoise Ex #XY122
-`blastoise-ex-star-promo-xy122` · checked 2026-12-22 · https://alt.xyz/itm/7e477a0f-180d-4480-b8c6-5f507ef2f0a2/sold
+`blastoise-ex-star-promo-xy122` · checked 2026-12-23 · https://alt.xyz/itm/7e477a0f-180d-4480-b8c6-5f507ef2f0a2/sold, https://alt.xyz/itm/61e0bfdf-6c56-404d-9cc8-3523d671848d/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-22 at $714
-- **PSA 5**: 1 sale, newest 2026-09-24 at $160
-- **PSA 4**: 1 sale, newest 2026-10-11 at $228
+- **PSA 10**: 14 sales, newest 2026-12-03 at $16,938
+- **PSA 9**: 14 sales, newest 2026-12-20 at $1,250
+- **PSA 8**: 13 sales, newest 2026-12-19 at $450
+- **PSA 7**: 16 sales, newest 2026-12-21 at $265
+- **PSA 6**: 16 sales, newest 2026-12-19 at $150
+- **PSA 5**: 14 sales, newest 2026-12-07 at $118
+- **PSA 4**: 15 sales, newest 2026-12-20 at $105
+- **PSA 3**: 15 sales, newest 2026-12-04 at $105
+- **PSA 2**: 2 sales, newest 2026-08-18 at $95
+- **PSA 1**: 16 sales, newest 2026-12-20 at $153
+- **CGC 9.5**: 2 sales, newest 2024-09-28 at $285
+- **CGC 9**: 10 sales, newest 2026-09-08 at $664
+- **CGC 8.5**: 15 sales, newest 2026-12-01 at $298
+- **CGC 8**: 15 sales, newest 2026-12-08 at $310
+- **CGC 7**: 16 sales, newest 2026-12-01 at $255
+- **BGS 9**: 8 sales, newest 2026-11-08 at $1,530
+- **BGS 8.5**: 13 sales, newest 2026-11-14 at $620
+- **BGS 8**: 8 sales, newest 2026-12-19 at $766
+- **BGS 5.5**: 1 sale, newest 2026-05-16 at $267
+- **BGS 7.5**: 3 sales, newest 2026-10-18 at $499
+- **CGC 1**: 1 sale, newest 2026-11-10 at $36
+- **CGC 2.5**: 1 sale, newest 2026-11-06 at $103
+- **CGC 3**: 2 sales, newest 2026-05-07 at $100
+- **CGC 4**: 2 sales, newest 2026-07-30 at $54
+- **CGC 5**: 1 sale, newest 2026-07-31 at $150
+- **CGC 5.5**: 2 sales, newest 2026-04-21 at $145
+- **CGC 6**: 7 sales, newest 2026-01-13 at $100
+- **CGC 6.5**: 9 sales, newest 2026-07-11 at $175
+- **CGC 7.5**: 16 sales, newest 2026-12-15 at $248
+- **CGC Authentic**: 3 sales, newest 2026-04-19 at $144
+- **PSA 8.5**: 3 sales, newest 2026-11-29 at $380
+- **SGC 6**: 1 sale, newest 2025-01-15 at $48
+- **SGC 7**: 1 sale, newest 2026-01-18 at $150
+- **SGC 8**: 1 sale, newest 2024-06-26 at $76
+- **SGC 9**: 2 sales, newest 2024-11-21 at $119
+- **SGC 9.5**: 1 sale, newest 2025-11-13 at $625
+- **TAG 6.5**: 1 sale, newest 2026-04-23 at $156
 
 ## 2016 Pokémon XY Black Star Promo Red and Blue Collection Pikachu Ex #XY124
 `pikachu-ex-star-red-blue-collection-promo-xy124` · checked 2026-12-23 · https://alt.xyz/itm/0f45ca04-61e2-4bf0-a5c5-20f65fd50815/sold, https://alt.xyz/itm/0bf01c0c-60d0-45e8-8a24-014c4d849f7b/sold
@@ -106087,11 +106121,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-07-01 at $100
 
 ## 2016 Pokémon XY Black Star Promo Triple Power Tin Mewtwo Ex #XY107
-`mewtwo-ex-star-triple-power-tin-promo-xy107` · checked 2026-12-22 · https://alt.xyz/itm/b060ad2d-e805-4710-86de-20903332472e/sold
+`mewtwo-ex-star-triple-power-tin-promo-xy107` · checked 2026-12-23 · https://alt.xyz/itm/b060ad2d-e805-4710-86de-20903332472e/sold, https://alt.xyz/itm/43b14019-a2f5-41aa-9895-10ca3cc785f4/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-10 at $225
+- **CGC 10**: 5 sales, newest 2026-12-10 at $225
+- **CGC 9.5**: 1 sale, newest 2026-12-05 at $31
+- **CGC 9**: 9 sales, newest 2026-12-11 at $24
+- **CGC 8.5**: 8 sales, newest 2026-11-04 at $45
+- **CGC 8**: 7 sales, newest 2026-11-08 at $19
+- **CGC 7**: 3 sales, newest 2026-10-07 at $25
 - **BGS 9**: 1 sale, newest 2026-11-29 at $720
-- **BGS 8.5**: 2 sales, newest 2026-11-05 at $183
+- **BGS 8.5**: 4 sales, newest 2026-11-05 at $183
+- **CGC 6.5**: 2 sales, newest 2026-12-02 at $9
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $12
+- **CGC Authentic**: 6 sales, newest 2026-11-01 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-08-08 at $450
 
 ## 2016 Pokémon XY Black Star Promo Venusaur Ex Red and Blue Collection Portuguese Venusaur Ex #XY123
 `venusaur-ex-star-red-blue-collection-portuguese-promo-xy123` · checked 2026-12-23 · https://alt.xyz/itm/abebd530-2e33-481d-a7f9-e14d2f0d8fb2/sold, https://alt.xyz/itm/474a404d-266c-4cd7-9705-584aa5a217ba/sold

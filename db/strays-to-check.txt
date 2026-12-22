@@ -3348,3 +3348,14 @@ pyroar-break-steam-siege-reverse-holo-24 | PSA 9 | $4 | 2026-04-19 | Alt-reporte
 magearna-volcanion-ex-special-jumbo-card-pack-268 | PSA 9 | $19 | 2023-06-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $83 | OPEN
 m-alakazam-ex-japanese-awakening-psychic-king-81 | PSA 9 | $46 | 2025-01-06 | Alt-reported eBay (best offer) | grade median $214 | OPEN
 ash-greninja-ex-japanese-break-promo-218 | PSA 5 | $16 | 2021-12-21 | Alt-reported eBay (auction) | grade median $66 | OPEN
+mewtwo-ex-star-triple-power-tin-promo-xy107 | BGS 8.5 | $17 | 2023-12-04 | Alt-reported eBay (auction) | grade median $90 | OPEN
+mewtwo-ex-star-triple-power-tin-promo-xy107 | BGS 8.5 | $22 | 2023-11-05 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $90 | OPEN
+blastoise-ex-star-promo-xy122 | CGC 6.5 | $25 | 2024-09-29 | Alt-reported eBay (auction) | grade median $113 | OPEN
+blastoise-ex-star-promo-xy122 | BGS 7.5 | $70 | 2024-04-09 | Alt-reported eBay (best offer) | grade median $431 | OPEN
+blastoise-ex-star-promo-xy122 | CGC 6.5 | $26 | 2024-01-16 | Alt-reported eBay (auction) | grade median $113 | OPEN
+blastoise-ex-star-promo-xy122 | PSA 3 | $25 | 2023-11-01 | Alt-reported eBay (best offer) | grade median $105 | OPEN
+blastoise-ex-star-promo-xy122 | BGS 8.5 | $45 | 2023-07-09 | Alt-reported eBay (best offer) | grade median $285 | OPEN
+blastoise-ex-star-promo-xy122 | BGS 8.5 | $60 | 2023-05-15 | Alt-reported eBay (auction) | grade median $285 | OPEN
+blastoise-ex-star-promo-xy122 | BGS 8.5 | $70 | 2023-05-07 | Alt-reported eBay (auction) | grade median $285 | OPEN
+blastoise-ex-star-promo-xy122 | BGS 8.5 | $58 | 2023-05-07 | Alt-reported eBay (auction) | grade median $285 | OPEN
+blastoise-ex-star-promo-xy122 | PSA 3 | $10 | 2023-04-23 | Alt-reported eBay (auction) | grade median $105 | OPEN
