@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468139 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468198 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95914,11 +95914,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $76
 
 ## 2015 Pokémon Red Flash Japanese 1st Edition Secret Rare Mewtwo Ex #65
-`mewtwo-ex-japanese-red-flash-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/f388596a-489a-4584-9729-542fca41af95/sold
+`mewtwo-ex-japanese-red-flash-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/f388596a-489a-4584-9729-542fca41af95/sold, https://alt.xyz/itm/67a0668b-16b4-4de8-b113-3e595d0b2351/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $901
-- **PSA 9**: 5 sales, newest 2026-12-19 at $209
-- **PSA 7**: 1 sale, newest 2026-12-13 at $379
+- **PSA 9**: 16 sales, newest 2026-12-19 at $209
+- **PSA 8**: 5 sales, newest 2026-08-03 at $350
+- **PSA 7**: 2 sales, newest 2026-12-13 at $379
+- **PSA 4**: 1 sale, newest 2026-01-13 at $187
+- **CGC 10**: 7 sales, newest 2026-08-13 at $750
+- **BGS 10**: 1 sale, newest 2025-03-08 at $700
+- **BGS 9**: 1 sale, newest 2024-11-22 at $153
+- **CGC Pristine 10**: 5 sales, newest 2026-06-25 at $1,000
 
 ## 2015 Pokémon Red Flash Japanese 1st Edition Starmie #16
 `starmie-japanese-red-flash-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/71ce81ce-ad45-4b11-a65e-2313f4b3a656/sold
@@ -99537,10 +99543,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $1,025
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition Mewtwo Ex #62
-`mewtwo-ex-japanese-red-flash-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/ef29cf4a-afff-4f47-bb8b-281ca2101d7a/sold
+`mewtwo-ex-japanese-red-flash-1st-edition-62` · checked 2026-12-22 · https://alt.xyz/itm/ef29cf4a-afff-4f47-bb8b-281ca2101d7a/sold, https://alt.xyz/itm/13c5d3db-75c1-49e3-909a-40283412fc43/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-27 at $990
-- **PSA 9**: 6 sales, newest 2026-12-13 at $273
+- **PSA 10**: 16 sales, newest 2026-11-27 at $990
+- **PSA 9**: 15 sales, newest 2026-12-13 at $273
+- **PSA 8**: 1 sale, newest 2025-11-02 at $114
+- **PSA 6**: 1 sale, newest 2024-02-28 at $36
+- **PSA 5**: 2 sales, newest 2026-04-16 at $100
+- **PSA 4**: 1 sale, newest 2026-09-15 at $62
+- **PSA 3**: 1 sale, newest 2026-03-02 at $81
+- **CGC 10**: 3 sales, newest 2026-08-30 at $480
+- **CGC 9**: 1 sale, newest 2026-08-30 at $156
+- **BGS 10**: 1 sale, newest 2026-07-03 at $1,709
+- **CGC Pristine 10**: 3 sales, newest 2025-07-24 at $800
 
 ## 2015 Pokémon XY Roaring Skies Cosmos Dragonite-Holo #52
 `dragonite-holo-roaring-skies-cosmos-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/47623d91-611b-45ce-8f99-ae36f4f20f3b/sold
