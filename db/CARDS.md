@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515726 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515877 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103362,10 +103362,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-03-05 at $139
 
 ## 2016 Pokémon Center XY Promo Japanese Mega Charizard X Pikachu Poncho Wearing Pikachu
-`poncho-wearing-pikachu-japanese-center-promo` · checked 2026-12-22 · https://alt.xyz/itm/e8d3995f-7f9d-4de8-a55e-cd99828ab3ab/sold
+`poncho-wearing-pikachu-japanese-center-promo` · checked 2026-12-23 · https://alt.xyz/itm/e8d3995f-7f9d-4de8-a55e-cd99828ab3ab/sold, https://alt.xyz/itm/0fd44b9e-7049-428d-a2af-5e2eb3b42382/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $1,004
-- **PSA 9**: 2 sales, newest 2026-12-14 at $455
+- **PSA 10**: 12 sales, newest 2026-12-17 at $2,650
+- **PSA 9**: 16 sales, newest 2026-12-19 at $989
+- **PSA 8**: 15 sales, newest 2026-12-21 at $800
+- **PSA 7**: 1 sale, newest 2026-09-11 at $820
+- **PSA 6**: 2 sales, newest 2025-08-16 at $600
+- **PSA 5**: 3 sales, newest 2026-08-25 at $500
+- **CGC 10**: 13 sales, newest 2026-10-04 at $1,441
+- **CGC 9**: 1 sale, newest 2024-10-27 at $245
+- **BGS 10**: 3 sales, newest 2026-06-09 at $2,000
+- **BGS 9.5**: 6 sales, newest 2026-09-27 at $1,825
+- **BGS 9**: 2 sales, newest 2024-04-21 at $216
+- **PSA Authentic**: 1 sale, newest 2023-04-18 at $1,075
 
 ## 2016 Pokémon Collection Sun and Moon Japanese Umbreon Gx #37
 `umbreon-gx-japanese-collection-37` · checked 2026-12-22 · https://alt.xyz/itm/4667603e-bfd6-4d8a-b196-e04191743ec0/sold
@@ -108241,10 +108251,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-09-06 at $90
 
 ## 2016 Pokémon XY Fates Collide Alakazam Ex #25
-`alakazam-ex-fates-collide-25` · checked 2026-12-22 · https://alt.xyz/itm/65906e60-f0f8-40af-b95f-c0074a3d1353/sold
+`alakazam-ex-fates-collide-25` · checked 2026-12-23 · https://alt.xyz/itm/65906e60-f0f8-40af-b95f-c0074a3d1353/sold, https://alt.xyz/itm/7c38cd79-2adb-4d56-8e8c-f1b8ddbab8a7/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-22 at $305
-- **CGC 10**: 1 sale, newest 2026-09-28 at $125
+- **PSA 10**: 14 sales, newest 2026-11-22 at $305
+- **PSA 9**: 15 sales, newest 2026-11-29 at $41
+- **PSA 8**: 16 sales, newest 2026-12-02 at $20
+- **PSA 7**: 11 sales, newest 2026-11-09 at $19
+- **PSA 6**: 3 sales, newest 2024-07-28 at $11
+- **PSA 5**: 2 sales, newest 2026-04-30 at $19
+- **PSA 1**: 1 sale, newest 2026-06-01 at $75
+- **CGC 10**: 4 sales, newest 2026-09-28 at $125
+- **CGC 9.5**: 3 sales, newest 2026-10-01 at $30
+- **CGC 9**: 10 sales, newest 2026-10-26 at $16
+- **CGC 8.5**: 2 sales, newest 2026-12-10 at $11
+- **CGC 8**: 5 sales, newest 2026-11-10 at $20
+- **CGC 7**: 1 sale, newest 2025-05-15 at $10
+- **BGS 9.5**: 1 sale, newest 2022-10-02 at $95
+- **BGS 9**: 4 sales, newest 2026-09-20 at $25
+- **BGS 8**: 1 sale, newest 2022-06-20 at $27
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $10
+- **CGC Authentic**: 3 sales, newest 2026-05-03 at $8
 
 ## 2016 Pokémon XY Fates Collide Altaria Ex #123
 `altaria-ex-fates-collide-123` · checked 2026-12-23 · https://alt.xyz/itm/4bbcf19f-5202-4c51-b3e0-24165b319dc1/sold, https://alt.xyz/itm/105576f6-cc40-468a-a3ac-f7ae3ef80035/sold
