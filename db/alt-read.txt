@@ -13001,3 +13001,5 @@ meowth-generations-promo-53 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (las
 m-alakazam-ex-fates-collide-118 | ONEREAD-DONE | 2026-12-23 | replaced 42 sales (last 12 months + Alt's span per grade) with 203 from Alt; pop 44 grades
 snorlax-gx-star-promo-holo-sm05 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 35 grades
 bisharp-steam-siege-reverse-holo-64 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 15 grades
+lugia-break-fates-collide-79 | ONEREAD-DONE | 2026-12-23 | replaced 36 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 35 grades
+pikachu-star-promo-sm234 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 29 grades
