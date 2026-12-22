@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490150 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490247 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -72995,13 +72995,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-06-30 at $330
 
 ## 2010 Pokémon Pikachu World Collection Portuguese Holo Pikachu
-`pikachu-world-collection-portuguese-holo` · checked 2026-12-17 · https://alt.xyz/itm/00d5ef6b-85b2-4496-ac47-cc8f6e6f21fc/sold
+`pikachu-world-collection-portuguese-holo` · checked 2026-12-23 · https://alt.xyz/itm/00d5ef6b-85b2-4496-ac47-cc8f6e6f21fc/sold, https://alt.xyz/itm/25e6f645-bc3c-4da7-ba5d-79ef43837f83/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $369
-- **PSA 9**: 12 sales, newest 2026-12-03 at $199
-- **PSA 8**: 5 sales, newest 2026-12-06 at $85
-- **PSA 7**: 3 sales, newest 2026-12-06 at $69
-- **PSA 5**: 1 sale, newest 2026-10-20 at $114
+- **PSA 10**: 15 sales, newest 2026-12-20 at $510
+- **PSA 9**: 15 sales, newest 2026-12-03 at $199
+- **PSA 8**: 16 sales, newest 2026-12-21 at $170
+- **PSA 7**: 14 sales, newest 2026-12-06 at $69
+- **PSA 6**: 12 sales, newest 2026-08-23 at $73
+- **PSA 5**: 9 sales, newest 2026-10-20 at $114
+- **PSA 4**: 1 sale, newest 2023-09-10 at $11
+- **PSA 3**: 1 sale, newest 2026-04-19 at $67
+- **PSA 1**: 2 sales, newest 2026-09-06 at $293
+- **BGS 10**: 10 sales, newest 2026-07-19 at $1,000
+- **BGS 9.5**: 7 sales, newest 2025-09-22 at $125
+- **BGS 9**: 4 sales, newest 2025-10-03 at $75
+- **BGS Black Label 10**: 2 sales, newest 2025-08-24 at $1,500
 
 ## 2010 Pokémon Pikachu World Collection Spanish Holo Pikachu
 `pikachu-world-collection-spanish-holo` · checked 2026-12-18 · https://alt.xyz/itm/a90ccda6-55c7-40a1-a5b1-863afd358042/sold, https://alt.xyz/itm/94de757d-ca94-445c-812f-ae2d71525911/sold, https://alt.xyz/itm/e745256e-6657-4188-909b-854331fde4f3/sold
@@ -74263,10 +74271,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 4 sales, newest 2026-10-18 at $444
 
 ## 2010 White Collection - Bw1 (White) Japanese Holo 1st Edition Zoroark Gx #37
-`zoroark-gx-japanese-collection-bw1-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/4fe393c8-b0a5-42bb-9a31-93fdf1056ea8/sold
+`zoroark-gx-japanese-collection-bw1-1st-edition-holo-37` · checked 2026-12-23 · https://alt.xyz/itm/4fe393c8-b0a5-42bb-9a31-93fdf1056ea8/sold, https://alt.xyz/itm/f5679a19-718e-4b74-8556-6f674fb5c466/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $209
-- **CGC 10**: 1 sale, newest 2026-11-01 at $72
+- **PSA 10**: 16 sales, newest 2026-09-28 at $209
+- **PSA 9**: 5 sales, newest 2026-07-25 at $50
+- **PSA 6**: 1 sale, newest 2026-06-19 at $25
+- **PSA 5**: 1 sale, newest 2023-07-23 at $12
+- **CGC 10**: 2 sales, newest 2026-11-01 at $72
+- **CGC 9**: 2 sales, newest 2026-11-01 at $25
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $6
 
 ## 2010 White Collection - Bw1 (White) Japanese Thundurus #54
 `thundurus-japanese-collection-bw1-54` · checked 2026-12-19 · https://alt.xyz/itm/d38f41e9-0205-4c45-ad7a-4c32053675ad/sold, https://alt.xyz/itm/ff87d7a0-516e-4fc2-a7ed-b70c0b414479/sold
