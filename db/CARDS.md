@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473511 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473539 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95581,9 +95581,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-06-03 at $14
 
 ## 2015 Pokémon Japanese XY Bandit Ring Full Art/Kyurem Ex #84
-`full-art-kyurem-ex-japanese-bandit-ring-84` · checked 2026-12-20 · https://alt.xyz/itm/bd8237ca-636e-42af-9466-424e45fea58d/sold
+`full-art-kyurem-ex-japanese-bandit-ring-84` · checked 2026-12-22 · https://alt.xyz/itm/bd8237ca-636e-42af-9466-424e45fea58d/sold, https://alt.xyz/itm/792d0420-3095-402d-8cab-27c7c726cddc/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-23 at $360
+- **PSA 10**: 10 sales, newest 2026-09-23 at $360
 - **PSA 9**: 1 sale, newest 2026-10-07 at $203
 
 ## 2015 Pokémon Japanese XY Bandit Ring Lugia Ex #68
@@ -99552,10 +99552,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-06-07 at $18
 
 ## 2015 Pokémon XY Pokémon Card Game and 7-Eleven Purchase Giveaway Groudon Ex #153XYP
-`groudon-ex-card-game-7-eleven-purchase-giveaway-153` · checked 2026-12-20 · https://alt.xyz/itm/883bac68-4ec3-4b5b-85a3-4b4ab3945627/sold
+`groudon-ex-card-game-7-eleven-purchase-giveaway-153` · checked 2026-12-22 · https://alt.xyz/itm/883bac68-4ec3-4b5b-85a3-4b4ab3945627/sold, https://alt.xyz/itm/2b79b61f-ad42-466c-9ac7-4adb7942c3e0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $131
-- **PSA 9**: 1 sale, newest 2026-12-05 at $72
+- **PSA 10**: 15 sales, newest 2026-12-04 at $131
+- **PSA 9**: 5 sales, newest 2026-12-05 at $72
+- **PSA 7**: 1 sale, newest 2026-02-27 at $25
+- **PSA 4**: 2 sales, newest 2026-12-13 at $20
 
 ## 2015 Pokémon XY Pokémon Card Game and 7-Eleven Purchase Giveaway Kyogre Ex #152XYP
 `kyogre-ex-card-game-7-eleven-purchase-giveaway-152` · checked 2026-12-22 · https://alt.xyz/itm/b3607845-020b-47ca-99b4-09e4c8b17da7/sold, https://alt.xyz/itm/6a937dfe-52f8-4204-8078-6e7f72a62270/sold

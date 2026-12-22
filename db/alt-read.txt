@@ -12303,3 +12303,5 @@ darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-55 | ONEREAD-DONE | 2026-
 jirachi-japanese-emerald-break-1st-edition-holo-35 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 13 grades
 greninja-break-japanese-rage-of-broken-heavens-1st-edition-30 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
 wailord-ex-primal-clash-holo-147 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 27 grades
+full-art-kyurem-ex-japanese-bandit-ring-84 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 4 grades
+groudon-ex-card-game-7-eleven-purchase-giveaway-153 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 7 grades
