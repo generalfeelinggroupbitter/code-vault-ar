@@ -12863,3 +12863,5 @@ snorlax-fates-collide-reverse-holo-77 | ONEREAD-DONE | 2026-12-23 | replaced 7 s
 venusaur-ex-star-promo-xy123 | ONEREAD-DONE | 2026-12-23 | replaced 100 sales (last 12 months + Alt's span per grade) with 216 from Alt; pop 42 grades
 poncho-wearing-pikachu-japanese-special-box-promo-230 | ONEREAD-DONE | 2026-12-23 | replaced 50 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 40 grades
 raichu-evolutions-holo-36 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 35 grades
+tyranitar-star-promo-staff-prerelease-xy130 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 14 grades
+keldeo-star-promo-holo-xy118 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 27 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 494875 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 495009 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103215,12 +103215,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 3 sales, newest 2026-09-06 at $8
 
 ## 2016 Pokémon Black Star Promos Fates Collide Prerelease Staff Tyranitar #XY130
-`tyranitar-star-promo-staff-prerelease-xy130` · checked 2026-12-22 · https://alt.xyz/itm/66573a39-f7b1-4139-ad43-74173e6d0cb1/sold
+`tyranitar-star-promo-staff-prerelease-xy130` · checked 2026-12-23 · https://alt.xyz/itm/66573a39-f7b1-4139-ad43-74173e6d0cb1/sold, https://alt.xyz/itm/32433655-b137-44ec-86a9-de299e63a89a/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-22 at $18,000
-- **PSA 9**: 2 sales, newest 2026-11-22 at $1,230
+- **PSA 9**: 9 sales, newest 2026-11-22 at $1,230
+- **PSA 8**: 16 sales, newest 2026-07-30 at $419
+- **PSA 7**: 16 sales, newest 2026-09-13 at $408
+- **PSA 6**: 2 sales, newest 2025-12-13 at $270
 - **CGC 8**: 1 sale, newest 2026-10-11 at $499
-- **CGC 7**: 2 sales, newest 2026-11-12 at $499
+- **CGC 7**: 3 sales, newest 2026-11-12 at $499
+- **BGS 8**: 1 sale, newest 2023-03-26 at $62
+- **CGC 6.5**: 1 sale, newest 2025-08-02 at $47
+- **CGC 7.5**: 1 sale, newest 2025-03-06 at $90
 
 ## 2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Pikachu #004
 `pikachu-japanese-card-game-pikachus-new-friends-collection-4` · checked 2026-12-22 · https://alt.xyz/itm/3070d6ca-fe41-4cbf-8f4e-8d21c61b6e92/sold
@@ -104645,11 +104651,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-08 at $1,200
 
 ## 2016 Pokémon XY Black Star Promo Mythical Collection Holo Keldeo #XY118
-`keldeo-star-promo-holo-xy118` · checked 2026-12-22 · https://alt.xyz/itm/9bd99cfc-99bd-4d83-a0ed-fb79612fbcd6/sold
+`keldeo-star-promo-holo-xy118` · checked 2026-12-23 · https://alt.xyz/itm/9bd99cfc-99bd-4d83-a0ed-fb79612fbcd6/sold, https://alt.xyz/itm/cf3b5d1b-4f13-414e-991f-699783d73c55/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $11,100
-- **PSA 9**: 1 sale, newest 2026-10-29 at $280
-- **CGC 9**: 1 sale, newest 2026-10-03 at $250
+- **PSA 10**: 12 sales, newest 2026-12-03 at $11,100
+- **PSA 9**: 14 sales, newest 2026-10-29 at $280
+- **PSA 8**: 16 sales, newest 2026-12-04 at $70
+- **PSA 7**: 15 sales, newest 2026-11-13 at $65
+- **PSA 6**: 9 sales, newest 2026-11-15 at $60
+- **PSA 5**: 3 sales, newest 2025-10-26 at $18
+- **PSA 4**: 1 sale, newest 2025-09-15 at $15
+- **CGC 9.5**: 1 sale, newest 2025-05-11 at $14
+- **CGC 9**: 4 sales, newest 2026-10-03 at $250
+- **CGC 8.5**: 4 sales, newest 2026-11-09 at $76
+- **CGC 8**: 8 sales, newest 2026-09-25 at $12
+- **BGS 8.5**: 2 sales, newest 2026-10-06 at $85
+- **CGC 6.5**: 1 sale, newest 2025-12-21 at $25
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $18
+- **CGC Authentic**: 2 sales, newest 2026-09-29 at $59
+- **PSA 7.5**: 1 sale, newest 2025-05-16 at $8
+- **PSA 8.5**: 1 sale, newest 2025-05-16 at $20
+- **SGC 6**: 1 sale, newest 2023-10-03 at $9
+- **TAG 7**: 1 sale, newest 2025-12-04 at $16
 
 ## 2016 Pokémon XY Black Star Promo Mythical Collection Shaymin #XY115
 `shaymin-star-promo-xy115` · checked 2026-12-23 · https://alt.xyz/itm/ef9c5a69-46ed-46c0-bcb1-01e6e524b1c6/sold, https://alt.xyz/itm/55517749-4551-44dc-83ba-9c8050f12e3b/sold
