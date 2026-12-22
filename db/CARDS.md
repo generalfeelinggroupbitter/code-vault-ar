@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477057 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477098 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94975,9 +94975,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-21 at $101
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Meowth #61
-`meowth-japanese-bandit-ring-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/4e6bc4f7-9832-490b-b9a4-3157eabf33e5/sold
+`meowth-japanese-bandit-ring-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/4e6bc4f7-9832-490b-b9a4-3157eabf33e5/sold, https://alt.xyz/itm/815e32ef-501c-49b1-91ac-9c0caa2dc805/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-04 at $93
+- **PSA 10**: 16 sales, newest 2026-12-04 at $93
+- **PSA 9**: 2 sales, newest 2025-12-14 at $9
+- **CGC 10**: 5 sales, newest 2026-06-27 at $62
+- **CGC 9.5**: 3 sales, newest 2026-09-08 at $50
+- **CGC 9**: 4 sales, newest 2026-12-06 at $11
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $10
+- **CGC Authentic**: 4 sales, newest 2026-11-23 at $5
+- **CGC Pristine 10**: 3 sales, newest 2026-05-10 at $100
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Porygon #64
 `porygon-japanese-bandit-ring-1st-edition-64` · checked 2026-12-22 · https://alt.xyz/itm/1e7c7fd8-4bae-4317-a4f7-b66e254aaa21/sold, https://alt.xyz/itm/a92609bc-5c39-42ec-bdcf-6edfa279972a/sold
@@ -95467,9 +95474,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-15 at $200
 
 ## 2015 Pokémon Card Game XY Mega Battle Deck 60: M Rayquaza Ex Japanese Zekrom #007
-`zekrom-japanese-card-game-mega-battle-deck-60-m-rayquaza-ex-7` · checked 2026-12-20 · https://alt.xyz/itm/271ff854-6231-4ab1-b2b9-d8e898194da6/sold
+`zekrom-japanese-card-game-mega-battle-deck-60-m-rayquaza-ex-7` · checked 2026-12-22 · https://alt.xyz/itm/271ff854-6231-4ab1-b2b9-d8e898194da6/sold, https://alt.xyz/itm/d0b414ea-d16b-4f45-ad77-1ca8d3561c48/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-10 at $76
+- **PSA 10**: 15 sales, newest 2026-12-10 at $103
+- **PSA 9**: 1 sale, newest 2026-08-23 at $26
+- **PSA 8**: 2 sales, newest 2026-07-24 at $20
+- **PSA 7**: 1 sale, newest 2026-09-27 at $12
 
 ## 2015 Pokémon Card Game XY Raichu Break Evolution Pack Pikachu #001
 `pikachu-card-game-raichu-break-evolution-pack-1` · checked 2026-12-22 · https://alt.xyz/itm/35994e52-edf3-4653-a33a-30faa1bd7f12/sold, https://alt.xyz/itm/24276d35-eb7b-4ae6-90e2-f8402664fe52/sold
