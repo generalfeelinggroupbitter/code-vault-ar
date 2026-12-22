@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 513464 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 513479 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103963,9 +103963,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-06 at $233
 
 ## 2016 Pokémon Japanese XY Promo Corocoro Ichiban! Victini #248
-`victini-japanese-promo-248` · checked 2026-12-22 · https://alt.xyz/itm/2cb9d871-83bd-4213-96e7-d3648ce68d02/sold
+`victini-japanese-promo-248` · checked 2026-12-23 · https://alt.xyz/itm/2cb9d871-83bd-4213-96e7-d3648ce68d02/sold, https://alt.xyz/itm/8728842a-b45b-4fbc-87d7-dd87367dc7f7/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-20 at $1,370
+- **PSA 10**: 5 sales, newest 2026-12-20 at $1,370
+- **PSA 9**: 4 sales, newest 2026-09-23 at $217
+- **PSA 8**: 1 sale, newest 2025-11-28 at $23
 - **CGC 8.5**: 1 sale, newest 2026-09-30 at $414
 
 ## 2016 Pokémon Japanese XY Promo Daiichi Pan Snorlax #261
@@ -108342,9 +108344,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-30 at $327
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Dewgong #16
-`dewgong-fates-collide-reverse-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/b34beff5-5a11-44ff-b492-1fc056f0439f/sold
+`dewgong-fates-collide-reverse-holo-16` · checked 2026-12-23 · https://alt.xyz/itm/b34beff5-5a11-44ff-b492-1fc056f0439f/sold, https://alt.xyz/itm/bccf0b40-bc25-46cf-92da-57121d3eb895/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $1,350
+- **PSA 10**: 4 sales, newest 2026-12-13 at $1,350
+- **PSA 9**: 3 sales, newest 2026-06-18 at $33
+- **PSA 8**: 1 sale, newest 2022-12-01 at $4
+- **CGC 9**: 1 sale, newest 2026-06-20 at $22
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Lugia #78
 `lugia-fates-collide-reverse-holo-78` · checked 2026-12-23 · https://alt.xyz/itm/74d7fd19-cdb7-4582-a2ad-e63cffa1466a/sold, https://alt.xyz/itm/42ad830b-313e-42af-884e-d14957de12f0/sold
