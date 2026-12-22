@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515877 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515979 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103865,10 +103865,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-06-08 at $810
 
 ## 2016 Pokémon Hanafuda Mario Pikachu November Luigi Pikachu/Slowpoke
-`luigi-pikachu-slowpoke-hanafuda-mario` · checked 2026-12-22 · https://alt.xyz/itm/67a8bb72-bf4a-40ae-9b02-e6264899cf82/sold
+`luigi-pikachu-slowpoke-hanafuda-mario` · checked 2026-12-23 · https://alt.xyz/itm/67a8bb72-bf4a-40ae-9b02-e6264899cf82/sold, https://alt.xyz/itm/79b230e5-cf1e-4f85-ab86-982e06f8dfac/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $1,000
+- **PSA 10**: 14 sales, newest 2026-12-10 at $748
+- **PSA 9**: 8 sales, newest 2026-08-28 at $243
 - **PSA 8**: 1 sale, newest 2026-12-21 at $355
+- **PSA 6**: 2 sales, newest 2026-03-16 at $175
 
 ## 2016 Pokémon Japanese Premium Champion Pack Cubone #68
 `cubone-japanese-68` · checked 2026-12-22 · https://alt.xyz/itm/9b240a3b-cacd-4b83-afe8-606f1b347bf6/sold
@@ -108416,11 +108418,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2025-07-21 at $49
 
 ## 2016 Pokémon XY Fates Collide Glaceon Ex #20
-`glaceon-ex-fates-collide-20` · checked 2026-12-22 · https://alt.xyz/itm/ef6f610a-e6f6-4fe2-adb0-3e4f1cc7df48/sold
+`glaceon-ex-fates-collide-20` · checked 2026-12-23 · https://alt.xyz/itm/ef6f610a-e6f6-4fe2-adb0-3e4f1cc7df48/sold, https://alt.xyz/itm/5af45888-08c2-414b-bcde-90c73efee8aa/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $365
-- **PSA 9**: 3 sales, newest 2026-10-31 at $121
-- **CGC 10**: 1 sale, newest 2026-10-11 at $276
+- **PSA 9**: 14 sales, newest 2026-11-29 at $99
+- **PSA 8**: 16 sales, newest 2026-11-27 at $76
+- **PSA 7**: 13 sales, newest 2026-12-13 at $45
+- **PSA 6**: 3 sales, newest 2026-10-13 at $22
+- **PSA 5**: 2 sales, newest 2026-04-28 at $14
+- **PSA 1**: 2 sales, newest 2026-05-10 at $29
+- **CGC 10**: 2 sales, newest 2026-10-11 at $276
+- **CGC 9.5**: 2 sales, newest 2024-10-22 at $22
+- **CGC 9**: 6 sales, newest 2026-05-31 at $17
+- **CGC 8.5**: 8 sales, newest 2026-10-14 at $29
+- **CGC 8**: 4 sales, newest 2026-02-01 at $13
+- **CGC 7**: 1 sale, newest 2025-09-21 at $11
+- **BGS 9.5**: 3 sales, newest 2026-05-26 at $23
+- **BGS 8.5**: 1 sale, newest 2026-09-23 at $15
+- **BGS 5.5**: 1 sale, newest 2026-05-26 at $8
+- **CGC 6.5**: 1 sale, newest 2025-07-27 at $10
+- **CGC 7.5**: 2 sales, newest 2026-06-08 at $20
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $7
 - **SGC 10**: 1 sale, newest 2026-10-15 at $144
 
 ## 2016 Pokémon XY Fates Collide Holo Fco 2017 Knock Out Collection Lucario #63
