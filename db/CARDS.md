@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475829 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475873 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95727,9 +95727,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-07 at $203
 
 ## 2015 Pokémon Japanese XY Bandit Ring Lugia Ex #68
-`lugia-ex-japanese-bandit-ring-68` · checked 2026-12-20 · https://alt.xyz/itm/e78bdc00-9ca4-4f54-94c3-d112d89433d0/sold
+`lugia-ex-japanese-bandit-ring-68` · checked 2026-12-22 · https://alt.xyz/itm/e78bdc00-9ca4-4f54-94c3-d112d89433d0/sold, https://alt.xyz/itm/898ac36e-7c9f-4acf-a544-c7e93ae48553/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $160
+- **PSA 10**: 16 sales, newest 2026-12-17 at $160
+- **PSA 9**: 2 sales, newest 2026-11-12 at $36
+- **PSA 8**: 1 sale, newest 2026-11-15 at $21
+- **CGC 10**: 1 sale, newest 2026-03-12 at $67
 
 ## 2015 Pokémon Japanese XY Bandit Ring M Sceptile Ex #8
 `m-sceptile-ex-japanese-bandit-ring-8` · checked 2026-12-20 · https://alt.xyz/itm/d37148f7-3e4b-4702-a113-480387449451/sold
@@ -96282,9 +96285,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-07-19 at $160
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowpoke #13
-`slowpoke-japanese-rage-of-broken-heavens-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/f60251f8-d1da-4a3d-8dab-7ce34ca1a501/sold
+`slowpoke-japanese-rage-of-broken-heavens-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/f60251f8-d1da-4a3d-8dab-7ce34ca1a501/sold, https://alt.xyz/itm/48d81d47-869e-4cb0-bb19-ccd5c5ae533b/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-27 at $161
+- **PSA 10**: 14 sales, newest 2026-09-27 at $197
+- **PSA 9**: 7 sales, newest 2026-11-19 at $20
+- **PSA 8**: 1 sale, newest 2026-10-10 at $30
+- **CGC 10**: 1 sale, newest 2026-05-03 at $16
+- **CGC 6**: 1 sale, newest 2025-11-14 at $4
+- **CGC Pristine 10**: 4 sales, newest 2026-07-31 at $75
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Trevenant Break #47
 `trevenant-break-japanese-rage-of-broken-heavens-1st-edition-47` · checked 2026-12-20 · https://alt.xyz/itm/1eab6f63-7649-4dba-97ac-8dc26e6322b1/sold
