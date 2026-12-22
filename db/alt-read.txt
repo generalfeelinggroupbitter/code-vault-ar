@@ -12770,3 +12770,5 @@ shaymin-japanese-stormfront-11 | MACHINE-FAIL | 2026-12-22 | no exact match in A
 gengar-lv-x-japanese-advent-of-arceus-holo-43 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2009 Pokemon Advent of Arceus Japanese 1st Edition Holo Gengar Lv X #043 (x2) / 2009 Pokemon Advent of Arceus Japanese 1st Edition Holo Gengar Level X #43
 milotic-japanese-beat-of-frontier-34 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2009 Pokemon Beat of the Frontier Japanese Holo 1st Edition Milotic #34
 umbreon-japanese-legend-promo-54 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
+pikachu-promo-78 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
+rayquaza-deoxys-legend-japanese-clash-at-summit-l3-1st-edition-75 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 27 grades

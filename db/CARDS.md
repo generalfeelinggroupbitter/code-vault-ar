@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490042 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490104 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67118,14 +67118,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-06-26 at $21
 
 ## 2010 Clash At the Summit - L3 Japanese 1st Edition Bottom Half Rayquaza & Deoxys Legend #75
-`rayquaza-deoxys-legend-japanese-clash-at-summit-l3-1st-edition-75` · checked 2026-12-17 · https://alt.xyz/itm/a7b70475-a5a9-4dbb-9975-1da63fb577b6/sold
+`rayquaza-deoxys-legend-japanese-clash-at-summit-l3-1st-edition-75` · checked 2026-12-22 · https://alt.xyz/itm/a7b70475-a5a9-4dbb-9975-1da63fb577b6/sold, https://alt.xyz/itm/3c1d821a-dd84-4c9b-a6c2-208c5001438c/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-21 at $6,000
-- **PSA 9**: 1 sale, newest 2026-10-08 at $700
-- **PSA 8**: 1 sale, newest 2026-10-09 at $389
-- **PSA 7**: 1 sale, newest 2026-10-31 at $168
+- **PSA 10**: 3 sales, newest 2026-09-21 at $6,000
+- **PSA 9**: 8 sales, newest 2026-10-08 at $700
+- **PSA 8**: 5 sales, newest 2026-10-09 at $389
+- **PSA 7**: 5 sales, newest 2026-10-31 at $168
+- **CGC 10**: 1 sale, newest 2026-09-07 at $999
 - **CGC 9**: 1 sale, newest 2026-12-01 at $255
-- **CGC 7.5**: 1 sale, newest 2026-10-20 at $444
+- **CGC 7**: 1 sale, newest 2026-05-05 at $145
+- **BGS 9**: 1 sale, newest 2024-08-11 at $86
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $74
+- **CGC 7.5**: 3 sales, newest 2026-10-20 at $444
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $1,710
 
 ## 2010 Clash At the Summit - L3 Japanese 1st Edition Rev. Holo Marowak #47
 `marowak-japanese-clash-at-summit-l3-1st-edition-holo-47` · checked 2026-12-19 · https://alt.xyz/itm/d0777011-ef87-475a-be4a-c8faac34980e/sold, https://alt.xyz/itm/e961447f-bc18-4311-a905-867275fe4df0/sold
@@ -71308,12 +71313,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-18 at $6
 
 ## 2010 Pokémon Heartgold Soulsilver Promos Pokémon Day Pikachu #78
-`pikachu-promo-78` · checked 2026-12-17 · https://alt.xyz/itm/344a927c-a2aa-4f7f-bd54-bbe753c7d565/sold
+`pikachu-promo-78` · checked 2026-12-22 · https://alt.xyz/itm/344a927c-a2aa-4f7f-bd54-bbe753c7d565/sold, https://alt.xyz/itm/07b2ae04-8279-4fc1-b0ed-5f169850d366/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $8,488
-- **PSA 9**: 4 sales, newest 2026-11-23 at $216
-- **PSA 8**: 3 sales, newest 2026-12-07 at $257
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $196
+- **PSA 10**: 6 sales, newest 2026-11-26 at $8,488
+- **PSA 9**: 16 sales, newest 2026-11-23 at $216
+- **PSA 8**: 16 sales, newest 2026-12-17 at $229
+- **PSA 7**: 2 sales, newest 2026-12-19 at $215
+- **PSA 6**: 2 sales, newest 2026-06-22 at $81
+- **PSA 5**: 2 sales, newest 2023-05-21 at $32
+- **PSA 1**: 1 sale, newest 2026-05-13 at $133
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $196
 
 ## 2010 Pokémon Heartgold Soulsilver Psychic Energy #119
 `psychic-energy-119` · checked 2026-12-18 · https://alt.xyz/itm/e0b2656a-f7ef-4f84-afb6-9e65fae092eb/sold, https://alt.xyz/itm/f5bac984-175d-42c7-be1e-a2713860e741/sold
