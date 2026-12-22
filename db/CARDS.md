@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472589 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472645 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95632,10 +95632,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $456
 
 ## 2015 Pokémon Japanese XY Promo Battle Festa Mewtwo #202
-`mewtwo-japanese-promo-202` · checked 2026-12-20 · https://alt.xyz/itm/67187f07-c9da-42c0-ba94-b9f8b9840ace/sold
+`mewtwo-japanese-promo-202` · checked 2026-12-22 · https://alt.xyz/itm/67187f07-c9da-42c0-ba94-b9f8b9840ace/sold, https://alt.xyz/itm/f5ed671b-247b-48d2-9783-2763f8f0f758/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-19 at $375
-- **PSA 9**: 1 sale, newest 2026-12-13 at $110
+- **PSA 10**: 16 sales, newest 2026-12-19 at $375
+- **PSA 9**: 14 sales, newest 2026-12-13 at $110
+- **PSA 8**: 5 sales, newest 2025-06-07 at $20
+- **PSA 7**: 2 sales, newest 2023-04-26 at $18
+- **PSA 6**: 1 sale, newest 2026-05-12 at $100
+- **CGC 9**: 1 sale, newest 2025-08-11 at $27
+- **BGS 10**: 2 sales, newest 2026-09-04 at $510
+- **BGS 9.5**: 1 sale, newest 2024-02-18 at $42
+- **CGC Pristine 10**: 4 sales, newest 2026-06-25 at $1,500
+- **PSA 8.5**: 1 sale, newest 2023-12-17 at $22
 
 ## 2015 Pokémon Japanese XY Promo Cracked Ice Holofoil Greninja #209
 `greninja-japanese-promo-cracked-ice-209` · checked 2026-12-22 · https://alt.xyz/itm/9d6253e7-e160-4912-bb41-e5f69d3ad9b6/sold, https://alt.xyz/itm/d94c8807-846c-4682-a704-edfb77390ccc/sold
@@ -97705,10 +97713,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $52
 
 ## 2015 Pokémon XY Black Star Promo World Championships Staff Champions Festival #XY91
-`champions-festival-star-world-championships-promo-staff-xy91` · checked 2026-12-20 · https://alt.xyz/itm/598466b0-b598-40bc-b384-5bf7595706b4/sold
+`champions-festival-star-world-championships-promo-staff-xy91` · checked 2026-12-22 · https://alt.xyz/itm/598466b0-b598-40bc-b384-5bf7595706b4/sold, https://alt.xyz/itm/e82fdf50-013e-479f-868c-47c002e58ff7/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-16 at $460
+- **PSA 9**: 8 sales, newest 2026-02-01 at $630
+- **PSA 8**: 11 sales, newest 2026-10-16 at $460
 - **PSA 7**: 1 sale, newest 2026-10-18 at $288
+- **CGC 9**: 1 sale, newest 2024-05-26 at $238
+- **CGC 8**: 1 sale, newest 2024-05-18 at $450
+- **PSA 6.5**: 1 sale, newest 2026-07-09 at $421
 
 ## 2015 Pokémon XY Black Star Promos Arceus #XY83
 `arceus-star-promo-xy83` · checked 2026-12-22 · https://alt.xyz/itm/9c7caf05-e8d1-4440-9ed6-0d2c0e377869/sold, https://alt.xyz/itm/c0dc3c93-3b3e-4be3-aee6-ff33cb712402/sold
