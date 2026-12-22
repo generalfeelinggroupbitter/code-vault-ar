@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489459 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489508 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59358,9 +59358,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-09 at $513
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Typhlosion #017
-`typhlosion-japanese-legend-collection-1st-edition-reverse-holo-17` · checked 2026-12-16 · -
+`typhlosion-japanese-legend-collection-1st-edition-reverse-holo-17` · checked 2026-12-22 · https://alt.xyz/itm/6e35a122-7d7e-44f7-bf4d-5f4d49208852/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $1,431
+- **PSA 10**: 15 sales, newest 2026-11-14 at $1,431
+- **PSA 9**: 7 sales, newest 2026-03-15 at $100
+- **PSA 8**: 4 sales, newest 2025-02-03 at $53
+- **PSA 7**: 2 sales, newest 2025-11-16 at $23
+- **CGC 8**: 1 sale, newest 2026-11-29 at $51
+- **BGS Black Label 10**: 3 sales, newest 2026-10-29 at $5,160
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ursaring #061
 `ursaring-japanese-legend-collection-1st-edition-reverse-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/2d6ae83b-b729-42d4-8dac-e1d03a5d2733/sold
@@ -66731,10 +66736,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-10-21 at $5,000
 
 ## 2009 Supreme Victors English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Garchomp C #60
-`garchomp-c-supreme-victors-staff-holo-60` · checked 2026-12-16 · -
+`garchomp-c-supreme-victors-staff-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/f5b789c0-582e-4cc7-84a9-42f1e6e204cd/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-15 at $1,825
-- **PSA 6**: 2 sales, newest 2026-11-07 at $938
+- **PSA 10**: 1 sale, newest 2023-04-21 at $1,050
+- **PSA 9**: 15 sales, newest 2026-10-15 at $1,825
+- **PSA 8**: 2 sales, newest 2025-04-10 at $375
+- **PSA 7**: 2 sales, newest 2025-05-23 at $340
+- **PSA 6**: 2 sales, newest 2026-11-07 at $1,058
+- **CGC 9.5**: 1 sale, newest 2024-04-13 at $140
+- **CGC 8.5**: 1 sale, newest 2025-09-07 at $900
 
 ## 2009 Supreme Victors English Holo Drifblim Fb #3
 `drifblim-fb-supreme-victors-holo-3` · checked 2026-12-22 · https://alt.xyz/itm/916af8b4-e343-49a1-9e9f-40cc8a2421fd/sold

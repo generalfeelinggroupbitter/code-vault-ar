@@ -12747,3 +12747,5 @@ ho-oh-lugia-legend-japanese-promo | ONEREAD-DONE | 2026-12-22 | replaced 3 sales
 gengar-arceus-reverse-holo-16 | ONEREAD-DONE | 2026-12-22 | replaced 25 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 28 grades
 pikachu-japanese-collection-1st-edition-reverse-holo-32 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 23 grades
 arceus-lv-x-japanese-advent-of-holo-77 | ONEREAD-DONE | 2026-12-22 | replaced 24 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 17 grades
+typhlosion-japanese-legend-collection-1st-edition-reverse-holo-17 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
+garchomp-c-supreme-victors-staff-holo-60 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 11 grades
