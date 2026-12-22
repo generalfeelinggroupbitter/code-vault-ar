@@ -12470,3 +12470,5 @@ ninetales-ex-fire-lightning-battle-strength-set-193 | ONEREAD-DONE | 2026-12-22 
 lapras-japanese-card-game-break-golduck-break-palkia-ex-combo-deck-6 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 7 grades
 team-aquas-grimer-japanese-double-crisis-1st-edition-7 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 8 grades
 magikarp-japanese-bandit-ring-1st-edition-19 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 12 grades
+wobbuffet-japanese-concept-pack-legendary-shine-collection-1st-edition-11 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 16 grades
+team-aquas-poochyena-double-crisis-reverse-holo-16 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 13 grades

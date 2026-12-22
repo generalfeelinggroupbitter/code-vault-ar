@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477657 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477687 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99406,9 +99406,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-17 at $64
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Wobbuffet #011
-`wobbuffet-japanese-concept-pack-legendary-shine-collection-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/955c0b60-2f80-4d34-a4b2-f18e19d5bbec/sold
+`wobbuffet-japanese-concept-pack-legendary-shine-collection-1st-edition-11` · checked 2026-12-22 · https://alt.xyz/itm/955c0b60-2f80-4d34-a4b2-f18e19d5bbec/sold, https://alt.xyz/itm/3e9d6cce-fd55-4d33-a95d-76cee1f74a75/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-15 at $90
+- **PSA 10**: 14 sales, newest 2026-12-15 at $90
+- **PSA 9**: 7 sales, newest 2026-12-13 at $18
+- **PSA 8**: 3 sales, newest 2026-09-20 at $14
+- **CGC 10**: 2 sales, newest 2026-10-04 at $22
+- **CGC 9.5**: 1 sale, newest 2026-02-07 at $25
+- **CGC Authentic**: 2 sales, newest 2026-01-04 at $6
+- **CGC Pristine 10**: 7 sales, newest 2026-11-25 at $80
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection Japanese 1st Edition Arceus #024
 `arceus-japanese-concept-pack-legendary-shine-collection-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/35b022f0-392f-45fe-bcca-f5062daac2a9/sold, https://alt.xyz/itm/594f7728-e2a8-41e0-89d3-0de4a4620a85/sold
@@ -99775,10 +99781,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-06-29 at $62
 
 ## 2015 Pokémon XY Double Crisis Reverse Foil Team Aqua's Poochyena #16
-`team-aquas-poochyena-double-crisis-reverse-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/6f0a2ce8-d61f-437d-b7ed-f3c6b8631984/sold
+`team-aquas-poochyena-double-crisis-reverse-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/6f0a2ce8-d61f-437d-b7ed-f3c6b8631984/sold, https://alt.xyz/itm/f463c021-01c3-415a-8fee-8804d86b83b6/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-07 at $125
+- **PSA 9**: 1 sale, newest 2025-09-17 at $100
+- **PSA 8**: 1 sale, newest 2026-05-26 at $50
+- **CGC 10**: 2 sales, newest 2026-10-07 at $125
 - **CGC 9**: 1 sale, newest 2026-10-30 at $110
+- **CGC Authentic**: 1 sale, newest 2026-09-23 at $8,900
 
 ## 2015 Pokémon XY Double Crisis Team Magma’S Groudon Ex #15
 `team-magmas-groudon-ex-double-crisis-15` · checked 2026-12-22 · https://alt.xyz/itm/9e28339e-4395-4fd9-8817-d7cda86b67be/sold, https://alt.xyz/itm/26a366fb-e621-442d-93b2-44c53e8b1b59/sold
