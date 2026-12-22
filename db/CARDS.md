@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474931 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474992 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94825,10 +94825,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-11-02 at $430
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese M Tyranitar Ex #43
-`m-tyranitar-ex-japanese-bandit-ring-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/80831123-be72-4694-a546-1fa269875f7c/sold
+`m-tyranitar-ex-japanese-bandit-ring-1st-edition-43` · checked 2026-12-22 · https://alt.xyz/itm/80831123-be72-4694-a546-1fa269875f7c/sold, https://alt.xyz/itm/a2a3d976-7ad6-4ab8-b75e-c53cb8ec8b0c/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-12 at $163
-- **PSA 9**: 3 sales, newest 2026-11-29 at $61
+- **PSA 10**: 16 sales, newest 2026-12-12 at $163
+- **PSA 9**: 11 sales, newest 2026-11-29 at $61
+- **PSA 8**: 4 sales, newest 2026-12-04 at $30
+- **PSA 5**: 1 sale, newest 2025-09-15 at $32
+- **PSA 4**: 1 sale, newest 2025-10-20 at $17
+- **PSA 1**: 2 sales, newest 2026-07-12 at $80
+- **CGC 10**: 3 sales, newest 2026-11-19 at $41
+- **CGC 8.5**: 4 sales, newest 2026-04-12 at $10
+- **BGS Black Label 10**: 2 sales, newest 2025-02-07 at $751
+- **CGC 7.5**: 1 sale, newest 2025-05-24 at $15
+- **CGC Pristine 10**: 6 sales, newest 2026-08-14 at $135
+- **SGC 10**: 1 sale, newest 2024-03-16 at $19
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Machamp Ex #88
 `machamp-ex-japanese-bandit-ring-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/399735a7-1d15-48b1-992d-c2ef04d7bc3b/sold, https://alt.xyz/itm/667d7c0e-f3d5-4b19-901a-6865b36e519f/sold
@@ -95142,9 +95152,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $75
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition Cyndaquil #9
-`cyndaquil-japanese-blue-shock-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/c495b6ed-5136-4b63-9ad5-db622f9298d9/sold
+`cyndaquil-japanese-blue-shock-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/c495b6ed-5136-4b63-9ad5-db622f9298d9/sold, https://alt.xyz/itm/6f66ecba-4b28-493b-aa19-7a9a749baf56/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $145
+- **PSA 10**: 16 sales, newest 2026-12-11 at $145
+- **PSA 9**: 4 sales, newest 2026-11-05 at $31
+- **PSA 8**: 1 sale, newest 2026-07-12 at $11
+- **CGC 10**: 1 sale, newest 2026-06-04 at $60
+- **CGC 9.5**: 1 sale, newest 2025-06-22 at $8
+- **CGC 9**: 3 sales, newest 2026-03-15 at $7
+- **CGC 7**: 2 sales, newest 2026-09-03 at $16
+- **CGC Pristine 10**: 4 sales, newest 2026-07-10 at $100
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition Gastly #022
 `gastly-japanese-blue-shock-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/6a6160f7-f341-49e0-88ac-03725eafadca/sold
