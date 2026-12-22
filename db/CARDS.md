@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472725 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472758 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96325,14 +96325,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2025-01-08 at $406
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Mewtwo Spirit Link #56
-`mewtwo-spirit-link-japanese-8-blue-shock-first-56` · checked 2026-12-20 · https://alt.xyz/itm/4c862098-25ac-4bc6-9e95-3fded43bdffa/sold
+`mewtwo-spirit-link-japanese-8-blue-shock-first-56` · checked 2026-12-22 · https://alt.xyz/itm/4c862098-25ac-4bc6-9e95-3fded43bdffa/sold, https://alt.xyz/itm/24596a3a-f7e2-442d-8f3a-02e4756b890b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $133
+- **PSA 10**: 16 sales, newest 2026-12-19 at $133
+- **PSA 9**: 4 sales, newest 2026-12-19 at $35
+- **PSA 7**: 1 sale, newest 2026-09-23 at $25
+- **CGC 10**: 1 sale, newest 2026-05-20 at $65
+- **CGC Pristine 10**: 7 sales, newest 2026-11-24 at $87
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Smeargle #53
-`smeargle-japanese-8-blue-shock-first-53` · checked 2026-12-20 · https://alt.xyz/itm/2f020bed-3765-4420-b5b7-3ae05feb8bb8/sold
+`smeargle-japanese-8-blue-shock-first-53` · checked 2026-12-22 · https://alt.xyz/itm/2f020bed-3765-4420-b5b7-3ae05feb8bb8/sold, https://alt.xyz/itm/15b5e50f-7cc2-4273-ac0d-be0c0c83e939/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-19 at $276
+- **PSA 10**: 12 sales, newest 2026-12-19 at $276
+- **PSA 9**: 1 sale, newest 2024-02-14 at $10
+- **CGC Pristine 10**: 2 sales, newest 2025-08-17 at $20
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Typhlosion #11
 `typhlosion-japanese-8-blue-shock-first-11` · checked 2026-12-20 · https://alt.xyz/itm/65b35154-cdd9-4132-96c7-b205b14a2f16/sold

@@ -54,14 +54,89 @@
    "g": "PSA 10",
    "usd": 297,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 10",
+   "usd": 375,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 10",
+   "usd": 315,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-08-17",
+   "g": "CGC Pristine 10",
+   "usd": 20,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-02-06",
+   "g": "CGC Pristine 10",
+   "usd": 32,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2024-09-01",
+   "g": "PSA 10",
+   "usd": 21,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-02-14",
+   "g": "PSA 9",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-27",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-06-04",
+   "g": "PSA 10",
+   "usd": 37,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/2f020bed-3765-4420-b5b7-3ae05feb8bb8/sold"
+  "https://alt.xyz/itm/2f020bed-3765-4420-b5b7-3ae05feb8bb8/sold",
+  "https://alt.xyz/itm/15b5e50f-7cc2-4273-ac0d-be0c0c83e939/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "PSA 10",
+   32
+  ],
+  [
+   "PSA 9",
+   2
+  ],
+  [
+   "PSA 8",
+   1
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "CGC 10",
+   4
+  ],
+  [
+   "CGC Pristine 10",
+   4
+  ]
+ ]
 }

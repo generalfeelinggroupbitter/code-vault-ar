@@ -12273,3 +12273,5 @@ champions-festival-star-world-championships-promo-staff-xy91 | ONEREAD-DONE | 20
 mewtwo-japanese-promo-202 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 16 grades
 kyogre-ex-star-legends-of-hoenn-tin-promo-xy41 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 30 grades
 m-rayquaza-ex-japanese-emerald-break-xy6-1st-edition-62 | ONEREAD-DONE | 2026-12-22 | replaced 19 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades
+smeargle-japanese-8-blue-shock-first-53 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+mewtwo-spirit-link-japanese-8-blue-shock-first-56 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 12 grades
