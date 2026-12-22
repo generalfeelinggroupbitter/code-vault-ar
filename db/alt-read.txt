@@ -12555,3 +12555,5 @@ mistys-vital-spirit-japanese-golduck-break-palkia-ex-combo-deck-14 | ONEREAD-DON
 gliscor-japanese-emerald-break-1st-edition-33 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
 natu-japanese-emerald-break-1st-edition-24 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 9 grades
 magcargo-primal-clash-reverse-holo-24 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
+doduo-japanese-red-flash-1st-edition-49 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 6 grades
+2-of-hearts-playing-cards | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 1 grades

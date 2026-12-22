@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479324 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479330 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96241,9 +96241,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-18 at $38
 
 ## 2015 Pokémon Japanese XY Red Flash 1st Edition Doduo #49
-`doduo-japanese-red-flash-1st-edition-49` · checked 2026-12-20 · https://alt.xyz/itm/29d0ff0c-7cf6-4597-b637-8af94dbd3622/sold
+`doduo-japanese-red-flash-1st-edition-49` · checked 2026-12-22 · https://alt.xyz/itm/29d0ff0c-7cf6-4597-b637-8af94dbd3622/sold, https://alt.xyz/itm/fb9a2275-a6b8-425d-80f7-85fe3e416d24/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-18 at $65
+- **CGC Pristine 10**: 1 sale, newest 2025-07-22 at $24
 
 ## 2015 Pokémon Japanese XY Red Flash Mewtwo Ex #27
 `mewtwo-ex-japanese-red-flash-27` · checked 2026-12-20 · https://alt.xyz/itm/bd8ba1af-74e0-43b1-b12c-42e384a8976d/sold
@@ -96384,9 +96385,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-22 at $510
 
 ## 2015 Pokémon Playing Cards Pretend Gyarados/Magikarp/Pikachu 2 of Hearts
-`2-of-hearts-playing-cards` · checked 2026-12-20 · https://alt.xyz/itm/14ebb42c-7643-4778-9c4c-543dd4886336/sold
+`2-of-hearts-playing-cards` · checked 2026-12-22 · https://alt.xyz/itm/14ebb42c-7643-4778-9c4c-543dd4886336/sold, https://alt.xyz/itm/3812899e-c103-4ad2-8e38-57087c817e73/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-06 at $59
+- **PSA 10**: 16 sales, newest 2026-12-06 at $59
 
 ## 2015 Pokémon Playing Cards Pretend Gyarados/Magikarp/Pikachu 5 of Clubs
 `5-of-clubs-playing-cards` · checked 2026-12-22 · https://alt.xyz/itm/33ce3b26-577c-45db-99a5-e321d7e22f99/sold, https://alt.xyz/itm/d54c960c-7d6d-4e16-b533-c1892b6ded2c/sold
