@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474002 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474054 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95662,9 +95662,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-02 at $335
 
 ## 2015 Pokémon Japanese XY Emerald Break Dragonite #42
-`dragonite-japanese-emerald-break-42` · checked 2026-12-20 · https://alt.xyz/itm/5707b93d-7478-4945-b1c3-2b0f5c38ff61/sold
+`dragonite-japanese-emerald-break-42` · checked 2026-12-22 · https://alt.xyz/itm/5707b93d-7478-4945-b1c3-2b0f5c38ff61/sold, https://alt.xyz/itm/7638706a-3381-458c-98f8-f8c8d126ce04/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-08 at $127
+- **PSA 10**: 16 sales, newest 2026-12-08 at $143
+- **PSA 9**: 7 sales, newest 2026-12-03 at $45
+- **PSA 8**: 1 sale, newest 2023-03-01 at $16
 
 ## 2015 Pokémon Japanese XY Emerald Break Mega Gallade Ex #81
 `mega-gallade-ex-japanese-emerald-break-81` · checked 2026-12-22 · https://alt.xyz/itm/ccc40fb5-2817-44a0-abfd-93aa33bbec36/sold, https://alt.xyz/itm/0441c9f9-6b73-4571-8b5e-60bbe0a36107/sold
@@ -101401,9 +101403,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-16 at $100
 
 ## 2015 XY Concept Pack Legendary Shine Collection Japanese Chespin #001
-`chespin-japanese-concept-pack-legendary-shine-collection-1` · checked 2026-12-20 · https://alt.xyz/itm/cedf866a-9b45-4503-9bf7-5b9e79418268/sold
+`chespin-japanese-concept-pack-legendary-shine-collection-1` · checked 2026-12-22 · https://alt.xyz/itm/cedf866a-9b45-4503-9bf7-5b9e79418268/sold, https://alt.xyz/itm/3ef9552d-547a-4147-9545-3a72d86ab8ab/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-15 at $100
+- **PSA 10**: 16 sales, newest 2026-12-15 at $100
+- **PSA 9**: 10 sales, newest 2026-09-03 at $17
+- **PSA 6**: 1 sale, newest 2025-08-31 at $13
+- **CGC 10**: 3 sales, newest 2026-09-13 at $17
+- **CGC 8.5**: 1 sale, newest 2026-08-27 at $20
+- **BGS 10**: 1 sale, newest 2026-01-01 at $81
+- **CGC Pristine 10**: 4 sales, newest 2026-09-13 at $19
 
 ## 2015 XY Concept Pack Legendary Shine Collection Japanese Hoopa Ex #012
 `hoopa-ex-japanese-concept-pack-legendary-shine-collection-12` · checked 2026-12-20 · https://alt.xyz/itm/3ef4c708-15f3-401b-91c9-e28387e6e7c3/sold

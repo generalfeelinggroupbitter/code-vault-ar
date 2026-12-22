@@ -12323,3 +12323,5 @@ team-aquas-sharpedo-double-crisis-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced
 giovannis-scheme-japanese-red-flash-1st-edition-64 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 13 grades
 raichu-break-card-game-evolution-pack-3 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
 typhlosion-japanese-8-blue-shock-first-11 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
+dragonite-japanese-emerald-break-42 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 3 grades
+chespin-japanese-concept-pack-legendary-shine-collection-1 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 14 grades
