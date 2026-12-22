@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470267 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470321 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95434,11 +95434,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-12-17 at $49
 
 ## 2015 Pokémon Japanese Strong Cute Pikachu Mega Campaign Business Cards Business Card-Lucario Mega Lucario Pikachu
-`mega-lucario-pikachu-japanese-strong-cute-campaign-business-cards` · checked 2026-12-20 · https://alt.xyz/itm/51d58124-a7b5-4890-8f44-7025de0deab6/sold
+`mega-lucario-pikachu-japanese-strong-cute-campaign-business-cards` · checked 2026-12-22 · https://alt.xyz/itm/51d58124-a7b5-4890-8f44-7025de0deab6/sold, https://alt.xyz/itm/49873f14-e997-49d6-af3e-6dc033df3e09/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $780
-- **PSA 9**: 2 sales, newest 2026-12-06 at $204
-- **PSA 8**: 3 sales, newest 2026-10-18 at $156
+- **PSA 10**: 10 sales, newest 2026-12-09 at $275
+- **PSA 9**: 14 sales, newest 2026-12-10 at $204
+- **PSA 8**: 9 sales, newest 2026-12-01 at $200
+- **PSA 7**: 3 sales, newest 2026-11-24 at $58
 
 ## 2015 Pokémon Japanese XY Bandit Ring 1st Edition Golurk #35
 `golurk-japanese-bandit-ring-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/d5b84b71-d8fd-43fc-a298-2e919a704c6a/sold
@@ -98997,9 +98998,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-05-21 at $7,000
 
 ## 2015 Pokémon XY Japanese Promos Blue Shock Red Flash Skyla #164XYP
-`skyla-japanese-promo-164` · checked 2026-12-20 · https://alt.xyz/itm/0d4cf2a7-cf63-40c4-8af3-ba0fbb79155e/sold
+`skyla-japanese-promo-164` · checked 2026-12-22 · https://alt.xyz/itm/0d4cf2a7-cf63-40c4-8af3-ba0fbb79155e/sold, https://alt.xyz/itm/b33bb38f-730e-48b5-bb95-c982cbb70a41/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-14 at $581
+- **PSA 10**: 16 sales, newest 2026-12-14 at $581
+- **PSA 9**: 14 sales, newest 2026-09-14 at $75
+- **PSA 8**: 1 sale, newest 2024-07-16 at $158
+- **PSA 6**: 2 sales, newest 2023-12-31 at $252
+- **PSA 4**: 1 sale, newest 2026-04-28 at $270
+- **BGS 9.5**: 1 sale, newest 2024-05-11 at $457
 
 ## 2015 Pokémon XY Legendary Shine Collection Japanese 1st Edition Zekrom #9
 `zekrom-japanese-legendary-shine-collection-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/9a1dee02-abd7-4527-9333-1e30880bb8c5/sold, https://alt.xyz/itm/3994ceb9-8ad0-4243-9a09-5bdc2d92fbe7/sold
