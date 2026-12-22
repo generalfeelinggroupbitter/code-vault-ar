@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479458 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479477 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95635,9 +95635,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-17 at $90
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Altaria #44
-`altaria-japanese-emerald-break-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/5f3ecc6c-dfee-4c59-84aa-53fe9d5525e4/sold
+`altaria-japanese-emerald-break-1st-edition-44` · checked 2026-12-22 · https://alt.xyz/itm/5f3ecc6c-dfee-4c59-84aa-53fe9d5525e4/sold, https://alt.xyz/itm/cff3602c-0f33-4da3-8d7e-d49fabbc37bb/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-19 at $51
+- **PSA 10**: 8 sales, newest 2026-10-23 at $46
+- **PSA 9**: 3 sales, newest 2026-10-18 at $36
+- **CGC 10**: 1 sale, newest 2026-06-28 at $17
+- **CGC Pristine 10**: 5 sales, newest 2026-08-26 at $75
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Altaria #60
 `altaria-japanese-emerald-break-1st-edition-60` · checked 2026-12-22 · https://alt.xyz/itm/bc418f9e-738e-4036-a1eb-fc994ebadcce/sold, https://alt.xyz/itm/f5f14b4f-8921-4119-9d2d-900dec9a5c7d/sold
@@ -96821,9 +96824,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-06-25 at $1,000
 
 ## 2015 Pokémon Red Flash Japanese 1st Edition Starmie #16
-`starmie-japanese-red-flash-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/71ce81ce-ad45-4b11-a65e-2313f4b3a656/sold
+`starmie-japanese-red-flash-1st-edition-16` · checked 2026-12-22 · https://alt.xyz/itm/71ce81ce-ad45-4b11-a65e-2313f4b3a656/sold, https://alt.xyz/itm/1983c492-684e-481b-8dc6-ce1a1bfb5ce6/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-18 at $56
+- **PSA 9**: 2 sales, newest 2026-04-04 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $25
 
 ## 2015 Pokémon Red Flash Japanese XY 1st Edition Houndoom Ex #60
 `houndoom-ex-japanese-red-flash-1st-edition-60` · checked 2026-12-22 · https://alt.xyz/itm/0c8aae4e-c483-4af6-b067-6f343879b812/sold, https://alt.xyz/itm/c9ec3ce7-fda7-4a16-8516-710f2064f05b/sold
