@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 492828 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 493002 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104655,13 +104655,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-05 at $115
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Holo Jirachi #XY112
-`jirachi-star-promo-holo-xy112` · checked 2026-12-22 · https://alt.xyz/itm/08923ac3-289f-4320-8402-1beabfd105a5/sold
+`jirachi-star-promo-holo-xy112` · checked 2026-12-23 · https://alt.xyz/itm/08923ac3-289f-4320-8402-1beabfd105a5/sold, https://alt.xyz/itm/76274986-b004-49e1-bc16-f3f4ebb03654/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $30,000
-- **PSA 9**: 15 sales, newest 2026-12-19 at $362
-- **PSA 8**: 6 sales, newest 2026-11-17 at $159
-- **PSA 7**: 2 sales, newest 2026-11-04 at $160
-- **CGC 9**: 2 sales, newest 2026-12-12 at $160
+- **PSA 10**: 16 sales, newest 2026-12-03 at $30,000
+- **PSA 9**: 16 sales, newest 2026-12-19 at $362
+- **PSA 8**: 14 sales, newest 2026-11-17 at $159
+- **PSA 7**: 13 sales, newest 2026-11-24 at $85
+- **PSA 6**: 16 sales, newest 2026-12-09 at $54
+- **PSA 5**: 4 sales, newest 2026-09-09 at $62
+- **PSA 1**: 1 sale, newest 2026-07-21 at $110
+- **CGC 9**: 15 sales, newest 2026-12-12 at $160
+- **CGC 8.5**: 15 sales, newest 2026-10-14 at $109
+- **CGC 8**: 14 sales, newest 2026-09-20 at $49
+- **CGC 7**: 1 sale, newest 2025-12-21 at $30
+- **CGC 5**: 1 sale, newest 2026-11-21 at $36
+- **CGC 7.5**: 4 sales, newest 2025-12-21 at $34
+- **CGC Authentic**: 2 sales, newest 2026-05-06 at $200
+- **PSA 8.5**: 1 sale, newest 2026-08-23 at $121
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Manaphy #XY113
 `manaphy-star-promo-xy113` · checked 2026-12-22 · https://alt.xyz/itm/aa7beadf-a8ea-4d80-82b2-cc5dbe86b8fc/sold
@@ -105809,13 +105819,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-12 at $166
 
 ## 2016 Pokémon XY Evolutions Prerelease Staff Holo Charizard #11
-`charizard-evolutions-staff-prerelease-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/b056b385-1c60-4a2d-8495-79dbbe8eb773/sold
+`charizard-evolutions-staff-prerelease-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/b056b385-1c60-4a2d-8495-79dbbe8eb773/sold, https://alt.xyz/itm/afa9855e-bd1c-47a3-886e-e8b714fcd097/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $29,526
-- **PSA 9**: 8 sales, newest 2026-12-07 at $4,150
-- **PSA 8**: 1 sale, newest 2026-10-17 at $4,100
-- **PSA 7**: 2 sales, newest 2026-11-15 at $2,375
-- **BGS 9**: 1 sale, newest 2026-10-15 at $3,570
+- **PSA 10**: 16 sales, newest 2026-11-26 at $29,526
+- **PSA 9**: 14 sales, newest 2026-12-07 at $4,150
+- **PSA 8**: 16 sales, newest 2026-10-17 at $4,100
+- **PSA 7**: 8 sales, newest 2026-11-15 at $2,375
+- **PSA 6**: 4 sales, newest 2026-07-16 at $2,700
+- **PSA 5**: 1 sale, newest 2025-10-26 at $780
+- **PSA 4**: 1 sale, newest 2022-03-27 at $390
+- **BGS 9.5**: 4 sales, newest 2026-03-22 at $9,600
+- **BGS 9**: 5 sales, newest 2026-10-15 at $3,570
+- **BGS 8.5**: 9 sales, newest 2026-04-02 at $2,150
+- **BGS 8**: 3 sales, newest 2026-01-04 at $1,750
+- **BGS 7**: 2 sales, newest 2025-06-15 at $870
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $4,800
 
 ## 2016 Pokémon XY Evolutions Prerelease Staff Holo Gyarados #34
