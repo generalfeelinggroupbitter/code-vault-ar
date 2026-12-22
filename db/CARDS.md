@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475066 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475101 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94758,10 +94758,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-28 at $79
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Gardevoir #54
-`gardevoir-japanese-bandit-ring-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/e72bafa3-e1ff-4d06-9c26-df5531a8ecda/sold
+`gardevoir-japanese-bandit-ring-1st-edition-54` · checked 2026-12-22 · https://alt.xyz/itm/e72bafa3-e1ff-4d06-9c26-df5531a8ecda/sold, https://alt.xyz/itm/132ce104-8f11-4a49-b3be-20a63102dcc4/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $223
-- **PSA 9**: 1 sale, newest 2026-09-22 at $92
+- **PSA 10**: 16 sales, newest 2026-11-22 at $223
+- **PSA 9**: 5 sales, newest 2026-09-22 at $92
+- **PSA 8**: 1 sale, newest 2025-06-18 at $30
+- **PSA 7**: 2 sales, newest 2026-08-01 at $28
+- **CGC 10**: 3 sales, newest 2025-07-29 at $27
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $19
+- **CGC 8.5**: 1 sale, newest 2025-07-17 at $12
+- **CGC 8**: 2 sales, newest 2026-10-18 at $19
+- **CGC Pristine 10**: 9 sales, newest 2026-10-11 at $150
+- **PSA Authentic**: 1 sale, newest 2025-07-19 at $2,550
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Gyarados #20
 `gyarados-japanese-bandit-ring-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/87f9baf8-f192-40c2-af9f-5c49554167b4/sold, https://alt.xyz/itm/6e3555da-c3c7-43bb-8165-2097fd2c0d82/sold
@@ -97427,11 +97435,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-16 at $10
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Metagross #50
-`metagross-ancient-origins-reverse-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/73f68d41-995f-40e3-ad04-4d6ee50aad0c/sold, https://alt.xyz/itm/93f8b852-3537-4da3-bc5d-61d6f63c1059/sold
+`metagross-ancient-origins-reverse-holo-50` · checked 2026-12-22 · https://alt.xyz/itm/73f68d41-995f-40e3-ad04-4d6ee50aad0c/sold, https://alt.xyz/itm/93f8b852-3537-4da3-bc5d-61d6f63c1059/sold, https://alt.xyz/itm/48699d30-2690-4c88-a848-4e2607b59ae0/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-13 at $220
-- **PSA 8**: 1 sale, newest 2026-11-11 at $223
 - **CGC 10**: 1 sale, newest 2026-12-13 at $138
+- **CGC 9**: 4 sales, newest 2026-06-03 at $70
+- **CGC 5.5**: 1 sale, newest 2026-08-16 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-11-12 at $2,333
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Vaporeon #22
 `vaporeon-ancient-origins-reverse-holo-22` · checked 2026-12-22 · https://alt.xyz/itm/69c28ef2-f6ec-440d-a9af-9040b979d6e4/sold, https://alt.xyz/itm/a5e018fe-04b3-4c7d-aa00-44fc0cf5e139/sold
