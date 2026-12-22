@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469333 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469433 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96037,11 +96037,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-12-11 at $255
 
 ## 2015 Pokémon XY 6 Emerald Break Japanese 1st Edition Latios Ex #82
-`latios-ex-japanese-6-emerald-break-1st-edition-82` · checked 2026-12-20 · https://alt.xyz/itm/d82caf02-13d4-4425-89ac-c13ebdacd4e9/sold
+`latios-ex-japanese-6-emerald-break-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/d82caf02-13d4-4425-89ac-c13ebdacd4e9/sold, https://alt.xyz/itm/a9f19f5c-3f15-47c3-b5ca-e9ede6552b45/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $763
-- **PSA 9**: 4 sales, newest 2026-12-19 at $349
-- **PSA 8**: 1 sale, newest 2026-10-09 at $125
+- **PSA 10**: 15 sales, newest 2026-11-22 at $763
+- **PSA 9**: 16 sales, newest 2026-10-28 at $255
+- **PSA 8**: 6 sales, newest 2026-10-09 at $125
+- **PSA 7**: 1 sale, newest 2023-05-25 at $24
+- **CGC 10**: 1 sale, newest 2025-07-20 at $173
+- **CGC 8.5**: 1 sale, newest 2025-10-05 at $79
+- **CGC Pristine 10**: 1 sale, newest 2026-12-11 at $479
 
 ## 2015 Pokémon XY 6 Emerald Break Japanese Thundurus Ex #79
 `thundurus-ex-japanese-6-emerald-break-79` · checked 2026-12-20 · https://alt.xyz/itm/f3620dee-a74f-4006-990f-ac496d57edbf/sold
@@ -98483,15 +98487,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-21 at $60
 
 ## 2015 Pokémon XY Corocoro Promo Japanese Rayquaza Ex #123
-`rayquaza-ex-japanese-corocoro-promo-123` · checked 2026-12-20 · https://alt.xyz/itm/ea07d174-78e4-49cf-b6d2-1ea6aeb8c9dc/sold
+`rayquaza-ex-japanese-corocoro-promo-123` · checked 2026-12-22 · https://alt.xyz/itm/ea07d174-78e4-49cf-b6d2-1ea6aeb8c9dc/sold, https://alt.xyz/itm/161b94a6-5ebc-407a-bf5b-22352594383b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $405
-- **PSA 9**: 13 sales, newest 2026-11-18 at $138
-- **PSA 8**: 6 sales, newest 2026-11-29 at $75
-- **PSA 7**: 1 sale, newest 2026-10-27 at $60
-- **PSA 6**: 2 sales, newest 2026-10-11 at $66
+- **PSA 10**: 16 sales, newest 2026-12-20 at $450
+- **PSA 9**: 15 sales, newest 2026-12-20 at $155
+- **PSA 8**: 15 sales, newest 2026-11-29 at $75
+- **PSA 7**: 5 sales, newest 2026-10-27 at $60
+- **PSA 6**: 10 sales, newest 2026-10-11 at $66
+- **PSA 5**: 2 sales, newest 2022-12-08 at $8
+- **PSA 4**: 4 sales, newest 2026-12-04 at $35
+- **PSA 2**: 1 sale, newest 2023-01-16 at $15
+- **PSA 1**: 2 sales, newest 2026-09-19 at $94
+- **CGC 10**: 1 sale, newest 2026-07-27 at $500
+- **CGC 9**: 3 sales, newest 2026-08-09 at $120
+- **CGC 8.5**: 12 sales, newest 2026-09-09 at $32
+- **CGC 8**: 2 sales, newest 2026-01-28 at $36
+- **CGC 7**: 2 sales, newest 2026-06-25 at $43
 - **BGS 9.5**: 1 sale, newest 2026-11-25 at $179
-- **BGS 9**: 2 sales, newest 2026-10-08 at $103
+- **BGS 9**: 4 sales, newest 2026-10-08 at $103
+- **BGS 8.5**: 1 sale, newest 2026-04-19 at $88
+- **CGC 6.5**: 2 sales, newest 2026-06-09 at $50
+- **CGC 7.5**: 8 sales, newest 2026-10-18 at $31
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $34
+- **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $931
 
 ## 2015 Pokémon XY Daiichi Pan January 2015 Pokémon Promotion Meowth #106XYP
 `meowth-daiichi-pan-january-2015-promotion-106` · checked 2026-12-20 · https://alt.xyz/itm/95a696d9-d3fb-4936-b716-705b7a297e83/sold
