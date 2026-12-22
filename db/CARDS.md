@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479281 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479291 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95696,9 +95696,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-07-21 at $42
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Gliscor #33
-`gliscor-japanese-emerald-break-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/411c46e3-bf42-46fa-9c40-a531578456bf/sold
+`gliscor-japanese-emerald-break-1st-edition-33` · checked 2026-12-22 · https://alt.xyz/itm/411c46e3-bf42-46fa-9c40-a531578456bf/sold, https://alt.xyz/itm/bfa62725-7721-4d0c-9402-5be79d1bbd89/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-14 at $70
+- **PSA 9**: 1 sale, newest 2026-10-20 at $15
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Hydreigon Ex #84
 `hydreigon-ex-japanese-emerald-break-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/fe4cf4d7-a52e-4ee9-8617-1cbb74588b82/sold, https://alt.xyz/itm/80a7c14a-69b9-4ee6-92f0-91fdc77716cf/sold
@@ -95914,9 +95915,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2023-07-09 at $21
 
 ## 2015 Pokémon Japanese Golduck Break + Palkia Ex Combo Deck Misty's Vital Spirit #14
-`mistys-vital-spirit-japanese-golduck-break-palkia-ex-combo-deck-14` · checked 2026-12-20 · https://alt.xyz/itm/0eb12b0f-900d-4fbe-98ba-d54362ab5fa3/sold
+`mistys-vital-spirit-japanese-golduck-break-palkia-ex-combo-deck-14` · checked 2026-12-22 · https://alt.xyz/itm/0eb12b0f-900d-4fbe-98ba-d54362ab5fa3/sold, https://alt.xyz/itm/0c510952-e81a-4b70-b6af-9a0c80ec419f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $65
+- **PSA 10**: 11 sales, newest 2026-11-19 at $71
 
 ## 2015 Pokémon Japanese Golduck Break/Palkia Ex Combo Psyduck #001
 `psyduck-japanese-1` · checked 2026-12-22 · https://alt.xyz/itm/9d277488-552a-467f-a76f-a16535b13b74/sold, https://alt.xyz/itm/1610449c-d486-4921-957f-a47b21ad8073/sold
