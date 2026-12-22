@@ -13099,3 +13099,5 @@ palkia-ex-breakpoint-holo-31 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (las
 charmeleon-evolutions-reverse-holo-10 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 192 from Alt; pop 34 grades
 manaphy-ex-breakpoint-holo-32 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
 mega-rayquaza-ex-japanese-center-pack-purchase-272 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
+pikachu-japanese-promo-259 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
+mistys-determination-japanese-expansion-pack-20th-anniversary-1st-edition-99 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 16 grades

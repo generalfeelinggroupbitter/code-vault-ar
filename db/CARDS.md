@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515328 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515405 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103606,10 +103606,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-15 at $232
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Misty's Determination #99
-`mistys-determination-japanese-expansion-pack-20th-anniversary-1st-edition-99` · checked 2026-12-22 · https://alt.xyz/itm/62e1a1dc-f359-40e7-b5b8-e20e5c3002d5/sold
+`mistys-determination-japanese-expansion-pack-20th-anniversary-1st-edition-99` · checked 2026-12-23 · https://alt.xyz/itm/62e1a1dc-f359-40e7-b5b8-e20e5c3002d5/sold, https://alt.xyz/itm/8a074939-f258-4aaf-ae38-366e36a9d6f7/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $820
-- **PSA 9**: 2 sales, newest 2026-12-06 at $321
+- **PSA 10**: 14 sales, newest 2026-12-13 at $820
+- **PSA 9**: 15 sales, newest 2026-12-06 at $321
+- **PSA 8**: 4 sales, newest 2026-06-28 at $286
+- **CGC 9**: 1 sale, newest 2026-08-20 at $399
+- **CGC 8.5**: 1 sale, newest 2024-04-09 at $399
+- **BGS 10**: 1 sale, newest 2021-12-07 at $909
+- **BGS 9.5**: 4 sales, newest 2025-11-02 at $612
+- **BGS 9**: 1 sale, newest 2025-11-19 at $585
+- **CGC Pristine 10**: 2 sales, newest 2025-09-25 at $1,077
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Venusaur Ex #88
 `venusaur-ex-japanese-expansion-pack-20th-anniversary-1st-edition-88` · checked 2026-12-23 · https://alt.xyz/itm/480893ce-dc05-4e53-b5db-be52e388b3d2/sold, https://alt.xyz/itm/3c26082b-830e-4318-877a-0790d69d3f9f/sold
@@ -109829,10 +109836,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-03-20 at $77
 
 ## 2016 Pokémon XY Promo Japanese Daiichi Pan Pikachu #259
-`pikachu-japanese-promo-259` · checked 2026-12-22 · https://alt.xyz/itm/8e4161e8-4afc-4193-a790-8c3744b50f29/sold
+`pikachu-japanese-promo-259` · checked 2026-12-23 · https://alt.xyz/itm/8e4161e8-4afc-4193-a790-8c3744b50f29/sold, https://alt.xyz/itm/6e90963b-d3b6-4237-a374-8cae24374504/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $1,050
-- **PSA 9**: 2 sales, newest 2026-11-25 at $295
+- **PSA 10**: 16 sales, newest 2026-12-21 at $1,050
+- **PSA 9**: 16 sales, newest 2026-11-25 at $295
+- **PSA 8**: 4 sales, newest 2026-07-09 at $66
+- **PSA 6**: 8 sales, newest 2026-08-12 at $52
+- **PSA 5**: 4 sales, newest 2026-08-12 at $36
+- **PSA 4**: 2 sales, newest 2026-05-16 at $46
+- **PSA 1**: 5 sales, newest 2026-11-04 at $68
+- **CGC 5**: 1 sale, newest 2025-03-23 at $11
+- **CGC 5.5**: 1 sale, newest 2026-10-27 at $43
 
 ## 2016 Pokémon XY Promo Japanese Ho-Oh and Lugia Special Set Totodile #226XYP
 `totodile-japanese-promo-226` · checked 2026-12-22 · https://alt.xyz/itm/ec6577aa-f263-45f4-afa2-dbd685b541bd/sold
