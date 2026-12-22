@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 504427 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 504657 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104732,21 +104732,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2021-04-30 at $42
 
 ## 2016 Pokémon XY Black Star Promo Cosmos Holo Breakpoint 3-Pack Blisters Umbreon #XY96
-`umbreon-star-promo-cosmos-holo-xy96` · checked 2026-12-22 · https://alt.xyz/itm/f35453b7-c9e1-474f-a342-f536853f6210/sold
+`umbreon-star-promo-cosmos-holo-xy96` · checked 2026-12-23 · https://alt.xyz/itm/f35453b7-c9e1-474f-a342-f536853f6210/sold, https://alt.xyz/itm/830dd803-8bfa-499e-b0d5-315dea987913/sold
 
-- **PSA 9**: 15 sales, newest 2026-12-03 at $2,025
-- **PSA 8**: 16 sales, newest 2026-12-17 at $388
+- **PSA 9**: 16 sales, newest 2026-12-03 at $2,025
+- **PSA 8**: 14 sales, newest 2026-12-17 at $388
 - **PSA 7**: 16 sales, newest 2026-12-20 at $183
-- **PSA 6**: 12 sales, newest 2026-12-20 at $140
-- **PSA 5**: 3 sales, newest 2026-12-10 at $200
-- **PSA 1**: 2 sales, newest 2026-12-08 at $185
-- **CGC 9**: 1 sale, newest 2026-09-30 at $750
-- **CGC 8.5**: 5 sales, newest 2026-10-31 at $445
-- **CGC 8**: 2 sales, newest 2026-12-20 at $180
-- **CGC 7**: 2 sales, newest 2026-12-17 at $180
-- **BGS 8.5**: 1 sale, newest 2026-09-29 at $500
-- **CGC 6**: 1 sale, newest 2026-12-05 at $140
-- **CGC 6.5**: 1 sale, newest 2026-10-16 at $133
+- **PSA 6**: 15 sales, newest 2026-12-20 at $140
+- **PSA 5**: 15 sales, newest 2026-12-10 at $200
+- **PSA 4**: 4 sales, newest 2026-06-26 at $96
+- **PSA 3**: 3 sales, newest 2026-12-03 at $60
+- **PSA 1**: 5 sales, newest 2026-12-08 at $185
+- **CGC 10**: 2 sales, newest 2026-04-05 at $600
+- **CGC 9**: 14 sales, newest 2026-09-30 at $750
+- **CGC 8.5**: 15 sales, newest 2026-10-31 at $445
+- **CGC 8**: 9 sales, newest 2026-11-06 at $292
+- **CGC 7**: 7 sales, newest 2026-12-17 at $180
+- **BGS 8.5**: 2 sales, newest 2026-09-29 at $500
+- **BGS 8**: 2 sales, newest 2023-06-27 at $80
+- **BGS 4**: 1 sale, newest 2024-08-04 at $24
+- **BGS 6**: 1 sale, newest 2026-10-06 at $87
+- **CGC 5**: 2 sales, newest 2026-10-05 at $100
+- **CGC 5.5**: 1 sale, newest 2025-08-23 at $60
+- **CGC 6**: 3 sales, newest 2026-12-05 at $140
+- **CGC 6.5**: 6 sales, newest 2026-10-16 at $133
+- **CGC 7.5**: 13 sales, newest 2026-09-23 at $199
+- **CGC Authentic**: 3 sales, newest 2026-12-13 at $70
+- **PSA 8.5**: 1 sale, newest 2026-06-14 at $675
+- **PSA Authentic**: 1 sale, newest 2026-04-17 at $750
+- **SGC 6**: 1 sale, newest 2023-04-25 at $20
+- **SGC 7**: 2 sales, newest 2025-01-26 at $24
+- **SGC 8.5**: 1 sale, newest 2022-11-11 at $88
+- **SGC 9**: 1 sale, newest 2024-02-03 at $50
+- **SGC 9.5**: 2 sales, newest 2025-09-11 at $330
 
 ## 2016 Pokémon XY Black Star Promo Evolutions Single Pack Blisters Holo Greninja #XY162
 `greninja-star-promo-holo-xy162` · checked 2026-12-22 · https://alt.xyz/itm/6bc89740-bd4d-485c-8579-f96bc1d1470b/sold
@@ -107186,13 +107203,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $276
 
 ## 2016 Pokémon XY Fates Collide Glaceon Ex #116
-`glaceon-ex-fates-collide-116` · checked 2026-12-22 · https://alt.xyz/itm/6aaa8972-f9f3-4cb9-8932-8f4377fa18af/sold
+`glaceon-ex-fates-collide-116` · checked 2026-12-23 · https://alt.xyz/itm/6aaa8972-f9f3-4cb9-8932-8f4377fa18af/sold, https://alt.xyz/itm/abbf13ca-5a87-46f8-b95e-a32db1b92bd0/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $1,500
-- **PSA 9**: 16 sales, newest 2026-12-20 at $123
-- **CGC 10**: 2 sales, newest 2026-11-04 at $475
-- **CGC 9**: 3 sales, newest 2026-11-08 at $150
-- **CGC 7.5**: 1 sale, newest 2026-12-18 at $145
+- **PSA 9**: 16 sales, newest 2026-12-20 at $126
+- **PSA 8**: 14 sales, newest 2026-12-05 at $80
+- **PSA 7**: 13 sales, newest 2026-12-02 at $75
+- **PSA 6**: 7 sales, newest 2026-12-07 at $49
+- **PSA 5**: 7 sales, newest 2026-11-01 at $50
+- **PSA 4**: 1 sale, newest 2026-04-22 at $29
+- **PSA 3**: 2 sales, newest 2026-10-12 at $13
+- **PSA 2**: 1 sale, newest 2026-06-21 at $20
+- **CGC 10**: 13 sales, newest 2026-11-04 at $475
+- **CGC 9.5**: 2 sales, newest 2024-06-09 at $28
+- **CGC 9**: 15 sales, newest 2026-12-13 at $62
+- **CGC 8.5**: 15 sales, newest 2026-11-07 at $100
+- **CGC 8**: 14 sales, newest 2026-11-20 at $40
+- **CGC 7**: 1 sale, newest 2026-03-02 at $34
+- **BGS 9.5**: 1 sale, newest 2024-09-08 at $39
+- **BGS 9**: 5 sales, newest 2026-10-17 at $108
+- **BGS 8.5**: 2 sales, newest 2026-09-13 at $80
+- **BGS 8**: 1 sale, newest 2026-10-17 at $80
+- **BGS 4**: 2 sales, newest 2023-04-02 at $6
+- **BGS 7.5**: 1 sale, newest 2023-11-19 at $31
+- **CGC 3.5**: 1 sale, newest 2026-11-08 at $8
+- **CGC 6.5**: 1 sale, newest 2026-11-03 at $17
+- **CGC 7.5**: 5 sales, newest 2026-12-18 at $145
+- **CGC Authentic**: 5 sales, newest 2026-08-23 at $26
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $846
+- **SGC 10**: 1 sale, newest 2023-04-10 at $65
+- **SGC 7**: 1 sale, newest 2025-02-03 at $25
+- **SGC 8**: 1 sale, newest 2025-02-01 at $13
+- **SGC 9.5**: 2 sales, newest 2025-07-21 at $49
 
 ## 2016 Pokémon XY Fates Collide Glaceon Ex #20
 `glaceon-ex-fates-collide-20` · checked 2026-12-22 · https://alt.xyz/itm/ef6f610a-e6f6-4fe2-adb0-3e4f1cc7df48/sold
