@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477552 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477595 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95397,9 +95397,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-14 at $98
 
 ## 2015 Pokémon Card Game XY Break Golduck Break + Palkia Ex Combo Deck Japanese Lapras #006
-`lapras-japanese-card-game-break-golduck-break-palkia-ex-combo-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/8c7ff169-d33f-427d-b4b2-6ff33f175156/sold
+`lapras-japanese-card-game-break-golduck-break-palkia-ex-combo-deck-6` · checked 2026-12-22 · https://alt.xyz/itm/8c7ff169-d33f-427d-b4b2-6ff33f175156/sold, https://alt.xyz/itm/ea6ae0a1-b4cd-4c75-84be-5ec428d3044f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $100
+- **PSA 10**: 15 sales, newest 2026-12-17 at $100
+- **PSA 9**: 4 sales, newest 2026-10-04 at $23
+- **CGC 10**: 1 sale, newest 2026-11-17 at $26
 
 ## 2015 Pokémon Card Game XY M Master Deck Japanese Build Power Style Gengar Ex #010
 `gengar-ex-japanese-card-game-m-master-deck-10` · checked 2026-12-22 · https://alt.xyz/itm/72a5a01e-e16b-4036-b68c-25ef7e045df7/sold, https://alt.xyz/itm/35d025b9-a437-480e-b1ea-42d1873803d8/sold
@@ -100049,10 +100051,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2023-10-14 at $270
 
 ## 2015 Pokémon XY Fire Lightning Battle Strength Set Ninetales Ex #193XYP
-`ninetales-ex-fire-lightning-battle-strength-set-193` · checked 2026-12-20 · https://alt.xyz/itm/68be7aa4-7c21-4d7b-b581-a8516f9e2f31/sold
+`ninetales-ex-fire-lightning-battle-strength-set-193` · checked 2026-12-22 · https://alt.xyz/itm/68be7aa4-7c21-4d7b-b581-a8516f9e2f31/sold, https://alt.xyz/itm/74c83b43-2524-41a4-99a1-64759a4ec0dd/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $79
-- **PSA 9**: 1 sale, newest 2026-11-05 at $50
+- **PSA 10**: 16 sales, newest 2026-11-29 at $79
+- **PSA 9**: 6 sales, newest 2026-11-28 at $33
+- **PSA 8**: 1 sale, newest 2026-02-11 at $9
+- **PSA 7**: 1 sale, newest 2023-09-12 at $9
+- **PSA 5**: 1 sale, newest 2024-02-27 at $6
+- **CGC 10**: 3 sales, newest 2026-10-23 at $37
+- **CGC 9.5**: 1 sale, newest 2025-08-31 at $13
+- **CGC 9**: 1 sale, newest 2026-08-23 at $35
+- **CGC Pristine 10**: 2 sales, newest 2026-07-08 at $36
 
 ## 2015 Pokémon XY Gym Promo Japanese All Night Party #139
 `all-night-party-japanese-gym-promo-139` · checked 2026-12-22 · https://alt.xyz/itm/d98caf07-6e77-468f-963a-59c0ff5b493d/sold, https://alt.xyz/itm/cf891e74-30f2-4c71-88d2-9c3a8b4676b4/sold
