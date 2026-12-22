@@ -12743,3 +12743,5 @@ milotic-supreme-victors-staff-prerelease-70 | ONEREAD-DONE | 2026-12-22 | replac
 pikachu-japanese-promo-holo-16 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 7 grades
 drifblim-fb-supreme-victors-holo-3 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
 arceus-platinum-holo-ar5 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 166 from Alt; pop 34 grades
+ho-oh-lugia-legend-japanese-promo | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades
+gengar-arceus-reverse-holo-16 | ONEREAD-DONE | 2026-12-22 | replaced 25 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 28 grades

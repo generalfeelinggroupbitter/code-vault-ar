@@ -2981,3 +2981,6 @@ pikachu-japanese-promo-holo-16 | PSA 8 | $371 | 2024-08-29 | Alt-reported Alt (a
 drifblim-fb-supreme-victors-holo-3 | PSA 8 | $4 | 2024-11-15 | Alt-reported eBay (auction) | grade median $22 | OPEN
 arceus-platinum-holo-ar5 | PSA 7 | $6 | 2025-11-23 | Alt-reported eBay (auction) | grade median $57 | OPEN
 arceus-platinum-holo-ar5 | PSA 5 | $4 | 2025-02-19 | Alt-reported eBay (auction) | grade median $19 | OPEN
+gengar-arceus-reverse-holo-16 | PSA 6 | $60 | 2024-12-25 | Alt-reported eBay (best offer) | grade median $270 | OPEN
+gengar-arceus-reverse-holo-16 | PSA 6 | $18 | 2023-09-28 | Alt-reported eBay (best offer) | grade median $270 | OPEN
+gengar-arceus-reverse-holo-16 | PSA 9 | $51 | 2022-06-05 | Alt-reported eBay (auction) | grade median $250 | OPEN

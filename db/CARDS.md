@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489303 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489387 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59246,16 +59246,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-14 at $50
 
 ## 2009 Arceus English Reverse Holo Gengar #16
-`gengar-arceus-reverse-holo-16` · checked 2026-12-16 · -
+`gengar-arceus-reverse-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/376a6321-d2f9-437a-8b8a-8be30532d74c/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-10 at $4,000
-- **PSA 8**: 8 sales, newest 2026-12-06 at $940
-- **PSA 7**: 6 sales, newest 2026-12-13 at $444
-- **PSA 6**: 5 sales, newest 2026-12-09 at $375
-- **CGC 8.5**: 2 sales, newest 2026-12-03 at $590
-- **CGC 8**: 1 sale, newest 2026-11-18 at $500
+- **PSA 9**: 11 sales, newest 2026-11-10 at $4,000
+- **PSA 8**: 16 sales, newest 2026-12-06 at $940
+- **PSA 7**: 15 sales, newest 2026-12-13 at $444
+- **PSA 6**: 9 sales, newest 2026-12-17 at $375
+- **PSA 4**: 3 sales, newest 2026-06-20 at $135
+- **PSA 3**: 1 sale, newest 2026-05-15 at $90
+- **PSA 2**: 2 sales, newest 2026-09-27 at $80
+- **PSA 1**: 1 sale, newest 2026-07-02 at $150
+- **CGC 9**: 2 sales, newest 2026-09-13 at $408
+- **CGC 8.5**: 7 sales, newest 2026-12-03 at $590
+- **CGC 8**: 2 sales, newest 2026-11-18 at $500
+- **CGC 7**: 1 sale, newest 2026-09-27 at $186
 - **BGS 8.5**: 1 sale, newest 2026-11-17 at $747
-- **CGC 7.5**: 1 sale, newest 2026-10-20 at $299
+- **BGS 7.5**: 1 sale, newest 2026-05-26 at $175
+- **CGC 4.5**: 1 sale, newest 2026-11-08 at $46
+- **CGC 7.5**: 2 sales, newest 2026-10-20 at $299
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $86
+- **PSA 8.5**: 3 sales, newest 2024-06-26 at $125
+- **PSA Authentic**: 8 sales, newest 2026-03-09 at $175
 
 ## 2009 Arceus Lv.X Deck Lightning & Psychic Japanese Gengar #006
 `gengar-japanese-arceus-lv-deck-lightning-psychic-6` · checked 2026-12-17 · https://alt.xyz/itm/26f660cc-4283-4291-85a8-33f328032492/sold
@@ -61872,10 +61883,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-29 at $50
 
 ## 2009 Pokémon Japanese Promo Hgss Legends Campaign-Jumbo Ho-Oh/Lugia Legend
-`ho-oh-lugia-legend-japanese-promo` · checked 2026-12-16 · -
+`ho-oh-lugia-legend-japanese-promo` · checked 2026-12-22 · https://alt.xyz/itm/91f5637f-b64d-4799-a2ef-d0f1a9ff524a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $8,400
-- **PSA 9**: 1 sale, newest 2026-10-27 at $1,300
+- **PSA 10**: 4 sales, newest 2026-11-08 at $8,400
+- **PSA 9**: 2 sales, newest 2025-05-23 at $660
+- **PSA 8**: 8 sales, newest 2026-07-25 at $800
+- **PSA 7**: 5 sales, newest 2025-07-07 at $500
+- **PSA 6**: 1 sale, newest 2026-05-05 at $460
+- **PSA 5**: 2 sales, newest 2026-07-26 at $473
+- **PSA 4**: 2 sales, newest 2026-05-05 at $351
+- **PSA 3**: 1 sale, newest 2023-05-20 at $200
 
 ## 2009 Pokémon Japanese Promo Holo Daisuki Club Gold Point Pikachu #16
 `pikachu-japanese-promo-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/5d8487f2-fa46-4be5-837a-a0fdc69f099c/sold
