@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489857 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489905 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66605,9 +66605,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-24 at $20
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Leafeon Deck Japanese Eevee #007
-`eevee-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-7` · checked 2026-12-16 · -
+`eevee-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-7` · checked 2026-12-22 · https://alt.xyz/itm/96ca06b8-9b00-436f-98a3-11626f1ded06/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-15 at $208
+- **PSA 10**: 16 sales, newest 2026-12-13 at $195
+- **PSA 9**: 15 sales, newest 2026-11-12 at $24
+- **PSA 8**: 3 sales, newest 2026-10-06 at $35
+- **CGC 10**: 7 sales, newest 2025-10-19 at $22
+- **CGC 9**: 3 sales, newest 2026-02-19 at $16
+- **CGC 8**: 1 sale, newest 2026-09-06 at $9
+- **CGC 5**: 1 sale, newest 2026-06-15 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-06-30 at $65
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Leafeon Deck Japanese Leafeon #004
 `leafeon-japanese-vs-metagross-expert-deck-online-deck-4` · checked 2026-12-17 · https://alt.xyz/itm/e67d13cb-1e0a-4aba-8b00-6f9402628f3f/sold
