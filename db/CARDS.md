@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470813 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470859 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97682,13 +97682,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-08-23 at $49
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Holo Gengar #24
-`gengar-japanese-blue-shock-1st-edition-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/41e06d74-eec4-4118-b7a4-bd94fcad7279/sold
+`gengar-japanese-blue-shock-1st-edition-holo-24` · checked 2026-12-22 · https://alt.xyz/itm/41e06d74-eec4-4118-b7a4-bd94fcad7279/sold, https://alt.xyz/itm/94f4e3a2-7aaf-49f0-9ab1-749f8be35930/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $510
-- **PSA 9**: 6 sales, newest 2026-12-06 at $98
-- **PSA 8**: 1 sale, newest 2026-12-19 at $63
-- **CGC 10**: 2 sales, newest 2026-11-22 at $180
+- **PSA 10**: 16 sales, newest 2026-12-21 at $383
+- **PSA 9**: 16 sales, newest 2026-12-20 at $108
+- **PSA 8**: 5 sales, newest 2026-12-19 at $63
+- **PSA 7**: 1 sale, newest 2025-03-02 at $17
+- **PSA 6**: 1 sale, newest 2024-05-26 at $25
+- **PSA 5**: 1 sale, newest 2026-01-15 at $30
+- **CGC 10**: 12 sales, newest 2026-11-22 at $180
+- **CGC 9.5**: 1 sale, newest 2023-11-04 at $71
+- **CGC 8.5**: 3 sales, newest 2026-05-13 at $30
+- **CGC 8**: 1 sale, newest 2025-11-30 at $20
 - **CGC 7**: 1 sale, newest 2026-10-07 at $88
+- **CGC Pristine 10**: 5 sales, newest 2026-04-30 at $460
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition M Mewtwo Ex #63
 `m-mewtwo-ex-japanese-blue-shock-1st-edition-63` · checked 2026-12-22 · https://alt.xyz/itm/0e44d39c-9e43-4e9a-9d0c-e8c67674a754/sold, https://alt.xyz/itm/8e20cab8-8890-421e-b577-c0567d847c37/sold
@@ -98710,9 +98717,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-11 at $29
 
 ## 2015 Pokémon XY Double Crisis Combini Promotion Torchic #108XYP
-`torchic-double-crisis-combini-promotion-108` · checked 2026-12-20 · https://alt.xyz/itm/31fd9819-6317-4635-add6-1c833bd6ed93/sold
+`torchic-double-crisis-combini-promotion-108` · checked 2026-12-22 · https://alt.xyz/itm/31fd9819-6317-4635-add6-1c833bd6ed93/sold, https://alt.xyz/itm/f8ea7ff0-7897-4713-aa92-4a959d89a572/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-19 at $475
+- **PSA 10**: 8 sales, newest 2026-12-19 at $475
+- **PSA 9**: 4 sales, newest 2026-10-05 at $46
+- **PSA 3**: 2 sales, newest 2026-03-19 at $20
 
 ## 2015 Pokémon XY Double Crisis Holo Team Aqua's Sharpedo #21
 `team-aquas-sharpedo-double-crisis-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/06e07804-7678-42bd-812b-5f72dfc73cfc/sold
