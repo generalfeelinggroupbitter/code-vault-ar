@@ -12407,3 +12407,6 @@ groudon-ex-japanese-power-16 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (las
 altaria-japanese-emerald-break-1st-edition-60 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 10 grades
 dratini-japanese-emerald-break-1st-edition-40 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 11 grades
 ampharos-ex-japanese-bandit-ring-1st-edition-27 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
+entei-japanese-bandit-ring-1st-edition-15 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Bandit Ring 1st Edition Japanese Entei R #15
+altaria-japanese-emerald-break-60 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Emerald Break 1st Edition Japanese Altaria #60
+hydreigon-japanese-card-game-m-master-deck-speed-style-build-box-24 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
