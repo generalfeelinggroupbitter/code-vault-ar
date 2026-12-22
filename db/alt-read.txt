@@ -12125,3 +12125,5 @@ volcarona-reverse-foil-origins-reverse-holo-18 | ONEREAD-DONE | 2026-12-22 | rep
 sableye-japanese-break-promo-147 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 9 grades
 lugia-ex-japanese-bandit-ring-1st-edition-92 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 26 grades
 m-mewtwo-ex-breakthrough-63 | ONEREAD-DONE | 2026-12-22 | replaced 50 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 44 grades
+pikachu-japanese-break-promo-154 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 31 grades
+rayquaza-ex-japanese-center-promo-158 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades

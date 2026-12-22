@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466216 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466294 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98430,10 +98430,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-27 at $80
 
 ## 2015 Pokémon XY Japanese Break Promo 7-Eleven Limited Bento Box Pikachu #154
-`pikachu-japanese-break-promo-154` · checked 2026-12-20 · https://alt.xyz/itm/ff7e71b4-9848-4f8c-8b1a-84b1eb8999b3/sold
+`pikachu-japanese-break-promo-154` · checked 2026-12-22 · https://alt.xyz/itm/ff7e71b4-9848-4f8c-8b1a-84b1eb8999b3/sold, https://alt.xyz/itm/1db81643-b2ba-4234-8c8e-41788f479c39/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-08 at $1,713
-- **PSA 5**: 1 sale, newest 2026-10-18 at $288
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,750
+- **PSA 9**: 6 sales, newest 2026-12-20 at $399
+- **PSA 8**: 11 sales, newest 2026-08-23 at $950
+- **PSA 7**: 2 sales, newest 2025-11-09 at $216
+- **PSA 6**: 7 sales, newest 2026-02-15 at $456
+- **PSA 5**: 6 sales, newest 2026-10-18 at $288
+- **PSA 4**: 1 sale, newest 2023-12-10 at $49
+- **CGC 9**: 3 sales, newest 2026-06-02 at $485
+- **CGC 8**: 2 sales, newest 2024-09-29 at $60
+- **BGS Black Label 10**: 1 sale, newest 2024-12-08 at $3,480
+- **CGC Pristine 10**: 2 sales, newest 2026-09-02 at $1,855
 
 ## 2015 Pokémon XY Japanese Emerald Break M Rayquaza Ex #86
 `m-rayquaza-ex-japanese-86` · checked 2026-12-22 · https://alt.xyz/itm/862d3d18-cf4c-487a-ae2a-022f890599e7/sold, https://alt.xyz/itm/f8ea3934-b95d-48f5-8b93-a26bf16fb367/sold
@@ -98504,12 +98513,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-20 at $390
 
 ## 2015 Pokémon XY Pokémon Center Promo Japanese Rayquaza Ex #158
-`rayquaza-ex-japanese-center-promo-158` · checked 2026-12-20 · https://alt.xyz/itm/9dca13b1-baba-4e2c-8a8c-1c6144143042/sold
+`rayquaza-ex-japanese-center-promo-158` · checked 2026-12-22 · https://alt.xyz/itm/9dca13b1-baba-4e2c-8a8c-1c6144143042/sold, https://alt.xyz/itm/5df9cd43-399e-4439-8752-d00d3c872b06/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $710
-- **PSA 9**: 2 sales, newest 2026-12-15 at $238
-- **PSA 8**: 1 sale, newest 2026-11-22 at $113
-- **PSA 7**: 1 sale, newest 2026-10-06 at $165
+- **PSA 9**: 12 sales, newest 2026-12-15 at $238
+- **PSA 8**: 10 sales, newest 2026-11-22 at $113
+- **PSA 7**: 6 sales, newest 2026-10-06 at $165
+- **PSA 5**: 1 sale, newest 2023-11-09 at $15
+- **CGC 10**: 2 sales, newest 2025-09-07 at $144
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $150
+- **CGC 7.5**: 1 sale, newest 2026-09-26 at $43
 
 ## 2015 Pokémon XY Pokémon Center Promotion July Regigigas #160XYP
 `regigigas-center-promotion-july-160` · checked 2026-12-20 · https://alt.xyz/itm/1e3cb47a-360c-4a9e-a116-fe695d500ac2/sold
