@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468602 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468608 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95873,10 +95873,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-21 at $52
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese Darkrai Ex #85
-`darkrai-ex-japanese-rage-of-broken-heavens-85` · checked 2026-12-20 · https://alt.xyz/itm/739e45ba-1eaf-4475-b3c5-cf26fbc62b1c/sold
+`darkrai-ex-japanese-rage-of-broken-heavens-85` · checked 2026-12-22 · https://alt.xyz/itm/739e45ba-1eaf-4475-b3c5-cf26fbc62b1c/sold, https://alt.xyz/itm/69acfd31-8c6c-4cfd-9574-78b9ac383f70/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $3,996
-- **PSA 9**: 1 sale, newest 2026-10-11 at $520
+- **PSA 10**: 3 sales, newest 2026-10-29 at $3,996
+- **PSA 9**: 4 sales, newest 2026-10-11 at $520
+- **CGC 10**: 1 sale, newest 2025-01-17 at $50
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Chesnaught Break #6
 `chesnaught-break-japanese-red-flash-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/276a4838-4e00-4ad9-9f54-0e05e7a84e0b/sold
