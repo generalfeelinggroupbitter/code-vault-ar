@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 512936 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 513077 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104958,12 +104958,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-12-18 at $199
 
 ## 2016 Pokémon XY Black Star Promo Alola Collector's Pin 2 Pack Blister Absol #XY178
-`absol-star-promo-xy178` · checked 2026-12-22 · https://alt.xyz/itm/65a4734a-6aa2-400e-bd77-cc8be7fc0231/sold
+`absol-star-promo-xy178` · checked 2026-12-23 · https://alt.xyz/itm/65a4734a-6aa2-400e-bd77-cc8be7fc0231/sold, https://alt.xyz/itm/02fd32c8-da46-4b85-8bd0-048f61fbea91/sold
 
-- **PSA 8**: 3 sales, newest 2026-12-03 at $715
-- **PSA 6**: 1 sale, newest 2026-10-16 at $333
-- **PSA 5**: 2 sales, newest 2026-10-13 at $130
+- **PSA 9**: 4 sales, newest 2026-08-30 at $1,800
+- **PSA 8**: 6 sales, newest 2026-12-03 at $715
+- **PSA 7**: 2 sales, newest 2026-05-05 at $90
+- **PSA 6**: 4 sales, newest 2026-12-11 at $82
+- **PSA 5**: 4 sales, newest 2026-10-13 at $149
+- **PSA 3**: 1 sale, newest 2025-03-04 at $45
 - **PSA 1**: 2 sales, newest 2026-10-28 at $270
+- **CGC 5**: 1 sale, newest 2026-07-05 at $22
+- **CGC 6.5**: 1 sale, newest 2025-05-25 at $8
+- **PSA 6.5**: 1 sale, newest 2021-07-21 at $30
 
 ## 2016 Pokémon XY Black Star Promo Ash Greninja Ex Box Ash Greninja Ex #XY133
 `ash-greninja-ex-star-promo-xy133` · checked 2026-12-23 · https://alt.xyz/itm/764faf3a-6d69-4453-bc71-9cad6f978855/sold, https://alt.xyz/itm/e000de2f-8cfc-40b1-ae99-081abad9005d/sold, https://alt.xyz/itm/f8cbad14-6ac9-4b88-b725-c274d6f304be/sold
@@ -106744,12 +106750,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-22 at $135
 
 ## 2016 Pokémon XY Breakpoint Ultra Rare M Scizor Ex #120
-`m-scizor-ex-breakpoint-120` · checked 2026-12-22 · https://alt.xyz/itm/cd0e1c8b-14bd-4cea-9f35-c25de351dfe8/sold
+`m-scizor-ex-breakpoint-120` · checked 2026-12-23 · https://alt.xyz/itm/cd0e1c8b-14bd-4cea-9f35-c25de351dfe8/sold, https://alt.xyz/itm/fb8d4e42-77d4-43ab-b9ef-62323503e715/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $528
-- **PSA 9**: 16 sales, newest 2026-12-18 at $145
-- **CGC 10**: 1 sale, newest 2026-10-13 at $350
-- **CGC 9**: 1 sale, newest 2026-10-14 at $125
+- **PSA 10**: 16 sales, newest 2026-12-20 at $621
+- **PSA 9**: 13 sales, newest 2026-12-19 at $111
+- **PSA 8**: 15 sales, newest 2026-12-05 at $46
+- **PSA 7**: 13 sales, newest 2026-10-08 at $42
+- **PSA 6**: 11 sales, newest 2026-11-19 at $50
+- **PSA 5**: 1 sale, newest 2026-07-31 at $34
+- **PSA 4**: 3 sales, newest 2026-03-24 at $30
+- **PSA 3**: 2 sales, newest 2023-02-02 at $6
+- **PSA 1**: 4 sales, newest 2026-10-11 at $49
+- **CGC 10**: 15 sales, newest 2026-10-13 at $350
+- **CGC 9.5**: 6 sales, newest 2026-07-09 at $175
+- **CGC 9**: 13 sales, newest 2026-10-14 at $125
+- **CGC 8.5**: 16 sales, newest 2026-10-29 at $60
+- **CGC 8**: 8 sales, newest 2026-10-19 at $30
+- **CGC 7**: 1 sale, newest 2026-06-07 at $34
+- **BGS 9.5**: 3 sales, newest 2026-08-01 at $187
+- **BGS 9**: 1 sale, newest 2026-07-19 at $129
+- **BGS 8.5**: 2 sales, newest 2026-03-05 at $35
+- **CGC 4.5**: 1 sale, newest 2025-02-22 at $18
+- **CGC 5.5**: 2 sales, newest 2026-08-02 at $16
+- **CGC 6.5**: 2 sales, newest 2026-09-20 at $30
+- **CGC 7.5**: 2 sales, newest 2026-03-13 at $35
+- **CGC Authentic**: 3 sales, newest 2026-12-13 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-06-29 at $725
+- **PSA 7.5**: 1 sale, newest 2026-11-26 at $41
 
 ## 2016 Pokémon XY Cruel Traitor Japanese 1st Edition M Gardevoir Ex #39
 `m-gardevoir-ex-japanese-cruel-traitor-1st-edition-39` · checked 2026-12-22 · https://alt.xyz/itm/f596387f-d4f7-4fba-8898-e04f60aa34b7/sold
