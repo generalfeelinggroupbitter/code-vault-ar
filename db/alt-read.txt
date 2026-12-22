@@ -12347,3 +12347,5 @@ m-scizor-ex-japanese-rage-of-broken-heavens-58 | ONEREAD-DONE | 2026-12-22 | rep
 raichu-breakthrough-holo-49 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 25 grades
 florges-break-breakthrough-104 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 26 grades
 cubone-japanese-red-flash-1st-edition-34 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 8 grades
+aerodactyl-spirit-link-double-mega-break-set-187 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 2 grades
+rayquaza-ex-japanese-m-mega-battle-deck-5 | ONEREAD-DONE | 2026-12-22 | replaced 23 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 28 grades

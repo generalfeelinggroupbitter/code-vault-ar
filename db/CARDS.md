@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474683 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474741 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95975,12 +95975,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-02 at $299
 
 ## 2015 Pokémon M Rayquaza Ex Mega Battle Deck Japanese Rayquaza Ex #5
-`rayquaza-ex-japanese-m-mega-battle-deck-5` · checked 2026-12-20 · https://alt.xyz/itm/9eadb225-e719-49d9-a160-444e3bb5a000/sold
+`rayquaza-ex-japanese-m-mega-battle-deck-5` · checked 2026-12-22 · https://alt.xyz/itm/9eadb225-e719-49d9-a160-444e3bb5a000/sold, https://alt.xyz/itm/8b9dc14e-5de5-496f-a140-8267292727d7/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $103
-- **PSA 9**: 5 sales, newest 2026-12-07 at $55
-- **PSA 5**: 1 sale, newest 2026-10-07 at $60
+- **PSA 10**: 15 sales, newest 2026-12-20 at $121
+- **PSA 9**: 16 sales, newest 2026-12-21 at $31
+- **PSA 8**: 8 sales, newest 2026-12-20 at $16
+- **PSA 7**: 2 sales, newest 2025-11-01 at $40
+- **PSA 6**: 2 sales, newest 2026-08-25 at $17
+- **PSA 5**: 2 sales, newest 2026-10-07 at $60
+- **PSA 4**: 3 sales, newest 2026-08-03 at $16
+- **CGC 10**: 6 sales, newest 2026-05-03 at $130
 - **CGC 9**: 1 sale, newest 2026-11-03 at $64
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $10
+- **CGC 8**: 3 sales, newest 2026-12-06 at $17
+- **CGC 7**: 2 sales, newest 2026-12-14 at $39
+- **BGS 9.5**: 1 sale, newest 2025-10-04 at $39
+- **CGC 6.5**: 1 sale, newest 2023-12-10 at $7
+- **CGC Authentic**: 5 sales, newest 2026-11-01 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-10-03 at $142
+- **PSA 8.5**: 1 sale, newest 2026-08-05 at $92
 
 ## 2015 Pokémon Mega Battle Deck Japanese M Rayquaza Ex #6
 `m-rayquaza-ex-japanese-mega-battle-deck-6` · checked 2026-12-22 · https://alt.xyz/itm/1d8ed376-1c89-4015-aa26-f0fc1273a4d9/sold, https://alt.xyz/itm/a5c4ed42-5319-408a-9476-2417598cc23b/sold
@@ -99414,9 +99427,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-10 at $119
 
 ## 2015 Pokémon XY Double Mega Break Set Aerodactyl Spirit Link #187XYP
-`aerodactyl-spirit-link-double-mega-break-set-187` · checked 2026-12-20 · https://alt.xyz/itm/da778b1d-e8f8-4987-a235-23e86d4effba/sold
+`aerodactyl-spirit-link-double-mega-break-set-187` · checked 2026-12-22 · https://alt.xyz/itm/da778b1d-e8f8-4987-a235-23e86d4effba/sold, https://alt.xyz/itm/ac4c8c3a-6c73-4dc4-96cb-4263cd1cb0df/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $109
+- **PSA 10**: 5 sales, newest 2026-11-19 at $109
+- **PSA 9**: 2 sales, newest 2026-04-26 at $13
 
 ## 2015 Pokémon XY Double Mega Break Set Groudon #184XYP
 `groudon-double-mega-break-set-184` · checked 2026-12-20 · https://alt.xyz/itm/9fbddc13-0683-4285-8d6b-07bc64536d0e/sold
