@@ -12379,3 +12379,5 @@ thundurus-ex-japanese-emerald-break-1st-edition-79 | ONEREAD-DONE | 2026-12-22 |
 magneton-japanese-red-flash-1st-edition-24 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 10 grades
 mewtwo-spirit-link-japanese-red-flash-1st-edition-57 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 12 grades
 team-aquas-muk-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-8 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 12 grades
+axew-japanese-blue-shock-1st-edition-45 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 5 grades
+scizor-japanese-rage-of-broken-heavens-1st-edition-57 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475535 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475577 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95138,9 +95138,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 5 sales, newest 2026-03-15 at $2,136
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Axew #45
-`axew-japanese-blue-shock-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/deada56a-21dc-4497-a794-a0ccdd110ec0/sold
+`axew-japanese-blue-shock-1st-edition-45` · checked 2026-12-22 · https://alt.xyz/itm/deada56a-21dc-4497-a794-a0ccdd110ec0/sold, https://alt.xyz/itm/271380d7-7fcf-48b5-98bf-0de8eeb5a81a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $107
+- **PSA 10**: 4 sales, newest 2026-11-21 at $107
+- **PSA 9**: 1 sale, newest 2026-07-29 at $30
+- **CGC 10**: 4 sales, newest 2026-10-06 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-03-15 at $17
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Beheeyem #30
 `beheeyem-japanese-blue-shock-1st-edition-30` · checked 2026-12-20 · https://alt.xyz/itm/259d215d-14ae-494f-81eb-d029c23c1054/sold
@@ -96229,10 +96232,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-07-14 at $199
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Scizor #57
-`scizor-japanese-rage-of-broken-heavens-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/8dcd4429-fea3-4a1e-a26a-6ca5294a3ec4/sold
+`scizor-japanese-rage-of-broken-heavens-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/8dcd4429-fea3-4a1e-a26a-6ca5294a3ec4/sold, https://alt.xyz/itm/8929d8cf-4228-4c44-ae19-784289575f83/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $187
-- **CGC 10**: 1 sale, newest 2026-10-30 at $58
+- **PSA 10**: 16 sales, newest 2026-11-08 at $187
+- **PSA 9**: 14 sales, newest 2026-12-08 at $20
+- **PSA 8**: 1 sale, newest 2023-11-06 at $8
+- **CGC 10**: 5 sales, newest 2026-10-30 at $58
+- **CGC 8**: 2 sales, newest 2026-10-03 at $10
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowbro #14
 `slowbro-japanese-rage-of-broken-heavens-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/bea518c7-c8b8-42a8-8400-698b97244f1c/sold
