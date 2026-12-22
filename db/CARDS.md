@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474131 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474209 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95907,12 +95907,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-01 at $434
 
 ## 2015 Pokémon Legendary Shine Collection Japanese 1st Edition Regigigas #023
-`regigigas-japanese-legendary-shine-collection-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/88ec8c68-e0a0-4cbb-ba64-060fffd19b12/sold
+`regigigas-japanese-legendary-shine-collection-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/88ec8c68-e0a0-4cbb-ba64-060fffd19b12/sold, https://alt.xyz/itm/575fc7a3-9310-4ace-9d8e-634f23fa2199/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $220
-- **PSA 9**: 8 sales, newest 2026-11-26 at $90
-- **CGC 10**: 2 sales, newest 2026-11-09 at $90
-- **CGC 9**: 1 sale, newest 2026-10-27 at $65
+- **PSA 10**: 15 sales, newest 2026-12-15 at $220
+- **PSA 9**: 14 sales, newest 2026-11-26 at $90
+- **PSA 8**: 12 sales, newest 2026-08-31 at $27
+- **PSA 7**: 2 sales, newest 2026-08-10 at $38
+- **PSA 6**: 3 sales, newest 2026-11-17 at $40
+- **PSA 1**: 1 sale, newest 2026-04-14 at $100
+- **CGC 10**: 13 sales, newest 2026-11-09 at $90
+- **CGC 9.5**: 1 sale, newest 2024-12-06 at $20
+- **CGC 9**: 6 sales, newest 2026-10-27 at $65
+- **CGC 8.5**: 1 sale, newest 2023-10-22 at $15
+- **CGC 7**: 1 sale, newest 2026-02-07 at $20
+- **BGS 9**: 1 sale, newest 2023-12-10 at $4
+- **BGS 8**: 1 sale, newest 2025-09-14 at $88
+- **CGC 7.5**: 2 sales, newest 2026-12-07 at $45
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $34
+- **CGC Pristine 10**: 5 sales, newest 2026-11-09 at $250
 
 ## 2015 Pokémon Legendary Shine Collection Japanese 1st Edition White Kyurem #021
 `white-kyurem-japanese-legendary-shine-collection-1st-edition-21` · checked 2026-12-22 · https://alt.xyz/itm/ff412bbc-1e35-4389-b676-01bc56d68964/sold, https://alt.xyz/itm/7e22b6bb-651d-41b2-a976-59693bd1e939/sold
@@ -97988,10 +98000,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-23 at $103
 
 ## 2015 Pokémon XY Black Star Promos M Diancie Ex #XY44
-`m-diancie-ex-star-promo-xy44` · checked 2026-12-20 · https://alt.xyz/itm/0da04c7d-e4e6-461f-957e-f82e886f46fc/sold
+`m-diancie-ex-star-promo-xy44` · checked 2026-12-22 · https://alt.xyz/itm/0da04c7d-e4e6-461f-957e-f82e886f46fc/sold, https://alt.xyz/itm/fa7879b4-5f6e-4dbf-a69c-10b215896392/sold
 
-- **PSA 9**: 7 sales, newest 2026-11-05 at $270
-- **CGC 8**: 1 sale, newest 2026-12-05 at $150
+- **PSA 10**: 2 sales, newest 2025-09-07 at $3,100
+- **PSA 9**: 14 sales, newest 2026-11-05 at $275
+- **PSA 8**: 2 sales, newest 2025-08-18 at $45
+- **PSA 7**: 4 sales, newest 2026-06-07 at $16
+- **PSA 6**: 4 sales, newest 2026-12-03 at $30
+- **PSA 5**: 2 sales, newest 2026-05-06 at $23
+- **PSA 1**: 1 sale, newest 2026-05-06 at $27
+- **CGC 8.5**: 1 sale, newest 2025-02-13 at $24
+- **CGC 8**: 2 sales, newest 2026-12-05 at $150
+- **CGC 7**: 1 sale, newest 2026-02-15 at $20
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $7
 
 ## 2015 Pokémon XY Black Star Promos Spanish '15 Worlds Champions Festival #XY91
 `champions-festival-star-spanish-promo-xy91` · checked 2026-12-20 · https://alt.xyz/itm/adc330cb-551d-4907-b7d1-fe9ca51d85b1/sold

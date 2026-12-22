@@ -12329,3 +12329,5 @@ regigigas-center-promotion-july-160 | ONEREAD-DONE | 2026-12-22 | replaced 4 sal
 hypno-japanese-rage-of-broken-heavens-1st-edition-34 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 14 grades
 primal-groudon-ex-japanese-m-master-deck-17 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 12 grades
 latios-ex-japanese-emerald-break-48 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 10 grades
+m-diancie-ex-star-promo-xy44 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 26 grades
+regigigas-japanese-legendary-shine-collection-1st-edition-23 | ONEREAD-DONE | 2026-12-22 | replaced 27 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 22 grades
