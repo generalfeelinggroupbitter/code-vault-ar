@@ -12873,3 +12873,5 @@ chansey-evolutions-holo-70 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 
 poncho-wearing-pikachu-special-box-rayquaza-poncho-wearing-pikachu-jp-star-promo | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades
 gardevoir-ex-generations-rc30 | ONEREAD-DONE | 2026-12-23 | replaced 48 sales (last 12 months + Alt's span per grade) with 225 from Alt; pop 42 grades
 shaymin-ex-star-promo-xy148 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 156 from Alt; pop 32 grades
+celebi-star-promo-xy111 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 30 grades
+lugia-fates-collide-cracked-ice-holo-78 | ONEREAD-DONE | 2026-12-23 | replaced 73 sales (last 12 months + Alt's span per grade) with 149 from Alt; pop 28 grades

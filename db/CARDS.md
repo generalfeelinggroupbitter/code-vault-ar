@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 496413 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 496595 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104751,15 +104751,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-29 at $2,000
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Celebi #XY111
-`celebi-star-promo-xy111` · checked 2026-12-22 · https://alt.xyz/itm/228a9d23-c2d7-4b78-befa-3f71db037349/sold
+`celebi-star-promo-xy111` · checked 2026-12-23 · https://alt.xyz/itm/228a9d23-c2d7-4b78-befa-3f71db037349/sold, https://alt.xyz/itm/dcec31a4-1b47-4b44-bb46-f03a827821f4/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $7,445
-- **PSA 9**: 16 sales, newest 2026-12-16 at $380
-- **PSA 8**: 12 sales, newest 2026-12-20 at $140
+- **PSA 10**: 15 sales, newest 2026-11-19 at $7,445
+- **PSA 9**: 12 sales, newest 2026-12-16 at $380
+- **PSA 8**: 13 sales, newest 2026-12-20 at $140
+- **PSA 7**: 14 sales, newest 2026-12-17 at $76
+- **PSA 6**: 10 sales, newest 2026-12-13 at $50
+- **PSA 5**: 2 sales, newest 2026-12-03 at $36
 - **PSA 1**: 1 sale, newest 2026-10-15 at $136
-- **CGC 9.5**: 1 sale, newest 2026-11-08 at $223
-- **CGC 9**: 3 sales, newest 2026-11-01 at $336
-- **CGC 8.5**: 1 sale, newest 2026-10-15 at $125
+- **CGC 10**: 2 sales, newest 2026-04-15 at $500
+- **CGC 9.5**: 4 sales, newest 2026-11-08 at $223
+- **CGC 9**: 16 sales, newest 2026-11-01 at $336
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $84
+- **CGC 8**: 16 sales, newest 2026-11-30 at $85
+- **CGC 7**: 2 sales, newest 2026-08-23 at $57
+- **BGS 9**: 2 sales, newest 2026-07-04 at $225
+- **BGS 8.5**: 2 sales, newest 2023-06-20 at $25
+- **CGC 5**: 1 sale, newest 2026-07-27 at $16
+- **CGC 5.5**: 1 sale, newest 2025-12-21 at $30
+- **CGC 6**: 2 sales, newest 2026-12-10 at $60
+- **CGC 6.5**: 1 sale, newest 2026-03-06 at $22
+- **CGC 7.5**: 6 sales, newest 2026-10-23 at $45
+- **CGC Authentic**: 3 sales, newest 2026-11-04 at $40
+- **PSA Authentic**: 4 sales, newest 2025-06-21 at $680
+- **SGC 8.5**: 1 sale, newest 2023-04-27 at $11
+- **SGC 9**: 1 sale, newest 2026-06-29 at $86
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Genesect #XY119
 `genesect-star-promo-xy119` · checked 2026-12-23 · https://alt.xyz/itm/0d063141-2e25-4d47-b5d9-96df50f8533f/sold, https://alt.xyz/itm/266b2387-fc3d-4d36-82f4-5df219607eb0/sold
@@ -106465,20 +106482,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-19 at $362
 
 ## 2016 Pokémon XY Fates Collide Cracked Ice Holo Lugia #78
-`lugia-fates-collide-cracked-ice-holo-78` · checked 2026-12-22 · https://alt.xyz/itm/a0d5061f-7d21-4cd1-80ad-4acb3fad1887/sold
+`lugia-fates-collide-cracked-ice-holo-78` · checked 2026-12-23 · https://alt.xyz/itm/a0d5061f-7d21-4cd1-80ad-4acb3fad1887/sold, https://alt.xyz/itm/f472a3a6-7eba-40a6-8f15-b9dfcdb9d3a3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $5,389
+- **PSA 10**: 15 sales, newest 2026-12-17 at $5,389
 - **PSA 9**: 16 sales, newest 2026-12-18 at $722
-- **PSA 8**: 16 sales, newest 2026-12-20 at $255
-- **PSA 7**: 8 sales, newest 2026-12-17 at $176
-- **PSA 6**: 5 sales, newest 2026-12-19 at $133
-- **CGC 10**: 3 sales, newest 2026-12-14 at $299
-- **CGC 9**: 3 sales, newest 2026-12-08 at $495
-- **CGC 8.5**: 1 sale, newest 2026-11-25 at $171
-- **CGC 8**: 2 sales, newest 2026-12-06 at $153
-- **BGS 8.5**: 1 sale, newest 2026-10-27 at $825
+- **PSA 8**: 13 sales, newest 2026-12-20 at $255
+- **PSA 7**: 14 sales, newest 2026-12-17 at $176
+- **PSA 6**: 15 sales, newest 2026-12-19 at $133
+- **PSA 5**: 4 sales, newest 2026-07-10 at $20
+- **PSA 4**: 2 sales, newest 2025-09-06 at $30
+- **PSA 1**: 1 sale, newest 2025-04-01 at $28
+- **CGC 10**: 8 sales, newest 2026-12-14 at $299
+- **CGC 9.5**: 1 sale, newest 2025-09-21 at $31
+- **CGC 9**: 10 sales, newest 2026-12-08 at $495
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $171
+- **CGC 8**: 12 sales, newest 2026-12-06 at $153
+- **BGS 8.5**: 4 sales, newest 2026-10-27 at $825
+- **BGS 8**: 1 sale, newest 2023-04-26 at $11
 - **CGC 5.5**: 1 sale, newest 2026-10-21 at $135
-- **CGC 6.5**: 1 sale, newest 2026-11-29 at $120
+- **CGC 6**: 3 sales, newest 2026-10-27 at $40
+- **CGC 6.5**: 5 sales, newest 2026-11-29 at $120
+- **CGC 7.5**: 4 sales, newest 2026-02-07 at $15
+- **CGC Authentic**: 4 sales, newest 2026-08-09 at $11
 
 ## 2016 Pokémon XY Fates Collide Delphox Break #14
 `delphox-break-fates-collide-14` · checked 2026-12-22 · https://alt.xyz/itm/a06f47d7-7aa5-4dfa-bfcc-c4d1549738cc/sold

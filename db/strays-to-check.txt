@@ -3119,3 +3119,7 @@ charizard-ex-star-promo-xy121 | PSA 2 | $15 | 2023-09-03 | Alt-reported eBay (be
 charizard-ex-star-promo-xy121 | PSA 8.5 | $47 | 2021-11-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $257 | OPEN
 gardevoir-ex-generations-rc30 | BGS 8.5 | $12 | 2023-08-06 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $72 | OPEN
 gardevoir-ex-generations-rc30 | BGS 8.5 | $13 | 2023-06-15 | Alt-reported Goldin (auction) | grade median $72 | OPEN
+celebi-star-promo-xy111 | CGC 9 | $12 | 2025-04-13 | Alt-reported eBay (auction) | grade median $108 | OPEN
+celebi-star-promo-xy111 | PSA 7 | $11 | 2022-10-02 | Alt-reported eBay (auction) | grade median $65 | OPEN
+celebi-star-promo-xy111 | PSA 7 | $10 | 2022-06-20 | Alt-reported eBay (best offer) | grade median $65 | OPEN
+lugia-fates-collide-cracked-ice-holo-78 | BGS 8.5 | $8 | 2025-07-10 | Alt-reported Alt (auction) | grade median $42 | OPEN
