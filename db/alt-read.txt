@@ -12107,3 +12107,5 @@ latios-ex-roaring-skies-holo-58 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (
 hoopa-ex-ancient-origins-89 | ONEREAD-DONE | 2026-12-22 | replaced 29 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 33 grades
 gyarados-star-ancient-origins-promo-prerelease-holo-xy60 | ONEREAD-DONE | 2026-12-22 | replaced 37 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 29 grades
 m-ampharos-ex-ancient-origins-88 | ONEREAD-DONE | 2026-12-22 | replaced 44 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 33 grades
+m-tyranitar-ex-ancient-origins-92 | ONEREAD-DONE | 2026-12-22 | replaced 60 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 38 grades
+gyarados-ex-japanese-rage-of-broken-heavens-89 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 6 grades

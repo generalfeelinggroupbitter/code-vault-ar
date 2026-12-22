@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465366 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465477 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94580,20 +94580,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-22 at $65
 
 ## 2015 Pokémon Ancient Origins M Tyranitar Ex #92
-`m-tyranitar-ex-ancient-origins-92` · checked 2026-12-20 · https://alt.xyz/itm/6445581e-f7f7-41c7-adbb-7a828dd0aa14/sold
+`m-tyranitar-ex-ancient-origins-92` · checked 2026-12-22 · https://alt.xyz/itm/6445581e-f7f7-41c7-adbb-7a828dd0aa14/sold, https://alt.xyz/itm/0c9765ee-99a2-47af-bf27-3374b1afb9a5/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $1,201
-- **PSA 9**: 16 sales, newest 2026-12-19 at $188
-- **PSA 8**: 6 sales, newest 2026-11-15 at $140
-- **PSA 7**: 7 sales, newest 2026-12-14 at $85
-- **PSA 6**: 4 sales, newest 2026-12-17 at $53
+- **PSA 9**: 12 sales, newest 2026-12-19 at $188
+- **PSA 8**: 14 sales, newest 2026-11-15 at $140
+- **PSA 7**: 16 sales, newest 2026-12-14 at $85
+- **PSA 6**: 16 sales, newest 2026-12-17 at $53
+- **PSA 5**: 12 sales, newest 2026-08-16 at $28
+- **PSA 4**: 2 sales, newest 2026-08-26 at $41
+- **PSA 3**: 2 sales, newest 2026-09-11 at $100
 - **PSA 2**: 1 sale, newest 2026-11-01 at $70
-- **CGC 10**: 2 sales, newest 2026-10-30 at $595
-- **CGC 9**: 2 sales, newest 2026-11-11 at $80
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $103
-- **CGC 8**: 2 sales, newest 2026-11-21 at $125
-- **BGS 9**: 1 sale, newest 2026-09-30 at $183
-- **CGC 7.5**: 1 sale, newest 2026-10-11 at $52
+- **PSA 1**: 2 sales, newest 2026-05-07 at $140
+- **CGC 10**: 9 sales, newest 2026-10-30 at $595
+- **CGC 9.5**: 2 sales, newest 2024-12-02 at $75
+- **CGC 9**: 8 sales, newest 2026-11-11 at $80
+- **CGC 8.5**: 10 sales, newest 2026-11-08 at $103
+- **CGC 8**: 8 sales, newest 2026-11-21 at $125
+- **CGC 7**: 2 sales, newest 2026-06-14 at $70
+- **BGS 9.5**: 4 sales, newest 2026-01-24 at $224
+- **BGS 9**: 8 sales, newest 2026-09-30 at $183
+- **BGS 8.5**: 2 sales, newest 2025-06-01 at $60
+- **CGC 2.5**: 1 sale, newest 2026-12-13 at $12
+- **CGC 6**: 1 sale, newest 2024-08-02 at $15
+- **CGC 7.5**: 5 sales, newest 2026-10-11 at $52
+- **CGC Pristine 10**: 2 sales, newest 2026-07-14 at $1,100
+- **SGC 10**: 3 sales, newest 2023-11-29 at $81
 
 ## 2015 Pokémon Art Academy Competition Mireil Winner Primal Kyogre Ex
 `primal-kyogre-ex-art-academy-competition` · checked 2026-12-22 · https://alt.xyz/itm/3f108e53-dffe-47d5-b1e5-c145d9f324b7/sold, https://alt.xyz/itm/f9ce083f-9c21-4641-b02f-4c548c7bf412/sold
@@ -99059,9 +99071,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-18 at $53
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese Secret Gyarados Ex #89
-`gyarados-ex-japanese-rage-of-broken-heavens-89` · checked 2026-12-20 · https://alt.xyz/itm/b1cca816-628d-4334-acba-93bf376d776a/sold
+`gyarados-ex-japanese-rage-of-broken-heavens-89` · checked 2026-12-22 · https://alt.xyz/itm/b1cca816-628d-4334-acba-93bf376d776a/sold, https://alt.xyz/itm/bf54ba2b-2d80-4d98-9cb1-e0561909181e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $2,177
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,177
+- **PSA 9**: 2 sales, newest 2026-08-09 at $875
 
 ## 2015 Pokémon XY Rayquaza Mega Battle Mega Pack Blaziken Ex #127XYP
 `blaziken-ex-rayquaza-mega-battle-mega-pack-127` · checked 2026-12-20 · https://alt.xyz/itm/c252166d-1378-4aca-aa96-49c0125d296b/sold
