@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479073 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479142 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94789,9 +94789,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-07-25 at $17
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Eevee #63
-`eevee-japanese-bandit-ring-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/b9242e69-a594-465f-bc37-68444e5401db/sold
+`eevee-japanese-bandit-ring-1st-edition-63` · checked 2026-12-22 · https://alt.xyz/itm/b9242e69-a594-465f-bc37-68444e5401db/sold, https://alt.xyz/itm/179a6182-2497-4d1e-b5c5-5be15e1a9b71/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $52
+- **PSA 10**: 16 sales, newest 2026-12-13 at $52
+- **PSA 9**: 11 sales, newest 2026-10-23 at $25
+- **PSA 8**: 3 sales, newest 2026-10-24 at $20
+- **CGC 10**: 3 sales, newest 2026-04-12 at $14
+- **CGC 9**: 3 sales, newest 2026-10-25 at $7
+- **CGC 7.5**: 2 sales, newest 2026-01-04 at $8
+- **CGC Authentic**: 6 sales, newest 2026-11-23 at $4
+- **CGC Pristine 10**: 16 sales, newest 2026-12-11 at $62
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Entei #15
 `entei-japanese-bandit-ring-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/699c2933-1817-4fed-9c71-4153e1aad788/sold
@@ -100155,9 +100162,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-21 at $200
 
 ## 2015 Pokémon XY Double Mega Break Set Mawile Ex #185XYP
-`mawile-ex-double-mega-break-set-185` · checked 2026-12-20 · https://alt.xyz/itm/554b453b-d86b-4715-a0b7-39ca2436318a/sold
+`mawile-ex-double-mega-break-set-185` · checked 2026-12-22 · https://alt.xyz/itm/554b453b-d86b-4715-a0b7-39ca2436318a/sold, https://alt.xyz/itm/95ba9088-9c08-40f5-bc54-235a12db914a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $76
+- **PSA 10**: 15 sales, newest 2026-10-12 at $76
+- **PSA 9**: 2 sales, newest 2026-02-16 at $21
+- **CGC 10**: 1 sale, newest 2026-03-08 at $17
+- **CGC 8.5**: 1 sale, newest 2026-01-02 at $13
+- **CGC 8**: 1 sale, newest 2026-11-01 at $43
+- **CGC 7**: 1 sale, newest 2026-01-02 at $9
 
 ## 2015 Pokémon XY Double Mega Break Set Mawile Spirit Link #188XYP
 `mawile-spirit-link-double-mega-break-set-188` · checked 2026-12-22 · https://alt.xyz/itm/f6364b17-121c-4e50-898e-58f93a36f9a4/sold, https://alt.xyz/itm/be2e5933-76dd-4dae-ac1c-fe9e9225f0d5/sold
