@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 510342 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 510477 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108256,11 +108256,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-22 at $470
 
 ## 2016 Pokémon XY Generations Leafeon Ex #10
-`leafeon-ex-generations-10` · checked 2026-12-22 · https://alt.xyz/itm/4ff23cb0-11e1-4f5e-816c-c29dc5b3a405/sold
+`leafeon-ex-generations-10` · checked 2026-12-23 · https://alt.xyz/itm/4ff23cb0-11e1-4f5e-816c-c29dc5b3a405/sold, https://alt.xyz/itm/f1539c3e-96fd-45d3-84ee-56c3963de1ba/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $1,140
-- **PSA 9**: 4 sales, newest 2026-12-10 at $127
-- **PSA 8**: 1 sale, newest 2026-11-06 at $200
+- **PSA 10**: 16 sales, newest 2026-11-22 at $1,140
+- **PSA 9**: 15 sales, newest 2026-12-10 at $127
+- **PSA 8**: 16 sales, newest 2026-12-18 at $65
+- **PSA 7**: 15 sales, newest 2026-10-23 at $56
+- **PSA 6**: 12 sales, newest 2026-10-08 at $28
+- **PSA 1**: 3 sales, newest 2026-11-22 at $75
+- **CGC 10**: 1 sale, newest 2025-12-25 at $143
+- **CGC 9.5**: 2 sales, newest 2025-11-17 at $75
+- **CGC 9**: 14 sales, newest 2026-11-29 at $36
+- **CGC 8.5**: 11 sales, newest 2026-12-13 at $28
+- **CGC 8**: 7 sales, newest 2026-10-25 at $26
+- **BGS 8.5**: 1 sale, newest 2023-11-05 at $18
+- **CGC 5.5**: 1 sale, newest 2026-11-05 at $30
+- **CGC 6**: 1 sale, newest 2024-12-25 at $11
+- **CGC 6.5**: 1 sale, newest 2025-09-09 at $26
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $25
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $17
+- **PSA 8.5**: 1 sale, newest 2025-03-18 at $35
+- **SGC 4**: 1 sale, newest 2026-09-08 at $8
 
 ## 2016 Pokémon XY Generations M Blastoise Ex #18
 `m-blastoise-ex-generations-18` · checked 2026-12-22 · https://alt.xyz/itm/6691e1cd-0fd6-45dc-9050-da4fa8a99edd/sold
@@ -109261,10 +109277,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-04 at $19
 
 ## 2016 Pokémon XY Promo Pokémon Center Kyoto Booster Pack Purchase Japanese Okuge-Sama and Maiko-Han Pikachu #221XYP
-`okuge-sama-and-maiko-han-pikachu-jp-center-kyoto-booster-pack-purchase-promo-221` · checked 2026-12-22 · https://alt.xyz/itm/0976892a-35b3-4bc3-9861-8b5e1b2be2b2/sold
+`okuge-sama-and-maiko-han-pikachu-jp-center-kyoto-booster-pack-purchase-promo-221` · checked 2026-12-23 · https://alt.xyz/itm/0976892a-35b3-4bc3-9861-8b5e1b2be2b2/sold, https://alt.xyz/itm/843cb889-2c14-4e7e-b5a6-dd15bf6cb17d/sold
 
-- **CGC 9**: 1 sale, newest 2026-10-26 at $348
-- **BGS 10**: 1 sale, newest 2026-11-29 at $1,758
+- **CGC 10**: 6 sales, newest 2026-06-08 at $1,350
+- **CGC 9**: 6 sales, newest 2026-10-26 at $348
+- **CGC 8.5**: 4 sales, newest 2026-09-20 at $426
+- **CGC 8**: 1 sale, newest 2024-03-08 at $36
+- **CGC 7**: 1 sale, newest 2026-02-24 at $200
+- **BGS 10**: 3 sales, newest 2026-11-29 at $1,758
+- **BGS 9.5**: 4 sales, newest 2026-04-27 at $1,453
+- **BGS 9**: 2 sales, newest 2025-06-14 at $203
+- **CGC 6**: 1 sale, newest 2024-10-21 at $65
+- **CGC 7.5**: 1 sale, newest 2025-08-24 at $150
 
 ## 2016 Pokémon XY Promo Special Box Japanese Holo Mario Pikachu #293
 `mario-pikachu-japanese-special-box-promo-holo-293` · checked 2026-12-23 · https://alt.xyz/itm/d3b1624b-5991-4888-874c-3c688a1d6f8c/sold, https://alt.xyz/itm/a33e41c2-c82c-4e72-b8d0-52873fabec0e/sold

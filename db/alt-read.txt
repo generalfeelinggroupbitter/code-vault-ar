@@ -13035,3 +13035,5 @@ lugia-japanese-awakening-psychic-king-holo-58 | ONEREAD-DONE | 2026-12-23 | repl
 m-gardevoir-ex-steam-siege-112 | ONEREAD-DONE | 2026-12-23 | replaced 35 sales (last 12 months + Alt's span per grade) with 204 from Alt; pop 41 grades
 dark-mewtwo-japanese-pokken-tournament-amiibo | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 19 grades
 slowking-breakpoint-holo-21 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 23 grades
+leafeon-ex-generations-10 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 32 grades
+okuge-sama-and-maiko-han-pikachu-jp-center-kyoto-booster-pack-purchase-promo-221 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 20 grades
