@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475721 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475751 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95302,9 +95302,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-18 at $22
 
 ## 2015 Pokémon Card Game XY Break Golduck Break + Palkia Ex Combo Deck Japanese Golduck Break #003
-`golduck-break-japanese-card-game-palkia-ex-combo-deck-3` · checked 2026-12-20 · https://alt.xyz/itm/a2efc576-b7c4-41f7-ac81-e56a94cbbc78/sold
+`golduck-break-japanese-card-game-palkia-ex-combo-deck-3` · checked 2026-12-22 · https://alt.xyz/itm/a2efc576-b7c4-41f7-ac81-e56a94cbbc78/sold, https://alt.xyz/itm/7b5bad9b-2077-4921-a10c-1f18aa08000f/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $199
+- **PSA 10**: 15 sales, newest 2026-12-03 at $199
+- **PSA 9**: 3 sales, newest 2026-12-03 at $42
+- **PSA 8**: 4 sales, newest 2026-03-01 at $13
+- **PSA 6**: 1 sale, newest 2024-02-25 at $1
+- **PSA 5**: 1 sale, newest 2026-04-02 at $10
+- **CGC 10**: 2 sales, newest 2025-08-05 at $40
+- **CGC 9.5**: 1 sale, newest 2026-09-27 at $19
+- **CGC 9**: 6 sales, newest 2026-12-13 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-12-14 at $98
 
 ## 2015 Pokémon Card Game XY Break Golduck Break + Palkia Ex Combo Deck Japanese Lapras #006
 `lapras-japanese-card-game-break-golduck-break-palkia-ex-combo-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/8c7ff169-d33f-427d-b4b2-6ff33f175156/sold
@@ -101340,7 +101348,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-09-21 at $13
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Electrode Reverse Foil #22
-`electrode-reverse-foil-roaring-skies-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/72d109ba-0b55-42e8-bbd3-00c232b4c48e/sold
+`electrode-reverse-foil-roaring-skies-reverse-holo-22` · checked 2026-12-22 · https://alt.xyz/itm/72d109ba-0b55-42e8-bbd3-00c232b4c48e/sold, https://alt.xyz/itm/3bd98a0c-90d1-428e-8702-085da3bc49ef/sold
 
 - **PSA 9**: 1 sale, newest 2026-10-05 at $140
 - **PSA 8**: 1 sale, newest 2026-10-29 at $200
