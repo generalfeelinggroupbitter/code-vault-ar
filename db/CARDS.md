@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467883 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468075 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96837,13 +96837,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2025-07-26 at $250
 
 ## 2015 Pokémon XY Ancient Origins Tyranitar Ex #42
-`tyranitar-ex-ancient-origins-42` · checked 2026-12-20 · https://alt.xyz/itm/0738e78c-f96c-4d0a-a77f-2329e7a69948/sold
+`tyranitar-ex-ancient-origins-42` · checked 2026-12-22 · https://alt.xyz/itm/0738e78c-f96c-4d0a-a77f-2329e7a69948/sold, https://alt.xyz/itm/c0e4eb50-44df-4cd3-9d84-832dac0ab419/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-16 at $600
-- **PSA 9**: 3 sales, newest 2026-10-18 at $78
-- **PSA 8**: 3 sales, newest 2026-11-18 at $69
-- **CGC 10**: 2 sales, newest 2026-12-13 at $144
-- **CGC 8**: 1 sale, newest 2026-10-24 at $51
+- **PSA 10**: 16 sales, newest 2026-12-16 at $600
+- **PSA 9**: 14 sales, newest 2026-11-08 at $34
+- **PSA 8**: 16 sales, newest 2026-11-30 at $44
+- **PSA 7**: 16 sales, newest 2026-10-28 at $30
+- **PSA 6**: 10 sales, newest 2026-11-05 at $20
+- **PSA 5**: 3 sales, newest 2026-12-05 at $10
+- **PSA 4**: 2 sales, newest 2026-04-05 at $8
+- **PSA 3**: 1 sale, newest 2026-03-29 at $14
+- **PSA 1**: 2 sales, newest 2026-06-03 at $75
+- **CGC 10**: 13 sales, newest 2026-12-13 at $144
+- **CGC 9**: 5 sales, newest 2026-11-12 at $31
+- **CGC 8.5**: 5 sales, newest 2026-11-24 at $43
+- **CGC 8**: 6 sales, newest 2026-11-30 at $18
+- **CGC 7**: 3 sales, newest 2026-05-17 at $7
+- **BGS 8**: 1 sale, newest 2026-08-08 at $13
+- **BGS 7**: 2 sales, newest 2025-12-02 at $18
+- **CGC 1**: 1 sale, newest 2026-07-05 at $28
+- **CGC 6.5**: 2 sales, newest 2026-09-24 at $17
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $7
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $6
+- **CGC Pristine 10**: 6 sales, newest 2026-11-22 at $263
 
 ## 2015 Pokémon XY Ancient Origins Tyranitar Ex #91
 `tyranitar-ex-ancient-origins-91` · checked 2026-12-22 · https://alt.xyz/itm/2ae0c2d6-192f-4fe7-a988-8d57dcfcea5a/sold, https://alt.xyz/itm/34ed4559-d08d-4224-a988-6711ac4a49ce/sold
@@ -97356,15 +97372,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-15 at $17
 
 ## 2015 Pokémon XY Black Star Promos Cosmos Holo Mewtwo #XY101
-`mewtwo-star-promo-cosmos-holo-xy101` · checked 2026-12-20 · https://alt.xyz/itm/150bcb8e-3b53-400d-bc25-85c53bd7d988/sold
+`mewtwo-star-promo-cosmos-holo-xy101` · checked 2026-12-22 · https://alt.xyz/itm/150bcb8e-3b53-400d-bc25-85c53bd7d988/sold, https://alt.xyz/itm/982a5df8-8999-48ad-9c8e-3628447afecd/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-06 at $720
-- **PSA 8**: 3 sales, newest 2026-11-02 at $685
-- **PSA 7**: 5 sales, newest 2026-12-17 at $160
-- **PSA 6**: 4 sales, newest 2026-12-01 at $70
-- **CGC 9**: 2 sales, newest 2026-10-06 at $340
-- **CGC 8.5**: 1 sale, newest 2026-09-24 at $150
-- **CGC 8**: 3 sales, newest 2026-12-01 at $88
+- **PSA 10**: 6 sales, newest 2026-09-20 at $17,000
+- **PSA 9**: 15 sales, newest 2026-12-06 at $720
+- **PSA 8**: 12 sales, newest 2026-11-02 at $685
+- **PSA 7**: 13 sales, newest 2026-12-17 at $160
+- **PSA 6**: 13 sales, newest 2026-12-01 at $70
+- **PSA 5**: 4 sales, newest 2025-01-06 at $9
+- **PSA 4**: 1 sale, newest 2024-08-09 at $12
+- **PSA 3**: 1 sale, newest 2026-11-05 at $34
+- **CGC 10**: 1 sale, newest 2025-10-24 at $86
+- **CGC 9**: 5 sales, newest 2026-10-06 at $340
+- **CGC 8.5**: 7 sales, newest 2026-09-24 at $150
+- **CGC 8**: 10 sales, newest 2026-12-01 at $88
+- **CGC 7**: 2 sales, newest 2026-03-01 at $20
+- **CGC 6**: 1 sale, newest 2024-11-23 at $15
+- **CGC 6.5**: 1 sale, newest 2024-09-26 at $7
+- **CGC 7.5**: 4 sales, newest 2026-09-20 at $36
+- **CGC Authentic**: 5 sales, newest 2026-11-05 at $130
+- **PSA 8.5**: 1 sale, newest 2026-06-11 at $244
+- **SGC 7**: 1 sale, newest 2024-01-07 at $10
 
 ## 2015 Pokémon XY Black Star Promos Groudon Ex #XY42
 `groudon-ex-star-promo-xy42` · checked 2026-12-20 · https://alt.xyz/itm/956d833f-b4b9-4c90-81fc-a42d9169ccbf/sold

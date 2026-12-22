@@ -2834,3 +2834,7 @@ mewtwo-ex-breakthrough-61 | PSA 7 | $5 | 2024-01-17 | Alt-reported eBay (auction
 m-mewtwo-ex-japanese-blue-shock-1st-edition-63 | PSA 9 | $62 | 2022-12-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $368 | OPEN
 jolteon-ancient-origins-holo-26 | PSA 10 | $18 | 2025-05-14 | Alt-reported eBay (auction) | grade median $284 | OPEN
 latios-star-promo-xy65 | PSA 6 | $10 | 2022-08-25 | Alt-reported eBay (auction) | grade median $61 | OPEN
+mewtwo-star-promo-cosmos-holo-xy101 | PSA 9 | $79 | 2025-10-13 | Alt-reported eBay (auction) | grade median $570 | OPEN
+mewtwo-star-promo-cosmos-holo-xy101 | PSA 9 | $57 | 2025-10-08 | Alt-reported eBay (auction) | grade median $570 | OPEN
+mewtwo-star-promo-cosmos-holo-xy101 | CGC 8 | $8 | 2025-04-28 | Alt-reported eBay (auction) | grade median $62 | OPEN
+mewtwo-star-promo-cosmos-holo-xy101 | CGC 8.5 | $9 | 2024-09-16 | Alt-reported eBay (auction) | grade median $52 | OPEN
