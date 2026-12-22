@@ -12945,3 +12945,5 @@ m-gardevoir-ex-generations-rc31 | ONEREAD-DONE | 2026-12-23 | replaced 63 sales 
 gengar-ex-jumbo-cards-promo-34 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 23 grades
 ho-oh-ex-breakpoint-121 | ONEREAD-DONE | 2026-12-23 | replaced 44 sales (last 12 months + Alt's span per grade) with 170 from Alt; pop 36 grades
 altaria-ex-fates-collide-123 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 32 grades
+espeon-ex-breakpoint-52 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 28 grades
+manaphy-ex-breakpoint-116 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 32 grades

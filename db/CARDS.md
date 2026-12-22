@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 502689 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 502854 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105778,11 +105778,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-02-21 at $58
 
 ## 2016 Pokémon XY Breakpoint Espeon Ex #52
-`espeon-ex-breakpoint-52` · checked 2026-12-22 · https://alt.xyz/itm/a8f200fe-533c-4924-9d8b-e004476b7bc1/sold
+`espeon-ex-breakpoint-52` · checked 2026-12-23 · https://alt.xyz/itm/a8f200fe-533c-4924-9d8b-e004476b7bc1/sold, https://alt.xyz/itm/c69287d9-9f7e-4584-b713-ea2230d974a2/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-18 at $3,000
-- **PSA 9**: 2 sales, newest 2026-12-09 at $126
-- **CGC 10**: 1 sale, newest 2026-10-07 at $222
+- **PSA 10**: 15 sales, newest 2026-10-18 at $3,000
+- **PSA 9**: 14 sales, newest 2026-12-09 at $126
+- **PSA 8**: 15 sales, newest 2026-12-16 at $85
+- **PSA 7**: 14 sales, newest 2026-11-09 at $39
+- **PSA 6**: 7 sales, newest 2026-11-15 at $34
+- **PSA 5**: 2 sales, newest 2026-11-28 at $40
+- **PSA 4**: 1 sale, newest 2026-03-15 at $16
+- **PSA 2**: 1 sale, newest 2025-01-04 at $6
+- **CGC 10**: 3 sales, newest 2026-10-07 at $222
+- **CGC 9**: 5 sales, newest 2026-11-14 at $100
+- **CGC 8.5**: 6 sales, newest 2026-07-12 at $30
+- **CGC 8**: 8 sales, newest 2026-12-13 at $25
+- **CGC 7**: 1 sale, newest 2025-02-18 at $12
+- **BGS 8.5**: 1 sale, newest 2026-02-14 at $20
+- **CGC 4.5**: 1 sale, newest 2026-06-27 at $28
+- **CGC 6**: 2 sales, newest 2025-07-07 at $8
+- **CGC 6.5**: 1 sale, newest 2025-04-08 at $8
 
 ## 2016 Pokémon XY Breakpoint Golduck Break #18
 `golduck-break-breakpoint-18` · checked 2026-12-22 · https://alt.xyz/itm/dd177532-36c4-45b5-9f02-348824e63931/sold
@@ -105945,12 +105959,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-13 at $240
 
 ## 2016 Pokémon XY Breakpoint Manaphy Ex #116
-`manaphy-ex-breakpoint-116` · checked 2026-12-22 · https://alt.xyz/itm/9ce7c97d-e409-4c30-a2dc-d0cbda2203e8/sold
+`manaphy-ex-breakpoint-116` · checked 2026-12-23 · https://alt.xyz/itm/9ce7c97d-e409-4c30-a2dc-d0cbda2203e8/sold, https://alt.xyz/itm/3d3b0704-4dbe-4c69-86b7-579fba72b947/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $630
-- **PSA 9**: 8 sales, newest 2026-12-20 at $130
-- **CGC 10**: 3 sales, newest 2026-12-10 at $260
+- **PSA 10**: 16 sales, newest 2026-11-29 at $930
+- **PSA 9**: 14 sales, newest 2026-12-20 at $130
+- **PSA 8**: 15 sales, newest 2026-12-06 at $42
+- **PSA 7**: 12 sales, newest 2026-12-17 at $35
+- **PSA 6**: 6 sales, newest 2026-10-09 at $30
+- **CGC 10**: 4 sales, newest 2026-12-10 at $260
+- **CGC 9.5**: 2 sales, newest 2026-03-15 at $49
+- **CGC 9**: 10 sales, newest 2026-12-05 at $81
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $23
+- **CGC 8**: 1 sale, newest 2026-02-15 at $17
+- **CGC 7**: 1 sale, newest 2026-09-20 at $13
 - **BGS 9.5**: 1 sale, newest 2026-12-02 at $156
+- **BGS 9**: 2 sales, newest 2025-09-21 at $48
+- **BGS 5**: 1 sale, newest 2026-02-28 at $12
+- **CGC 3.5**: 3 sales, newest 2025-06-02 at $9
+- **CGC 6**: 1 sale, newest 2025-11-25 at $16
+- **CGC 6.5**: 2 sales, newest 2026-10-01 at $25
+- **CGC 7.5**: 3 sales, newest 2026-10-10 at $18
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-11-04 at $760
+- **PSA 3.5**: 1 sale, newest 2026-09-16 at $50
+- **PSA 8.5**: 1 sale, newest 2022-01-01 at $25
 
 ## 2016 Pokémon XY Breakpoint Pokémon League-2nd Place Greninja-Reverse Foil #40
 `greninja-reverse-foil-breakpoint-reverse-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/3ca1e2c8-7552-4026-bb5a-4250246ae0b7/sold, https://alt.xyz/itm/269c6a94-5b2b-4a95-b48c-5ff0cb7d9d01/sold
