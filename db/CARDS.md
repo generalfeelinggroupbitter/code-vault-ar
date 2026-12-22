@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473318 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473364 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94798,11 +94798,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-29 at $61
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Machamp Ex #88
-`machamp-ex-japanese-bandit-ring-1st-edition-88` · checked 2026-12-20 · https://alt.xyz/itm/399735a7-1d15-48b1-992d-c2ef04d7bc3b/sold
+`machamp-ex-japanese-bandit-ring-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/399735a7-1d15-48b1-992d-c2ef04d7bc3b/sold, https://alt.xyz/itm/667d7c0e-f3d5-4b19-901a-6865b36e519f/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $243
-- **PSA 7**: 1 sale, newest 2026-10-13 at $60
+- **PSA 10**: 14 sales, newest 2026-12-13 at $243
+- **PSA 9**: 16 sales, newest 2026-05-25 at $100
+- **PSA 8**: 1 sale, newest 2025-02-22 at $15
+- **PSA 7**: 2 sales, newest 2026-10-13 at $60
+- **PSA 5**: 1 sale, newest 2025-02-11 at $40
 - **CGC 10**: 1 sale, newest 2026-11-14 at $89
+- **CGC 9**: 1 sale, newest 2025-09-05 at $67
+- **CGC 8.5**: 1 sale, newest 2025-10-05 at $35
+- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $234
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Magikarp #19
 `magikarp-japanese-bandit-ring-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/2439e821-f0f9-4c8b-ba6c-425a51a5f078/sold
@@ -100318,10 +100324,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-01 at $65
 
 ## 2015 Pokémon XY Rayquaza Mega Battle Mega Pack Voucher Exchange Mega Blaziken Ex #138XYP
-`mega-blaziken-ex-rayquaza-battle-pack-voucher-exchange-138` · checked 2026-12-20 · https://alt.xyz/itm/66f22269-cd54-422e-8daa-1b83a00247f1/sold
+`mega-blaziken-ex-rayquaza-battle-pack-voucher-exchange-138` · checked 2026-12-22 · https://alt.xyz/itm/66f22269-cd54-422e-8daa-1b83a00247f1/sold, https://alt.xyz/itm/3da764ff-00da-4c8c-b8e4-2fc137ce5a82/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $239
-- **PSA 9**: 1 sale, newest 2026-10-18 at $103
+- **PSA 10**: 16 sales, newest 2026-12-17 at $310
+- **PSA 9**: 12 sales, newest 2026-10-18 at $103
+- **PSA 8**: 5 sales, newest 2026-05-13 at $117
+- **PSA 6**: 1 sale, newest 2026-09-02 at $56
 - **PSA 5**: 1 sale, newest 2026-10-09 at $162
 
 ## 2015 Pokémon XY Rayquaza Mega Battle Participation Prize Swampert Ex #137XYP

@@ -12297,3 +12297,5 @@ psyduck-japanese-1 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 month
 rayquaza-ex-japanese-6-emerald-break-61 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 18 grades
 hoopa-ex-japanese-bandit-ring-87 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 9 grades
 kyogre-ex-card-game-7-eleven-purchase-giveaway-152 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 5 grades
+mega-blaziken-ex-rayquaza-battle-pack-voucher-exchange-138 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 8 grades
+machamp-ex-japanese-bandit-ring-1st-edition-88 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 12 grades
