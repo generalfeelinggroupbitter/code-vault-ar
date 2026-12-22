@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489951 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490042 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70950,25 +70950,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2023-07-18 at $18
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Tyranitar #88
-`tyranitar-unleashed-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/cd3178dc-3def-48d9-ac08-eed5750ba7f1/sold
+`tyranitar-unleashed-holo-88` · checked 2026-12-22 · https://alt.xyz/itm/cd3178dc-3def-48d9-ac08-eed5750ba7f1/sold, https://alt.xyz/itm/5456beca-402b-4233-8070-bf8e342639ba/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-05 at $124,800
-- **PSA 9**: 14 sales, newest 2026-12-10 at $1,875
-- **PSA 8**: 16 sales, newest 2026-11-29 at $516
-- **PSA 7**: 16 sales, newest 2026-12-14 at $325
-- **PSA 6**: 6 sales, newest 2026-12-01 at $237
-- **PSA 5**: 4 sales, newest 2026-12-07 at $195
-- **PSA 3**: 1 sale, newest 2026-10-07 at $185
-- **PSA 2**: 1 sale, newest 2026-09-30 at $133
-- **PSA 1**: 3 sales, newest 2026-12-13 at $146
-- **CGC 10**: 1 sale, newest 2026-10-11 at $10,000
-- **CGC 9**: 5 sales, newest 2026-11-04 at $1,068
-- **CGC 8.5**: 5 sales, newest 2026-12-01 at $550
-- **CGC 8**: 3 sales, newest 2026-12-10 at $405
-- **CGC 6**: 1 sale, newest 2026-11-08 at $450
-- **CGC 7.5**: 3 sales, newest 2026-11-16 at $450
+- **PSA 10**: 8 sales, newest 2026-11-05 at $124,800
+- **PSA 9**: 13 sales, newest 2026-12-17 at $1,500
+- **PSA 8**: 15 sales, newest 2026-11-29 at $516
+- **PSA 7**: 15 sales, newest 2026-12-21 at $343
+- **PSA 6**: 14 sales, newest 2026-12-01 at $237
+- **PSA 5**: 16 sales, newest 2026-12-07 at $195
+- **PSA 4**: 4 sales, newest 2026-05-04 at $170
+- **PSA 3**: 2 sales, newest 2026-10-07 at $185
+- **PSA 2**: 2 sales, newest 2026-09-30 at $133
+- **PSA 1**: 11 sales, newest 2026-12-13 at $146
+- **CGC 10**: 4 sales, newest 2026-10-11 at $10,000
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $700
+- **CGC 9**: 15 sales, newest 2026-11-04 at $1,068
+- **CGC 8.5**: 14 sales, newest 2026-12-01 at $550
+- **CGC 8**: 6 sales, newest 2026-12-10 at $405
+- **CGC 7**: 3 sales, newest 2026-08-18 at $169
+- **BGS 9**: 7 sales, newest 2026-05-24 at $1,125
+- **BGS 8.5**: 1 sale, newest 2025-09-09 at $150
+- **BGS 8**: 1 sale, newest 2026-06-01 at $550
+- **CGC 5**: 1 sale, newest 2026-07-26 at $89
+- **CGC 5.5**: 1 sale, newest 2026-01-16 at $32
+- **CGC 6**: 2 sales, newest 2026-11-08 at $450
+- **CGC 6.5**: 3 sales, newest 2025-06-08 at $41
+- **CGC 7.5**: 9 sales, newest 2026-11-16 at $450
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $138
+- **PSA 1.5**: 1 sale, newest 2026-09-06 at $108
 - **PSA 8.5**: 1 sale, newest 2026-11-03 at $2,181
-- **SGC 8**: 1 sale, newest 2026-10-16 at $350
+- **SGC 5**: 1 sale, newest 2024-06-05 at $14
+- **SGC 8**: 3 sales, newest 2026-10-16 at $350
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Xatu #11
 `xatu-unleashed-holo-11` · checked 2026-12-19 · https://alt.xyz/itm/06005efd-5a34-4421-b3c7-3eb4f182eca4/sold, https://alt.xyz/itm/8c3347b3-ec3a-441b-8574-2cdc781be1ec/sold
