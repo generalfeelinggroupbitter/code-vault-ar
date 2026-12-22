@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 508678 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 508809 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107184,9 +107184,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-21 at $125
 
 ## 2016 Pokémon XY Evolutions Promos Evo Prerelease Kit Nidoking #45
-`nidoking-evolutions-promo-prerelease-45` · checked 2026-12-22 · https://alt.xyz/itm/1ebe0937-7d29-409b-b89c-221be4b47678/sold
+`nidoking-evolutions-promo-prerelease-45` · checked 2026-12-23 · https://alt.xyz/itm/1ebe0937-7d29-409b-b89c-221be4b47678/sold, https://alt.xyz/itm/99db11ab-9ad4-4702-bdee-f23f2ee9b11e/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $600
+- **PSA 10**: 16 sales, newest 2026-12-10 at $600
+- **PSA 9**: 16 sales, newest 2026-12-13 at $44
+- **PSA 8**: 11 sales, newest 2026-12-11 at $18
+- **PSA 7**: 6 sales, newest 2026-09-16 at $21
+- **PSA 6**: 2 sales, newest 2026-05-31 at $19
+- **PSA 4**: 1 sale, newest 2026-01-19 at $10
+- **CGC 9**: 3 sales, newest 2026-08-09 at $44
+- **CGC 8.5**: 4 sales, newest 2025-12-03 at $6
 
 ## 2016 Pokémon XY Evolutions Reverse Foil Mew #53
 `mew-evolutions-reverse-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/fa5e291e-3b7d-436a-bc74-f2a238728e2b/sold
@@ -107547,12 +107554,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-07 at $460
 
 ## 2016 Pokémon XY Fates Collide Genesect Ex #120
-`genesect-ex-fates-collide-120` · checked 2026-12-22 · https://alt.xyz/itm/b2b675c7-3389-483d-9834-41598193d622/sold
+`genesect-ex-fates-collide-120` · checked 2026-12-23 · https://alt.xyz/itm/b2b675c7-3389-483d-9834-41598193d622/sold, https://alt.xyz/itm/4fb0dd7e-1551-478d-a51a-8d83ba7e91f6/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-18 at $1,200
-- **PSA 9**: 14 sales, newest 2026-12-20 at $185
-- **CGC 10**: 1 sale, newest 2026-10-29 at $216
-- **PSA 8.5**: 1 sale, newest 2026-11-10 at $165
+- **PSA 10**: 15 sales, newest 2026-11-18 at $1,200
+- **PSA 9**: 16 sales, newest 2026-12-20 at $185
+- **PSA 8**: 16 sales, newest 2026-12-20 at $45
+- **PSA 7**: 7 sales, newest 2026-10-28 at $37
+- **PSA 6**: 6 sales, newest 2026-10-25 at $33
+- **PSA 5**: 2 sales, newest 2025-06-20 at $16
+- **PSA 4**: 3 sales, newest 2026-09-25 at $20
+- **PSA 1**: 2 sales, newest 2026-09-18 at $42
+- **CGC 10**: 3 sales, newest 2026-10-29 at $216
+- **CGC 9**: 9 sales, newest 2026-10-25 at $20
+- **CGC 8.5**: 6 sales, newest 2026-11-05 at $20
+- **CGC 7**: 1 sale, newest 2026-03-08 at $24
+- **BGS 9.5**: 1 sale, newest 2026-06-07 at $140
+- **BGS 9**: 1 sale, newest 2022-07-24 at $40
+- **BGS 8.5**: 2 sales, newest 2026-03-08 at $35
+- **CGC 6**: 1 sale, newest 2025-12-16 at $18
+- **CGC 6.5**: 1 sale, newest 2025-11-26 at $14
+- **CGC 7.5**: 1 sale, newest 2026-05-19 at $22
+- **CGC Authentic**: 2 sales, newest 2026-05-13 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $665
+- **PSA 8.5**: 2 sales, newest 2026-11-10 at $165
 
 ## 2016 Pokémon XY Fates Collide Genesect Ex #64
 `genesect-ex-fates-collide-64` · checked 2026-12-22 · https://alt.xyz/itm/d25fe505-105e-416e-88df-eedd4a904b1a/sold

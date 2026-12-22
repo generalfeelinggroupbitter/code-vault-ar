@@ -13009,3 +13009,5 @@ alakazam-ex-japanese-awakening-psychic-king-1st-edition-88 | ONEREAD-DONE | 2026
 umbreon-ex-fates-collide-55 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales (last 12 months + Alt's span per grade) with 180 from Alt; pop 42 grades
 mewtwo-evolutions-reverse-holo-51 | ONEREAD-DONE | 2026-12-23 | replaced 22 sales (last 12 months + Alt's span per grade) with 171 from Alt; pop 36 grades
 mew-fates-collide-reverse-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 27 grades
+nidoking-evolutions-promo-prerelease-45 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
+genesect-ex-fates-collide-120 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 31 grades
