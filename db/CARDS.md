@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469167 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469262 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99862,10 +99862,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-28 at $175
 
 ## 2015 Pokémon XY Roaring Skies Holo Shaymin Ex #77
-`shaymin-ex-roaring-skies-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/ef6ec433-933c-4880-bef1-a62113ba1ce8/sold
+`shaymin-ex-roaring-skies-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/ef6ec433-933c-4880-bef1-a62113ba1ce8/sold, https://alt.xyz/itm/7fa953df-f6c2-4996-993b-8cfafd34e042/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $561
-- **PSA 5**: 1 sale, newest 2026-11-29 at $50
+- **PSA 10**: 16 sales, newest 2026-12-13 at $561
+- **PSA 9**: 16 sales, newest 2026-10-03 at $49
+- **PSA 8**: 14 sales, newest 2026-10-16 at $27
+- **PSA 7**: 8 sales, newest 2026-03-05 at $13
+- **PSA 6**: 4 sales, newest 2026-10-16 at $30
+- **PSA 5**: 3 sales, newest 2026-12-16 at $19
+- **PSA 4**: 3 sales, newest 2026-11-29 at $40
+- **CGC 9**: 1 sale, newest 2024-10-10 at $20
+- **CGC 8.5**: 2 sales, newest 2024-07-22 at $14
+- **CGC 8**: 5 sales, newest 2026-12-13 at $12
+- **CGC 7**: 1 sale, newest 2026-01-02 at $7
+- **BGS 9.5**: 1 sale, newest 2023-07-21 at $9
+- **BGS 9**: 1 sale, newest 2021-07-13 at $21
+- **BGS 8.5**: 1 sale, newest 2025-11-04 at $205
+- **CGC 7.5**: 2 sales, newest 2026-10-15 at $24
 
 ## 2015 Pokémon XY Roaring Skies Holo Swellow #72
 `swellow-roaring-skies-holo-72` · checked 2026-12-20 · https://alt.xyz/itm/bff86c6a-989f-4a10-8901-3d7d7acf0d85/sold
@@ -100394,12 +100407,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-05 at $125
 
 ## 2015 Rage of the Broken Heavens - Xy9 Japanese 1st Edition M Gyarados Ex #82
-`m-gyarados-ex-japanese-rage-of-broken-heavens-xy9-1st-edition-82` · checked 2026-12-20 · https://alt.xyz/itm/33ba2575-2e89-4274-9198-40996037034d/sold
+`m-gyarados-ex-japanese-rage-of-broken-heavens-xy9-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/33ba2575-2e89-4274-9198-40996037034d/sold, https://alt.xyz/itm/fdaffc45-a8c9-4131-911f-b0a004c321e8/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-02 at $551
-- **PSA 9**: 2 sales, newest 2026-11-21 at $470
-- **PSA 8**: 1 sale, newest 2026-11-17 at $178
+- **PSA 10**: 16 sales, newest 2026-12-02 at $551
+- **PSA 9**: 5 sales, newest 2026-11-21 at $470
+- **PSA 8**: 5 sales, newest 2026-11-17 at $178
+- **PSA 7**: 1 sale, newest 2024-08-18 at $33
 - **PSA 6**: 1 sale, newest 2026-09-29 at $141
+- **BGS 9.5**: 2 sales, newest 2026-02-08 at $660
+- **BGS 9**: 1 sale, newest 2026-08-16 at $198
+- **CGC 5.5**: 1 sale, newest 2025-12-14 at $54
+- **CGC Pristine 10**: 1 sale, newest 2024-11-09 at $180
 
 ## 2015 Rage of the Broken Heavens - Xy9 Japanese 1st Edition Raticate Break #66
 `raticate-break-japanese-rage-of-broken-heavens-xy9-1st-edition-66` · checked 2026-12-20 · https://alt.xyz/itm/4b85a53f-9b32-40a2-87f6-bc109e70a2eb/sold
