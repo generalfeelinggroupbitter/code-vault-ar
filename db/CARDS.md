@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469604 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469728 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96540,11 +96540,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-03-19 at $105
 
 ## 2015 Pokémon XY Ancient Origins M Ampharos Ex #28
-`m-ampharos-ex-ancient-origins-28` · checked 2026-12-20 · https://alt.xyz/itm/39fbbe5e-e6f5-45f1-aeef-18025458bec7/sold
+`m-ampharos-ex-ancient-origins-28` · checked 2026-12-22 · https://alt.xyz/itm/39fbbe5e-e6f5-45f1-aeef-18025458bec7/sold, https://alt.xyz/itm/0d4b0bd9-8a67-4384-85b8-f7ef354b723d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-09 at $500
-- **PSA 9**: 7 sales, newest 2026-12-03 at $77
-- **CGC 10**: 1 sale, newest 2026-11-08 at $90
+- **PSA 10**: 13 sales, newest 2026-12-09 at $500
+- **PSA 9**: 12 sales, newest 2026-12-03 at $77
+- **PSA 8**: 15 sales, newest 2026-09-18 at $51
+- **PSA 7**: 13 sales, newest 2026-09-29 at $25
+- **PSA 6**: 6 sales, newest 2026-07-30 at $15
+- **PSA 5**: 2 sales, newest 2025-06-30 at $15
+- **PSA 1**: 1 sale, newest 2026-02-15 at $50
+- **CGC 10**: 7 sales, newest 2026-11-08 at $90
+- **CGC 9.5**: 2 sales, newest 2026-02-01 at $23
+- **CGC 9**: 6 sales, newest 2026-10-10 at $30
+- **CGC 8.5**: 8 sales, newest 2026-12-19 at $35
+- **CGC 7**: 1 sale, newest 2026-05-10 at $20
+- **BGS 9.5**: 2 sales, newest 2026-06-23 at $51
+- **CGC 3**: 1 sale, newest 2026-09-13 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-10-23 at $405
 
 ## 2015 Pokémon XY Ancient Origins M Ampharos Ex #88
 `m-ampharos-ex-ancient-origins-88` · checked 2026-12-22 · https://alt.xyz/itm/073f305b-7669-47aa-86b7-f6169e83a5e7/sold, https://alt.xyz/itm/98cb392a-6ef5-46cd-a24f-2943591886fb/sold
@@ -98378,14 +98390,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-10 at $1,170
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection Japanese 1st Edition Latios #19
-`latios-japanese-concept-pack-legendary-shine-collection-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/fdb95bde-1ac0-459f-b8a2-b5cb9b02b69e/sold
+`latios-japanese-concept-pack-legendary-shine-collection-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/fdb95bde-1ac0-459f-b8a2-b5cb9b02b69e/sold, https://alt.xyz/itm/5b578357-8f7c-4c37-9f23-b406d7dfcedd/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-10 at $547
-- **PSA 9**: 15 sales, newest 2026-12-19 at $153
-- **PSA 8**: 3 sales, newest 2026-12-14 at $190
-- **CGC 10**: 1 sale, newest 2026-10-16 at $399
-- **CGC 8.5**: 1 sale, newest 2026-10-31 at $78
-- **CGC 7**: 1 sale, newest 2026-12-08 at $135
+- **PSA 9**: 13 sales, newest 2026-12-19 at $153
+- **PSA 8**: 16 sales, newest 2026-12-14 at $190
+- **PSA 7**: 2 sales, newest 2026-01-20 at $77
+- **PSA 6**: 5 sales, newest 2026-01-02 at $115
+- **PSA 2**: 1 sale, newest 2025-03-21 at $39
+- **PSA 1**: 1 sale, newest 2026-04-14 at $113
+- **CGC 10**: 7 sales, newest 2026-10-16 at $399
+- **CGC 9.5**: 2 sales, newest 2025-01-08 at $85
+- **CGC 9**: 4 sales, newest 2026-05-26 at $76
+- **CGC 8.5**: 2 sales, newest 2026-10-31 at $78
+- **CGC 8**: 2 sales, newest 2026-05-14 at $52
+- **CGC 7**: 3 sales, newest 2026-12-08 at $135
+- **BGS 9.5**: 8 sales, newest 2026-12-20 at $250
+- **BGS 9**: 3 sales, newest 2025-08-21 at $197
+- **CGC Pristine 10**: 6 sales, newest 2026-12-11 at $528
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection Japanese 1st Edition Palkia #5
 `palkia-japanese-concept-pack-legendary-shine-collection-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/e53f19c7-1ee5-48f9-8df2-8eed6474ce9d/sold
