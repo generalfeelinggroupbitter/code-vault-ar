@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 510771 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 510885 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104019,11 +104019,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-05 at $180
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Darkrai #024
-`darkrai-japanese-mythical-legendary-dream-shine-collection-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/4cadb7aa-2ac3-4f87-a7eb-6cc4fe7e1e48/sold
+`darkrai-japanese-mythical-legendary-dream-shine-collection-1st-edition-24` · checked 2026-12-23 · https://alt.xyz/itm/4cadb7aa-2ac3-4f87-a7eb-6cc4fe7e1e48/sold, https://alt.xyz/itm/5ce9bff4-6f1e-4a01-828a-a6e2751ed79f/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $374
-- **PSA 9**: 13 sales, newest 2026-12-21 at $180
-- **PSA 8**: 2 sales, newest 2026-10-25 at $158
+- **PSA 9**: 15 sales, newest 2026-12-21 at $180
+- **PSA 8**: 13 sales, newest 2026-10-29 at $86
+- **PSA 7**: 3 sales, newest 2026-09-13 at $103
+- **PSA 6**: 4 sales, newest 2026-06-30 at $155
+- **PSA 5**: 1 sale, newest 2026-11-14 at $61
+- **PSA 4**: 1 sale, newest 2023-05-25 at $11
+- **PSA 1**: 1 sale, newest 2026-03-01 at $108
+- **CGC 10**: 9 sales, newest 2026-09-23 at $163
+- **CGC 9.5**: 2 sales, newest 2025-02-10 at $98
+- **CGC 9**: 4 sales, newest 2026-11-12 at $94
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $67
+- **CGC 8**: 1 sale, newest 2024-12-22 at $21
+- **BGS 10**: 3 sales, newest 2026-07-26 at $840
+- **BGS 9.5**: 3 sales, newest 2026-02-15 at $325
+- **CGC Pristine 10**: 9 sales, newest 2026-12-01 at $631
+- **PSA 8.5**: 1 sale, newest 2025-11-06 at $86
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Genesect #029
 `genesect-japanese-mythical-legendary-dream-shine-collection-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/21b543bc-8ab1-4e5c-9475-a4b15a5bf8ea/sold
@@ -107599,11 +107613,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-19 at $212
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Top 8 North America Championship Double Colorless Energy #90
-`double-colorless-energy-evolutions-reverse-holo-90` · checked 2026-12-22 · https://alt.xyz/itm/2b5b6f8e-2ada-4407-8608-8f9edb67b8ee/sold, https://alt.xyz/itm/22644eb6-9364-4cc4-b3a4-5019a516c62a/sold
+`double-colorless-energy-evolutions-reverse-holo-90` · checked 2026-12-23 · https://alt.xyz/itm/2b5b6f8e-2ada-4407-8608-8f9edb67b8ee/sold, https://alt.xyz/itm/22644eb6-9364-4cc4-b3a4-5019a516c62a/sold, https://alt.xyz/itm/71a5caf4-beba-4021-a639-c37e0bdedb10/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $1,700
-- **PSA 8**: 1 sale, newest 2026-10-28 at $800
-- **CGC 9**: 1 sale, newest 2026-11-29 at $750
+- **PSA 10**: 16 sales, newest 2026-10-26 at $93
+- **PSA 9**: 16 sales, newest 2026-12-13 at $23
+- **PSA 8**: 16 sales, newest 2026-09-20 at $18
+- **PSA 7**: 1 sale, newest 2022-08-10 at $8
+- **CGC 10**: 3 sales, newest 2026-10-30 at $24
+- **CGC 9**: 3 sales, newest 2026-10-18 at $7
+- **CGC 8.5**: 3 sales, newest 2026-09-15 at $21
+- **CGC 8**: 2 sales, newest 2025-11-21 at $4
+- **BGS 9.5**: 1 sale, newest 2026-04-26 at $50
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Venusaur Spirit Link #89
 `venusaur-spirit-link-evolutions-reverse-holo-89` · checked 2026-12-22 · https://alt.xyz/itm/9e5639b8-64aa-48c8-9279-04e429738335/sold
