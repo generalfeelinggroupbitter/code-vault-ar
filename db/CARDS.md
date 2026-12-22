@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473209 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473248 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96291,9 +96291,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-11 at $479
 
 ## 2015 Pokémon XY 6 Emerald Break Japanese Thundurus Ex #79
-`thundurus-ex-japanese-6-emerald-break-79` · checked 2026-12-20 · https://alt.xyz/itm/f3620dee-a74f-4006-990f-ac496d57edbf/sold
+`thundurus-ex-japanese-6-emerald-break-79` · checked 2026-12-22 · https://alt.xyz/itm/f3620dee-a74f-4006-990f-ac496d57edbf/sold, https://alt.xyz/itm/7651adb6-9e48-4fde-84b4-c229d654e0c1/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-11 at $400
+- **PSA 10**: 16 sales, newest 2026-10-11 at $400
+- **PSA 9**: 4 sales, newest 2026-05-13 at $43
+- **PSA 5**: 2 sales, newest 2025-04-24 at $45
+- **CGC 9.5**: 2 sales, newest 2026-01-11 at $31
+- **CGC 9**: 1 sale, newest 2026-12-06 at $37
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Articuno #16
 `articuno-japanese-6-emerald-break-16` · checked 2026-12-20 · https://alt.xyz/itm/395194c4-034b-4085-8eef-b6fddb5f9d95/sold
@@ -96370,10 +96374,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-12 at $111
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Winona #88
-`winona-japanese-6-emerald-break-88` · checked 2026-12-20 · https://alt.xyz/itm/a73c35ed-cc83-4fad-9181-94982707300c/sold
+`winona-japanese-6-emerald-break-88` · checked 2026-12-22 · https://alt.xyz/itm/a73c35ed-cc83-4fad-9181-94982707300c/sold, https://alt.xyz/itm/f892cf6e-f96c-4a95-bca0-be11aee602d4/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $300
-- **PSA 9**: 3 sales, newest 2026-12-10 at $82
+- **PSA 10**: 15 sales, newest 2026-12-13 at $300
+- **PSA 9**: 7 sales, newest 2026-12-10 at $82
+- **PSA 8**: 1 sale, newest 2024-10-06 at $72
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Mewtwo Ex #65
 `mewtwo-ex-japanese-8-blue-shock-first-65` · checked 2026-12-22 · https://alt.xyz/itm/79378069-8dc5-418c-afbc-39be576f37b0/sold, https://alt.xyz/itm/91fdf699-afc5-4c1d-9512-cf6de8bb86da/sold
