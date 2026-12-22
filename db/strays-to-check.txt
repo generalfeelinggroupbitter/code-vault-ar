@@ -3002,3 +3002,9 @@ pikachu-promo-78 | PSA 8 | $27 | 2024-11-13 | Alt-reported eBay (auction) | grad
 pikachu-promo-78 | PSA 8 | $33 | 2024-09-28 | Alt-reported eBay (auction) | grade median $144 | OPEN
 pikachu-world-collection-portuguese-holo | PSA 8 | $16 | 2024-10-26 | Alt-reported eBay (auction) | grade median $104 | OPEN
 pikachu-world-collection-portuguese-holo | BGS 10 | $26 | 2023-10-28 | Alt-reported eBay (auction) | grade median $165 | OPEN
+snorlax-call-of-legends-prerelease-holo-33 | CGC 8 | $45 | 2024-08-08 | Alt-reported eBay (best offer) | grade median $250 | OPEN
+snorlax-call-of-legends-prerelease-holo-33 | CGC 9.5 | $78 | 2024-02-26 | Alt-reported eBay (auction) | grade median $340 | OPEN
+snorlax-call-of-legends-prerelease-holo-33 | CGC 7.5 | $37 | 2023-10-13 | Alt-reported Alt (auction) | grade median $204 | OPEN
+snorlax-call-of-legends-prerelease-holo-33 | PSA 6 | $10 | 2022-07-31 | Alt-reported eBay (auction) | grade median $58 | OPEN
+snorlax-call-of-legends-prerelease-holo-33 | PSA 10 | $400 | 2021-06-15 | Alt-reported eBay (best offer) | grade median $2,400 | OPEN
+snorlax-call-of-legends-prerelease-holo-33 | PSA 10 | $300 | 2021-05-16 | Alt-reported eBay (best offer) | grade median $2,400 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490247 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490324 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77113,22 +77113,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2025-09-26 at $12
 
 ## 2011 Pokémon Call of Legends Prerelease Holo Snorlax #33
-`snorlax-call-of-legends-prerelease-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/91850805-f32d-4a29-93f3-1d5e4d0bebf1/sold
+`snorlax-call-of-legends-prerelease-holo-33` · checked 2026-12-23 · https://alt.xyz/itm/91850805-f32d-4a29-93f3-1d5e4d0bebf1/sold, https://alt.xyz/itm/f0d7142d-e2d8-4d81-a81f-541bbae825f1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $20,400
-- **PSA 9**: 10 sales, newest 2026-12-16 at $2,050
-- **PSA 8**: 13 sales, newest 2026-12-10 at $833
-- **PSA 7**: 5 sales, newest 2026-11-27 at $799
+- **PSA 10**: 16 sales, newest 2026-11-08 at $20,400
+- **PSA 9**: 14 sales, newest 2026-12-16 at $2,050
+- **PSA 8**: 14 sales, newest 2026-12-10 at $833
+- **PSA 7**: 15 sales, newest 2026-11-27 at $799
+- **PSA 6**: 8 sales, newest 2026-07-16 at $335
 - **PSA 5**: 1 sale, newest 2026-11-21 at $1,000
-- **CGC 10**: 1 sale, newest 2026-09-27 at $3,337
-- **CGC 9.5**: 1 sale, newest 2026-10-17 at $1,800
-- **CGC 9**: 3 sales, newest 2026-11-08 at $850
-- **CGC 8.5**: 1 sale, newest 2026-12-09 at $1,059
-- **CGC 8**: 1 sale, newest 2026-09-22 at $700
+- **CGC 10**: 2 sales, newest 2026-09-27 at $3,337
+- **CGC 9.5**: 4 sales, newest 2026-10-17 at $1,800
+- **CGC 9**: 16 sales, newest 2026-12-21 at $747
+- **CGC 8.5**: 10 sales, newest 2026-12-09 at $1,059
+- **CGC 8**: 5 sales, newest 2026-09-22 at $700
 - **CGC 7**: 1 sale, newest 2026-12-10 at $700
-- **CGC 6**: 1 sale, newest 2026-10-18 at $288
-- **CGC 6.5**: 1 sale, newest 2026-12-06 at $468
-- **CGC 7.5**: 1 sale, newest 2026-10-29 at $999
+- **BGS 8.5**: 1 sale, newest 2026-02-25 at $299
+- **CGC 6**: 2 sales, newest 2026-10-18 at $288
+- **CGC 6.5**: 2 sales, newest 2026-12-06 at $468
+- **CGC 7.5**: 3 sales, newest 2026-10-29 at $999
+- **PSA Authentic**: 4 sales, newest 2026-12-21 at $285
 
 ## 2011 Pokémon Call of Legends Promo Crosshatch Play! Holo Grass Energy #8895
 `grass-energy-call-of-legends-promo-holo-8895` · checked 2026-12-20 · https://alt.xyz/itm/9529c6be-4b65-442e-89e9-8888897ee82c/sold, https://alt.xyz/itm/97a362fc-d002-4dae-88f8-13311513e7af/sold
