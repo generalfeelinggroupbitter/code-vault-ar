@@ -12145,3 +12145,5 @@ mewtwo-ex-japanese-blue-shock-1st-edition-62 | ONEREAD-DONE | 2026-12-22 | repla
 registeel-origins-reverse-holo-51 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 9 grades
 mewtwo-ex-breakthrough-61 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 34 grades
 primal-kyogre-ex-japanese-bandit-ring-93 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 17 grades
+m-houndoom-ex-breakthrough-22 | ONEREAD-DONE | 2026-12-22 | replaced 23 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 31 grades
+m-mewtwo-ex-japanese-blue-shock-1st-edition-63 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 21 grades

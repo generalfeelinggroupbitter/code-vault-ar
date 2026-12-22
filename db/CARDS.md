@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467414 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467559 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97378,10 +97378,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-07 at $88
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition M Mewtwo Ex #63
-`m-mewtwo-ex-japanese-blue-shock-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/0e44d39c-9e43-4e9a-9d0c-e8c67674a754/sold
+`m-mewtwo-ex-japanese-blue-shock-1st-edition-63` · checked 2026-12-22 · https://alt.xyz/itm/0e44d39c-9e43-4e9a-9d0c-e8c67674a754/sold, https://alt.xyz/itm/8e20cab8-8890-421e-b577-c0567d847c37/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $1,015
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,076
+- **PSA 9**: 15 sales, newest 2026-08-21 at $417
+- **PSA 8**: 3 sales, newest 2026-06-26 at $250
 - **PSA 4**: 2 sales, newest 2026-11-19 at $101
+- **CGC 10**: 1 sale, newest 2024-03-01 at $200
+- **CGC 9**: 1 sale, newest 2026-02-08 at $235
+- **BGS 10**: 1 sale, newest 2025-05-22 at $572
+- **BGS 9.5**: 2 sales, newest 2025-01-24 at $157
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Mewtwo Ex #25
 `mewtwo-ex-japanese-blue-shock-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/e52806cc-f69a-41a2-98a7-3ce7a327e5bf/sold
@@ -97638,11 +97644,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2024-10-15 at $10
 
 ## 2015 Pokémon XY Breakthrough M Houndoom Ex #22
-`m-houndoom-ex-breakthrough-22` · checked 2026-12-20 · https://alt.xyz/itm/fc5dccca-0cce-4c5d-8a5a-cce32955f087/sold
+`m-houndoom-ex-breakthrough-22` · checked 2026-12-22 · https://alt.xyz/itm/fc5dccca-0cce-4c5d-8a5a-cce32955f087/sold, https://alt.xyz/itm/26e442cc-205d-46db-811f-2f196e773aa2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $410
-- **PSA 8**: 6 sales, newest 2026-11-22 at $105
-- **CGC 8.5**: 1 sale, newest 2026-10-27 at $63
+- **PSA 10**: 16 sales, newest 2026-12-20 at $600
+- **PSA 9**: 14 sales, newest 2026-09-16 at $78
+- **PSA 8**: 15 sales, newest 2026-12-06 at $41
+- **PSA 7**: 16 sales, newest 2026-11-09 at $42
+- **PSA 6**: 10 sales, newest 2026-11-08 at $21
+- **PSA 5**: 3 sales, newest 2026-05-22 at $18
+- **PSA 4**: 3 sales, newest 2026-06-14 at $21
+- **PSA 2**: 3 sales, newest 2025-03-19 at $25
+- **PSA 1**: 1 sale, newest 2026-08-17 at $80
+- **CGC 10**: 5 sales, newest 2026-08-24 at $215
+- **CGC 9**: 11 sales, newest 2026-12-04 at $39
+- **CGC 8.5**: 11 sales, newest 2026-11-01 at $45
+- **CGC 8**: 8 sales, newest 2026-10-13 at $14
+- **CGC 7**: 1 sale, newest 2026-05-11 at $12
+- **BGS 9.5**: 2 sales, newest 2025-07-13 at $125
+- **BGS 9**: 4 sales, newest 2026-08-17 at $50
+- **BGS 8.5**: 2 sales, newest 2025-10-29 at $23
+- **BGS 8**: 2 sales, newest 2026-07-26 at $45
+- **CGC 6.5**: 1 sale, newest 2025-08-04 at $25
+- **CGC 7.5**: 7 sales, newest 2026-10-26 at $25
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $12
 
 ## 2015 Pokémon XY Breakthrough M Mewtwo Ex #159
 `m-mewtwo-ex-breakthrough-159` · checked 2026-12-22 · https://alt.xyz/itm/2ef2690e-bf58-4262-a2df-6de0c17320ab/sold, https://alt.xyz/itm/6c5e619f-4ba9-4d89-96a9-4c3f187f38ab/sold
