@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 503187 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 503250 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105026,9 +105026,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2024-08-17 at $5
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Meloetta Portuguese Meloetta #XY120
-`meloetta-star-mythical-collection-portuguese-promo-xy120` · checked 2026-12-22 · https://alt.xyz/itm/66f0250e-7272-49af-83e7-087841986054/sold
+`meloetta-star-mythical-collection-portuguese-promo-xy120` · checked 2026-12-23 · https://alt.xyz/itm/66f0250e-7272-49af-83e7-087841986054/sold, https://alt.xyz/itm/dccea205-50b9-46f4-9135-b88715fbaa40/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $4,120
+- **PSA 10**: 4 sales, newest 2026-11-05 at $4,120
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Mew #XY110
 `mew-star-mythical-collection-promo-xy110` · checked 2026-12-23 · https://alt.xyz/itm/303ceecb-3ce8-47a4-95d7-87cb41160bab/sold, https://alt.xyz/itm/77ff6c5d-12af-4893-a8ca-3e06599365a6/sold
@@ -106651,11 +106651,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-10-11 at $1,680
 
 ## 2016 Pokémon XY Evolutions Prerelease Holo Machamp #59
-`machamp-evolutions-prerelease-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/d7aff4b2-bb86-4f0b-97a9-b6885a8a4d4a/sold
+`machamp-evolutions-prerelease-holo-59` · checked 2026-12-23 · https://alt.xyz/itm/d7aff4b2-bb86-4f0b-97a9-b6885a8a4d4a/sold, https://alt.xyz/itm/4ea2ed58-c233-4270-9527-87795ecdf6c4/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $4,080
-- **PSA 9**: 3 sales, newest 2026-11-15 at $232
-- **PSA 8**: 4 sales, newest 2026-11-22 at $128
+- **PSA 10**: 5 sales, newest 2026-12-10 at $4,080
+- **PSA 9**: 16 sales, newest 2026-11-15 at $232
+- **PSA 8**: 15 sales, newest 2026-11-22 at $260
+- **PSA 7**: 14 sales, newest 2026-11-08 at $77
+- **PSA 6**: 11 sales, newest 2026-01-22 at $89
+- **PSA 4**: 1 sale, newest 2025-11-08 at $24
+- **CGC 8.5**: 2 sales, newest 2026-04-22 at $260
+- **BGS 8.5**: 1 sale, newest 2024-03-05 at $87
+- **BGS 8**: 1 sale, newest 2025-05-31 at $101
+- **CGC 6**: 1 sale, newest 2026-02-14 at $250
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $450
+- **PSA 8.5**: 1 sale, newest 2021-08-19 at $167
 
 ## 2016 Pokémon XY Evolutions Prerelease Holo Mewtwo #51
 `mewtwo-evolutions-prerelease-holo-51` · checked 2026-12-23 · https://alt.xyz/itm/452e593a-6e68-4ea9-aa98-cb03924b427b/sold, https://alt.xyz/itm/68095ac9-d5d0-46dd-aed9-2eec9fd159b6/sold

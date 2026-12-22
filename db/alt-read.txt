@@ -12949,3 +12949,5 @@ espeon-ex-breakpoint-52 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 
 manaphy-ex-breakpoint-116 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 32 grades
 gyarados-evolutions-holo-34 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 202 from Alt; pop 38 grades
 gardevoir-ex-steam-siege-116 | ONEREAD-DONE | 2026-12-23 | replaced 63 sales (last 12 months + Alt's span per grade) with 217 from Alt; pop 39 grades
+meloetta-star-mythical-collection-portuguese-promo-xy120 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 1 grades
+machamp-evolutions-prerelease-holo-59 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades

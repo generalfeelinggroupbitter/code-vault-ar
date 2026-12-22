@@ -26,14 +26,33 @@
    "g": "PSA 10",
    "usd": 1260,
    "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "PSA 10",
+   "usd": 4000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/66f0250e-7272-49af-83e7-087841986054/sold"
+  "https://alt.xyz/itm/66f0250e-7272-49af-83e7-087841986054/sold",
+  "https://alt.xyz/itm/dccea205-50b9-46f4-9135-b88715fbaa40/sold"
  ],
  "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
- "asOf": "2026-12-22"
+ "asOf": "2026-12-23",
+ "pop": [
+  [
+   "PSA 10",
+   2
+  ]
+ ]
 }
