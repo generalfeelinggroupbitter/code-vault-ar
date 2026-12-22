@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476985 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477057 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95918,9 +95918,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-21 at $88
 
 ## 2015 Pokémon Japanese XY Promo Aurorus Ex #168
-`aurorus-ex-japanese-promo-168` · checked 2026-12-20 · https://alt.xyz/itm/ab330665-d9f2-4027-a1c9-25576d4f215d/sold
+`aurorus-ex-japanese-promo-168` · checked 2026-12-22 · https://alt.xyz/itm/ab330665-d9f2-4027-a1c9-25576d4f215d/sold, https://alt.xyz/itm/547b27d6-6155-4133-b32c-0a52c07320f8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-02 at $150
+- **PSA 10**: 16 sales, newest 2026-10-02 at $150
+- **PSA 9**: 6 sales, newest 2026-11-03 at $43
+- **PSA 8**: 2 sales, newest 2026-02-15 at $27
+- **PSA 7**: 3 sales, newest 2026-12-16 at $11
 
 ## 2015 Pokémon Japanese XY Promo Battle Festa 1 Play Point Mewtwo #176
 `mewtwo-japanese-promo-176` · checked 2026-12-22 · https://alt.xyz/itm/9b7845c6-61f7-431b-b8fa-0c707e300e67/sold, https://alt.xyz/itm/4fb3355b-bc09-4be7-be30-03571fed1612/sold
@@ -98341,11 +98344,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2024-01-07 at $10
 
 ## 2015 Pokémon XY Black Star Promos Groudon Ex #XY42
-`groudon-ex-star-promo-xy42` · checked 2026-12-20 · https://alt.xyz/itm/956d833f-b4b9-4c90-81fc-a42d9169ccbf/sold
+`groudon-ex-star-promo-xy42` · checked 2026-12-22 · https://alt.xyz/itm/956d833f-b4b9-4c90-81fc-a42d9169ccbf/sold, https://alt.xyz/itm/a61de776-9f50-4c30-b984-a1112c0f03a7/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-30 at $125
-- **PSA 7**: 1 sale, newest 2026-10-29 at $53
-- **PSA 6**: 1 sale, newest 2026-10-23 at $103
+- **PSA 10**: 4 sales, newest 2024-04-14 at $222
+- **PSA 9**: 11 sales, newest 2026-06-21 at $123
+- **PSA 8**: 10 sales, newest 2026-10-30 at $125
+- **PSA 7**: 4 sales, newest 2026-10-29 at $53
+- **PSA 6**: 3 sales, newest 2026-10-23 at $103
+- **PSA 5**: 4 sales, newest 2025-12-26 at $11
+- **PSA 4**: 1 sale, newest 2026-05-31 at $17
+- **CGC 9**: 1 sale, newest 2026-03-17 at $30
+- **CGC 8.5**: 2 sales, newest 2026-05-01 at $35
+- **CGC 7**: 5 sales, newest 2026-09-20 at $14
+- **CGC 5.5**: 1 sale, newest 2025-05-11 at $7
+- **CGC 7.5**: 3 sales, newest 2026-05-02 at $20
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $11
 
 ## 2015 Pokémon XY Black Star Promos M Diancie Ex #XY44
 `m-diancie-ex-star-promo-xy44` · checked 2026-12-22 · https://alt.xyz/itm/0da04c7d-e4e6-461f-957e-f82e886f46fc/sold, https://alt.xyz/itm/fa7879b4-5f6e-4dbf-a69c-10b215896392/sold

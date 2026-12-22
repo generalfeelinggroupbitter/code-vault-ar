@@ -12440,3 +12440,5 @@ congratulations-welcome-to-the-pokemon-world-championships-2015-insert-cards | O
 rayquaza-spirit-link-roaring-skies-reverse-holo-87 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 15 grades
 kyogre-double-mega-break-set-177 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 11 grades
 reshiram-japanese-emerald-break-1st-edition-51 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
+aurorus-ex-japanese-promo-168 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 5 grades
+groudon-ex-star-promo-xy42 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 27 grades
