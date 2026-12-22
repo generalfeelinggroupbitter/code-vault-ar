@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489724 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489790 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59351,9 +59351,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-06-22 at $94
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ninetales #013
-`ninetales-japanese-legend-collection-1st-edition-reverse-holo-13` · checked 2026-12-16 · -
+`ninetales-japanese-legend-collection-1st-edition-reverse-holo-13` · checked 2026-12-22 · https://alt.xyz/itm/414b711f-baf0-46c8-a384-71494d9c5d2c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-31 at $660
+- **PSA 10**: 6 sales, newest 2026-10-31 at $660
+- **PSA 9**: 5 sales, newest 2026-07-05 at $57
+- **PSA 8**: 3 sales, newest 2026-11-23 at $50
+- **CGC 8.5**: 1 sale, newest 2026-12-02 at $40
+- **CGC 8**: 2 sales, newest 2026-10-06 at $35
+- **CGC 6.5**: 1 sale, newest 2024-11-30 at $9
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Raichu #033
 `raichu-japanese-legend-collection-1st-edition-reverse-holo-33` · checked 2026-12-16 · -
@@ -62663,9 +62668,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $200
 
 ## 2009 Pokémon Mewtwo Lv.X Collection Pack Japanese Lucario #009
-`lucario-japanese-mewtwo-lv-collection-pack-9` · checked 2026-12-16 · -
+`lucario-japanese-mewtwo-lv-collection-pack-9` · checked 2026-12-22 · https://alt.xyz/itm/630e0692-30b4-4e95-a6ac-c0f3f354c488/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-13 at $255
+- **PSA 10**: 16 sales, newest 2026-12-19 at $260
+- **PSA 9**: 15 sales, newest 2026-12-06 at $29
+- **PSA 8**: 5 sales, newest 2026-08-30 at $35
+- **PSA 2**: 1 sale, newest 2024-03-07 at $12
+- **CGC 10**: 6 sales, newest 2026-11-19 at $79
+- **CGC 9.5**: 2 sales, newest 2026-08-30 at $26
+- **CGC 9**: 2 sales, newest 2025-09-21 at $16
+- **CGC 8.5**: 2 sales, newest 2026-11-26 at $25
+- **CGC 8**: 2 sales, newest 2026-09-27 at $16
+- **BGS 10**: 1 sale, newest 2024-12-08 at $38
+- **BGS 8**: 1 sale, newest 2024-07-16 at $10
+- **BGS Black Label 10**: 1 sale, newest 2025-08-11 at $782
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $13
+- **CGC Authentic**: 1 sale, newest 2026-10-10 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-05-14 at $126
 
 ## 2009 Pokémon Mewtwo Lv.X Collection Pack Japanese Riolu #008
 `riolu-japanese-mewtwo-lv-collection-pack-8` · checked 2026-12-17 · https://alt.xyz/itm/743cdd16-f39a-40f6-ba92-56ce7923b91f/sold
