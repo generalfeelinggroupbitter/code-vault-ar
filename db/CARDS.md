@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 505785 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 505976 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103672,15 +103672,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-03-13 at $60
 
 ## 2016 Pokémon Generations Promos Magikarp #22
-`magikarp-generations-promo-22` · checked 2026-12-22 · https://alt.xyz/itm/a770cf3f-d915-481c-85f5-4e0a84494f09/sold
+`magikarp-generations-promo-22` · checked 2026-12-23 · https://alt.xyz/itm/a770cf3f-d915-481c-85f5-4e0a84494f09/sold, https://alt.xyz/itm/ae44b033-d84e-4b8c-a8e4-1e91cefbbd07/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-13 at $3,050
-- **PSA 9**: 9 sales, newest 2026-12-13 at $348
-- **PSA 8**: 3 sales, newest 2026-12-07 at $120
-- **PSA 7**: 1 sale, newest 2026-11-07 at $128
-- **PSA 6**: 1 sale, newest 2026-10-02 at $119
-- **CGC 10**: 1 sale, newest 2026-10-11 at $1,550
-- **CGC 9**: 1 sale, newest 2026-09-25 at $125
+- **PSA 10**: 16 sales, newest 2026-11-13 at $3,050
+- **PSA 9**: 15 sales, newest 2026-12-13 at $348
+- **PSA 8**: 15 sales, newest 2026-12-15 at $110
+- **PSA 7**: 13 sales, newest 2026-11-23 at $111
+- **PSA 6**: 10 sales, newest 2026-10-02 at $119
+- **PSA 5**: 6 sales, newest 2026-12-03 at $63
+- **PSA 4**: 2 sales, newest 2026-12-19 at $40
+- **PSA 2**: 1 sale, newest 2026-09-21 at $70
+- **PSA 1**: 1 sale, newest 2026-02-27 at $80
+- **CGC 10**: 8 sales, newest 2026-10-11 at $1,550
+- **CGC 9.5**: 3 sales, newest 2026-09-22 at $225
+- **CGC 9**: 16 sales, newest 2026-10-01 at $103
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $70
+- **CGC 8**: 6 sales, newest 2026-11-15 at $94
+- **CGC 7**: 2 sales, newest 2025-07-01 at $22
+- **BGS 8.5**: 1 sale, newest 2026-06-23 at $40
+- **CGC 6.5**: 2 sales, newest 2026-04-07 at $27
+- **CGC 7.5**: 1 sale, newest 2025-08-17 at $18
+- **Factory Sealed**: 12 sales, newest 2026-12-19 at $95
 
 ## 2016 Pokémon Generations Promos Slowpoke #32
 `slowpoke-generations-promo-32` · checked 2026-12-22 · https://alt.xyz/itm/75a71935-a8b1-46d2-977d-982a6e59f8cd/sold
@@ -105158,9 +105170,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-09-24 at $140
 
 ## 2016 Pokémon XY Black Star Promo Premium Collection M Beedrill Ex #XY158
-`m-beedrill-ex-star-promo-xy158` · checked 2026-12-22 · https://alt.xyz/itm/5eea211c-3820-45a5-8a50-e2f48b01d4a6/sold
+`m-beedrill-ex-star-promo-xy158` · checked 2026-12-23 · https://alt.xyz/itm/5eea211c-3820-45a5-8a50-e2f48b01d4a6/sold, https://alt.xyz/itm/7fcc372d-624f-4ad7-81f0-e6e6140e5f99/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-20 at $528
+- **PSA 10**: 16 sales, newest 2026-12-16 at $750
+- **PSA 9**: 16 sales, newest 2026-12-10 at $92
+- **PSA 8**: 15 sales, newest 2026-11-14 at $18
+- **PSA 7**: 7 sales, newest 2026-08-12 at $40
+- **PSA 6**: 8 sales, newest 2026-12-13 at $26
+- **PSA 5**: 1 sale, newest 2024-03-30 at $20
+- **PSA 4**: 1 sale, newest 2026-05-10 at $34
+- **CGC 10**: 2 sales, newest 2026-10-24 at $111
+- **CGC 9**: 2 sales, newest 2026-09-16 at $8
+- **CGC 8.5**: 3 sales, newest 2026-01-21 at $45
+- **CGC 5.5**: 1 sale, newest 2026-07-27 at $59
+- **CGC Authentic**: 1 sale, newest 2025-11-23 at $10
+- **PSA 8.5**: 1 sale, newest 2025-03-05 at $34
 
 ## 2016 Pokémon XY Black Star Promo Premium Collection Mega Salamence Ex #XY171
 `mega-salamence-ex-star-promo-xy171` · checked 2026-12-22 · https://alt.xyz/itm/e07cf283-0b94-4550-bc7c-62b45c7e2355/sold
