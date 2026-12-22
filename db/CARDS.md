@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474284 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474323 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95822,10 +95822,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-07-04 at $20
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens 1st Edition Espeon Ex #35
-`espeon-ex-japanese-rage-of-broken-heavens-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/79c73b8c-cedd-44d4-9dd1-2651545d5840/sold
+`espeon-ex-japanese-rage-of-broken-heavens-1st-edition-35` · checked 2026-12-22 · https://alt.xyz/itm/79c73b8c-cedd-44d4-9dd1-2651545d5840/sold, https://alt.xyz/itm/1b981329-abf6-486e-b61e-fbe50b9c389b/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-08 at $213
-- **PSA 9**: 1 sale, newest 2026-10-22 at $110
+- **PSA 10**: 16 sales, newest 2026-12-20 at $150
+- **PSA 9**: 16 sales, newest 2026-12-11 at $47
+- **PSA 8**: 3 sales, newest 2026-04-09 at $29
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens 1st Edition Greninja Break #30
 `greninja-break-japanese-rage-of-broken-heavens-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/f509a667-9d9b-4ef7-b4f7-f6f57d4a6751/sold, https://alt.xyz/itm/b0b5f6e2-d714-4a3e-93fa-b70c945dabe3/sold
@@ -101239,10 +101240,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-30 at $59
 
 ## 2015 Primal Clash English Cr. Ice Holo Earth's Pulse Theme Deck Groudon #84
-`groudon-primal-clash-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/d8814745-7279-4b4c-a0cb-a06dfc44dba1/sold
+`groudon-primal-clash-holo-84` · checked 2026-12-22 · https://alt.xyz/itm/d8814745-7279-4b4c-a0cb-a06dfc44dba1/sold, https://alt.xyz/itm/e60cf51e-5850-4060-9b11-8120832a183d/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-20 at $275
-- **PSA 7**: 2 sales, newest 2026-11-02 at $260
+- **PSA 10**: 3 sales, newest 2024-11-28 at $400
+- **PSA 9**: 2 sales, newest 2022-09-20 at $40
+- **PSA 8**: 4 sales, newest 2026-10-20 at $275
+- **PSA 7**: 5 sales, newest 2026-11-02 at $260
+- **PSA 6**: 1 sale, newest 2026-07-14 at $35
+- **CGC 8**: 1 sale, newest 2026-03-29 at $20
+- **CGC 7**: 1 sale, newest 2026-04-05 at $8
 
 ## 2015 Primal Clash English Gardevoir Ex #105
 `gardevoir-ex-primal-clash-105` · checked 2026-12-20 · https://alt.xyz/itm/d7993620-50f5-43ff-92aa-e2e3c4c1d7b1/sold

@@ -12333,3 +12333,5 @@ m-diancie-ex-star-promo-xy44 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (las
 regigigas-japanese-legendary-shine-collection-1st-edition-23 | ONEREAD-DONE | 2026-12-22 | replaced 27 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 22 grades
 piplup-japanese-red-flash-1st-edition-18 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
 kingdra-primal-clash-holo-108 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 23 grades
+espeon-ex-japanese-rage-of-broken-heavens-1st-edition-35 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 6 grades
+groudon-primal-clash-holo-84 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 14 grades
