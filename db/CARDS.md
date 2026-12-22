@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 491882 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 491945 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104860,21 +104860,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-01 at $250
 
 ## 2016 Pokémon XY Black Star Promo Super Premium Collection Mew and Mewtwo Mew Ex #XY126
-`mew-ex-star-super-premium-collection-mewtwo-promo-xy126` · checked 2026-12-22 · https://alt.xyz/itm/4cc0a8ab-5fd1-4a15-ae42-8c4e8a7d7036/sold
+`mew-ex-star-super-premium-collection-mewtwo-promo-xy126` · checked 2026-12-23 · https://alt.xyz/itm/4cc0a8ab-5fd1-4a15-ae42-8c4e8a7d7036/sold, https://alt.xyz/itm/5d9c7b90-ae7a-474b-bb05-be18cd5b5a18/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $17,400
-- **PSA 9**: 16 sales, newest 2026-12-20 at $1,600
-- **PSA 8**: 7 sales, newest 2026-12-01 at $450
-- **PSA 7**: 16 sales, newest 2026-12-20 at $285
+- **PSA 10**: 15 sales, newest 2026-11-22 at $17,400
+- **PSA 9**: 10 sales, newest 2026-12-20 at $1,600
+- **PSA 8**: 13 sales, newest 2026-12-01 at $450
+- **PSA 7**: 13 sales, newest 2026-12-20 at $285
 - **PSA 6**: 16 sales, newest 2026-12-21 at $178
+- **PSA 5**: 3 sales, newest 2026-03-22 at $120
 - **PSA 4**: 1 sale, newest 2026-10-12 at $190
-- **PSA 1**: 3 sales, newest 2026-11-29 at $149
-- **CGC 8.5**: 2 sales, newest 2026-10-13 at $400
-- **CGC 8**: 6 sales, newest 2026-12-16 at $223
-- **CGC 7**: 1 sale, newest 2026-11-09 at $250
-- **CGC 5.5**: 1 sale, newest 2026-10-11 at $144
-- **CGC 6**: 1 sale, newest 2026-10-10 at $171
-- **CGC 7.5**: 1 sale, newest 2026-11-11 at $203
+- **PSA 2**: 1 sale, newest 2026-01-05 at $80
+- **PSA 1**: 9 sales, newest 2026-11-29 at $149
+- **CGC 9**: 4 sales, newest 2026-08-13 at $540
+- **CGC 8.5**: 15 sales, newest 2026-10-13 at $400
+- **CGC 8**: 16 sales, newest 2026-12-16 at $223
+- **CGC 7**: 3 sales, newest 2026-11-09 at $250
+- **BGS 8.5**: 1 sale, newest 2024-09-29 at $22
+- **CGC 4**: 1 sale, newest 2024-10-06 at $15
+- **CGC 4.5**: 1 sale, newest 2025-08-25 at $67
+- **CGC 5.5**: 2 sales, newest 2026-10-11 at $144
+- **CGC 6**: 2 sales, newest 2026-10-10 at $171
+- **CGC 6.5**: 1 sale, newest 2025-11-13 at $75
+- **CGC 7.5**: 7 sales, newest 2026-11-11 at $203
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $234
+- **PSA 8.5**: 1 sale, newest 2025-12-09 at $337
+- **SGC 8**: 1 sale, newest 2025-03-05 at $70
+- **SGC 9.5**: 1 sale, newest 2024-06-21 at $85
 
 ## 2016 Pokémon XY Black Star Promo Super Premium Collection Mewtwo Ex #XY125
 `mewtwo-ex-star-promo-xy125` · checked 2026-12-23 · https://alt.xyz/itm/6ac07db9-8a09-4e8c-9210-adf51884daa3/sold, https://alt.xyz/itm/6e690a17-9768-4b88-bd92-1ba5420f10c0/sold
@@ -107090,10 +107101,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $210
 
 ## 2016 Star Pokémon Card Game Xy-P Black Promos Japanese Luigi Pikachu Stamp [Mario Pikachu]/(Luigi Pikachu Special Box) #295XYP
-`luigi-pikachu-stamp-mario-pikachu-luigi-pikachu-special-box-jp-star-promo-295` · checked 2026-12-22 · https://alt.xyz/itm/2c1dec69-39e7-4507-8d5a-3992ec346e08/sold
+`luigi-pikachu-stamp-mario-pikachu-luigi-pikachu-special-box-jp-star-promo-295` · checked 2026-12-23 · https://alt.xyz/itm/2c1dec69-39e7-4507-8d5a-3992ec346e08/sold, https://alt.xyz/itm/875251ef-4b6a-4b36-b597-ae82da34d29b/sold
 
-- **BBlack Label 10**: 1 sale, newest 2026-11-29 at $40,260
+- **BGS 10**: 1 sale, newest 2026-09-06 at $7,800
+- **BGS 9.5**: 1 sale, newest 2026-08-07 at $3,925
 - **BGS 7.5**: 1 sale, newest 2026-10-01 at $200
+- **BGS Black Label 10**: 1 sale, newest 2026-11-29 at $40,260
 
 ## 2016 Star Pokémon Card Game Xy-P Black Promos Japanese Poncho-Wearing Pikachu/(Special Box: Rayquaza Poncho-Wearing Pikachu) #231XYP
 `poncho-wearing-pikachu-special-box-rayquaza-poncho-wearing-pikachu-jp-star-promo` · checked 2026-12-22 · https://alt.xyz/itm/66904a64-3726-4899-9623-9aa81f88c63e/sold
