@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 517992 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 518059 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -110145,11 +110145,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-04 at $495
 
 ## 2016 Pokémon XY Promo Japanese 20th Anniversary Special Pack Surfing Pikachu #264XYP
-`surfing-pikachu-japanese-promo-264` · checked 2026-12-22 · https://alt.xyz/itm/beeb8dc8-bf0c-4d0c-bc0b-36a1f40c02f0/sold
+`surfing-pikachu-japanese-promo-264` · checked 2026-12-23 · https://alt.xyz/itm/beeb8dc8-bf0c-4d0c-bc0b-36a1f40c02f0/sold, https://alt.xyz/itm/5aba6f01-ae2b-49fe-b4d1-4090050977f7/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $448
-- **PSA 9**: 1 sale, newest 2026-10-01 at $150
-- **PSA 8**: 1 sale, newest 2026-10-07 at $120
+- **PSA 9**: 14 sales, newest 2026-12-19 at $100
+- **PSA 8**: 9 sales, newest 2026-12-06 at $69
+- **PSA 7**: 4 sales, newest 2026-10-07 at $29
+- **PSA 6**: 8 sales, newest 2026-11-15 at $35
+- **PSA 5**: 1 sale, newest 2026-08-23 at $24
+- **CGC 10**: 4 sales, newest 2025-10-29 at $164
+- **CGC 9.5**: 2 sales, newest 2026-02-20 at $168
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $38
+- **CGC 7**: 1 sale, newest 2024-04-28 at $8
+- **BGS 9.5**: 2 sales, newest 2025-07-20 at $38
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $384
 
 ## 2016 Pokémon XY Promo Japanese Campaign 20th Trade Please! #282XYP
 `trade-please-japanese-promo-282` · checked 2026-12-23 · https://alt.xyz/itm/c185b393-8731-454f-aceb-d442b526617f/sold, https://alt.xyz/itm/c897ede6-1882-4ba0-b941-cf916755cd9f/sold
@@ -110963,11 +110972,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2024-03-02 at $22
 
 ## 2016 Pokémon XY Volcanion Ex Special Jumbo Card Pack Magearna #268XYP
-`magearna-volcanion-ex-special-jumbo-card-pack-268` · checked 2026-12-22 · https://alt.xyz/itm/842684ff-23b6-4eb3-aa56-288bcfadd858/sold
+`magearna-volcanion-ex-special-jumbo-card-pack-268` · checked 2026-12-23 · https://alt.xyz/itm/842684ff-23b6-4eb3-aa56-288bcfadd858/sold, https://alt.xyz/itm/67d09f47-2e1f-45d6-8f9d-62785342f7a4/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $689
-- **PSA 9**: 1 sale, newest 2026-12-01 at $210
-- **PSA 8**: 1 sale, newest 2026-11-09 at $170
+- **PSA 10**: 15 sales, newest 2026-12-09 at $689
+- **PSA 9**: 7 sales, newest 2026-12-01 at $210
+- **PSA 8**: 3 sales, newest 2026-11-09 at $170
+- **PSA 7**: 2 sales, newest 2026-04-18 at $80
+- **CGC 10**: 1 sale, newest 2025-03-25 at $167
+- **CGC 8**: 1 sale, newest 2025-06-11 at $30
 
 ## 2016 Pokémon Xy-P Black Star Promo Japanese Pokémon Art Collection Issue Insert Charizard Ex #276XYP
 `charizard-ex-japanese-p-star-promo-276` · checked 2026-12-23 · https://alt.xyz/itm/d0a2e70c-1c17-4b85-84eb-fc6a2570a701/sold, https://alt.xyz/itm/2ceb287a-da0a-4e5b-b32e-efc2faf620cc/sold

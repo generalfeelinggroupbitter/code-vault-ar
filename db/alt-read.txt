@@ -13143,3 +13143,5 @@ yveltal-break-steam-siege-66 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (la
 luxray-break-breakpoint-47 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
 xerneas-break-steam-siege-holo-82 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 20 grades
 m-charizard-ex-evolutions-101 | ONEREAD-DONE | 2026-12-23 | replaced 87 sales (last 12 months + Alt's span per grade) with 408 from Alt; pop 50 grades
+magearna-volcanion-ex-special-jumbo-card-pack-268 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
+surfing-pikachu-japanese-promo-264 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 22 grades
