@@ -12929,3 +12929,9 @@ charmander-generations-rc3 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 
 kingdra-ex-fates-collide-122 | ONEREAD-DONE | 2026-12-23 | replaced 35 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 33 grades
 alakazam-ex-fates-collide-117 | ONEREAD-DONE | 2026-12-23 | replaced 45 sales (last 12 months + Alt's span per grade) with 149 from Alt; pop 36 grades
 mewtwo-evolutions-prerelease-holo-51 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 22 grades
+dialga-ex-japanese-card-game-m-master-deck-speed-style-build-box-20 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+team-aquas-mightyena-japanese-double-crisis-1st-edition-18 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+volcarona-japanese-bandit-ring-xy7-18 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+hex-maniac-japanese-promo-173 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+pikachu-evolutions-cracked-ice-holo-35 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2016 Pokemon XY Evolutions Pikachu #35
+charles-martinet-japanese-special-box-promo-holo-295 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
