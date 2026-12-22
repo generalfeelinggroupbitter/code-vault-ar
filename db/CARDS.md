@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469515 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469604 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98868,11 +98868,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-09 at $85
 
 ## 2015 Pokémon XY Hoopa Movie Commemoration Special Pack Japanese Holo Pikachu #156XYP
-`pikachu-japanese-hoopa-movie-commemoration-special-pack-holo-156` · checked 2026-12-20 · https://alt.xyz/itm/8a635f06-f12f-4ae3-a229-799fa3018a46/sold
+`pikachu-japanese-hoopa-movie-commemoration-special-pack-holo-156` · checked 2026-12-22 · https://alt.xyz/itm/8a635f06-f12f-4ae3-a229-799fa3018a46/sold, https://alt.xyz/itm/8083b40d-edc9-4aa5-97eb-810dce7cde22/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-19 at $587
-- **PSA 9**: 2 sales, newest 2026-10-18 at $192
+- **PSA 10**: 16 sales, newest 2026-12-21 at $485
+- **PSA 9**: 16 sales, newest 2026-10-18 at $192
+- **PSA 8**: 8 sales, newest 2026-03-12 at $141
+- **PSA 7**: 1 sale, newest 2023-04-27 at $16
+- **PSA 6**: 2 sales, newest 2025-07-14 at $27
+- **PSA 5**: 1 sale, newest 2022-11-27 at $19
+- **PSA 3**: 1 sale, newest 2024-04-07 at $8
 - **CGC 10**: 1 sale, newest 2026-12-06 at $243
+- **CGC 9**: 2 sales, newest 2025-01-27 at $28
 
 ## 2015 Pokémon XY Japanese Blue Shock 1st Edition Zoroark Break #37
 `zoroark-break-japanese-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/34adcd7a-129c-4910-b7f9-1f1cc6f6e36f/sold
@@ -99936,10 +99942,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-01 at $55
 
 ## 2015 Pokémon XY Roaring Skies Holo Thundurus Ex #26
-`thundurus-ex-roaring-skies-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/3bbb108b-fe0a-4193-afa4-356da02df77f/sold
+`thundurus-ex-roaring-skies-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/3bbb108b-fe0a-4193-afa4-356da02df77f/sold, https://alt.xyz/itm/a3b4aedf-ad5d-42b9-b98c-27a0bf99f473/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $900
-- **PSA 9**: 1 sale, newest 2026-10-20 at $66
+- **PSA 10**: 14 sales, newest 2026-10-13 at $900
+- **PSA 9**: 14 sales, newest 2026-10-20 at $66
+- **PSA 8**: 5 sales, newest 2026-10-19 at $25
+- **PSA 7**: 5 sales, newest 2025-12-15 at $8
+- **PSA 6**: 2 sales, newest 2026-10-18 at $21
+- **CGC 10**: 2 sales, newest 2026-08-22 at $40
+- **CGC 9**: 2 sales, newest 2025-10-16 at $10
+- **CGC 8.5**: 7 sales, newest 2026-10-21 at $28
+- **CGC 6.5**: 2 sales, newest 2025-06-29 at $8
+- **PSA Authentic**: 1 sale, newest 2025-10-09 at $57
 
 ## 2015 Pokémon XY Roaring Skies Holo Togekiss #46
 `togekiss-roaring-skies-holo-46` · checked 2026-12-20 · https://alt.xyz/itm/35b4a27a-be25-48d8-9ee8-dab40b627805/sold
