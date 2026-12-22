@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 500073 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 500131 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104115,12 +104115,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-10 at $600
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Lost Thunder Prerelease Giratina #SM151
-`giratina-star-promo-prerelease-sm151` · checked 2026-12-22 · https://alt.xyz/itm/a53428b5-7f2c-4b78-80f1-0593efcf90a6/sold
+`giratina-star-promo-prerelease-sm151` · checked 2026-12-23 · https://alt.xyz/itm/a53428b5-7f2c-4b78-80f1-0593efcf90a6/sold, https://alt.xyz/itm/d4915ecb-6731-4a17-8cf4-4332f9c9c983/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $6,000
-- **PSA 9**: 6 sales, newest 2026-11-08 at $310
-- **PSA 7**: 1 sale, newest 2026-09-25 at $150
-- **BGS 9**: 1 sale, newest 2026-11-21 at $750
+- **CGC 9.5**: 1 sale, newest 2024-08-05 at $25
+- **CGC 9**: 8 sales, newest 2026-08-31 at $53
+- **CGC 8.5**: 3 sales, newest 2026-11-15 at $62
+- **CGC 8**: 2 sales, newest 2026-10-04 at $44
+- **CGC 6.5**: 2 sales, newest 2025-01-12 at $8
+- **CGC 7.5**: 1 sale, newest 2026-07-19 at $20
+- **Factory Sealed**: 1 sale, newest 2026-11-21 at $55
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Premium Collection Blastoise Gx #SM189
 `blastoise-gx-star-promo-sm189` · checked 2026-12-22 · https://alt.xyz/itm/a9b500bf-e985-4d9b-b09a-fc75c8a7275c/sold
@@ -104204,12 +104207,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-09 at $169
 
 ## 2016 Pokémon Sun and Moon Collection Moon Japanese Lillie #66
-`lillie-japanese-collection-66` · checked 2026-12-22 · https://alt.xyz/itm/8f2ecffc-27ae-4f17-9d31-bd836002975e/sold
+`lillie-japanese-collection-66` · checked 2026-12-23 · https://alt.xyz/itm/8f2ecffc-27ae-4f17-9d31-bd836002975e/sold, https://alt.xyz/itm/31295b69-bef8-487b-946b-7e52a4407509/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $6,000
-- **PSA 9**: 4 sales, newest 2026-12-10 at $973
-- **PSA 8**: 5 sales, newest 2026-11-29 at $900
-- **BGS 9.5**: 1 sale, newest 2026-10-26 at $1,412
+- **PSA 10**: 16 sales, newest 2026-11-13 at $6,000
+- **PSA 9**: 16 sales, newest 2026-12-10 at $973
+- **PSA 8**: 15 sales, newest 2026-11-29 at $900
+- **PSA 7**: 1 sale, newest 2024-12-26 at $961
+- **PSA 5**: 1 sale, newest 2025-08-07 at $1,000
+- **PSA 4**: 2 sales, newest 2026-07-06 at $346
+- **CGC 10**: 4 sales, newest 2025-12-28 at $2,358
+- **CGC 8**: 1 sale, newest 2025-03-28 at $1,100
+- **BGS 9.5**: 3 sales, newest 2026-10-26 at $1,412
+- **BGS 8.5**: 1 sale, newest 2024-05-26 at $2,000
+- **BGS Black Label 10**: 1 sale, newest 2024-10-17 at $18,600
+- **CGC Pristine 10**: 1 sale, newest 2025-07-24 at $5,497
 
 ## 2016 Pokémon Sun and Moon Collection Sun Japanese Espeon Gx #068
 `espeon-gx-japanese-collection-68` · checked 2026-12-22 · https://alt.xyz/itm/250df830-bc40-468e-87b9-7f857479a943/sold
