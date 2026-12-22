@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 464615 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 464818 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96725,18 +96725,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-15 at $143
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Mega Rayquaza Ex #095
-`mega-rayquaza-ex-japanese-bandit-ring-1st-edition-95` · checked 2026-12-20 · https://alt.xyz/itm/a6cd4c30-b249-4e1c-95bd-209202447e60/sold
+`mega-rayquaza-ex-japanese-bandit-ring-1st-edition-95` · checked 2026-12-22 · https://alt.xyz/itm/a6cd4c30-b249-4e1c-95bd-209202447e60/sold, https://alt.xyz/itm/e33be0f5-8810-4aa4-8b63-1b10e29a4bc9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $2,025
-- **PSA 9**: 14 sales, newest 2026-12-16 at $961
-- **PSA 8**: 1 sale, newest 2026-09-27 at $810
-- **PSA 7**: 1 sale, newest 2026-09-22 at $699
-- **PSA 6**: 3 sales, newest 2026-11-13 at $400
-- **PSA 5**: 1 sale, newest 2026-11-08 at $375
-- **PSA 1**: 1 sale, newest 2026-11-07 at $300
-- **CGC 10**: 2 sales, newest 2026-11-04 at $831
+- **PSA 10**: 16 sales, newest 2026-12-20 at $2,050
+- **PSA 9**: 16 sales, newest 2026-12-16 at $961
+- **PSA 8**: 14 sales, newest 2026-09-27 at $810
+- **PSA 7**: 6 sales, newest 2026-09-22 at $699
+- **PSA 6**: 4 sales, newest 2026-11-13 at $400
+- **PSA 5**: 2 sales, newest 2026-11-08 at $375
+- **PSA 4**: 3 sales, newest 2026-08-27 at $390
+- **PSA 3**: 1 sale, newest 2026-09-09 at $423
+- **PSA 1**: 3 sales, newest 2026-11-07 at $300
+- **CGC 10**: 9 sales, newest 2026-11-04 at $831
+- **CGC 9.5**: 1 sale, newest 2025-10-10 at $1,200
+- **CGC 9**: 3 sales, newest 2026-04-15 at $974
+- **CGC 8.5**: 1 sale, newest 2025-05-23 at $180
+- **CGC 8**: 1 sale, newest 2026-02-15 at $490
 - **BGS 10**: 1 sale, newest 2026-10-11 at $3,960
-- **BGS 9.5**: 1 sale, newest 2026-11-13 at $990
+- **BGS 9.5**: 2 sales, newest 2026-11-13 at $990
+- **BGS 9**: 1 sale, newest 2023-10-23 at $138
+- **BGS Black Label 10**: 1 sale, newest 2021-04-27 at $2,025
+- **CGC Pristine 10**: 2 sales, newest 2026-05-06 at $3,800
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Sceptile Ex #008
 `sceptile-ex-japanese-bandit-ring-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/a320a9f6-a2e4-445b-bc47-3007c09c6e73/sold
@@ -99333,21 +99342,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-02-14 at $90
 
 ## 2015 Pokémon XY Roaring Skies M Rayquaza Ex #76
-`m-rayquaza-ex-roaring-skies-76` · checked 2026-12-20 · https://alt.xyz/itm/d3a77072-0375-49ef-abd8-8455df51c473/sold
+`m-rayquaza-ex-roaring-skies-76` · checked 2026-12-22 · https://alt.xyz/itm/d3a77072-0375-49ef-abd8-8455df51c473/sold, https://alt.xyz/itm/3d476c6a-3633-4362-af98-a0dc5b3fbc2e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $1,835
-- **PSA 9**: 7 sales, newest 2026-10-31 at $523
-- **PSA 8**: 7 sales, newest 2026-12-04 at $125
-- **PSA 7**: 10 sales, newest 2026-11-29 at $85
-- **PSA 6**: 3 sales, newest 2026-11-22 at $105
-- **CGC 10**: 3 sales, newest 2026-12-07 at $79
-- **CGC 9**: 2 sales, newest 2026-10-11 at $106
-- **CGC 8.5**: 4 sales, newest 2026-12-09 at $52
-- **CGC 8**: 1 sale, newest 2026-11-16 at $77
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $62
-- **BGS 9**: 1 sale, newest 2026-10-15 at $199
-- **BGS 8.5**: 1 sale, newest 2026-12-03 at $115
-- **CGC 7.5**: 2 sales, newest 2026-12-13 at $55
+- **PSA 10**: 13 sales, newest 2026-12-20 at $121
+- **PSA 9**: 13 sales, newest 2026-12-20 at $22
+- **PSA 8**: 15 sales, newest 2026-12-16 at $28
+- **PSA 7**: 7 sales, newest 2026-02-16 at $22
+- **PSA 6**: 4 sales, newest 2026-04-13 at $35
+- **PSA 3**: 1 sale, newest 2026-03-16 at $21
+- **PSA 1**: 3 sales, newest 2026-06-21 at $93
+- **CGC 10**: 10 sales, newest 2026-12-14 at $56
+- **CGC 9.5**: 15 sales, newest 2026-10-11 at $35
+- **CGC 9**: 15 sales, newest 2026-12-13 at $19
+- **CGC 8.5**: 15 sales, newest 2026-12-13 at $17
+- **CGC 8**: 4 sales, newest 2026-08-09 at $52
+- **CGC 7**: 2 sales, newest 2025-10-22 at $30
+- **BGS 10**: 11 sales, newest 2026-06-07 at $700
+- **BGS 9.5**: 16 sales, newest 2026-10-22 at $66
+- **BGS 9**: 4 sales, newest 2026-04-12 at $39
+- **BGS Black Label 10**: 4 sales, newest 2026-06-11 at $10,000
+- **CGC 5**: 1 sale, newest 2026-05-17 at $26
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $20
+- **CGC 7.5**: 1 sale, newest 2025-12-14 at $17
+- **CGC Authentic**: 4 sales, newest 2025-12-02 at $29
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $98
+- **PSA 8.5**: 1 sale, newest 2026-09-02 at $100
+- **SGC 10**: 15 sales, newest 2026-09-07 at $67
+- **SGC 8.5**: 1 sale, newest 2025-09-29 at $49
+- **SGC 9.5**: 10 sales, newest 2026-08-22 at $40
 
 ## 2015 Pokémon XY Roaring Skies Mega Gallade Ex #100
 `mega-gallade-ex-roaring-skies-100` · checked 2026-12-22 · https://alt.xyz/itm/9a9785dd-4e84-40fc-a42b-de46cf4f19e6/sold, https://alt.xyz/itm/60731227-a08a-4ff7-8244-67717cf9b5eb/sold
