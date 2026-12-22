@@ -12847,3 +12847,5 @@ jirachi-star-promo-holo-xy112 | ONEREAD-DONE | 2026-12-23 | replaced 29 sales (l
 charizard-evolutions-staff-prerelease-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 19 grades
 blastoise-ex-star-red-blue-collection-promo-xy122 | ONEREAD-DONE | 2026-12-23 | replaced 120 sales (last 12 months + Alt's span per grade) with 280 from Alt; pop 48 grades
 arceus-star-promo-xy116 | ONEREAD-DONE | 2026-12-23 | replaced 32 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 30 grades
+rayquaza-poncho-wearing-pikachu-japanese-special-promo-231 | ONEREAD-DONE | 2026-12-23 | replaced 51 sales (last 12 months + Alt's span per grade) with 192 from Alt; pop 38 grades
+manaphy-star-promo-xy113 | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 28 grades

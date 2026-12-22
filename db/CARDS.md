@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 493266 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 493482 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104689,13 +104689,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-23 at $121
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Manaphy #XY113
-`manaphy-star-promo-xy113` · checked 2026-12-22 · https://alt.xyz/itm/aa7beadf-a8ea-4d80-82b2-cc5dbe86b8fc/sold
+`manaphy-star-promo-xy113` · checked 2026-12-23 · https://alt.xyz/itm/aa7beadf-a8ea-4d80-82b2-cc5dbe86b8fc/sold, https://alt.xyz/itm/b3f42f49-7e1d-42ee-abab-718d5ece1ef8/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-06 at $6,600
-- **PSA 9**: 6 sales, newest 2026-11-20 at $650
-- **PSA 8**: 4 sales, newest 2026-10-25 at $175
+- **PSA 10**: 14 sales, newest 2026-12-06 at $6,600
+- **PSA 9**: 15 sales, newest 2026-11-20 at $650
+- **PSA 8**: 16 sales, newest 2026-12-01 at $90
+- **PSA 7**: 16 sales, newest 2026-10-14 at $75
+- **PSA 6**: 9 sales, newest 2026-12-09 at $30
 - **CGC 10**: 2 sales, newest 2026-10-12 at $1,416
-- **CGC 9**: 1 sale, newest 2026-10-25 at $186
+- **CGC 9**: 7 sales, newest 2026-12-08 at $108
+- **CGC 8.5**: 3 sales, newest 2025-08-19 at $26
+- **CGC 8**: 6 sales, newest 2026-09-17 at $45
+- **CGC 7**: 1 sale, newest 2026-12-07 at $25
+- **BGS 9**: 1 sale, newest 2026-07-20 at $255
+- **BGS 8.5**: 1 sale, newest 2026-11-21 at $100
+- **CGC 6**: 1 sale, newest 2025-12-21 at $29
+- **CGC 7.5**: 4 sales, newest 2026-11-11 at $35
+- **PSA 8.5**: 1 sale, newest 2026-08-09 at $118
+- **SGC 10**: 1 sale, newest 2023-05-25 at $29
+- **SGC 7**: 1 sale, newest 2024-08-17 at $5
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Meloetta Portuguese Meloetta #XY120
 `meloetta-star-mythical-collection-portuguese-promo-xy120` · checked 2026-12-22 · https://alt.xyz/itm/66f0250e-7272-49af-83e7-087841986054/sold
@@ -107032,22 +107044,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-01 at $120
 
 ## 2016 Pokémon XY Rayquaza Special Promo Japanese Rayquaza Poncho Wearing Pikachu Box Rayquaza Poncho Wearing Pikachu #231
-`rayquaza-poncho-wearing-pikachu-japanese-special-promo-231` · checked 2026-12-22 · https://alt.xyz/itm/eb8a91d6-e87a-4e92-8475-22332c7e8813/sold
+`rayquaza-poncho-wearing-pikachu-japanese-special-promo-231` · checked 2026-12-23 · https://alt.xyz/itm/eb8a91d6-e87a-4e92-8475-22332c7e8813/sold, https://alt.xyz/itm/9abbd656-a528-455d-9cfe-fd93a54307ed/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $16,800
-- **PSA 9**: 12 sales, newest 2026-11-29 at $5,640
-- **PSA 8**: 7 sales, newest 2026-12-17 at $6,000
-- **PSA 7**: 1 sale, newest 2026-11-05 at $4,200
-- **PSA 6**: 1 sale, newest 2026-11-29 at $4,750
-- **PSA 2**: 1 sale, newest 2026-12-05 at $3,610
-- **PSA 1**: 1 sale, newest 2026-12-19 at $3,600
-- **CGC 10**: 2 sales, newest 2026-11-08 at $7,300
-- **CGC 9**: 1 sale, newest 2026-09-28 at $6,999
-- **BGS 10**: 3 sales, newest 2026-11-26 at $16,381
-- **BGS 9.5**: 3 sales, newest 2026-12-09 at $6,500
-- **BGS 9**: 1 sale, newest 2026-11-08 at $4,920
-- **BGS 8.5**: 1 sale, newest 2026-11-22 at $4,320
+- **PSA 10**: 16 sales, newest 2026-12-18 at $17,000
+- **PSA 9**: 14 sales, newest 2026-11-29 at $6,200
+- **PSA 8**: 15 sales, newest 2026-12-17 at $6,000
+- **PSA 7**: 11 sales, newest 2026-11-05 at $4,200
+- **PSA 6**: 6 sales, newest 2026-11-29 at $4,750
+- **PSA 5**: 6 sales, newest 2026-08-01 at $4,400
+- **PSA 4**: 10 sales, newest 2026-08-28 at $2,979
+- **PSA 2**: 4 sales, newest 2026-12-05 at $3,610
+- **PSA 1**: 4 sales, newest 2026-12-19 at $3,600
+- **CGC 10**: 13 sales, newest 2026-11-08 at $7,300
+- **CGC 9.5**: 3 sales, newest 2026-03-22 at $6,188
+- **CGC 9**: 7 sales, newest 2026-09-28 at $6,999
+- **CGC 8.5**: 1 sale, newest 2023-08-10 at $1,125
+- **BGS 10**: 15 sales, newest 2026-11-26 at $16,381
+- **BGS 9.5**: 13 sales, newest 2026-12-09 at $6,500
+- **BGS 9**: 13 sales, newest 2026-11-08 at $4,920
+- **BGS 8.5**: 3 sales, newest 2026-11-22 at $4,320
+- **BGS 6**: 1 sale, newest 2024-09-21 at $1,080
+- **BGS Authentic**: 1 sale, newest 2024-12-22 at $1,320
+- **BGS Black Label 10**: 3 sales, newest 2026-09-06 at $180,000
+- **CGC 5**: 1 sale, newest 2025-03-30 at $1,500
 - **CGC 5.5**: 1 sale, newest 2026-10-11 at $3,950
+- **CGC 7.5**: 1 sale, newest 2025-07-17 at $3,000
+- **CGC Authentic**: 2 sales, newest 2026-01-18 at $3,120
+- **CGC Pristine 10**: 15 sales, newest 2026-12-15 at $14,000
+- **PSA Authentic**: 10 sales, newest 2026-11-28 at $3,800
+- **SGC 10**: 1 sale, newest 2022-05-09 at $836
+- **SGC 9.5**: 2 sales, newest 2025-11-06 at $1,721
 
 ## 2016 Pokémon XY Special Box Promo Japanese Rayquaza Poncho Wearing Pikachu Box Poncho Wearing Pikachu #230
 `poncho-wearing-pikachu-japanese-special-box-promo-230` · checked 2026-12-22 · https://alt.xyz/itm/8d4e51a1-115b-45c4-863c-8bddcabe4259/sold
