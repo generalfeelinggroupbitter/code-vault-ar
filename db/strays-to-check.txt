@@ -2800,3 +2800,21 @@ rayquaza-ex-japanese-center-promo-158 | PSA 9 | $33 | 2023-12-08 | Alt-reported 
 rayquaza-ex-japanese-center-promo-158 | PSA 9 | $22 | 2023-12-03 | Alt-reported eBay (auction) | grade median $149 | OPEN
 mewtwo-ex-japanese-blue-shock-1st-edition-65 | BGS 10 | $300 | 2024-02-25 | Alt-reported eBay (auction) | grade median $1,562 | OPEN
 latios-star-promo-xy79 | CGC 8.5 | $20 | 2024-05-05 | Alt-reported eBay (auction) | grade median $120 | OPEN
+hoopa-japanese-promo-155 | CGC 3 | $18 | 2025-12-04 | Alt-reported eBay (auction) | grade median $100 | OPEN
+hoopa-japanese-promo-155 | CGC 7.5 | $20 | 2025-05-04 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $103 | OPEN
+hoopa-japanese-promo-155 | CGC 5 | $6 | 2025-03-02 | Alt-reported eBay (auction) | grade median $41 | OPEN
+hoopa-japanese-promo-155 | CGC 8.5 | $19 | 2025-03-02 | Alt-reported eBay (auction) | grade median $133 | OPEN
+hoopa-japanese-promo-155 | CGC 9 | $50 | 2025-03-02 | Alt-reported eBay (best offer) | grade median $217 | OPEN
+hoopa-japanese-promo-155 | CGC 4.5 | $7 | 2024-11-25 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $40 | OPEN
+hoopa-japanese-promo-155 | CGC 9 | $23 | 2024-11-25 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $217 | OPEN
+hoopa-japanese-promo-155 | CGC 5 | $6 | 2024-10-13 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $41 | OPEN
+hoopa-japanese-promo-155 | CGC 7 | $10 | 2024-10-13 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $88 | OPEN
+hoopa-japanese-promo-155 | CGC 6 | $13 | 2024-09-29 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $86 | OPEN
+hoopa-japanese-promo-155 | CGC 10 | $89 | 2024-02-12 | Alt-reported eBay (auction) | grade median $546 | OPEN
+hoopa-japanese-promo-155 | CGC 6.5 | $10 | 2023-11-25 | Alt-reported eBay (auction) | grade median $56 | OPEN
+hoopa-japanese-promo-155 | CGC 6.5 | $12 | 2023-11-18 | Alt-reported eBay (auction) | grade median $56 | OPEN
+hoopa-japanese-promo-155 | CGC 9 | $38 | 2023-10-15 | Alt-reported eBay (auction) | grade median $217 | OPEN
+ditto-primal-clash-three-pack-blister-star-promo-holo-xy40 | PSA 8 | $146 | 2026-05-07 | Alt-reported Alt (auction) | grade median $588 | OPEN
+ditto-primal-clash-three-pack-blister-star-promo-holo-xy40 | CGC 8.5 | $25 | 2025-11-16 | Alt-reported eBay (auction) | grade median $250 | OPEN
+ditto-primal-clash-three-pack-blister-star-promo-holo-xy40 | CGC 9 | $55 | 2024-08-27 | Alt-reported eBay (auction) | grade median $800 | OPEN
+ditto-primal-clash-three-pack-blister-star-promo-holo-xy40 | CGC 8 | $27 | 2024-06-29 | Alt-reported eBay (auction) | grade median $410 | OPEN

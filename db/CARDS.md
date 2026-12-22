@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466408 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466659 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98966,19 +98966,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-12-02 at $60
 
 ## 2015 Pokémon XY Primal Clash Three Pack Blister Black Star Promo Holo Ditto #XY40
-`ditto-primal-clash-three-pack-blister-star-promo-holo-xy40` · checked 2026-12-20 · https://alt.xyz/itm/cb294edd-007f-4176-87bb-9b604ffc2a05/sold
+`ditto-primal-clash-three-pack-blister-star-promo-holo-xy40` · checked 2026-12-22 · https://alt.xyz/itm/cb294edd-007f-4176-87bb-9b604ffc2a05/sold, https://alt.xyz/itm/225390e2-b8de-4f81-8cbf-9470678e4a06/sold
 
-- **PSA 8**: 5 sales, newest 2026-12-18 at $710
-- **PSA 7**: 16 sales, newest 2026-12-19 at $236
-- **PSA 6**: 9 sales, newest 2026-12-16 at $168
-- **PSA 5**: 4 sales, newest 2026-12-10 at $109
-- **PSA 4**: 1 sale, newest 2026-09-28 at $175
-- **PSA 1**: 3 sales, newest 2026-12-03 at $162
-- **CGC 9**: 2 sales, newest 2026-11-12 at $800
-- **CGC 8.5**: 4 sales, newest 2026-12-14 at $350
-- **CGC 8**: 4 sales, newest 2026-11-24 at $465
-- **CGC 7**: 1 sale, newest 2026-11-15 at $305
-- **CGC 7.5**: 1 sale, newest 2026-12-18 at $180
+- **PSA 9**: 13 sales, newest 2026-02-24 at $50
+- **PSA 8**: 14 sales, newest 2026-12-18 at $710
+- **PSA 7**: 15 sales, newest 2026-12-19 at $236
+- **PSA 6**: 16 sales, newest 2026-12-20 at $225
+- **PSA 5**: 10 sales, newest 2026-12-20 at $130
+- **PSA 4**: 2 sales, newest 2026-09-28 at $175
+- **PSA 3**: 1 sale, newest 2026-08-25 at $155
+- **PSA 1**: 5 sales, newest 2026-12-03 at $162
+- **CGC 9**: 5 sales, newest 2026-11-12 at $800
+- **CGC 8.5**: 9 sales, newest 2026-12-14 at $350
+- **CGC 8**: 12 sales, newest 2026-11-24 at $465
+- **CGC 7**: 2 sales, newest 2026-11-15 at $305
+- **CGC 5.5**: 1 sale, newest 2026-08-07 at $200
+- **CGC 6**: 1 sale, newest 2025-12-09 at $23
+- **CGC 7.5**: 3 sales, newest 2026-12-18 at $180
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $94
+- **SGC 9**: 1 sale, newest 2026-05-12 at $150
 
 ## 2015 Pokémon XY Primal Clash Trevenant Ex #145
 `trevenant-ex-primal-clash-145` · checked 2026-12-20 · https://alt.xyz/itm/abf1ed25-bcce-4be5-a933-10a95fed397a/sold
@@ -99109,32 +99115,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-13 at $58
 
 ## 2015 Pokémon XY Promo Japanese the Archdjinni of the Rings Giveaway Hoopa #155
-`hoopa-japanese-promo-155` · checked 2026-12-20 · https://alt.xyz/itm/4fbe7bf9-8576-45d7-8154-fb287975ab88/sold
+`hoopa-japanese-promo-155` · checked 2026-12-22 · https://alt.xyz/itm/4fbe7bf9-8576-45d7-8154-fb287975ab88/sold, https://alt.xyz/itm/e0bb958c-ad47-462c-b075-920fb1c14eb0/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $1,010
-- **PSA 9**: 16 sales, newest 2026-12-18 at $275
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,430
+- **PSA 9**: 16 sales, newest 2026-12-20 at $270
 - **PSA 8**: 16 sales, newest 2026-12-12 at $133
-- **PSA 7**: 16 sales, newest 2026-12-15 at $200
-- **PSA 6**: 16 sales, newest 2026-12-19 at $100
-- **PSA 5**: 16 sales, newest 2026-12-14 at $81
-- **PSA 4**: 9 sales, newest 2026-11-28 at $75
-- **PSA 3**: 3 sales, newest 2026-12-08 at $59
-- **PSA 2**: 3 sales, newest 2026-12-10 at $90
-- **PSA 1**: 16 sales, newest 2026-12-13 at $63
-- **CGC 10**: 2 sales, newest 2026-11-15 at $650
-- **CGC 9.5**: 1 sale, newest 2026-11-29 at $240
-- **CGC 9**: 3 sales, newest 2026-11-19 at $244
-- **CGC 8.5**: 4 sales, newest 2026-12-09 at $170
-- **CGC 8**: 3 sales, newest 2026-11-05 at $199
-- **CGC 7**: 2 sales, newest 2026-11-23 at $74
-- **CGC 3**: 1 sale, newest 2026-11-05 at $122
-- **CGC 4**: 1 sale, newest 2026-12-13 at $77
-- **CGC 5**: 3 sales, newest 2026-12-06 at $51
-- **CGC 5.5**: 4 sales, newest 2026-12-12 at $50
-- **CGC 6**: 2 sales, newest 2026-12-06 at $52
-- **CGC 6.5**: 1 sale, newest 2026-11-21 at $65
-- **CGC 7.5**: 4 sales, newest 2026-11-29 at $103
-- **PSA 1.5**: 1 sale, newest 2026-11-15 at $69
+- **PSA 7**: 15 sales, newest 2026-12-15 at $200
+- **PSA 6**: 16 sales, newest 2026-12-20 at $119
+- **PSA 5**: 16 sales, newest 2026-12-14 at $80
+- **PSA 4**: 14 sales, newest 2026-12-20 at $105
+- **PSA 3**: 13 sales, newest 2026-12-08 at $59
+- **PSA 2**: 15 sales, newest 2026-12-10 at $90
+- **PSA 1**: 14 sales, newest 2026-12-20 at $75
+- **CGC 10**: 14 sales, newest 2026-11-15 at $650
+- **CGC 9.5**: 2 sales, newest 2026-11-29 at $240
+- **CGC 9**: 16 sales, newest 2026-11-19 at $244
+- **CGC 8.5**: 14 sales, newest 2026-12-09 at $170
+- **CGC 8**: 16 sales, newest 2026-11-05 at $199
+- **CGC 7**: 10 sales, newest 2026-11-23 at $74
+- **BGS 9.5**: 3 sales, newest 2026-08-09 at $1,025
+- **BGS 8**: 2 sales, newest 2024-08-14 at $16
+- **CGC 2.5**: 1 sale, newest 2026-12-13 at $38
+- **CGC 3**: 3 sales, newest 2026-11-05 at $122
+- **CGC 3.5**: 1 sale, newest 2026-12-11 at $30
+- **CGC 4**: 7 sales, newest 2026-12-13 at $77
+- **CGC 4.5**: 10 sales, newest 2026-12-12 at $43
+- **CGC 5**: 11 sales, newest 2026-12-13 at $41
+- **CGC 5.5**: 12 sales, newest 2026-12-12 at $50
+- **CGC 6**: 8 sales, newest 2026-12-06 at $52
+- **CGC 6.5**: 10 sales, newest 2026-11-21 at $65
+- **CGC 7.5**: 16 sales, newest 2026-11-29 at $103
+- **CGC Authentic**: 14 sales, newest 2026-10-25 at $74
+- **CGC Pristine 10**: 14 sales, newest 2026-12-19 at $990
+- **Factory Sealed**: 9 sales, newest 2026-11-14 at $236
+- **PSA 1.5**: 2 sales, newest 2026-11-15 at $69
+- **PSA 8.5**: 2 sales, newest 2026-04-16 at $257
 
 ## 2015 Pokémon XY Promo Rayquaza Ex #XY66
 `rayquaza-ex-promo-xy66` · checked 2026-12-22 · https://alt.xyz/itm/01f8a83a-59cb-4c1d-b21e-ff8440a78db9/sold, https://alt.xyz/itm/6c8d85a5-2010-4032-99ba-f0e5c7335ffc/sold

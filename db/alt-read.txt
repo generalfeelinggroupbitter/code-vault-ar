@@ -12129,3 +12129,5 @@ pikachu-japanese-break-promo-154 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales 
 rayquaza-ex-japanese-center-promo-158 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
 mewtwo-ex-japanese-blue-shock-1st-edition-65 | ONEREAD-DONE | 2026-12-22 | replaced 27 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 30 grades
 latios-star-promo-xy79 | ONEREAD-DONE | 2026-12-22 | replaced 48 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 31 grades
+hoopa-japanese-promo-155 | ONEREAD-DONE | 2026-12-22 | replaced 159 sales (last 12 months + Alt's span per grade) with 348 from Alt; pop 41 grades
+ditto-primal-clash-three-pack-blister-star-promo-holo-xy40 | ONEREAD-DONE | 2026-12-22 | replaced 50 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 21 grades
