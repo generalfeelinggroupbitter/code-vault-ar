@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478894 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478919 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95269,9 +95269,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $156
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Teddiursa #51
-`teddiursa-japanese-blue-shock-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/af1b46b7-e0c1-4973-91b4-be7aa85e1edc/sold
+`teddiursa-japanese-blue-shock-1st-edition-51` · checked 2026-12-22 · https://alt.xyz/itm/af1b46b7-e0c1-4973-91b4-be7aa85e1edc/sold, https://alt.xyz/itm/4d44e080-9271-468c-98e3-d1325eca5194/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $81
+- **PSA 10**: 6 sales, newest 2026-10-18 at $81
+- **PSA 9**: 2 sales, newest 2026-10-18 at $36
+- **CGC 10**: 2 sales, newest 2026-09-19 at $20
+- **CGC Pristine 10**: 1 sale, newest 2025-06-24 at $28
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Zorua #35
 `zorua-japanese-blue-shock-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/7111561a-cdbc-4847-aade-a6abe83405a9/sold
@@ -96358,9 +96361,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-06 at $59
 
 ## 2015 Pokémon Playing Cards Pretend Gyarados/Magikarp/Pikachu 5 of Clubs
-`5-of-clubs-playing-cards` · checked 2026-12-20 · https://alt.xyz/itm/33ce3b26-577c-45db-99a5-e321d7e22f99/sold
+`5-of-clubs-playing-cards` · checked 2026-12-22 · https://alt.xyz/itm/33ce3b26-577c-45db-99a5-e321d7e22f99/sold, https://alt.xyz/itm/d54c960c-7d6d-4e16-b533-c1892b6ded2c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $84
+- **PSA 10**: 16 sales, newest 2026-12-06 at $26
+- **PSA 9**: 2 sales, newest 2026-12-06 at $11
 
 ## 2015 Pokémon Playing Cards Pretend Gyarados/Magikarp/Pikachu Ace of Hearts
 `ace-of-hearts-playing-cards` · checked 2026-12-22 · https://alt.xyz/itm/e1097704-1b4b-4152-9216-0b53f949fde4/sold, https://alt.xyz/itm/ac044636-ee10-4f10-b7f1-76155552b9a0/sold
