@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478919 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478937 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94386,10 +94386,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-11 at $1,225
 
 ## 2015 Bandit Ring - Xy7 Japanese 1st Edition Porygon #64
-`porygon-japanese-bandit-ring-xy7-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/269ac4c7-09b5-4d04-a9a3-7abc015062b0/sold
+`porygon-japanese-bandit-ring-xy7-1st-edition-64` · checked 2026-12-22 · https://alt.xyz/itm/269ac4c7-09b5-4d04-a9a3-7abc015062b0/sold, https://alt.xyz/itm/c9550621-3eb4-4183-9f6f-1e3b0d49216f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $80
+- **PSA 10**: 6 sales, newest 2026-10-11 at $80
+- **PSA 9**: 2 sales, newest 2026-11-08 at $23
 - **PSA 8**: 1 sale, newest 2026-10-04 at $63
+- **CGC 10**: 1 sale, newest 2025-12-28 at $20
+- **CGC 9.5**: 3 sales, newest 2026-04-07 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-03-29 at $40
 
 ## 2015 Bandit Ring - Xy7 Japanese 1st Edition Super Rare M Ampharos Ex #86
 `m-ampharos-ex-japanese-bandit-ring-xy7-1st-edition-86` · checked 2026-12-22 · https://alt.xyz/itm/d1652e58-0eed-40e7-8eda-e01fa1d90605/sold, https://alt.xyz/itm/bcd90d76-d1c2-4322-b472-9e8c80a1dbc5/sold
@@ -95523,9 +95527,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2025-06-30 at $27
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Trevenant Ex #004
-`trevenant-ex-japanese-card-game-m-master-deck-speed-style-build-box-4` · checked 2026-12-20 · https://alt.xyz/itm/245b0491-51e0-4986-ad93-b9f85a74df4a/sold
+`trevenant-ex-japanese-card-game-m-master-deck-speed-style-build-box-4` · checked 2026-12-22 · https://alt.xyz/itm/245b0491-51e0-4986-ad93-b9f85a74df4a/sold, https://alt.xyz/itm/67df5466-061b-4b70-a8ba-e65831ab263a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $57
+- **PSA 10**: 4 sales, newest 2026-11-26 at $57
+- **CGC 10**: 1 sale, newest 2025-10-24 at $27
+- **CGC 8**: 2 sales, newest 2026-10-19 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-10-24 at $37
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Yveltal Ex #017
 `yveltal-ex-japanese-card-game-m-master-deck-speed-style-build-box-17` · checked 2026-12-22 · https://alt.xyz/itm/ec3e9d6c-bac3-4ac9-920b-2464dfee7b96/sold, https://alt.xyz/itm/04c02daf-d447-4929-94d9-2c2a3a20847c/sold
