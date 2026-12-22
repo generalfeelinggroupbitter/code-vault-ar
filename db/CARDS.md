@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 493663 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 493787 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104638,12 +104638,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-03 at $250
 
 ## 2016 Pokémon XY Black Star Promo Mythical Collection Shaymin #XY115
-`shaymin-star-promo-xy115` · checked 2026-12-22 · https://alt.xyz/itm/ef9c5a69-46ed-46c0-bcb1-01e6e524b1c6/sold
+`shaymin-star-promo-xy115` · checked 2026-12-23 · https://alt.xyz/itm/ef9c5a69-46ed-46c0-bcb1-01e6e524b1c6/sold, https://alt.xyz/itm/55517749-4551-44dc-83ba-9c8050f12e3b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $10,501
-- **PSA 9**: 8 sales, newest 2026-12-07 at $360
-- **PSA 8**: 3 sales, newest 2026-11-29 at $139
-- **CGC 9**: 1 sale, newest 2026-10-11 at $150
+- **PSA 10**: 15 sales, newest 2026-12-03 at $10,501
+- **PSA 9**: 16 sales, newest 2026-12-07 at $360
+- **PSA 8**: 11 sales, newest 2026-11-29 at $139
+- **PSA 7**: 16 sales, newest 2026-10-07 at $65
+- **PSA 6**: 8 sales, newest 2026-12-09 at $51
+- **CGC 10**: 2 sales, newest 2026-08-22 at $1,350
+- **CGC 9.5**: 1 sale, newest 2023-10-01 at $11
+- **CGC 9**: 10 sales, newest 2026-11-22 at $74
+- **CGC 8.5**: 5 sales, newest 2026-10-14 at $47
+- **CGC 8**: 3 sales, newest 2026-09-27 at $59
+- **BGS 8.5**: 1 sale, newest 2026-07-06 at $150
+- **BGS 8**: 3 sales, newest 2026-11-10 at $77
+- **CGC 6**: 1 sale, newest 2026-08-23 at $48
+- **CGC 6.5**: 1 sale, newest 2025-02-27 at $19
+- **CGC 7.5**: 1 sale, newest 2025-04-03 at $65
+- **CGC Pristine 10**: 2 sales, newest 2026-06-29 at $2,000
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Celebi #XY111
 `celebi-star-promo-xy111` · checked 2026-12-22 · https://alt.xyz/itm/228a9d23-c2d7-4b78-befa-3f71db037349/sold
@@ -106700,15 +106712,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-03 at $310
 
 ## 2016 Pokémon XY Japanese Pikachu Pokémon Center Kyoto Okuge-Sama/Maiko-Han #221XYP
-`okuge-sama-maiko-han-japanese-221` · checked 2026-12-22 · https://alt.xyz/itm/271accad-cccd-41e7-b343-e50bd224fc08/sold
+`okuge-sama-maiko-han-japanese-221` · checked 2026-12-23 · https://alt.xyz/itm/271accad-cccd-41e7-b343-e50bd224fc08/sold, https://alt.xyz/itm/f9234d32-0a61-4442-9d45-fb56885b6cc1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,731
-- **PSA 9**: 15 sales, newest 2026-12-19 at $380
-- **PSA 8**: 2 sales, newest 2026-11-22 at $405
-- **PSA 7**: 2 sales, newest 2026-12-06 at $336
-- **PSA 6**: 2 sales, newest 2026-12-04 at $460
-- **PSA 3**: 1 sale, newest 2026-11-22 at $180
-- **BBlack Label 10**: 1 sale, newest 2026-10-29 at $22,000
+- **PSA 10**: 16 sales, newest 2026-12-19 at $1,585
+- **PSA 9**: 14 sales, newest 2026-12-19 at $380
+- **PSA 8**: 15 sales, newest 2026-11-22 at $405
+- **PSA 7**: 16 sales, newest 2026-12-06 at $336
+- **PSA 6**: 8 sales, newest 2026-12-04 at $460
+- **PSA 5**: 1 sale, newest 2025-04-24 at $99
+- **PSA 4**: 1 sale, newest 2025-11-13 at $80
+- **PSA 3**: 4 sales, newest 2026-11-22 at $180
+- **PSA 2**: 1 sale, newest 2026-01-05 at $115
+- **PSA 1**: 1 sale, newest 2025-05-20 at $90
+- **BGS 9.5**: 4 sales, newest 2025-03-29 at $315
+- **BGS 9**: 1 sale, newest 2023-02-19 at $240
+- **BGS Black Label 10**: 1 sale, newest 2026-10-29 at $22,000
 
 ## 2016 Pokémon XY Japanese Pokekyun Collection Pikachu #10
 `pikachu-japanese-pokekyun-collection-10` · checked 2026-12-22 · https://alt.xyz/itm/58c83140-5411-4677-8032-142bd3af566d/sold

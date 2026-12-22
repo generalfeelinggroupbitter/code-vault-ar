@@ -12851,3 +12851,5 @@ rayquaza-poncho-wearing-pikachu-japanese-special-promo-231 | ONEREAD-DONE | 2026
 manaphy-star-promo-xy113 | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 28 grades
 m-gengar-ex-star-promo-holo-xy166 | ONEREAD-DONE | 2026-12-23 | replaced 108 sales (last 12 months + Alt's span per grade) with 213 from Alt; pop 46 grades
 gengar-generations-reverse-holo-35 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 26 grades
+okuge-sama-maiko-han-japanese-221 | ONEREAD-DONE | 2026-12-23 | replaced 39 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 15 grades
+shaymin-star-promo-xy115 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 27 grades
