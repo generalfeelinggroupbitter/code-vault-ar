@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509830 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509866 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103765,9 +103765,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-23 at $570
 
 ## 2016 Pokémon Hanafuda Mario Pikachu December Ho-Oh/Mario Pikachu
-`ho-oh-mario-pikachu-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/a0a2b0ac-43fa-48fe-822d-ac7b22aba849/sold
+`ho-oh-mario-pikachu-hanafuda` · checked 2026-12-23 · https://alt.xyz/itm/a0a2b0ac-43fa-48fe-822d-ac7b22aba849/sold, https://alt.xyz/itm/185e4c29-47d0-4296-a855-78ed50b70b69/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $805
+- **PSA 10**: 16 sales, newest 2026-12-10 at $805
+- **PSA 9**: 6 sales, newest 2026-06-28 at $500
+- **PSA 8**: 1 sale, newest 2023-04-12 at $250
+- **PSA 6**: 1 sale, newest 2026-01-04 at $168
+- **CGC 8.5**: 1 sale, newest 2025-08-24 at $240
+- **CGC 7**: 1 sale, newest 2025-01-24 at $150
+- **CGC Pristine 10**: 2 sales, newest 2025-06-08 at $810
 
 ## 2016 Pokémon Hanafuda Mario Pikachu November Luigi Pikachu/Slowpoke
 `luigi-pikachu-slowpoke-hanafuda-mario` · checked 2026-12-22 · https://alt.xyz/itm/67a8bb72-bf4a-40ae-9b02-e6264899cf82/sold
@@ -106419,10 +106425,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-13 at $11
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Arcanine #11
-`arcanine-breakpoint-reverse-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/133e63ed-59d8-4925-96e7-d77e2eaba3c2/sold
+`arcanine-breakpoint-reverse-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/133e63ed-59d8-4925-96e7-d77e2eaba3c2/sold, https://alt.xyz/itm/8bb7bb57-ec67-4070-a840-c9b5bbdb4756/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $2,000
-- **PSA 9**: 1 sale, newest 2026-10-27 at $220
+- **PSA 10**: 2 sales, newest 2026-11-05 at $2,000
+- **PSA 9**: 7 sales, newest 2026-10-27 at $220
+- **PSA 8**: 1 sale, newest 2025-03-18 at $25
+- **PSA 6**: 1 sale, newest 2026-09-12 at $35
+- **CGC 10**: 1 sale, newest 2024-01-11 at $40
+- **CGC 9**: 4 sales, newest 2026-11-26 at $61
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Clefairy #81
 `clefairy-breakpoint-reverse-holo-81` · checked 2026-12-22 · https://alt.xyz/itm/361ed70b-4307-45e4-9f98-921497bb9fb5/sold

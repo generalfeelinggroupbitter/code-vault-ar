@@ -13027,3 +13027,5 @@ xerneas-ex-promo-xy149 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 m
 mario-luigi-pikachu-center-playing-cards | ONEREAD-DONE | 2026-12-23 | replaced 25 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 7 grades
 ampharos-steam-siege-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
 shauna-premium-trainer-collection-promo-111 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 28 grades
+arcanine-breakpoint-reverse-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 20 grades
+ho-oh-mario-pikachu-hanafuda | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
