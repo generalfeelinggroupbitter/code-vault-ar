@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471826 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471910 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96532,10 +96532,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 7 sales, newest 2026-11-09 at $10
 
 ## 2015 Pokémon XY Ancient Origins Hoopa Ex #36
-`hoopa-ex-ancient-origins-36` · checked 2026-12-20 · https://alt.xyz/itm/8c08127c-293e-4f8e-a5a8-ed99ea6c7826/sold
+`hoopa-ex-ancient-origins-36` · checked 2026-12-22 · https://alt.xyz/itm/8c08127c-293e-4f8e-a5a8-ed99ea6c7826/sold, https://alt.xyz/itm/8540b03f-77ec-415d-9016-25c92a51f462/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $222
-- **PSA 9**: 1 sale, newest 2026-10-31 at $74
+- **PSA 10**: 16 sales, newest 2026-12-13 at $222
+- **PSA 9**: 14 sales, newest 2026-10-31 at $74
+- **PSA 8**: 4 sales, newest 2026-09-30 at $30
+- **PSA 7**: 5 sales, newest 2026-09-29 at $20
+- **PSA 6**: 3 sales, newest 2026-02-07 at $8
+- **PSA 5**: 1 sale, newest 2021-06-28 at $13
+- **CGC 10**: 5 sales, newest 2026-09-17 at $55
+- **CGC 9**: 4 sales, newest 2026-07-12 at $22
+- **CGC 8.5**: 2 sales, newest 2026-07-12 at $10
+- **CGC 7**: 3 sales, newest 2026-11-06 at $17
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $8
+- **PSA 5.5**: 1 sale, newest 2025-12-12 at $17
 
 ## 2015 Pokémon XY Ancient Origins Hoopa Ex #89
 `hoopa-ex-ancient-origins-89` · checked 2026-12-22 · https://alt.xyz/itm/e62677c5-5f74-40a2-8029-0772af57e257/sold, https://alt.xyz/itm/a5166773-4eec-4564-ad6d-e18b812dbdf5/sold
@@ -99114,11 +99124,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-12-13 at $63
 
 ## 2015 Pokémon XY Emerald Break Japanese Holo Dragonite #43
-`dragonite-japanese-emerald-break-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/37243e62-9713-48c3-a0cb-8924570b18e9/sold
+`dragonite-japanese-emerald-break-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/37243e62-9713-48c3-a0cb-8924570b18e9/sold, https://alt.xyz/itm/0818c41e-6eb4-4c87-b020-ab65d40bab9a/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-14 at $221
-- **PSA 9**: 1 sale, newest 2026-11-16 at $100
-- **CGC 10**: 2 sales, newest 2026-12-16 at $58
+- **PSA 10**: 15 sales, newest 2026-12-14 at $221
+- **PSA 9**: 10 sales, newest 2026-11-16 at $100
+- **PSA 8**: 6 sales, newest 2026-11-20 at $40
+- **PSA 6**: 1 sale, newest 2025-04-29 at $28
+- **CGC 10**: 7 sales, newest 2026-12-16 at $58
+- **CGC 9**: 2 sales, newest 2025-09-28 at $34
+- **CGC 8.5**: 1 sale, newest 2023-11-24 at $17
+- **CGC 8**: 1 sale, newest 2024-02-07 at $12
+- **BGS 9**: 1 sale, newest 2026-12-13 at $49
+- **CGC Pristine 10**: 6 sales, newest 2026-04-15 at $225
 
 ## 2015 Pokémon XY Emerald Break Japanese Hydreigon Ex #84
 `hydreigon-ex-japanese-emerald-break-84` · checked 2026-12-22 · https://alt.xyz/itm/b24751c5-aaab-40b2-a650-cb11cf8126c5/sold, https://alt.xyz/itm/05126a05-4389-4bd3-bc58-14c485af804b/sold
