@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 516040 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516178 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107798,10 +107798,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-04-09 at $36
 
 ## 2016 Pokémon XY Evolutions Reverse Foil Ninetales #15
-`ninetales-evolutions-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/304838a3-98b5-4992-bdab-838d621e368d/sold
+`ninetales-evolutions-reverse-holo-15` · checked 2026-12-23 · https://alt.xyz/itm/304838a3-98b5-4992-bdab-838d621e368d/sold, https://alt.xyz/itm/43345d64-66e7-4bea-bcf7-1cce29b3815c/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-04 at $665
-- **CGC 10**: 2 sales, newest 2026-10-12 at $150
+- **PSA 10**: 16 sales, newest 2026-12-04 at $665
+- **PSA 9**: 14 sales, newest 2026-12-02 at $115
+- **PSA 8**: 16 sales, newest 2026-12-21 at $25
+- **PSA 7**: 15 sales, newest 2026-11-19 at $30
+- **PSA 6**: 7 sales, newest 2026-06-15 at $11
+- **PSA 5**: 3 sales, newest 2025-08-15 at $10
+- **PSA 4**: 1 sale, newest 2026-01-30 at $15
+- **CGC 10**: 10 sales, newest 2026-10-12 at $150
+- **CGC 9.5**: 2 sales, newest 2025-03-09 at $26
+- **CGC 9**: 16 sales, newest 2026-12-16 at $6
+- **CGC 8.5**: 11 sales, newest 2026-11-08 at $19
+- **CGC 8**: 1 sale, newest 2026-12-19 at $24
+- **CGC 7**: 1 sale, newest 2025-01-20 at $8
+- **BGS 9.5**: 2 sales, newest 2023-09-04 at $23
+- **BGS 9**: 2 sales, newest 2026-07-22 at $26
+- **BGS 8.5**: 1 sale, newest 2022-07-24 at $14
+- **CGC 4**: 1 sale, newest 2026-08-30 at $14
+- **CGC 5**: 1 sale, newest 2026-03-30 at $10
+- **CGC 7.5**: 3 sales, newest 2026-08-14 at $1
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $13
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Beedrill #7
 `beedrill-evolutions-reverse-holo-7` · checked 2026-12-22 · https://alt.xyz/itm/8b7c0417-4731-4fd7-a006-17c908a5ed1d/sold
@@ -110741,10 +110759,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-26 at $220
 
 ## 2016 XY & XY Break Promo Japanese Ho-Oh + Lugia Special Set Cyndaquil #223
-`cyndaquil-japanese-break-promo-223` · checked 2026-12-22 · https://alt.xyz/itm/823fff8e-e046-4990-b0f7-5ad2604762cc/sold
+`cyndaquil-japanese-break-promo-223` · checked 2026-12-23 · https://alt.xyz/itm/823fff8e-e046-4990-b0f7-5ad2604762cc/sold, https://alt.xyz/itm/53f08822-0b42-4ef5-b50c-55fc1f7d4fde/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $1,000
-- **PSA 8**: 1 sale, newest 2026-10-25 at $120
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,000
+- **PSA 9**: 8 sales, newest 2024-03-20 at $16
+- **PSA 8**: 3 sales, newest 2026-10-25 at $120
+- **PSA 5**: 1 sale, newest 2024-05-15 at $24
+- **CGC 10**: 1 sale, newest 2025-04-04 at $138
+- **BGS 10**: 1 sale, newest 2025-07-20 at $324
+- **CGC 5.5**: 1 sale, newest 2026-09-06 at $82
 
 ## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Froakie #167
 `froakie-japanese-break-promo-167` · checked 2026-12-22 · https://alt.xyz/itm/6e2ff490-1f14-434e-af5d-32d0921deef2/sold
