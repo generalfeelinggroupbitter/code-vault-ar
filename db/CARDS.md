@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470859 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470908 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95570,9 +95570,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-02 at $150
 
 ## 2015 Pokémon Japanese XY Promo Battle Festa 1 Play Point Mewtwo #176
-`mewtwo-japanese-promo-176` · checked 2026-12-20 · https://alt.xyz/itm/9b7845c6-61f7-431b-b8fa-0c707e300e67/sold
+`mewtwo-japanese-promo-176` · checked 2026-12-22 · https://alt.xyz/itm/9b7845c6-61f7-431b-b8fa-0c707e300e67/sold, https://alt.xyz/itm/4fb3355b-bc09-4be7-be30-03571fed1612/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-18 at $367
+- **PSA 10**: 16 sales, newest 2026-12-18 at $367
+- **PSA 9**: 15 sales, newest 2026-08-15 at $225
+- **PSA 8**: 5 sales, newest 2026-04-08 at $59
+- **PSA 5**: 2 sales, newest 2023-10-08 at $7
+- **CGC 9**: 2 sales, newest 2026-08-23 at $100
+- **BGS 10**: 1 sale, newest 2022-12-26 at $110
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $456
 
 ## 2015 Pokémon Japanese XY Promo Battle Festa Mewtwo #202
 `mewtwo-japanese-promo-202` · checked 2026-12-20 · https://alt.xyz/itm/67187f07-c9da-42c0-ba94-b9f8b9840ace/sold
@@ -100444,10 +100450,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-01-30 at $24
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Articuno #17
-`articuno-roaring-skies-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/658abd83-0bd6-443e-8292-53a3ef991e2e/sold
+`articuno-roaring-skies-reverse-holo-17` · checked 2026-12-22 · https://alt.xyz/itm/658abd83-0bd6-443e-8292-53a3ef991e2e/sold, https://alt.xyz/itm/fb78ac7a-449f-4cf0-b1d9-6c12b6cc160f/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-06 at $180
-- **PSA 8**: 1 sale, newest 2026-11-01 at $223
+- **PSA 10**: 1 sale, newest 2026-06-29 at $6,333
+- **PSA 9**: 6 sales, newest 2026-12-06 at $180
+- **PSA 8**: 5 sales, newest 2026-11-01 at $223
+- **PSA 7**: 1 sale, newest 2023-03-06 at $12
+- **PSA 6**: 4 sales, newest 2026-10-22 at $24
+- **CGC 8.5**: 1 sale, newest 2025-08-04 at $20
+- **CGC 8**: 3 sales, newest 2026-10-04 at $32
+- **CGC 7.5**: 3 sales, newest 2026-11-09 at $30
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Dragonair #50
 `dragonair-roaring-skies-reverse-holo-50` · checked 2026-12-22 · https://alt.xyz/itm/53da40ac-3044-44bc-aa5f-9c1a4e0f0fd8/sold, https://alt.xyz/itm/009fb807-e94b-4848-bfc5-9860c1b037a6/sold

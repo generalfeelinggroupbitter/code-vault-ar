@@ -12219,3 +12219,5 @@ houndoom-ex-japanese-red-flash-1st-edition-60 | ONEREAD-DONE | 2026-12-22 | repl
 meowth-daiichi-pan-january-2015-promotion-106 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 10 grades
 gengar-japanese-blue-shock-1st-edition-holo-24 | ONEREAD-DONE | 2026-12-22 | replaced 26 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 17 grades
 torchic-double-crisis-combini-promotion-108 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 7 grades
+mewtwo-japanese-promo-176 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
+articuno-roaring-skies-reverse-holo-17 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 19 grades
