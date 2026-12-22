@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 505575 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 505785 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105815,11 +105815,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-05-02 at $29
 
 ## 2016 Pokémon XY Breakpoint Darkrai Ex #74
-`darkrai-ex-breakpoint-74` · checked 2026-12-22 · https://alt.xyz/itm/b8bb9f57-e5a4-4ee0-a246-00f7312f5571/sold
+`darkrai-ex-breakpoint-74` · checked 2026-12-23 · https://alt.xyz/itm/b8bb9f57-e5a4-4ee0-a246-00f7312f5571/sold, https://alt.xyz/itm/cebaef7e-1970-471a-8cc5-31b5a31ed052/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-26 at $2,050
-- **PSA 9**: 4 sales, newest 2026-12-15 at $150
-- **PSA 8**: 1 sale, newest 2026-12-08 at $120
+- **PSA 10**: 15 sales, newest 2026-11-26 at $2,050
+- **PSA 9**: 16 sales, newest 2026-12-15 at $150
+- **PSA 8**: 16 sales, newest 2026-12-08 at $120
+- **PSA 7**: 14 sales, newest 2026-12-05 at $50
+- **PSA 6**: 8 sales, newest 2026-10-10 at $42
+- **PSA 5**: 3 sales, newest 2026-06-01 at $35
+- **PSA 4**: 1 sale, newest 2023-10-08 at $10
+- **CGC 10**: 1 sale, newest 2026-03-08 at $98
+- **CGC 9**: 8 sales, newest 2026-08-11 at $39
+- **CGC 8.5**: 2 sales, newest 2025-11-26 at $27
+- **CGC 5**: 1 sale, newest 2026-12-06 at $10
+- **CGC 6**: 1 sale, newest 2026-08-02 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-16 at $43
+- **CGC Authentic**: 2 sales, newest 2026-10-07 at $8
 
 ## 2016 Pokémon XY Breakpoint Espeon Ex #117
 `espeon-ex-breakpoint-117` · checked 2026-12-23 · https://alt.xyz/itm/f8e1ea22-5c1f-41e7-b707-1aa2c0b1fadb/sold, https://alt.xyz/itm/32d8724c-7c35-447f-9cf2-52e3f3836efb/sold
@@ -106020,13 +106031,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-10-28 at $330
 
 ## 2016 Pokémon XY Breakpoint M Gyarados Ex #27
-`m-gyarados-ex-breakpoint-27` · checked 2026-12-22 · https://alt.xyz/itm/417dbe8d-f85f-4325-9ae8-6fcf4efbb891/sold
+`m-gyarados-ex-breakpoint-27` · checked 2026-12-23 · https://alt.xyz/itm/417dbe8d-f85f-4325-9ae8-6fcf4efbb891/sold, https://alt.xyz/itm/68515987-b233-43bf-83ce-2eb1654b7e06/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-02 at $1,508
-- **PSA 9**: 12 sales, newest 2026-12-08 at $220
-- **PSA 8**: 5 sales, newest 2026-11-21 at $120
-- **CGC 10**: 1 sale, newest 2026-10-12 at $550
-- **BGS 9.5**: 1 sale, newest 2026-10-01 at $575
+- **PSA 10**: 16 sales, newest 2026-12-02 at $1,508
+- **PSA 9**: 15 sales, newest 2026-12-08 at $220
+- **PSA 8**: 14 sales, newest 2026-12-11 at $52
+- **PSA 7**: 16 sales, newest 2026-11-29 at $100
+- **PSA 6**: 15 sales, newest 2026-12-20 at $37
+- **PSA 5**: 1 sale, newest 2026-06-08 at $46
+- **PSA 4**: 4 sales, newest 2025-12-09 at $14
+- **PSA 3**: 4 sales, newest 2026-01-15 at $34
+- **PSA 2**: 1 sale, newest 2026-09-05 at $25
+- **PSA 1**: 9 sales, newest 2026-12-19 at $61
+- **CGC 10**: 4 sales, newest 2026-10-12 at $550
+- **CGC 9.5**: 3 sales, newest 2026-03-22 at $53
+- **CGC 9**: 15 sales, newest 2026-12-05 at $80
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $70
+- **CGC 8**: 6 sales, newest 2026-11-08 at $80
+- **BGS 9.5**: 3 sales, newest 2026-10-01 at $575
+- **BGS 9**: 7 sales, newest 2026-10-11 at $110
+- **BGS 8.5**: 2 sales, newest 2024-12-18 at $30
+- **BGS 8**: 1 sale, newest 2025-11-09 at $36
+- **CGC 5**: 1 sale, newest 2026-08-02 at $17
+- **CGC 5.5**: 1 sale, newest 2025-06-13 at $30
+- **CGC 7.5**: 2 sales, newest 2026-03-06 at $38
+- **CGC Authentic**: 2 sales, newest 2026-02-01 at $40
+- **PSA 8.5**: 2 sales, newest 2026-06-02 at $75
+- **SGC 8.5**: 1 sale, newest 2026-08-04 at $40
+- **SGC 9**: 1 sale, newest 2025-05-02 at $25
 
 ## 2016 Pokémon XY Breakpoint M Scizor Ex #77
 `m-scizor-ex-breakpoint-77` · checked 2026-12-22 · https://alt.xyz/itm/c80186af-a4a7-4f02-996a-f9256c0402c5/sold
