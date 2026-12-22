@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473364 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473420 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95775,9 +95775,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-07-23 at $50
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens 1st Edition Darkrai Ex #55
-`darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/51aa2cd5-5bd5-43c2-b396-8517aaa07b80/sold
+`darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-55` · checked 2026-12-22 · https://alt.xyz/itm/51aa2cd5-5bd5-43c2-b396-8517aaa07b80/sold, https://alt.xyz/itm/977ce303-a8b0-486a-a553-758a73251c07/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $375
+- **PSA 10**: 16 sales, newest 2026-12-12 at $375
+- **PSA 9**: 7 sales, newest 2026-10-31 at $37
+- **CGC 10**: 3 sales, newest 2026-12-06 at $39
+- **CGC 9**: 3 sales, newest 2026-09-04 at $27
+- **CGC 8.5**: 1 sale, newest 2026-07-04 at $20
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens 1st Edition Espeon Ex #35
 `espeon-ex-japanese-rage-of-broken-heavens-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/79c73b8c-cedd-44d4-9dd1-2651545d5840/sold
@@ -99356,10 +99360,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-02 at $70
 
 ## 2015 Pokémon XY Emerald Break Japanese Holo 1st Edition Jirachi #35
-`jirachi-japanese-emerald-break-1st-edition-holo-35` · checked 2026-12-20 · https://alt.xyz/itm/e6387cf1-680a-495b-854c-d28ba0de8ca8/sold
+`jirachi-japanese-emerald-break-1st-edition-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/e6387cf1-680a-495b-854c-d28ba0de8ca8/sold, https://alt.xyz/itm/47cac931-99ee-4c08-afa8-70a284d33447/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $315
-- **BGS 9.5**: 1 sale, newest 2026-12-13 at $63
+- **PSA 10**: 15 sales, newest 2026-11-22 at $315
+- **PSA 9**: 11 sales, newest 2026-12-08 at $40
+- **PSA 8**: 1 sale, newest 2025-07-20 at $13
+- **CGC 10**: 3 sales, newest 2026-01-05 at $69
+- **CGC 9**: 2 sales, newest 2026-05-10 at $12
+- **CGC 8**: 1 sale, newest 2026-01-18 at $8
+- **BGS 9.5**: 2 sales, newest 2026-12-13 at $63
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $19
+- **CGC Pristine 10**: 3 sales, newest 2026-04-12 at $79
 
 ## 2015 Pokémon XY Emerald Break Japanese Holo Dragonite #43
 `dragonite-japanese-emerald-break-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/37243e62-9713-48c3-a0cb-8924570b18e9/sold, https://alt.xyz/itm/0818c41e-6eb4-4c87-b020-ab65d40bab9a/sold
