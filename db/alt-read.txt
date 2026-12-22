@@ -12792,3 +12792,4 @@ white-kyurem-star-promo-xy81 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (la
 mewtwo-ex-breakthrough-164 | ONEREAD-DONE | 2026-12-23 | replaced 101 sales (last 12 months + Alt's span per grade) with 232 from Alt; pop 41 grades
 mewtwo-ex-japanese-red-flash-27 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
 entei-japanese-bandit-ring-1st-edition-15 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 8 grades
+shuppet-japanese-emerald-break-26 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades

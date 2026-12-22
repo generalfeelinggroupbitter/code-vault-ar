@@ -20,6 +20,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 10,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-10-09",
    "g": "PSA 10",
    "usd": 76,
@@ -36,8 +42,27 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/bf6f91ab-3a81-4421-8ca0-ddb461873779/sold"
+  "https://alt.xyz/itm/bf6f91ab-3a81-4421-8ca0-ddb461873779/sold",
+  "https://alt.xyz/itm/f8c9f96a-77b7-460e-b4ae-9e1b556468d1/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-23",
+ "pop": [
+  [
+   "PSA 10",
+   12
+  ],
+  [
+   "PSA 9",
+   2
+  ],
+  [
+   "CGC 9",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   1
+  ]
+ ]
 }

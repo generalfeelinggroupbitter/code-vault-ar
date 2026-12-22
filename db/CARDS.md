@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490812 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490813 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96385,9 +96385,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-06-03 at $78
 
 ## 2015 Pokémon Japanese XY Emerald Break Shuppet #26
-`shuppet-japanese-emerald-break-26` · checked 2026-12-20 · https://alt.xyz/itm/bf6f91ab-3a81-4421-8ca0-ddb461873779/sold
+`shuppet-japanese-emerald-break-26` · checked 2026-12-23 · https://alt.xyz/itm/bf6f91ab-3a81-4421-8ca0-ddb461873779/sold, https://alt.xyz/itm/f8c9f96a-77b7-460e-b4ae-9e1b556468d1/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-01 at $120
+- **CGC 9**: 1 sale, newest 2026-10-11 at $10
 
 ## 2015 Pokémon Japanese XY Emerald Break Swablu #059
 `swablu-japanese-emerald-break-59` · checked 2026-12-22 · https://alt.xyz/itm/542326e2-0036-417b-ab03-d709d7e64fe4/sold, https://alt.xyz/itm/8bf5b982-9cea-420f-9b4a-927898649b1f/sold
