@@ -12971,3 +12971,5 @@ charizard-evolutions-promo-prerelease-11 | ONEREAD-DONE | 2026-12-23 | replaced 
 machamp-evolutions-holo-59 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 38 grades
 charmeleon-generations-rc4 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 28 grades
 charizard-generations-radiant-collection-rc5 | ONEREAD-DONE | 2026-12-23 | replaced 32 sales (last 12 months + Alt's span per grade) with 279 from Alt; pop 42 grades
+scizor-ex-breakpoint-119 | ONEREAD-DONE | 2026-12-23 | replaced 36 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 31 grades
+m-charizard-ex-japanese-20th-anniversary-expansion-pack-1st-edition-91 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades

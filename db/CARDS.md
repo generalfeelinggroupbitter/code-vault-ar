@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 505436 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 505575 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103131,13 +103131,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-29 at $410
 
 ## 2016 Pokémon 20th Anniversary Expansion Pack Japanese 1st Edition Super Rare M Charizard Ex #091
-`m-charizard-ex-japanese-20th-anniversary-expansion-pack-1st-edition-91` · checked 2026-12-22 · https://alt.xyz/itm/09061d93-4bd7-4775-9ed2-86d3e3e83afa/sold
+`m-charizard-ex-japanese-20th-anniversary-expansion-pack-1st-edition-91` · checked 2026-12-23 · https://alt.xyz/itm/09061d93-4bd7-4775-9ed2-86d3e3e83afa/sold, https://alt.xyz/itm/1632b16d-f628-40fc-aedf-33936f521185/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $2,625
-- **PSA 9**: 1 sale, newest 2026-11-16 at $1,200
-- **PSA 8**: 1 sale, newest 2026-10-22 at $610
+- **PSA 10**: 15 sales, newest 2026-11-19 at $2,625
+- **PSA 9**: 15 sales, newest 2026-11-16 at $1,200
+- **PSA 8**: 6 sales, newest 2026-10-22 at $610
+- **PSA 7**: 1 sale, newest 2025-11-21 at $410
+- **PSA 6**: 1 sale, newest 2025-12-12 at $508
+- **PSA 4**: 1 sale, newest 2024-03-31 at $118
 - **PSA 1**: 1 sale, newest 2026-11-11 at $154
-- **BGS 9.5**: 1 sale, newest 2026-11-08 at $1,923
+- **BGS 10**: 1 sale, newest 2024-01-14 at $1,400
+- **BGS 9.5**: 6 sales, newest 2026-11-08 at $1,923
+- **CGC Pristine 10**: 7 sales, newest 2026-12-08 at $2,500
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Glaceon #18
 `glaceon-japanese-awakening-psychic-king-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/2ef93bad-9b49-4df0-a7a2-d7349592dab4/sold
@@ -106134,12 +106139,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-15 at $200
 
 ## 2016 Pokémon XY Breakpoint Scizor Ex #119
-`scizor-ex-breakpoint-119` · checked 2026-12-22 · https://alt.xyz/itm/cfe6e656-f5e2-4225-8dc6-94aa963c732e/sold
+`scizor-ex-breakpoint-119` · checked 2026-12-23 · https://alt.xyz/itm/cfe6e656-f5e2-4225-8dc6-94aa963c732e/sold, https://alt.xyz/itm/657f1871-f3de-4a1f-9fb6-bb7d059e3dc2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,020
+- **PSA 10**: 16 sales, newest 2026-12-19 at $1,050
 - **PSA 9**: 15 sales, newest 2026-12-19 at $161
-- **PSA 8**: 1 sale, newest 2026-10-25 at $153
-- **CGC 10**: 4 sales, newest 2026-12-15 at $300
+- **PSA 8**: 14 sales, newest 2026-10-25 at $153
+- **PSA 7**: 15 sales, newest 2026-06-23 at $32
+- **PSA 6**: 8 sales, newest 2026-11-30 at $21
+- **PSA 5**: 2 sales, newest 2026-08-20 at $25
+- **PSA 2**: 1 sale, newest 2026-05-16 at $26
+- **PSA 1**: 3 sales, newest 2026-09-13 at $61
+- **CGC 10**: 11 sales, newest 2026-12-15 at $300
+- **CGC 9.5**: 2 sales, newest 2026-08-30 at $95
+- **CGC 9**: 16 sales, newest 2026-11-01 at $77
+- **CGC 8.5**: 12 sales, newest 2026-07-12 at $31
+- **CGC 8**: 5 sales, newest 2026-11-08 at $37
+- **BGS 9**: 2 sales, newest 2026-02-22 at $30
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $56
+- **CGC 5.5**: 2 sales, newest 2026-09-18 at $12
+- **CGC 6.5**: 2 sales, newest 2026-11-11 at $25
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $22
+- **CGC Authentic**: 2 sales, newest 2026-10-13 at $17
 
 ## 2016 Pokémon XY Breakpoint Secret Rare Gyarados Ex #123
 `gyarados-ex-breakpoint-123` · checked 2026-12-23 · https://alt.xyz/itm/2835138a-7680-4934-b3f9-f68225e0e28b/sold, https://alt.xyz/itm/df12d14f-5483-4f73-8dee-b9c908bdc3c6/sold
