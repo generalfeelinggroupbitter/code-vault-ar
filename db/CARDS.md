@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478937 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478988 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94800,10 +94800,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-09 at $80
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Flareon #13
-`flareon-japanese-bandit-ring-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/62e197ea-789b-44c9-b725-6c5d7873d528/sold
+`flareon-japanese-bandit-ring-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/62e197ea-789b-44c9-b725-6c5d7873d528/sold, https://alt.xyz/itm/774f6d2b-6ee8-4e91-89ea-758c41ab3368/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $71
-- **PSA 9**: 1 sale, newest 2026-10-28 at $79
+- **PSA 10**: 16 sales, newest 2026-12-08 at $71
+- **PSA 9**: 11 sales, newest 2026-11-05 at $49
+- **PSA 6**: 1 sale, newest 2023-03-20 at $15
+- **CGC 10**: 4 sales, newest 2026-10-04 at $16
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $12
+- **CGC 9**: 4 sales, newest 2026-11-07 at $1
+- **CGC Authentic**: 4 sales, newest 2026-11-14 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-12-06 at $26
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Gardevoir #54
 `gardevoir-japanese-bandit-ring-1st-edition-54` · checked 2026-12-22 · https://alt.xyz/itm/e72bafa3-e1ff-4d06-9c26-df5531a8ecda/sold, https://alt.xyz/itm/132ce104-8f11-4a49-b3be-20a63102dcc4/sold
@@ -97964,9 +97970,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2025-03-30 at $25
 
 ## 2015 Pokémon XY Ancient Origins Vespiquen Ex #11
-`vespiquen-ex-ancient-origins-11` · checked 2026-12-20 · https://alt.xyz/itm/1aa272b8-2bf0-4f3b-a708-cc01dffe55c7/sold
+`vespiquen-ex-ancient-origins-11` · checked 2026-12-22 · https://alt.xyz/itm/1aa272b8-2bf0-4f3b-a708-cc01dffe55c7/sold, https://alt.xyz/itm/3c35fe0d-62c6-4b12-ad88-aefa5da59976/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-02 at $67
+- **PSA 10**: 2 sales, newest 2025-06-24 at $100
+- **PSA 9**: 6 sales, newest 2026-12-02 at $67
+- **PSA 5**: 1 sale, newest 2026-10-12 at $15
+- **CGC 9.5**: 1 sale, newest 2025-09-14 at $16
+- **CGC 9**: 1 sale, newest 2026-02-01 at $11
+- **CGC 8**: 1 sale, newest 2024-12-31 at $25
 
 ## 2015 Pokémon XY and Break Promo Japanese Gym Umbreon Night Battle Winner Umbreon #140
 `umbreon-japanese-break-promo-140` · checked 2026-12-22 · https://alt.xyz/itm/45010442-7977-4165-9649-b6522393647c/sold, https://alt.xyz/itm/22681078-1500-4ab4-85d3-3901a450ef2a/sold
