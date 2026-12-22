@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 499446 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 499639 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103525,12 +103525,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-13 at $243
 
 ## 2016 Pokémon Generations Holo Articuno #25
-`articuno-generations-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/7badc81e-baed-44b7-bc99-46c5cfd9ecf8/sold
+`articuno-generations-holo-25` · checked 2026-12-23 · https://alt.xyz/itm/7badc81e-baed-44b7-bc99-46c5cfd9ecf8/sold, https://alt.xyz/itm/71c39b70-f2a8-455c-9365-f05dfeab5692/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $4,550
-- **PSA 9**: 11 sales, newest 2026-12-21 at $575
-- **PSA 8**: 5 sales, newest 2026-12-15 at $150
-- **PSA 7**: 1 sale, newest 2026-10-18 at $128
+- **PSA 10**: 14 sales, newest 2026-11-15 at $4,550
+- **PSA 9**: 16 sales, newest 2026-12-21 at $575
+- **PSA 8**: 16 sales, newest 2026-12-15 at $150
+- **PSA 7**: 14 sales, newest 2026-12-18 at $82
+- **PSA 6**: 13 sales, newest 2026-12-07 at $50
+- **PSA 5**: 6 sales, newest 2026-12-13 at $38
+- **PSA 4**: 1 sale, newest 2026-03-05 at $16
+- **PSA 1**: 9 sales, newest 2026-10-14 at $100
+- **CGC 10**: 3 sales, newest 2026-05-15 at $1,000
+- **CGC 9.5**: 1 sale, newest 2026-06-29 at $89
+- **CGC 9**: 6 sales, newest 2026-11-11 at $113
+- **CGC 8.5**: 15 sales, newest 2026-12-21 at $59
+- **CGC 8**: 11 sales, newest 2026-11-12 at $43
+- **CGC 7**: 2 sales, newest 2026-07-28 at $23
+- **BGS 9**: 2 sales, newest 2026-05-07 at $64
+- **BGS 8.5**: 4 sales, newest 2026-11-16 at $100
+- **BGS 8**: 1 sale, newest 2023-12-16 at $11
+- **CGC 5**: 2 sales, newest 2024-10-15 at $4
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $32
+- **CGC 6**: 1 sale, newest 2025-12-21 at $26
+- **CGC 6.5**: 1 sale, newest 2026-11-05 at $23
+- **CGC 7.5**: 3 sales, newest 2026-12-18 at $57
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $32
+- **PSA 8.5**: 2 sales, newest 2026-07-12 at $90
 
 ## 2016 Pokémon Generations Holo Gengar #35
 `gengar-generations-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/eff69573-20e8-4cca-bdb4-7d963aa9b5be/sold, https://alt.xyz/itm/c9194223-4acf-4093-8c80-05995e339541/sold
@@ -107296,10 +107316,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-09-01 at $14
 
 ## 2016 Pokémon XY Generations Radiant Collection Slurpuff #RC20
-`slurpuff-generations-rc20` · checked 2026-12-22 · https://alt.xyz/itm/4c21bf4a-2338-40ac-ad79-f0d8977050cf/sold
+`slurpuff-generations-rc20` · checked 2026-12-23 · https://alt.xyz/itm/4c21bf4a-2338-40ac-ad79-f0d8977050cf/sold, https://alt.xyz/itm/7963bd06-cd1e-4771-9abe-dacfd1e3dca4/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $6,958
-- **PSA 9**: 1 sale, newest 2026-10-18 at $150
+- **PSA 10**: 7 sales, newest 2026-11-05 at $6,958
+- **PSA 9**: 15 sales, newest 2026-11-29 at $30
+- **PSA 8**: 16 sales, newest 2026-11-29 at $39
+- **PSA 7**: 9 sales, newest 2026-12-19 at $15
+- **PSA 6**: 4 sales, newest 2026-11-13 at $28
+- **PSA 5**: 2 sales, newest 2026-10-10 at $6
+- **CGC 10**: 1 sale, newest 2025-04-30 at $32
+- **CGC 9**: 4 sales, newest 2026-11-15 at $15
+- **CGC 8.5**: 5 sales, newest 2026-08-31 at $23
+- **CGC 8**: 4 sales, newest 2026-12-11 at $8
+- **CGC 7.5**: 2 sales, newest 2026-07-19 at $7
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $7
+- **PSA 8.5**: 1 sale, newest 2024-06-21 at $4
 
 ## 2016 Pokémon XY Generations Radiant Collection Swirlix #RC19
 `swirlix-generations-rc19` · checked 2026-12-22 · https://alt.xyz/itm/38ca19b2-13c7-4f55-90f6-401198c4a2c2/sold

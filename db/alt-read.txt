@@ -12901,3 +12901,5 @@ ninetales-evolutions-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (la
 pikachu-star-promo-holo-sm157 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 25 grades
 mew-evolutions-holo-53 | ONEREAD-DONE | 2026-12-23 | replaced 35 sales (last 12 months + Alt's span per grade) with 255 from Alt; pop 39 grades
 pikachu-libre-trainer-kit-half-deck-holo-30 | ONEREAD-DONE | 2026-12-23 | replaced 42 sales (last 12 months + Alt's span per grade) with 185 from Alt; pop 37 grades
+articuno-generations-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 33 grades
+slurpuff-generations-rc20 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 20 grades
