@@ -13123,3 +13123,5 @@ blastoise-gx-star-promo-sm189 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (l
 megagardevoir-ex-rr-japanese-break-pokekyun-collection-1st-edition-20 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 5 grades
 vulpix-evolutions-reverse-holo-14 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 25 grades
 hydreigon-break-steam-siege-87 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades
+mega-salamence-ex-star-promo-xy171 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 29 grades
+nidoking-evolutions-reverse-holo-45 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 26 grades
