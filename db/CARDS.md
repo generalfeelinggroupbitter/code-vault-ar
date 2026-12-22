@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476802 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476833 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94446,9 +94446,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-23 at $100
 
 ## 2015 Bandit Ring Japanese Holo Porygon Z #67
-`porygon-z-japanese-bandit-ring-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/50731f38-f959-4287-84c6-a04b55dc7ff4/sold
+`porygon-z-japanese-bandit-ring-holo-67` · checked 2026-12-22 · https://alt.xyz/itm/50731f38-f959-4287-84c6-a04b55dc7ff4/sold, https://alt.xyz/itm/1e1d9023-1b07-487b-93ad-98df96a19cac/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $160
+- **PSA 10**: 9 sales, newest 2026-11-24 at $160
+- **PSA 9**: 2 sales, newest 2026-10-03 at $30
+- **CGC 10**: 2 sales, newest 2025-03-30 at $18
+- **CGC Pristine 10**: 7 sales, newest 2026-12-13 at $31
 
 ## 2015 Black Star Promos - XY English Breakthrough Collector Chest Chespin #XY88
 `chespin-star-promo-xy88` · checked 2026-12-22 · https://alt.xyz/itm/32c4e92c-5c06-4d45-b02b-aaf7fac4ab6b/sold, https://alt.xyz/itm/271d399e-a792-45ba-911d-c0f24639b8ed/sold
@@ -95803,10 +95806,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-07-24 at $45
 
 ## 2015 Pokémon Japanese XY Bandit Ring 1st Edition M Ampharos Ex #28
-`m-ampharos-ex-japanese-bandit-ring-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/0bd8210c-840b-496a-b3b6-44f8834c21bc/sold
+`m-ampharos-ex-japanese-bandit-ring-1st-edition-28` · checked 2026-12-22 · https://alt.xyz/itm/0bd8210c-840b-496a-b3b6-44f8834c21bc/sold, https://alt.xyz/itm/41ba71e9-ac7e-4b14-b126-98cc2a260270/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $61
-- **PSA 9**: 1 sale, newest 2026-11-24 at $50
+- **PSA 10**: 16 sales, newest 2026-12-13 at $61
+- **PSA 9**: 9 sales, newest 2026-12-20 at $21
+- **PSA 8**: 1 sale, newest 2025-02-25 at $19
+- **PSA 7**: 1 sale, newest 2025-07-13 at $30
 
 ## 2015 Pokémon Japanese XY Bandit Ring 1st Edition Virizion #12
 `virizion-japanese-bandit-ring-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/e88eb2da-10bf-469a-a0f0-b63eb55424a4/sold
