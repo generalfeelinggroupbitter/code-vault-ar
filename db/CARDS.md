@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 488907 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 488967 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50312,9 +50312,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-10-19 at $10
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Giratina and the Sky's Bouquet: Shaymi Croagunk #122
-`croagunk-japanese-promo-122` · checked 2026-12-16 · -
+`croagunk-japanese-promo-122` · checked 2026-12-22 · https://alt.xyz/itm/59b3eb40-9d72-4b41-8ede-37136a5581aa/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $500
+- **PSA 10**: 10 sales, newest 2026-10-16 at $500
+- **CGC 10**: 1 sale, newest 2026-04-12 at $22
+- **CGC 9**: 1 sale, newest 2025-11-20 at $6
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Jr Stamp Rally Turtwig #117
 `turtwig-japanese-promo-117` · checked 2026-12-19 · https://alt.xyz/itm/81c503b1-6fd2-4c4f-92e1-27eba4aba0a6/sold
@@ -50468,12 +50470,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $108
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Gardevoir #45
-`gardevoir-japanese-galactics-conquest-1st-edition-holo-45` · checked 2026-12-16 · -
+`gardevoir-japanese-galactics-conquest-1st-edition-holo-45` · checked 2026-12-22 · https://alt.xyz/itm/e92dc5b9-9e2f-4269-8d12-888835cd2b2e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $456
-- **PSA 9**: 1 sale, newest 2026-10-08 at $95
-- **PSA 8**: 1 sale, newest 2026-09-26 at $59
-- **CGC 10**: 2 sales, newest 2026-11-09 at $230
+- **PSA 10**: 16 sales, newest 2026-10-01 at $456
+- **PSA 9**: 16 sales, newest 2026-10-08 at $95
+- **PSA 8**: 11 sales, newest 2026-09-26 at $59
+- **PSA 7**: 1 sale, newest 2025-07-23 at $15
+- **PSA 5**: 1 sale, newest 2025-11-23 at $6
+- **CGC 10**: 4 sales, newest 2026-11-09 at $230
+- **CGC 9.5**: 1 sale, newest 2024-10-01 at $28
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $25
+- **CGC 8**: 1 sale, newest 2025-03-16 at $18
+- **CGC 7.5**: 1 sale, newest 2025-07-14 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-11-11 at $570
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Palkia G #32
 `palkia-g-japanese-galactics-conquest-1st-edition-holo-32` · checked 2026-12-16 · https://alt.xyz/itm/45c91e65-ddfd-457c-8c9a-8305143de9cd/sold
