@@ -13047,3 +13047,5 @@ gyarados-evolutions-reverse-holo-34 | ONEREAD-DONE | 2026-12-23 | replaced 26 sa
 volcanion-ex-steam-siege-107 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 32 grades
 suicune-star-promo-sm149 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 12 grades
 moltres-star-promo-staff-prerelease-xy127 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades
+shaymin-ex-japanese-promo-212 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 12 grades
+mewtwo-ex-evolutions-103 | ONEREAD-DONE | 2026-12-23 | replaced 43 sales (last 12 months + Alt's span per grade) with 284 from Alt; pop 42 grades

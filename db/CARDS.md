@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 511190 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 511447 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103982,10 +103982,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-23 at $180
 
 ## 2016 Pokémon Japanese XY Promo Premium Pokekyun Set Shaymin Ex #212
-`shaymin-ex-japanese-promo-212` · checked 2026-12-22 · https://alt.xyz/itm/d41d5970-5f6a-48ac-b923-7dde3152604e/sold
+`shaymin-ex-japanese-promo-212` · checked 2026-12-23 · https://alt.xyz/itm/d41d5970-5f6a-48ac-b923-7dde3152604e/sold, https://alt.xyz/itm/88c02d92-5c76-4a7f-abf0-d71e05441cbe/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $1,124
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,124
+- **PSA 9**: 9 sales, newest 2026-08-08 at $850
+- **PSA 8**: 1 sale, newest 2026-09-14 at $700
 - **BGS 10**: 1 sale, newest 2026-10-04 at $1,250
+- **BGS 9.5**: 1 sale, newest 2025-12-11 at $368
 
 ## 2016 Pokémon Japanese XY Starter Pack M Venusaur Ex #2
 `m-venusaur-ex-japanese-starter-pack-2` · checked 2026-12-22 · https://alt.xyz/itm/60c42ee0-9c12-4f10-a15d-fa438b0e6686/sold
@@ -107233,13 +107236,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-09 at $125
 
 ## 2016 Pokémon XY Evolutions Mewtwo Ex #103
-`mewtwo-ex-evolutions-103` · checked 2026-12-22 · https://alt.xyz/itm/bda0908f-27c4-49d4-b76c-63083eb55ff4/sold
+`mewtwo-ex-evolutions-103` · checked 2026-12-23 · https://alt.xyz/itm/bda0908f-27c4-49d4-b76c-63083eb55ff4/sold, https://alt.xyz/itm/6bec8aeb-9073-4dd5-bbbf-23835b4cbcf2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $634
-- **PSA 9**: 16 sales, newest 2026-12-21 at $148
-- **CGC 10**: 8 sales, newest 2026-12-03 at $314
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $125
-- **BGS 9**: 2 sales, newest 2026-10-31 at $133
+- **PSA 10**: 14 sales, newest 2026-12-20 at $634
+- **PSA 9**: 15 sales, newest 2026-12-21 at $148
+- **PSA 8**: 13 sales, newest 2026-12-15 at $60
+- **PSA 7**: 16 sales, newest 2026-12-08 at $47
+- **PSA 6**: 15 sales, newest 2026-12-15 at $20
+- **PSA 5**: 10 sales, newest 2026-12-13 at $39
+- **PSA 4**: 4 sales, newest 2025-06-13 at $17
+- **PSA 3**: 5 sales, newest 2026-12-10 at $56
+- **PSA 1**: 8 sales, newest 2026-12-13 at $38
+- **CGC 10**: 14 sales, newest 2026-12-21 at $250
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $91
+- **CGC 9**: 15 sales, newest 2026-12-13 at $37
+- **CGC 8.5**: 14 sales, newest 2026-11-30 at $45
+- **CGC 8**: 16 sales, newest 2026-12-01 at $60
+- **CGC 7**: 7 sales, newest 2026-11-11 at $45
+- **BGS 9.5**: 16 sales, newest 2026-08-16 at $121
+- **BGS 9**: 16 sales, newest 2026-12-13 at $95
+- **BGS 8.5**: 14 sales, newest 2026-11-22 at $46
+- **BGS 8**: 3 sales, newest 2026-03-08 at $32
+- **BGS 3.5**: 1 sale, newest 2022-02-18 at $25
+- **BGS 7**: 2 sales, newest 2023-12-29 at $17
+- **BGS 7.5**: 1 sale, newest 2023-02-18 at $16
+- **CGC 4**: 1 sale, newest 2024-11-23 at $9
+- **CGC 6**: 1 sale, newest 2026-08-24 at $26
+- **CGC 6.5**: 2 sales, newest 2025-10-12 at $44
+- **CGC 7.5**: 10 sales, newest 2026-12-07 at $32
+- **CGC Authentic**: 5 sales, newest 2026-10-11 at $31
+- **CGC Pristine 10**: 1 sale, newest 2025-08-11 at $650
+- **SGC 10**: 8 sales, newest 2026-06-04 at $203
+- **SGC 7**: 1 sale, newest 2023-07-18 at $9
+- **SGC 8**: 2 sales, newest 2023-03-28 at $8
+- **SGC 8.5**: 3 sales, newest 2025-06-11 at $20
+- **SGC 9**: 5 sales, newest 2025-04-11 at $23
+- **SGC 9.5**: 10 sales, newest 2025-06-04 at $25
 
 ## 2016 Pokémon XY Evolutions Mewtwo Ex #52
 `mewtwo-ex-evolutions-52` · checked 2026-12-22 · https://alt.xyz/itm/f88ee9e7-2f92-4d77-819a-e7b57494b1dc/sold
