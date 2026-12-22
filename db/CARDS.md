@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489049 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489116 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61878,9 +61878,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-27 at $1,300
 
 ## 2009 Pokémon Japanese Promo Holo Daisuki Club Gold Point Pikachu #16
-`pikachu-japanese-promo-holo-16` · checked 2026-12-16 · -
+`pikachu-japanese-promo-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/5d8487f2-fa46-4be5-837a-a0fdc69f099c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $15,600
+- **PSA 10**: 13 sales, newest 2026-11-29 at $15,600
+- **PSA 9**: 3 sales, newest 2026-05-17 at $2,520
+- **PSA 8**: 4 sales, newest 2026-03-19 at $3,720
 
 ## 2009 Pokémon Japanese Promo Pokemon Battle Tour Deck Heatran #50
 `heatran-japanese-promo-50` · checked 2026-12-17 · https://alt.xyz/itm/0ce29796-f6f5-4ecb-b749-9c43f9f8a069/sold
@@ -66687,14 +66689,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-30 at $250
 
 ## 2009 Supreme Victors English Prerelease Staff Milotic #70
-`milotic-supreme-victors-staff-prerelease-70` · checked 2026-12-16 · -
+`milotic-supreme-victors-staff-prerelease-70` · checked 2026-12-22 · https://alt.xyz/itm/c1908e7d-7058-49e3-a4cc-70d60d2b3ce0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $36,000
-- **PSA 8**: 2 sales, newest 2026-11-29 at $830
-- **PSA 7**: 2 sales, newest 2026-10-31 at $300
-- **PSA 6**: 1 sale, newest 2026-12-03 at $258
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $300
-- **CGC 7**: 1 sale, newest 2026-09-25 at $249
+- **PSA 10**: 5 sales, newest 2026-10-18 at $36,000
+- **PSA 9**: 14 sales, newest 2026-09-16 at $679
+- **PSA 8**: 15 sales, newest 2026-11-29 at $830
+- **PSA 7**: 10 sales, newest 2026-10-31 at $300
+- **PSA 6**: 3 sales, newest 2026-12-03 at $258
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $305
+- **CGC 7**: 5 sales, newest 2026-09-25 at $249
+- **CGC 7.5**: 2 sales, newest 2026-11-24 at $270
 
 ## 2009 Supreme Victors English Reverse Holo Milotic #SH7
 `milotic-supreme-victors-reverse-holo-sh7` · checked 2026-12-17 · https://alt.xyz/itm/53efee75-9ff5-47dd-89dd-f7e443b77063/sold
