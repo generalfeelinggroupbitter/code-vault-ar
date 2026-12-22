@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 514378 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 514505 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106592,10 +106592,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-05-02 at $25
 
 ## 2016 Pokémon XY Breakpoint M Scizor Ex #77
-`m-scizor-ex-breakpoint-77` · checked 2026-12-22 · https://alt.xyz/itm/c80186af-a4a7-4f02-996a-f9256c0402c5/sold
+`m-scizor-ex-breakpoint-77` · checked 2026-12-23 · https://alt.xyz/itm/c80186af-a4a7-4f02-996a-f9256c0402c5/sold, https://alt.xyz/itm/4a7d0191-c90a-4ae3-b805-eb84c409ebd3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $703
-- **PSA 9**: 1 sale, newest 2026-11-13 at $240
+- **PSA 10**: 15 sales, newest 2026-12-13 at $703
+- **PSA 9**: 14 sales, newest 2026-11-13 at $240
+- **PSA 8**: 15 sales, newest 2026-10-22 at $50
+- **PSA 7**: 15 sales, newest 2026-12-06 at $38
+- **PSA 6**: 4 sales, newest 2026-05-03 at $16
+- **PSA 5**: 2 sales, newest 2026-04-12 at $17
+- **PSA 4**: 1 sale, newest 2026-12-20 at $11
+- **CGC 9**: 7 sales, newest 2026-12-13 at $25
+- **CGC 8.5**: 8 sales, newest 2026-10-11 at $6
+- **CGC 8**: 1 sale, newest 2026-10-11 at $7
+- **CGC 7**: 1 sale, newest 2026-10-25 at $18
+- **BGS 8**: 2 sales, newest 2026-08-02 at $47
+- **BGS 4**: 1 sale, newest 2022-06-12 at $21
+- **CGC 6**: 4 sales, newest 2026-12-08 at $39
+- **CGC 6.5**: 1 sale, newest 2025-09-14 at $15
+- **CGC 7.5**: 2 sales, newest 2026-12-16 at $25
+- **CGC Authentic**: 3 sales, newest 2026-11-09 at $10
 
 ## 2016 Pokémon XY Breakpoint Manaphy Ex #116
 `manaphy-ex-breakpoint-116` · checked 2026-12-23 · https://alt.xyz/itm/9ce7c97d-e409-4c30-a2dc-d0cbda2203e8/sold, https://alt.xyz/itm/3d3b0704-4dbe-4c69-86b7-579fba72b947/sold
@@ -109672,11 +109687,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-07 at $120
 
 ## 2016 Pokémon XY Promo Japanese Campaign 20th Trade Please! #282XYP
-`trade-please-japanese-promo-282` · checked 2026-12-22 · https://alt.xyz/itm/c185b393-8731-454f-aceb-d442b526617f/sold
+`trade-please-japanese-promo-282` · checked 2026-12-23 · https://alt.xyz/itm/c185b393-8731-454f-aceb-d442b526617f/sold, https://alt.xyz/itm/c897ede6-1882-4ba0-b941-cf916755cd9f/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $398
-- **PSA 9**: 4 sales, newest 2026-12-11 at $234
-- **CGC 10**: 1 sale, newest 2026-11-16 at $195
+- **PSA 10**: 16 sales, newest 2026-12-20 at $398
+- **PSA 9**: 15 sales, newest 2026-12-11 at $234
+- **PSA 8**: 7 sales, newest 2026-08-25 at $198
+- **PSA 7**: 2 sales, newest 2025-11-29 at $69
+- **PSA 6**: 3 sales, newest 2026-10-18 at $104
+- **CGC 10**: 5 sales, newest 2026-11-16 at $195
+- **CGC 9.5**: 1 sale, newest 2026-02-23 at $99
+- **CGC 9**: 2 sales, newest 2026-11-29 at $89
+- **CGC 8.5**: 1 sale, newest 2025-10-11 at $90
+- **CGC 7.5**: 1 sale, newest 2025-09-19 at $48
+- **SGC 9**: 1 sale, newest 2022-02-08 at $30
 
 ## 2016 Pokémon XY Promo Japanese Cracked Ice Pokémon Center Skytree Town Rayquaza #232XYP
 `rayquaza-japanese-promo-cracked-ice-232` · checked 2026-12-23 · https://alt.xyz/itm/ba188aad-c284-412f-b8b8-d4599e0cfafd/sold, https://alt.xyz/itm/43c31405-d09e-4d13-bf88-73ffb212cbc2/sold
