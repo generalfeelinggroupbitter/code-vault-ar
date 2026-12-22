@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478276 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478332 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95736,9 +95736,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-07 at $45
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Togepi #36
-`togepi-japanese-emerald-break-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/c343c276-e879-4b05-bd9a-b0192715ec40/sold
+`togepi-japanese-emerald-break-1st-edition-36` · checked 2026-12-22 · https://alt.xyz/itm/c343c276-e879-4b05-bd9a-b0192715ec40/sold, https://alt.xyz/itm/b3e7bd87-62d7-415a-819d-1ca09b08a016/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $100
+- **PSA 10**: 12 sales, newest 2026-11-14 at $100
+- **PSA 9**: 1 sale, newest 2026-05-03 at $25
+- **CGC Pristine 10**: 1 sale, newest 2025-03-19 at $32
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Unfezant #67
 `unfezant-japanese-emerald-break-1st-edition-67` · checked 2026-12-20 · https://alt.xyz/itm/db7b6751-12e7-475c-91a8-9a329cf66666/sold
@@ -98829,9 +98831,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-07-20 at $10
 
 ## 2015 Pokémon XY Breakthrough Holo Zoroark #91
-`zoroark-breakthrough-holo-91` · checked 2026-12-20 · https://alt.xyz/itm/88543495-d17a-482c-ac61-359e89150e71/sold
+`zoroark-breakthrough-holo-91` · checked 2026-12-22 · https://alt.xyz/itm/88543495-d17a-482c-ac61-359e89150e71/sold, https://alt.xyz/itm/31870b38-67b6-4bae-8aaa-333b65801cfb/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-26 at $104
+- **PSA 10**: 3 sales, newest 2023-01-31 at $34
+- **PSA 9**: 12 sales, newest 2026-10-26 at $104
+- **PSA 8**: 5 sales, newest 2026-11-29 at $35
+- **PSA 7**: 3 sales, newest 2026-05-13 at $15
+- **PSA 6**: 2 sales, newest 2026-06-18 at $21
+- **CGC 9.5**: 3 sales, newest 2026-10-05 at $35
+- **CGC 9**: 7 sales, newest 2026-10-12 at $29
+- **CGC 8.5**: 6 sales, newest 2026-09-13 at $8
+- **CGC 8**: 2 sales, newest 2026-12-13 at $20
+- **CGC 6.5**: 1 sale, newest 2026-05-31 at $8
+- **CGC Authentic**: 4 sales, newest 2026-04-21 at $5
 
 ## 2015 Pokémon XY Breakthrough Houndoom Ex #153
 `houndoom-ex-breakthrough-153` · checked 2026-12-22 · https://alt.xyz/itm/a0e7fe33-7b41-4210-9eaf-ab2add2178dc/sold, https://alt.xyz/itm/cb71715d-075a-42e7-b3c2-099f8231346c/sold
