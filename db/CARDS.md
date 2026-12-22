@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472645 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472725 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95474,11 +95474,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-11 at $500
 
 ## 2015 Pokémon Emerald Break Xy6 Japanese 1st Edition M Rayquaza Ex #62
-`m-rayquaza-ex-japanese-emerald-break-xy6-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/9ebab193-661f-4fac-aa52-1c5acb507bce/sold
+`m-rayquaza-ex-japanese-emerald-break-xy6-1st-edition-62` · checked 2026-12-22 · https://alt.xyz/itm/9ebab193-661f-4fac-aa52-1c5acb507bce/sold, https://alt.xyz/itm/93a807e0-a9af-4900-9640-c5a958f57168/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $225
-- **PSA 9**: 2 sales, newest 2026-12-10 at $61
+- **PSA 9**: 13 sales, newest 2026-12-10 at $61
+- **PSA 8**: 2 sales, newest 2026-09-04 at $45
+- **PSA 7**: 1 sale, newest 2024-05-27 at $13
+- **PSA 6**: 2 sales, newest 2026-04-11 at $33
+- **CGC 10**: 6 sales, newest 2026-08-30 at $180
 - **CGC 9**: 1 sale, newest 2026-10-04 at $52
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $49
+- **BGS 6.5**: 1 sale, newest 2025-12-04 at $14
+- **CGC Pristine 10**: 6 sales, newest 2026-10-18 at $292
 
 ## 2015 Pokémon Golduck Break and Palkia Ex Combo Deck Japanese Palkia Ex #7
 `palkia-ex-japanese-golduck-break-combo-deck-7` · checked 2026-12-20 · https://alt.xyz/itm/f368e7c3-1133-4910-8cb3-1320a0d9d40c/sold
@@ -97563,12 +97570,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-03-25 at $103
 
 ## 2015 Pokémon XY Black Star Promo Legends of Hoenn Tin Kyogre Ex #XY41
-`kyogre-ex-star-legends-of-hoenn-tin-promo-xy41` · checked 2026-12-20 · https://alt.xyz/itm/eda4b584-506c-4dbd-a9a4-c7630ca5e621/sold
+`kyogre-ex-star-legends-of-hoenn-tin-promo-xy41` · checked 2026-12-22 · https://alt.xyz/itm/eda4b584-506c-4dbd-a9a4-c7630ca5e621/sold, https://alt.xyz/itm/ff7db80d-0892-4cd8-a239-2a37b7f35c1d/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-25 at $455
-- **PSA 8**: 3 sales, newest 2026-10-13 at $199
-- **PSA 7**: 1 sale, newest 2026-10-13 at $150
+- **PSA 10**: 2 sales, newest 2025-02-13 at $350
+- **PSA 9**: 12 sales, newest 2026-10-25 at $455
+- **PSA 8**: 16 sales, newest 2026-10-13 at $199
+- **PSA 7**: 3 sales, newest 2026-10-13 at $150
+- **PSA 6**: 11 sales, newest 2026-10-13 at $40
+- **PSA 5**: 2 sales, newest 2026-07-29 at $16
+- **PSA 1**: 2 sales, newest 2026-05-07 at $35
+- **CGC 8.5**: 2 sales, newest 2026-06-15 at $30
 - **CGC 8**: 2 sales, newest 2026-11-05 at $65
+- **CGC 7**: 2 sales, newest 2024-10-12 at $8
+- **CGC 5.5**: 1 sale, newest 2025-10-31 at $20
+- **CGC Authentic**: 1 sale, newest 2026-10-15 at $360
 
 ## 2015 Pokémon XY Black Star Promo Pikachu Ex #XY84
 `pikachu-ex-star-promo-xy84` · checked 2026-12-22 · https://alt.xyz/itm/fa1205f2-cb10-4b36-85d6-f2876d2bb78f/sold, https://alt.xyz/itm/a99533ce-687b-479f-9087-1b049e54323c/sold
