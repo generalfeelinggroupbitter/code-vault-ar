@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 498666 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 498884 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107115,11 +107115,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-09-30 at $284
 
 ## 2016 Pokémon XY Generations Radiant Collection Jirachi #RC13
-`jirachi-generations-rc13` · checked 2026-12-22 · https://alt.xyz/itm/e48a1d32-e776-40dd-8a19-0f0ab5d8c1b6/sold
+`jirachi-generations-rc13` · checked 2026-12-23 · https://alt.xyz/itm/e48a1d32-e776-40dd-8a19-0f0ab5d8c1b6/sold, https://alt.xyz/itm/84ae6cfb-732e-472b-a0ca-24022aa3edba/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $6,300
-- **PSA 9**: 14 sales, newest 2026-12-14 at $280
-- **CGC 10**: 2 sales, newest 2026-10-19 at $1,100
+- **PSA 10**: 16 sales, newest 2026-10-25 at $6,300
+- **PSA 9**: 15 sales, newest 2026-12-14 at $280
+- **PSA 8**: 16 sales, newest 2026-12-18 at $100
+- **PSA 7**: 16 sales, newest 2026-12-03 at $45
+- **PSA 6**: 16 sales, newest 2026-12-01 at $21
+- **PSA 5**: 2 sales, newest 2026-04-17 at $25
+- **PSA 4**: 1 sale, newest 2026-10-13 at $20
+- **PSA 3**: 1 sale, newest 2023-04-23 at $6
+- **CGC 10**: 4 sales, newest 2026-10-19 at $1,100
+- **CGC 9.5**: 3 sales, newest 2025-07-27 at $138
+- **CGC 9**: 16 sales, newest 2026-11-16 at $46
+- **CGC 8.5**: 16 sales, newest 2026-11-15 at $40
+- **CGC 8**: 9 sales, newest 2026-12-13 at $22
+- **CGC 7**: 3 sales, newest 2026-04-26 at $8
+- **BGS 9.5**: 1 sale, newest 2025-11-01 at $19
+- **BGS 9**: 1 sale, newest 2026-09-20 at $89
+- **BGS 8.5**: 2 sales, newest 2026-09-06 at $58
+- **BGS 5.5**: 1 sale, newest 2022-07-25 at $11
+- **BGS 7.5**: 1 sale, newest 2026-08-26 at $15
+- **CGC 1**: 1 sale, newest 2026-07-05 at $26
+- **CGC 4.5**: 1 sale, newest 2026-10-04 at $17
+- **CGC 5.5**: 2 sales, newest 2026-12-13 at $8
+- **CGC 6**: 1 sale, newest 2026-12-13 at $17
+- **CGC 6.5**: 1 sale, newest 2026-08-30 at $14
+- **CGC 7.5**: 2 sales, newest 2026-10-29 at $26
+- **CGC Authentic**: 10 sales, newest 2026-12-04 at $120
+- **PSA 7.5**: 2 sales, newest 2026-11-13 at $33
+- **PSA 8.5**: 3 sales, newest 2025-07-13 at $25
 
 ## 2016 Pokémon XY Generations Radiant Collection M Gardevoir Ex #RC31
 `m-gardevoir-ex-generations-rc31` · checked 2026-12-22 · https://alt.xyz/itm/f65ad571-c8d5-4575-81fc-eee4830cb203/sold
@@ -107190,11 +107215,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 1 sale, newest 2026-04-02 at $96
 
 ## 2016 Pokémon XY Generations Radiant Collection Raichu #RC9
-`raichu-generations-rc9` · checked 2026-12-22 · https://alt.xyz/itm/5e636b76-7e00-4044-8e47-c999042f803d/sold
+`raichu-generations-rc9` · checked 2026-12-23 · https://alt.xyz/itm/5e636b76-7e00-4044-8e47-c999042f803d/sold, https://alt.xyz/itm/65abb5b1-6685-47dd-83cf-3f056635089d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $8,300
-- **PSA 9**: 2 sales, newest 2026-11-09 at $255
-- **CGC 10**: 1 sale, newest 2026-10-01 at $212
+- **PSA 10**: 7 sales, newest 2026-10-04 at $8,300
+- **PSA 9**: 14 sales, newest 2026-11-15 at $72
+- **PSA 8**: 14 sales, newest 2026-09-13 at $22
+- **PSA 7**: 6 sales, newest 2026-12-02 at $72
+- **PSA 6**: 1 sale, newest 2025-07-03 at $15
+- **PSA 5**: 2 sales, newest 2026-03-08 at $14
+- **CGC 10**: 5 sales, newest 2026-10-01 at $212
+- **CGC 9**: 9 sales, newest 2026-10-16 at $31
+- **CGC 8**: 3 sales, newest 2026-08-16 at $11
+- **CGC 7**: 4 sales, newest 2026-12-20 at $21
+- **BGS 8.5**: 1 sale, newest 2026-12-09 at $50
+- **CGC 3.5**: 1 sale, newest 2026-10-25 at $8
+- **CGC 5**: 1 sale, newest 2026-12-13 at $6
+- **CGC 7.5**: 4 sales, newest 2026-11-29 at $10
+- **CGC Authentic**: 5 sales, newest 2026-09-01 at $14
 
 ## 2016 Pokémon XY Generations Radiant Collection Slurpuff #RC20
 `slurpuff-generations-rc20` · checked 2026-12-22 · https://alt.xyz/itm/4c21bf4a-2338-40ac-ad79-f0d8977050cf/sold

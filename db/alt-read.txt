@@ -12895,3 +12895,5 @@ pikachu-generations-radiant-collection-rc29 | ONEREAD-DONE | 2026-12-23 | replac
 alakazam-ex-fates-collide-125 | ONEREAD-DONE | 2026-12-23 | replaced 112 sales (last 12 months + Alt's span per grade) with 320 from Alt; pop 47 grades
 pikachu-ex-japanese-expansion-20th-anniversary-1st-edition-94 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 32 grades
 luigi-pikachu-japanese-break-special-box-promo-holo-295 | ONEREAD-DONE | 2026-12-23 | replaced 36 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 32 grades
+jirachi-generations-rc13 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 32 grades
+raichu-generations-rc9 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 21 grades
