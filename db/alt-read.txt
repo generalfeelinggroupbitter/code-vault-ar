@@ -13156,3 +13156,5 @@ mewtwo-ex-star-triple-power-tin-promo-xy107 | ONEREAD-DONE | 2026-12-23 | replac
 blastoise-ex-star-promo-xy122 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 280 from Alt; pop 48 grades
 gengar-ex-japanese-premium-champion-pack-48 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades
 ponyta-evolutions-reverse-holo-19 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
+mew-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-23 | replaced 38 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 33 grades
+cobalion-reverse-foil-steam-siege-reverse-holo-74 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 2 grades
