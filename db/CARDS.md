@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 501504 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501595 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106959,12 +106959,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $150
 
 ## 2016 Pokémon XY Fates Collide Kingdra Ex #122
-`kingdra-ex-fates-collide-122` · checked 2026-12-22 · https://alt.xyz/itm/09cee0f6-4040-4495-b150-287c0e67206a/sold
+`kingdra-ex-fates-collide-122` · checked 2026-12-23 · https://alt.xyz/itm/09cee0f6-4040-4495-b150-287c0e67206a/sold, https://alt.xyz/itm/982dada1-c6a0-426c-9e1d-adfb70e09d1b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $840
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,260
 - **PSA 9**: 16 sales, newest 2026-12-20 at $140
-- **PSA 7**: 1 sale, newest 2026-11-19 at $185
-- **CGC 10**: 2 sales, newest 2026-12-05 at $250
+- **PSA 8**: 15 sales, newest 2026-12-06 at $68
+- **PSA 7**: 15 sales, newest 2026-11-20 at $108
+- **PSA 6**: 13 sales, newest 2026-10-16 at $55
+- **PSA 5**: 2 sales, newest 2025-08-31 at $13
+- **PSA 4**: 1 sale, newest 2026-02-20 at $14
+- **PSA 3**: 1 sale, newest 2026-05-31 at $25
+- **PSA 1**: 1 sale, newest 2026-10-06 at $85
+- **CGC 10**: 6 sales, newest 2026-12-05 at $250
+- **CGC 9.5**: 2 sales, newest 2025-05-18 at $17
+- **CGC 9**: 8 sales, newest 2026-08-22 at $24
+- **CGC 8.5**: 13 sales, newest 2026-11-10 at $36
+- **CGC 8**: 5 sales, newest 2026-04-19 at $30
+- **CGC 7**: 1 sale, newest 2025-01-10 at $6
+- **BGS 9.5**: 1 sale, newest 2022-08-19 at $36
+- **BGS 9**: 1 sale, newest 2022-06-06 at $20
+- **BGS 8.5**: 2 sales, newest 2024-12-30 at $21
+- **CGC 5**: 1 sale, newest 2026-06-04 at $25
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $11
+- **CGC 7.5**: 1 sale, newest 2025-11-26 at $31
+- **CGC Authentic**: 4 sales, newest 2026-08-23 at $16
 
 ## 2016 Pokémon XY Fates Collide Lugia Break #79
 `lugia-break-fates-collide-79` · checked 2026-12-22 · https://alt.xyz/itm/0fe8e7c0-055b-4f34-83e1-56b1fa1ab300/sold

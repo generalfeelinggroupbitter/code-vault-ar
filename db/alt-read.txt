@@ -12926,3 +12926,4 @@ espeon-gx-star-premium-collection-promo-holo-sm35 | ONEREAD-DONE | 2026-12-23 | 
 m-charizard-ex-japanese-20th-anniversary-starter-pack-11 | ONEREAD-DONE | 2026-12-23 | replaced 21 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 28 grades
 lucario-star-promo-holo-xy140 | ONEREAD-DONE | 2026-12-23 | replaced 25 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 29 grades
 charmander-generations-rc3 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 29 grades
+kingdra-ex-fates-collide-122 | ONEREAD-DONE | 2026-12-23 | replaced 35 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 33 grades
