@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 491308 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 491493 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104089,16 +104089,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-03 at $1,800
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Special Box Pretend Grunt Pikachu Pretend Team Skull Pikachu #013
-`pretend-team-skull-pikachu-japanese-promo-13` · checked 2026-12-22 · https://alt.xyz/itm/9991d697-27a7-4d77-bc00-2d234d59b4a2/sold
+`pretend-team-skull-pikachu-japanese-promo-13` · checked 2026-12-23 · https://alt.xyz/itm/9991d697-27a7-4d77-bc00-2d234d59b4a2/sold, https://alt.xyz/itm/de50965c-687f-4c66-b7a5-e2379f891a43/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $15,000
-- **PSA 9**: 9 sales, newest 2026-12-06 at $5,880
-- **PSA 8**: 7 sales, newest 2026-12-17 at $5,500
-- **PSA 1**: 2 sales, newest 2026-12-10 at $2,763
-- **CGC 10**: 2 sales, newest 2026-10-08 at $7,621
-- **BGS 10**: 6 sales, newest 2026-12-13 at $10,180
-- **BGS 9.5**: 3 sales, newest 2026-11-19 at $4,625
-- **BBlack Label 10**: 4 sales, newest 2026-12-10 at $36,360
+- **PSA 10**: 16 sales, newest 2026-12-17 at $12,100
+- **PSA 9**: 15 sales, newest 2026-12-06 at $5,880
+- **PSA 8**: 16 sales, newest 2026-12-17 at $5,500
+- **PSA 7**: 7 sales, newest 2026-05-25 at $1,200
+- **PSA 6**: 3 sales, newest 2026-09-20 at $4,200
+- **PSA 4**: 4 sales, newest 2026-07-06 at $3,500
+- **PSA 1**: 3 sales, newest 2026-12-10 at $2,763
+- **CGC 10**: 14 sales, newest 2026-10-08 at $7,621
+- **CGC 9**: 2 sales, newest 2025-05-16 at $2,300
+- **CGC 8.5**: 1 sale, newest 2026-03-15 at $3,960
+- **CGC 7**: 1 sale, newest 2025-03-09 at $1,526
+- **BGS 10**: 13 sales, newest 2026-12-13 at $10,180
+- **BGS 9.5**: 12 sales, newest 2026-11-19 at $4,625
+- **BGS 9**: 7 sales, newest 2026-03-03 at $5,200
+- **BGS 8.5**: 1 sale, newest 2024-07-16 at $1,050
+- **BGS 6.5**: 2 sales, newest 2025-02-01 at $951
+- **BGS Black Label 10**: 12 sales, newest 2026-12-10 at $36,360
+- **CGC Authentic**: 5 sales, newest 2026-01-25 at $3,000
+- **CGC Pristine 10**: 8 sales, newest 2026-11-12 at $11,864
+- **PSA Authentic**: 7 sales, newest 2026-07-08 at $5,100
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Toys R US Gx Starter Mimikyu #009
 `mimikyu-japanese-promo-9` · checked 2026-12-22 · https://alt.xyz/itm/ac2e28cc-8e2e-4a77-9017-42186727e44d/sold
@@ -104859,14 +104871,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-10-29 at $275
 
 ## 2016 Pokémon XY Black Star Promo Three Pack Blister Holo Giratina #XY184
-`giratina-star-promo-holo-xy184` · checked 2026-12-22 · https://alt.xyz/itm/b478b047-8eaf-494b-968c-083b3b7bf0d6/sold
+`giratina-star-promo-holo-xy184` · checked 2026-12-23 · https://alt.xyz/itm/b478b047-8eaf-494b-968c-083b3b7bf0d6/sold, https://alt.xyz/itm/572928cb-4855-44cf-92b5-118c0fae0406/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $9,300
-- **PSA 9**: 5 sales, newest 2026-11-26 at $809
-- **PSA 8**: 12 sales, newest 2026-12-21 at $206
-- **PSA 7**: 3 sales, newest 2026-11-15 at $150
-- **CGC 8.5**: 3 sales, newest 2026-10-25 at $123
-- **CGC 7.5**: 1 sale, newest 2026-10-26 at $150
+- **PSA 10**: 16 sales, newest 2026-11-15 at $9,300
+- **PSA 9**: 15 sales, newest 2026-11-26 at $809
+- **PSA 8**: 16 sales, newest 2026-12-21 at $206
+- **PSA 7**: 14 sales, newest 2026-11-15 at $150
+- **PSA 6**: 7 sales, newest 2026-12-18 at $37
+- **PSA 5**: 8 sales, newest 2026-10-15 at $65
+- **PSA 4**: 2 sales, newest 2026-07-13 at $10
+- **PSA 3**: 1 sale, newest 2026-07-15 at $18
+- **CGC 9.5**: 2 sales, newest 2026-05-05 at $190
+- **CGC 9**: 1 sale, newest 2026-04-08 at $50
+- **CGC 8.5**: 10 sales, newest 2026-12-19 at $23
+- **CGC 8**: 2 sales, newest 2026-04-13 at $21
+- **CGC 7**: 5 sales, newest 2025-03-13 at $13
+- **BGS 9**: 1 sale, newest 2026-01-29 at $34
+- **BGS 7**: 1 sale, newest 2025-12-19 at $20
+- **CGC 3.5**: 1 sale, newest 2024-06-23 at $7
+- **CGC 5.5**: 2 sales, newest 2026-09-20 at $11
+- **CGC 6**: 1 sale, newest 2026-10-13 at $24
+- **CGC 7.5**: 5 sales, newest 2026-10-26 at $150
+- **CGC Authentic**: 4 sales, newest 2026-05-17 at $11
+- **SGC 9.5**: 1 sale, newest 2023-06-30 at $30
 
 ## 2016 Pokémon XY Black Star Promo Triple Power Tin Gyarados Ex #XY106
 `gyarados-ex-star-triple-power-tin-promo-xy106` · checked 2026-12-22 · https://alt.xyz/itm/9700820a-4309-48e3-8bda-0af47d81d3c3/sold
