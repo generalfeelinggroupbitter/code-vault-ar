@@ -13059,3 +13059,5 @@ xerneas-steam-siege-holo-81 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last
 venusaur-ex-japanese-expansion-pack-20th-anniversary-1st-edition-88 | ONEREAD-DONE | 2026-12-23 | replaced 22 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 24 grades
 mega-garchomp-ex-star-premium-collection-promo-holo-xy168 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 22 grades
 charizard-spirit-link-evolutions-reverse-holo-75 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 25 grades
+zapdos-evolutions-reverse-holo-42 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 34 grades
+zygarde-ex-star-promo-xy151 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 25 grades
