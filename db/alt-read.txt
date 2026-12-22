@@ -12793,3 +12793,29 @@ mewtwo-ex-breakthrough-164 | ONEREAD-DONE | 2026-12-23 | replaced 101 sales (las
 mewtwo-ex-japanese-red-flash-27 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
 entei-japanese-bandit-ring-1st-edition-15 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 8 grades
 shuppet-japanese-emerald-break-26 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades
+dialga-japanese-legendary-present-campaign-promo-holo-74 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2010 Pokemon Legendary Promo Japanese Holo Dialga #074
+houndoom-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-8 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+tyranitar-japanese-reviving-legends-1st-edition-reverse-holo-44 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2010 Pokemon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Tyranitar #44
+pikachu-world-collection-holo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2010 Pokemon Pikachu World Collection Portuguese Holo Pikachu / 2010 Pokemon World Collection Korean Holo Pikachu / 2010 Pikachu World Collection - German (Non Jp Back) Holo Pikachu
+jumpluff-holo-6 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2001 Neo Revelation - Unlimited German Holo Jumpluff #9 / 2001 Pokemon Neo Revelation Holo Jumpluff #9 / 2001 Pokemon Vs Japanese 1st Edition Erika's Jumpluff #60
+gastly-japanese-card-game-legend-lost-link-enhanced-expansion-pack-13 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+mime-jr-japanese-card-game-legend-lost-link-enhanced-expansion-pack-16 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+zangoose-japanese-card-game-legend-lost-link-enhanced-expansion-pack-34 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+tepig-japanese-ito-yokado-quiz-rally-promo-35 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+lillipup-japanese-beginning-set-plus-oshawott-half-deck-26 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+salamence-dragon-vault-staff-holo-8 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2012 Pokemon Black and White Dragon Vault Crosshatch '13 Spring Regional Championships Staff Salamence #8
+axew-japanese-expansion-pack-dragon-selection-1st-edition-12 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+riolu-japanese-everyones-exciting-battle-26 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+blastoise-ex-japanese-collection-61 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2013 Collection Y - Xy1 (Red) Japanese 1st Edition Blastoise Ex #61
+leafeon-sylveon-collection-holo-bw87 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2008 Donruss Threads Dynasty Troy Aikman/Emmitt Smith/Michael Irvin #D-5 / 2024 Pokemon Scarlet and Violet Paldean Fates Special Illustration Rare Gardevoir Ex #233 / 2022 Pokemon Sword and Shield High Class Pack Vstar Universe Japanese Art Rare Mew #183
+elesa-japanese-shiny-collection-20 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+groudon-ex-japanese-gaia-volcano-73 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2014 Pokemon XY Gaia Volcano Japanese 1st Edition Super Rare Groudon #73
+gengar-spirit-link-phantom-forces-holo-95 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2014 Pokemon XY Phantom Forces Reverse Holo Gengar Spirit Link #95
+azumarill-japanese-tidal-storm-xy5-green-holo-49 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+yveltal-ex-japanese-super-legend-set-xerneas-5 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+sandile-japanese-yveltal-half-deck-3 | MACHINE-FAIL | 2026-12-23 | no sales in the last 12 months on https://alt.xyz/itm/58c77ac8-eb60-4750-92fe-c9a898dce27f/sold
+gardevoir-ex-primal-clash-105 | MACHINE-FAIL | 2026-12-23 | no sales on https://alt.xyz/itm/969fed6a-ad51-4eca-88f1-f24cb9483943/sold
+altaria-japanese-emerald-break-60 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2015 Pokemon Emerald Break 1st Edition Japanese Altaria #60
+hydreigon-japanese-card-game-m-master-deck-speed-style-build-box-24 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+team-magmas-aggron-japanese-double-crisis-1st-edition-holo-14 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+team-magmas-poochyena-japanese-double-crisis-1st-edition-17 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
