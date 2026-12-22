@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476079 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476130 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95466,9 +95466,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-19 at $51
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Altaria #60
-`altaria-japanese-emerald-break-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/bc418f9e-738e-4036-a1eb-fc994ebadcce/sold
+`altaria-japanese-emerald-break-1st-edition-60` · checked 2026-12-22 · https://alt.xyz/itm/bc418f9e-738e-4036-a1eb-fc994ebadcce/sold, https://alt.xyz/itm/f5f14b4f-8921-4119-9d2d-900dec9a5c7d/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $136
+- **PSA 10**: 15 sales, newest 2026-12-13 at $136
+- **PSA 9**: 1 sale, newest 2024-11-09 at $13
+- **PSA 8**: 1 sale, newest 2024-08-25 at $9
+- **CGC 10**: 4 sales, newest 2025-05-25 at $14
+- **CGC 9**: 2 sales, newest 2026-01-28 at $14
+- **CGC Pristine 10**: 13 sales, newest 2026-08-26 at $60
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Articuno #15
 `articuno-japanese-emerald-break-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/c34e6923-625c-45e8-8759-77a0d243e9d6/sold
@@ -101537,9 +101542,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-05-10 at $384
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Groudon Ex #016
-`groudon-ex-japanese-power-16` · checked 2026-12-20 · https://alt.xyz/itm/ae0e2556-a4e5-4113-842b-4d09a9c61d38/sold
+`groudon-ex-japanese-power-16` · checked 2026-12-22 · https://alt.xyz/itm/ae0e2556-a4e5-4113-842b-4d09a9c61d38/sold, https://alt.xyz/itm/91765697-b33c-4d04-8bda-efd781166ff5/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $91
+- **PSA 10**: 16 sales, newest 2026-12-17 at $91
+- **PSA 9**: 7 sales, newest 2026-10-18 at $35
+- **PSA 8**: 2 sales, newest 2026-07-25 at $11
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Kangaskhan Ex #024
 `kangaskhan-ex-japanese-power-24` · checked 2026-12-20 · https://alt.xyz/itm/e8044e3c-10db-47e5-a3c0-3f539ff1b932/sold

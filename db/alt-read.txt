@@ -12403,3 +12403,5 @@ zoroark-break-japanese-1st-edition-37 | ONEREAD-DONE | 2026-12-22 | replaced 8 s
 latios-ex-japanese-emerald-break-1st-edition-48 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 12 grades
 eevee-origins-reverse-holo-63 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
 team-magmas-mightyena-japanese-double-crisis-1st-edition-19 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
+groudon-ex-japanese-power-16 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 6 grades
+altaria-japanese-emerald-break-1st-edition-60 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 10 grades
