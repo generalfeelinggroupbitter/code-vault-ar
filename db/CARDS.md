@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489917 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489951 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62682,9 +62682,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-15 at $1,200
 
 ## 2009 Pokémon Mewtwo Lv.X Collection Pack Japanese Dialga #010
-`dialga-japanese-mewtwo-lv-collection-pack-10` · checked 2026-12-16 · -
+`dialga-japanese-mewtwo-lv-collection-pack-10` · checked 2026-12-22 · https://alt.xyz/itm/0f7cbc8a-3974-47ab-82fd-ece83b9f2618/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $200
+- **PSA 10**: 15 sales, newest 2026-11-23 at $200
+- **PSA 9**: 8 sales, newest 2026-10-01 at $58
+- **PSA 8**: 1 sale, newest 2024-11-05 at $15
+- **CGC 10**: 5 sales, newest 2026-08-23 at $59
+- **CGC 9.5**: 1 sale, newest 2024-12-15 at $17
+- **CGC 9**: 2 sales, newest 2026-04-29 at $35
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $18
+- **CGC 6.5**: 1 sale, newest 2026-11-30 at $10
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $10
 
 ## 2009 Pokémon Mewtwo Lv.X Collection Pack Japanese Lucario #009
 `lucario-japanese-mewtwo-lv-collection-pack-9` · checked 2026-12-22 · https://alt.xyz/itm/630e0692-30b4-4e95-a6ac-c0f3f354c488/sold
