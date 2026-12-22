@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 514002 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 514378 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108015,15 +108015,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-19 at $139
 
 ## 2016 Pokémon XY Evolutions Ultra Rare M Blastoise Ex #102
-`m-blastoise-ex-evolutions-102` · checked 2026-12-22 · https://alt.xyz/itm/ebaec901-afd8-4753-88d3-86b0b7e479bb/sold
+`m-blastoise-ex-evolutions-102` · checked 2026-12-23 · https://alt.xyz/itm/ebaec901-afd8-4753-88d3-86b0b7e479bb/sold, https://alt.xyz/itm/91f1b78a-ba2b-472b-b2f9-d136cc025cc8/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $360
-- **PSA 9**: 13 sales, newest 2026-12-13 at $120
-- **PSA 6**: 1 sale, newest 2026-12-05 at $120
-- **CGC 10**: 11 sales, newest 2026-12-16 at $153
-- **CGC 9**: 2 sales, newest 2026-11-22 at $170
-- **BGS 10**: 1 sale, newest 2026-10-28 at $1,250
-- **BGS 9.5**: 2 sales, newest 2026-10-08 at $190
+- **PSA 10**: 14 sales, newest 2026-12-21 at $420
+- **PSA 9**: 11 sales, newest 2026-12-21 at $70
+- **PSA 8**: 15 sales, newest 2026-12-20 at $61
+- **PSA 7**: 15 sales, newest 2026-12-14 at $60
+- **PSA 6**: 15 sales, newest 2026-12-15 at $40
+- **PSA 5**: 16 sales, newest 2026-12-08 at $32
+- **PSA 4**: 10 sales, newest 2026-11-19 at $38
+- **PSA 3**: 6 sales, newest 2026-12-08 at $50
+- **PSA 2**: 4 sales, newest 2026-08-27 at $50
+- **PSA 1**: 16 sales, newest 2026-12-20 at $60
+- **CGC 10**: 15 sales, newest 2026-12-16 at $153
+- **CGC 9.5**: 16 sales, newest 2026-11-20 at $61
+- **CGC 9**: 14 sales, newest 2026-12-04 at $65
+- **CGC 8.5**: 16 sales, newest 2026-12-03 at $40
+- **CGC 8**: 16 sales, newest 2026-12-19 at $60
+- **CGC 7**: 7 sales, newest 2026-10-27 at $45
+- **BGS 10**: 7 sales, newest 2026-10-28 at $1,250
+- **BGS 9.5**: 15 sales, newest 2026-10-08 at $190
+- **BGS 9**: 15 sales, newest 2026-12-20 at $61
+- **BGS 8.5**: 12 sales, newest 2026-03-08 at $36
+- **BGS 8**: 2 sales, newest 2025-11-09 at $40
+- **BGS 4.5**: 1 sale, newest 2026-10-01 at $36
+- **BGS 6.5**: 1 sale, newest 2023-12-15 at $8
+- **BGS 7.5**: 2 sales, newest 2026-01-18 at $37
+- **CGC 2.5**: 1 sale, newest 2026-02-23 at $15
+- **CGC 4.5**: 1 sale, newest 2026-11-09 at $19
+- **CGC 5**: 2 sales, newest 2026-08-16 at $25
+- **CGC 5.5**: 1 sale, newest 2026-05-31 at $41
+- **CGC 6**: 1 sale, newest 2026-12-16 at $27
+- **CGC 7.5**: 10 sales, newest 2026-12-06 at $49
+- **CGC Authentic**: 7 sales, newest 2026-10-25 at $48
+- **CGC Pristine 10**: 7 sales, newest 2026-09-20 at $240
+- **PSA 7.5**: 1 sale, newest 2026-10-25 at $37
+- **PSA 8.5**: 2 sales, newest 2026-01-27 at $81
+- **SGC 10**: 15 sales, newest 2025-10-28 at $153
+- **SGC 8**: 2 sales, newest 2024-09-18 at $16
+- **SGC 8.5**: 4 sales, newest 2025-11-23 at $26
+- **SGC 9**: 3 sales, newest 2025-03-27 at $26
+- **SGC 9.5**: 10 sales, newest 2026-05-22 at $150
 
 ## 2016 Pokémon XY Evolutions Ultra Rare M Venusaur Ex #100
 `m-venusaur-ex-evolutions-100` · checked 2026-12-22 · https://alt.xyz/itm/17e027a1-47f8-4822-96e6-5627f576eb9e/sold
@@ -108374,11 +108406,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-05 at $199
 
 ## 2016 Pokémon XY Fates Collide M Altaria Ex #121
-`m-altaria-ex-fates-collide-121` · checked 2026-12-22 · https://alt.xyz/itm/0c028393-2f81-4317-9bb6-edb56123fa41/sold
+`m-altaria-ex-fates-collide-121` · checked 2026-12-23 · https://alt.xyz/itm/0c028393-2f81-4317-9bb6-edb56123fa41/sold, https://alt.xyz/itm/4a8c51ed-f688-4c68-8db1-96f89c4e5ce0/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $447
-- **PSA 9**: 6 sales, newest 2026-11-23 at $151
-- **CGC 10**: 1 sale, newest 2026-10-11 at $159
+- **PSA 9**: 11 sales, newest 2026-12-14 at $68
+- **PSA 8**: 14 sales, newest 2026-10-09 at $46
+- **PSA 7**: 16 sales, newest 2026-12-18 at $20
+- **PSA 6**: 9 sales, newest 2026-09-20 at $8
+- **PSA 5**: 1 sale, newest 2023-07-31 at $6
+- **PSA 4**: 2 sales, newest 2025-10-30 at $16
+- **PSA 1**: 2 sales, newest 2026-10-11 at $70
+- **CGC 10**: 4 sales, newest 2026-10-15 at $88
+- **CGC 9**: 10 sales, newest 2026-08-05 at $87
+- **CGC 8.5**: 9 sales, newest 2026-12-04 at $36
+- **CGC 8**: 3 sales, newest 2026-03-22 at $13
+- **CGC 7**: 2 sales, newest 2026-11-22 at $16
+- **BGS 9**: 3 sales, newest 2026-10-13 at $45
+- **BGS 8.5**: 1 sale, newest 2023-02-11 at $24
+- **CGC 2.5**: 1 sale, newest 2025-04-09 at $20
+- **CGC 5**: 1 sale, newest 2026-06-04 at $25
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $12
+- **CGC 6**: 1 sale, newest 2026-11-22 at $13
+- **CGC 7.5**: 2 sales, newest 2026-09-06 at $19
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-03-29 at $319
+- **PSA 8.5**: 2 sales, newest 2022-09-23 at $12
 
 ## 2016 Pokémon XY Fates Collide M Altaria Ex #69
 `m-altaria-ex-fates-collide-69` · checked 2026-12-22 · https://alt.xyz/itm/a325e0f8-31a0-4bd2-ac86-2523960e967a/sold
