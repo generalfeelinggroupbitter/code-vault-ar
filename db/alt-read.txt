@@ -13049,3 +13049,5 @@ suicune-star-promo-sm149 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12
 moltres-star-promo-staff-prerelease-xy127 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades
 shaymin-ex-japanese-promo-212 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 12 grades
 mewtwo-ex-evolutions-103 | ONEREAD-DONE | 2026-12-23 | replaced 43 sales (last 12 months + Alt's span per grade) with 284 from Alt; pop 42 grades
+charizard-ex-japanese-expansion-pack-20th-anniversary-1st-edition-90 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 13 grades
+shiftry-steam-siege-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades

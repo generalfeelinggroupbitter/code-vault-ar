@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 511447 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 511529 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103570,9 +103570,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-13 at $1,999
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Charizard Ex #090
-`charizard-ex-japanese-expansion-pack-20th-anniversary-1st-edition-90` · checked 2026-12-22 · https://alt.xyz/itm/be703c2c-e3ca-4dba-9ae8-a61d3c31a0c8/sold
+`charizard-ex-japanese-expansion-pack-20th-anniversary-1st-edition-90` · checked 2026-12-23 · https://alt.xyz/itm/be703c2c-e3ca-4dba-9ae8-a61d3c31a0c8/sold, https://alt.xyz/itm/c1be5c7a-c8dc-411d-972e-9282dbc110de/sold
 
-- **CGC 10**: 3 sales, newest 2026-12-15 at $1,550
+- **CGC 10**: 10 sales, newest 2026-12-15 at $1,550
+- **CGC 9.5**: 1 sale, newest 2023-12-30 at $425
+- **CGC 9**: 1 sale, newest 2025-09-07 at $468
+- **CGC 6**: 1 sale, newest 2024-02-02 at $125
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $348
+- **CGC Pristine 10**: 3 sales, newest 2025-06-15 at $2,250
+- **TAG 8**: 3 sales, newest 2026-07-16 at $452
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Charizard Spirit Link #83
 `charizard-spirit-link-japanese-expansion-pack-20th-anniversary-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/5bc295e5-a7db-4941-bf54-7460c05d8281/sold
@@ -109638,9 +109644,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-09-19 at $16
 
 ## 2016 Pokémon XY Steam Siege Holo Shiftry #11
-`shiftry-steam-siege-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/6e3f30aa-e57b-46d0-ae9b-6f43c625d1ae/sold
+`shiftry-steam-siege-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/6e3f30aa-e57b-46d0-ae9b-6f43c625d1ae/sold, https://alt.xyz/itm/e33ab06a-e0f9-4c2c-945b-f2ccf8ee8a26/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-06 at $1,468
+- **PSA 10**: 16 sales, newest 2026-11-06 at $1,468
+- **PSA 9**: 15 sales, newest 2026-10-07 at $40
+- **PSA 8**: 12 sales, newest 2026-10-13 at $31
+- **PSA 7**: 6 sales, newest 2026-12-20 at $8
+- **PSA 6**: 1 sale, newest 2025-10-12 at $10
+- **CGC 10**: 2 sales, newest 2026-10-11 at $54
+- **CGC 9**: 2 sales, newest 2025-12-21 at $7
+- **CGC 8.5**: 2 sales, newest 2025-10-04 at $50
+- **BGS 9.5**: 1 sale, newest 2023-01-08 at $17
+- **BGS 9**: 1 sale, newest 2023-01-08 at $13
+- **BGS 8**: 1 sale, newest 2025-07-10 at $5
+- **CGC 5.5**: 1 sale, newest 2024-07-03 at $4
+- **CGC 7.5**: 2 sales, newest 2026-04-22 at $5
+- **CGC Authentic**: 4 sales, newest 2026-04-23 at $25
 
 ## 2016 Pokémon XY Steam Siege Holo Volcanion Ex #26
 `volcanion-ex-steam-siege-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/2f234b85-02f2-4d1f-872f-cb751da834a2/sold
