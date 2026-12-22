@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477837 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477873 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95444,9 +95444,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-01 at $80
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Kyogre Ex #008
-`kyogre-ex-japanese-card-game-m-master-deck-speed-style-build-box-8` · checked 2026-12-20 · https://alt.xyz/itm/4a765add-7bb8-4c18-bb71-89fdd72c31cb/sold
+`kyogre-ex-japanese-card-game-m-master-deck-speed-style-build-box-8` · checked 2026-12-22 · https://alt.xyz/itm/4a765add-7bb8-4c18-bb71-89fdd72c31cb/sold, https://alt.xyz/itm/cfed6c7c-72d0-4ae4-ac92-af817a50f00d/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $51
+- **PSA 10**: 16 sales, newest 2026-12-13 at $51
+- **PSA 9**: 5 sales, newest 2026-07-19 at $4
+- **PSA 8**: 3 sales, newest 2026-03-29 at $11
+- **PSA 6**: 2 sales, newest 2023-04-20 at $3
+- **CGC Pristine 10**: 4 sales, newest 2026-11-01 at $48
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Kyogre Spirit Link #038
 `kyogre-spirit-link-japanese-card-game-m-master-deck-speed-style-build-box-38` · checked 2026-12-22 · https://alt.xyz/itm/36b4d2ba-23d0-458f-b47e-fdf1ebce843b/sold, https://alt.xyz/itm/1a0c10b8-11e6-41ff-96b9-a9ea2b0a7500/sold
@@ -102045,9 +102049,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $78
 
 ## 2015 Red Flash - Xy8 (Red) - Japanese 1st Edition Houndoom Spirit Link #056
-`houndoom-spirit-link-japanese-red-flash-xy8-red-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/d8bccf5a-cd10-4eed-a811-14523a357c23/sold
+`houndoom-spirit-link-japanese-red-flash-xy8-red-1st-edition-56` · checked 2026-12-22 · https://alt.xyz/itm/d8bccf5a-cd10-4eed-a811-14523a357c23/sold, https://alt.xyz/itm/faf26672-4644-4200-a969-d630ccd38422/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-20 at $118
+- **PSA 10**: 16 sales, newest 2026-11-20 at $118
+- **PSA 9**: 1 sale, newest 2026-08-24 at $60
+- **CGC Pristine 10**: 1 sale, newest 2025-08-17 at $31
 
 ## 2015 Red Flash - Xy8 (Red) Japanese 1st Edition M Mewtwo Ex #28
 `m-mewtwo-ex-japanese-red-flash-xy8-red-1st-edition-28` · checked 2026-12-22 · https://alt.xyz/itm/3969109b-8712-4dd7-b9b4-94149a6ad29d/sold, https://alt.xyz/itm/e5d3b17d-2d8f-4a6a-ae77-d0117138572d/sold
