@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469076 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469167 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95619,11 +95619,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-19 at $200
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens Ho-Oh Ex #88
-`ho-oh-ex-japanese-rage-of-broken-heavens-88` · checked 2026-12-20 · https://alt.xyz/itm/5de3f830-17ec-4599-9fc1-787ab370c020/sold
+`ho-oh-ex-japanese-rage-of-broken-heavens-88` · checked 2026-12-22 · https://alt.xyz/itm/5de3f830-17ec-4599-9fc1-787ab370c020/sold, https://alt.xyz/itm/e3436a50-6d3e-4f86-bd1f-6a73792554e2/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-14 at $660
-- **PSA 9**: 4 sales, newest 2026-12-06 at $245
-- **PSA 8**: 1 sale, newest 2026-11-29 at $121
+- **PSA 10**: 16 sales, newest 2026-12-14 at $660
+- **PSA 9**: 14 sales, newest 2026-12-06 at $245
+- **PSA 8**: 8 sales, newest 2026-11-29 at $121
+- **PSA 5**: 1 sale, newest 2023-09-27 at $37
+- **CGC 8.5**: 1 sale, newest 2025-12-28 at $44
+- **BGS 9.5**: 1 sale, newest 2024-10-06 at $84
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens M Scizor Ex #58
 `m-scizor-ex-japanese-rage-of-broken-heavens-58` · checked 2026-12-20 · https://alt.xyz/itm/d5f01b3c-cdb3-4d3c-a635-c7a0169a179e/sold
@@ -98261,10 +98264,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-08 at $55
 
 ## 2015 Pokémon XY Breakthrough Zoroark Break #92
-`zoroark-break-breakthrough-92` · checked 2026-12-20 · https://alt.xyz/itm/f86dd1c5-89ee-4f53-8c6d-593750124d35/sold, https://alt.xyz/itm/49968a60-349c-4caf-b88f-93175e24bae7/sold
+`zoroark-break-breakthrough-92` · checked 2026-12-22 · https://alt.xyz/itm/f86dd1c5-89ee-4f53-8c6d-593750124d35/sold, https://alt.xyz/itm/49968a60-349c-4caf-b88f-93175e24bae7/sold, https://alt.xyz/itm/e891bdb5-e77c-4869-87f5-087e32343322/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-12 at $800
-- **PSA 9**: 1 sale, newest 2026-09-30 at $60
+- **PSA 10**: 16 sales, newest 2026-12-12 at $800
+- **PSA 9**: 15 sales, newest 2026-09-30 at $60
+- **PSA 8**: 15 sales, newest 2026-12-02 at $16
+- **PSA 7**: 4 sales, newest 2026-04-05 at $20
+- **PSA 6**: 1 sale, newest 2022-03-30 at $7
+- **CGC 10**: 5 sales, newest 2026-07-24 at $200
+- **CGC 9.5**: 1 sale, newest 2026-09-12 at $25
+- **CGC 9**: 2 sales, newest 2026-03-23 at $20
+- **CGC 8.5**: 3 sales, newest 2026-11-06 at $20
+- **CGC 8**: 2 sales, newest 2026-11-03 at $9
+- **BGS 9.5**: 1 sale, newest 2018-03-22 at $12
+- **CGC 7.5**: 2 sales, newest 2025-08-10 at $13
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-01-29 at $199
 
 ## 2015 Pokémon XY Card Gym Promo Japanese Jirachi #129
 `jirachi-japanese-card-gym-promo-129` · checked 2026-12-20 · https://alt.xyz/itm/4df5b632-feba-4e11-a62b-8567092eba3b/sold
