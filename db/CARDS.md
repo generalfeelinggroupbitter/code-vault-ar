@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479247 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479281 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96575,9 +96575,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-07-31 at $75
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Trevenant Break #47
-`trevenant-break-japanese-rage-of-broken-heavens-1st-edition-47` · checked 2026-12-20 · https://alt.xyz/itm/1eab6f63-7649-4dba-97ac-8dc26e6322b1/sold
+`trevenant-break-japanese-rage-of-broken-heavens-1st-edition-47` · checked 2026-12-22 · https://alt.xyz/itm/1eab6f63-7649-4dba-97ac-8dc26e6322b1/sold, https://alt.xyz/itm/048b1d08-36ef-477a-977d-c927f445b3ba/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $70
+- **PSA 10**: 14 sales, newest 2026-11-08 at $70
+- **PSA 9**: 3 sales, newest 2024-02-25 at $13
+- **PSA 8**: 2 sales, newest 2026-04-23 at $6
+- **CGC 10**: 2 sales, newest 2026-06-26 at $38
+- **BGS 9.5**: 1 sale, newest 2023-08-27 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-11-15 at $26
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Darkrai Ex #85
 `darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-85` · checked 2026-12-22 · https://alt.xyz/itm/4fdefcc5-d042-4d12-9270-530f670bc18c/sold, https://alt.xyz/itm/e80a2c19-71a6-48a8-aaed-1af476b6f4c5/sold
@@ -102168,9 +102173,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-07-25 at $11
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Kangaskhan Ex #024
-`kangaskhan-ex-japanese-power-24` · checked 2026-12-20 · https://alt.xyz/itm/e8044e3c-10db-47e5-a3c0-3f539ff1b932/sold
+`kangaskhan-ex-japanese-power-24` · checked 2026-12-22 · https://alt.xyz/itm/e8044e3c-10db-47e5-a3c0-3f539ff1b932/sold, https://alt.xyz/itm/8ee97e72-9956-44b6-b85b-ca54e1710051/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $74
+- **PSA 10**: 8 sales, newest 2026-12-03 at $74
+- **PSA 9**: 1 sale, newest 2025-03-30 at $13
+- **CGC 10**: 3 sales, newest 2026-10-11 at $11
+- **CGC 9**: 1 sale, newest 2026-02-19 at $7
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Lucario Ex #018
 `lucario-ex-japanese-power-18` · checked 2026-12-22 · https://alt.xyz/itm/8f4f03ba-2a2f-49f8-a62f-d9314620a760/sold, https://alt.xyz/itm/25ae321b-f9bf-415b-b0b3-5eb2bcf0977f/sold
