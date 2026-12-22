@@ -15,24 +15,65 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-24",
+   "d": "2026-12-16",
    "g": "PSA 10",
-   "usd": 58,
+   "usd": 153,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-15",
+   "d": "2026-02-12",
    "g": "PSA 10",
-   "usd": 58,
+   "usd": 383,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-01-05",
+   "g": "PSA 10",
+   "usd": 216,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-06-30",
+   "g": "PSA 10",
+   "usd": 202,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-15",
+   "g": "PSA 10",
+   "usd": 126,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-08-06",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/1dd468cb-9b9a-49c5-869d-f0fdfe32f895/sold"
+  "https://alt.xyz/itm/1dd468cb-9b9a-49c5-869d-f0fdfe32f895/sold",
+  "https://alt.xyz/itm/196a8ae1-683f-46fb-993d-871c651f3f78/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "PSA 10",
+   19
+  ],
+  [
+   "PSA 9",
+   2
+  ]
+ ]
 }

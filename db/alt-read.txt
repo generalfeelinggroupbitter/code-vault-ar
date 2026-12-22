@@ -12557,3 +12557,5 @@ natu-japanese-emerald-break-1st-edition-24 | ONEREAD-DONE | 2026-12-22 | replace
 magcargo-primal-clash-reverse-holo-24 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
 doduo-japanese-red-flash-1st-edition-49 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 6 grades
 2-of-hearts-playing-cards | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 1 grades
+m-aggron-ex-primal-clash-94 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 34 grades
+of-diamonds-playing-cards-pretend-magikarp-gyarados-pikachu | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 2 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479330 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479425 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96407,9 +96407,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2023-08-08 at $35
 
 ## 2015 Pokémon Playing Cards Pretend Magikarp & Gyarados Pikachu of Diamonds
-`of-diamonds-playing-cards-pretend-magikarp-gyarados-pikachu` · checked 2026-12-20 · https://alt.xyz/itm/1dd468cb-9b9a-49c5-869d-f0fdfe32f895/sold
+`of-diamonds-playing-cards-pretend-magikarp-gyarados-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/1dd468cb-9b9a-49c5-869d-f0fdfe32f895/sold, https://alt.xyz/itm/196a8ae1-683f-46fb-993d-871c651f3f78/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $58
+- **PSA 10**: 7 sales, newest 2026-12-16 at $153
 
 ## 2015 Pokémon Primal Clash Primal Groudon Ex #86
 `primal-groudon-ex-clash-86` · checked 2026-12-22 · https://alt.xyz/itm/a7df93df-4329-423a-a472-ab5359e197f2/sold, https://alt.xyz/itm/a6e8c601-0738-4835-8ba4-facdd2059fb5/sold
@@ -102291,10 +102291,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2025-01-13 at $23
 
 ## 2015 Primal Clash English M Aggron Ex #94
-`m-aggron-ex-primal-clash-94` · checked 2026-12-20 · https://alt.xyz/itm/6998bd8f-1f4e-43a0-9906-01d144ef1a68/sold
+`m-aggron-ex-primal-clash-94` · checked 2026-12-22 · https://alt.xyz/itm/6998bd8f-1f4e-43a0-9906-01d144ef1a68/sold, https://alt.xyz/itm/548184c0-0cff-4ab2-b813-b0ac65a7fdaf/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-29 at $55
-- **CGC 9**: 1 sale, newest 2026-10-23 at $60
+- **PSA 10**: 15 sales, newest 2026-09-12 at $1,500
+- **PSA 9**: 16 sales, newest 2026-10-19 at $150
+- **PSA 8**: 15 sales, newest 2026-11-29 at $55
+- **PSA 7**: 14 sales, newest 2026-08-30 at $38
+- **PSA 6**: 9 sales, newest 2026-12-11 at $29
+- **PSA 5**: 2 sales, newest 2026-09-10 at $15
+- **PSA 3**: 1 sale, newest 2026-08-31 at $40
+- **PSA 1**: 1 sale, newest 2026-12-17 at $36
+- **CGC 10**: 4 sales, newest 2026-12-20 at $150
+- **CGC 9**: 3 sales, newest 2026-10-23 at $60
+- **CGC 8.5**: 2 sales, newest 2026-04-27 at $11
+- **CGC 8**: 3 sales, newest 2026-05-11 at $21
+- **CGC 3.5**: 1 sale, newest 2026-11-22 at $12
+- **CGC 5.5**: 1 sale, newest 2025-08-17 at $16
+- **CGC 7.5**: 4 sales, newest 2026-12-14 at $30
+- **CGC Authentic**: 1 sale, newest 2026-03-08 at $10
 
 ## 2015 Primal Clash English Sharpedo Ex #91
 `sharpedo-ex-primal-clash-91` · checked 2026-12-22 · https://alt.xyz/itm/bc9ccd0e-d279-4b18-b052-05c756106b68/sold, https://alt.xyz/itm/d0e20e0b-d9e8-42d0-955d-47ef2a5aa0d7/sold
