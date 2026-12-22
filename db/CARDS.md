@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476313 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476398 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95738,9 +95738,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-11-24 at $58
 
 ## 2015 Pokémon Japanese XY Bandit Ring 1st Edition Golurk #35
-`golurk-japanese-bandit-ring-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/d5b84b71-d8fd-43fc-a298-2e919a704c6a/sold
+`golurk-japanese-bandit-ring-1st-edition-35` · checked 2026-12-22 · https://alt.xyz/itm/d5b84b71-d8fd-43fc-a298-2e919a704c6a/sold, https://alt.xyz/itm/8be83d63-5980-4cc1-b68a-185491146658/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $149
+- **PSA 10**: 11 sales, newest 2026-11-24 at $175
+- **PSA 9**: 1 sale, newest 2026-05-23 at $53
+- **PSA 8**: 1 sale, newest 2025-08-18 at $9
+- **CGC 10**: 3 sales, newest 2025-08-17 at $16
+- **CGC 9.5**: 1 sale, newest 2025-08-04 at $10
+- **CGC 9**: 2 sales, newest 2026-10-31 at $25
+- **CGC Pristine 10**: 7 sales, newest 2026-07-24 at $45
 
 ## 2015 Pokémon Japanese XY Bandit Ring 1st Edition M Ampharos Ex #28
 `m-ampharos-ex-japanese-bandit-ring-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/0bd8210c-840b-496a-b3b6-44f8834c21bc/sold
@@ -101064,10 +101070,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-22 at $175
 
 ## 2015 Pokémon XY Roaring Skies Holo Salamence #57
-`salamence-roaring-skies-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/fcbfec54-2859-4eb6-974f-5851f9f1e221/sold
+`salamence-roaring-skies-holo-57` · checked 2026-12-22 · https://alt.xyz/itm/fcbfec54-2859-4eb6-974f-5851f9f1e221/sold, https://alt.xyz/itm/31ea469a-76a2-48fe-beed-764826e3cb4d/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-19 at $140
-- **PSA 8**: 1 sale, newest 2026-10-28 at $175
+- **PSA 10**: 8 sales, newest 2026-07-29 at $1,050
+- **PSA 9**: 14 sales, newest 2026-12-19 at $140
+- **PSA 8**: 13 sales, newest 2026-11-17 at $20
+- **PSA 7**: 3 sales, newest 2026-03-19 at $20
+- **PSA 6**: 1 sale, newest 2025-06-05 at $13
+- **PSA 5**: 1 sale, newest 2026-03-22 at $17
+- **CGC 10**: 1 sale, newest 2024-07-03 at $21
+- **CGC 9.5**: 3 sales, newest 2026-05-12 at $20
+- **CGC 9**: 10 sales, newest 2026-12-13 at $14
+- **CGC 8.5**: 3 sales, newest 2026-09-23 at $10
+- **CGC 8**: 2 sales, newest 2025-09-21 at $12
+- **CGC 7**: 1 sale, newest 2025-01-24 at $6
+- **CGC 7.5**: 1 sale, newest 2025-04-13 at $9
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $12
+- **PSA Authentic**: 2 sales, newest 2026-01-20 at $338
 
 ## 2015 Pokémon XY Roaring Skies Holo Shaymin Ex #77
 `shaymin-ex-roaring-skies-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/ef6ec433-933c-4880-bef1-a62113ba1ce8/sold, https://alt.xyz/itm/7fa953df-f6c2-4996-993b-8cfafd34e042/sold
