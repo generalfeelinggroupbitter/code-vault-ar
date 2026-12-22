@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489790 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489811 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59361,9 +59361,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-11-30 at $9
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Raichu #033
-`raichu-japanese-legend-collection-1st-edition-reverse-holo-33` · checked 2026-12-16 · -
+`raichu-japanese-legend-collection-1st-edition-reverse-holo-33` · checked 2026-12-22 · https://alt.xyz/itm/04225869-df8d-45b6-a695-11350115630a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $513
+- **PSA 10**: 6 sales, newest 2026-12-09 at $513
+- **PSA 9**: 1 sale, newest 2025-02-02 at $45
+- **PSA 8**: 1 sale, newest 2026-05-17 at $29
+- **PSA 6**: 1 sale, newest 2025-09-08 at $17
+- **CGC 6.5**: 1 sale, newest 2024-09-01 at $7
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Typhlosion #017
 `typhlosion-japanese-legend-collection-1st-edition-reverse-holo-17` · checked 2026-12-22 · https://alt.xyz/itm/6e35a122-7d7e-44f7-bf4d-5f4d49208852/sold
@@ -63361,9 +63365,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2025-03-09 at $37
 
 ## 2009 Pokémon Platinum Arceus Promo Cracked Ice Holo Evolutions Pack Fall Collector's Tins Exclusive Charizard #199
-`charizard-platinum-arceus-promo-cracked-ice-holo-199` · checked 2026-12-16 · -
+`charizard-platinum-arceus-promo-cracked-ice-holo-199` · checked 2026-12-22 · https://alt.xyz/itm/fadf29e1-f85a-484e-afe1-da863e706083/sold
 
-- **BGS 8.5**: 3 sales, newest 2026-11-04 at $495
+- **BGS 9**: 3 sales, newest 2026-04-20 at $225
+- **BGS 8.5**: 8 sales, newest 2026-11-04 at $495
+- **BGS 8**: 1 sale, newest 2022-11-30 at $90
+- **BGS 6**: 1 sale, newest 2022-06-17 at $60
+- **BGS 7**: 2 sales, newest 2026-10-08 at $181
+- **BGS 7.5**: 1 sale, newest 2025-10-30 at $26
 
 ## 2009 Pokémon Platinum Arceus Promo Prerelease Staff Raichu #27
 `raichu-platinum-arceus-promo-staff-prerelease-27` · checked 2026-12-17 · https://alt.xyz/itm/d1ab4d4d-dc87-4b9d-9abc-99a0699141bd/sold
