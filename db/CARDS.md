@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471549 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471590 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96172,11 +96172,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-13 at $90
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese M Rayquaza Ex #62
-`m-rayquaza-ex-japanese-6-emerald-break-62` · checked 2026-12-20 · https://alt.xyz/itm/d89abc2d-bef2-4066-af6d-094baf189074/sold
+`m-rayquaza-ex-japanese-6-emerald-break-62` · checked 2026-12-22 · https://alt.xyz/itm/d89abc2d-bef2-4066-af6d-094baf189074/sold, https://alt.xyz/itm/acea5d74-ba21-48cf-909b-e543164cf3de/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-04 at $311
-- **PSA 9**: 2 sales, newest 2026-10-25 at $80
-- **CGC 10**: 1 sale, newest 2026-10-04 at $113
+- **PSA 10**: 16 sales, newest 2026-12-04 at $311
+- **PSA 9**: 10 sales, newest 2026-10-25 at $80
+- **PSA 8**: 2 sales, newest 2026-12-20 at $42
+- **PSA 7**: 1 sale, newest 2026-12-19 at $35
+- **PSA 6**: 1 sale, newest 2026-09-10 at $47
+- **CGC 10**: 4 sales, newest 2026-10-04 at $113
+- **CGC 9**: 2 sales, newest 2026-09-08 at $41
+- **CGC Pristine 10**: 4 sales, newest 2026-11-02 at $455
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Rayquaza Ex #61
 `rayquaza-ex-japanese-6-emerald-break-61` · checked 2026-12-20 · https://alt.xyz/itm/a1e4dc5c-b3d1-4c51-8b4a-42623a5e734e/sold
@@ -99071,9 +99076,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-16 at $58
 
 ## 2015 Pokémon XY Emerald Break Japanese Hydreigon Ex #84
-`hydreigon-ex-japanese-emerald-break-84` · checked 2026-12-20 · https://alt.xyz/itm/b24751c5-aaab-40b2-a650-cb11cf8126c5/sold
+`hydreigon-ex-japanese-emerald-break-84` · checked 2026-12-22 · https://alt.xyz/itm/b24751c5-aaab-40b2-a650-cb11cf8126c5/sold, https://alt.xyz/itm/05126a05-4389-4bd3-bc58-14c485af804b/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-23 at $510
+- **PSA 10**: 7 sales, newest 2026-09-23 at $510
+- **PSA 9**: 6 sales, newest 2026-05-20 at $199
 - **PSA 8**: 1 sale, newest 2026-10-11 at $70
 
 ## 2015 Pokémon XY Emerald Break Japanese Latios Ex #48
