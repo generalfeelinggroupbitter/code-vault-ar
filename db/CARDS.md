@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489508 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489570 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62051,11 +62051,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-29 at $355
 
 ## 2009 Pokémon Legend Battle Award Promo Japanese Holo Professor Elm #023LP
-`professor-elm-japanese-legend-battle-award-promo-holo-23` · checked 2026-12-16 · -
+`professor-elm-japanese-legend-battle-award-promo-holo-23` · checked 2026-12-22 · https://alt.xyz/itm/daf5d5e5-3033-4512-8cf7-1f02e3774986/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-25 at $1,389
-- **PSA 9**: 4 sales, newest 2026-10-05 at $400
-- **PSA 8**: 1 sale, newest 2026-10-18 at $200
+- **PSA 10**: 16 sales, newest 2026-10-25 at $1,389
+- **PSA 9**: 16 sales, newest 2026-10-05 at $400
+- **PSA 8**: 10 sales, newest 2026-10-18 at $200
+- **PSA 7**: 4 sales, newest 2025-08-26 at $65
+- **PSA 6**: 1 sale, newest 2024-05-26 at $25
 
 ## 2009 Pokémon Legend Battle Starter Deck Japanese Holo Blastoise #003
 `blastoise-japanese-legend-battle-starter-deck-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/6f5742b6-3b78-4eef-a737-b7ed0b7520cb/sold
@@ -62107,9 +62109,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-11 at $455
 
 ## 2009 Pokémon Legend Heartgold Collection Japanese 1st Edition Reverse Holo Donphan #046
-`donphan-japanese-legend-collection-1st-edition-reverse-holo-46` · checked 2026-12-16 · -
+`donphan-japanese-legend-collection-1st-edition-reverse-holo-46` · checked 2026-12-22 · https://alt.xyz/itm/4901ff4e-ff88-49c7-b00e-14c6aac6022d/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $699
+- **PSA 10**: 16 sales, newest 2026-11-29 at $699
+- **PSA 9**: 6 sales, newest 2026-09-23 at $125
+- **PSA 8**: 3 sales, newest 2026-12-08 at $56
+- **PSA 7**: 1 sale, newest 2023-11-12 at $14
+- **PSA 5**: 1 sale, newest 2024-08-31 at $7
+- **PSA 1**: 1 sale, newest 2026-10-11 at $22
+- **CGC 9.5**: 1 sale, newest 2025-08-07 at $20
+- **CGC 9**: 1 sale, newest 2026-10-25 at $100
 
 ## 2009 Pokémon Legend Heartgold Collection Japanese 1st Edition Reverse Holo Slowbro #018
 `slowbro-japanese-legend-collection-1st-edition-reverse-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/78928ef9-c8ec-4914-9ea4-aaed896580f5/sold
