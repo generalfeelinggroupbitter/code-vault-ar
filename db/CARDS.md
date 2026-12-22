@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468835 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468967 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95848,10 +95848,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-02 at $550
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Espeon Ex #84
-`espeon-ex-japanese-rage-of-broken-heavens-1st-edition-84` · checked 2026-12-20 · https://alt.xyz/itm/244f1c45-3642-453c-9838-db7d70e8e236/sold
+`espeon-ex-japanese-rage-of-broken-heavens-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/244f1c45-3642-453c-9838-db7d70e8e236/sold, https://alt.xyz/itm/a1414737-4102-4a61-8d5e-79386e40d736/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-28 at $1,000
-- **PSA 8**: 1 sale, newest 2026-11-15 at $270
+- **PSA 10**: 14 sales, newest 2026-11-28 at $1,000
+- **PSA 9**: 14 sales, newest 2026-07-14 at $375
+- **PSA 8**: 4 sales, newest 2026-11-15 at $270
+- **PSA 6**: 2 sales, newest 2026-05-08 at $169
+- **PSA 5**: 1 sale, newest 2026-07-24 at $51
+- **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $794
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Holo Suicune #20
 `suicune-japanese-rage-of-broken-heavens-1st-edition-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/2e049aec-c85f-4066-a3ca-9593bf708d7b/sold
@@ -98034,14 +98038,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2025-04-25 at $12
 
 ## 2015 Pokémon XY Breakthrough Mewtwo Ex #62
-`mewtwo-ex-breakthrough-62` · checked 2026-12-20 · https://alt.xyz/itm/e96bca70-6bfb-4d5c-80c6-2bbbed38bbd4/sold
+`mewtwo-ex-breakthrough-62` · checked 2026-12-22 · https://alt.xyz/itm/e96bca70-6bfb-4d5c-80c6-2bbbed38bbd4/sold, https://alt.xyz/itm/90867510-b99b-4037-863e-fc8cb797cc8e/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-06 at $510
-- **PSA 9**: 4 sales, newest 2026-10-22 at $100
-- **PSA 8**: 3 sales, newest 2026-11-02 at $53
-- **CGC 10**: 2 sales, newest 2026-11-04 at $52
-- **CGC 9**: 1 sale, newest 2026-11-24 at $65
-- **BGS 9**: 1 sale, newest 2026-10-27 at $60
+- **PSA 10**: 16 sales, newest 2026-12-20 at $550
+- **PSA 9**: 15 sales, newest 2026-12-03 at $45
+- **PSA 8**: 14 sales, newest 2026-11-02 at $53
+- **PSA 7**: 16 sales, newest 2026-12-07 at $32
+- **PSA 6**: 5 sales, newest 2026-11-01 at $19
+- **PSA 5**: 3 sales, newest 2026-04-07 at $37
+- **CGC 10**: 5 sales, newest 2026-11-04 at $52
+- **CGC 9.5**: 5 sales, newest 2026-12-13 at $37
+- **CGC 9**: 12 sales, newest 2026-12-05 at $27
+- **CGC 8.5**: 12 sales, newest 2026-12-11 at $21
+- **CGC 8**: 7 sales, newest 2026-06-28 at $13
+- **CGC 7**: 1 sale, newest 2026-12-06 at $13
+- **BGS 9**: 2 sales, newest 2026-10-27 at $60
+- **BGS 7.5**: 2 sales, newest 2023-03-29 at $10
+- **CGC 6**: 3 sales, newest 2026-07-30 at $14
+- **CGC 7.5**: 2 sales, newest 2026-11-18 at $16
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $492
 
 ## 2015 Pokémon XY Breakthrough Noivern Break #113
 `noivern-break-breakthrough-113` · checked 2026-12-20 · https://alt.xyz/itm/e62cc96a-cec9-49f0-858c-101b9088fadc/sold, https://alt.xyz/itm/1774ea73-415e-436e-a270-fb8ca90f5549/sold
