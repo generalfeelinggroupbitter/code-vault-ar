@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476514 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476533 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94895,9 +94895,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-09 at $68
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Persian #62
-`persian-japanese-bandit-ring-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/220c73d4-f1ba-4688-a4f8-74bf04b2f6d7/sold
+`persian-japanese-bandit-ring-1st-edition-62` · checked 2026-12-22 · https://alt.xyz/itm/220c73d4-f1ba-4688-a4f8-74bf04b2f6d7/sold, https://alt.xyz/itm/65a766e2-bb00-45fa-8684-8576687bf4a9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $170
+- **PSA 10**: 6 sales, newest 2026-11-24 at $170
+- **PSA 9**: 4 sales, newest 2026-11-26 at $45
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
+- **CGC Pristine 10**: 2 sales, newest 2025-09-07 at $68
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Ralts #52
 `ralts-japanese-bandit-ring-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/3750f368-9c86-4826-b15b-171a107c2026/sold
@@ -96247,9 +96250,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-09-09 at $18
 
 ## 2015 Pokémon Promo Pokken Tournament Bana Passport Pikachu Vs Lucario
-`pikachu-vs-lucario-pokken-tournament-promo` · checked 2026-12-20 · https://alt.xyz/itm/26a568f9-a475-43d6-8ae1-52dd40f3768d/sold
+`pikachu-vs-lucario-pokken-tournament-promo` · checked 2026-12-22 · https://alt.xyz/itm/26a568f9-a475-43d6-8ae1-52dd40f3768d/sold, https://alt.xyz/itm/55863cda-3406-49b2-aed0-0a5d750876c9/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $171
+- **PSA 10**: 4 sales, newest 2026-01-27 at $178
+- **PSA 9**: 5 sales, newest 2026-10-18 at $171
+- **PSA 8**: 1 sale, newest 2024-09-08 at $17
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Aegislash #43
 `aegislash-japanese-rage-of-broken-heavens-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/6d2eb7d1-ed79-4a3a-a807-ce2064c24eab/sold
