@@ -13162,3 +13162,5 @@ mario-luigi-pikachu-center-playing-card | ONEREAD-DONE | 2026-12-23 | replaced 4
 charizard-ex-evolutions-12 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 332 from Alt; pop 45 grades
 gengar-japanese-starter-pack-26 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 8 grades
 greninja-break-world-championships-promo-41 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 17 grades
+pikachu-japanese-promo-206 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 23 grades
+lugia-break-japanese-awakening-psychic-king-1st-edition-59 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades

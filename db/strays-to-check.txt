@@ -3364,3 +3364,6 @@ ponyta-evolutions-reverse-holo-19 | PSA 6 | $2 | 2026-11-08 | Alt-reported eBay 
 mario-luigi-pikachu-center-playing-card | PSA 10 | $71 | 2024-11-02 | Alt-reported eBay (auction) | grade median $300 | OPEN
 charizard-ex-evolutions-12 | BGS 9.5 | $10 | 2024-06-20 | Alt-reported eBay (auction) | grade median $47 | OPEN
 charizard-ex-evolutions-12 | CGC 6 | $2 | 2023-09-10 | Alt-reported eBay (auction) | grade median $12 | OPEN
+pikachu-japanese-promo-206 | CGC 10 | $21 | 2025-04-27 | Alt-reported eBay (auction) | grade median $136 | OPEN
+pikachu-japanese-promo-206 | CGC 10 | $23 | 2025-02-20 | Alt-reported eBay (auction) | grade median $136 | OPEN
+pikachu-japanese-promo-206 | CGC Pristine 10 | $53 | 2024-09-23 | Alt-reported eBay (auction) | grade median $236 | OPEN

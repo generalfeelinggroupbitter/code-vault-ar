@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519145 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519246 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103219,9 +103219,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-29 at $185
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Lugia Break #59
-`lugia-break-japanese-awakening-psychic-king-1st-edition-59` · checked 2026-12-22 · https://alt.xyz/itm/d7025ba2-0cac-420d-b9bd-d994d571303f/sold
+`lugia-break-japanese-awakening-psychic-king-1st-edition-59` · checked 2026-12-23 · https://alt.xyz/itm/d7025ba2-0cac-420d-b9bd-d994d571303f/sold, https://alt.xyz/itm/7e5b64d3-1ccb-4276-b7b5-16bfafed59a5/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-16 at $425
+- **PSA 10**: 16 sales, newest 2026-12-16 at $425
+- **PSA 9**: 15 sales, newest 2026-12-13 at $60
+- **PSA 8**: 4 sales, newest 2026-10-21 at $70
+- **PSA 7**: 3 sales, newest 2026-09-21 at $68
+- **PSA 3**: 1 sale, newest 2026-05-24 at $18
+- **CGC 10**: 1 sale, newest 2024-11-20 at $46
+- **BGS 10**: 1 sale, newest 2026-04-25 at $750
+- **BGS 9.5**: 1 sale, newest 2021-10-28 at $35
+- **CGC Pristine 10**: 4 sales, newest 2026-06-21 at $725
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese M Altaria Ex #84
 `m-altaria-ex-japanese-awakening-psychic-king-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/2f7dee49-2cd8-4bdd-8843-28ebdfd6317e/sold
@@ -110374,11 +110382,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-30 at $161
 
 ## 2016 Pokémon XY Promo Japanese Pokémon Center Pikachu #206
-`pikachu-japanese-promo-206` · checked 2026-12-22 · https://alt.xyz/itm/ceafc6eb-b164-4c85-928e-c2e41f978244/sold
+`pikachu-japanese-promo-206` · checked 2026-12-23 · https://alt.xyz/itm/ceafc6eb-b164-4c85-928e-c2e41f978244/sold, https://alt.xyz/itm/140ffb6b-4701-40c0-b932-a2c403a20f49/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $470
-- **PSA 9**: 2 sales, newest 2026-10-29 at $159
-- **CGC 10**: 1 sale, newest 2026-10-11 at $222
+- **PSA 9**: 16 sales, newest 2026-12-08 at $105
+- **PSA 8**: 11 sales, newest 2026-12-20 at $61
+- **PSA 7**: 2 sales, newest 2026-06-21 at $47
+- **PSA 6**: 2 sales, newest 2026-06-13 at $64
+- **CGC 10**: 16 sales, newest 2026-10-11 at $222
+- **CGC 9.5**: 2 sales, newest 2026-02-26 at $289
+- **CGC 9**: 2 sales, newest 2025-06-28 at $35
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $72
+- **BGS 10**: 7 sales, newest 2026-04-19 at $761
+- **BGS 9.5**: 1 sale, newest 2024-02-11 at $39
+- **CGC Pristine 10**: 12 sales, newest 2026-12-19 at $305
 
 ## 2016 Pokémon XY Promo Japanese Premium Champion Pack Jirachi #235XYP
 `jirachi-japanese-promo-235` · checked 2026-12-23 · https://alt.xyz/itm/a40fb45d-ac6f-4365-812d-afa64d2d079b/sold, https://alt.xyz/itm/3c84120e-a0a0-4bf3-8aa1-b3d35b51092d/sold
