@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467243 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467293 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94565,10 +94565,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-24 at $5
 
 ## 2015 Origins Pokémon XY Ancient Reverse Foil Registeel #51
-`registeel-origins-reverse-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/46a36736-d22d-409f-b67e-7eaa043785a3/sold
+`registeel-origins-reverse-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/46a36736-d22d-409f-b67e-7eaa043785a3/sold, https://alt.xyz/itm/35b77e6e-2158-4143-be6a-2caf6613e69c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $960
-- **PSA 9**: 2 sales, newest 2026-11-22 at $129
+- **PSA 10**: 5 sales, newest 2026-12-04 at $960
+- **PSA 9**: 3 sales, newest 2026-11-22 at $129
+- **PSA 8**: 1 sale, newest 2025-07-30 at $12
+- **PSA 7**: 1 sale, newest 2026-10-03 at $21
+- **CGC 9**: 2 sales, newest 2026-09-08 at $10
 
 ## 2015 Origins Pokémon XY Ancient Volcarona-Reverse Foil #18
 `volcarona-reverse-foil-origins-reverse-holo-18` · checked 2026-12-22 · https://alt.xyz/itm/4aa32a53-92ad-4886-ab8a-643270b66b0a/sold, https://alt.xyz/itm/f654fa32-77d1-4b2a-b512-3173bfe4b794/sold
@@ -95003,12 +95006,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-01 at $61
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition Mewtwo Ex #062
-`mewtwo-ex-japanese-blue-shock-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/c3c6365b-837e-4574-90e8-6d7c4b7b4ea4/sold
+`mewtwo-ex-japanese-blue-shock-1st-edition-62` · checked 2026-12-22 · https://alt.xyz/itm/c3c6365b-837e-4574-90e8-6d7c4b7b4ea4/sold, https://alt.xyz/itm/7b9b2508-bc3a-4a6f-87d2-7d26a93f68a7/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-10 at $833
-- **PSA 9**: 2 sales, newest 2026-11-26 at $325
-- **PSA 8**: 2 sales, newest 2026-11-26 at $138
-- **PSA 6**: 1 sale, newest 2026-10-20 at $190
+- **PSA 10**: 16 sales, newest 2026-12-10 at $833
+- **PSA 9**: 15 sales, newest 2026-11-26 at $325
+- **PSA 8**: 9 sales, newest 2026-11-26 at $138
+- **PSA 6**: 3 sales, newest 2026-10-20 at $190
+- **CGC 10**: 4 sales, newest 2025-12-30 at $230
+- **CGC 8.5**: 1 sale, newest 2026-03-01 at $102
+- **BGS 10**: 2 sales, newest 2024-06-21 at $290
+- **BGS 9.5**: 1 sale, newest 2026-04-29 at $457
+- **BGS 8.5**: 1 sale, newest 2024-10-07 at $115
+- **BGS Black Label 10**: 1 sale, newest 2025-09-28 at $3,206
+- **CGC 7.5**: 1 sale, newest 2025-03-23 at $52
+- **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $1,425
 
 ## 2015 Pokémon Breakthrough Giovanni's Scheme #162
 `giovannis-scheme-breakthrough-162` · checked 2026-12-20 · https://alt.xyz/itm/f582764d-0ac1-43b6-89dd-d000de15737e/sold
