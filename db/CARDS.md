@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 514505 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 514650 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105048,9 +105048,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-15 at $252
 
 ## 2016 Pokémon XY Black Star Promo Break Evolution Box Ho-Oh Break #XY154
-`ho-oh-break-star-promo-xy154` · checked 2026-12-22 · https://alt.xyz/itm/1bc08426-74e8-4bbf-a431-47b4a3a04cfd/sold
+`ho-oh-break-star-promo-xy154` · checked 2026-12-23 · https://alt.xyz/itm/1bc08426-74e8-4bbf-a431-47b4a3a04cfd/sold, https://alt.xyz/itm/54cd3250-de7e-45d4-8fe6-0b5f9f00f141/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-22 at $1,200
+- **PSA 10**: 1 sale, newest 2023-02-15 at $305
+- **PSA 9**: 15 sales, newest 2026-11-22 at $1,200
+- **PSA 8**: 10 sales, newest 2026-09-22 at $100
+- **PSA 7**: 5 sales, newest 2026-07-27 at $99
+- **PSA 6**: 7 sales, newest 2026-09-26 at $23
+- **PSA 5**: 5 sales, newest 2026-12-03 at $15
+- **PSA 1**: 1 sale, newest 2025-09-02 at $54
+- **CGC 9**: 1 sale, newest 2026-09-03 at $125
+- **CGC 7**: 2 sales, newest 2025-02-16 at $17
+- **CGC 6.5**: 2 sales, newest 2026-12-15 at $60
+- **CGC Authentic**: 1 sale, newest 2026-04-27 at $24
 
 ## 2016 Pokémon XY Black Star Promo Break Evolution Box Lugia Holo #XY156
 `lugia-holo-star-promo-holo-xy156` · checked 2026-12-23 · https://alt.xyz/itm/7a6b9859-8ed3-4a76-81ee-b95e48efdd21/sold, https://alt.xyz/itm/50641a1b-98c8-4ff6-8b89-1aac769cd244/sold
@@ -108287,9 +108297,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-10 at $2,000
 
 ## 2016 Pokémon XY Fates Collide Holo Kingdra Ex #73
-`kingdra-ex-fates-collide-holo-73` · checked 2026-12-22 · https://alt.xyz/itm/d4731457-0d58-47a0-95b7-50b6adf3191e/sold
+`kingdra-ex-fates-collide-holo-73` · checked 2026-12-23 · https://alt.xyz/itm/d4731457-0d58-47a0-95b7-50b6adf3191e/sold, https://alt.xyz/itm/6f5c7fd2-bba2-4d86-8db6-599b55bc0ae2/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $435
+- **PSA 10**: 14 sales, newest 2026-11-29 at $435
+- **PSA 9**: 16 sales, newest 2026-11-08 at $25
+- **PSA 8**: 15 sales, newest 2026-10-10 at $40
+- **PSA 7**: 14 sales, newest 2026-11-09 at $32
+- **PSA 6**: 5 sales, newest 2026-11-30 at $21
+- **PSA 5**: 4 sales, newest 2026-11-26 at $31
+- **PSA 4**: 1 sale, newest 2026-07-26 at $25
+- **CGC 10**: 5 sales, newest 2026-09-22 at $59
+- **CGC 9**: 6 sales, newest 2026-11-08 at $16
+- **CGC 8.5**: 9 sales, newest 2026-10-15 at $20
+- **CGC 8**: 7 sales, newest 2026-11-17 at $18
+- **CGC 7**: 1 sale, newest 2024-11-25 at $8
+- **BGS 9.5**: 3 sales, newest 2024-05-05 at $29
+- **BGS 8.5**: 1 sale, newest 2026-05-10 at $37
+- **CGC 6**: 2 sales, newest 2025-09-14 at $7
+- **CGC Authentic**: 3 sales, newest 2026-09-26 at $15
 
 ## 2016 Pokémon XY Fates Collide Holo Mew #29
 `mew-fates-collide-holo-29` · checked 2026-12-23 · https://alt.xyz/itm/474e9f52-6a00-4c81-94f1-f3753b2f2a5f/sold, https://alt.xyz/itm/0e1a125e-0c22-4469-ba9d-cddd125bc776/sold

@@ -3315,3 +3315,6 @@ m-blastoise-ex-evolutions-102 | CGC 8 | $11 | 2026-11-02 | Alt-reported eBay (au
 m-blastoise-ex-evolutions-102 | PSA 5 | $8 | 2024-07-01 | Alt-reported eBay (auction) | grade median $38 | OPEN
 m-blastoise-ex-evolutions-102 | PSA 4 | $5 | 2022-05-21 | Alt-reported eBay (best offer) | grade median $32 | OPEN
 m-altaria-ex-fates-collide-121 | BGS 9 | $5 | 2025-09-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $45 | OPEN
+ho-oh-break-star-promo-xy154 | PSA 8 | $12 | 2023-05-04 | Alt-reported eBay (auction) | grade median $54 | OPEN
+kingdra-ex-fates-collide-holo-73 | PSA 5 | $5 | 2024-06-29 | Alt-reported eBay (auction) | grade median $22 | OPEN
+kingdra-ex-fates-collide-holo-73 | CGC 8.5 | $1 | 2023-12-10 | Alt-reported eBay (auction) | grade median $10 | OPEN

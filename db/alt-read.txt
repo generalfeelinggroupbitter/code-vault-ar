@@ -13085,3 +13085,5 @@ m-blastoise-ex-evolutions-102 | ONEREAD-DONE | 2026-12-23 | replaced 46 sales (l
 m-altaria-ex-fates-collide-121 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 117 from Alt; pop 33 grades
 m-scizor-ex-breakpoint-77 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 32 grades
 trade-please-japanese-promo-282 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 16 grades
+ho-oh-break-star-promo-xy154 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 22 grades
+kingdra-ex-fates-collide-holo-73 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 29 grades
