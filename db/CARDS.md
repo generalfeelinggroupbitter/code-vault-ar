@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 488827 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 488907 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50351,10 +50351,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $168
 
 ## 2008 Diamond & Pearl Promos Japanese Cry From the Mysterious Temple of Anger Special Pack Gliscor #108
-`gliscor-japanese-promo-108` · checked 2026-12-16 · -
+`gliscor-japanese-promo-108` · checked 2026-12-22 · https://alt.xyz/itm/6d64adcb-7ded-4bfc-a2e3-0a70ed4f0339/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-01 at $968
-- **PSA 9**: 2 sales, newest 2026-12-10 at $50
+- **PSA 10**: 15 sales, newest 2026-10-01 at $968
+- **PSA 9**: 11 sales, newest 2026-12-10 at $50
+- **PSA 8**: 4 sales, newest 2026-08-01 at $31
+- **PSA 6**: 1 sale, newest 2026-08-08 at $18
+- **CGC 9**: 4 sales, newest 2026-10-25 at $19
+- **CGC 8**: 1 sale, newest 2024-04-29 at $9
 
 ## 2008 Diamond & Pearl Promos Japanese Meiji Chocolate Munchlax #91
 `munchlax-japanese-promo-91` · checked 2026-12-19 · https://alt.xyz/itm/72643b9a-fd3b-4fca-a5a2-4795ef23d777/sold
@@ -50414,12 +50418,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-08-30 at $38
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Ampharos #36
-`ampharos-japanese-galactics-conquest-1st-edition-holo-36` · checked 2026-12-16 · -
+`ampharos-japanese-galactics-conquest-1st-edition-holo-36` · checked 2026-12-22 · https://alt.xyz/itm/ce02b233-2234-4a3f-8f6c-5fe9f1c5fc77/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $660
-- **PSA 7**: 1 sale, newest 2026-11-27 at $60
-- **CGC 10**: 1 sale, newest 2026-11-18 at $130
-- **CGC 8.5**: 1 sale, newest 2026-10-08 at $55
+- **PSA 10**: 16 sales, newest 2026-12-21 at $810
+- **PSA 9**: 15 sales, newest 2026-09-08 at $81
+- **PSA 8**: 2 sales, newest 2025-07-31 at $40
+- **PSA 7**: 3 sales, newest 2026-11-27 at $60
+- **PSA 6**: 1 sale, newest 2025-10-18 at $21
+- **CGC 10**: 3 sales, newest 2026-11-18 at $130
+- **CGC 9**: 1 sale, newest 2025-03-09 at $20
+- **CGC 8.5**: 4 sales, newest 2026-10-08 at $55
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 5**: 1 sale, newest 2026-08-02 at $12
+- **CGC 6.5**: 3 sales, newest 2025-03-17 at $10
+- **CGC Authentic**: 2 sales, newest 2025-09-21 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-12-14 at $450
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Blaziken #22
 `blaziken-japanese-galactics-conquest-1st-edition-holo-22` · checked 2026-12-16 · https://alt.xyz/itm/272d2044-6434-4157-9a10-e7fad7cb1863/sold
