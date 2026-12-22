@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470048 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470123 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94605,10 +94605,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-11-21 at $8
 
 ## 2015 Pokémon Ancient Origins Kyurem Ex #25
-`kyurem-ex-ancient-origins-25` · checked 2026-12-20 · https://alt.xyz/itm/6b1f0570-b7c0-4d8c-a02c-3cbd24c3b139/sold
+`kyurem-ex-ancient-origins-25` · checked 2026-12-22 · https://alt.xyz/itm/6b1f0570-b7c0-4d8c-a02c-3cbd24c3b139/sold, https://alt.xyz/itm/a2eec4aa-3ad8-4583-bcaa-7b240dbfee38/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $595
-- **PSA 9**: 2 sales, newest 2026-10-14 at $75
+- **PSA 10**: 15 sales, newest 2026-11-26 at $595
+- **PSA 9**: 16 sales, newest 2026-10-14 at $75
+- **PSA 8**: 13 sales, newest 2026-11-15 at $25
+- **PSA 7**: 2 sales, newest 2026-04-09 at $10
+- **CGC 10**: 6 sales, newest 2026-03-06 at $100
+- **CGC 9**: 4 sales, newest 2026-09-07 at $22
+- **CGC 8.5**: 1 sale, newest 2026-12-08 at $18
+- **BGS 9.5**: 1 sale, newest 2022-11-13 at $29
+- **BGS 9**: 2 sales, newest 2022-10-24 at $18
+- **CGC 7.5**: 3 sales, newest 2026-07-10 at $11
+- **CGC Authentic**: 2 sales, newest 2026-12-14 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-10-23 at $100
+- **SGC 10**: 1 sale, newest 2023-05-07 at $40
 
 ## 2015 Pokémon Ancient Origins M Sceptile Ex #8
 `m-sceptile-ex-ancient-origins-8` · checked 2026-12-20 · https://alt.xyz/itm/946d32a4-588d-4443-9a50-31d8fd296c26/sold
@@ -96827,11 +96838,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 3 sales, newest 2026-04-17 at $585
 
 ## 2015 Pokémon XY Ancient Origins Promo Jumbo Shiny Ex Box M Rayquaza Ex #98
-`m-rayquaza-ex-ancient-origins-promo-98` · checked 2026-12-20 · https://alt.xyz/itm/3ec869be-cafa-4393-91fd-d42404551783/sold
+`m-rayquaza-ex-ancient-origins-promo-98` · checked 2026-12-22 · https://alt.xyz/itm/3ec869be-cafa-4393-91fd-d42404551783/sold, https://alt.xyz/itm/fb9f078e-904c-48d7-acdf-a786900ce3b2/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $800
-- **PSA 6**: 1 sale, newest 2026-12-15 at $100
+- **PSA 9**: 6 sales, newest 2026-09-30 at $800
+- **PSA 8**: 1 sale, newest 2022-02-27 at $38
+- **PSA 7**: 5 sales, newest 2026-08-23 at $234
+- **PSA 6**: 2 sales, newest 2026-12-15 at $100
 - **PSA 5**: 1 sale, newest 2026-12-05 at $100
+- **PSA 3**: 1 sale, newest 2025-12-17 at $30
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Entei #15
 `entei-ancient-origins-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/430f1c8b-3612-4661-8768-c97bd7dafcd4/sold, https://alt.xyz/itm/285d98ce-2681-42ab-b232-1eff0d42fd27/sold

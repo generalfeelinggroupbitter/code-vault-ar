@@ -32,14 +32,155 @@
    "g": "PSA 9",
    "usd": 800,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 7",
+   "usd": 234,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "PSA 7",
+   "usd": 173,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-06-10",
+   "g": "PSA 7",
+   "usd": 700,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-09",
+   "g": "PSA 9",
+   "usd": 682,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "PSA 9",
+   "usd": 660,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-17",
+   "g": "PSA 3",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-11-12",
+   "g": "PSA 7",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-06-11",
+   "g": "PSA 6",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-05-07",
+   "g": "PSA 9",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-12-01",
+   "g": "PSA 9",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-09-04",
+   "g": "PSA 7",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2022-02-27",
+   "g": "PSA 8",
+   "usd": 38,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/3ec869be-cafa-4393-91fd-d42404551783/sold"
+  "https://alt.xyz/itm/3ec869be-cafa-4393-91fd-d42404551783/sold",
+  "https://alt.xyz/itm/fb9f078e-904c-48d7-acdf-a786900ce3b2/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "PSA 10",
+   6
+  ],
+  [
+   "PSA 9",
+   12
+  ],
+  [
+   "PSA 8",
+   12
+  ],
+  [
+   "PSA 7",
+   10
+  ],
+  [
+   "PSA 6",
+   10
+  ],
+  [
+   "PSA 5",
+   10
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   5
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "CGC 8",
+   3
+  ],
+  [
+   "CGC 7.5",
+   4
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 4.5",
+   1
+  ]
+ ]
 }

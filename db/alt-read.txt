@@ -12199,3 +12199,5 @@ sharpedo-ex-primal-clash-91 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (las
 hydreigon-ex-japanese-emerald-break-1st-edition-84 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 6 grades
 sceptile-ex-ancient-origins-7 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 26 grades
 groudon-star-promo-holo-xy52 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 23 grades
+m-rayquaza-ex-ancient-origins-promo-98 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
+kyurem-ex-ancient-origins-25 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 27 grades
