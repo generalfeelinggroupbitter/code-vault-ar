@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 464477 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 464615 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96546,13 +96546,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $1,350
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Gyarados #20
-`gyarados-ancient-origins-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/35a964f3-a477-4524-82b5-ad482199b713/sold
+`gyarados-ancient-origins-reverse-holo-20` · checked 2026-12-22 · https://alt.xyz/itm/35a964f3-a477-4524-82b5-ad482199b713/sold, https://alt.xyz/itm/0e845a01-af87-42ff-80b0-cbe573e04b01/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $3,960
-- **PSA 9**: 7 sales, newest 2026-12-10 at $220
-- **PSA 8**: 2 sales, newest 2026-11-19 at $118
-- **PSA 7**: 1 sale, newest 2026-11-16 at $85
+- **PSA 10**: 16 sales, newest 2026-11-08 at $3,960
+- **PSA 9**: 15 sales, newest 2026-12-10 at $220
+- **PSA 8**: 7 sales, newest 2026-11-19 at $118
+- **PSA 7**: 5 sales, newest 2026-11-16 at $85
+- **PSA 6**: 1 sale, newest 2026-04-08 at $13
+- **CGC 10**: 1 sale, newest 2025-03-09 at $43
+- **CGC 9.5**: 1 sale, newest 2026-01-18 at $22
 - **CGC 9**: 1 sale, newest 2026-10-22 at $69
+- **CGC 8.5**: 1 sale, newest 2026-07-12 at $12
+- **CGC 8**: 3 sales, newest 2026-12-13 at $17
+- **BGS 9**: 1 sale, newest 2026-09-13 at $100
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $11
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $10
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Gyarados #21
 `gyarados-ancient-origins-reverse-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/7f4d8430-ccba-4152-96d0-0f4f53330e77/sold
@@ -99224,16 +99232,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2024-07-07 at $13
 
 ## 2015 Pokémon XY Roaring Skies M Latios Ex #59
-`m-latios-ex-roaring-skies-59` · checked 2026-12-20 · https://alt.xyz/itm/0a650c50-65b0-4d42-8e4f-d4470f85c193/sold
+`m-latios-ex-roaring-skies-59` · checked 2026-12-22 · https://alt.xyz/itm/0a650c50-65b0-4d42-8e4f-d4470f85c193/sold, https://alt.xyz/itm/60a38c21-fa8e-4938-9e34-9de5ade19cca/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $2,160
-- **PSA 9**: 12 sales, newest 2026-12-13 at $185
-- **PSA 8**: 6 sales, newest 2026-12-03 at $55
-- **PSA 7**: 1 sale, newest 2026-11-15 at $66
-- **PSA 6**: 1 sale, newest 2026-10-13 at $60
-- **CGC 9**: 1 sale, newest 2026-10-25 at $80
-- **CGC 8.5**: 1 sale, newest 2026-10-15 at $95
-- **BGS 9.5**: 1 sale, newest 2026-10-08 at $1,590
+- **PSA 10**: 16 sales, newest 2026-11-15 at $2,160
+- **PSA 9**: 14 sales, newest 2026-12-13 at $185
+- **PSA 8**: 15 sales, newest 2026-12-03 at $55
+- **PSA 7**: 16 sales, newest 2026-11-15 at $66
+- **PSA 6**: 11 sales, newest 2026-10-13 at $60
+- **PSA 5**: 3 sales, newest 2026-11-30 at $16
+- **PSA 4**: 2 sales, newest 2026-02-12 at $12
+- **PSA 1**: 2 sales, newest 2026-07-02 at $70
+- **CGC 10**: 2 sales, newest 2025-01-09 at $108
+- **CGC 9**: 8 sales, newest 2026-10-25 at $80
+- **CGC 8.5**: 16 sales, newest 2026-12-12 at $35
+- **CGC 8**: 2 sales, newest 2024-12-05 at $10
+- **CGC 7**: 1 sale, newest 2025-11-30 at $38
+- **BGS 9.5**: 4 sales, newest 2026-10-08 at $1,590
+- **CGC 6**: 2 sales, newest 2026-09-03 at $20
+- **CGC 7.5**: 2 sales, newest 2026-04-10 at $20
+- **CGC Authentic**: 3 sales, newest 2026-11-18 at $17
+- **PSA 8.5**: 1 sale, newest 2025-12-02 at $47
+- **PSA Authentic**: 2 sales, newest 2025-03-31 at $76
+- **SGC 9**: 2 sales, newest 2026-12-21 at $90
 
 ## 2015 Pokémon XY Roaring Skies M Rayquaza Ex #105
 `m-rayquaza-ex-roaring-skies-105` · checked 2026-12-22 · https://alt.xyz/itm/a3d0b51c-fbed-4d4f-a751-e4a04d9ec9e9/sold, https://alt.xyz/itm/00a0ea2f-ad7d-4949-bac4-66cc7b2eac2c/sold
