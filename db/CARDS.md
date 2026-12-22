@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478642 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478701 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94624,9 +94624,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-04-01 at $16
 
 ## 2015 Omega Ruby Deck (Primal Groudon On Back) - Japanese Jigglypuff #7Â§
-`jigglypuff-japanese-omega-ruby-deck-primal-groudon-on-back-7` · checked 2026-12-20 · https://alt.xyz/itm/dbf43bf1-7c31-43b3-b581-786887046726/sold
+`jigglypuff-japanese-omega-ruby-deck-primal-groudon-on-back-7` · checked 2026-12-22 · https://alt.xyz/itm/dbf43bf1-7c31-43b3-b581-786887046726/sold, https://alt.xyz/itm/fec3bb9c-049d-4035-8ded-b923f0f2b3fa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $90
+- **PSA 10**: 8 sales, newest 2026-11-01 at $90
+- **PSA 9**: 1 sale, newest 2026-09-07 at $55
+- **CGC 10**: 2 sales, newest 2026-05-03 at $12
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $49
 
 ## 2015 Origins Pokémon XY Ancient Reverse Foil Eevee #63
 `eevee-origins-reverse-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/f304e0d5-6c7f-4f43-9565-9bbaf6989c9b/sold, https://alt.xyz/itm/87dab77a-d1e0-44b0-8df3-52ff3f10609f/sold
@@ -101219,10 +101223,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-08-09 at $875
 
 ## 2015 Pokémon XY Rayquaza Mega Battle Mega Pack Blaziken Ex #127XYP
-`blaziken-ex-rayquaza-mega-battle-mega-pack-127` · checked 2026-12-20 · https://alt.xyz/itm/c252166d-1378-4aca-aa96-49c0125d296b/sold
+`blaziken-ex-rayquaza-mega-battle-mega-pack-127` · checked 2026-12-22 · https://alt.xyz/itm/c252166d-1378-4aca-aa96-49c0125d296b/sold, https://alt.xyz/itm/32082790-d148-45fd-b492-1c88bdb941bd/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-18 at $65
-- **CGC 9**: 1 sale, newest 2026-11-01 at $65
+- **PSA 10**: 15 sales, newest 2026-11-18 at $65
+- **PSA 9**: 11 sales, newest 2026-12-02 at $35
+- **PSA 7**: 2 sales, newest 2026-09-29 at $15
+- **PSA 6**: 2 sales, newest 2026-06-30 at $10
+- **PSA 5**: 1 sale, newest 2022-12-30 at $6
+- **CGC 10**: 4 sales, newest 2026-09-29 at $39
+- **CGC 9**: 4 sales, newest 2026-11-01 at $65
+- **CGC 8.5**: 1 sale, newest 2026-03-12 at $11
+- **CGC 8**: 1 sale, newest 2026-02-09 at $9
+- **CGC 7**: 1 sale, newest 2025-11-11 at $13
+- **CGC 6.5**: 1 sale, newest 2026-03-12 at $2
+- **CGC 7.5**: 1 sale, newest 2026-03-19 at $10
+- **CGC Authentic**: 4 sales, newest 2026-10-27 at $7
+- **CGC Pristine 10**: 9 sales, newest 2026-01-18 at $37
 
 ## 2015 Pokémon XY Rayquaza Mega Battle Mega Pack Voucher Exchange Mega Blaziken Ex #138XYP
 `mega-blaziken-ex-rayquaza-battle-pack-voucher-exchange-138` · checked 2026-12-22 · https://alt.xyz/itm/66f22269-cd54-422e-8daa-1b83a00247f1/sold, https://alt.xyz/itm/3da764ff-00da-4c8c-b8e4-2fc137ce5a82/sold
