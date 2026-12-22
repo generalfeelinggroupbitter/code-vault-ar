@@ -2957,3 +2957,6 @@ trevenant-ex-primal-clash-145 | PSA 7 | $7 | 2024-01-22 | Alt-reported eBay (auc
 chesnaught-break-japanese-red-flash-1st-edition-6 | PSA 10 | $10 | 2022-10-10 | Alt-reported eBay (auction) | grade median $51 | OPEN
 togekiss-roaring-skies-holo-46 | PSA 8 | $3 | 2024-11-30 | Alt-reported eBay (auction) | grade median $18 | OPEN
 zoroark-breakthrough-holo-91 | PSA 9 | $4 | 2023-12-03 | Alt-reported eBay (auction) | grade median $32 | OPEN
+raikou-breakthrough-cosmos-55 | PSA 9 | $8 | 2023-11-05 | Alt-reported eBay (auction) | grade median $49 | OPEN
+raikou-breakthrough-cosmos-55 | PSA 9 | $11 | 2023-05-21 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $49 | OPEN
+raikou-breakthrough-cosmos-55 | PSA 7 | $2 | 2022-02-28 | Alt-reported eBay (auction) | grade median $10 | OPEN

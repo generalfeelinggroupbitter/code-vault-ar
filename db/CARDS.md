@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478387 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478457 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95485,9 +95485,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2024-06-11 at $26
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Seismitoad Ex #010
-`seismitoad-ex-japanese-card-game-m-master-deck-speed-style-build-box-10` · checked 2026-12-20 · https://alt.xyz/itm/d0a6c934-f936-475b-8b74-7636a12cd30e/sold
+`seismitoad-ex-japanese-card-game-m-master-deck-speed-style-build-box-10` · checked 2026-12-22 · https://alt.xyz/itm/d0a6c934-f936-475b-8b74-7636a12cd30e/sold, https://alt.xyz/itm/61073d16-2818-48c7-a345-aca33895f444/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $100
+- **PSA 10**: 5 sales, newest 2026-10-20 at $100
+- **CGC Pristine 10**: 8 sales, newest 2026-10-17 at $120
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Treecko #001
 `treecko-japanese-card-game-m-master-deck-speed-style-build-box-1` · checked 2026-12-22 · https://alt.xyz/itm/0a9fd0c2-da84-497d-b14c-05c743e9abfa/sold, https://alt.xyz/itm/0af5d616-64d2-4be5-aa2f-4a425fbd64c7/sold
@@ -98748,10 +98749,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-04-21 at $5
 
 ## 2015 Pokémon XY Breakthrough Cosmos-Sun & Moon Guardians Rising Blister Raikou #55
-`raikou-breakthrough-cosmos-55` · checked 2026-12-20 · https://alt.xyz/itm/66a81094-0bf3-4891-8250-90d5b14e2aed/sold
+`raikou-breakthrough-cosmos-55` · checked 2026-12-22 · https://alt.xyz/itm/66a81094-0bf3-4891-8250-90d5b14e2aed/sold, https://alt.xyz/itm/660df58d-dd72-492c-9094-aff8f8def4f9/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-16 at $96
-- **PSA 7**: 1 sale, newest 2026-10-26 at $50
+- **PSA 10**: 9 sales, newest 2026-07-25 at $367
+- **PSA 9**: 16 sales, newest 2026-11-18 at $100
+- **PSA 8**: 5 sales, newest 2026-11-29 at $35
+- **PSA 7**: 12 sales, newest 2026-07-17 at $20
+- **PSA 6**: 6 sales, newest 2026-11-30 at $75
+- **CGC 9**: 2 sales, newest 2026-08-01 at $54
+- **CGC 8.5**: 2 sales, newest 2026-08-11 at $25
+- **CGC 8**: 1 sale, newest 2026-11-29 at $14
+- **CGC 7**: 3 sales, newest 2026-10-04 at $11
+- **BGS 9.5**: 1 sale, newest 2021-07-07 at $50
+- **BGS 9**: 2 sales, newest 2024-12-22 at $55
+- **CGC 3**: 1 sale, newest 2025-01-10 at $8
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $6
+- **CGC 7.5**: 1 sale, newest 2025-07-20 at $10
 
 ## 2015 Pokémon XY Breakthrough Cosmos-Sun & Moon Two Pack Blister Typhlosion #20
 `typhlosion-breakthrough-cosmos-20` · checked 2026-12-22 · https://alt.xyz/itm/7e693ed5-a3f6-4a64-b195-5255f57d2917/sold, https://alt.xyz/itm/696b8603-a4b2-4ac9-8f54-752fdfe72541/sold
