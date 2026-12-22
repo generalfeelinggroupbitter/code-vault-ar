@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 491493 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 491650 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106595,11 +106595,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-14 at $250
 
 ## 2016 Pokémon XY Promo 20th Anniversary Festa Participation Prize Japanese Holo Pikachu #279
-`pikachu-japanese-20th-anniversary-festa-participation-prize-promo-holo-279` · checked 2026-12-22 · https://alt.xyz/itm/334a89a7-595a-440a-9c15-e76dd3de274d/sold
+`pikachu-japanese-20th-anniversary-festa-participation-prize-promo-holo-279` · checked 2026-12-23 · https://alt.xyz/itm/334a89a7-595a-440a-9c15-e76dd3de274d/sold, https://alt.xyz/itm/561eb7a4-ec10-4006-9298-5d1799f4ea7f/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-10 at $30,000
-- **PSA 9**: 3 sales, newest 2026-12-03 at $18,500
-- **BGS 9.5**: 1 sale, newest 2026-10-15 at $17,815
+- **PSA 9**: 13 sales, newest 2026-12-03 at $18,500
+- **PSA 8**: 10 sales, newest 2026-08-13 at $16,100
+- **PSA 7**: 3 sales, newest 2024-08-15 at $2,351
+- **PSA 6**: 5 sales, newest 2026-09-03 at $11,250
+- **PSA 5**: 2 sales, newest 2023-10-11 at $2,500
+- **BGS 10**: 10 sales, newest 2026-07-12 at $30,100
+- **BGS 9.5**: 11 sales, newest 2026-10-15 at $17,815
+- **BGS 9**: 1 sale, newest 2025-07-31 at $9,000
+- **BGS Black Label 10**: 1 sale, newest 2023-03-08 at $32,520
+- **PSA Authentic**: 1 sale, newest 2026-06-18 at $13,000
 
 ## 2016 Pokémon XY Promo Card Gym Japanese Holo Absol #XYP
 `absol-japanese-card-gym-promo-holo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/ba31aef8-1519-4114-ac5e-59bda121adee/sold
@@ -106754,16 +106762,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-29 at $1,758
 
 ## 2016 Pokémon XY Promo Special Box Japanese Holo Mario Pikachu #293
-`mario-pikachu-japanese-special-box-promo-holo-293` · checked 2026-12-22 · https://alt.xyz/itm/d3b1624b-5991-4888-874c-3c688a1d6f8c/sold
+`mario-pikachu-japanese-special-box-promo-holo-293` · checked 2026-12-23 · https://alt.xyz/itm/d3b1624b-5991-4888-874c-3c688a1d6f8c/sold, https://alt.xyz/itm/a33e41c2-c82c-4e72-b8d0-52873fabec0e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $7,098
-- **PSA 9**: 12 sales, newest 2026-12-20 at $4,392
-- **PSA 8**: 1 sale, newest 2026-10-11 at $3,600
-- **PSA 7**: 1 sale, newest 2026-10-31 at $3,401
-- **PSA 6**: 1 sale, newest 2026-10-05 at $2,325
-- **PSA 4**: 1 sale, newest 2026-11-24 at $2,325
-- **BGS 10**: 1 sale, newest 2026-11-07 at $9,408
-- **BBlack Label 10**: 1 sale, newest 2026-11-29 at $50,020
+- **PSA 10**: 16 sales, newest 2026-12-20 at $7,455
+- **PSA 9**: 14 sales, newest 2026-11-29 at $4,080
+- **PSA 8**: 13 sales, newest 2026-10-11 at $3,600
+- **PSA 7**: 8 sales, newest 2026-10-31 at $3,401
+- **PSA 6**: 8 sales, newest 2026-10-05 at $2,325
+- **PSA 5**: 5 sales, newest 2026-03-06 at $2,300
+- **PSA 4**: 5 sales, newest 2026-11-24 at $2,325
+- **PSA 3**: 1 sale, newest 2026-03-27 at $2,200
+- **PSA 2**: 2 sales, newest 2026-01-02 at $1,300
+- **PSA 1**: 1 sale, newest 2024-01-16 at $550
+- **CGC 10**: 7 sales, newest 2026-02-09 at $4,400
+- **CGC 9.5**: 1 sale, newest 2025-08-21 at $2,400
+- **CGC 9**: 1 sale, newest 2026-04-26 at $3,416
+- **BGS 10**: 15 sales, newest 2026-11-07 at $9,408
+- **BGS 9.5**: 13 sales, newest 2026-07-25 at $5,600
+- **BGS 9**: 8 sales, newest 2025-02-04 at $790
+- **BGS Black Label 10**: 2 sales, newest 2026-11-29 at $50,020
+- **CGC 4.5**: 1 sale, newest 2025-12-21 at $1,546
+- **CGC 6.5**: 1 sale, newest 2025-02-16 at $550
+- **CGC Pristine 10**: 11 sales, newest 2026-07-26 at $6,988
+- **PSA Authentic**: 5 sales, newest 2026-01-26 at $7,800
 
 ## 2016 Pokémon XY Promo Special Box Japanese Mario Pikachu Holo Signed Charles Martinet #295XY-P
 `charles-martinet-japanese-special-box-promo-holo-295` · checked 2026-12-22 · https://alt.xyz/itm/6fde35ee-c67a-41f6-9b7e-51ccb757e982/sold

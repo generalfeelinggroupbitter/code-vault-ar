@@ -12827,3 +12827,5 @@ poncho-wearing-pikachu-japanese-mega-charizard-special-box-promo-208 | ONEREAD-D
 pikachu-ex-star-red-blue-collection-promo-xy124 | ONEREAD-DONE | 2026-12-23 | replaced 183 sales (last 12 months + Alt's span per grade) with 347 from Alt; pop 52 grades
 pretend-team-skull-pikachu-japanese-promo-13 | ONEREAD-DONE | 2026-12-23 | replaced 49 sales (last 12 months + Alt's span per grade) with 149 from Alt; pop 34 grades
 giratina-star-promo-holo-xy184 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 29 grades
+pikachu-japanese-20th-anniversary-festa-participation-prize-promo-holo-279 | ONEREAD-DONE | 2026-12-23 | replaced 20 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 23 grades
+mario-pikachu-japanese-special-box-promo-holo-293 | ONEREAD-DONE | 2026-12-23 | replaced 34 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 35 grades
