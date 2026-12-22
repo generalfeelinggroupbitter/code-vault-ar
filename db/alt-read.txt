@@ -12564,3 +12564,4 @@ noivern-japanese-card-game-break-evolution-pack-1 | ONEREAD-DONE | 2026-12-22 | 
 starmie-japanese-red-flash-1st-edition-16 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades
 altaria-japanese-emerald-break-1st-edition-44 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
 zapdos-japanese-emerald-break-21 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 2 grades
+full-art-steven-korean-promo-58 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades

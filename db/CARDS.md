@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479485 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479488 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96265,10 +96265,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $300
 
 ## 2015 Pokémon Korean XY Promo 2015 Korean World Championships Point Exchange Prize Full Art/Steven #58
-`full-art-steven-korean-promo-58` · checked 2026-12-20 · https://alt.xyz/itm/1056ea07-ca29-45ec-905b-26c5a1177c8e/sold
+`full-art-steven-korean-promo-58` · checked 2026-12-22 · https://alt.xyz/itm/1056ea07-ca29-45ec-905b-26c5a1177c8e/sold, https://alt.xyz/itm/113b9d66-1d94-4d07-85f2-252764a17dcd/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-16 at $66
-- **PSA 8**: 1 sale, newest 2026-10-16 at $63
+- **PSA 10**: 1 sale, newest 2024-12-09 at $103
+- **PSA 9**: 2 sales, newest 2026-10-16 at $66
+- **PSA 8**: 2 sales, newest 2026-10-16 at $63
 
 ## 2015 Pokémon Legendary Shine Collection Japanese 1st Edition Black Kyurem #20
 `black-kyurem-japanese-legendary-shine-collection-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/0aa39c4f-3c3d-43dc-b0dc-89bb62713381/sold, https://alt.xyz/itm/e54d86ab-2e51-45f1-b181-9a5b14f45559/sold
