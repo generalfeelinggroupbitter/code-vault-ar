@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473539 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473619 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94768,11 +94768,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-17 at $55
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Kyurem Ex #84
-`kyurem-ex-japanese-bandit-ring-1st-edition-84` · checked 2026-12-20 · https://alt.xyz/itm/702afab7-bd86-4b36-91b1-0a68e37054cf/sold
+`kyurem-ex-japanese-bandit-ring-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/702afab7-bd86-4b36-91b1-0a68e37054cf/sold, https://alt.xyz/itm/5281d730-bb6b-4f54-a914-bf2a4c43591a/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $320
-- **PSA 8**: 2 sales, newest 2026-11-01 at $110
-- **PSA 7**: 1 sale, newest 2026-12-06 at $86
+- **PSA 10**: 16 sales, newest 2026-12-10 at $320
+- **PSA 9**: 6 sales, newest 2026-05-25 at $130
+- **PSA 8**: 3 sales, newest 2026-11-01 at $110
+- **PSA 7**: 2 sales, newest 2026-12-06 at $86
+- **CGC 10**: 1 sale, newest 2025-08-30 at $129
+- **BGS 10**: 1 sale, newest 2025-04-14 at $375
+- **CGC Pristine 10**: 2 sales, newest 2025-10-26 at $375
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Lugia Ex #92
 `lugia-ex-japanese-bandit-ring-1st-edition-92` · checked 2026-12-22 · https://alt.xyz/itm/6a63f317-852d-4544-a4f3-d52c24ec9564/sold, https://alt.xyz/itm/718309b3-6ddc-4485-b73a-0a09b642ca40/sold
@@ -99317,11 +99321,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-09-10 at $70
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition Holo Dragonite #43
-`dragonite-japanese-emerald-break-1st-edition-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/2c177f05-b0b8-41bc-919f-ccf1431e42b1/sold
+`dragonite-japanese-emerald-break-1st-edition-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/2c177f05-b0b8-41bc-919f-ccf1431e42b1/sold, https://alt.xyz/itm/50c14943-eb3f-4771-993b-9bd923c9a651/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $263
-- **PSA 9**: 5 sales, newest 2026-12-09 at $55
-- **CGC 10**: 6 sales, newest 2026-12-13 at $72
+- **PSA 10**: 14 sales, newest 2026-11-19 at $263
+- **PSA 9**: 15 sales, newest 2026-12-10 at $41
+- **PSA 8**: 11 sales, newest 2026-09-10 at $51
+- **PSA 6**: 2 sales, newest 2025-11-18 at $25
+- **CGC 10**: 14 sales, newest 2026-12-13 at $72
+- **CGC 9**: 7 sales, newest 2026-08-03 at $21
+- **CGC 7**: 1 sale, newest 2026-07-16 at $17
+- **BGS 9.5**: 1 sale, newest 2025-05-01 at $51
+- **CGC 6.5**: 1 sale, newest 2026-05-17 at $13
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $17
+- **CGC Pristine 10**: 5 sales, newest 2026-05-24 at $174
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition M Latios Ex #49
 `m-latios-ex-japanese-emerald-break-1st-edition-49` · checked 2026-12-20 · https://alt.xyz/itm/d400c290-e97a-4905-943b-a34ba0bdcd63/sold
