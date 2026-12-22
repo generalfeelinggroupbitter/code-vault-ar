@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 502036 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 502215 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104130,12 +104130,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6**: 1 sale, newest 2026-04-09 at $47
 
 ## 2016 Pokémon Sun and Moon Black Star Promo I Choose You! Ash's Pikachu #SM113
-`ashs-pikachu-star-i-choose-you-promo-sm113` · checked 2026-12-22 · https://alt.xyz/itm/ac2c092a-d87c-419d-84f7-8efa00b85708/sold
+`ashs-pikachu-star-i-choose-you-promo-sm113` · checked 2026-12-23 · https://alt.xyz/itm/ac2c092a-d87c-419d-84f7-8efa00b85708/sold, https://alt.xyz/itm/bcd52bc9-6c80-4ba8-a93f-a3292cbb5f8d/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $1,025
-- **PSA 9**: 2 sales, newest 2026-12-09 at $175
-- **PSA 7**: 1 sale, newest 2026-11-01 at $207
-- **CGC 10**: 1 sale, newest 2026-10-10 at $600
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,025
+- **PSA 9**: 16 sales, newest 2026-12-09 at $175
+- **PSA 8**: 16 sales, newest 2026-11-28 at $103
+- **PSA 7**: 15 sales, newest 2026-12-06 at $34
+- **PSA 6**: 4 sales, newest 2026-12-09 at $39
+- **PSA 5**: 2 sales, newest 2022-04-06 at $16
+- **CGC 10**: 3 sales, newest 2026-10-10 at $600
+- **CGC 9.5**: 4 sales, newest 2026-07-26 at $55
+- **CGC 9**: 10 sales, newest 2026-07-26 at $47
+- **CGC 8.5**: 16 sales, newest 2026-12-08 at $60
+- **CGC 8**: 4 sales, newest 2026-12-13 at $31
+- **CGC 6**: 1 sale, newest 2026-10-25 at $36
+- **CGC 7.5**: 4 sales, newest 2026-02-16 at $21
+- **PSA Authentic**: 4 sales, newest 2026-09-27 at $252
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Lost Thunder Prerelease Giratina #SM151
 `giratina-star-promo-prerelease-sm151` · checked 2026-12-23 · https://alt.xyz/itm/a53428b5-7f2c-4b78-80f1-0593efcf90a6/sold, https://alt.xyz/itm/d4915ecb-6731-4a17-8cf4-4332f9c9c983/sold
@@ -107454,9 +107464,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2025-06-17 at $85
 
 ## 2016 Pokémon XY Generations Radiant Collection Floette #RC18
-`floette-generations-rc18` · checked 2026-12-22 · https://alt.xyz/itm/4ed63961-6b4d-4a59-8061-bda4b6770985/sold
+`floette-generations-rc18` · checked 2026-12-23 · https://alt.xyz/itm/4ed63961-6b4d-4a59-8061-bda4b6770985/sold, https://alt.xyz/itm/a230dd3c-eca3-4975-be8b-4756518f2f89/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $2,100
+- **PSA 10**: 11 sales, newest 2026-11-19 at $2,100
+- **PSA 9**: 16 sales, newest 2026-12-15 at $60
+- **PSA 8**: 16 sales, newest 2026-08-24 at $26
+- **PSA 7**: 7 sales, newest 2026-09-08 at $50
+- **PSA 6**: 2 sales, newest 2026-09-27 at $3
+- **PSA 5**: 1 sale, newest 2026-11-13 at $19
+- **CGC 9**: 6 sales, newest 2026-12-21 at $12
+- **CGC 8.5**: 6 sales, newest 2026-12-11 at $8
+- **CGC 8**: 2 sales, newest 2026-05-31 at $8
+- **CGC 7**: 2 sales, newest 2026-11-06 at $14
+- **CGC 7.5**: 2 sales, newest 2026-08-02 at $11
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $6
+- **TAG 7.5**: 1 sale, newest 2026-08-13 at $14
 
 ## 2016 Pokémon XY Generations Radiant Collection Froslass #RC8
 `froslass-generations-rc8` · checked 2026-12-23 · https://alt.xyz/itm/5904abe9-d559-4697-bc4f-138f10bed3cb/sold, https://alt.xyz/itm/0f6dd0a4-e8e0-4e7b-94c8-5f2d818ea9e7/sold

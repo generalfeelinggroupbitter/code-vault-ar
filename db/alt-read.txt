@@ -12937,3 +12937,5 @@ pikachu-evolutions-cracked-ice-holo-35 | MACHINE-FAIL | 2026-12-23 | no exact ma
 charles-martinet-japanese-special-box-promo-holo-295 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
 m-charizard-ex-generations-holo-12 | ONEREAD-DONE | 2026-12-23 | replaced 68 sales (last 12 months + Alt's span per grade) with 287 from Alt; pop 48 grades
 umbreon-ex-japanese-awakening-psychic-king-1st-edition-82 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 21 grades
+ashs-pikachu-star-i-choose-you-promo-sm113 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 30 grades
+floette-generations-rc18 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 23 grades
