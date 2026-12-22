@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 516324 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516439 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104408,10 +104408,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-11-21 at $55
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Premium Collection Blastoise Gx #SM189
-`blastoise-gx-star-promo-sm189` · checked 2026-12-22 · https://alt.xyz/itm/a9b500bf-e985-4d9b-b09a-fc75c8a7275c/sold
+`blastoise-gx-star-promo-sm189` · checked 2026-12-23 · https://alt.xyz/itm/a9b500bf-e985-4d9b-b09a-fc75c8a7275c/sold, https://alt.xyz/itm/90805111-2fb4-47d9-af6c-4b16e2cc89f1/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-04 at $550
-- **CGC 10**: 2 sales, newest 2026-10-18 at $158
+- **PSA 10**: 13 sales, newest 2026-12-10 at $631
+- **PSA 9**: 16 sales, newest 2026-12-20 at $69
+- **PSA 8**: 15 sales, newest 2026-12-20 at $36
+- **PSA 7**: 9 sales, newest 2026-11-19 at $33
+- **PSA 6**: 7 sales, newest 2026-04-05 at $22
+- **PSA 1**: 1 sale, newest 2026-11-08 at $36
+- **CGC 10**: 15 sales, newest 2026-12-17 at $128
+- **CGC 9.5**: 4 sales, newest 2026-08-21 at $33
+- **CGC 9**: 16 sales, newest 2026-12-13 at $16
+- **CGC 8.5**: 10 sales, newest 2026-07-19 at $14
+- **CGC 8**: 5 sales, newest 2026-08-23 at $30
+- **CGC 7**: 2 sales, newest 2025-05-04 at $8
+- **BGS 10**: 1 sale, newest 2025-09-13 at $550
+- **BGS 8.5**: 2 sales, newest 2026-02-14 at $31
+- **BGS 8**: 1 sale, newest 2026-08-09 at $40
+- **CGC 2.5**: 1 sale, newest 2025-05-06 at $15
+- **CGC 6**: 1 sale, newest 2026-12-07 at $12
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $16
+- **CGC Authentic**: 1 sale, newest 2025-10-12 at $12
+- **SGC 8**: 1 sale, newest 2024-01-10 at $15
+- **SGC 9.5**: 1 sale, newest 2023-07-01 at $20
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Shining Legends Premium Powers Collection Holo Pikachu #SM81
 `pikachu-star-shining-legends-premium-powers-collection-promo-holo-sm81` · checked 2026-12-22 · https://alt.xyz/itm/350d9bb4-4715-4741-821a-75fbf65af568/sold
@@ -106161,10 +106180,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-23 at $164
 
 ## 2016 Pokémon XY Break Pokekyun Collection 1st Edition Japanese Megagardevoir Ex Rr #20
-`megagardevoir-ex-rr-japanese-break-pokekyun-collection-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/8121d26f-e93d-4132-b386-6c4ae8553d61/sold
+`megagardevoir-ex-rr-japanese-break-pokekyun-collection-1st-edition-20` · checked 2026-12-23 · https://alt.xyz/itm/8121d26f-e93d-4132-b386-6c4ae8553d61/sold, https://alt.xyz/itm/bf159471-5f9e-486d-8c31-d8534845787a/sold
 
-- **BGS 10**: 1 sale, newest 2026-09-27 at $965
-- **BGS 9.5**: 2 sales, newest 2026-12-06 at $575
+- **BGS 10**: 3 sales, newest 2026-09-27 at $965
+- **BGS 9.5**: 4 sales, newest 2026-12-06 at $575
+- **BGS Black Label 10**: 1 sale, newest 2026-08-12 at $10,356
 
 ## 2016 Pokémon XY Break Pokekyun Collection 1st Edition Japanese Swirlix #23
 `swirlix-japanese-break-pokekyun-collection-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/4d380b8f-f00a-4071-876a-78f4e23c3445/sold

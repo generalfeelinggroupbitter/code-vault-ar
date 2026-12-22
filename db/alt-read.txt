@@ -13119,3 +13119,5 @@ ninetales-ex-generations-holo-13 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales 
 m-gengar-ex-korean-premium-champion-pack-49 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
 machamp-evolutions-staff-prerelease-holo-59 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
 m-gardevoir-ex-japanese-cruel-traitor-1st-edition-57 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 7 grades
+blastoise-gx-star-promo-sm189 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 39 grades
+megagardevoir-ex-rr-japanese-break-pokekyun-collection-1st-edition-20 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 5 grades
