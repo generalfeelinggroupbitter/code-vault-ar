@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476533 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476614 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94562,10 +94562,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-14 at $61
 
 ## 2015 Emerald Break - Xy6 Japanese 1st Edition Super Rare Wally #89
-`wally-japanese-emerald-break-xy6-1st-edition-89` · checked 2026-12-20 · https://alt.xyz/itm/78993b85-7620-4deb-b78e-15f87f3997ff/sold
+`wally-japanese-emerald-break-xy6-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/78993b85-7620-4deb-b78e-15f87f3997ff/sold, https://alt.xyz/itm/af19cc2b-04b6-4e22-875a-524949f06f78/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-18 at $170
-- **PSA 9**: 1 sale, newest 2026-12-07 at $90
+- **PSA 10**: 16 sales, newest 2026-12-18 at $170
+- **PSA 9**: 15 sales, newest 2026-12-07 at $90
+- **PSA 8**: 1 sale, newest 2026-06-21 at $62
+- **CGC 10**: 1 sale, newest 2025-10-12 at $51
 
 ## 2015 Emerald Break - Xy6 Japanese Jirachi #35
 `jirachi-japanese-emerald-break-xy6-35` · checked 2026-12-22 · https://alt.xyz/itm/c5f54861-16ee-4cbd-bd99-8bbe87b81983/sold, https://alt.xyz/itm/4590556d-20a9-4516-8073-685eb267af7f/sold
@@ -100876,11 +100878,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $436
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition Houndoom Ex #9
-`houndoom-ex-japanese-red-flash-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/68dbabe9-37ee-45a0-acb8-3425e85e18db/sold
+`houndoom-ex-japanese-red-flash-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/68dbabe9-37ee-45a0-acb8-3425e85e18db/sold, https://alt.xyz/itm/1f8e4b32-7456-4473-a55a-547737cc55cc/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $75
-- **CGC 10**: 1 sale, newest 2026-10-23 at $89
+- **PSA 10**: 16 sales, newest 2026-12-03 at $75
+- **PSA 9**: 13 sales, newest 2026-11-03 at $50
+- **PSA 8**: 3 sales, newest 2026-10-13 at $24
+- **CGC 10**: 10 sales, newest 2026-10-23 at $89
+- **CGC 9.5**: 1 sale, newest 2025-03-02 at $18
+- **CGC 9**: 4 sales, newest 2026-07-06 at $26
+- **CGC 8.5**: 1 sale, newest 2026-09-29 at $15
+- **BGS 10**: 1 sale, newest 2025-12-21 at $41
 - **BGS 9.5**: 1 sale, newest 2026-11-10 at $60
+- **CGC Pristine 10**: 9 sales, newest 2026-12-01 at $113
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition M Houndoom Ex #10
 `m-houndoom-ex-japanese-red-flash-1st-edition-10` · checked 2026-12-22 · https://alt.xyz/itm/f42b6c99-1f96-48a1-b087-35b1702f0a0e/sold, https://alt.xyz/itm/ebd79145-fefe-4321-82f5-a6665154ad24/sold
