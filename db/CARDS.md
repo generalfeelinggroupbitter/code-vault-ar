@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509278 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509342 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105510,10 +105510,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8**: 1 sale, newest 2026-04-23 at $210
 
 ## 2016 Pokémon XY Black Star Promo Shiny Kalos Tin Yveltal #XY150
-`yveltal-star-promo-xy150` · checked 2026-12-22 · https://alt.xyz/itm/0d30fd66-199f-43b6-9d09-a76fc8266300/sold
+`yveltal-star-promo-xy150` · checked 2026-12-23 · https://alt.xyz/itm/0d30fd66-199f-43b6-9d09-a76fc8266300/sold, https://alt.xyz/itm/0385e9a6-088c-42c6-88c5-f9f044f1740f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-11 at $1,825
-- **PSA 9**: 4 sales, newest 2026-11-26 at $178
+- **PSA 10**: 16 sales, newest 2026-11-11 at $1,825
+- **PSA 9**: 14 sales, newest 2026-11-26 at $178
+- **PSA 8**: 9 sales, newest 2026-11-04 at $65
+- **PSA 7**: 5 sales, newest 2026-06-07 at $18
+- **PSA 6**: 4 sales, newest 2025-04-17 at $25
+- **PSA 5**: 5 sales, newest 2026-10-11 at $25
+- **PSA 2**: 1 sale, newest 2025-05-18 at $16
+- **CGC 9**: 2 sales, newest 2026-10-29 at $16
+- **CGC 8.5**: 2 sales, newest 2026-05-12 at $45
+- **CGC 8**: 3 sales, newest 2026-07-31 at $33
+- **CGC 6**: 1 sale, newest 2026-11-03 at $15
+- **PSA 8.5**: 1 sale, newest 2025-08-25 at $51
 
 ## 2016 Pokémon XY Black Star Promo Shiny Kalos Tins Zygarde Ex #XY151
 `zygarde-ex-star-promo-xy151` · checked 2026-12-22 · https://alt.xyz/itm/eb2460c0-616a-4a85-b348-1728ce435567/sold
@@ -109645,9 +109655,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $890
 
 ## 2016 World Championship Decks English Black Dragon Shuntu Sadahiro Darkrai Ex
-`darkrai-ex-world-championship-decks` · checked 2026-12-22 · https://alt.xyz/itm/0956cd0f-efed-49e3-b017-e0ee27454a4f/sold
+`darkrai-ex-world-championship-decks` · checked 2026-12-23 · https://alt.xyz/itm/0956cd0f-efed-49e3-b017-e0ee27454a4f/sold, https://alt.xyz/itm/bfb44f7e-a7ec-4d17-8acc-1c2ca42abe3d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $2,070
+- **PSA 10**: 5 sales, newest 2026-11-01 at $2,070
+- **PSA 9**: 2 sales, newest 2025-09-20 at $35
+- **PSA 8**: 3 sales, newest 2026-04-20 at $23
+- **PSA 5**: 1 sale, newest 2026-12-12 at $11
+- **PSA 4**: 1 sale, newest 2025-05-06 at $15
+- **CGC 9**: 1 sale, newest 2026-06-21 at $22
 
 ## 2016 XY & XY Break Promo Japanese Corocoro Ichiban! February 2016 Suicune #205
 `suicune-japanese-break-promo-205` · checked 2026-12-22 · https://alt.xyz/itm/f918aa0e-c619-4a91-880c-76313f065ed7/sold
