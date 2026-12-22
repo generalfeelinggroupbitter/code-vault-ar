@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469433 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469515 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95369,10 +95369,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-08 at $75
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition M Latios Ex #83
-`m-latios-ex-japanese-emerald-break-1st-edition-83` · checked 2026-12-20 · https://alt.xyz/itm/17bd9933-d4e8-4224-adec-4fb6fac19e5c/sold
+`m-latios-ex-japanese-emerald-break-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/17bd9933-d4e8-4224-adec-4fb6fac19e5c/sold, https://alt.xyz/itm/73659dd3-e621-48db-a3d7-5d41fe3080f2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $548
-- **PSA 9**: 3 sales, newest 2026-11-29 at $156
+- **PSA 10**: 16 sales, newest 2026-11-21 at $548
+- **PSA 9**: 16 sales, newest 2026-11-29 at $156
+- **CGC 10**: 3 sales, newest 2026-07-19 at $108
+- **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $511
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Rayquaza Ex #61
 `rayquaza-ex-japanese-emerald-break-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/fd57deeb-0647-48ee-929a-adcb7ebd688f/sold
@@ -98356,13 +98358,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-29 at $62
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection Japanese 1st Edition Latias #018
-`latias-japanese-concept-pack-legendary-shine-collection-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/e187453a-d1b7-48a2-98b4-f4b5fc94864d/sold
+`latias-japanese-concept-pack-legendary-shine-collection-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/e187453a-d1b7-48a2-98b4-f4b5fc94864d/sold, https://alt.xyz/itm/e4182f88-c338-46ba-ad8d-dd7dc6b016e3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $561
+- **PSA 10**: 14 sales, newest 2026-12-15 at $561
 - **PSA 9**: 16 sales, newest 2026-12-18 at $135
-- **PSA 8**: 3 sales, newest 2026-12-13 at $59
-- **PSA 7**: 1 sale, newest 2026-10-10 at $64
-- **CGC 10**: 2 sales, newest 2026-11-18 at $239
+- **PSA 8**: 15 sales, newest 2026-12-13 at $59
+- **PSA 7**: 6 sales, newest 2026-10-10 at $64
+- **PSA 6**: 6 sales, newest 2026-08-01 at $56
+- **PSA 4**: 1 sale, newest 2025-04-29 at $35
+- **PSA 3**: 1 sale, newest 2026-11-04 at $40
+- **PSA 1**: 2 sales, newest 2026-06-26 at $153
+- **CGC 10**: 9 sales, newest 2026-11-18 at $239
+- **CGC 9.5**: 2 sales, newest 2026-07-21 at $145
+- **CGC 9**: 1 sale, newest 2026-06-28 at $101
+- **CGC 8.5**: 6 sales, newest 2026-08-02 at $95
+- **BGS 10**: 1 sale, newest 2025-03-19 at $235
+- **BGS 9.5**: 3 sales, newest 2025-11-02 at $203
+- **BGS 9**: 1 sale, newest 2025-11-30 at $36
+- **CGC Pristine 10**: 4 sales, newest 2026-10-10 at $1,170
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection Japanese 1st Edition Latios #19
 `latios-japanese-concept-pack-legendary-shine-collection-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/fdb95bde-1ac0-459f-b8a2-b5cb9b02b69e/sold
