@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519125 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519145 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104343,11 +104343,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-29 at $200
 
 ## 2016 Pokémon Starter Pack Japanese Gengar #26
-`gengar-japanese-starter-pack-26` · checked 2026-12-22 · https://alt.xyz/itm/63dd7636-be5b-4d98-b845-034a3b6f5b16/sold
+`gengar-japanese-starter-pack-26` · checked 2026-12-23 · https://alt.xyz/itm/63dd7636-be5b-4d98-b845-034a3b6f5b16/sold, https://alt.xyz/itm/362b514c-3ed8-49ec-8879-6b393f61764f/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-22 at $655
-- **PSA 9**: 2 sales, newest 2026-10-11 at $126
-- **PSA 8**: 1 sale, newest 2026-11-21 at $139
+- **PSA 10**: 16 sales, newest 2026-11-22 at $655
+- **PSA 9**: 8 sales, newest 2026-10-11 at $190
+- **PSA 8**: 4 sales, newest 2026-11-21 at $139
+- **BGS 9.5**: 1 sale, newest 2025-10-23 at $159
 
 ## 2016 Pokémon Starter Pack Japanese Magikarp #15
 `magikarp-japanese-starter-pack-15` · checked 2026-12-22 · https://alt.xyz/itm/eed2ab5c-50a3-40f1-9d96-f8189f2a9712/sold
@@ -104837,11 +104838,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-06 at $425
 
 ## 2016 Pokémon World Championships Promo Ninja Blitz Greninja Break #41
-`greninja-break-world-championships-promo-41` · checked 2026-12-22 · https://alt.xyz/itm/95d032ce-d1ae-41c3-b4e6-f5cada15d9a8/sold
+`greninja-break-world-championships-promo-41` · checked 2026-12-23 · https://alt.xyz/itm/95d032ce-d1ae-41c3-b4e6-f5cada15d9a8/sold, https://alt.xyz/itm/d1613e01-217d-4182-a479-82d871c62ba2/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-07 at $664
-- **PSA 9**: 1 sale, newest 2026-11-25 at $130
-- **CGC 10**: 2 sales, newest 2026-12-20 at $150
+- **PSA 10**: 2 sales, newest 2026-10-07 at $664
+- **PSA 9**: 2 sales, newest 2026-11-25 at $130
+- **PSA 8**: 1 sale, newest 2024-10-02 at $4
+- **CGC 10**: 1 sale, newest 2026-11-05 at $250
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Brock's Guts #100
 `brocks-guts-japanese-20th-anniversary-collection-1st-edition-100` · checked 2026-12-22 · https://alt.xyz/itm/138730c1-08e2-483c-955d-1f970b46698f/sold
