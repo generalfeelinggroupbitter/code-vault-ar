@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468654 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468705 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95593,12 +95593,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $56
 
 ## 2015 Pokémon Japanese XY Promo Strong Cute Pikachu Mega Campaign Business Cards Sableye Poncho Wearing Pikachu
-`poncho-wearing-pikachu-japanese-strong-cute-mega-campaign-promo` · checked 2026-12-20 · https://alt.xyz/itm/4ad881ba-25ec-4cab-b204-36aeef93b2eb/sold, https://alt.xyz/itm/aa9c82f8-e081-42d5-8740-13035ab9cbcd/sold, https://alt.xyz/itm/782d57a8-0d7e-4a3e-86aa-af6e6fb4f428/sold
+`poncho-wearing-pikachu-japanese-strong-cute-mega-campaign-promo` · checked 2026-12-22 · https://alt.xyz/itm/4ad881ba-25ec-4cab-b204-36aeef93b2eb/sold, https://alt.xyz/itm/aa9c82f8-e081-42d5-8740-13035ab9cbcd/sold, https://alt.xyz/itm/782d57a8-0d7e-4a3e-86aa-af6e6fb4f428/sold, https://alt.xyz/itm/060ae0e4-0180-4131-bc5e-a1a935b68f7a/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $475
-- **PSA 9**: 7 sales, newest 2026-11-29 at $389
-- **PSA 8**: 4 sales, newest 2026-12-06 at $126
-- **PSA 7**: 1 sale, newest 2026-12-09 at $112
+- **PSA 10**: 5 sales, newest 2026-10-15 at $331
+- **PSA 9**: 12 sales, newest 2026-11-29 at $389
+- **PSA 8**: 7 sales, newest 2026-12-06 at $126
+- **PSA 7**: 4 sales, newest 2026-12-20 at $77
+- **PSA 6**: 1 sale, newest 2025-10-07 at $80
+- **PSA 5**: 2 sales, newest 2026-07-23 at $50
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens 1st Edition Darkrai Ex #55
 `darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/51aa2cd5-5bd5-43c2-b396-8517aaa07b80/sold
@@ -96236,11 +96238,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-22 at $150
 
 ## 2015 Pokémon XY Ancient Origins Flareon-Reverse #13
-`flareon-reverse-ancient-origins-reverse-holo-13` · checked 2026-12-20 · https://alt.xyz/itm/7f63e0ea-2d53-4a3f-bf2b-7a7fecb7603f/sold
+`flareon-reverse-ancient-origins-reverse-holo-13` · checked 2026-12-22 · https://alt.xyz/itm/7f63e0ea-2d53-4a3f-bf2b-7a7fecb7603f/sold, https://alt.xyz/itm/d7cb6e79-9028-49f7-8502-c5b7803f74a9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $1,170
-- **PSA 9**: 3 sales, newest 2026-12-02 at $100
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,170
+- **PSA 9**: 16 sales, newest 2026-12-02 at $100
+- **PSA 8**: 8 sales, newest 2026-12-05 at $30
+- **PSA 7**: 1 sale, newest 2026-04-30 at $26
 - **BGS 9**: 1 sale, newest 2026-10-17 at $53
+- **PSA 7.5**: 1 sale, newest 2025-02-11 at $21
 
 ## 2015 Pokémon XY Ancient Origins Giratina Ex #57
 `giratina-ex-ancient-origins-57` · checked 2026-12-22 · https://alt.xyz/itm/c589c146-6b91-418f-afff-4a1b875902f7/sold, https://alt.xyz/itm/4f6cc102-fdbe-444b-8869-cc0e134da3a2/sold
