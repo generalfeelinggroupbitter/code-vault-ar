@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478189 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478236 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95895,9 +95895,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2025-07-13 at $30
 
 ## 2015 Pokémon Japanese XY Bandit Ring 1st Edition Virizion #12
-`virizion-japanese-bandit-ring-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/e88eb2da-10bf-469a-a0f0-b63eb55424a4/sold
+`virizion-japanese-bandit-ring-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/e88eb2da-10bf-469a-a0f0-b63eb55424a4/sold, https://alt.xyz/itm/b7f3787d-3201-4cc7-b454-9716eb632da1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $71
+- **PSA 10**: 13 sales, newest 2026-11-15 at $41
+- **PSA 9**: 5 sales, newest 2026-11-01 at $20
+- **CGC 9**: 2 sales, newest 2026-12-06 at $6
+- **CGC 6.5**: 1 sale, newest 2025-11-02 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-08-16 at $23
 
 ## 2015 Pokémon Japanese XY Bandit Ring Ampharos Ex #85
 `ampharos-ex-japanese-bandit-ring-85` · checked 2026-12-22 · https://alt.xyz/itm/05e8b114-e39a-40c6-8706-4b8bcd9520e7/sold, https://alt.xyz/itm/575acb7a-ed91-48d2-a8bb-c3832e4e0964/sold
@@ -96971,10 +96975,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-08 at $79
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Zoroark #36
-`zoroark-japanese-8-blue-shock-first-36` · checked 2026-12-20 · https://alt.xyz/itm/5ca92b74-2751-419f-a6d0-0113afca90f1/sold
+`zoroark-japanese-8-blue-shock-first-36` · checked 2026-12-22 · https://alt.xyz/itm/5ca92b74-2751-419f-a6d0-0113afca90f1/sold, https://alt.xyz/itm/80e5a105-0524-49f7-bf5f-487a93b027ab/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $110
-- **CGC 10**: 1 sale, newest 2026-12-17 at $50
+- **PSA 10**: 15 sales, newest 2026-11-22 at $110
+- **PSA 9**: 3 sales, newest 2026-06-28 at $19
+- **CGC 10**: 3 sales, newest 2026-12-17 at $50
+- **CGC 9**: 3 sales, newest 2026-12-06 at $10
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-07-15 at $51
 
 ## 2015 Pokémon XY 8 Red Flash Unlimited Japanese M Mewtwo Ex #28
 `m-mewtwo-ex-japanese-8-red-flash-28` · checked 2026-12-22 · https://alt.xyz/itm/083ba954-7381-44ea-a26a-ee15a243a52d/sold, https://alt.xyz/itm/368f899f-b2b5-4413-8b96-496bc5770adc/sold
