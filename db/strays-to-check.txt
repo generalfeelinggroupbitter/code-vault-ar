@@ -2937,3 +2937,5 @@ groudon-ex-star-promo-xy42 | CGC 7 | $1 | 2025-07-13 | Alt-reported eBay (auctio
 groudon-ex-star-promo-xy42 | PSA 9 | $9 | 2024-07-08 | Alt-reported eBay (auction) | grade median $54 | OPEN
 groudon-ex-star-promo-xy42 | PSA 7 | $1 | 2024-05-24 | Alt-reported eBay (auction) | grade median $27 | OPEN
 gorebyss-primal-clash-reverse-holo-52 | PSA 9 | $4 | 2022-12-08 | Alt-reported eBay (auction) | grade median $35 | OPEN
+mudkip-primal-clash-reverse-holo-33 | PSA 8 | $30 | 2024-10-24 | Alt-reported eBay (auction) | grade median $138 | OPEN
+mudkip-primal-clash-reverse-holo-33 | PSA 8 | $12 | 2024-09-07 | Alt-reported eBay (auction) | grade median $138 | OPEN

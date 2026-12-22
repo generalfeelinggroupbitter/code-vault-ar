@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477224 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477258 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95242,10 +95242,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-07-10 at $100
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition Gastly #022
-`gastly-japanese-blue-shock-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/6a6160f7-f341-49e0-88ac-03725eafadca/sold
+`gastly-japanese-blue-shock-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/6a6160f7-f341-49e0-88ac-03725eafadca/sold, https://alt.xyz/itm/0e7a2727-4856-4503-b44f-36ab96822356/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $141
-- **CGC 10**: 1 sale, newest 2026-12-13 at $60
+- **PSA 10**: 12 sales, newest 2026-10-20 at $141
+- **PSA 9**: 2 sales, newest 2026-08-18 at $43
+- **CGC 10**: 4 sales, newest 2026-12-13 at $60
+- **CGC 9**: 3 sales, newest 2026-08-13 at $30
+- **CGC Pristine 10**: 3 sales, newest 2026-10-10 at $80
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition M Glalie Ex #15
 `m-glalie-ex-japanese-blue-shock-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/60e1a67c-35c8-41a9-a87a-3e71d5350ced/sold
@@ -100593,9 +100596,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-04 at $65
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Mudkip #33
-`mudkip-primal-clash-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/5da89ff0-5bc9-46ab-9378-78f7b4348b16/sold
+`mudkip-primal-clash-reverse-holo-33` · checked 2026-12-22 · https://alt.xyz/itm/5da89ff0-5bc9-46ab-9378-78f7b4348b16/sold, https://alt.xyz/itm/cfbd8036-564d-40e4-809a-7738481923d9/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-13 at $141
+- **PSA 8**: 5 sales, newest 2026-12-13 at $141
+- **PSA 7**: 1 sale, newest 2025-01-25 at $11
+- **PSA 6**: 1 sale, newest 2024-01-07 at $6
+- **CGC 10**: 1 sale, newest 2026-03-24 at $75
+- **CGC 9.5**: 1 sale, newest 2025-04-27 at $12
+- **CGC 9**: 5 sales, newest 2026-06-12 at $70
+- **CGC Authentic**: 1 sale, newest 2026-10-16 at $100
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Swampert #36
 `swampert-primal-clash-reverse-holo-36` · checked 2026-12-22 · https://alt.xyz/itm/5b64d741-d266-4bea-859a-ec080bdaa0c4/sold, https://alt.xyz/itm/cf00193a-94a5-4f87-9638-f267b6060de9/sold
