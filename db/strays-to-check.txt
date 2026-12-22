@@ -3343,3 +3343,5 @@ hydreigon-break-steam-siege-87 | PSA 8 | $3 | 2023-06-16 | Alt-reported eBay (au
 champions-festival-promo-xy176 | PSA 7 | $207 | 2024-11-30 | Alt-reported Goldin (auction) | grade median $4,560 | OPEN
 sylveon-ex-japanese-pokekyun-collection-1st-edition-25 | PSA 8 | $34 | 2022-12-25 | Alt-reported eBay (auction) | grade median $158 | OPEN
 m-steelix-ex-steam-siege-109 | PSA 5 | $1 | 2026-12-21 | Alt-reported eBay (auction) | grade median $14 | OPEN
+pyroar-break-steam-siege-reverse-holo-24 | CGC 9 | $1 | 2026-07-12 | Alt-reported eBay (auction) | grade median $10 | OPEN
+pyroar-break-steam-siege-reverse-holo-24 | PSA 9 | $4 | 2026-04-19 | Alt-reported eBay (auction) | grade median $19 | OPEN

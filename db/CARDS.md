@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 517326 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 517482 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108767,10 +108767,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2024-09-29 at $42
 
 ## 2016 Pokémon XY Fates Collide M Alakazam Ex #26
-`m-alakazam-ex-fates-collide-26` · checked 2026-12-22 · https://alt.xyz/itm/2f246b07-f401-4a41-9539-155ccd0023be/sold
+`m-alakazam-ex-fates-collide-26` · checked 2026-12-23 · https://alt.xyz/itm/2f246b07-f401-4a41-9539-155ccd0023be/sold, https://alt.xyz/itm/cde2d7bd-910f-4ca5-bb3d-ec66c6152e13/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $312
-- **CGC 10**: 2 sales, newest 2026-11-05 at $199
+- **PSA 9**: 15 sales, newest 2026-12-19 at $50
+- **PSA 8**: 12 sales, newest 2026-12-13 at $41
+- **PSA 7**: 16 sales, newest 2026-11-29 at $39
+- **PSA 6**: 8 sales, newest 2026-09-06 at $20
+- **PSA 5**: 2 sales, newest 2025-11-28 at $35
+- **PSA 4**: 1 sale, newest 2022-06-22 at $17
+- **PSA 1**: 2 sales, newest 2026-03-26 at $100
+- **CGC 10**: 6 sales, newest 2026-11-05 at $199
+- **CGC 9.5**: 4 sales, newest 2026-10-29 at $89
+- **CGC 9**: 10 sales, newest 2026-11-22 at $29
+- **CGC 8.5**: 10 sales, newest 2026-11-27 at $17
+- **CGC 8**: 5 sales, newest 2026-08-02 at $25
+- **CGC 7**: 1 sale, newest 2023-11-22 at $11
+- **BGS 9**: 4 sales, newest 2026-04-24 at $57
+- **CGC 7.5**: 5 sales, newest 2026-11-29 at $12
+- **CGC Authentic**: 3 sales, newest 2026-11-14 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-09-15 at $410
+- **PSA Authentic**: 1 sale, newest 2025-03-08 at $21
+- **SGC 4**: 1 sale, newest 2025-07-13 at $10
+- **SGC 5**: 1 sale, newest 2025-05-24 at $10
+- **SGC 9**: 3 sales, newest 2025-11-23 at $13
 
 ## 2016 Pokémon XY Fates Collide M Altaria Ex #121
 `m-altaria-ex-fates-collide-121` · checked 2026-12-23 · https://alt.xyz/itm/0c028393-2f81-4317-9bb6-edb56123fa41/sold, https://alt.xyz/itm/4a8c51ed-f688-4c68-8db1-96f89c4e5ce0/sold
@@ -110693,9 +110713,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-08 at $120
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Pyroar Break #24
-`pyroar-break-steam-siege-reverse-holo-24` · checked 2026-12-22 · https://alt.xyz/itm/eaa2d2cb-3ce5-41a1-9dc2-2e23ab9e5343/sold
+`pyroar-break-steam-siege-reverse-holo-24` · checked 2026-12-23 · https://alt.xyz/itm/eaa2d2cb-3ce5-41a1-9dc2-2e23ab9e5343/sold, https://alt.xyz/itm/7c4fcd27-c179-4147-8cfa-b3b5c2ffb1c0/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-19 at $450
+- **PSA 10**: 16 sales, newest 2026-12-19 at $450
+- **PSA 9**: 14 sales, newest 2026-11-06 at $75
+- **PSA 8**: 9 sales, newest 2026-05-19 at $16
+- **PSA 7**: 3 sales, newest 2026-04-12 at $10
+- **PSA 6**: 1 sale, newest 2026-04-12 at $10
+- **CGC 10**: 5 sales, newest 2026-10-06 at $70
+- **CGC 9**: 6 sales, newest 2026-09-27 at $11
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $7
+- **CGC 8**: 2 sales, newest 2026-10-05 at $25
+- **CGC 6.5**: 2 sales, newest 2026-08-11 at $13
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Volcarona #15
 `volcarona-steam-siege-reverse-holo-15` · checked 2026-12-23 · https://alt.xyz/itm/277c9371-6c86-4f46-8e05-55d1f3e29f01/sold, https://alt.xyz/itm/706320c0-8c09-4a8a-8016-c3366646fcf0/sold
