@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475894 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475973 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94427,11 +94427,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $326
 
 ## 2015 Bandit Ring Japanese 1st Edition Machamp #37
-`machamp-japanese-bandit-ring-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/16cc303c-4df3-4720-b252-5d4e09f39ea8/sold
+`machamp-japanese-bandit-ring-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/16cc303c-4df3-4720-b252-5d4e09f39ea8/sold, https://alt.xyz/itm/f74f4e2b-801b-4015-beee-8fd6d9af6644/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-28 at $91
-- **PSA 9**: 1 sale, newest 2026-09-23 at $55
+- **PSA 10**: 16 sales, newest 2026-11-28 at $91
+- **PSA 9**: 7 sales, newest 2026-09-23 at $55
+- **PSA 8**: 1 sale, newest 2026-08-12 at $12
 - **CGC 10**: 1 sale, newest 2026-10-25 at $70
+- **CGC 9**: 1 sale, newest 2024-12-08 at $7
+- **CGC 7.5**: 1 sale, newest 2025-11-02 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-07-23 at $100
 
 ## 2015 Bandit Ring Japanese Holo Porygon Z #67
 `porygon-z-japanese-bandit-ring-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/50731f38-f959-4287-84c6-a04b55dc7ff4/sold
@@ -98297,9 +98301,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2025-01-24 at $157
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Mewtwo Ex #25
-`mewtwo-ex-japanese-blue-shock-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/e52806cc-f69a-41a2-98a7-3ce7a327e5bf/sold
+`mewtwo-ex-japanese-blue-shock-1st-edition-25` · checked 2026-12-22 · https://alt.xyz/itm/e52806cc-f69a-41a2-98a7-3ce7a327e5bf/sold, https://alt.xyz/itm/9fdff69c-65a6-44e3-b363-cdc5db35830b/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-13 at $89
+- **PSA 10**: 15 sales, newest 2026-12-13 at $89
+- **PSA 9**: 16 sales, newest 2026-11-15 at $36
+- **PSA 8**: 2 sales, newest 2026-04-17 at $23
+- **PSA 6**: 2 sales, newest 2024-05-27 at $9
+- **CGC 10**: 5 sales, newest 2026-07-18 at $90
+- **CGC 9.5**: 2 sales, newest 2025-11-26 at $28
+- **CGC 9**: 3 sales, newest 2025-10-05 at $14
+- **CGC 8.5**: 5 sales, newest 2025-09-21 at $23
+- **CGC 8**: 2 sales, newest 2026-09-03 at $10
+- **BGS 9.5**: 1 sale, newest 2026-05-24 at $47
+- **BGS 9**: 1 sale, newest 2025-10-09 at $31
+- **CGC 7.5**: 3 sales, newest 2026-08-18 at $21
+- **CGC Pristine 10**: 10 sales, newest 2026-10-11 at $101
+- **SGC 10**: 1 sale, newest 2024-03-30 at $22
+- **SGC 8.5**: 1 sale, newest 2024-08-22 at $8
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Secret Rare Mewtwo Ex #65
 `mewtwo-ex-japanese-blue-shock-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/7546d56a-2c4f-4315-8a21-b8fda677e0d6/sold, https://alt.xyz/itm/09064851-e47c-4a64-ba95-cd6af56ff91f/sold
