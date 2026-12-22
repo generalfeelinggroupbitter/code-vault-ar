@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 506059 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 506152 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108626,13 +108626,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-06-19 at $135
 
 ## 2016 Pokémon XY Promo Japanese Limited Edition B Cd Ash-Greninja Ex #290
-`ash-greninja-ex-japanese-promo-290` · checked 2026-12-22 · https://alt.xyz/itm/dfa343fc-81a8-43cf-875c-4ad3667b8527/sold
+`ash-greninja-ex-japanese-promo-290` · checked 2026-12-23 · https://alt.xyz/itm/dfa343fc-81a8-43cf-875c-4ad3667b8527/sold, https://alt.xyz/itm/99696f58-4ab5-4a89-9730-87a2f4816471/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-21 at $1,656
-- **PSA 9**: 2 sales, newest 2026-10-25 at $1,000
-- **PSA 4**: 1 sale, newest 2026-12-15 at $640
+- **PSA 10**: 16 sales, newest 2026-11-21 at $2,064
+- **PSA 9**: 13 sales, newest 2026-10-25 at $1,000
+- **PSA 8**: 7 sales, newest 2026-03-15 at $1,100
+- **PSA 7**: 1 sale, newest 2024-09-08 at $163
+- **PSA 6**: 3 sales, newest 2026-07-12 at $600
+- **PSA 5**: 2 sales, newest 2026-09-22 at $650
+- **PSA 4**: 4 sales, newest 2026-12-15 at $640
 - **CGC 8**: 1 sale, newest 2026-11-05 at $266
-- **CGC 6**: 1 sale, newest 2026-12-21 at $171
+- **CGC Pristine 10**: 4 sales, newest 2026-03-02 at $4,100
+- **TAG 10**: 1 sale, newest 2026-10-15 at $2,226
 
 ## 2016 Pokémon XY Promo Japanese Pokémon Card Gym Holo Gym Badge Brock #XYP
 `gym-badge-brock-japanese-promo-holo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/82d24cf9-f134-418f-83d4-2396552dc5cc/sold
@@ -108887,9 +108892,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-07 at $129
 
 ## 2016 Pokémon XY Steam Siege Holo Bisharp #64
-`bisharp-steam-siege-holo-64` · checked 2026-12-22 · https://alt.xyz/itm/5228b5b1-d12c-4fd5-9e52-0aea611f4096/sold
+`bisharp-steam-siege-holo-64` · checked 2026-12-23 · https://alt.xyz/itm/5228b5b1-d12c-4fd5-9e52-0aea611f4096/sold, https://alt.xyz/itm/e225ac52-8f39-4180-a685-b879e5871d14/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $2,025
+- **PSA 10**: 13 sales, newest 2026-12-11 at $2,025
+- **PSA 9**: 16 sales, newest 2026-12-12 at $55
+- **PSA 8**: 14 sales, newest 2026-11-10 at $21
+- **PSA 7**: 4 sales, newest 2026-09-09 at $25
+- **PSA 6**: 2 sales, newest 2026-08-15 at $9
+- **PSA 5**: 1 sale, newest 2025-11-27 at $11
+- **CGC 10**: 1 sale, newest 2025-09-27 at $90
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $10
+- **CGC 7**: 1 sale, newest 2026-12-13 at $6
+- **CGC 6.5**: 1 sale, newest 2025-01-10 at $7
+- **CGC 7.5**: 1 sale, newest 2024-12-17 at $2
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $6
+- **PSA 8.5**: 1 sale, newest 2021-09-19 at $16
 
 ## 2016 Pokémon XY Steam Siege Holo Shiftry #11
 `shiftry-steam-siege-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/6e3f30aa-e57b-46d0-ae9b-6f43c625d1ae/sold

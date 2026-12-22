@@ -3224,3 +3224,5 @@ m-gyarados-ex-breakpoint-27 | PSA 1 | $15 | 2024-11-08 | Alt-reported eBay (auct
 magikarp-generations-promo-22 | CGC 8.5 | $5 | 2024-05-05 | Alt-reported eBay (auction) | grade median $56 | OPEN
 magikarp-generations-promo-22 | PSA 10 | $77 | 2024-03-31 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $362 | OPEN
 magikarp-generations-promo-22 | PSA 7 | $8 | 2023-12-19 | Alt-reported eBay (auction) | grade median $36 | OPEN
+ash-greninja-ex-japanese-promo-290 | PSA 6 | $31 | 2022-05-08 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $350 | OPEN
+bisharp-steam-siege-holo-64 | PSA 8 | $2 | 2023-05-18 | Alt-reported eBay (auction) | grade median $14 | OPEN
