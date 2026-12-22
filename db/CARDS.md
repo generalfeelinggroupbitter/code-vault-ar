@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 502854 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 503187 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106300,12 +106300,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 5 sales, newest 2026-10-29 at $400
 
 ## 2016 Pokémon XY Evolutions Holo Gyarados #34
-`gyarados-evolutions-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/024b1f81-5272-4905-b6e0-dd791e4bf570/sold
+`gyarados-evolutions-holo-34` · checked 2026-12-23 · https://alt.xyz/itm/024b1f81-5272-4905-b6e0-dd791e4bf570/sold, https://alt.xyz/itm/7d4a238e-a932-416a-b2a7-394b16103b0e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $900
-- **CGC 10**: 5 sales, newest 2026-11-05 at $203
-- **CGC 9.5**: 1 sale, newest 2026-11-29 at $116
-- **BGS 9**: 1 sale, newest 2026-10-07 at $499
+- **PSA 9**: 13 sales, newest 2026-12-16 at $50
+- **PSA 8**: 15 sales, newest 2026-12-17 at $40
+- **PSA 7**: 16 sales, newest 2026-11-22 at $20
+- **PSA 6**: 11 sales, newest 2026-03-31 at $13
+- **PSA 5**: 2 sales, newest 2024-11-02 at $8
+- **PSA 4**: 1 sale, newest 2026-10-12 at $21
+- **PSA 3**: 1 sale, newest 2024-04-03 at $15
+- **CGC 10**: 15 sales, newest 2026-11-05 at $203
+- **CGC 9.5**: 13 sales, newest 2026-11-29 at $116
+- **CGC 9**: 15 sales, newest 2026-12-16 at $18
+- **CGC 8.5**: 16 sales, newest 2026-11-08 at $17
+- **CGC 8**: 16 sales, newest 2026-12-20 at $10
+- **BGS 9.5**: 2 sales, newest 2022-10-30 at $46
+- **BGS 9**: 15 sales, newest 2026-10-07 at $499
+- **BGS 8.5**: 2 sales, newest 2023-12-21 at $9
+- **BGS 8**: 1 sale, newest 2026-08-23 at $11
+- **BGS 7.5**: 1 sale, newest 2022-03-16 at $20
+- **BVG 9**: 1 sale, newest 2023-10-29 at $19
+- **CGC 4.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC 5.5**: 1 sale, newest 2025-06-18 at $9
+- **CGC 6**: 1 sale, newest 2024-09-11 at $13
+- **CGC 6.5**: 1 sale, newest 2025-12-06 at $8
+- **CGC 7.5**: 6 sales, newest 2026-08-21 at $10
+- **CGC Authentic**: 5 sales, newest 2026-10-08 at $6
+- **CGC Pristine 10**: 2 sales, newest 2024-11-15 at $290
+- **PSA 8.5**: 7 sales, newest 2026-09-22 at $35
+- **PSA Authentic**: 1 sale, newest 2025-03-23 at $56
+- **SGC 6**: 1 sale, newest 2024-01-07 at $9
+- **SGC 8.5**: 1 sale, newest 2024-08-15 at $12
+- **SGC 9**: 2 sales, newest 2024-04-01 at $16
+- **SGC 9.5**: 1 sale, newest 2022-06-21 at $27
 
 ## 2016 Pokémon XY Evolutions Holo Machamp #59
 `machamp-evolutions-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/d0f35526-fff4-4127-a571-c097c878d076/sold
@@ -108552,17 +108580,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2022-11-15 at $6
 
 ## 2016 Pokémon XY Steam Siege Secret Rare Gardevoir Ex #116
-`gardevoir-ex-steam-siege-116` · checked 2026-12-22 · https://alt.xyz/itm/80def754-ec69-40e1-8b02-1326c8da7cb2/sold
+`gardevoir-ex-steam-siege-116` · checked 2026-12-23 · https://alt.xyz/itm/80def754-ec69-40e1-8b02-1326c8da7cb2/sold, https://alt.xyz/itm/7dc4a700-c8ed-49cc-a8e1-fa5b0bfdc73a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $1,250
-- **PSA 9**: 16 sales, newest 2026-12-20 at $235
-- **PSA 8**: 11 sales, newest 2026-12-15 at $150
-- **PSA 7**: 1 sale, newest 2026-10-24 at $150
-- **PSA 6**: 1 sale, newest 2026-11-26 at $128
-- **PSA 1**: 1 sale, newest 2026-12-03 at $127
-- **CGC 10**: 6 sales, newest 2026-12-21 at $408
-- **CGC 9**: 9 sales, newest 2026-12-01 at $140
-- **CGC 8.5**: 2 sales, newest 2026-11-02 at $180
+- **PSA 10**: 15 sales, newest 2026-12-21 at $1,250
+- **PSA 9**: 15 sales, newest 2026-12-20 at $235
+- **PSA 8**: 16 sales, newest 2026-12-15 at $150
+- **PSA 7**: 16 sales, newest 2026-12-18 at $100
+- **PSA 6**: 15 sales, newest 2026-11-26 at $128
+- **PSA 5**: 10 sales, newest 2026-12-05 at $95
+- **PSA 4**: 1 sale, newest 2025-12-10 at $35
+- **PSA 3**: 1 sale, newest 2026-02-27 at $30
+- **PSA 1**: 9 sales, newest 2026-12-03 at $127
+- **CGC 10**: 16 sales, newest 2026-12-21 at $408
+- **CGC 9.5**: 5 sales, newest 2025-09-09 at $230
+- **CGC 9**: 16 sales, newest 2026-12-01 at $140
+- **CGC 8.5**: 16 sales, newest 2026-11-02 at $180
+- **CGC 8**: 16 sales, newest 2026-11-26 at $59
+- **CGC 7**: 2 sales, newest 2026-11-11 at $56
+- **BGS 9.5**: 3 sales, newest 2026-07-28 at $750
+- **BGS 9**: 8 sales, newest 2026-08-22 at $250
+- **BGS 8.5**: 4 sales, newest 2026-09-20 at $300
+- **BGS 8**: 4 sales, newest 2026-06-08 at $132
+- **CGC 3**: 1 sale, newest 2026-08-16 at $32
+- **CGC 4**: 1 sale, newest 2025-11-12 at $28
+- **CGC 4.5**: 1 sale, newest 2024-09-05 at $13
+- **CGC 6**: 1 sale, newest 2026-12-17 at $53
+- **CGC 7.5**: 6 sales, newest 2026-12-17 at $55
+- **CGC Authentic**: 5 sales, newest 2026-10-18 at $70
+- **PSA 8.5**: 2 sales, newest 2025-04-13 at $97
+- **SGC 10**: 2 sales, newest 2025-11-17 at $600
+- **SGC 7**: 1 sale, newest 2025-07-28 at $56
+- **SGC 8**: 3 sales, newest 2025-11-23 at $70
+- **SGC 9**: 6 sales, newest 2026-02-28 at $100
 
 ## 2016 Pokémon XY Steam Siege Secret Volcanion Ex #115
 `volcanion-ex-steam-siege-115` · checked 2026-12-22 · https://alt.xyz/itm/add07842-1cec-4792-a3bc-526bd8c5ca11/sold

@@ -3203,3 +3203,5 @@ ho-oh-ex-breakpoint-121 | CGC 7.5 | $8 | 2024-10-14 | Alt-reported eBay (auction
 ho-oh-ex-breakpoint-121 | SGC 10 | $36 | 2023-11-29 | Alt-reported eBay (auction) | grade median $175 | OPEN
 espeon-ex-breakpoint-52 | CGC 8 | $3 | 2024-12-08 | Alt-reported eBay (auction) | grade median $18 | OPEN
 espeon-ex-breakpoint-52 | PSA 7 | $6 | 2024-07-30 | Alt-reported eBay (auction) | grade median $31 | OPEN
+gardevoir-ex-steam-siege-116 | CGC 8.5 | $20 | 2025-02-04 | Alt-reported eBay (best offer) | grade median $116 | OPEN
+gardevoir-ex-steam-siege-116 | CGC 9.5 | $37 | 2024-12-16 | Alt-reported eBay (auction) | grade median $150 | OPEN
