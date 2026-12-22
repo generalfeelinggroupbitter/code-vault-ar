@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519314 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519421 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104645,10 +104645,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-30 at $875
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Team Up Prerelease Nidoqueen #SM160
-`nidoqueen-star-promo-prerelease-sm160` · checked 2026-12-22 · https://alt.xyz/itm/bb5b3c6c-7c01-4947-aeff-40996ec6140c/sold
+`nidoqueen-star-promo-prerelease-sm160` · checked 2026-12-23 · https://alt.xyz/itm/bb5b3c6c-7c01-4947-aeff-40996ec6140c/sold, https://alt.xyz/itm/0a2f3d33-9757-4029-ac59-51e3f93337df/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $650
-- **PSA 9**: 2 sales, newest 2026-11-09 at $169
+- **PSA 10**: 11 sales, newest 2026-12-14 at $200
+- **PSA 9**: 16 sales, newest 2026-11-09 at $169
+- **PSA 8**: 9 sales, newest 2026-10-07 at $68
+- **CGC 9.5**: 1 sale, newest 2026-09-27 at $50
+- **CGC 9**: 2 sales, newest 2026-10-04 at $44
+- **CGC 8**: 2 sales, newest 2026-10-02 at $25
+- **BGS 8.5**: 1 sale, newest 2025-09-28 at $13
+- **CGC 7.5**: 1 sale, newest 2025-04-10 at $8
+- **Factory Sealed**: 4 sales, newest 2026-12-18 at $40
 
 ## 2016 Pokémon Sun and Moon Collection Moon Japanese Lillie #66
 `lillie-japanese-collection-66` · checked 2026-12-23 · https://alt.xyz/itm/8f2ecffc-27ae-4f17-9d31-bd836002975e/sold, https://alt.xyz/itm/31295b69-bef8-487b-946b-7e52a4407509/sold
@@ -110702,9 +110709,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-12-21 at $100
 
 ## 2016 Pokémon XY Steam Siege Gardevoir Ex #78
-`gardevoir-ex-steam-siege-78` · checked 2026-12-22 · https://alt.xyz/itm/58fdd98f-27c6-4fc1-9ddc-c848d3527b45/sold
+`gardevoir-ex-steam-siege-78` · checked 2026-12-23 · https://alt.xyz/itm/58fdd98f-27c6-4fc1-9ddc-c848d3527b45/sold, https://alt.xyz/itm/c5dfed88-d146-4164-80a7-6fa208204f1c/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-19 at $216
+- **PSA 10**: 16 sales, newest 2026-12-13 at $216
+- **PSA 9**: 13 sales, newest 2026-11-08 at $28
+- **PSA 8**: 13 sales, newest 2026-11-19 at $35
+- **PSA 7**: 1 sale, newest 2025-09-16 at $19
+- **PSA 6**: 5 sales, newest 2026-06-08 at $7
+- **PSA 5**: 1 sale, newest 2023-01-27 at $2
+- **PSA 1**: 1 sale, newest 2026-05-09 at $45
+- **CGC 10**: 8 sales, newest 2026-03-22 at $22
+- **CGC 9**: 6 sales, newest 2026-12-17 at $15
+- **CGC 8.5**: 2 sales, newest 2026-05-17 at $6
+- **CGC 8**: 2 sales, newest 2026-08-02 at $8
+- **BGS 9.5**: 2 sales, newest 2025-02-01 at $7
+- **CGC 4**: 1 sale, newest 2025-10-26 at $8
+- **CGC 5.5**: 1 sale, newest 2026-11-10 at $5
+- **CGC Authentic**: 4 sales, newest 2026-11-17 at $12
 
 ## 2016 Pokémon XY Steam Siege Holo Ampharos #40
 `ampharos-steam-siege-holo-40` · checked 2026-12-23 · https://alt.xyz/itm/116f6b7c-6575-49de-b99d-853845e5e1f6/sold, https://alt.xyz/itm/7599cc63-a33c-4a7f-b4ea-ead9d9bbe60b/sold
