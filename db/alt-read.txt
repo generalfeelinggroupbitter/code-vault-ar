@@ -12911,3 +12911,5 @@ azumarill-steam-siege-reverse-holo-77 | ONEREAD-DONE | 2026-12-23 | replaced 13 
 champions-festival-promo-16 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 10 grades
 lillie-japanese-collection-66 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 31 grades
 giratina-star-promo-prerelease-sm151 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
+darkrai-ex-breakpoint-118 | ONEREAD-DONE | 2026-12-23 | replaced 53 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 34 grades
+gyarados-ex-breakpoint-114 | ONEREAD-DONE | 2026-12-23 | replaced 58 sales (last 12 months + Alt's span per grade) with 188 from Alt; pop 40 grades

@@ -3166,3 +3166,8 @@ espeon-ex-breakpoint-117 | BGS 8.5 | $15 | 2023-03-26 | Alt-reported eBay (aucti
 azumarill-steam-siege-reverse-holo-77 | PSA 10 | $75 | 2024-01-13 | Alt-reported eBay (auction) | grade median $500 | OPEN
 azumarill-steam-siege-reverse-holo-77 | PSA 10 | $35 | 2023-12-21 | Alt-reported eBay (auction) | grade median $500 | OPEN
 azumarill-steam-siege-reverse-holo-77 | PSA 10 | $30 | 2023-04-05 | Alt-reported eBay (best offer) | grade median $500 | OPEN
+darkrai-ex-breakpoint-118 | PSA 5 | $9 | 2024-10-28 | Alt-reported eBay (auction) | grade median $43 | OPEN
+darkrai-ex-breakpoint-118 | CGC 8.5 | $10 | 2024-06-18 | Alt-reported eBay (auction) | grade median $66 | OPEN
+darkrai-ex-breakpoint-118 | CGC 10 | $61 | 2024-02-25 | Alt-reported eBay (auction) | grade median $366 | OPEN
+darkrai-ex-breakpoint-118 | PSA 6 | $11 | 2022-09-03 | Alt-reported eBay (auction) | grade median $48 | OPEN
+gyarados-ex-breakpoint-114 | PSA 5 | $5 | 2025-07-15 | Alt-reported eBay (auction) | grade median $44 | OPEN
