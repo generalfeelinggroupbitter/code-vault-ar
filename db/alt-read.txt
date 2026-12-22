@@ -12195,3 +12195,5 @@ latios-japanese-concept-pack-legendary-shine-collection-1st-edition-19 | ONEREAD
 m-ampharos-ex-ancient-origins-28 | ONEREAD-DONE | 2026-12-22 | replaced 24 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 33 grades
 gyarados-japanese-bandit-ring-1st-edition-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 39 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 26 grades
 m-rayquaza-ex-japanese-mega-battle-deck-6 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 29 grades
+sharpedo-ex-primal-clash-91 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 30 grades
+hydreigon-ex-japanese-emerald-break-1st-edition-84 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 6 grades

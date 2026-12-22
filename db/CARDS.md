@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469856 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469953 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95284,9 +95284,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-14 at $70
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Hydreigon Ex #84
-`hydreigon-ex-japanese-emerald-break-1st-edition-84` · checked 2026-12-20 · https://alt.xyz/itm/fe4cf4d7-a52e-4ee9-8617-1cbb74588b82/sold
+`hydreigon-ex-japanese-emerald-break-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/fe4cf4d7-a52e-4ee9-8617-1cbb74588b82/sold, https://alt.xyz/itm/80a7c14a-69b9-4ee6-92f0-91fdc77716cf/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-08 at $800
+- **PSA 10**: 15 sales, newest 2026-12-08 at $800
+- **PSA 9**: 13 sales, newest 2026-08-09 at $151
+- **PSA 8**: 1 sale, newest 2026-06-14 at $80
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Mega Gallade Ex #31
 `mega-gallade-ex-japanese-emerald-break-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/647a48d1-fccd-4eb4-9c92-2025b655c043/sold
@@ -100497,11 +100499,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-23 at $60
 
 ## 2015 Primal Clash English Sharpedo Ex #91
-`sharpedo-ex-primal-clash-91` · checked 2026-12-20 · https://alt.xyz/itm/bc9ccd0e-d279-4b18-b052-05c756106b68/sold
+`sharpedo-ex-primal-clash-91` · checked 2026-12-22 · https://alt.xyz/itm/bc9ccd0e-d279-4b18-b052-05c756106b68/sold, https://alt.xyz/itm/d0e20e0b-d9e8-42d0-955d-47ef2a5aa0d7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $275
-- **PSA 9**: 4 sales, newest 2026-11-26 at $55
-- **CGC 10**: 1 sale, newest 2026-10-08 at $100
+- **PSA 10**: 16 sales, newest 2026-12-13 at $275
+- **PSA 9**: 16 sales, newest 2026-11-26 at $55
+- **PSA 8**: 16 sales, newest 2026-12-06 at $22
+- **PSA 7**: 3 sales, newest 2026-08-22 at $8
+- **PSA 6**: 2 sales, newest 2026-01-27 at $5
+- **PSA 2**: 1 sale, newest 2026-05-07 at $10
+- **PSA 1**: 1 sale, newest 2026-04-03 at $25
+- **CGC 10**: 8 sales, newest 2026-10-08 at $100
+- **CGC 9.5**: 6 sales, newest 2026-05-27 at $27
+- **CGC 9**: 3 sales, newest 2026-11-03 at $25
+- **CGC 8.5**: 6 sales, newest 2026-06-28 at $18
+- **CGC 7**: 1 sale, newest 2025-06-09 at $7
+- **BGS 9.5**: 1 sale, newest 2022-06-20 at $15
+- **BGS 9**: 1 sale, newest 2026-08-26 at $11
+- **BGS 8.5**: 1 sale, newest 2026-11-22 at $33
+- **CGC 4**: 1 sale, newest 2025-01-07 at $7
+- **CGC Authentic**: 2 sales, newest 2026-10-13 at $7
+- **TAG 10**: 1 sale, newest 2025-12-11 at $24
 
 ## 2015 Primal Clash English Ultra Rare Holo Wailord Ex #147
 `wailord-ex-primal-clash-holo-147` · checked 2026-12-20 · https://alt.xyz/itm/d2b53dfb-1f44-49a3-ba50-016411b8c07c/sold
