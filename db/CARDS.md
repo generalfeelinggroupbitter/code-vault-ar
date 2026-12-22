@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 497089 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 497292 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106901,10 +106901,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-19 at $2,100
 
 ## 2016 Pokémon XY Generations Radiant Collection Froslass #RC8
-`froslass-generations-rc8` · checked 2026-12-22 · https://alt.xyz/itm/5904abe9-d559-4697-bc4f-138f10bed3cb/sold
+`froslass-generations-rc8` · checked 2026-12-23 · https://alt.xyz/itm/5904abe9-d559-4697-bc4f-138f10bed3cb/sold, https://alt.xyz/itm/0f6dd0a4-e8e0-4e7b-94c8-5f2d818ea9e7/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $10,800
+- **PSA 10**: 9 sales, newest 2026-09-27 at $10,800
+- **PSA 9**: 16 sales, newest 2026-11-14 at $32
+- **PSA 8**: 15 sales, newest 2026-09-07 at $17
+- **PSA 7**: 10 sales, newest 2026-11-15 at $23
+- **PSA 6**: 5 sales, newest 2026-09-24 at $20
+- **CGC 10**: 1 sale, newest 2026-08-23 at $28
+- **CGC 9**: 8 sales, newest 2026-12-13 at $14
+- **CGC 8.5**: 10 sales, newest 2026-11-12 at $9
+- **CGC 8**: 4 sales, newest 2026-08-11 at $14
+- **CGC 7**: 1 sale, newest 2026-06-14 at $11
 - **BGS 9.5**: 1 sale, newest 2026-12-15 at $165
+- **BGS 9**: 1 sale, newest 2026-08-30 at $22
+- **CGC 6.5**: 1 sale, newest 2026-04-26 at $7
+- **CGC 7.5**: 1 sale, newest 2026-08-10 at $12
+- **CGC Authentic**: 7 sales, newest 2026-09-29 at $20
+- **TAG 7.5**: 2 sales, newest 2026-08-20 at $7
 
 ## 2016 Pokémon XY Generations Radiant Collection Gardevoir Ex #RC30
 `gardevoir-ex-generations-rc30` · checked 2026-12-23 · https://alt.xyz/itm/5755dd54-1703-4e4d-91c9-216aee4be10e/sold, https://alt.xyz/itm/0cee9422-944c-4d83-9bef-3be63cd974b9/sold
@@ -107298,15 +107312,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $123
 
 ## 2016 Pokémon XY Promo Game Art Collection Japanese Charizard Ex #276
-`charizard-ex-japanese-game-art-collection-promo-276` · checked 2026-12-22 · https://alt.xyz/itm/0cb79a2c-c810-4402-b7cf-e52d1b23746e/sold
+`charizard-ex-japanese-game-art-collection-promo-276` · checked 2026-12-23 · https://alt.xyz/itm/0cb79a2c-c810-4402-b7cf-e52d1b23746e/sold, https://alt.xyz/itm/0574e088-6b48-4be4-91ac-561ebecc4a63/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $7,100
-- **PSA 9**: 5 sales, newest 2026-12-14 at $3,293
-- **PSA 8**: 4 sales, newest 2026-12-12 at $3,000
-- **PSA 7**: 1 sale, newest 2026-11-14 at $2,873
-- **PSA 6**: 1 sale, newest 2026-11-29 at $3,000
-- **PSA 5**: 1 sale, newest 2026-11-01 at $1,850
-- **CGC 10**: 2 sales, newest 2026-11-16 at $3,800
+- **PSA 10**: 16 sales, newest 2026-12-20 at $7,200
+- **PSA 9**: 15 sales, newest 2026-12-14 at $3,293
+- **PSA 8**: 15 sales, newest 2026-12-12 at $3,000
+- **PSA 7**: 11 sales, newest 2026-11-14 at $2,873
+- **PSA 6**: 3 sales, newest 2026-11-29 at $3,000
+- **PSA 5**: 6 sales, newest 2026-11-01 at $1,850
+- **PSA 4**: 3 sales, newest 2025-03-03 at $760
+- **PSA 3**: 3 sales, newest 2026-06-07 at $2,600
+- **PSA 2**: 4 sales, newest 2024-01-09 at $550
+- **PSA 1**: 4 sales, newest 2026-01-22 at $1,775
+- **CGC 10**: 9 sales, newest 2026-11-16 at $3,800
+- **CGC 9.5**: 2 sales, newest 2025-10-05 at $2,700
+- **CGC 9**: 2 sales, newest 2026-01-20 at $2,650
+- **CGC 7**: 1 sale, newest 2025-06-20 at $2,000
+- **BGS 10**: 12 sales, newest 2026-09-23 at $12,155
+- **BGS 9.5**: 16 sales, newest 2026-09-13 at $6,500
+- **CGC Authentic**: 3 sales, newest 2025-09-14 at $1,620
+- **CGC Pristine 10**: 11 sales, newest 2026-11-12 at $6,648
+- **PSA 8.5**: 2 sales, newest 2026-07-11 at $5,500
+- **PSA Authentic**: 3 sales, newest 2026-06-14 at $3,374
+- **SGC 9**: 1 sale, newest 2022-09-24 at $514
+- **TAG 7**: 1 sale, newest 2026-11-26 at $2,280
 
 ## 2016 Pokémon XY Promo Ho-Oh Lugia Special Japanese Ho-Oh Break #225XYP
 `ho-oh-break-japanese-lugia-special-promo-225` · checked 2026-12-22 · https://alt.xyz/itm/2ab5daf0-e754-4bd6-a992-8f8b53f067bf/sold
