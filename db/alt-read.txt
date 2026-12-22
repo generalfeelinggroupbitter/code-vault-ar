@@ -12359,3 +12359,5 @@ m-tyranitar-ex-japanese-bandit-ring-1st-edition-43 | ONEREAD-DONE | 2026-12-22 |
 cyndaquil-japanese-blue-shock-1st-edition-9 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
 shuppet-japanese-emerald-break-1st-edition-26 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
 jolteon-ex-japanese-promo-195 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 21 grades
+wooper-japanese-bandit-ring-1st-edition-38 | ONEREAD-DONE | 2026-12-22 | replaced 13 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 6 grades
+m-latios-ex-japanese-6-emerald-break-49 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades

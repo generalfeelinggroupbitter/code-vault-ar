@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475020 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475066 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94885,9 +94885,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-23 at $54
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Wooper #38
-`wooper-japanese-bandit-ring-1st-edition-38` · checked 2026-12-20 · https://alt.xyz/itm/29166de1-da53-49ce-9b71-1a348ed22bdc/sold
+`wooper-japanese-bandit-ring-1st-edition-38` · checked 2026-12-22 · https://alt.xyz/itm/29166de1-da53-49ce-9b71-1a348ed22bdc/sold, https://alt.xyz/itm/a5ccc375-111c-421f-b961-cf5f5a49a020/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-16 at $91
+- **PSA 10**: 16 sales, newest 2026-12-16 at $91
+- **PSA 9**: 6 sales, newest 2026-12-10 at $28
+- **CGC 10**: 3 sales, newest 2026-02-15 at $15
+- **CGC 8.5**: 1 sale, newest 2026-07-06 at $33
+- **CGC Authentic**: 4 sales, newest 2026-03-31 at $5
+- **CGC Pristine 10**: 4 sales, newest 2026-06-26 at $60
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Ampharos Ex #27
 `ampharos-ex-japanese-bandit-ring-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/c4bbdaf9-a1a9-4eef-80a1-8507a2c8c175/sold
@@ -96532,9 +96537,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-11 at $100
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese M Latios Ex #49
-`m-latios-ex-japanese-6-emerald-break-49` · checked 2026-12-20 · https://alt.xyz/itm/f6f0c8e7-383f-418a-9d47-0ec38cbc04fd/sold
+`m-latios-ex-japanese-6-emerald-break-49` · checked 2026-12-22 · https://alt.xyz/itm/f6f0c8e7-383f-418a-9d47-0ec38cbc04fd/sold, https://alt.xyz/itm/aa511865-41e3-4049-ab73-78a0ace3ade5/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $90
+- **PSA 10**: 16 sales, newest 2026-12-13 at $90
+- **PSA 9**: 12 sales, newest 2026-12-11 at $46
+- **PSA 8**: 3 sales, newest 2026-03-24 at $34
+- **CGC 10**: 1 sale, newest 2026-06-28 at $41
+- **BGS 8**: 1 sale, newest 2026-10-17 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $60
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese M Rayquaza Ex #62
 `m-rayquaza-ex-japanese-6-emerald-break-62` · checked 2026-12-22 · https://alt.xyz/itm/d89abc2d-bef2-4066-af6d-094baf189074/sold, https://alt.xyz/itm/acea5d74-ba21-48cf-909b-e543164cf3de/sold
