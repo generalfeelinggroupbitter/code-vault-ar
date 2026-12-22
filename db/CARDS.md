@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 499639 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 499799 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105381,7 +105381,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 4 sales, newest 2026-12-17 at $10,313
 
 ## 2016 Pokémon XY Black Star Promos Japanese Mario Pikachu Special Box Mario Pikachu #293XYP
-`mario-pikachu-japanese-star-promo-293` · checked 2026-12-22 · https://alt.xyz/itm/3f928896-5728-481e-b0dd-5a965cdea667/sold
+`mario-pikachu-japanese-star-promo-293` · checked 2026-12-23 · https://alt.xyz/itm/3f928896-5728-481e-b0dd-5a965cdea667/sold, https://alt.xyz/itm/95267fba-e7b3-446b-b8bc-5fb24a5b2cef/sold
 
 - **BGS 10**: 1 sale, newest 2026-12-13 at $6,713
 - **BGS 9.5**: 1 sale, newest 2026-11-15 at $6,832
@@ -106118,10 +106118,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-04-09 at $85
 
 ## 2016 Pokémon XY Evolutions Holo Nidoking #45
-`nidoking-evolutions-holo-45` · checked 2026-12-22 · https://alt.xyz/itm/4b011681-d5f3-4e9d-9ade-4ae5221f741e/sold
+`nidoking-evolutions-holo-45` · checked 2026-12-23 · https://alt.xyz/itm/4b011681-d5f3-4e9d-9ade-4ae5221f741e/sold, https://alt.xyz/itm/dbd7a68b-9a6e-47bc-a650-0403f0d81795/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $4,249
-- **CGC 10**: 1 sale, newest 2026-10-13 at $300
+- **PSA 10**: 13 sales, newest 2026-12-03 at $4,249
+- **PSA 9**: 12 sales, newest 2026-12-17 at $35
+- **PSA 8**: 16 sales, newest 2026-12-13 at $20
+- **PSA 7**: 15 sales, newest 2026-11-29 at $15
+- **PSA 6**: 10 sales, newest 2026-11-29 at $18
+- **PSA 5**: 5 sales, newest 2026-11-29 at $15
+- **CGC 10**: 9 sales, newest 2026-10-13 at $300
+- **CGC 9.5**: 5 sales, newest 2026-03-20 at $23
+- **CGC 9**: 15 sales, newest 2026-11-15 at $25
+- **CGC 8.5**: 16 sales, newest 2026-09-13 at $16
+- **CGC 8**: 6 sales, newest 2025-09-16 at $15
+- **CGC 7**: 6 sales, newest 2026-05-31 at $15
+- **BGS 9**: 2 sales, newest 2025-07-10 at $8
+- **BGS 8.5**: 4 sales, newest 2026-11-08 at $43
+- **BGS 7.5**: 1 sale, newest 2024-02-12 at $3
+- **CGC 6**: 4 sales, newest 2025-12-29 at $18
+- **CGC 7.5**: 8 sales, newest 2026-11-17 at $17
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $30
+- **PSA 8.5**: 7 sales, newest 2026-03-28 at $10
+- **SGC 6**: 1 sale, newest 2026-08-27 at $7
+- **SGC 7**: 1 sale, newest 2024-11-02 at $6
+- **SGC 9**: 2 sales, newest 2026-03-30 at $13
 
 ## 2016 Pokémon XY Evolutions Holo Ninetales #15
 `ninetales-evolutions-holo-15` · checked 2026-12-23 · https://alt.xyz/itm/3985ce0b-7272-462a-aa2d-8c468bb046e5/sold, https://alt.xyz/itm/be6640cf-d06d-490b-82f1-caa0335eb65d/sold
