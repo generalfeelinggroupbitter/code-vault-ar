@@ -12478,3 +12478,5 @@ meowth-japanese-concept-pack-legendary-shine-collection-1st-edition-22 | ONEREAD
 raikou-breakthrough-holo-55 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 27 grades
 kyogre-ex-japanese-card-game-m-master-deck-speed-style-build-box-8 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
 houndoom-spirit-link-japanese-red-flash-xy8-red-1st-edition-56 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 10 grades
+luxray-double-mega-break-set-180 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 9 grades
+raikou-japanese-red-flash-1st-edition-26 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades

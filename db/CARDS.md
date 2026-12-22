@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477873 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477899 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96647,9 +96647,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-06-21 at $89
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Raikou #26
-`raikou-japanese-red-flash-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/5be27573-b0ed-424d-adb6-af32685bc9c9/sold
+`raikou-japanese-red-flash-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/5be27573-b0ed-424d-adb6-af32685bc9c9/sold, https://alt.xyz/itm/396ef87e-4d75-4d8b-a1b0-73452b556729/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-21 at $120
+- **PSA 10**: 16 sales, newest 2026-11-21 at $120
+- **PSA 9**: 2 sales, newest 2026-08-12 at $51
+- **PSA 7**: 2 sales, newest 2024-12-02 at $2
+- **CGC 10**: 1 sale, newest 2025-05-18 at $19
+- **CGC 9**: 1 sale, newest 2026-07-26 at $11
+- **BGS 9**: 1 sale, newest 2022-01-20 at $21
+- **CGC Pristine 10**: 2 sales, newest 2026-10-13 at $86
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Yveltal #42
 `yveltal-japanese-red-flash-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/628d3215-981a-4bc9-b15c-6d7ad8b56f14/sold
@@ -99922,9 +99928,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-09 at $30
 
 ## 2015 Pokémon XY Double Mega Break Set Luxray #180XYP
-`luxray-double-mega-break-set-180` · checked 2026-12-20 · https://alt.xyz/itm/8b6e088b-c7e5-474e-9bdf-1b13d31e8a20/sold
+`luxray-double-mega-break-set-180` · checked 2026-12-22 · https://alt.xyz/itm/8b6e088b-c7e5-474e-9bdf-1b13d31e8a20/sold, https://alt.xyz/itm/7ce90a36-7cf9-45db-a77e-6a463d721820/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-28 at $120
+- **PSA 10**: 9 sales, newest 2026-10-28 at $120
+- **CGC 10**: 1 sale, newest 2026-05-03 at $14
 
 ## 2015 Pokémon XY Double Mega Break Set Luxray Break #181XYP
 `luxray-break-double-mega-set-181` · checked 2026-12-22 · https://alt.xyz/itm/7252114d-1ab5-497e-9ebb-0c9776c37dbf/sold, https://alt.xyz/itm/2a602b29-0e17-4b74-a13c-51bddff773ae/sold
