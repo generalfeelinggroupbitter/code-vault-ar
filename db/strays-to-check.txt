@@ -3075,3 +3075,12 @@ manaphy-star-promo-xy113 | PSA 7 | $10 | 2025-03-17 | Alt-reported eBay (best of
 manaphy-star-promo-xy113 | CGC 9 | $12 | 2025-01-08 | Alt-reported eBay (auction) | grade median $108 | OPEN
 manaphy-star-promo-xy113 | CGC 8.5 | $5 | 2024-07-20 | Alt-reported eBay (auction) | grade median $26 | OPEN
 manaphy-star-promo-xy113 | PSA 6 | $6 | 2023-01-03 | Alt-reported eBay (auction) | grade median $30 | OPEN
+m-gengar-ex-star-promo-holo-xy166 | PSA 3 | $20 | 2025-05-27 | Alt-reported eBay (auction) | grade median $90 | OPEN
+m-gengar-ex-star-promo-holo-xy166 | CGC 7 | $36 | 2024-06-30 | Alt-reported eBay (best offer) | grade median $168 | OPEN
+m-gengar-ex-star-promo-holo-xy166 | CGC 7 | $25 | 2024-05-05 | Alt-reported eBay (auction) | grade median $168 | OPEN
+m-gengar-ex-star-promo-holo-xy166 | PSA 4 | $16 | 2024-01-28 | Alt-reported eBay (auction) | grade median $84 | OPEN
+m-gengar-ex-star-promo-holo-xy166 | CGC 8 | $48 | 2023-10-06 | Alt-reported eBay (auction) | grade median $240 | OPEN
+m-gengar-ex-star-promo-holo-xy166 | PSA 4 | $20 | 2023-08-07 | Alt-reported eBay (auction) | grade median $84 | OPEN
+m-gengar-ex-star-promo-holo-xy166 | PSA 4 | $19 | 2023-07-05 | Alt-reported eBay (auction) | grade median $84 | OPEN
+gengar-generations-reverse-holo-35 | PSA 1 | $33 | 2024-01-28 | Alt-reported eBay (auction) | grade median $150 | OPEN
+gengar-generations-reverse-holo-35 | PSA 10 | $125 | 2023-05-22 | Alt-reported eBay (best offer) | grade median $2,607 | OPEN

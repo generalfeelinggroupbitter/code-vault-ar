@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 493482 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 493663 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104523,24 +104523,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-21 at $170
 
 ## 2016 Pokémon XY Black Star Promo Holo Collector Chest M Gengar Ex #XY166
-`m-gengar-ex-star-promo-holo-xy166` · checked 2026-12-22 · https://alt.xyz/itm/279c9cfe-771f-4e68-9b52-22e5346fb64f/sold
+`m-gengar-ex-star-promo-holo-xy166` · checked 2026-12-23 · https://alt.xyz/itm/279c9cfe-771f-4e68-9b52-22e5346fb64f/sold, https://alt.xyz/itm/1677e4b0-9c9c-4107-a9a3-8d4b96dbc196/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $11,250
-- **PSA 9**: 16 sales, newest 2026-12-10 at $861
-- **PSA 8**: 16 sales, newest 2026-12-13 at $320
-- **PSA 7**: 16 sales, newest 2026-12-20 at $250
-- **PSA 6**: 16 sales, newest 2026-12-16 at $155
-- **PSA 5**: 9 sales, newest 2026-12-21 at $139
-- **PSA 4**: 1 sale, newest 2026-11-19 at $148
-- **PSA 1**: 11 sales, newest 2026-12-20 at $139
-- **CGC 8.5**: 2 sales, newest 2026-10-27 at $475
-- **CGC 8**: 3 sales, newest 2026-11-13 at $450
-- **CGC 7**: 3 sales, newest 2026-10-19 at $204
-- **BGS 8.5**: 1 sale, newest 2026-10-19 at $700
+- **PSA 10**: 13 sales, newest 2026-12-10 at $11,250
+- **PSA 9**: 11 sales, newest 2026-12-10 at $861
+- **PSA 8**: 16 sales, newest 2026-12-13 at $355
+- **PSA 7**: 15 sales, newest 2026-12-20 at $250
+- **PSA 6**: 14 sales, newest 2026-12-16 at $155
+- **PSA 5**: 16 sales, newest 2026-12-21 at $139
+- **PSA 4**: 15 sales, newest 2026-11-19 at $148
+- **PSA 3**: 12 sales, newest 2026-12-03 at $69
+- **PSA 2**: 11 sales, newest 2026-12-12 at $85
+- **PSA 1**: 14 sales, newest 2026-12-20 at $139
+- **CGC 10**: 2 sales, newest 2026-07-03 at $2,200
+- **CGC 9**: 6 sales, newest 2026-06-23 at $510
+- **CGC 8.5**: 15 sales, newest 2026-10-27 at $475
+- **CGC 8**: 15 sales, newest 2026-11-13 at $450
+- **CGC 7**: 8 sales, newest 2026-10-19 at $204
+- **BGS 9**: 1 sale, newest 2026-03-08 at $690
+- **BGS 8.5**: 2 sales, newest 2026-10-19 at $700
 - **BGS 8**: 1 sale, newest 2026-10-20 at $429
-- **BGS 7.5**: 1 sale, newest 2026-11-19 at $179
-- **CGC 7.5**: 1 sale, newest 2026-11-05 at $163
+- **BGS 7.5**: 2 sales, newest 2026-11-19 at $179
+- **CGC 3**: 1 sale, newest 2026-10-19 at $71
+- **CGC 5.5**: 1 sale, newest 2024-07-14 at $25
+- **CGC 6**: 1 sale, newest 2026-02-12 at $125
+- **CGC 6.5**: 4 sales, newest 2026-09-20 at $126
+- **CGC 7.5**: 3 sales, newest 2026-11-05 at $163
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $108
+- **CGC Pristine 10**: 1 sale, newest 2024-02-24 at $400
+- **PSA 1.5**: 1 sale, newest 2026-09-19 at $200
 - **PSA 8.5**: 4 sales, newest 2026-11-23 at $520
+- **SGC 5**: 2 sales, newest 2025-11-23 at $91
 
 ## 2016 Pokémon XY Black Star Promo Holo Steam Siege Single Pack Blisters Lucario #XY140
 `lucario-star-promo-holo-xy140` · checked 2026-12-22 · https://alt.xyz/itm/fe930987-733c-43a4-aea2-28416b07f601/sold
@@ -106652,17 +106665,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-27 at $199
 
 ## 2016 Pokémon XY Generations Reverse Holo Gengar #35
-`gengar-generations-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/c553905e-5819-4ae4-91c9-b1ee2b47b6ea/sold
+`gengar-generations-reverse-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/c553905e-5819-4ae4-91c9-b1ee2b47b6ea/sold, https://alt.xyz/itm/e84fa1e1-aaf0-4bd2-b036-4599aab301e7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $14,400
-- **PSA 9**: 7 sales, newest 2026-12-13 at $564
-- **PSA 8**: 5 sales, newest 2026-12-09 at $247
-- **PSA 7**: 3 sales, newest 2026-11-24 at $180
-- **PSA 6**: 2 sales, newest 2026-11-28 at $120
-- **PSA 1**: 2 sales, newest 2026-11-14 at $150
-- **CGC 10**: 3 sales, newest 2026-12-18 at $1,750
-- **CGC 9**: 2 sales, newest 2026-10-24 at $425
-- **CGC 8.5**: 2 sales, newest 2026-12-04 at $355
+- **PSA 10**: 15 sales, newest 2026-10-25 at $14,400
+- **PSA 9**: 14 sales, newest 2026-12-13 at $564
+- **PSA 8**: 15 sales, newest 2026-12-09 at $247
+- **PSA 7**: 13 sales, newest 2026-11-24 at $180
+- **PSA 6**: 6 sales, newest 2026-11-28 at $120
+- **PSA 5**: 1 sale, newest 2026-04-04 at $28
+- **PSA 1**: 3 sales, newest 2026-11-14 at $150
+- **CGC 10**: 4 sales, newest 2026-12-18 at $1,750
+- **CGC 9.5**: 2 sales, newest 2025-09-22 at $148
+- **CGC 9**: 8 sales, newest 2026-10-24 at $425
+- **CGC 8.5**: 14 sales, newest 2026-12-04 at $355
+- **CGC 8**: 4 sales, newest 2026-12-13 at $77
+- **BGS 9**: 1 sale, newest 2026-03-29 at $143
+- **BGS 8**: 1 sale, newest 2026-02-25 at $28
+- **BGS 7**: 1 sale, newest 2026-08-23 at $50
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $34
+- **PSA 8.5**: 1 sale, newest 2025-09-27 at $70
 
 ## 2016 Pokémon XY Generations Reverse Holo Pikachu #26
 `pikachu-generations-reverse-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/9f9126fd-9ac3-40a3-b31c-d19552ef9d0b/sold

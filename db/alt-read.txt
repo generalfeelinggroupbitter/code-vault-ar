@@ -12849,3 +12849,5 @@ blastoise-ex-star-red-blue-collection-promo-xy122 | ONEREAD-DONE | 2026-12-23 | 
 arceus-star-promo-xy116 | ONEREAD-DONE | 2026-12-23 | replaced 32 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 30 grades
 rayquaza-poncho-wearing-pikachu-japanese-special-promo-231 | ONEREAD-DONE | 2026-12-23 | replaced 51 sales (last 12 months + Alt's span per grade) with 192 from Alt; pop 38 grades
 manaphy-star-promo-xy113 | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 28 grades
+m-gengar-ex-star-promo-holo-xy166 | ONEREAD-DONE | 2026-12-23 | replaced 108 sales (last 12 months + Alt's span per grade) with 213 from Alt; pop 46 grades
+gengar-generations-reverse-holo-35 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 26 grades
