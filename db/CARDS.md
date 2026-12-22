@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 501269 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501405 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104543,12 +104543,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-12 at $162
 
 ## 2016 Pokémon XY 20th Anniversary Starter Pack Japanese M Charizard Ex #11
-`m-charizard-ex-japanese-20th-anniversary-starter-pack-11` · checked 2026-12-22 · https://alt.xyz/itm/f308463c-3395-4ab9-b214-feb69203146c/sold
+`m-charizard-ex-japanese-20th-anniversary-starter-pack-11` · checked 2026-12-23 · https://alt.xyz/itm/f308463c-3395-4ab9-b214-feb69203146c/sold, https://alt.xyz/itm/86a6a33f-ec6e-46c7-bda2-47096ff8b551/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-19 at $400
-- **PSA 9**: 4 sales, newest 2026-11-15 at $128
-- **CGC 10**: 1 sale, newest 2026-10-20 at $471
-- **BBlack Label 10**: 1 sale, newest 2026-10-18 at $5,100
+- **PSA 10**: 16 sales, newest 2026-12-19 at $400
+- **PSA 9**: 15 sales, newest 2026-11-15 at $128
+- **PSA 8**: 10 sales, newest 2026-10-09 at $78
+- **PSA 7**: 3 sales, newest 2026-10-21 at $35
+- **PSA 6**: 2 sales, newest 2025-04-22 at $80
+- **PSA 4**: 1 sale, newest 2026-04-09 at $65
+- **PSA 3**: 2 sales, newest 2026-03-30 at $71
+- **PSA 1**: 2 sales, newest 2026-07-19 at $305
+- **CGC 10**: 4 sales, newest 2026-10-20 at $471
+- **CGC 9.5**: 1 sale, newest 2025-09-16 at $550
+- **CGC 9**: 3 sales, newest 2026-02-23 at $440
+- **CGC 8**: 2 sales, newest 2026-11-10 at $110
+- **BGS 10**: 7 sales, newest 2026-05-17 at $978
+- **BGS 9.5**: 4 sales, newest 2026-07-13 at $325
+- **BGS 8**: 1 sale, newest 2026-08-21 at $200
+- **BGS Black Label 10**: 3 sales, newest 2026-10-18 at $5,100
+- **CGC 7.5**: 1 sale, newest 2025-07-11 at $116
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $46
+- **CGC Pristine 10**: 9 sales, newest 2026-10-25 at $504
 
 ## 2016 Pokémon XY 20th Anniversary Toys R US Promo Holo Charmander #9
 `charmander-20th-anniversary-toys-r-us-promo-holo-9` · checked 2026-12-23 · https://alt.xyz/itm/41abcedf-efd2-49c6-936d-841c014962f8/sold, https://alt.xyz/itm/14662ab3-15ae-4cdc-9ea0-1ac8c374ea2a/sold
@@ -104754,11 +104769,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 5**: 2 sales, newest 2025-11-23 at $91
 
 ## 2016 Pokémon XY Black Star Promo Holo Steam Siege Single Pack Blisters Lucario #XY140
-`lucario-star-promo-holo-xy140` · checked 2026-12-22 · https://alt.xyz/itm/fe930987-733c-43a4-aea2-28416b07f601/sold
+`lucario-star-promo-holo-xy140` · checked 2026-12-23 · https://alt.xyz/itm/fe930987-733c-43a4-aea2-28416b07f601/sold, https://alt.xyz/itm/09330667-3ed1-4e33-8a02-d3dafea61bb6/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $3,840
-- **PSA 9**: 16 sales, newest 2026-12-19 at $150
-- **CGC 10**: 1 sale, newest 2026-10-04 at $276
+- **PSA 10**: 16 sales, newest 2026-12-13 at $3,840
+- **PSA 9**: 14 sales, newest 2026-12-19 at $150
+- **PSA 8**: 16 sales, newest 2026-12-21 at $40
+- **PSA 7**: 6 sales, newest 2026-10-22 at $39
+- **PSA 6**: 5 sales, newest 2026-10-28 at $17
+- **PSA 5**: 1 sale, newest 2026-05-13 at $25
+- **PSA 4**: 1 sale, newest 2026-01-19 at $11
+- **PSA 3**: 1 sale, newest 2026-06-17 at $11
+- **PSA 1**: 2 sales, newest 2026-11-27 at $66
+- **CGC 10**: 4 sales, newest 2026-10-04 at $276
+- **CGC 9.5**: 1 sale, newest 2025-11-13 at $20
+- **CGC 9**: 9 sales, newest 2026-10-30 at $46
+- **CGC 8.5**: 6 sales, newest 2026-12-05 at $49
+- **CGC 8**: 4 sales, newest 2026-12-13 at $10
+- **BGS 9**: 2 sales, newest 2023-12-03 at $13
+- **CGC 5**: 1 sale, newest 2026-04-10 at $25
+- **CGC 5.5**: 1 sale, newest 2026-10-25 at $10
+- **CGC 6**: 1 sale, newest 2026-11-29 at $8
+- **CGC 7.5**: 3 sales, newest 2026-09-20 at $12
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $8
 
 ## 2016 Pokémon XY Black Star Promo Japanese Mario Pikachu Special Box Mario Pikachu #294
 `mario-pikachu-japanese-star-promo-294` · checked 2026-12-23 · https://alt.xyz/itm/e4393edd-7d92-4038-9a9e-07a88d96bd88/sold, https://alt.xyz/itm/f4c8875b-e4eb-41d5-b5d2-6ef5c022eb60/sold, https://alt.xyz/itm/9d651fd1-7538-4dc4-a6ec-2f4b557888d0/sold
