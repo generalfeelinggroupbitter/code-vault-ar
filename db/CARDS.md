@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466294 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466408 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97023,16 +97023,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-28 at $75
 
 ## 2015 Pokémon XY Black Star Promo Latios #XY79
-`latios-star-promo-xy79` · checked 2026-12-20 · https://alt.xyz/itm/4a129ce0-ecfe-4c58-9e15-cdc252040fc8/sold
+`latios-star-promo-xy79` · checked 2026-12-22 · https://alt.xyz/itm/4a129ce0-ecfe-4c58-9e15-cdc252040fc8/sold, https://alt.xyz/itm/1c07b7c3-3289-429e-8ffd-5d5614beed47/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-04 at $2,310
-- **PSA 8**: 16 sales, newest 2026-12-16 at $305
-- **PSA 7**: 13 sales, newest 2026-11-25 at $205
-- **PSA 6**: 10 sales, newest 2026-12-04 at $110
-- **PSA 1**: 4 sales, newest 2026-12-16 at $80
-- **CGC 9**: 1 sale, newest 2026-12-09 at $234
+- **PSA 10**: 1 sale, newest 2021-12-27 at $1,500
+- **PSA 9**: 16 sales, newest 2026-10-04 at $2,310
+- **PSA 8**: 16 sales, newest 2026-12-20 at $221
+- **PSA 7**: 15 sales, newest 2026-12-20 at $163
+- **PSA 6**: 15 sales, newest 2026-12-04 at $110
+- **PSA 5**: 6 sales, newest 2026-08-30 at $63
+- **PSA 4**: 5 sales, newest 2026-12-20 at $43
+- **PSA 3**: 2 sales, newest 2026-11-04 at $36
+- **PSA 1**: 12 sales, newest 2026-12-16 at $80
+- **CGC 9**: 6 sales, newest 2026-12-09 at $234
+- **CGC 8.5**: 7 sales, newest 2026-03-19 at $60
+- **CGC 8**: 4 sales, newest 2025-12-07 at $72
+- **CGC 7**: 2 sales, newest 2026-04-11 at $100
 - **BGS 8.5**: 1 sale, newest 2026-09-29 at $100
-- **CGC 5**: 1 sale, newest 2026-11-10 at $50
+- **BGS 7.5**: 1 sale, newest 2024-08-11 at $8
+- **CGC 5**: 2 sales, newest 2026-11-10 at $50
+- **CGC 6.5**: 2 sales, newest 2025-09-30 at $75
+- **CGC 7.5**: 4 sales, newest 2026-05-27 at $57
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $113
+- **PSA 7.5**: 1 sale, newest 2026-05-31 at $74
+- **PSA 8.5**: 1 sale, newest 2022-07-29 at $50
+- **PSA Authentic**: 1 sale, newest 2026-11-27 at $150
+- **SGC 6**: 1 sale, newest 2025-08-21 at $48
+- **SGC 7**: 1 sale, newest 2026-03-25 at $103
 
 ## 2015 Pokémon XY Black Star Promo Legends of Hoenn Tin Kyogre Ex #XY41
 `kyogre-ex-star-legends-of-hoenn-tin-promo-xy41` · checked 2026-12-20 · https://alt.xyz/itm/eda4b584-506c-4dbd-a9a4-c7630ca5e621/sold
@@ -97306,13 +97322,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-12-13 at $89
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Secret Rare Mewtwo Ex #65
-`mewtwo-ex-japanese-blue-shock-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/7546d56a-2c4f-4315-8a21-b8fda677e0d6/sold
+`mewtwo-ex-japanese-blue-shock-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/7546d56a-2c4f-4315-8a21-b8fda677e0d6/sold, https://alt.xyz/itm/09064851-e47c-4a64-ba95-cd6af56ff91f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $1,137
-- **PSA 9**: 4 sales, newest 2026-12-13 at $270
-- **PSA 7**: 2 sales, newest 2026-10-28 at $699
-- **CGC 9**: 1 sale, newest 2026-10-26 at $200
-- **BGS 10**: 4 sales, newest 2026-12-14 at $1,125
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,325
+- **PSA 9**: 16 sales, newest 2026-12-20 at $301
+- **PSA 8**: 2 sales, newest 2026-01-04 at $143
+- **PSA 7**: 5 sales, newest 2026-10-28 at $699
+- **PSA 4**: 1 sale, newest 2026-03-15 at $126
+- **CGC 10**: 4 sales, newest 2026-04-23 at $695
+- **CGC 9.5**: 2 sales, newest 2024-12-27 at $205
+- **CGC 9**: 2 sales, newest 2026-10-26 at $200
+- **BGS 10**: 8 sales, newest 2026-12-14 at $1,125
+- **BGS 9.5**: 1 sale, newest 2023-01-09 at $215
+- **BGS Black Label 10**: 3 sales, newest 2025-09-28 at $4,105
+- **CGC 6**: 1 sale, newest 2024-07-14 at $44
+- **CGC 6.5**: 1 sale, newest 2025-12-28 at $51
+- **CGC Pristine 10**: 3 sales, newest 2026-04-03 at $1,250
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Super Rare Brigette #64
 `brigette-japanese-blue-shock-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/3ff10b77-f75e-4424-9fb7-4feffbbe20dd/sold
