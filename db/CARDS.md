@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469728 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469856 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95692,18 +95692,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-03 at $64
 
 ## 2015 Pokémon Mega Battle Deck Japanese M Rayquaza Ex #6
-`m-rayquaza-ex-japanese-mega-battle-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/1d8ed376-1c89-4015-aa26-f0fc1273a4d9/sold
+`m-rayquaza-ex-japanese-mega-battle-deck-6` · checked 2026-12-22 · https://alt.xyz/itm/1d8ed376-1c89-4015-aa26-f0fc1273a4d9/sold, https://alt.xyz/itm/a5c4ed42-5319-408a-9476-2417598cc23b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $320
-- **PSA 9**: 14 sales, newest 2026-12-13 at $79
-- **PSA 8**: 3 sales, newest 2026-12-05 at $78
-- **PSA 7**: 3 sales, newest 2026-11-29 at $52
-- **PSA 6**: 1 sale, newest 2026-10-23 at $81
-- **PSA 1**: 1 sale, newest 2026-11-08 at $89
-- **CGC 10**: 1 sale, newest 2026-11-08 at $123
+- **PSA 10**: 16 sales, newest 2026-12-20 at $278
+- **PSA 9**: 16 sales, newest 2026-12-13 at $79
+- **PSA 8**: 15 sales, newest 2026-12-05 at $78
+- **PSA 7**: 9 sales, newest 2026-11-29 at $52
+- **PSA 6**: 6 sales, newest 2026-10-23 at $81
+- **PSA 5**: 3 sales, newest 2026-11-22 at $32
+- **PSA 4**: 1 sale, newest 2023-10-08 at $9
+- **PSA 3**: 1 sale, newest 2025-10-20 at $20
+- **PSA 2**: 2 sales, newest 2026-04-24 at $24
+- **PSA 1**: 2 sales, newest 2026-11-08 at $89
+- **CGC 10**: 5 sales, newest 2026-11-08 at $123
 - **CGC 9.5**: 1 sale, newest 2026-10-04 at $70
-- **CGC 9**: 1 sale, newest 2026-12-08 at $79
+- **CGC 9**: 8 sales, newest 2026-12-08 at $79
+- **CGC 8.5**: 1 sale, newest 2026-02-22 at $44
+- **CGC 8**: 1 sale, newest 2024-11-17 at $25
 - **BGS 9.5**: 1 sale, newest 2026-11-11 at $113
+- **CGC 5.5**: 2 sales, newest 2026-08-07 at $25
+- **CGC 6**: 1 sale, newest 2024-01-28 at $10
+- **CGC 6.5**: 2 sales, newest 2026-11-26 at $30
+- **CGC 7.5**: 3 sales, newest 2026-11-22 at $37
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $30
+- **CGC Pristine 10**: 3 sales, newest 2026-07-22 at $510
 
 ## 2015 Pokémon Playing Cards Pretend Gyarados/Magikarp/Pikachu 2 of Hearts
 `2-of-hearts-playing-cards` · checked 2026-12-20 · https://alt.xyz/itm/14ebb42c-7643-4778-9c4c-543dd4886336/sold
@@ -97015,14 +97027,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-29 at $10,033
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Holo Gyarados #021
-`gyarados-japanese-bandit-ring-1st-edition-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/1174ebce-9468-40b7-8da9-861e21042057/sold
+`gyarados-japanese-bandit-ring-1st-edition-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/1174ebce-9468-40b7-8da9-861e21042057/sold, https://alt.xyz/itm/951c49ec-6a53-4f45-8bfa-e2a43f6a8bdf/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $479
-- **PSA 9**: 16 sales, newest 2026-12-17 at $84
-- **PSA 8**: 3 sales, newest 2026-11-24 at $74
-- **PSA 7**: 1 sale, newest 2026-11-09 at $77
-- **CGC 10**: 2 sales, newest 2026-10-25 at $220
-- **CGC 8.5**: 1 sale, newest 2026-10-29 at $88
+- **PSA 10**: 16 sales, newest 2026-12-16 at $408
+- **PSA 9**: 14 sales, newest 2026-12-17 at $84
+- **PSA 8**: 16 sales, newest 2026-11-24 at $74
+- **PSA 7**: 3 sales, newest 2026-11-09 at $77
+- **PSA 6**: 4 sales, newest 2026-07-03 at $150
+- **PSA 5**: 4 sales, newest 2026-08-01 at $34
+- **CGC 10**: 16 sales, newest 2026-10-25 at $220
+- **CGC 9.5**: 1 sale, newest 2025-09-18 at $105
+- **CGC 9**: 5 sales, newest 2026-03-21 at $65
+- **CGC 8.5**: 4 sales, newest 2026-10-29 at $88
+- **CGC 7**: 1 sale, newest 2025-02-02 at $18
+- **BGS 9.5**: 5 sales, newest 2025-03-13 at $80
+- **BGS 9**: 4 sales, newest 2026-05-21 at $208
+- **BGS 8.5**: 1 sale, newest 2026-04-21 at $211
+- **CGC Pristine 10**: 15 sales, newest 2026-12-12 at $417
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Holo Porygon Z #67
 `porygon-z-japanese-bandit-ring-1st-edition-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/72c7ce74-5bf0-4a02-aa9a-47822bb5421b/sold

@@ -12193,3 +12193,5 @@ thundurus-ex-roaring-skies-holo-26 | ONEREAD-DONE | 2026-12-22 | replaced 3 sale
 pikachu-japanese-hoopa-movie-commemoration-special-pack-holo-156 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
 latios-japanese-concept-pack-legendary-shine-collection-1st-edition-19 | ONEREAD-DONE | 2026-12-22 | replaced 37 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 30 grades
 m-ampharos-ex-ancient-origins-28 | ONEREAD-DONE | 2026-12-22 | replaced 24 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 33 grades
+gyarados-japanese-bandit-ring-1st-edition-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 39 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 26 grades
+m-rayquaza-ex-japanese-mega-battle-deck-6 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 29 grades
