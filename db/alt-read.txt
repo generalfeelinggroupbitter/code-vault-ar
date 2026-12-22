@@ -13011,3 +13011,5 @@ mewtwo-evolutions-reverse-holo-51 | ONEREAD-DONE | 2026-12-23 | replaced 22 sale
 mew-fates-collide-reverse-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 27 grades
 nidoking-evolutions-promo-prerelease-45 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
 genesect-ex-fates-collide-120 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 31 grades
+gyarados-evolutions-staff-prerelease-holo-34 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 23 grades
+blastoise-ex-japanese-expansion-pack-20th-anniversary-1st-edition-92 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 23 grades
