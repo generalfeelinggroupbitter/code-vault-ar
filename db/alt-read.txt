@@ -13097,3 +13097,5 @@ flying-pikachu-japanese-promo-292 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales
 flareon-ex-japanese-pokekyun-collection-1st-edition-6 | ONEREAD-DONE | 2026-12-23 | replaced 25 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
 palkia-ex-breakpoint-holo-31 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 27 grades
 charmeleon-evolutions-reverse-holo-10 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 192 from Alt; pop 34 grades
+manaphy-ex-breakpoint-holo-32 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
+mega-rayquaza-ex-japanese-center-pack-purchase-272 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades

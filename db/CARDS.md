@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515250 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515328 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106477,9 +106477,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-10 at $10
 
 ## 2016 Pokémon XY Breakpoint Holo Manaphy Ex #32
-`manaphy-ex-breakpoint-holo-32` · checked 2026-12-22 · https://alt.xyz/itm/f2291e72-4cef-4acb-b227-16bb59d2bc15/sold
+`manaphy-ex-breakpoint-holo-32` · checked 2026-12-23 · https://alt.xyz/itm/f2291e72-4cef-4acb-b227-16bb59d2bc15/sold, https://alt.xyz/itm/20133935-8e00-4076-8f39-952a7e432035/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $600
+- **PSA 10**: 13 sales, newest 2026-10-25 at $600
+- **PSA 9**: 16 sales, newest 2026-10-17 at $35
+- **PSA 8**: 11 sales, newest 2026-10-19 at $37
+- **PSA 7**: 6 sales, newest 2026-03-13 at $8
+- **PSA 4**: 1 sale, newest 2021-06-28 at $11
+- **CGC 9**: 2 sales, newest 2026-03-08 at $12
+- **CGC 8.5**: 2 sales, newest 2026-06-11 at $14
+- **CGC 8**: 3 sales, newest 2026-07-20 at $12
+- **CGC 7.5**: 2 sales, newest 2026-07-01 at $5
+- **PSA 8.5**: 1 sale, newest 2026-12-02 at $15
 
 ## 2016 Pokémon XY Breakpoint Holo Palkia Ex #31
 `palkia-ex-breakpoint-holo-31` · checked 2026-12-23 · https://alt.xyz/itm/7aec6460-43d7-4c05-aebe-911b93864bd5/sold, https://alt.xyz/itm/513a5936-77da-456b-9258-26fc86c66da1/sold
@@ -109722,11 +109731,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-13 at $121
 
 ## 2016 Pokémon XY Pokémon Center Pack Purchase Japanese Mega Rayquaza Ex #272XYP
-`mega-rayquaza-ex-japanese-center-pack-purchase-272` · checked 2026-12-22 · https://alt.xyz/itm/e0a24cc6-3287-4679-98ff-ae1b95df5749/sold
+`mega-rayquaza-ex-japanese-center-pack-purchase-272` · checked 2026-12-23 · https://alt.xyz/itm/e0a24cc6-3287-4679-98ff-ae1b95df5749/sold, https://alt.xyz/itm/4607af00-f6e2-49e2-be4f-9122755bc809/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-21 at $810
-- **PSA 9**: 1 sale, newest 2026-11-27 at $208
-- **PSA 8**: 1 sale, newest 2026-10-04 at $118
+- **PSA 10**: 16 sales, newest 2026-12-17 at $810
+- **PSA 9**: 7 sales, newest 2026-11-27 at $208
+- **PSA 8**: 4 sales, newest 2026-10-11 at $105
+- **PSA 7**: 1 sale, newest 2025-06-13 at $82
+- **PSA 6**: 2 sales, newest 2026-12-14 at $71
+- **PSA 5**: 1 sale, newest 2026-09-10 at $102
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $55
+- **CGC 4.5**: 1 sale, newest 2026-07-19 at $42
 
 ## 2016 Pokémon XY Promo 20th Anniversary Festa Battle Gym Badge Misty #XYP
 `gym-badge-misty-promo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/f26b0c15-60c7-49be-9684-33279c95dded/sold
