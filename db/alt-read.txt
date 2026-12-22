@@ -12454,3 +12454,5 @@ vulpix-japanese-promo-110 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 1
 togekiss-japanese-6-emerald-break-39 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 11 grades
 mudkip-primal-clash-reverse-holo-33 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 12 grades
 gastly-japanese-blue-shock-1st-edition-22 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
+luxray-break-double-mega-set-181 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 9 grades
+reshiram-japanese-6-emerald-break-51 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
