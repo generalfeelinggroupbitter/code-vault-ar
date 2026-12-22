@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475652 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475693 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96241,9 +96241,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-03 at $10
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowbro #14
-`slowbro-japanese-rage-of-broken-heavens-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/bea518c7-c8b8-42a8-8400-698b97244f1c/sold
+`slowbro-japanese-rage-of-broken-heavens-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/bea518c7-c8b8-42a8-8400-698b97244f1c/sold, https://alt.xyz/itm/4dc42ab4-9168-4bda-b0a8-9b3c01c80f2a/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $172
+- **PSA 10**: 14 sales, newest 2026-11-08 at $172
+- **PSA 9**: 6 sales, newest 2026-11-29 at $14
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
+- **CGC Authentic**: 1 sale, newest 2026-06-22 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-01-28 at $75
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowking #15
 `slowking-japanese-rage-of-broken-heavens-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/530afaae-7de6-4805-bd1a-52e8657003b8/sold, https://alt.xyz/itm/caa77ffa-96f7-4935-b7aa-dc7eca3eb949/sold
@@ -101203,10 +101207,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-08-29 at $3
 
 ## 2015 Pokémon XY Roaring Skies Promo Storm Rider Theme Deck Exclusive Cracked Ice Holo Zapdos #23
-`zapdos-roaring-skies-storm-rider-theme-deck-exclusive-promo-cracked-ice-holo-23` · checked 2026-12-20 · https://alt.xyz/itm/1cfbf9e6-ec5a-4cbf-9b51-2a65f7670c9b/sold
+`zapdos-roaring-skies-storm-rider-theme-deck-exclusive-promo-cracked-ice-holo-23` · checked 2026-12-22 · https://alt.xyz/itm/1cfbf9e6-ec5a-4cbf-9b51-2a65f7670c9b/sold, https://alt.xyz/itm/a4675981-b1ee-4f6b-a87a-c8a31b766242/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-02 at $200
+- **PSA 9**: 7 sales, newest 2026-04-12 at $98
+- **PSA 8**: 10 sales, newest 2026-10-02 at $200
 - **PSA 7**: 1 sale, newest 2026-12-12 at $90
+- **PSA 6**: 4 sales, newest 2026-10-16 at $34
+- **PSA 5**: 3 sales, newest 2026-12-13 at $12
 
 ## 2015 Pokémon XY Roaring Skies Rayquaza Ex #104
 `rayquaza-ex-roaring-skies-104` · checked 2026-12-22 · https://alt.xyz/itm/d098b4df-936b-4d04-95f4-91e2a4f0d002/sold, https://alt.xyz/itm/d3390751-1bea-4f1f-8b04-3028de836f7e/sold

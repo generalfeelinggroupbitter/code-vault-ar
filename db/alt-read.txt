@@ -12383,3 +12383,5 @@ axew-japanese-blue-shock-1st-edition-45 | ONEREAD-DONE | 2026-12-22 | replaced 2
 scizor-japanese-rage-of-broken-heavens-1st-edition-57 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades
 porygon-z-japanese-bandit-ring-1st-edition-holo-67 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 14 grades
 salamence-japanese-6-emerald-break-47 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 10 grades
+slowbro-japanese-rage-of-broken-heavens-1st-edition-14 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 8 grades
+zapdos-roaring-skies-storm-rider-theme-deck-exclusive-promo-cracked-ice-holo-23 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 6 grades
