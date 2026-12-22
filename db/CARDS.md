@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472496 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472541 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95426,10 +95426,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-26 at $68
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Gallade #80
-`gallade-japanese-emerald-break-1st-edition-80` · checked 2026-12-20 · https://alt.xyz/itm/77e0ef22-57ce-4bcf-abc1-4fc0f9c17769/sold
+`gallade-japanese-emerald-break-1st-edition-80` · checked 2026-12-22 · https://alt.xyz/itm/77e0ef22-57ce-4bcf-abc1-4fc0f9c17769/sold, https://alt.xyz/itm/ecd8d21b-92e9-4529-8bb6-ec4f65aacd2d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $469
-- **PSA 9**: 1 sale, newest 2026-09-27 at $92
+- **PSA 10**: 16 sales, newest 2026-11-12 at $469
+- **PSA 9**: 7 sales, newest 2026-09-27 at $92
+- **PSA 7**: 1 sale, newest 2026-05-19 at $37
+- **CGC 10**: 1 sale, newest 2026-03-15 at $92
+- **CGC 9.5**: 1 sale, newest 2025-08-11 at $49
+- **CGC 8**: 1 sale, newest 2026-04-19 at $35
+- **BGS 10**: 1 sale, newest 2025-05-02 at $268
+- **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $300
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Latios Ex #48
 `latios-ex-japanese-emerald-break-1st-edition-48` · checked 2026-12-20 · https://alt.xyz/itm/9945ddf8-67b3-4ad0-a018-82c2806f501e/sold
@@ -98562,10 +98568,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-10-18 at $128
 
 ## 2015 Pokémon XY Breakthrough Snorlax #118
-`snorlax-breakthrough-118` · checked 2026-12-20 · https://alt.xyz/itm/5087c323-592a-4ad3-9480-98ebb1b34506/sold
+`snorlax-breakthrough-118` · checked 2026-12-22 · https://alt.xyz/itm/5087c323-592a-4ad3-9480-98ebb1b34506/sold, https://alt.xyz/itm/0697dd8d-c384-48a9-a274-deec126e0dc0/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-10 at $475
-- **PSA 8**: 1 sale, newest 2026-10-10 at $161
+- **PSA 9**: 5 sales, newest 2026-12-03 at $175
+- **PSA 8**: 1 sale, newest 2026-03-14 at $49
+- **PSA 6**: 2 sales, newest 2026-09-30 at $31
+- **CGC 10**: 2 sales, newest 2026-01-11 at $31
+- **CGC 9**: 1 sale, newest 2026-12-13 at $18
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $13
+- **CGC 8**: 2 sales, newest 2026-08-05 at $19
+- **CGC 7**: 2 sales, newest 2026-11-15 at $14
+- **CGC 6.5**: 3 sales, newest 2025-11-13 at $7
+- **CGC 7.5**: 2 sales, newest 2026-01-25 at $8
 
 ## 2015 Pokémon XY Breakthrough Ultra Rare Glalie Ex #155
 `glalie-ex-breakthrough-155` · checked 2026-12-22 · https://alt.xyz/itm/3061aa3f-ea02-463a-99ac-a10e9e4798a2/sold, https://alt.xyz/itm/3085197d-7065-4909-a6e7-17853cdd44fb/sold

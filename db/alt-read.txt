@@ -12265,3 +12265,5 @@ haunter-breakthrough-reverse-holo-59 | ONEREAD-DONE | 2026-12-22 | replaced 2 sa
 suicune-japanese-rage-of-broken-heavens-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 18 grades
 rayquaza-spirit-link-japanese-break-promo-126 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
 ampharos-ex-ancient-origins-27 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 26 grades
+snorlax-breakthrough-118 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 15 grades
+gallade-japanese-emerald-break-1st-edition-80 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
