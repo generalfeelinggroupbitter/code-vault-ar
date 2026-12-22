@@ -13139,3 +13139,5 @@ full-art-m-gardevoir-ex-japanese-cruel-traitor-57 | ONEREAD-DONE | 2026-12-23 | 
 m-blastoise-ex-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-93 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 17 grades
 m-alakazam-ex-fates-collide-26 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 37 grades
 pyroar-break-steam-siege-reverse-holo-24 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 22 grades
+yveltal-break-steam-siege-66 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 22 grades
+luxray-break-breakpoint-47 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades

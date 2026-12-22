@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 517482 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 517605 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104332,10 +104332,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-05 at $136
 
 ## 2016 Pokémon Steam Siege Break Rare Yveltal Break #66
-`yveltal-break-steam-siege-66` · checked 2026-12-22 · https://alt.xyz/itm/842b6762-affa-4121-aa22-91b7a7a30f2c/sold
+`yveltal-break-steam-siege-66` · checked 2026-12-23 · https://alt.xyz/itm/842b6762-affa-4121-aa22-91b7a7a30f2c/sold, https://alt.xyz/itm/13c7c084-e0c6-4858-8c41-35135e851dd1/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-19 at $350
-- **CGC 10**: 1 sale, newest 2026-11-03 at $180
+- **PSA 10**: 16 sales, newest 2026-12-19 at $350
+- **PSA 9**: 16 sales, newest 2026-11-19 at $51
+- **PSA 8**: 7 sales, newest 2026-10-14 at $30
+- **PSA 7**: 5 sales, newest 2026-11-08 at $26
+- **PSA 6**: 4 sales, newest 2026-11-30 at $3
+- **PSA 5**: 1 sale, newest 2023-10-22 at $11
+- **CGC 10**: 13 sales, newest 2026-12-17 at $99
+- **CGC 9.5**: 1 sale, newest 2025-09-10 at $12
+- **CGC 9**: 4 sales, newest 2026-05-31 at $7
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $9
+- **CGC 8**: 1 sale, newest 2026-08-23 at $7
+- **CGC 7.5**: 3 sales, newest 2026-12-14 at $8
+- **CGC Authentic**: 3 sales, newest 2026-12-15 at $60
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $585
+- **TAG 9**: 1 sale, newest 2026-08-20 at $12
 
 ## 2016 Pokémon Steam Siege Steelix Ex #67
 `steelix-ex-steam-siege-67` · checked 2026-12-22 · https://alt.xyz/itm/48d3e467-e301-4328-ac68-70bf2748e9e9/sold
@@ -106682,11 +106695,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $525
 
 ## 2016 Pokémon XY Breakpoint Luxray Break #47
-`luxray-break-breakpoint-47` · checked 2026-12-22 · https://alt.xyz/itm/46052138-79d7-40d0-90cb-91b8cc6a1c71/sold
+`luxray-break-breakpoint-47` · checked 2026-12-23 · https://alt.xyz/itm/46052138-79d7-40d0-90cb-91b8cc6a1c71/sold, https://alt.xyz/itm/ec23e25a-a2b8-4074-8691-dedc851f9f21/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $800
-- **PSA 9**: 2 sales, newest 2026-10-20 at $130
+- **PSA 10**: 16 sales, newest 2026-11-04 at $800
+- **PSA 9**: 16 sales, newest 2026-12-02 at $91
+- **PSA 8**: 12 sales, newest 2026-12-20 at $25
+- **PSA 7**: 4 sales, newest 2025-10-18 at $14
+- **PSA 6**: 5 sales, newest 2026-10-27 at $15
 - **CGC 10**: 1 sale, newest 2026-12-17 at $300
+- **CGC 9**: 2 sales, newest 2026-10-01 at $100
+- **CGC 8.5**: 2 sales, newest 2026-05-27 at $14
+- **CGC 5.5**: 2 sales, newest 2026-08-09 at $7
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $14
+- **CGC Authentic**: 1 sale, newest 2026-03-02 at $250
 
 ## 2016 Pokémon XY Breakpoint M Gyarados Ex #115
 `m-gyarados-ex-breakpoint-115` · checked 2026-12-23 · https://alt.xyz/itm/e227d080-1f9e-49e3-a55d-abd3cd66b506/sold, https://alt.xyz/itm/3055472a-a769-4ef3-98d8-ccfbd2906101/sold
