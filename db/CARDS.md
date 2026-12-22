@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472191 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472218 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99313,16 +99313,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-05 at $150
 
 ## 2015 Pokémon XY M Mewtwo Ex Special Jumbo Card Pack Blue Shock Rage of the Broken Heavens Mewtwo Ex #190XYP
-`mewtwo-ex-m-special-jumbo-card-pack-blue-shock-rage-of-broken-heavens-190` · checked 2026-12-20 · https://alt.xyz/itm/4b523031-3511-48a4-a5fc-583df30b9c7f/sold
+`mewtwo-ex-m-special-jumbo-card-pack-blue-shock-rage-of-broken-heavens-190` · checked 2026-12-22 · https://alt.xyz/itm/4b523031-3511-48a4-a5fc-583df30b9c7f/sold, https://alt.xyz/itm/f9e90743-b976-4624-aff9-2a7994ed090f/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $240
-- **PSA 9**: 3 sales, newest 2026-12-13 at $60
+- **PSA 10**: 16 sales, newest 2026-12-20 at $200
+- **PSA 9**: 8 sales, newest 2026-12-13 at $60
+- **PSA 5**: 1 sale, newest 2026-03-04 at $20
+- **CGC 10**: 1 sale, newest 2025-09-22 at $51
+- **CGC 9.5**: 1 sale, newest 2025-01-21 at $27
+- **CGC 7**: 1 sale, newest 2026-08-10 at $34
 
 ## 2015 Pokémon XY M Mewtwo Ex Special Jumbo Card Pack Red Flash Rage of the Broken Heavens Mewtwo Ex #191XYP
-`mewtwo-ex-m-special-jumbo-card-pack-red-flash-rage-of-broken-heavens-191` · checked 2026-12-20 · https://alt.xyz/itm/7e8c7c91-1628-48f5-a569-b6b63e2b0ff6/sold
+`mewtwo-ex-m-special-jumbo-card-pack-red-flash-rage-of-broken-heavens-191` · checked 2026-12-22 · https://alt.xyz/itm/7e8c7c91-1628-48f5-a569-b6b63e2b0ff6/sold, https://alt.xyz/itm/3659f18b-3d87-4101-b79e-eb71f3daeae6/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-15 at $400
-- **PSA 9**: 1 sale, newest 2026-12-06 at $75
+- **PSA 10**: 16 sales, newest 2026-12-15 at $400
+- **PSA 9**: 2 sales, newest 2026-12-06 at $75
+- **PSA 8**: 1 sale, newest 2026-03-13 at $23
+- **PSA 6**: 1 sale, newest 2026-03-24 at $44
+- **CGC 10**: 1 sale, newest 2026-05-03 at $29
+- **CGC Pristine 10**: 2 sales, newest 2026-05-26 at $300
 
 ## 2015 Pokémon XY Marumiya July 2015 Pokémon Promotion Snorlax #149XYP
 `snorlax-marumiya-july-2015-promotion-149` · checked 2026-12-22 · https://alt.xyz/itm/4d48c9aa-acb9-4865-b150-f3e65fa8b32c/sold, https://alt.xyz/itm/fd8e4e02-04fa-49bb-8f40-869822b1c85c/sold
