@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478332 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478343 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95639,9 +95639,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2025-12-28 at $8
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Electrode #20
-`electrode-japanese-emerald-break-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/2cc2fcc4-7896-458d-987a-af212177385d/sold
+`electrode-japanese-emerald-break-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/2cc2fcc4-7896-458d-987a-af212177385d/sold, https://alt.xyz/itm/179503c6-9dd5-4971-98e0-24e7f72244bf/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-18 at $85
+- **PSA 10**: 11 sales, newest 2026-11-18 at $85
+- **PSA 9**: 1 sale, newest 2026-07-21 at $42
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Gliscor #33
 `gliscor-japanese-emerald-break-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/411c46e3-bf42-46fa-9c40-a531578456bf/sold
@@ -99398,9 +99399,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-03-20 at $51
 
 ## 2015 Pokémon XY Breakthrough Yveltal-Reverse Foil #94
-`yveltal-reverse-foil-breakthrough-reverse-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/a7f89b6d-cc7f-4c32-92df-7bd9be75059e/sold
+`yveltal-reverse-foil-breakthrough-reverse-holo-94` · checked 2026-12-22 · https://alt.xyz/itm/a7f89b6d-cc7f-4c32-92df-7bd9be75059e/sold, https://alt.xyz/itm/4fd778fc-a22a-446b-af32-4bb9e55ae2fb/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-02 at $100
+- **PSA 10**: 1 sale, newest 2023-05-08 at $225
+- **PSA 9**: 2 sales, newest 2026-12-02 at $100
+- **PSA 8**: 1 sale, newest 2024-08-18 at $251
+- **PSA 7**: 1 sale, newest 2026-06-19 at $13
 - **PSA 6**: 1 sale, newest 2026-10-08 at $55
 
 ## 2015 Pokémon XY Breakthrough Zoroark Break #92
