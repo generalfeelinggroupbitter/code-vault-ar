@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470908 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471007 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97739,10 +97739,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-03 at $1,250
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Super Rare Brigette #64
-`brigette-japanese-blue-shock-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/3ff10b77-f75e-4424-9fb7-4feffbbe20dd/sold
+`brigette-japanese-blue-shock-1st-edition-64` · checked 2026-12-22 · https://alt.xyz/itm/3ff10b77-f75e-4424-9fb7-4feffbbe20dd/sold, https://alt.xyz/itm/d0aeb346-7448-4030-bcd6-38918d2f3d33/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $535
-- **PSA 7**: 1 sale, newest 2026-12-06 at $86
+- **PSA 10**: 15 sales, newest 2026-12-05 at $535
+- **PSA 9**: 3 sales, newest 2026-03-25 at $290
+- **PSA 8**: 3 sales, newest 2026-09-13 at $79
+- **PSA 7**: 2 sales, newest 2026-12-06 at $86
+- **PSA 6**: 1 sale, newest 2025-10-20 at $120
+- **PSA 4**: 3 sales, newest 2025-10-03 at $16
+- **CGC 10**: 1 sale, newest 2025-06-12 at $444
 
 ## 2015 Pokémon XY Break Japanese Blue Shock M Mewtwo Ex #026
 `m-mewtwo-ex-japanese-break-26` · checked 2026-12-20 · https://alt.xyz/itm/1a0e21f6-5ca5-462a-bca2-45fc59c31609/sold
@@ -100652,14 +100657,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-19 at $125
 
 ## 2015 Primal Clash English Gardevoir Ex #155
-`gardevoir-ex-primal-clash-155` · checked 2026-12-20 · https://alt.xyz/itm/835d0368-9f85-460c-8149-9cee059aa8c8/sold
+`gardevoir-ex-primal-clash-155` · checked 2026-12-22 · https://alt.xyz/itm/835d0368-9f85-460c-8149-9cee059aa8c8/sold, https://alt.xyz/itm/02cce945-5cd7-4359-8c7f-b60692a21bc0/sold
 
-- **PSA 9**: 3 sales, newest 2026-09-26 at $320
-- **PSA 8**: 3 sales, newest 2026-10-25 at $180
-- **PSA 7**: 4 sales, newest 2026-12-10 at $58
-- **PSA 6**: 2 sales, newest 2026-10-10 at $80
-- **CGC 8.5**: 2 sales, newest 2026-12-03 at $100
-- **CGC 8**: 1 sale, newest 2026-11-01 at $58
+- **PSA 10**: 1 sale, newest 2024-10-22 at $982
+- **PSA 9**: 15 sales, newest 2026-12-02 at $600
+- **PSA 8**: 16 sales, newest 2026-12-07 at $90
+- **PSA 7**: 16 sales, newest 2026-12-10 at $58
+- **PSA 6**: 6 sales, newest 2026-10-10 at $80
+- **PSA 5**: 3 sales, newest 2025-09-16 at $25
+- **PSA 4**: 1 sale, newest 2026-05-17 at $40
+- **PSA 3**: 1 sale, newest 2026-02-25 at $29
+- **PSA 2**: 1 sale, newest 2026-02-26 at $34
+- **PSA 1**: 3 sales, newest 2026-10-11 at $46
+- **CGC 10**: 1 sale, newest 2024-10-04 at $160
+- **CGC 9**: 3 sales, newest 2026-05-05 at $73
+- **CGC 8.5**: 7 sales, newest 2026-12-03 at $100
+- **CGC 8**: 4 sales, newest 2026-11-13 at $70
+- **BGS 8.5**: 3 sales, newest 2026-07-19 at $98
+- **CGC 4.5**: 1 sale, newest 2026-12-06 at $12
+- **CGC 6**: 3 sales, newest 2026-09-06 at $17
+- **CGC 7.5**: 1 sale, newest 2025-01-19 at $11
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $1,052
+- **PSA 7.5**: 2 sales, newest 2026-06-12 at $100
 
 ## 2015 Primal Clash English M Aggron Ex #154
 `m-aggron-ex-primal-clash-154` · checked 2026-12-20 · https://alt.xyz/itm/09d506a4-c8d0-4e9b-a13e-e383cb0826da/sold
