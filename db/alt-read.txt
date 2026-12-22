@@ -12173,3 +12173,5 @@ darkrai-ex-japanese-rage-of-broken-heavens-85 | ONEREAD-DONE | 2026-12-22 | repl
 primal-kyogre-ex-japanese-bandit-ring-1st-edition-93 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 25 grades
 flareon-reverse-ancient-origins-reverse-holo-13 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 8 grades
 poncho-wearing-pikachu-japanese-strong-cute-mega-campaign-promo | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 9 grades
+pikachu-ex-japanese-concept-pack-legendary-shine-collection-8 | ONEREAD-DONE | 2026-12-22 | replaced 32 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 30 grades
+gallade-ex-roaring-skies-holo-34 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 26 grades

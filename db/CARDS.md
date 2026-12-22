@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468705 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468835 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98336,17 +98336,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-15 at $52
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection Japanese Pikachu Ex #8
-`pikachu-ex-japanese-concept-pack-legendary-shine-collection-8` · checked 2026-12-20 · https://alt.xyz/itm/d9825b0d-c69e-4840-b166-879fe125fa47/sold
+`pikachu-ex-japanese-concept-pack-legendary-shine-collection-8` · checked 2026-12-22 · https://alt.xyz/itm/d9825b0d-c69e-4840-b166-879fe125fa47/sold, https://alt.xyz/itm/4092181c-de83-4042-b881-6bc9ffd27ea8/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $810
-- **PSA 9**: 7 sales, newest 2026-12-11 at $201
-- **PSA 8**: 2 sales, newest 2026-12-07 at $106
-- **PSA 7**: 1 sale, newest 2026-11-09 at $76
+- **PSA 10**: 14 sales, newest 2026-12-13 at $810
+- **PSA 9**: 16 sales, newest 2026-12-11 at $201
+- **PSA 8**: 15 sales, newest 2026-12-07 at $106
+- **PSA 7**: 4 sales, newest 2026-11-09 at $76
+- **PSA 6**: 2 sales, newest 2026-07-24 at $95
+- **PSA 5**: 1 sale, newest 2023-04-20 at $40
 - **PSA 4**: 2 sales, newest 2026-11-14 at $90
-- **CGC 9**: 1 sale, newest 2026-09-29 at $200
-- **CGC 8**: 1 sale, newest 2026-10-20 at $400
-- **CGC 7**: 1 sale, newest 2026-12-09 at $85
+- **PSA 1**: 4 sales, newest 2026-05-01 at $130
+- **CGC 10**: 10 sales, newest 2026-09-13 at $348
+- **CGC 9.5**: 1 sale, newest 2025-08-01 at $125
+- **CGC 9**: 3 sales, newest 2026-09-29 at $200
+- **CGC 8.5**: 3 sales, newest 2026-01-06 at $119
+- **CGC 8**: 2 sales, newest 2026-10-20 at $400
+- **CGC 7**: 2 sales, newest 2026-12-09 at $85
+- **BGS 9.5**: 10 sales, newest 2026-03-16 at $528
+- **BGS 9**: 7 sales, newest 2024-08-04 at $25
 - **BGS 8**: 1 sale, newest 2026-12-06 at $115
+- **BGS 7.5**: 1 sale, newest 2024-01-28 at $37
+- **CGC 6.5**: 1 sale, newest 2024-12-01 at $7
+- **CGC Pristine 10**: 6 sales, newest 2026-05-30 at $818
+- **PSA Authentic**: 1 sale, newest 2024-07-29 at $36
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Grimer #007
 `team-aquas-grimer-japanese-double-crisis-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/f611fa79-d8e5-4447-8267-6b8b22acb53f/sold
@@ -99724,9 +99736,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-11-22 at $31
 
 ## 2015 Pokémon XY Roaring Skies Holo Gallade Ex #34
-`gallade-ex-roaring-skies-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/9521f324-5311-4cd9-a79a-9705f9e7ceaf/sold
+`gallade-ex-roaring-skies-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/9521f324-5311-4cd9-a79a-9705f9e7ceaf/sold, https://alt.xyz/itm/9dd89732-5caa-4535-8a41-b71dab5b2328/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $1,170
+- **PSA 10**: 11 sales, newest 2026-12-06 at $1,170
+- **PSA 9**: 15 sales, newest 2026-10-27 at $40
+- **PSA 8**: 12 sales, newest 2026-10-27 at $22
+- **PSA 7**: 2 sales, newest 2026-01-19 at $9
+- **CGC 10**: 3 sales, newest 2025-12-07 at $29
+- **CGC 9.5**: 1 sale, newest 2025-08-17 at $11
+- **CGC 9**: 4 sales, newest 2026-09-25 at $11
+- **CGC 8.5**: 4 sales, newest 2025-11-16 at $19
+- **BGS 8**: 1 sale, newest 2023-08-04 at $5
+- **CGC 6.5**: 1 sale, newest 2025-11-16 at $9
+- **CGC 7.5**: 1 sale, newest 2026-05-11 at $8
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $35
+- **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $225
 
 ## 2015 Pokémon XY Roaring Skies Holo Jirachi #42
 `jirachi-roaring-skies-holo-42` · checked 2026-12-22 · https://alt.xyz/itm/06689616-c61b-42af-9764-2c2678ff99bd/sold, https://alt.xyz/itm/b4449d75-d649-4a03-b8b4-3bdb6d2785d8/sold
