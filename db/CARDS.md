@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 518059 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 518092 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -110466,10 +110466,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-09-12 at $4,000
 
 ## 2016 Pokémon XY Starter Pack Japanese Articuno #017
-`articuno-japanese-starter-pack-17` · checked 2026-12-22 · https://alt.xyz/itm/c003c7e7-1854-447b-a848-b7f889823829/sold
+`articuno-japanese-starter-pack-17` · checked 2026-12-23 · https://alt.xyz/itm/c003c7e7-1854-447b-a848-b7f889823829/sold, https://alt.xyz/itm/0175666b-be06-4017-9f2e-a6c3b1b1ad16/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $449
-- **PSA 9**: 2 sales, newest 2026-10-20 at $141
+- **PSA 10**: 16 sales, newest 2026-12-13 at $449
+- **PSA 9**: 14 sales, newest 2026-11-03 at $111
+- **PSA 8**: 3 sales, newest 2026-12-06 at $43
+- **PSA 6**: 1 sale, newest 2025-08-21 at $26
+- **PSA 5**: 4 sales, newest 2026-05-23 at $45
+- **PSA 4**: 1 sale, newest 2025-12-13 at $30
+- **CGC 10**: 3 sales, newest 2025-06-11 at $85
+- **CGC 9**: 1 sale, newest 2026-03-30 at $61
+- **CGC 7**: 2 sales, newest 2026-10-28 at $70
+- **CGC Pristine 10**: 1 sale, newest 2026-11-18 at $203
 
 ## 2016 Pokémon XY Starter Pack Japanese Charizard Ex #010
 `charizard-ex-japanese-starter-pack-10` · checked 2026-12-22 · https://alt.xyz/itm/408f5788-07cc-48ab-8c0c-ec07f6b60121/sold
