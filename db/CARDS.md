@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478236 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478246 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95584,9 +95584,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-08-26 at $60
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Articuno #15
-`articuno-japanese-emerald-break-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/c34e6923-625c-45e8-8759-77a0d243e9d6/sold
+`articuno-japanese-emerald-break-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/c34e6923-625c-45e8-8759-77a0d243e9d6/sold, https://alt.xyz/itm/f47b4d45-f83a-42d9-bd78-053e3cd251bf/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-04 at $103
+- **PSA 10**: 9 sales, newest 2026-10-04 at $108
+- **PSA 9**: 4 sales, newest 2026-09-20 at $14
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Beautifly #5
 `beautifly-japanese-emerald-break-1st-edition-5` · checked 2026-12-22 · https://alt.xyz/itm/5876f8d5-5908-4450-b4af-56276abf4eff/sold, https://alt.xyz/itm/f4292beb-ecb0-4706-8489-5edc705f102f/sold
@@ -96768,7 +96769,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-04-27 at $6
 
 ## 2015 Pokémon TCG XY Black Star Promos Shiny Rayquaza Ex #XY69
-`shiny-rayquaza-ex-star-promo-xy69` · checked 2026-12-20 · https://alt.xyz/itm/32c3d88c-4540-4bf6-a439-39bbf7e42fdb/sold
+`shiny-rayquaza-ex-star-promo-xy69` · checked 2026-12-22 · https://alt.xyz/itm/32c3d88c-4540-4bf6-a439-39bbf7e42fdb/sold, https://alt.xyz/itm/083dd627-2e1f-47ea-8c8e-fecdf57b8730/sold
 
 - **BGS 6.5**: 1 sale, newest 2026-11-22 at $89
 - **BGS 7**: 1 sale, newest 2026-11-22 at $106
