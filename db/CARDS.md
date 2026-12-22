@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468198 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468285 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98104,12 +98104,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-10 at $161
 
 ## 2015 Pokémon XY Breakthrough Ultra Rare Glalie Ex #155
-`glalie-ex-breakthrough-155` · checked 2026-12-20 · https://alt.xyz/itm/3061aa3f-ea02-463a-99ac-a10e9e4798a2/sold
+`glalie-ex-breakthrough-155` · checked 2026-12-22 · https://alt.xyz/itm/3061aa3f-ea02-463a-99ac-a10e9e4798a2/sold, https://alt.xyz/itm/3085197d-7065-4909-a6e7-17853cdd44fb/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $660
-- **PSA 9**: 11 sales, newest 2026-12-11 at $84
-- **PSA 8**: 3 sales, newest 2026-12-03 at $57
+- **PSA 10**: 16 sales, newest 2026-11-29 at $660
+- **PSA 9**: 16 sales, newest 2026-12-20 at $128
+- **PSA 8**: 16 sales, newest 2026-12-03 at $57
+- **PSA 7**: 5 sales, newest 2026-11-07 at $45
+- **PSA 6**: 7 sales, newest 2026-11-07 at $30
+- **PSA 5**: 1 sale, newest 2025-05-13 at $8
+- **CGC 10**: 5 sales, newest 2026-09-03 at $53
 - **CGC 9.5**: 1 sale, newest 2026-10-12 at $60
+- **CGC 9**: 4 sales, newest 2026-08-30 at $14
+- **CGC 8.5**: 6 sales, newest 2026-09-07 at $25
+- **CGC 8**: 4 sales, newest 2026-11-08 at $22
+- **CGC 7**: 1 sale, newest 2026-09-20 at $13
+- **CGC 6**: 1 sale, newest 2025-10-26 at $10
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $10
+- **CGC 7.5**: 1 sale, newest 2025-08-03 at $12
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $18
+- **PSA 8.5**: 1 sale, newest 2021-12-02 at $30
 
 ## 2015 Pokémon XY Breakthrough Ultra Rare Mewtwo Ex #158
 `mewtwo-ex-breakthrough-158` · checked 2026-12-22 · https://alt.xyz/itm/87d973bf-42c4-44ca-ac74-49ce3c08d66d/sold, https://alt.xyz/itm/207c1b5e-980e-4e74-ab6f-d131a92b19ac/sold
@@ -98655,10 +98668,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-07 at $286
 
 ## 2015 Pokémon XY Emerald Break Japanese Latios Ex #82
-`latios-ex-japanese-emerald-break-82` · checked 2026-12-20 · https://alt.xyz/itm/d55cb45d-8efc-4055-bda2-6cb728a0f74c/sold
+`latios-ex-japanese-emerald-break-82` · checked 2026-12-22 · https://alt.xyz/itm/d55cb45d-8efc-4055-bda2-6cb728a0f74c/sold, https://alt.xyz/itm/1482443f-e7b0-473f-9b52-ab521643cd16/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-21 at $720
-- **PSA 9**: 1 sale, newest 2026-09-29 at $255
+- **PSA 10**: 16 sales, newest 2026-11-21 at $720
+- **PSA 9**: 13 sales, newest 2026-09-29 at $255
 
 ## 2015 Pokémon XY Emerald Break Japanese Rayquaza Ex #85
 `rayquaza-ex-japanese-emerald-break-85` · checked 2026-12-22 · https://alt.xyz/itm/2be53b0e-a2d8-48d9-93d3-e384a9322a11/sold, https://alt.xyz/itm/63c8f637-b1cb-49de-b1c3-980096eb725c/sold

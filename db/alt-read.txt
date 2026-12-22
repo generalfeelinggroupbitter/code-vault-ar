@@ -12161,3 +12161,5 @@ magneton-breakthrough-53 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12
 aggron-ex-primal-clash-holo-93 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 27 grades
 mewtwo-ex-japanese-red-flash-1st-edition-65 | ONEREAD-DONE | 2026-12-22 | replaced 22 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 25 grades
 mewtwo-ex-japanese-red-flash-1st-edition-62 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 22 grades
+latios-ex-japanese-emerald-break-82 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 7 grades
+glalie-ex-breakthrough-155 | ONEREAD-DONE | 2026-12-22 | replaced 22 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
