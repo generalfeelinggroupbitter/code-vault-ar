@@ -12293,3 +12293,5 @@ gardevoir-ex-primal-clash-105 | MACHINE-FAIL | 2026-12-22 | no sales on https://
 mewtwo-ex-japanese-red-flash-27 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Red Flash Japanese 1st Edition Mewtwo Ex #27
 winona-japanese-6-emerald-break-88 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 9 grades
 thundurus-ex-japanese-6-emerald-break-79 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
+psyduck-japanese-1 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 12 grades
+rayquaza-ex-japanese-6-emerald-break-61 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 18 grades

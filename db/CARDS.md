@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473248 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473291 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95526,9 +95526,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $65
 
 ## 2015 Pokémon Japanese Golduck Break/Palkia Ex Combo Psyduck #001
-`psyduck-japanese-1` · checked 2026-12-20 · https://alt.xyz/itm/9d277488-552a-467f-a76f-a16535b13b74/sold
+`psyduck-japanese-1` · checked 2026-12-22 · https://alt.xyz/itm/9d277488-552a-467f-a76f-a16535b13b74/sold, https://alt.xyz/itm/1610449c-d486-4921-957f-a47b21ad8073/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-17 at $249
+- **PSA 10**: 16 sales, newest 2026-12-17 at $249
+- **PSA 9**: 5 sales, newest 2026-11-19 at $39
+- **PSA 7**: 1 sale, newest 2026-12-08 at $28
+- **CGC 9**: 1 sale, newest 2026-06-18 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-03-31 at $100
 
 ## 2015 Pokémon Japanese Strong Cute Pikachu Mega Campaign Business Cards Business Card-Charizard X Pikachu
 `pikachu-japanese-strong-cute-mega-campaign-business-cards` · checked 2026-12-22 · https://alt.xyz/itm/6d0fbfdd-7ff2-4831-aa68-cd38363892d7/sold, https://alt.xyz/itm/22c29d32-8ec0-4510-9b1f-cfda9a5afe33/sold, https://alt.xyz/itm/2b829ebb-6763-4c43-afe2-da021761f69c/sold
@@ -96343,10 +96347,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-02 at $455
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Rayquaza Ex #61
-`rayquaza-ex-japanese-6-emerald-break-61` · checked 2026-12-20 · https://alt.xyz/itm/a1e4dc5c-b3d1-4c51-8b4a-42623a5e734e/sold
+`rayquaza-ex-japanese-6-emerald-break-61` · checked 2026-12-22 · https://alt.xyz/itm/a1e4dc5c-b3d1-4c51-8b4a-42623a5e734e/sold, https://alt.xyz/itm/f8016d78-520e-4dac-af47-6be78175b75f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $198
-- **PSA 9**: 2 sales, newest 2026-11-10 at $90
+- **PSA 10**: 16 sales, newest 2026-12-03 at $251
+- **PSA 9**: 12 sales, newest 2026-11-10 at $90
+- **PSA 8**: 1 sale, newest 2025-12-12 at $17
+- **PSA 4**: 1 sale, newest 2026-09-12 at $25
+- **CGC 10**: 2 sales, newest 2025-06-24 at $40
+- **CGC 8**: 1 sale, newest 2026-06-25 at $31
+- **CGC Pristine 10**: 1 sale, newest 2025-08-31 at $132
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Reshiram #51
 `reshiram-japanese-6-emerald-break-51` · checked 2026-12-20 · https://alt.xyz/itm/12cdc58e-69d1-4ecc-a29d-cb137633c744/sold
