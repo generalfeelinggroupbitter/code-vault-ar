@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 464852 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465046 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95621,16 +95621,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-24 at $58
 
 ## 2015 Pokémon Primal Clash Primal Groudon Ex #86
-`primal-groudon-ex-clash-86` · checked 2026-12-20 · https://alt.xyz/itm/a7df93df-4329-423a-a472-ab5359e197f2/sold
+`primal-groudon-ex-clash-86` · checked 2026-12-22 · https://alt.xyz/itm/a7df93df-4329-423a-a472-ab5359e197f2/sold, https://alt.xyz/itm/a6e8c601-0738-4835-8ba4-facdd2059fb5/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-05 at $3,000
-- **PSA 9**: 8 sales, newest 2026-12-19 at $170
-- **PSA 8**: 7 sales, newest 2026-12-06 at $52
-- **PSA 7**: 3 sales, newest 2026-12-18 at $60
-- **PSA 1**: 1 sale, newest 2026-11-27 at $110
-- **CGC 10**: 2 sales, newest 2026-12-09 at $200
-- **CGC 8.5**: 1 sale, newest 2026-11-11 at $90
+- **PSA 10**: 12 sales, newest 2026-12-05 at $3,000
+- **PSA 9**: 14 sales, newest 2026-12-19 at $170
+- **PSA 8**: 16 sales, newest 2026-12-06 at $103
+- **PSA 7**: 16 sales, newest 2026-12-18 at $60
+- **PSA 6**: 9 sales, newest 2026-12-11 at $42
+- **PSA 5**: 3 sales, newest 2026-08-26 at $35
+- **PSA 3**: 2 sales, newest 2026-07-22 at $21
+- **PSA 1**: 3 sales, newest 2026-11-27 at $110
+- **CGC 10**: 3 sales, newest 2026-12-09 at $200
+- **CGC 9**: 2 sales, newest 2026-09-13 at $40
+- **CGC 8.5**: 14 sales, newest 2026-11-11 at $90
+- **CGC 8**: 10 sales, newest 2026-06-28 at $36
+- **BGS 9**: 5 sales, newest 2026-01-19 at $80
+- **BGS 8.5**: 1 sale, newest 2024-12-14 at $28
+- **BGS 8**: 2 sales, newest 2026-08-11 at $30
 - **CGC 1**: 1 sale, newest 2026-10-19 at $70
+- **CGC 3.5**: 1 sale, newest 2025-04-13 at $24
+- **CGC 4.5**: 1 sale, newest 2025-10-19 at $18
+- **CGC 7.5**: 4 sales, newest 2026-08-10 at $30
+- **SGC 5**: 1 sale, newest 2024-01-07 at $10
+- **SGC 6**: 1 sale, newest 2024-10-23 at $20
+- **SGC 9.5**: 1 sale, newest 2025-08-10 at $61
 
 ## 2015 Pokémon Primal Clash Reverse Holo Kyogre #53
 `kyogre-primal-clash-reverse-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/58f8076b-91f8-4722-83a3-61b516425f7a/sold, https://alt.xyz/itm/c79b62e4-e2fc-4b8a-9cd7-08fe7efb6932/sold
@@ -96567,22 +96581,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-05 at $10
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Gyarados #21
-`gyarados-ancient-origins-reverse-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/7f4d8430-ccba-4152-96d0-0f4f53330e77/sold
+`gyarados-ancient-origins-reverse-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/7f4d8430-ccba-4152-96d0-0f4f53330e77/sold, https://alt.xyz/itm/6c425a5c-ea33-415d-b7fd-3bd2d5e086e0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $3,840
-- **PSA 9**: 16 sales, newest 2026-12-18 at $500
-- **PSA 8**: 14 sales, newest 2026-12-17 at $200
-- **PSA 7**: 3 sales, newest 2026-12-08 at $120
-- **PSA 6**: 1 sale, newest 2026-10-30 at $90
-- **PSA 1**: 1 sale, newest 2026-10-13 at $125
-- **CGC 10**: 2 sales, newest 2026-12-13 at $800
-- **CGC 9.5**: 1 sale, newest 2026-10-10 at $380
-- **CGC 9**: 3 sales, newest 2026-11-13 at $250
-- **CGC 8.5**: 6 sales, newest 2026-11-22 at $82
-- **CGC 8**: 1 sale, newest 2026-10-09 at $150
-- **CGC 7**: 1 sale, newest 2026-10-29 at $85
-- **BGS 8.5**: 1 sale, newest 2026-09-28 at $179
+- **PSA 10**: 13 sales, newest 2026-11-29 at $3,840
+- **PSA 9**: 14 sales, newest 2026-12-18 at $500
+- **PSA 8**: 16 sales, newest 2026-12-17 at $200
+- **PSA 7**: 16 sales, newest 2026-12-08 at $120
+- **PSA 6**: 12 sales, newest 2026-10-30 at $90
+- **PSA 5**: 2 sales, newest 2026-10-18 at $48
+- **PSA 3**: 1 sale, newest 2026-08-19 at $44
+- **PSA 1**: 2 sales, newest 2026-10-13 at $125
+- **CGC 10**: 10 sales, newest 2026-12-13 at $800
+- **CGC 9.5**: 4 sales, newest 2026-11-28 at $252
+- **CGC 9**: 13 sales, newest 2026-11-13 at $250
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $82
+- **CGC 8**: 10 sales, newest 2026-10-09 at $150
+- **CGC 7**: 5 sales, newest 2026-10-29 at $85
+- **BGS 9**: 3 sales, newest 2026-08-26 at $230
+- **BGS 8.5**: 2 sales, newest 2026-09-28 at $179
+- **CGC 5**: 2 sales, newest 2025-10-24 at $33
+- **CGC 5.5**: 1 sale, newest 2026-04-22 at $50
+- **CGC 7.5**: 1 sale, newest 2024-06-16 at $16
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $22
+- **CGC Pristine 10**: 7 sales, newest 2026-10-11 at $4,000
 - **PSA 8.5**: 1 sale, newest 2026-10-08 at $275
+- **PSA Authentic**: 1 sale, newest 2026-11-01 at $200
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Jolteon #26
 `jolteon-ancient-origins-reverse-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/293defef-c1ad-419d-8ee8-f4183344b72f/sold
