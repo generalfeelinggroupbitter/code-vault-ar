@@ -1,0 +1,94 @@
+{
+ "id": "gyarados-ex-breakpoint-holo-26",
+ "name": "2016 Pokémon XY Breakpoint Holo Gyarados Ex #26",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS EX",
+  "BREAKPOINT",
+  "26"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 1440,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1410,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 1500,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 1740,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 1700,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 1950,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 9",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "CGC 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 2130,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 1600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 2795,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/43484706-6605-4e35-b6e3-75be4cfd41a3/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "delphox-break-fates-collide-14",
+ "name": "2016 Pokémon XY Fates Collide Delphox Break #14",
+ "game": "pokemon",
+ "match": [
+  "DELPHOX BREAK",
+  "FATES COLLIDE",
+  "14"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 1049,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a06f47d7-7aa5-4dfa-bfcc-c4d1549738cc/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

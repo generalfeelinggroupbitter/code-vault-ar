@@ -1,0 +1,80 @@
+{
+ "id": "meloetta-promo-xy120",
+ "name": "2016 Pokémon XY Promo Mythical Collection Meloetta #XY120",
+ "game": "pokemon",
+ "match": [
+  "MELOETTA",
+  "XY120"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 9",
+   "usd": 213,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 275,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 11818,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "BGS 8.5",
+   "usd": 650,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 279,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 199,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 179,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 191,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2a025d47-6529-49e1-ae1d-bef36adfe70a/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

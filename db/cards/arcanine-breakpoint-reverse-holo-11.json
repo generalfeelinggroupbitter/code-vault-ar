@@ -1,0 +1,39 @@
+{
+ "id": "arcanine-breakpoint-reverse-holo-11",
+ "name": "2016 Pokémon XY Breakpoint Reverse Holo Arcanine #11",
+ "game": "pokemon",
+ "match": [
+  "ARCANINE",
+  "BREAKPOINT",
+  "11"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 9",
+   "usd": 220,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/133e63ed-59d8-4925-96e7-d77e2eaba3c2/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

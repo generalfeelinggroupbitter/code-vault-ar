@@ -1,0 +1,45 @@
+{
+ "id": "dewgong-fates-collide-reverse-holo-16",
+ "name": "2016 Pokémon XY Fates Collide Reverse Holo Dewgong #16",
+ "game": "pokemon",
+ "match": [
+  "DEWGONG",
+  "FATES COLLIDE",
+  "16"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 1350,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 1234,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 798,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b34beff5-5a11-44ff-b492-1fc056f0439f/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

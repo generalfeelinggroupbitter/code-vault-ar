@@ -1,0 +1,49 @@
+{
+ "id": "ho-oh-break-japanese-lugia-special-promo-225",
+ "name": "2016 Pokémon XY Promo Ho-Oh Lugia Special Japanese Ho-Oh Break #225XYP",
+ "game": "pokemon",
+ "match": [
+  "HO OH BREAK",
+  "LUGIA SPECIAL",
+  "225XYP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 495,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 455,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 560,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2ab5daf0-e754-4bd6-a992-8f8b53f067bf/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

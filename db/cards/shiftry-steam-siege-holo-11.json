@@ -1,0 +1,40 @@
+{
+ "id": "shiftry-steam-siege-holo-11",
+ "name": "2016 Pokémon XY Steam Siege Holo Shiftry #11",
+ "game": "pokemon",
+ "match": [
+  "SHIFTRY",
+  "STEAM SIEGE",
+  "11"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 1468,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 1530,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6e3f30aa-e57b-46d0-ae9b-6f43c625d1ae/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

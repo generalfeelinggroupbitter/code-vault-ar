@@ -1,0 +1,39 @@
+{
+ "id": "gardevoir-ex-japanese-cruel-traitor-holo-56",
+ "name": "2016 Cruel Traitor Japanese Super Rare Holo Gardevoir Ex #56",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR EX",
+  "CRUEL TRAITOR",
+  "56"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 282,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 1325,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0de73472-16db-494c-af55-c438e2f181a5/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

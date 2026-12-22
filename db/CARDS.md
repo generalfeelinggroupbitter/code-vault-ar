@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479488 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 488720 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102522,6 +102522,668 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-05 at $150
 - **PSA 8.5**: 1 sale, newest 2026-08-18 at $31
 
+## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition M Alakazam Ex #24
+`m-alakazam-ex-japanese-awakening-psychic-king-xy10-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/7619c144-3f68-4a66-83a6-9ad5c4a8f60a/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-29 at $156
+
+## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition Super Rare Altaria Ex #86
+`altaria-ex-japanese-awakening-psychic-king-xy10-1st-edition-86` · checked 2026-12-22 · https://alt.xyz/itm/8dfddee5-e99f-4302-9127-43ca0d7c62d8/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $394
+
+## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition Super Rare Kingdra Ex #85
+`kingdra-ex-japanese-awakening-psychic-king-xy10-1st-edition-85` · checked 2026-12-22 · https://alt.xyz/itm/60c84ba6-7195-4a67-ad7f-3255c66ef627/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-12 at $511
+- **PSA 9**: 2 sales, newest 2026-12-10 at $138
+
+## 2016 Black Star Promos - XY English Fates Collide Prerelease White Kyurem #XY128
+`white-kyurem-star-promo-prerelease-xy128` · checked 2026-12-22 · https://alt.xyz/itm/5006ac62-7ee4-4a9d-a5e9-d206c2226448/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $4,560
+- **PSA 9**: 3 sales, newest 2026-12-09 at $158
+
+## 2016 Black Star Promos - XY English Generations Elite Trainer Box Shaymin Ex #XY148
+`shaymin-ex-star-promo-xy148` · checked 2026-12-22 · https://alt.xyz/itm/b2c39bb7-dfa3-4816-bfe2-af9187600691/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-03 at $15,000
+- **PSA 9**: 1 sale, newest 2026-10-04 at $750
+- **PSA 8**: 9 sales, newest 2026-12-20 at $120
+- **CGC 9**: 2 sales, newest 2026-11-13 at $298
+
+## 2016 Black Star Promos - XY English Mega Aerodactyl-Ex Premium Collection M Aerodactyl Ex #XY98
+`m-aerodactyl-ex-star-promo-xy98` · checked 2026-12-22 · https://alt.xyz/itm/c7461f66-2eeb-4bec-b0bd-10ac382dd4b4/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-18 at $552
+- **PSA 8**: 1 sale, newest 2026-11-12 at $150
+
+## 2016 Black Star Promos - XY Promo Battle Heart Tins Pikachu Ex #XY174
+`pikachu-ex-star-promo-xy174` · checked 2026-12-22 · https://alt.xyz/itm/6095a7a1-d699-4ca7-9ad1-2d7a39995c5f/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-22 at $2,070
+- **PSA 9**: 16 sales, newest 2026-12-18 at $345
+- **PSA 8**: 7 sales, newest 2026-12-21 at $200
+- **PSA 7**: 1 sale, newest 2026-12-03 at $142
+- **PSA 1**: 2 sales, newest 2026-11-06 at $150
+- **CGC 10**: 1 sale, newest 2026-10-25 at $1,000
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $196
+- **CGC 8.5**: 1 sale, newest 2026-10-30 at $180
+
+## 2016 Breakpoint English Cosmos Holo (Cos. Holo) Legacy Evolution Pin Collection Slowking #21
+`slowking-breakpoint-cosmos-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/10db26ae-36f6-4835-b5a0-83d52779515e/sold
+
+- **PSA 8**: 3 sales, newest 2026-11-08 at $203
+
+## 2016 Collection Moon - Sm1m Japanese Hyper Rare Holo Umbreon Gx #69
+`umbreon-gx-japanese-collection-sm1m-holo-69` · checked 2026-12-22 · https://alt.xyz/itm/3a11ca24-60d2-4d1a-b4c2-737a260999c9/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-28 at $1,063
+- **PSA 8**: 1 sale, newest 2026-10-15 at $156
+- **CGC 7**: 1 sale, newest 2026-12-21 at $136
+
+## 2016 Collection Moon - Sm1m Japanese Super Rare Holo Umbreon Gx #63
+`umbreon-gx-japanese-collection-sm1m-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/2b892ea5-e010-400d-8500-0441e6c49406/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-02 at $450
+- **PSA 9**: 1 sale, newest 2026-12-18 at $126
+- **CGC 10**: 5 sales, newest 2026-12-12 at $178
+
+## 2016 Cruel Traitor - Xy11 (Teal) Japanese 1st Edition Super Rare Magearna Ex #55
+`magearna-ex-japanese-cruel-traitor-xy11-teal-1st-edition-55` · checked 2026-12-22 · https://alt.xyz/itm/dc71724d-c349-47d8-8b0f-d1de94e98ef0/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $191
+
+## 2016 Cruel Traitor Japanese Super Rare Holo Gardevoir Ex #56
+`gardevoir-ex-japanese-cruel-traitor-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/0de73472-16db-494c-af55-c438e2f181a5/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-02 at $1,325
+- **PSA 9**: 1 sale, newest 2026-10-25 at $282
+
+## 2016 Evolutions English Non-Holo Evolutions Prerelease Kit Hitmonchan #62
+`hitmonchan-evolutions-prerelease-holo-62` · checked 2026-12-22 · https://alt.xyz/itm/97367242-ad8e-4d8e-91a8-877e9d852cc7/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $271
+
+## 2016 Evolutions English Non-Holo Evolutions Prerelease Kit Mew #53
+`mew-evolutions-prerelease-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/21c1c6af-5d99-4d9b-8f4a-8ff7e4f2f4ef/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-18 at $450
+- **PSA 8**: 2 sales, newest 2026-12-17 at $179
+
+## 2016 Evolutions English Prerelease Promo Charizard #11
+`charizard-evolutions-promo-prerelease-11` · checked 2026-12-22 · https://alt.xyz/itm/44fb49ed-626b-4488-ae46-baae7eac248f/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-08 at $3,500
+- **CGC 9.5**: 1 sale, newest 2026-11-29 at $1,020
+- **CGC 9**: 4 sales, newest 2026-11-16 at $720
+- **CGC 8.5**: 4 sales, newest 2026-12-20 at $576
+- **CGC 8**: 2 sales, newest 2026-11-09 at $596
+- **CGC 7**: 1 sale, newest 2026-12-06 at $310
+
+## 2016 Evolutions English Reverse Holo Ponyta #19
+`ponyta-evolutions-reverse-holo-19` · checked 2026-12-22 · https://alt.xyz/itm/f616a165-b0a7-40ae-8e02-322463a46181/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $700
+
+## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Imakuni's Doduo #102
+`imakunis-doduo-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-102` · checked 2026-12-22 · https://alt.xyz/itm/b8d45763-49ae-4705-b3b1-2b87221b0ad4/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-17 at $183
+
+## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition M Blastoise Ex #93
+`m-blastoise-ex-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-93` · checked 2026-12-22 · https://alt.xyz/itm/1029035f-2eaf-4f87-afe5-5fd84e353540/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-22 at $376
+- **PSA 9**: 1 sale, newest 2026-10-07 at $308
+- **CGC 10**: 1 sale, newest 2026-12-15 at $430
+
+## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Starmie Break #30
+`starmie-break-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/b6345140-209a-4900-a893-da56259771b3/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-18 at $134
+
+## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese Holo 1st Edition Chansey #68
+`chansey-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-holo-68` · checked 2026-12-22 · https://alt.xyz/itm/5e2264f3-9920-4829-b5d4-54afb187c917/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-16 at $124
+
+## 2016 Fever-Burst Fighter - Xy11 (Purple) Japanese Super Rare Holo Volcanion Ex #55
+`volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55` · checked 2026-12-22 · https://alt.xyz/itm/8156c805-2d34-4784-a3e6-355df508f2c3/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-01 at $260
+
+## 2016 Generations English Blastoise Ex #17
+`blastoise-ex-generations-17` · checked 2026-12-22 · https://alt.xyz/itm/695cf3d0-05a2-4581-b6f5-089983283fd2/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $585
+
+## 2016 Jumbo Promo Cards English Charizard Ex Box - Fire Blast Charizard Ex #11
+`charizard-ex-jumbo-cards-promo-11` · checked 2026-12-22 · https://alt.xyz/itm/171ab7c5-5ec7-476b-995d-d656783d2ab8/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $1,025
+- **PSA 9**: 1 sale, newest 2026-09-26 at $159
+
+## 2016 Jumbo Promo Cards English Gengar Ex Box Gengar Ex #34
+`gengar-ex-jumbo-cards-promo-34` · checked 2026-12-22 · https://alt.xyz/itm/320abbb4-bb10-48c9-abf3-adc31850e7e0/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-12 at $4,500
+- **PSA 9**: 9 sales, newest 2026-12-21 at $270
+- **PSA 8**: 3 sales, newest 2026-12-01 at $255
+- **PSA 7**: 3 sales, newest 2026-11-28 at $121
+- **CGC 9**: 1 sale, newest 2026-12-09 at $118
+
+## 2016 Mario Pikachu Deck - Japanese Ace of Diamonds #
+`ace-of-diamonds-japanese-mario-pikachu-deck` · checked 2026-12-22 · https://alt.xyz/itm/7ee974c4-d183-4b37-bbbf-6a3c00161c1a/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $321
+
+## 2016 Mythical & Legendary Dream Shine Collection - Cp5 Japanese 1st Edition Keldeo #14
+`keldeo-japanese-mythical-legendary-dream-shine-collection-cp5-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/d081bedc-acfd-4971-a109-386dee582708/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $160
+
+## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Chikorita #1
+`chikorita-japanese-pok-kyun-collection-cp3-1st-edition-holo-1` · checked 2026-12-22 · https://alt.xyz/itm/bb1efe62-3444-4dea-a268-4c56002d2601/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-16 at $138
+- **PSA 9**: 1 sale, newest 2026-10-19 at $149
+- **CGC 10**: 1 sale, newest 2026-10-19 at $180
+
+## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Snorunt #8
+`snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8` · checked 2026-12-22 · https://alt.xyz/itm/dc400017-1d55-4eeb-adb4-9ebebf93871f/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-27 at $131
+
+## 2016 Pokemo XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #026
+`sylveon-ex-japanese-pokemo-pokekyun-collection-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/8e0b9cd7-2325-4138-964c-7cd422828432/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,877
+- **PSA 9**: 6 sales, newest 2026-12-10 at $676
+- **PSA 8**: 2 sales, newest 2026-11-07 at $693
+- **PSA 5**: 1 sale, newest 2026-12-01 at $350
+- **CGC 10**: 1 sale, newest 2026-11-19 at $900
+- **CGC 9**: 1 sale, newest 2026-10-14 at $750
+- **CGC 8**: 1 sale, newest 2026-12-06 at $450
+
+## 2016 Pokken Tournament Amiibo Japanese Dark Mewtwo
+`dark-mewtwo-japanese-pokken-tournament-amiibo` · checked 2026-12-22 · https://alt.xyz/itm/f2db3874-6757-4f6b-a1fa-aa4c6e7d51d2/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-16 at $789
+- **PSA 9**: 11 sales, newest 2026-12-12 at $255
+- **PSA 8**: 1 sale, newest 2026-10-15 at $140
+- **PSA 6**: 1 sale, newest 2026-10-01 at $139
+
+## 2016 Pokékyun Collection - Cp3 - Korean Holo Sylveon Ex #025
+`sylveon-ex-pokekyun-collection-cp3-korean-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/d3c94e36-8817-44e6-a792-0a29cce1a31f/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $410
+
+## 2016 Pokémon 20th Anniversary Expansion Pack Japanese 1st Edition Super Rare M Charizard Ex #091
+`m-charizard-ex-japanese-20th-anniversary-expansion-pack-1st-edition-91` · checked 2026-12-22 · https://alt.xyz/itm/09061d93-4bd7-4775-9ed2-86d3e3e83afa/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-19 at $2,625
+- **PSA 9**: 1 sale, newest 2026-11-16 at $1,200
+- **PSA 8**: 1 sale, newest 2026-10-22 at $610
+- **PSA 1**: 1 sale, newest 2026-11-11 at $154
+- **BGS 9.5**: 1 sale, newest 2026-11-08 at $1,923
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Glaceon #18
+`glaceon-japanese-awakening-psychic-king-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/2ef93bad-9b49-4df0-a7a2-d7349592dab4/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-08 at $185
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Glaceon Ex #79
+`glaceon-ex-japanese-awakening-psychic-king-1st-edition-79` · checked 2026-12-22 · https://alt.xyz/itm/99d54ed2-692e-49f7-8b8f-71ace644bc31/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-08 at $750
+- **PSA 9**: 2 sales, newest 2026-11-16 at $350
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Lucario #50
+`lucario-japanese-awakening-psychic-king-1st-edition-50` · checked 2026-12-22 · https://alt.xyz/itm/51ce648b-4945-4a0d-947a-b8331c241d50/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-29 at $185
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Lugia Break #59
+`lugia-break-japanese-awakening-psychic-king-1st-edition-59` · checked 2026-12-22 · https://alt.xyz/itm/d7025ba2-0cac-420d-b9bd-d994d571303f/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-16 at $425
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese M Altaria Ex #84
+`m-altaria-ex-japanese-awakening-psychic-king-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/2f7dee49-2cd8-4bdd-8843-28ebdfd6317e/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $263
+- **PSA 9**: 1 sale, newest 2026-10-28 at $252
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Team Rocket's Handiwork #87
+`team-rockets-handiwork-japanese-awakening-psychic-king-1st-edition-87` · checked 2026-12-22 · https://alt.xyz/itm/cde24d8e-389c-4230-afe5-e1681b0a1586/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $435
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Alakazam Ex #080
+`alakazam-ex-japanese-awakening-psychic-king-1st-edition-80` · checked 2026-12-22 · https://alt.xyz/itm/c99b3d1f-b1df-4f61-aed9-fb02e3bf997b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-16 at $550
+- **PSA 9**: 6 sales, newest 2026-12-13 at $163
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Genesect Ex #83
+`genesect-ex-japanese-awakening-psychic-king-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/a04e066e-feb4-419e-a795-4d9cdbd134eb/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-21 at $257
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Lugia #058
+`lugia-japanese-awakening-psychic-king-1st-edition-holo-58` · checked 2026-12-22 · https://alt.xyz/itm/0022036a-1516-4665-82de-5b50889ce1ac/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-15 at $248
+- **PSA 9**: 3 sales, newest 2026-10-07 at $124
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Mew #27
+`mew-japanese-awakening-psychic-king-1st-edition-holo-27` · checked 2026-12-22 · https://alt.xyz/itm/5dbad52c-b260-4db2-9861-e8e5381dabb8/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $256
+- **PSA 9**: 1 sale, newest 2026-10-11 at $132
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Tyranitar #43
+`tyranitar-japanese-awakening-psychic-king-1st-edition-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/25817638-ed99-4d6f-8846-3c6e5c6dbbd9/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-19 at $300
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Moltres #8
+`moltres-japanese-awakening-psychic-king-1st-edition-8` · checked 2026-12-22 · https://alt.xyz/itm/0fd20a6a-e64e-4a8b-a6bc-8e5e46b875a5/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-21 at $125
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Snorlax #57
+`snorlax-japanese-awakening-psychic-king-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/9fd796b8-361d-423e-8efb-33d40e37d29c/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-13 at $315
+- **PSA 9**: 2 sales, newest 2026-11-13 at $120
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Umbreon Ex #42
+`umbreon-ex-japanese-awakening-psychic-king-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/0d897179-e17a-46e3-81fd-8ee44facf421/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $355
+- **PSA 9**: 1 sale, newest 2026-11-22 at $117
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Umbreon Ex #82
+`umbreon-ex-japanese-awakening-psychic-king-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/001c515f-0c11-4144-8be0-a5994d86175c/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-01 at $4,100
+
+## 2016 Pokémon Awakening Psychic King Japanese Umbreon Ex #42
+`umbreon-ex-japanese-awakening-psychic-king-42` · checked 2026-12-22 · https://alt.xyz/itm/75f49468-a32a-49ce-84cc-7199076f5efe/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $1,260
+- **PSA 9**: 1 sale, newest 2026-10-07 at $750
+
+## 2016 Pokémon Awakening Psychic King Unlimited Japanese M Alakazam Ex #81
+`m-alakazam-ex-japanese-awakening-psychic-king-81` · checked 2026-12-22 · https://alt.xyz/itm/770e9f5b-db31-4787-90f6-ddc58147b5ff/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-15 at $600
+- **PSA 9**: 3 sales, newest 2026-11-21 at $175
+- **CGC 10**: 1 sale, newest 2026-11-22 at $216
+
+## 2016 Pokémon Black Star Promo Mythical Pokémon Collection Darkrai #XY114
+`darkrai-star-promo-xy114` · checked 2026-12-22 · https://alt.xyz/itm/c5c28c39-df6a-4e57-afbc-b75c0de9e074/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $8,819
+- **PSA 9**: 12 sales, newest 2026-12-19 at $985
+- **PSA 8**: 16 sales, newest 2026-12-21 at $165
+- **PSA 7**: 3 sales, newest 2026-11-16 at $128
+- **PSA 1**: 2 sales, newest 2026-10-10 at $125
+- **CGC 10**: 2 sales, newest 2026-10-03 at $1,499
+- **CGC 9**: 6 sales, newest 2026-12-18 at $160
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $118
+- **CGC 8**: 1 sale, newest 2026-10-14 at $174
+
+## 2016 Pokémon Black Star Promos Break Evolution Box Holo Ho-Oh #XY153
+`ho-oh-star-promo-holo-xy153` · checked 2026-12-22 · https://alt.xyz/itm/f2186eda-96b1-41e2-a3b8-4fe48e1c370b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $36,000
+- **PSA 9**: 1 sale, newest 2026-10-31 at $1,500
+- **PSA 8**: 1 sale, newest 2026-10-31 at $300
+
+## 2016 Pokémon Black Star Promos Fates Collide Prerelease Staff Tyranitar #XY130
+`tyranitar-star-promo-staff-prerelease-xy130` · checked 2026-12-22 · https://alt.xyz/itm/66573a39-f7b1-4139-ad43-74173e6d0cb1/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $18,000
+- **PSA 9**: 2 sales, newest 2026-11-22 at $1,230
+- **CGC 8**: 1 sale, newest 2026-10-11 at $499
+- **CGC 7**: 2 sales, newest 2026-11-12 at $499
+
+## 2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Pikachu #004
+`pikachu-japanese-card-game-pikachus-new-friends-collection-4` · checked 2026-12-22 · https://alt.xyz/itm/3070d6ca-fe41-4cbf-8f4e-8d21c61b6e92/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-11 at $150
+- **PSA 9**: 1 sale, newest 2026-09-25 at $120
+
+## 2016 Pokémon Center Online Pikachu Thank You Card Charizard/Pikachu
+`charizard-pikachu-center-online-thank-you-card` · checked 2026-12-22 · https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $202
+
+## 2016 Pokémon Center Playing Card King of Diamonds Mario/Luigi Pikachu
+`mario-luigi-pikachu-center-playing-card` · checked 2026-12-22 · https://alt.xyz/itm/71f10d55-a9e5-4635-9c75-844c3b9ec99f/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-15 at $387
+
+## 2016 Pokémon Center Playing Cards Queen of Hearts Mario/Luigi Pikachu
+`mario-luigi-pikachu-center-playing-cards` · checked 2026-12-22 · https://alt.xyz/itm/542f2234-8b26-456f-b480-36f89e579483/sold, https://alt.xyz/itm/81a81244-4214-4a24-b6c1-727f83ecf003/sold, https://alt.xyz/itm/0cae247d-85b5-4460-8af5-df1c9bc2ef21/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $316
+- **BGS 10**: 5 sales, newest 2026-10-12 at $499
+- **BGS 9.5**: 1 sale, newest 2026-12-17 at $134
+- **BBlack Label 10**: 3 sales, newest 2026-12-18 at $2,000
+
+## 2016 Pokémon Center XY Promo Japanese Mega Charizard X Pikachu Poncho Wearing Pikachu
+`poncho-wearing-pikachu-japanese-center-promo` · checked 2026-12-22 · https://alt.xyz/itm/e8d3995f-7f9d-4de8-a55e-cd99828ab3ab/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $1,004
+- **PSA 9**: 2 sales, newest 2026-12-14 at $455
+
+## 2016 Pokémon Collection Sun and Moon Japanese Umbreon Gx #37
+`umbreon-gx-japanese-collection-37` · checked 2026-12-22 · https://alt.xyz/itm/4667603e-bfd6-4d8a-b196-e04191743ec0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $169
+
+## 2016 Pokémon Collection Sun Japanese Espeon Gx #024
+`espeon-gx-japanese-collection-24` · checked 2026-12-22 · https://alt.xyz/itm/ecbfc919-0ed9-4042-aaac-8d5127c4fe27/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-24 at $137
+
+## 2016 Pokémon Collection Sun Japanese Lapras #67
+`lapras-japanese-collection-67` · checked 2026-12-22 · https://alt.xyz/itm/1c1ab9e4-65e7-46fa-b9a0-9ca9cba0314f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $200
+
+## 2016 Pokémon Collection Sun Japanese Lapras Gx #16
+`lapras-gx-japanese-collection-16` · checked 2026-12-22 · https://alt.xyz/itm/6fa53cee-3164-4413-a8da-a71329c2e721/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-19 at $175
+
+## 2016 Pokémon Collection Sun Japanese Solgaleo Gx #40
+`solgaleo-gx-japanese-collection-40` · checked 2026-12-22 · https://alt.xyz/itm/b4ece1e2-3662-48b4-8770-ea3986b4b900/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-19 at $127
+
+## 2016 Pokémon Cp 4 Premium Champion Pack Groudon Ex #72
+`groudon-ex-cp-4-premium-champion-pack-72` · checked 2026-12-22 · https://alt.xyz/itm/bdaac7c8-7765-49d7-aebf-d6f9f7e2b2ec/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-23 at $133
+
+## 2016 Pokémon Cp 4 Premium Champion Pack Lucario Ex #74
+`lucario-ex-cp-4-premium-champion-pack-74` · checked 2026-12-22 · https://alt.xyz/itm/836784c1-7671-436d-912a-5ebe7cba19b2/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $127
+
+## 2016 Pokémon Cp 4 Premium Champion Pack M Beedrill Ex #2
+`m-beedrill-ex-cp-4-premium-champion-pack-2` · checked 2026-12-22 · https://alt.xyz/itm/e84e4dcb-93e1-49c4-9db4-797b65c4d952/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-21 at $201
+
+## 2016 Pokémon Cp 4 Premium Champion Pack M Gengar Ex #49
+`m-gengar-ex-cp-4-premium-champion-pack-49` · checked 2026-12-22 · https://alt.xyz/itm/11110aa6-0d62-4a1c-875e-606f7e4de6e1/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-08 at $395
+- **PSA 9**: 2 sales, newest 2026-10-15 at $169
+- **PSA 8**: 1 sale, newest 2026-10-03 at $123
+- **CGC 9**: 1 sale, newest 2026-10-09 at $205
+
+## 2016 Pokémon Cp 4 Premium Champion Pack M Kangaskhan Ex #94
+`m-kangaskhan-ex-cp-4-premium-champion-pack-94` · checked 2026-12-22 · https://alt.xyz/itm/08e05adb-45ae-4660-834f-1551304a43ed/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $133
+
+## 2016 Pokémon Cp 4 Premium Champion Pack M Lucario Ex #75
+`m-lucario-ex-cp-4-premium-champion-pack-75` · checked 2026-12-22 · https://alt.xyz/itm/42f9b089-2c7f-460b-a7bb-6ea0213c0f9c/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-19 at $173
+
+## 2016 Pokémon Cp 4 Premium Champion Pack Mewtwo Ex #50
+`mewtwo-ex-cp-4-premium-champion-pack-50` · checked 2026-12-22 · https://alt.xyz/itm/bc376343-bf8c-4b83-af64-b47ae8700cb1/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $260
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Azumarill #37
+`azumarill-japanese-cruel-traitor-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/3ebc6449-08ac-4c59-addc-65fb7fbddb0f/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-09 at $301
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Gardevoir Ex #56
+`gardevoir-ex-japanese-cruel-traitor-1st-edition-56` · checked 2026-12-22 · https://alt.xyz/itm/d74bc5f9-2fdd-427e-9211-e8c14cd83a6c/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-08 at $355
+- **PSA 9**: 2 sales, newest 2026-11-12 at $140
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Hydreigon Break #43
+`hydreigon-break-japanese-cruel-traitor-1st-edition-43` · checked 2026-12-22 · https://alt.xyz/itm/0916f748-505c-497e-a69a-4afe50d6da63/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-03 at $120
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Yveltal Break #34
+`yveltal-break-japanese-cruel-traitor-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/25cfea41-a3f4-473a-9967-83ab7fff9dad/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-23 at $141
+
+## 2016 Pokémon Cruel Traitor Xy11 Japanese Ultra Rare 1st Edition Gardevoir Ex #059
+`gardevoir-ex-japanese-cruel-traitor-xy11-1st-edition-59` · checked 2026-12-22 · https://alt.xyz/itm/4eea30d2-bbed-4622-bd7a-70c5f720af14/sold
+
+- **PSA 10**: 10 sales, newest 2026-11-19 at $947
+- **PSA 9**: 2 sales, newest 2026-12-10 at $246
+- **PSA 8**: 1 sale, newest 2026-11-12 at $153
+
+## 2016 Pokémon Dream Shine Collection Japanese 1st Edition Magearna #031
+`magearna-japanese-dream-shine-collection-1st-edition-31` · checked 2026-12-22 · https://alt.xyz/itm/3740a3f3-0a31-45e7-bc96-a2211e2e98fb/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $208
+- **PSA 9**: 1 sale, newest 2026-09-27 at $120
+- **CGC 10**: 1 sale, newest 2026-11-20 at $120
+
+## 2016 Pokémon Evolutions Reverse Holo Clefairy #63
+`clefairy-evolutions-reverse-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/71ce50bd-74e0-42a5-83e3-8fdbf89948ff/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-19 at $700
+- **CGC 10**: 1 sale, newest 2026-10-28 at $215
+
+## 2016 Pokémon Evolutions Reverse Holo Mewtwo #51
+`mewtwo-evolutions-reverse-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/18609de8-50b9-490f-9b80-842ffc393d6b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $1,075
+- **PSA 9**: 5 sales, newest 2026-11-06 at $116
+- **CGC 10**: 1 sale, newest 2026-10-30 at $500
+
+## 2016 Pokémon Ex Expansion 20th Anniversary Japanese 1st Edition Pikachu Ex #094
+`pikachu-ex-japanese-expansion-20th-anniversary-1st-edition-94` · checked 2026-12-22 · https://alt.xyz/itm/3d8b6a01-a8c9-4ce0-83b2-097bc5ba2e23/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $4,950
+- **PSA 9**: 7 sales, newest 2026-11-29 at $1,440
+- **PSA 6**: 1 sale, newest 2026-10-16 at $711
+- **CGC 10**: 2 sales, newest 2026-12-21 at $2,275
+- **CGC 9**: 1 sale, newest 2026-10-24 at $1,750
+- **BGS 9.5**: 1 sale, newest 2026-10-02 at $5,000
+- **BGS 9**: 2 sales, newest 2026-12-08 at $1,025
+
+## 2016 Pokémon Expansion 20th Anniversary Collection Japanese 1st Edition Holo Charizard #011
+`charizard-japanese-expansion-20th-anniversary-collection-1st-edition-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/078f2880-2ab7-4f34-afd3-30f24f9a76d4/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $665
+- **PSA 9**: 16 sales, newest 2026-12-19 at $183
+- **PSA 8**: 7 sales, newest 2026-12-19 at $134
+- **PSA 7**: 2 sales, newest 2026-12-20 at $160
+- **PSA 5**: 2 sales, newest 2026-12-06 at $160
+- **CGC 10**: 11 sales, newest 2026-12-21 at $349
+- **CGC 9**: 2 sales, newest 2026-11-18 at $199
+- **CGC 8**: 3 sales, newest 2026-11-08 at $120
+- **CGC 7**: 1 sale, newest 2026-10-01 at $200
+- **BGS 10**: 3 sales, newest 2026-11-09 at $1,600
+- **BGS 9.5**: 8 sales, newest 2026-11-05 at $280
+- **BGS 9**: 2 sales, newest 2026-12-13 at $238
+- **BBlack Label 10**: 1 sale, newest 2026-11-15 at $18,600
+
+## 2016 Pokémon Expansion 20th Anniversary Korean Holo Charizard #11
+`charizard-expansion-20th-anniversary-korean-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/ad10726d-e887-49c4-803b-92d7129237a4/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-04 at $248
+- **PSA 9**: 6 sales, newest 2026-11-29 at $173
+- **PSA 8**: 1 sale, newest 2026-09-26 at $139
+
+## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Blastoise Ex #92
+`blastoise-ex-japanese-expansion-pack-20th-anniversary-1st-edition-92` · checked 2026-12-22 · https://alt.xyz/itm/d1f5d4f0-14e7-4d55-9ff3-63e37b09c7bf/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,325
+- **PSA 9**: 5 sales, newest 2026-12-13 at $400
+- **PSA 7**: 2 sales, newest 2026-11-12 at $353
+- **PSA 5**: 1 sale, newest 2026-10-11 at $150
+- **CGC 9**: 2 sales, newest 2026-10-23 at $699
+
+## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Charizard Ex #090
+`charizard-ex-japanese-expansion-pack-20th-anniversary-1st-edition-90` · checked 2026-12-22 · https://alt.xyz/itm/be703c2c-e3ca-4dba-9ae8-a61d3c31a0c8/sold
+
+- **CGC 10**: 3 sales, newest 2026-12-15 at $1,550
+
+## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Charizard Spirit Link #83
+`charizard-spirit-link-japanese-expansion-pack-20th-anniversary-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/5bc295e5-a7db-4941-bf54-7460c05d8281/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-15 at $232
+
+## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Misty's Determination #99
+`mistys-determination-japanese-expansion-pack-20th-anniversary-1st-edition-99` · checked 2026-12-22 · https://alt.xyz/itm/62e1a1dc-f359-40e7-b5b8-e20e5c3002d5/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-13 at $820
+- **PSA 9**: 2 sales, newest 2026-12-06 at $321
+
+## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Venusaur Ex #88
+`venusaur-ex-japanese-expansion-pack-20th-anniversary-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/480893ce-dc05-4e53-b5db-be52e388b3d2/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,025
+- **PSA 9**: 2 sales, newest 2026-11-20 at $500
+- **PSA 8**: 2 sales, newest 2026-10-31 at $268
+- **CGC 8**: 1 sale, newest 2026-11-16 at $389
+- **BGS 9**: 1 sale, newest 2026-12-07 at $325
+
+## 2016 Pokémon Fates Collide M Audino Ex #85
+`m-audino-ex-fates-collide-85` · checked 2026-12-22 · https://alt.xyz/itm/41c37dc8-595c-43b6-9ee2-6907763ccefb/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-06 at $143
+
+## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Chandelure #27
+`chandelure-japanese-fever-burst-fighter-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/bc2f76e8-4fb6-4c9d-850a-a27ef9317860/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $300
+
+## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Volcanion Ex #59
+`volcanion-ex-japanese-fever-burst-fighter-1st-edition-59` · checked 2026-12-22 · https://alt.xyz/itm/6b3b6aa0-3b27-4728-9f54-1811837d34c3/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $222
+
+## 2016 Pokémon Fever Burst Fighter Japanese 1st Edition Steelix Ex #57
+`steelix-ex-japanese-fever-burst-fighter-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/c36b7972-81cd-41dc-af6b-94427804943f/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-13 at $243
+
+## 2016 Pokémon Generations Holo Articuno #25
+`articuno-generations-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/7badc81e-baed-44b7-bc99-46c5cfd9ecf8/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-15 at $4,550
+- **PSA 9**: 11 sales, newest 2026-12-21 at $575
+- **PSA 8**: 5 sales, newest 2026-12-15 at $150
+- **PSA 7**: 1 sale, newest 2026-10-18 at $128
+
+## 2016 Pokémon Generations Holo Gengar #35
+`gengar-generations-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/eff69573-20e8-4cca-bdb4-7d963aa9b5be/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $11,100
+- **PSA 9**: 5 sales, newest 2026-12-18 at $849
+- **PSA 8**: 14 sales, newest 2026-12-16 at $141
+- **PSA 7**: 1 sale, newest 2026-11-24 at $144
+- **PSA 1**: 1 sale, newest 2026-10-08 at $150
+- **CGC 9**: 2 sales, newest 2026-12-11 at $160
+- **CGC 8.5**: 1 sale, newest 2026-10-19 at $140
+
+## 2016 Pokémon Generations Holo Zapdos #29
+`zapdos-generations-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/5b7e38c2-737c-473d-bee8-ffff050fca61/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-29 at $4,575
+- **PSA 9**: 12 sales, newest 2026-12-20 at $415
+- **PSA 8**: 10 sales, newest 2026-12-08 at $195
+
+## 2016 Pokémon Generations Jolteon Ex #28
+`jolteon-ex-generations-28` · checked 2026-12-22 · https://alt.xyz/itm/4b318b13-06ab-4102-a608-af5a4771cd35/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-08 at $929
+- **PSA 9**: 1 sale, newest 2026-10-22 at $158
+- **BGS 9.5**: 1 sale, newest 2026-10-08 at $235
+
+## 2016 Pokémon Generations Promo Toys R US Pikachu #26
+`pikachu-generations-promo-26` · checked 2026-12-22 · https://alt.xyz/itm/3f970c3e-6617-475f-b5a3-34ac3ece92ce/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $10,200
+- **PSA 9**: 11 sales, newest 2026-11-27 at $400
+- **PSA 8**: 16 sales, newest 2026-12-20 at $129
+- **PSA 7**: 3 sales, newest 2026-11-30 at $122
+- **BGS 9**: 1 sale, newest 2026-09-25 at $233
+- **BGS 8.5**: 1 sale, newest 2026-12-20 at $135
+
+## 2016 Pokémon Generations Promos Magikarp #22
+`magikarp-generations-promo-22` · checked 2026-12-22 · https://alt.xyz/itm/a770cf3f-d915-481c-85f5-4e0a84494f09/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-13 at $3,050
+- **PSA 9**: 9 sales, newest 2026-12-13 at $348
+- **PSA 8**: 3 sales, newest 2026-12-07 at $120
+- **PSA 7**: 1 sale, newest 2026-11-07 at $128
+- **PSA 6**: 1 sale, newest 2026-10-02 at $119
+- **CGC 10**: 1 sale, newest 2026-10-11 at $1,550
+- **CGC 9**: 1 sale, newest 2026-09-25 at $125
+
+## 2016 Pokémon Generations Promos Slowpoke #32
+`slowpoke-generations-promo-32` · checked 2026-12-22 · https://alt.xyz/itm/75a71935-a8b1-46d2-977d-982a6e59f8cd/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-13 at $510
+- **PSA 8**: 1 sale, newest 2026-10-03 at $228
+- **CGC 8.5**: 1 sale, newest 2026-10-16 at $225
+- **CGC 8**: 1 sale, newest 2026-12-10 at $215
+
+## 2016 Pokémon Generations Promos Toys R US Clefairy #50
+`clefairy-generations-promo-50` · checked 2026-12-22 · https://alt.xyz/itm/7ad83d2f-41c5-4b4c-b0d8-4870b406b9ca/sold, https://alt.xyz/itm/0eb4a6d8-83fd-4f98-b19f-b737f4489e87/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-25 at $1,630
+- **PSA 9**: 7 sales, newest 2026-11-30 at $119
+- **PSA 8**: 2 sales, newest 2026-12-11 at $120
+- **CGC 9.5**: 1 sale, newest 2026-09-26 at $200
+- **CGC 9**: 1 sale, newest 2026-10-20 at $150
+
+## 2016 Pokémon Hanafuda Japanese Mario Pikachu March Luigi Pikachu
+`luigi-pikachu-japanese-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/432489d5-e55b-4b16-bac2-56ab816de271/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-23 at $570
+
+## 2016 Pokémon Hanafuda Mario Pikachu December Ho-Oh/Mario Pikachu
+`ho-oh-mario-pikachu-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/a0a2b0ac-43fa-48fe-822d-ac7b22aba849/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-10 at $805
+
+## 2016 Pokémon Hanafuda Mario Pikachu November Luigi Pikachu/Slowpoke
+`luigi-pikachu-slowpoke-hanafuda-mario` · checked 2026-12-22 · https://alt.xyz/itm/67a8bb72-bf4a-40ae-9b02-e6264899cf82/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $1,000
+- **PSA 8**: 1 sale, newest 2026-12-21 at $355
+
+## 2016 Pokémon Japanese Premium Champion Pack Cubone #68
+`cubone-japanese-68` · checked 2026-12-22 · https://alt.xyz/itm/9b240a3b-cacd-4b83-afe8-606f1b347bf6/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-14 at $250
+
+## 2016 Pokémon Japanese Premium Champion Pack Primal Groudon Ex #73
+`primal-groudon-ex-japanese-73` · checked 2026-12-22 · https://alt.xyz/itm/9d5cddb2-5fcd-4abb-a606-fa91af84af9f/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-19 at $178
+- **PSA 9**: 2 sales, newest 2026-11-14 at $135
+
+## 2016 Pokémon Japanese Sun & Moon Collection Sun Arcanine-Holo #10
+`arcanine-holo-japanese-collection-holo-10` · checked 2026-12-22 · https://alt.xyz/itm/1e9c9909-da33-427f-bd05-114c44fb6416/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $240
+
 ## 2016 Pokémon Japanese Sun & Moon Promo Center Sapporo's Pikachu #5
 `sapporo-pikachu-sm-promo-center-5` · checked 2026-12-11 · https://alt.xyz/itm/2903d2ee-0d6d-4a39-9b63-b2a3d7054d5d/sold
 
@@ -102535,6 +103197,65 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-08 at $405
 - **BGS 9.5**: 1 sale, newest 2026-11-22 at $983
 - **BGS 9**: 2 sales, newest 2026-11-12 at $720
+
+## 2016 Pokémon Japanese Sun & Moon Rockruff Full Power Deck Rayquaza #10
+`rayquaza-japanese-rockruff-full-power-deck-10` · checked 2026-12-22 · https://alt.xyz/itm/d9d9cbdb-a8b7-4ea3-a248-ee4c1b907d3c/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-20 at $125
+
+## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition Ampharos #19
+`ampharos-japanese-cruel-traitor-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/8625bd00-5d7c-49f3-a76c-c2815bf7f7b4/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $250
+
+## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition M Gardevoir Ex #57
+`m-gardevoir-ex-japanese-cruel-traitor-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/23530b9c-d3d8-4c88-949e-5a82befc488b/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-21 at $442
+- **PSA 9**: 2 sales, newest 2026-10-22 at $243
+- **PSA 8**: 1 sale, newest 2026-11-14 at $127
+
+## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition Nidoking #22
+`nidoking-japanese-cruel-traitor-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/e5345afd-daa9-42f2-98c4-0e6752a9940c/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-27 at $183
+
+## 2016 Pokémon Japanese XY Cruel Traitor Full Art/Gardevoir Ex-Secret #59
+`full-art-gardevoir-ex-secret-japanese-cruel-traitor-59` · checked 2026-12-22 · https://alt.xyz/itm/a5fa3ed9-3ff2-4ebe-b950-228cb91c356d/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $1,273
+- **CGC 10**: 1 sale, newest 2026-10-04 at $455
+
+## 2016 Pokémon Japanese XY Cruel Traitor Full Art/M Gardevoir Ex #57
+`full-art-m-gardevoir-ex-japanese-cruel-traitor-57` · checked 2026-12-22 · https://alt.xyz/itm/cc5a4dea-c6c3-4e48-aefd-30aeb01567e0/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-05 at $826
+
+## 2016 Pokémon Japanese XY Cruel Traitor Full Art/Magearna Ex #55
+`full-art-magearna-ex-japanese-cruel-traitor-55` · checked 2026-12-22 · https://alt.xyz/itm/c24a953b-5b6b-4b3c-96d5-c67eda7e6582/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $416
+
+## 2016 Pokémon Japanese XY Fever Burst Fighter 1st Edition Steelix Ex #56
+`steelix-ex-japanese-fever-burst-fighter-1st-edition-56` · checked 2026-12-22 · https://alt.xyz/itm/7c51d78d-5288-4f1d-ac97-bb98f4a380a1/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $252
+
+## 2016 Pokémon Japanese XY Pokekyun Collection 1st Edition Gardevoir Ex #19
+`gardevoir-ex-japanese-pokekyun-collection-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/745fcda9-40d1-4065-bf5e-087ef4c95b51/sold, https://alt.xyz/itm/45d52bfe-e359-4f78-971d-5b8c5411582c/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $680
+- **PSA 9**: 5 sales, newest 2026-12-09 at $219
+- **PSA 8**: 1 sale, newest 2026-11-12 at $171
+- **PSA 5**: 1 sale, newest 2026-11-13 at $153
+- **BGS 10**: 2 sales, newest 2026-12-06 at $675
+- **BGS 9.5**: 1 sale, newest 2026-10-01 at $313
+
+## 2016 Pokémon Japanese XY Promo Black Mega Gardevoir Pikachu #64
+`pikachu-japanese-promo-64` · checked 2026-12-22 · https://alt.xyz/itm/51ae241a-b3b9-4625-b937-889047799a54/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-28 at $373
+- **PSA 9**: 1 sale, newest 2026-10-23 at $148
 
 ## 2016 Pokémon Japanese XY Promo Center Kyoto Okuge-Sama & Maiko-Han Pikachu #221
 `kyoto-okuge-sama-maiko-han-pikachu-promo-center-221` · checked 2026-12-11 · https://alt.xyz/itm/eec1867a-8ab8-4dfc-8a34-647ebaeb4296/sold
@@ -102573,6 +103294,3427 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-25 at $528
 - **CGC 6.5**: 2 sales, newest 2026-03-25 at $262
 - **CGC Pristine 10**: 3 sales, newest 2026-10-07 at $3,750
+
+## 2016 Pokémon Japanese XY Promo Corocoro Aniki Flying Pikachu #292
+`flying-pikachu-japanese-promo-292` · checked 2026-12-22 · https://alt.xyz/itm/18f296b5-ff18-430d-a483-86e2fbeffb3a/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-20 at $940
+- **PSA 9**: 3 sales, newest 2026-10-14 at $148
+- **CGC 10**: 1 sale, newest 2026-12-06 at $233
+
+## 2016 Pokémon Japanese XY Promo Corocoro Ichiban! Victini #248
+`victini-japanese-promo-248` · checked 2026-12-22 · https://alt.xyz/itm/2cb9d871-83bd-4213-96e7-d3648ce68d02/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-20 at $1,370
+- **CGC 8.5**: 1 sale, newest 2026-09-30 at $414
+
+## 2016 Pokémon Japanese XY Promo Daiichi Pan Snorlax #261
+`snorlax-japanese-promo-261` · checked 2026-12-22 · https://alt.xyz/itm/54dce789-1ecd-4a5b-af87-4175d9079660/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $2,000
+- **PSA 9**: 1 sale, newest 2026-10-09 at $462
+- **PSA 8**: 5 sales, newest 2026-12-16 at $203
+- **CGC 8.5**: 1 sale, newest 2026-09-24 at $121
+
+## 2016 Pokémon Japanese XY Promo Ho-Oh/Lugia Special Set Ho-Oh #224
+`ho-oh-japanese-promo-224` · checked 2026-12-22 · https://alt.xyz/itm/8efcd035-4dce-46dd-af8e-91e5984061f9/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $250
+
+## 2016 Pokémon Japanese XY Promo Mega Campaign Business Card Charizard X Poncho Wearing Pikachu
+`poncho-wearing-pikachu-japanese-mega-campaign-business-card-promo` · checked 2026-12-22 · https://alt.xyz/itm/3a406083-8cff-4e44-a919-b16c62b069ea/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-09 at $438
+- **PSA 9**: 2 sales, newest 2026-12-10 at $255
+- **PSA 7**: 1 sale, newest 2026-10-23 at $180
+
+## 2016 Pokémon Japanese XY Promo Premium Pokekyun Set Shaymin Ex #212
+`shaymin-ex-japanese-promo-212` · checked 2026-12-22 · https://alt.xyz/itm/d41d5970-5f6a-48ac-b923-7dde3152604e/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-20 at $1,124
+- **BGS 10**: 1 sale, newest 2026-10-04 at $1,250
+
+## 2016 Pokémon Japanese XY Starter Pack M Venusaur Ex #2
+`m-venusaur-ex-japanese-starter-pack-2` · checked 2026-12-22 · https://alt.xyz/itm/60c42ee0-9c12-4f10-a15d-fa438b0e6686/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $120
+
+## 2016 Pokémon Korean Premium Champion Pack M Gengar Ex #49
+`m-gengar-ex-korean-premium-champion-pack-49` · checked 2026-12-22 · https://alt.xyz/itm/707bca74-80c6-4e43-bde3-91514e746842/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-27 at $400
+
+## 2016 Pokémon Mario Pikachu Hanafuda Jirachi/Swampert #NNO
+`jirachi-swampert-mario-pikachu-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/e98caa82-0cac-474f-bc1b-bd08a78a97c4/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $157
+- **PSA 9**: 1 sale, newest 2026-12-11 at $123
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Arceus #36
+`arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-36` · checked 2026-12-22 · https://alt.xyz/itm/ec946692-3bf8-4050-a603-3da7d3b58202/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $290
+- **PSA 9**: 1 sale, newest 2026-10-29 at $120
+- **CGC 10**: 1 sale, newest 2026-11-01 at $132
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Celebi #2
+`celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-2` · checked 2026-12-22 · https://alt.xyz/itm/236d10ab-0b30-46d6-a8f7-8f6ce1971bf3/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $580
+- **PSA 9**: 16 sales, newest 2026-12-20 at $154
+- **PSA 8**: 2 sales, newest 2026-11-09 at $125
+- **BGS 9**: 1 sale, newest 2026-10-05 at $180
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Darkrai #024
+`darkrai-japanese-mythical-legendary-dream-shine-collection-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/4cadb7aa-2ac3-4f87-a7eb-6cc4fe7e1e48/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-14 at $374
+- **PSA 9**: 13 sales, newest 2026-12-21 at $180
+- **PSA 8**: 2 sales, newest 2026-10-25 at $158
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Genesect #029
+`genesect-japanese-mythical-legendary-dream-shine-collection-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/21b543bc-8ab1-4e5c-9475-a4b15a5bf8ea/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-06 at $168
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Celebi #1
+`celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-1` · checked 2026-12-22 · https://alt.xyz/itm/bbbc323d-1ed0-4582-9f63-85c1025aefc0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-08 at $180
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Jirachi #026
+`jirachi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/c8439aa5-e2a1-4e3d-8df0-57e35148cb5c/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-29 at $131
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Mew #16
+`mew-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/8cc08c81-b0a3-4a56-ac98-dd13123a0e61/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $420
+- **PSA 9**: 16 sales, newest 2026-12-18 at $128
+- **PSA 8**: 2 sales, newest 2026-11-25 at $118
+- **CGC 10**: 1 sale, newest 2026-11-14 at $167
+- **CGC 9**: 2 sales, newest 2026-10-13 at $159
+- **BGS 9.5**: 1 sale, newest 2026-10-01 at $204
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Manaphy #12
+`manaphy-japanese-mythical-legendary-dream-shine-collection-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/d2beceda-42d1-40d1-8719-496d687638db/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-14 at $204
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Victini #007
+`victini-japanese-mythical-legendary-dream-shine-collection-1st-edition-7` · checked 2026-12-22 · https://alt.xyz/itm/d3f4f6a1-2d85-4de8-abc9-9636b5f710df/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $400
+- **PSA 9**: 11 sales, newest 2026-11-29 at $122
+- **CGC 9**: 1 sale, newest 2026-10-27 at $145
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese Holo 1st Edition Arceus #35
+`arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/fe597134-4280-4c52-92a9-87fe5f5b2720/sold
+
+- **PSA 10**: 11 sales, newest 2026-11-29 at $127
+
+## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanesse 1st Edition Moltres #5
+`moltres-mythical-legendary-dream-shine-collection-japanesse-1st-edition-5` · checked 2026-12-22 · https://alt.xyz/itm/c702ea35-e0c9-4091-8da8-974e53b02cc7/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-11 at $195
+
+## 2016 Pokémon Mythical Legendary Dream Shine Collection Japanese 1st Edition Shaymin #4
+`shaymin-japanese-mythical-legendary-dream-shine-collection-1st-edition-4` · checked 2026-12-22 · https://alt.xyz/itm/fb409b4e-a980-4ded-9dd3-dece7663d712/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-10 at $330
+- **PSA 9**: 1 sale, newest 2026-10-28 at $140
+
+## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Jack of Hearts
+`jack-of-hearts-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/c06ff8e9-ce57-48c6-a3ba-686ec25e54a2/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-27 at $252
+
+## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Jack of Spades
+`jack-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/936e365f-acda-463b-b4eb-8b896cf4f699/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $204
+
+## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu King of Spades
+`king-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/9c61530c-8d86-462d-a689-d350f6accf89/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $322
+
+## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Queen of Clubs
+`queen-of-clubs-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/91e79359-9f49-4484-9ef2-ac7032e64169/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $218
+
+## 2016 Pokémon Premium Champion Pack Japanese Gengar Ex #048
+`gengar-ex-japanese-premium-champion-pack-48` · checked 2026-12-22 · https://alt.xyz/itm/501a670b-9b03-45e6-8547-7fff85d1a550/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-13 at $440
+- **PSA 9**: 1 sale, newest 2026-12-03 at $132
+- **PSA 8**: 1 sale, newest 2026-11-22 at $130
+
+## 2016 Pokémon Premium Champion Pack Japanese M Manectric Ex #043
+`m-manectric-ex-japanese-premium-champion-pack-43` · checked 2026-12-22 · https://alt.xyz/itm/9e62827b-a5ab-45c2-9fa3-f8979cefccb9/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-26 at $128
+
+## 2016 Pokémon Premium Champion Pack Japanese M Mewtwo Ex #51
+`m-mewtwo-ex-japanese-premium-champion-pack-51` · checked 2026-12-22 · https://alt.xyz/itm/84407a6d-a557-4e85-9124-60899f0a5fb4/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-02 at $152
+- **BGS 10**: 2 sales, newest 2026-11-26 at $206
+
+## 2016 Pokémon Premium Champion Pack Japanese M Rayquaza Ex #97
+`m-rayquaza-ex-japanese-premium-champion-pack-97` · checked 2026-12-22 · https://alt.xyz/itm/bfba4ebc-ad05-4aa8-a671-7073445cfd4c/sold
+
+- **PSA 10**: 11 sales, newest 2026-11-22 at $223
+
+## 2016 Pokémon Premium Champion Pack Japanese Pikachu #36
+`pikachu-japanese-premium-champion-pack-36` · checked 2026-12-22 · https://alt.xyz/itm/3d3ad6c4-7cd3-469e-87d8-cbecaea77151/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-19 at $218
+
+## 2016 Pokémon Premium Champion Pack Japanese Rayquaza Spirit Link #116
+`rayquaza-spirit-link-japanese-premium-champion-pack-116` · checked 2026-12-22 · https://alt.xyz/itm/9123f928-70b0-40fa-b131-e2319f6dba56/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-26 at $350
+
+## 2016 Pokémon Premium Champion Pack Japanese Reverse Holo Rayquaza Ex #96
+`rayquaza-ex-japanese-premium-champion-pack-reverse-holo-96` · checked 2026-12-22 · https://alt.xyz/itm/965d267c-a027-4f2a-8be2-f61345645916/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $203
+
+## 2016 Pokémon Premium Trainer XY Collection Promo Shauna #111a
+`shauna-premium-trainer-collection-promo-111` · checked 2026-12-22 · https://alt.xyz/itm/3c5f454e-aff5-4a13-a884-7188f1563712/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $1,440
+- **PSA 9**: 6 sales, newest 2026-12-05 at $200
+
+## 2016 Pokémon Promo Pokken Tournament Pokken Tnmt-Bana Passport Charizard
+`charizard-pokken-tournament-promo` · checked 2026-12-22 · https://alt.xyz/itm/e05b9621-d3c4-457b-b079-dd2bc2750516/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-14 at $850
+
+## 2016 Pokémon Promo Pokken Tournament Pokken Tnmt-Bana Passport Darkrai
+`darkrai-pokken-tournament-promo` · checked 2026-12-22 · https://alt.xyz/itm/5e98c041-18a8-4bc5-9a34-afabe1f34111/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $600
+- **PSA 9**: 1 sale, newest 2026-12-15 at $222
+
+## 2016 Pokémon Starter Pack Japanese Blastoise Ex #73
+`blastoise-ex-japanese-starter-pack-73` · checked 2026-12-22 · https://alt.xyz/itm/11115c2c-d239-4a77-8626-1fd68ec8184d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-10 at $140
+
+## 2016 Pokémon Starter Pack Japanese Butterfree Nr #5
+`butterfree-nr-japanese-starter-pack-5` · checked 2026-12-22 · https://alt.xyz/itm/5071c50c-7af7-4132-9fc1-9ee2fd866a5a/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $200
+
+## 2016 Pokémon Starter Pack Japanese Gengar #26
+`gengar-japanese-starter-pack-26` · checked 2026-12-22 · https://alt.xyz/itm/63dd7636-be5b-4d98-b845-034a3b6f5b16/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-22 at $655
+- **PSA 9**: 2 sales, newest 2026-10-11 at $126
+- **PSA 8**: 1 sale, newest 2026-11-21 at $139
+
+## 2016 Pokémon Starter Pack Japanese Magikarp #15
+`magikarp-japanese-starter-pack-15` · checked 2026-12-22 · https://alt.xyz/itm/eed2ab5c-50a3-40f1-9d96-f8189f2a9712/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-21 at $288
+
+## 2016 Pokémon Starter Pack Japanese Pikachu #18
+`pikachu-japanese-starter-pack-18` · checked 2026-12-22 · https://alt.xyz/itm/72c147b1-b569-421a-9ebd-18a4f27a5356/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-16 at $405
+- **PSA 9**: 5 sales, newest 2026-11-07 at $160
+
+## 2016 Pokémon Starter Pack Japanese Snorlax #47
+`snorlax-japanese-starter-pack-47` · checked 2026-12-22 · https://alt.xyz/itm/260bd252-b045-47b2-92a4-eeba6935957c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $271
+
+## 2016 Pokémon Starter Pack Japanese Zapdos #20
+`zapdos-japanese-starter-pack-20` · checked 2026-12-22 · https://alt.xyz/itm/223a18b3-e7e6-4faf-8eee-0154aeb96f43/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-20 at $370
+- **PSA 9**: 1 sale, newest 2026-12-05 at $136
+
+## 2016 Pokémon Steam Siege Break Rare Yveltal Break #66
+`yveltal-break-steam-siege-66` · checked 2026-12-22 · https://alt.xyz/itm/842b6762-affa-4121-aa22-91b7a7a30f2c/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-19 at $350
+- **CGC 10**: 1 sale, newest 2026-11-03 at $180
+
+## 2016 Pokémon Steam Siege Steelix Ex #67
+`steelix-ex-steam-siege-67` · checked 2026-12-22 · https://alt.xyz/itm/48d3e467-e301-4328-ac68-70bf2748e9e9/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-12 at $282
+- **PSA 1**: 1 sale, newest 2026-11-06 at $115
+
+## 2016 Pokémon Sun and Moon Black Star Promo Dragon Majesty Pin Collection Latias #SM135
+`latias-star-promo-sm135` · checked 2026-12-22 · https://alt.xyz/itm/e33d4e0b-97dc-486a-aed1-1325e4ed198b/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-03 at $450
+
+## 2016 Pokémon Sun and Moon Black Star Promo Holo Pikachu #SM04
+`pikachu-star-promo-holo-sm04` · checked 2026-12-22 · https://alt.xyz/itm/9c505d27-3a99-4761-9542-4c9d10fd314e/sold, https://alt.xyz/itm/fdf584f0-df02-471b-abef-d7768d23b1b2/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $2,460
+- **PSA 9**: 5 sales, newest 2026-10-16 at $200
+- **PSA 8**: 7 sales, newest 2026-11-25 at $130
+- **BGS 7.5**: 1 sale, newest 2026-10-01 at $120
+
+## 2016 Pokémon Sun and Moon Black Star Promo Holo Pokeball Collection Pikachu #SM157
+`pikachu-star-promo-holo-sm157` · checked 2026-12-22 · https://alt.xyz/itm/4a1c4ee3-aa87-4047-8a11-52f8bad8cd87/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-21 at $7,000
+- **PSA 9**: 1 sale, newest 2026-10-06 at $500
+- **PSA 8**: 1 sale, newest 2026-11-24 at $118
+
+## 2016 Pokémon Sun and Moon Black Star Promo Holo Snorlax #XY179
+`snorlax-star-promo-holo-xy179` · checked 2026-12-22 · https://alt.xyz/itm/ba432ee8-2542-4a43-8530-1c79c3e68d7e/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $9,900
+- **PSA 9**: 2 sales, newest 2026-12-01 at $285
+- **PSA 8**: 7 sales, newest 2026-12-12 at $430
+- **PSA 4**: 1 sale, newest 2026-10-23 at $150
+
+## 2016 Pokémon Sun and Moon Black Star Promo I Choose You! Ash's Pikachu #SM113
+`ashs-pikachu-star-i-choose-you-promo-sm113` · checked 2026-12-22 · https://alt.xyz/itm/ac2c092a-d87c-419d-84f7-8efa00b85708/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $1,025
+- **PSA 9**: 2 sales, newest 2026-12-09 at $175
+- **PSA 7**: 1 sale, newest 2026-11-01 at $207
+- **CGC 10**: 1 sale, newest 2026-10-10 at $600
+
+## 2016 Pokémon Sun and Moon Black Star Promo Lost Thunder Prerelease Giratina #SM151
+`giratina-star-promo-prerelease-sm151` · checked 2026-12-22 · https://alt.xyz/itm/a53428b5-7f2c-4b78-80f1-0593efcf90a6/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $6,000
+- **PSA 9**: 6 sales, newest 2026-11-08 at $310
+- **PSA 7**: 1 sale, newest 2026-09-25 at $150
+- **BGS 9**: 1 sale, newest 2026-11-21 at $750
+
+## 2016 Pokémon Sun and Moon Black Star Promo Premium Collection Blastoise Gx #SM189
+`blastoise-gx-star-promo-sm189` · checked 2026-12-22 · https://alt.xyz/itm/a9b500bf-e985-4d9b-b09a-fc75c8a7275c/sold
+
+- **PSA 10**: 12 sales, newest 2026-11-04 at $550
+- **CGC 10**: 2 sales, newest 2026-10-18 at $158
+
+## 2016 Pokémon Sun and Moon Black Star Promo Shining Legends Premium Powers Collection Holo Pikachu #SM81
+`pikachu-star-shining-legends-premium-powers-collection-promo-holo-sm81` · checked 2026-12-22 · https://alt.xyz/itm/350d9bb4-4715-4741-821a-75fbf65af568/sold
+
+- **PSA 9**: 10 sales, newest 2026-12-06 at $225
+- **PSA 8**: 4 sales, newest 2026-11-10 at $200
+- **CGC 9.5**: 1 sale, newest 2026-10-12 at $500
+- **CGC 9**: 1 sale, newest 2026-11-15 at $181
+
+## 2016 Pokémon Sun and Moon Black Star Promo Unified Minds Prerelease Staff Necrozma #SM204
+`necrozma-star-promo-staff-prerelease-sm204` · checked 2026-12-22 · https://alt.xyz/itm/2269102a-06d0-4996-9d3d-d02e7efc880d/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $148
+
+## 2016 Pokémon Sun and Moon Black Star Promo Unified Minds Prerelease Staff Terrakion #SM205
+`terrakion-star-promo-staff-prerelease-sm205` · checked 2026-12-22 · https://alt.xyz/itm/19a10950-9ed5-4e31-9eb2-c842f3eed489/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-06 at $377
+
+## 2016 Pokémon Sun and Moon Black Star Promos Glaceon #SM238
+`glaceon-star-promo-sm238` · checked 2026-12-22 · https://alt.xyz/itm/7bc97b03-c0cf-4f38-97d5-9570149e01ab/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-21 at $270
+
+## 2016 Pokémon Sun and Moon Black Star Promos Kyogre #SM129
+`kyogre-star-promo-sm129` · checked 2026-12-22 · https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-21 at $405
+- **PSA 7**: 1 sale, newest 2026-10-11 at $275
+
+## 2016 Pokémon Sun and Moon Black Star Promos Oricorio #SM19
+`oricorio-star-promo-sm19` · checked 2026-12-22 · https://alt.xyz/itm/a8f97aaf-4c48-428c-ac9f-171701f0e85f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-13 at $2,000
+- **CGC 9.5**: 1 sale, newest 2026-10-13 at $125
+
+## 2016 Pokémon Sun and Moon Black Star Promos Pikachu #SM234
+`pikachu-star-promo-sm234` · checked 2026-12-22 · https://alt.xyz/itm/ccb7a981-6337-4089-9a37-3195a532c659/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-25 at $1,500
+- **PSA 9**: 11 sales, newest 2026-11-28 at $126
+
+## 2016 Pokémon Sun and Moon Black Star Promos Premium Collection Holo Espeon Gx #SM35
+`espeon-gx-star-premium-collection-promo-holo-sm35` · checked 2026-12-22 · https://alt.xyz/itm/2297a088-e9c8-4f0f-9bb1-2ea84e401d3a/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $5,100
+- **PSA 9**: 6 sales, newest 2026-12-15 at $450
+- **PSA 8**: 4 sales, newest 2026-11-17 at $240
+- **PSA 7**: 1 sale, newest 2026-10-18 at $179
+
+## 2016 Pokémon Sun and Moon Black Star Promos Prerelease Staff Passimian #SM12
+`passimian-star-promo-staff-prerelease-sm12` · checked 2026-12-22 · https://alt.xyz/itm/3c72c045-44e1-4cf2-bb57-730b4ca28ce1/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-17 at $239
+
+## 2016 Pokémon Sun and Moon Black Star Promos Snorlax Gx Box Holo Snorlax Gx #SM05
+`snorlax-gx-star-promo-holo-sm05` · checked 2026-12-22 · https://alt.xyz/itm/075be9fc-680f-4e2b-bfab-fd0aa3d5f00a/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-05 at $1,425
+- **PSA 9**: 9 sales, newest 2026-12-01 at $125
+- **PSA 8**: 1 sale, newest 2026-11-03 at $137
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $370
+
+## 2016 Pokémon Sun and Moon Black Star Promos Suicune #SM149
+`suicune-star-promo-sm149` · checked 2026-12-22 · https://alt.xyz/itm/e396634f-dc03-497f-8ef0-20df11b7b297/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-09 at $677
+- **PSA 8**: 2 sales, newest 2026-10-19 at $292
+- **PSA 7**: 3 sales, newest 2026-12-14 at $350
+
+## 2016 Pokémon Sun and Moon Black Star Promos Team Up Prerelease Nidoqueen #SM160
+`nidoqueen-star-promo-prerelease-sm160` · checked 2026-12-22 · https://alt.xyz/itm/bb5b3c6c-7c01-4947-aeff-40996ec6140c/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $650
+- **PSA 9**: 2 sales, newest 2026-11-09 at $169
+
+## 2016 Pokémon Sun and Moon Collection Moon Japanese Lillie #66
+`lillie-japanese-collection-66` · checked 2026-12-22 · https://alt.xyz/itm/8f2ecffc-27ae-4f17-9d31-bd836002975e/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-13 at $6,000
+- **PSA 9**: 4 sales, newest 2026-12-10 at $973
+- **PSA 8**: 5 sales, newest 2026-11-29 at $900
+- **BGS 9.5**: 1 sale, newest 2026-10-26 at $1,412
+
+## 2016 Pokémon Sun and Moon Collection Sun Japanese Espeon Gx #068
+`espeon-gx-japanese-collection-68` · checked 2026-12-22 · https://alt.xyz/itm/250df830-bc40-468e-87b9-7f857479a943/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-15 at $299
+
+## 2016 Pokémon Sun and Moon Collection Sun Japanese Espeon Gx #62
+`espeon-gx-japanese-collection-62` · checked 2026-12-22 · https://alt.xyz/itm/6c90ea35-4b20-4927-8812-944a0ac8c804/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-21 at $325
+
+## 2016 Pokémon Sun and Moon Japanese Collection Moon Holo Dragonite #44
+`dragonite-japanese-holo-44` · checked 2026-12-22 · https://alt.xyz/itm/ba797008-b43c-412f-b6db-8f0fe580e50e/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-21 at $180
+
+## 2016 Pokémon Sun and Moon Promo Japanese Pokémon Center Sapporo's Pikachu #005SMP
+`sapporos-pikachu-japanese-promo-5` · checked 2026-12-22 · https://alt.xyz/itm/2faf27dc-e19b-4c06-82e6-0f0724d6d902/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,371
+- **PSA 9**: 8 sales, newest 2026-12-06 at $541
+- **PSA 8**: 6 sales, newest 2026-12-20 at $360
+- **PSA 3**: 1 sale, newest 2026-11-22 at $320
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $792
+- **CGC 9**: 1 sale, newest 2026-10-04 at $564
+- **CGC 8**: 1 sale, newest 2026-11-08 at $405
+- **BGS 9.5**: 1 sale, newest 2026-11-22 at $983
+- **BGS 9**: 1 sale, newest 2026-11-12 at $720
+
+## 2016 Pokémon Sun and Moon Promo Japanese Snorlax Gx #001/SM-P
+`snorlax-gx-japanese-promo-1` · checked 2026-12-22 · https://alt.xyz/itm/486d5ae4-2c02-45e9-8ae1-444b7f2bddb4/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-19 at $153
+
+## 2016 Pokémon Sun and Moon Promo Japanese Special Box Pretend Grunt Pikachu #014
+`pretend-grunt-pikachu-japanese-promo-14` · checked 2026-12-22 · https://alt.xyz/itm/5ee2a224-00a3-41a4-a128-93f97072287b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $2,520
+- **PSA 9**: 10 sales, newest 2026-12-20 at $1,025
+- **PSA 8**: 1 sale, newest 2026-11-21 at $850
+- **PSA 7**: 1 sale, newest 2026-12-03 at $700
+- **CGC 10**: 4 sales, newest 2026-12-12 at $1,535
+- **BGS 9.5**: 1 sale, newest 2026-11-03 at $1,800
+
+## 2016 Pokémon Sun and Moon Promo Japanese Special Box Pretend Grunt Pikachu Pretend Team Skull Pikachu #013
+`pretend-team-skull-pikachu-japanese-promo-13` · checked 2026-12-22 · https://alt.xyz/itm/9991d697-27a7-4d77-bc00-2d234d59b4a2/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $15,000
+- **PSA 9**: 9 sales, newest 2026-12-06 at $5,880
+- **PSA 8**: 7 sales, newest 2026-12-17 at $5,500
+- **PSA 1**: 2 sales, newest 2026-12-10 at $2,763
+- **CGC 10**: 2 sales, newest 2026-10-08 at $7,621
+- **BGS 10**: 6 sales, newest 2026-12-13 at $10,180
+- **BGS 9.5**: 3 sales, newest 2026-11-19 at $4,625
+- **BBlack Label 10**: 4 sales, newest 2026-12-10 at $36,360
+
+## 2016 Pokémon Sun and Moon Promo Japanese Toys R US Gx Starter Mimikyu #009
+`mimikyu-japanese-promo-9` · checked 2026-12-22 · https://alt.xyz/itm/ac2e28cc-8e2e-4a77-9017-42186727e44d/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-20 at $4,050
+- **PSA 9**: 1 sale, newest 2026-11-27 at $790
+
+## 2016 Pokémon Sun and Moon Special Set Holo Pikachu #003SMP
+`pikachu-special-set-holo-3` · checked 2026-12-22 · https://alt.xyz/itm/043ee3da-e72a-4ca1-ad5e-73a1a6837e86/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-20 at $273
+- **PSA 9**: 1 sale, newest 2026-11-22 at $137
+
+## 2016 Pokémon TCG XY Black Star Promos Arceus #XY116
+`arceus-star-promo-xy116` · checked 2026-12-22 · https://alt.xyz/itm/530185d3-83b7-45f1-a05a-75a19934dda3/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $25,657
+- **PSA 9**: 13 sales, newest 2026-11-25 at $684
+- **PSA 8**: 10 sales, newest 2026-12-03 at $162
+- **PSA 7**: 1 sale, newest 2026-10-15 at $200
+- **PSA 1**: 1 sale, newest 2026-10-22 at $140
+- **CGC 9.5**: 1 sale, newest 2026-10-15 at $1,400
+- **CGC 9**: 2 sales, newest 2026-11-24 at $133
+- **CGC 8**: 1 sale, newest 2026-10-15 at $200
+
+## 2016 Pokémon TCG XY Black Star Promos Pikachu Ex #XY124
+`pikachu-ex-star-promo-xy124` · checked 2026-12-22 · https://alt.xyz/itm/446a8ef3-3454-4945-b356-6aeae636cf19/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-10 at $1,450
+- **PSA 5**: 1 sale, newest 2026-11-26 at $242
+- **BGS 6**: 2 sales, newest 2026-12-08 at $215
+
+## 2016 Pokémon Usa, Inc. Evolutions Foil Pack F/P-Mega Venusaur Evolutions
+`evolutions-usa-inc-pack` · checked 2026-12-22 · https://alt.xyz/itm/d85efe7c-96fb-4e29-a83e-177e2b935679/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $200
+- **PSA 9**: 2 sales, newest 2026-11-08 at $167
+- **PSA 8**: 1 sale, newest 2026-12-20 at $129
+
+## 2016 Pokémon World Championships Promo Black Dragon Giratina Ex #57
+`giratina-ex-world-championships-promo-57` · checked 2026-12-22 · https://alt.xyz/itm/d54a1e11-c324-436b-9389-14bb95f9858c/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $425
+
+## 2016 Pokémon World Championships Promo Ninja Blitz Greninja Break #41
+`greninja-break-world-championships-promo-41` · checked 2026-12-22 · https://alt.xyz/itm/95d032ce-d1ae-41c3-b4e6-f5cada15d9a8/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-07 at $664
+- **PSA 9**: 1 sale, newest 2026-11-25 at $130
+- **CGC 10**: 2 sales, newest 2026-12-20 at $150
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Brock's Guts #100
+`brocks-guts-japanese-20th-anniversary-collection-1st-edition-100` · checked 2026-12-22 · https://alt.xyz/itm/138730c1-08e2-483c-955d-1f970b46698f/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-14 at $199
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Charizard Ex #090
+`charizard-ex-japanese-20th-anniversary-collection-1st-edition-90` · checked 2026-12-22 · https://alt.xyz/itm/61c59614-a4df-4836-af55-2accf8515bba/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $2,796
+- **PSA 9**: 4 sales, newest 2026-12-20 at $880
+- **PSA 8**: 1 sale, newest 2026-11-01 at $900
+- **PSA 7**: 1 sale, newest 2026-12-03 at $500
+- **BGS 9**: 1 sale, newest 2026-10-15 at $601
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $991
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Clefairy #61
+`clefairy-japanese-20th-anniversary-collection-1st-edition-holo-61` · checked 2026-12-22 · https://alt.xyz/itm/99653b5b-e158-4f30-95a6-108c862e1e09/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-06 at $121
+- **BGS 10**: 1 sale, newest 2026-09-28 at $120
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Gyarados #32
+`gyarados-japanese-20th-anniversary-collection-1st-edition-holo-32` · checked 2026-12-22 · https://alt.xyz/itm/0fe0a26e-4008-4207-a61d-d9ad1de3cfe3/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $116
+- **CGC 10**: 2 sales, newest 2026-10-19 at $119
+- **BBlack Label 10**: 1 sale, newest 2026-11-19 at $2,730
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Hitmonchan #60
+`hitmonchan-japanese-20th-anniversary-collection-1st-edition-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/ccc819de-28a2-4a24-b859-ddb82609eca7/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-20 at $300
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Machamp #57
+`machamp-japanese-20th-anniversary-collection-1st-edition-holo-57` · checked 2026-12-22 · https://alt.xyz/itm/3b9ed40c-49e6-4ad5-8c8b-dfdd65762559/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-12 at $115
+- **BGS 10**: 1 sale, newest 2026-10-14 at $150
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Mewtwo #49
+`mewtwo-japanese-20th-anniversary-collection-1st-edition-holo-49` · checked 2026-12-22 · https://alt.xyz/itm/85ed4978-e516-45f5-bb6a-1ffa776519f5/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $205
+- **PSA 8**: 1 sale, newest 2026-11-25 at $150
+- **BGS 10**: 1 sale, newest 2026-11-15 at $222
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Ninetales #15
+`ninetales-japanese-20th-anniversary-collection-1st-edition-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/dd6b8eeb-84e1-4263-a853-5d4ecf686668/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-19 at $115
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Raichu #34
+`raichu-japanese-20th-anniversary-collection-1st-edition-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/e9965dee-51b0-43e1-a148-60f3a49ee25f/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $144
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Zapdos #40
+`zapdos-japanese-20th-anniversary-collection-1st-edition-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/37debcec-0b13-4386-9ed0-7fb181faf84c/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-07 at $124
+- **BGS 10**: 1 sale, newest 2026-11-08 at $200
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition M Charizard Ex #013
+`m-charizard-ex-japanese-20th-anniversary-collection-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/bb276937-2e14-4514-988b-dcd3b17cf316/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-20 at $222
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Mega Blastoise Ex #22
+`mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/c4770811-8b2c-406e-a2a8-a491c7be548f/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-11 at $260
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Mewtwo Ex #95
+`mewtwo-ex-japanese-20th-anniversary-collection-1st-edition-95` · checked 2026-12-22 · https://alt.xyz/itm/66853c68-3431-45bb-995d-89dcbda094ed/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-13 at $997
+- **PSA 9**: 2 sales, newest 2026-10-23 at $948
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Ninetales #16
+`ninetales-japanese-20th-anniversary-collection-1st-edition-16` · checked 2026-12-22 · https://alt.xyz/itm/64d21e00-0c03-4a24-970f-ca2e66affc22/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-11 at $140
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Pidgeot Ex #96
+`pidgeot-ex-japanese-20th-anniversary-collection-1st-edition-96` · checked 2026-12-22 · https://alt.xyz/itm/fd560b4b-a035-4259-9695-6c1fdb010a6c/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-25 at $229
+- **PSA 9**: 1 sale, newest 2026-10-23 at $120
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Pikachu #033
+`pikachu-japanese-20th-anniversary-collection-1st-edition-33` · checked 2026-12-22 · https://alt.xyz/itm/2be690d0-48a5-4ea0-a947-40af23287028/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $131
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Super Rare M Venusaur Ex #89
+`m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/56bd6681-df24-4ba2-895e-4df0fb761303/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-01 at $305
+- **PSA 9**: 2 sales, newest 2026-11-04 at $218
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Arcanine #18
+`arcanine-japanese-20th-anniversary-collection-18` · checked 2026-12-22 · https://alt.xyz/itm/5eabfa43-84f6-4a4a-8208-eee2089c2516/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-04 at $128
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Dragonite Ex #098
+`dragonite-ex-japanese-20th-anniversary-collection-98` · checked 2026-12-22 · https://alt.xyz/itm/51135669-eb51-40ba-aa5b-38259e3ece4c/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-11 at $935
+- **PSA 9**: 2 sales, newest 2026-10-31 at $351
+- **PSA 8**: 1 sale, newest 2026-11-02 at $250
+- **CGC 9.5**: 1 sale, newest 2026-10-23 at $550
+- **CGC 8**: 1 sale, newest 2026-11-03 at $375
+- **BGS 10**: 1 sale, newest 2026-12-05 at $1,205
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Exeggutor #101
+`exeggutor-japanese-20th-anniversary-collection-101` · checked 2026-12-22 · https://alt.xyz/itm/9085d0a0-5ab3-42ed-8e0d-faf3ea1dc9b4/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-19 at $323
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Machamp Break #58
+`machamp-break-japanese-20th-anniversary-collection-58` · checked 2026-12-22 · https://alt.xyz/itm/4ace0853-5bee-40dc-9dec-02de7d0e8738/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $250
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Mega Pidgeot Ex #97
+`mega-pidgeot-ex-japanese-20th-anniversary-collection-97` · checked 2026-12-22 · https://alt.xyz/itm/f7efa4e0-def1-4e49-8441-425449c8cefb/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-16 at $180
+- **CGC 10**: 1 sale, newest 2026-10-23 at $135
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Mewtwo Ex #050
+`mewtwo-ex-japanese-20th-anniversary-collection-50` · checked 2026-12-22 · https://alt.xyz/itm/8d678a1a-494f-41bc-b99f-ca5f4ab2aac1/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-09 at $237
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Onix #59
+`onix-japanese-20th-anniversary-collection-59` · checked 2026-12-22 · https://alt.xyz/itm/e6b90680-8876-4d61-95b5-32915d9f41d0/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-01 at $125
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Poliwag #23
+`poliwag-japanese-20th-anniversary-collection-23` · checked 2026-12-22 · https://alt.xyz/itm/838b7238-f099-4257-8024-5a4db4f1c496/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-06 at $125
+
+## 2016 Pokémon XY 20th Anniversary Japanese 1st Edition Holo Nidoking #43
+`nidoking-japanese-20th-anniversary-1st-edition-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/325c4813-ee0c-478b-bbc0-b314496a2e7c/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-02 at $179
+
+## 2016 Pokémon XY 20th Anniversary Special Pack M Slowbro Ex Surfing Pikachu Slowbro Ex #263XYP
+`slowbro-ex-20th-anniversary-special-pack-m-surfing-pikachu-263` · checked 2026-12-22 · https://alt.xyz/itm/5cc09ec0-78e5-4183-a6e8-12ff3b0381bd/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $132
+- **PSA 9**: 1 sale, newest 2026-12-18 at $120
+
+## 2016 Pokémon XY 20th Anniversary Special Pack M Slowbro Ex Surfing Pikachu Slowbro Spirit Link #265XYP
+`slowbro-spirit-link-20th-anniversary-special-pack-m-ex-surfing-pikachu-265` · checked 2026-12-22 · https://alt.xyz/itm/c072fb50-c8d4-48c9-9023-38f413b70a0f/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-12 at $162
+
+## 2016 Pokémon XY 20th Anniversary Starter Pack Japanese M Charizard Ex #11
+`m-charizard-ex-japanese-20th-anniversary-starter-pack-11` · checked 2026-12-22 · https://alt.xyz/itm/f308463c-3395-4ab9-b214-feb69203146c/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-19 at $400
+- **PSA 9**: 4 sales, newest 2026-11-15 at $128
+- **CGC 10**: 1 sale, newest 2026-10-20 at $471
+- **BBlack Label 10**: 1 sale, newest 2026-10-18 at $5,100
+
+## 2016 Pokémon XY 20th Anniversary Toys R US Promo Holo Charmander #9
+`charmander-20th-anniversary-toys-r-us-promo-holo-9` · checked 2026-12-22 · https://alt.xyz/itm/41abcedf-efd2-49c6-936d-841c014962f8/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-10 at $7,223
+- **PSA 9**: 16 sales, newest 2026-12-21 at $320
+- **PSA 8**: 16 sales, newest 2026-12-20 at $179
+- **PSA 7**: 8 sales, newest 2026-12-18 at $128
+- **PSA 6**: 3 sales, newest 2026-11-24 at $155
+- **PSA 5**: 1 sale, newest 2026-11-17 at $500
+- **PSA 1**: 1 sale, newest 2026-11-13 at $165
+- **CGC 9**: 3 sales, newest 2026-10-21 at $300
+- **CGC 8**: 3 sales, newest 2026-11-17 at $200
+
+## 2016 Pokémon XY Awakening Psychic King Japanese 1st Edition Alakazam Ex #88
+`alakazam-ex-japanese-awakening-psychic-king-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/e43a1af6-aa1f-4488-bddd-2c02ecaa74d0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,500
+- **PSA 9**: 7 sales, newest 2026-12-11 at $455
+- **PSA 6**: 1 sale, newest 2026-10-23 at $158
+- **CGC 7**: 1 sale, newest 2026-09-27 at $156
+
+## 2016 Pokémon XY Awakening Psychic King Japanese Holo Lugia #58
+`lugia-japanese-awakening-psychic-king-holo-58` · checked 2026-12-22 · https://alt.xyz/itm/2357aff5-f646-4598-b157-507900907b3a/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $1,013
+
+## 2016 Pokémon XY Black Star Battle Arena Decks Keldeo Vs Rayquaza Promo Karen #XY177
+`karen-star-battle-arena-decks-keldeo-vs-rayquaza-promo-xy177` · checked 2026-12-22 · https://alt.xyz/itm/d027554d-bbd2-4ae7-ab5f-f34c0828be1f/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-09 at $200
+- **CGC 9.5**: 1 sale, newest 2026-12-18 at $199
+
+## 2016 Pokémon XY Black Star Promo Alola Collector's Pin 2 Pack Blister Absol #XY178
+`absol-star-promo-xy178` · checked 2026-12-22 · https://alt.xyz/itm/65a4734a-6aa2-400e-bd77-cc8be7fc0231/sold
+
+- **PSA 8**: 3 sales, newest 2026-12-03 at $715
+- **PSA 6**: 1 sale, newest 2026-10-16 at $333
+- **PSA 5**: 2 sales, newest 2026-10-13 at $130
+- **PSA 1**: 2 sales, newest 2026-10-28 at $270
+
+## 2016 Pokémon XY Black Star Promo Ash Greninja Ex Box Ash Greninja Ex #XY133
+`ash-greninja-ex-star-promo-xy133` · checked 2026-12-22 · https://alt.xyz/itm/764faf3a-6d69-4453-bc71-9cad6f978855/sold, https://alt.xyz/itm/e000de2f-8cfc-40b1-ae99-081abad9005d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $48,000
+- **PSA 9**: 4 sales, newest 2026-12-20 at $1,400
+- **PSA 8**: 16 sales, newest 2026-12-17 at $204
+- **PSA 7**: 9 sales, newest 2026-12-19 at $160
+- **PSA 4**: 1 sale, newest 2026-12-16 at $142
+- **PSA 1**: 2 sales, newest 2026-12-13 at $130
+- **CGC 10**: 1 sale, newest 2026-10-06 at $1,899
+- **CGC 8**: 2 sales, newest 2026-12-10 at $169
+- **PSA 1.5**: 1 sale, newest 2026-11-27 at $179
+- **PSA 8.5**: 3 sales, newest 2026-11-01 at $1,025
+
+## 2016 Pokémon XY Black Star Promo Battle Heart Tins Magearna Ex #XY175
+`magearna-ex-star-promo-xy175` · checked 2026-12-22 · https://alt.xyz/itm/1bbd7bc4-21bb-4b51-8ea8-8d2fabbce6a0/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $600
+- **CGC 10**: 1 sale, newest 2026-11-15 at $252
+
+## 2016 Pokémon XY Black Star Promo Break Evolution Box Ho-Oh Break #XY154
+`ho-oh-break-star-promo-xy154` · checked 2026-12-22 · https://alt.xyz/itm/1bc08426-74e8-4bbf-a431-47b4a3a04cfd/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-22 at $1,200
+
+## 2016 Pokémon XY Black Star Promo Break Evolution Box Lugia Holo #XY156
+`lugia-holo-star-promo-holo-xy156` · checked 2026-12-22 · https://alt.xyz/itm/7a6b9859-8ed3-4a76-81ee-b95e48efdd21/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $114,000
+- **PSA 8**: 5 sales, newest 2026-12-16 at $425
+- **PSA 7**: 5 sales, newest 2026-11-06 at $203
+- **CGC 7**: 1 sale, newest 2026-10-23 at $190
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $200
+
+## 2016 Pokémon XY Black Star Promo Cosmos Holo Breakpoint 3-Pack Blisters Umbreon #XY96
+`umbreon-star-promo-cosmos-holo-xy96` · checked 2026-12-22 · https://alt.xyz/itm/f35453b7-c9e1-474f-a342-f536853f6210/sold
+
+- **PSA 9**: 15 sales, newest 2026-12-03 at $2,025
+- **PSA 8**: 16 sales, newest 2026-12-17 at $388
+- **PSA 7**: 16 sales, newest 2026-12-20 at $183
+- **PSA 6**: 12 sales, newest 2026-12-20 at $140
+- **PSA 5**: 3 sales, newest 2026-12-10 at $200
+- **PSA 1**: 2 sales, newest 2026-12-08 at $185
+- **CGC 9**: 1 sale, newest 2026-09-30 at $750
+- **CGC 8.5**: 5 sales, newest 2026-10-31 at $445
+- **CGC 8**: 2 sales, newest 2026-12-20 at $180
+- **CGC 7**: 2 sales, newest 2026-12-17 at $180
+- **BGS 8.5**: 1 sale, newest 2026-09-29 at $500
+- **CGC 6**: 1 sale, newest 2026-12-05 at $140
+- **CGC 6.5**: 1 sale, newest 2026-10-16 at $133
+
+## 2016 Pokémon XY Black Star Promo Evolutions Single Pack Blisters Holo Greninja #XY162
+`greninja-star-promo-holo-xy162` · checked 2026-12-22 · https://alt.xyz/itm/6bc89740-bd4d-485c-8579-f96bc1d1470b/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-11 at $520
+- **PSA 8**: 1 sale, newest 2026-10-27 at $182
+- **CGC 9**: 1 sale, newest 2026-10-09 at $125
+
+## 2016 Pokémon XY Black Star Promo Fates Collide Prerelease Moltres #XY127
+`moltres-star-fates-collide-promo-prerelease-xy127` · checked 2026-12-22 · https://alt.xyz/itm/b10445b0-8bd5-4018-888b-02895009c05f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-09 at $3,336
+- **PSA 9**: 5 sales, newest 2026-12-09 at $305
+- **PSA 8**: 5 sales, newest 2026-11-27 at $289
+- **PSA 7**: 2 sales, newest 2026-10-19 at $203
+
+## 2016 Pokémon XY Black Star Promo Fates Collide Prerelease Staff Moltres #XY127
+`moltres-star-promo-staff-prerelease-xy127` · checked 2026-12-22 · https://alt.xyz/itm/448ce1da-b2ff-4f79-8505-d3ea8139ebe0/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-13 at $1,500
+- **PSA 8**: 1 sale, newest 2026-11-08 at $386
+- **PSA 7**: 1 sale, newest 2026-11-05 at $475
+- **CGC 8**: 1 sale, newest 2026-10-28 at $250
+
+## 2016 Pokémon XY Black Star Promo Fates Collide Tyranitar #XY130
+`tyranitar-star-promo-xy130` · checked 2026-12-22 · https://alt.xyz/itm/4be14ab5-34d0-4958-bdd1-d26547c2fb76/sold
+
+- **PSA 9**: 6 sales, newest 2026-12-21 at $550
+- **PSA 8**: 2 sales, newest 2026-12-07 at $184
+- **PSA 7**: 2 sales, newest 2026-11-21 at $170
+
+## 2016 Pokémon XY Black Star Promo Holo Collector Chest M Gengar Ex #XY166
+`m-gengar-ex-star-promo-holo-xy166` · checked 2026-12-22 · https://alt.xyz/itm/279c9cfe-771f-4e68-9b52-22e5346fb64f/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-10 at $11,250
+- **PSA 9**: 16 sales, newest 2026-12-10 at $861
+- **PSA 8**: 16 sales, newest 2026-12-13 at $320
+- **PSA 7**: 16 sales, newest 2026-12-20 at $250
+- **PSA 6**: 16 sales, newest 2026-12-16 at $155
+- **PSA 5**: 9 sales, newest 2026-12-21 at $139
+- **PSA 4**: 1 sale, newest 2026-11-19 at $148
+- **PSA 1**: 11 sales, newest 2026-12-20 at $139
+- **CGC 8.5**: 2 sales, newest 2026-10-27 at $475
+- **CGC 8**: 3 sales, newest 2026-11-13 at $450
+- **CGC 7**: 3 sales, newest 2026-10-19 at $204
+- **BGS 8.5**: 1 sale, newest 2026-10-19 at $700
+- **BGS 8**: 1 sale, newest 2026-10-20 at $429
+- **BGS 7.5**: 1 sale, newest 2026-11-19 at $179
+- **CGC 7.5**: 1 sale, newest 2026-11-05 at $163
+- **PSA 8.5**: 4 sales, newest 2026-11-23 at $520
+
+## 2016 Pokémon XY Black Star Promo Holo Steam Siege Single Pack Blisters Lucario #XY140
+`lucario-star-promo-holo-xy140` · checked 2026-12-22 · https://alt.xyz/itm/fe930987-733c-43a4-aea2-28416b07f601/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-13 at $3,840
+- **PSA 9**: 16 sales, newest 2026-12-19 at $150
+- **CGC 10**: 1 sale, newest 2026-10-04 at $276
+
+## 2016 Pokémon XY Black Star Promo Japanese Mario Pikachu Special Box Mario Pikachu #294
+`mario-pikachu-japanese-star-promo-294` · checked 2026-12-22 · https://alt.xyz/itm/e4393edd-7d92-4038-9a9e-07a88d96bd88/sold, https://alt.xyz/itm/f4c8875b-e4eb-41d5-b5d2-6ef5c022eb60/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-09 at $29,880
+- **PSA 9**: 16 sales, newest 2026-12-20 at $10,200
+- **PSA 8**: 5 sales, newest 2026-11-29 at $8,150
+- **PSA 7**: 1 sale, newest 2026-10-01 at $10,749
+- **PSA 4**: 2 sales, newest 2026-11-01 at $7,600
+- **CGC 10**: 1 sale, newest 2026-12-21 at $12,300
+- **CGC 9.5**: 1 sale, newest 2026-10-12 at $8,600
+- **CGC 9**: 1 sale, newest 2026-10-07 at $10,100
+- **BGS 10**: 1 sale, newest 2026-10-11 at $36,000
+- **BGS 9.5**: 2 sales, newest 2026-11-29 at $11,400
+- **BGS 9**: 1 sale, newest 2026-11-15 at $7,930
+- **PSA 8.5**: 1 sale, newest 2026-12-16 at $8,500
+
+## 2016 Pokémon XY Black Star Promo Japanese Mega Charizard X Pikachu Special Box Promo Poncho Wearing Pikachu #207XYP
+`poncho-wearing-pikachu-japanese-star-promo-207` · checked 2026-12-22 · https://alt.xyz/itm/bde621ac-f129-4107-a706-47f3973b02fb/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $18,500
+- **PSA 9**: 5 sales, newest 2026-12-19 at $9,288
+- **PSA 8**: 4 sales, newest 2026-12-13 at $5,986
+- **PSA 6**: 1 sale, newest 2026-12-13 at $6,405
+- **PSA 5**: 1 sale, newest 2026-11-25 at $5,500
+- **CGC 10**: 1 sale, newest 2026-12-06 at $13,200
+- **CGC 8**: 1 sale, newest 2026-10-11 at $6,450
+- **BGS 9.5**: 1 sale, newest 2026-11-19 at $7,500
+- **BGS 9**: 1 sale, newest 2026-10-29 at $7,264
+- **BBlack Label 10**: 2 sales, newest 2026-11-29 at $85,400
+
+## 2016 Pokémon XY Black Star Promo Mega Beedrill Ex Premium Collection Holo Beedrill Ex #XY157
+`beedrill-ex-star-promo-holo-xy157` · checked 2026-12-22 · https://alt.xyz/itm/03f869cb-26a0-48a8-b80c-2db3f15b4ee6/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-08 at $1,200
+
+## 2016 Pokémon XY Black Star Promo Mythical Collection Holo Keldeo #XY118
+`keldeo-star-promo-holo-xy118` · checked 2026-12-22 · https://alt.xyz/itm/9bd99cfc-99bd-4d83-a0ed-fb79612fbcd6/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-03 at $11,100
+- **PSA 9**: 1 sale, newest 2026-10-29 at $280
+- **CGC 9**: 1 sale, newest 2026-10-03 at $250
+
+## 2016 Pokémon XY Black Star Promo Mythical Collection Shaymin #XY115
+`shaymin-star-promo-xy115` · checked 2026-12-22 · https://alt.xyz/itm/ef9c5a69-46ed-46c0-bcb1-01e6e524b1c6/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $10,501
+- **PSA 9**: 8 sales, newest 2026-12-07 at $360
+- **PSA 8**: 3 sales, newest 2026-11-29 at $139
+- **CGC 9**: 1 sale, newest 2026-10-11 at $150
+
+## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Celebi #XY111
+`celebi-star-promo-xy111` · checked 2026-12-22 · https://alt.xyz/itm/228a9d23-c2d7-4b78-befa-3f71db037349/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-19 at $7,445
+- **PSA 9**: 16 sales, newest 2026-12-16 at $380
+- **PSA 8**: 12 sales, newest 2026-12-20 at $140
+- **PSA 1**: 1 sale, newest 2026-10-15 at $136
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $223
+- **CGC 9**: 3 sales, newest 2026-11-01 at $336
+- **CGC 8.5**: 1 sale, newest 2026-10-15 at $125
+
+## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Genesect #XY119
+`genesect-star-promo-xy119` · checked 2026-12-22 · https://alt.xyz/itm/0d063141-2e25-4d47-b5d9-96df50f8533f/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $7,930
+- **PSA 9**: 5 sales, newest 2026-11-13 at $550
+- **PSA 8**: 1 sale, newest 2026-10-12 at $190
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $1,950
+- **BGS 9**: 1 sale, newest 2026-11-08 at $555
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $268
+
+## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Holo Jirachi #XY112
+`jirachi-star-promo-holo-xy112` · checked 2026-12-22 · https://alt.xyz/itm/08923ac3-289f-4320-8402-1beabfd105a5/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $30,000
+- **PSA 9**: 15 sales, newest 2026-12-19 at $362
+- **PSA 8**: 6 sales, newest 2026-11-17 at $159
+- **PSA 7**: 2 sales, newest 2026-11-04 at $160
+- **CGC 9**: 2 sales, newest 2026-12-12 at $160
+
+## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Manaphy #XY113
+`manaphy-star-promo-xy113` · checked 2026-12-22 · https://alt.xyz/itm/aa7beadf-a8ea-4d80-82b2-cc5dbe86b8fc/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-06 at $6,600
+- **PSA 9**: 6 sales, newest 2026-11-20 at $650
+- **PSA 8**: 4 sales, newest 2026-10-25 at $175
+- **CGC 10**: 2 sales, newest 2026-10-12 at $1,416
+- **CGC 9**: 1 sale, newest 2026-10-25 at $186
+
+## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Meloetta Portuguese Meloetta #XY120
+`meloetta-star-mythical-collection-portuguese-promo-xy120` · checked 2026-12-22 · https://alt.xyz/itm/66f0250e-7272-49af-83e7-087841986054/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $4,120
+
+## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Mew #XY110
+`mew-star-mythical-collection-promo-xy110` · checked 2026-12-22 · https://alt.xyz/itm/303ceecb-3ce8-47a4-95d7-87cb41160bab/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-12 at $10,000
+- **PSA 9**: 16 sales, newest 2026-12-20 at $618
+- **PSA 8**: 16 sales, newest 2026-12-19 at $226
+- **PSA 7**: 16 sales, newest 2026-12-21 at $158
+- **PSA 6**: 6 sales, newest 2026-12-20 at $150
+- **PSA 5**: 1 sale, newest 2026-12-05 at $120
+- **PSA 4**: 1 sale, newest 2026-11-12 at $170
+- **PSA 1**: 3 sales, newest 2026-12-05 at $180
+- **CGC 10**: 3 sales, newest 2026-12-06 at $1,950
+- **CGC 9**: 4 sales, newest 2026-11-17 at $550
+- **CGC 8.5**: 5 sales, newest 2026-11-17 at $155
+- **CGC 8**: 11 sales, newest 2026-12-13 at $210
+
+## 2016 Pokémon XY Black Star Promo Pokémon League Gym Badge Sabrina #XY208
+`gym-badge-sabrina-star-promo-xy208` · checked 2026-12-22 · https://alt.xyz/itm/55fce732-6c5c-4eaf-916f-00a6b14ea242/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $1,275
+- **PSA 9**: 1 sale, newest 2026-10-17 at $170
+
+## 2016 Pokémon XY Black Star Promo Pokémon League Holo Pikachu #XY202
+`pikachu-star-promo-holo-xy202` · checked 2026-12-22 · https://alt.xyz/itm/d51459c0-d488-421c-a666-cb2ac601a9be/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $5,200
+- **PSA 9**: 4 sales, newest 2026-12-08 at $218
+- **PSA 8**: 8 sales, newest 2026-11-10 at $214
+- **CGC 8.5**: 1 sale, newest 2026-12-21 at $120
+
+## 2016 Pokémon XY Black Star Promo Portuguese Breakpoint 3 Pack Cosmos Holo Umbreon #XY96
+`umbreon-star-portuguese-promo-cosmos-holo-xy96` · checked 2026-12-22 · https://alt.xyz/itm/4ad26cd5-c9c7-4a38-8058-7c95e0c3db9c/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-10 at $5,506
+- **PSA 9**: 2 sales, newest 2026-12-02 at $698
+
+## 2016 Pokémon XY Black Star Promo Portuguese Red and Blue Collection Pikachu Ex #XY124
+`pikachu-ex-star-portuguese-promo-xy124` · checked 2026-12-22 · https://alt.xyz/itm/4f711318-da27-4bda-9abf-e692065f00de/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-21 at $30,000
+- **PSA 9**: 5 sales, newest 2026-12-16 at $3,000
+- **PSA 8**: 3 sales, newest 2026-11-05 at $1,301
+- **PSA 7**: 2 sales, newest 2026-10-26 at $580
+- **PSA 6**: 1 sale, newest 2026-11-30 at $585
+
+## 2016 Pokémon XY Black Star Promo Premium Collection Holo Mega Garchomp Ex #XY168
+`mega-garchomp-ex-star-premium-collection-promo-holo-xy168` · checked 2026-12-22 · https://alt.xyz/itm/0646cd4f-30e6-4a85-9acf-9efd202e0cdf/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-26 at $1,000
+- **PSA 8**: 2 sales, newest 2026-09-28 at $265
+- **PSA 7**: 2 sales, newest 2026-10-28 at $220
+- **PSA 6**: 1 sale, newest 2026-09-24 at $140
+
+## 2016 Pokémon XY Black Star Promo Premium Collection M Beedrill Ex #XY158
+`m-beedrill-ex-star-promo-xy158` · checked 2026-12-22 · https://alt.xyz/itm/5eea211c-3820-45a5-8a50-e2f48b01d4a6/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-20 at $528
+
+## 2016 Pokémon XY Black Star Promo Premium Collection Mega Salamence Ex #XY171
+`mega-salamence-ex-star-promo-xy171` · checked 2026-12-22 · https://alt.xyz/itm/e07cf283-0b94-4550-bc7c-62b45c7e2355/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-18 at $949
+- **PSA 8**: 4 sales, newest 2026-12-01 at $260
+- **PSA 7**: 1 sale, newest 2026-11-09 at $150
+
+## 2016 Pokémon XY Black Star Promo Red and Blue Collection Blastoise Ex #XY122
+`blastoise-ex-star-red-blue-collection-promo-xy122` · checked 2026-12-22 · https://alt.xyz/itm/49578bd7-88df-4a2d-8468-c77885d82994/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-20 at $19,200
+- **PSA 9**: 16 sales, newest 2026-12-20 at $1,250
+- **PSA 8**: 16 sales, newest 2026-12-21 at $385
+- **PSA 7**: 16 sales, newest 2026-12-21 at $265
+- **PSA 6**: 16 sales, newest 2026-12-19 at $150
+- **PSA 5**: 6 sales, newest 2026-12-07 at $118
+- **PSA 4**: 1 sale, newest 2026-11-03 at $250
+- **PSA 3**: 1 sale, newest 2026-09-29 at $124
+- **PSA 1**: 14 sales, newest 2026-12-20 at $153
+- **CGC 9.5**: 1 sale, newest 2026-12-20 at $492
+- **CGC 8.5**: 4 sales, newest 2026-12-01 at $298
+- **CGC 8**: 7 sales, newest 2026-12-20 at $252
+- **CGC 7**: 4 sales, newest 2026-12-01 at $255
+- **BGS 9**: 1 sale, newest 2026-11-08 at $1,530
+- **BGS 8.5**: 3 sales, newest 2026-11-14 at $620
+- **BGS 8**: 2 sales, newest 2026-12-19 at $766
+- **BGS 7.5**: 1 sale, newest 2026-10-18 at $499
+- **CGC 7.5**: 4 sales, newest 2026-12-15 at $248
+- **PSA 8.5**: 1 sale, newest 2026-11-29 at $380
+
+## 2016 Pokémon XY Black Star Promo Red and Blue Collection Charizard Ex #XY121
+`charizard-ex-star-promo-xy121` · checked 2026-12-22 · https://alt.xyz/itm/918eab6d-a633-46db-8351-1ea5a24d4e76/sold, https://alt.xyz/itm/59392a03-83d4-4a89-9dd2-23dd8f24fec5/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $6,700
+- **PSA 9**: 16 sales, newest 2026-12-20 at $615
+- **PSA 8**: 16 sales, newest 2026-12-18 at $250
+- **PSA 7**: 16 sales, newest 2026-12-21 at $173
+- **PSA 6**: 16 sales, newest 2026-12-21 at $135
+- **PSA 5**: 2 sales, newest 2026-12-21 at $120
+- **PSA 4**: 1 sale, newest 2026-10-28 at $135
+- **PSA 1**: 8 sales, newest 2026-12-15 at $125
+- **CGC 9**: 5 sales, newest 2026-12-08 at $675
+- **CGC 8.5**: 7 sales, newest 2026-12-16 at $250
+- **CGC 8**: 9 sales, newest 2026-12-15 at $160
+- **CGC 7**: 1 sale, newest 2026-10-30 at $209
+- **BGS 9**: 1 sale, newest 2026-12-13 at $414
+- **BGS 8.5**: 1 sale, newest 2026-10-21 at $327
+- **CGC 6**: 1 sale, newest 2026-10-27 at $123
+- **CGC 6.5**: 1 sale, newest 2026-12-12 at $140
+- **CGC 7.5**: 6 sales, newest 2026-11-15 at $138
+
+## 2016 Pokémon XY Black Star Promo Red and Blue Collection Jumbo Blastoise Ex #XY122
+`blastoise-ex-star-promo-xy122` · checked 2026-12-22 · https://alt.xyz/itm/7e477a0f-180d-4480-b8c6-5f507ef2f0a2/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-22 at $714
+- **PSA 5**: 1 sale, newest 2026-09-24 at $160
+- **PSA 4**: 1 sale, newest 2026-10-11 at $228
+
+## 2016 Pokémon XY Black Star Promo Red and Blue Collection Pikachu Ex #XY124
+`pikachu-ex-star-red-blue-collection-promo-xy124` · checked 2026-12-22 · https://alt.xyz/itm/0f45ca04-61e2-4bf0-a5c5-20f65fd50815/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-15 at $62,000
+- **PSA 9**: 16 sales, newest 2026-12-20 at $3,000
+- **PSA 8**: 16 sales, newest 2026-12-13 at $900
+- **PSA 7**: 16 sales, newest 2026-12-21 at $480
+- **PSA 6**: 16 sales, newest 2026-12-18 at $356
+- **PSA 5**: 16 sales, newest 2026-12-20 at $268
+- **PSA 4**: 13 sales, newest 2026-12-12 at $229
+- **PSA 3**: 9 sales, newest 2026-12-16 at $350
+- **PSA 2**: 8 sales, newest 2026-11-24 at $238
+- **PSA 1**: 16 sales, newest 2026-12-16 at $200
+- **CGC 9.5**: 1 sale, newest 2026-10-17 at $5,000
+- **CGC 9**: 1 sale, newest 2026-12-01 at $1,345
+- **CGC 8.5**: 4 sales, newest 2026-12-02 at $850
+- **CGC 8**: 14 sales, newest 2026-12-20 at $504
+- **CGC 7**: 6 sales, newest 2026-12-10 at $435
+- **BGS 8.5**: 4 sales, newest 2026-11-19 at $760
+- **BGS 8**: 1 sale, newest 2026-12-09 at $750
+- **BGS 6**: 2 sales, newest 2026-11-12 at $330
+- **BGS 7.5**: 1 sale, newest 2026-11-01 at $525
+- **CGC 3.5**: 1 sale, newest 2026-11-22 at $132
+- **CGC 4.5**: 1 sale, newest 2026-12-06 at $144
+- **CGC 5**: 1 sale, newest 2026-12-06 at $192
+- **CGC 6**: 4 sales, newest 2026-12-14 at $238
+- **CGC 6.5**: 2 sales, newest 2026-11-29 at $275
+- **CGC 7.5**: 6 sales, newest 2026-12-05 at $450
+- **PSA 1.5**: 1 sale, newest 2026-11-14 at $300
+- **SGC 10**: 1 sale, newest 2026-10-02 at $4,499
+
+## 2016 Pokémon XY Black Star Promo Red and Blue Collection Venusaur Ex #XY123
+`venusaur-ex-star-promo-xy123` · checked 2026-12-22 · https://alt.xyz/itm/a574aa79-3a35-49a7-ba80-434fc8f01d79/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-20 at $16,200
+- **PSA 9**: 12 sales, newest 2026-11-29 at $1,110
+- **PSA 8**: 16 sales, newest 2026-12-17 at $461
+- **PSA 7**: 16 sales, newest 2026-12-21 at $266
+- **PSA 6**: 16 sales, newest 2026-12-20 at $204
+- **PSA 5**: 8 sales, newest 2026-11-25 at $150
+- **PSA 4**: 3 sales, newest 2026-11-24 at $159
+- **PSA 2**: 2 sales, newest 2026-10-31 at $225
+- **PSA 1**: 6 sales, newest 2026-12-03 at $115
+- **CGC 9**: 1 sale, newest 2026-10-22 at $750
+- **CGC 8.5**: 3 sales, newest 2026-11-30 at $365
+- **CGC 8**: 4 sales, newest 2026-12-13 at $198
+- **BGS 8.5**: 1 sale, newest 2026-10-07 at $579
+- **CGC 6**: 2 sales, newest 2026-10-27 at $168
+- **CGC 6.5**: 3 sales, newest 2026-12-09 at $154
+- **PSA 8.5**: 1 sale, newest 2026-11-15 at $387
+
+## 2016 Pokémon XY Black Star Promo Shiny Kalos Tin Yveltal #XY150
+`yveltal-star-promo-xy150` · checked 2026-12-22 · https://alt.xyz/itm/0d30fd66-199f-43b6-9d09-a76fc8266300/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-11 at $1,825
+- **PSA 9**: 4 sales, newest 2026-11-26 at $178
+
+## 2016 Pokémon XY Black Star Promo Shiny Kalos Tins Zygarde Ex #XY151
+`zygarde-ex-star-promo-xy151` · checked 2026-12-22 · https://alt.xyz/itm/eb2460c0-616a-4a85-b348-1728ce435567/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $770
+
+## 2016 Pokémon XY Black Star Promo Shiny Mega Gyarados Holo Magikarp #XY143
+`magikarp-star-shiny-mega-gyarados-promo-holo-xy143` · checked 2026-12-22 · https://alt.xyz/itm/f7fdc3a5-9866-4b59-a44b-59ce36abac07/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $2,200
+- **PSA 9**: 16 sales, newest 2026-12-20 at $145
+- **PSA 8**: 16 sales, newest 2026-12-22 at $120
+- **PSA 7**: 3 sales, newest 2026-11-30 at $124
+- **PSA 1**: 5 sales, newest 2026-12-08 at $170
+- **CGC 10**: 6 sales, newest 2026-12-02 at $649
+- **CGC 9.5**: 3 sales, newest 2026-10-19 at $215
+- **CGC 9**: 7 sales, newest 2026-11-23 at $160
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $126
+- **BGS 8.5**: 1 sale, newest 2026-10-04 at $195
+
+## 2016 Pokémon XY Black Star Promo Shiny Mega Holo Gyarados #XY109
+`gyarados-star-promo-holo-xy109` · checked 2026-12-22 · https://alt.xyz/itm/9bfd8724-a875-4d7c-870d-3782b98b57fa/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $13,200
+- **PSA 9**: 6 sales, newest 2026-12-07 at $1,025
+- **PSA 8**: 14 sales, newest 2026-12-14 at $310
+- **PSA 7**: 7 sales, newest 2026-12-13 at $140
+- **PSA 6**: 3 sales, newest 2026-11-04 at $128
+- **PSA 1**: 1 sale, newest 2026-10-12 at $180
+- **CGC 9**: 1 sale, newest 2026-10-12 at $400
+- **CGC 8.5**: 1 sale, newest 2026-10-10 at $185
+- **BGS 9**: 1 sale, newest 2026-10-12 at $999
+- **CGC 7.5**: 1 sale, newest 2026-11-09 at $138
+
+## 2016 Pokémon XY Black Star Promo Steam Siege Blisters Holo Floette #XY139
+`floette-star-steam-siege-blisters-promo-holo-xy139` · checked 2026-12-22 · https://alt.xyz/itm/41100c9a-b4c8-4efc-bac3-1b7e9c3e7e9f/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $4,560
+- **PSA 9**: 3 sales, newest 2026-12-01 at $250
+
+## 2016 Pokémon XY Black Star Promo Super Premium Collection Mew and Mewtwo Mew Ex #XY126
+`mew-ex-star-super-premium-collection-mewtwo-promo-xy126` · checked 2026-12-22 · https://alt.xyz/itm/4cc0a8ab-5fd1-4a15-ae42-8c4e8a7d7036/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-22 at $17,400
+- **PSA 9**: 16 sales, newest 2026-12-20 at $1,600
+- **PSA 8**: 7 sales, newest 2026-12-01 at $450
+- **PSA 7**: 16 sales, newest 2026-12-20 at $285
+- **PSA 6**: 16 sales, newest 2026-12-21 at $178
+- **PSA 4**: 1 sale, newest 2026-10-12 at $190
+- **PSA 1**: 3 sales, newest 2026-11-29 at $149
+- **CGC 8.5**: 2 sales, newest 2026-10-13 at $400
+- **CGC 8**: 6 sales, newest 2026-12-16 at $223
+- **CGC 7**: 1 sale, newest 2026-11-09 at $250
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $144
+- **CGC 6**: 1 sale, newest 2026-10-10 at $171
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $203
+
+## 2016 Pokémon XY Black Star Promo Super Premium Collection Mewtwo Ex #XY125
+`mewtwo-ex-star-promo-xy125` · checked 2026-12-22 · https://alt.xyz/itm/6ac07db9-8a09-4e8c-9210-adf51884daa3/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-13 at $13,200
+- **PSA 9**: 12 sales, newest 2026-12-20 at $1,000
+- **PSA 8**: 9 sales, newest 2026-12-16 at $400
+- **PSA 7**: 3 sales, newest 2026-12-12 at $400
+- **PSA 6**: 4 sales, newest 2026-12-17 at $180
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $208
+- **CGC 8**: 2 sales, newest 2026-12-20 at $120
+- **BGS 9.5**: 1 sale, newest 2026-12-17 at $2,045
+- **CGC 6**: 1 sale, newest 2026-11-29 at $168
+- **CGC 7.5**: 1 sale, newest 2026-11-13 at $200
+- **PSA 7.5**: 1 sale, newest 2026-10-29 at $275
+
+## 2016 Pokémon XY Black Star Promo Three Pack Blister Holo Giratina #XY184
+`giratina-star-promo-holo-xy184` · checked 2026-12-22 · https://alt.xyz/itm/b478b047-8eaf-494b-968c-083b3b7bf0d6/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-15 at $9,300
+- **PSA 9**: 5 sales, newest 2026-11-26 at $809
+- **PSA 8**: 12 sales, newest 2026-12-21 at $206
+- **PSA 7**: 3 sales, newest 2026-11-15 at $150
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $123
+- **CGC 7.5**: 1 sale, newest 2026-10-26 at $150
+
+## 2016 Pokémon XY Black Star Promo Triple Power Tin Gyarados Ex #XY106
+`gyarados-ex-star-triple-power-tin-promo-xy106` · checked 2026-12-22 · https://alt.xyz/itm/9700820a-4309-48e3-8bda-0af47d81d3c3/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $946
+- **PSA 9**: 16 sales, newest 2026-12-13 at $144
+- **PSA 1**: 1 sale, newest 2026-11-04 at $130
+- **CGC 10**: 1 sale, newest 2026-10-11 at $777
+- **BGS 9**: 1 sale, newest 2026-11-27 at $175
+
+## 2016 Pokémon XY Black Star Promo Triple Power Tin Mewtwo Ex #XY107
+`mewtwo-ex-star-promo-xy107` · checked 2026-12-22 · https://alt.xyz/itm/bdf12d20-38fc-4ee3-8c48-0ffce832b783/sold
+
+- **PSA 10**: 16 sales, newest 2026-11-26 at $1,100
+- **PSA 9**: 7 sales, newest 2026-10-21 at $203
+- **PSA 8**: 1 sale, newest 2026-10-25 at $143
+
+## 2016 Pokémon XY Black Star Promo Triple Power Tin Mewtwo Ex #XY107
+`mewtwo-ex-star-triple-power-tin-promo-xy107` · checked 2026-12-22 · https://alt.xyz/itm/b060ad2d-e805-4710-86de-20903332472e/sold
+
+- **CGC 10**: 2 sales, newest 2026-12-10 at $225
+- **BGS 9**: 1 sale, newest 2026-11-29 at $720
+- **BGS 8.5**: 2 sales, newest 2026-11-05 at $183
+
+## 2016 Pokémon XY Black Star Promo Venusaur Ex Red and Blue Collection Portuguese Venusaur Ex #XY123
+`venusaur-ex-star-red-blue-collection-portuguese-promo-xy123` · checked 2026-12-22 · https://alt.xyz/itm/abebd530-2e33-481d-a7f9-e14d2f0d8fb2/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $5,500
+- **PSA 9**: 2 sales, newest 2026-12-15 at $334
+
+## 2016 Pokémon XY Black Star Promo World Championship Semi Finalist Champions Festival #XY176
+`champions-festival-star-promo-xy176` · checked 2026-12-22 · https://alt.xyz/itm/413d3847-174d-473a-83b4-461bfd182eaa/sold, https://alt.xyz/itm/21954fc6-82d6-490f-9571-e5ef34fbd59e/sold, https://alt.xyz/itm/a0a73dba-3844-45e1-af3b-c4227ef6f6b8/sold
+
+- **PSA 8**: 3 sales, newest 2026-11-29 at $1,530
+- **PSA 7**: 1 sale, newest 2026-10-07 at $730
+- **PSA 6**: 1 sale, newest 2026-12-17 at $10,313
+- **CGC 8**: 4 sales, newest 2026-11-13 at $1,950
+- **CGC 7**: 1 sale, newest 2026-12-06 at $810
+- **CGC 7.5**: 2 sales, newest 2026-12-11 at $996
+
+## 2016 Pokémon XY Black Star Promos Japanese Mario Pikachu Special Box Mario Pikachu #293XYP
+`mario-pikachu-japanese-star-promo-293` · checked 2026-12-22 · https://alt.xyz/itm/3f928896-5728-481e-b0dd-5a965cdea667/sold
+
+- **BGS 10**: 1 sale, newest 2026-12-13 at $6,713
+- **BGS 9.5**: 1 sale, newest 2026-11-15 at $6,832
+
+## 2016 Pokémon XY Black Star Promos Mega Mawile Ex Premium Collection M Mawile Ex #XY104
+`m-mawile-ex-star-promo-xy104` · checked 2026-12-22 · https://alt.xyz/itm/42536756-e08a-4383-805d-de3e810a02b6/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $5,160
+- **PSA 9**: 1 sale, newest 2026-11-22 at $522
+- **PSA 8**: 1 sale, newest 2026-12-14 at $175
+
+## 2016 Pokémon XY Black Star Promos Mythical Pokémon Collection Victini #XY117
+`victini-star-promo-xy117` · checked 2026-12-22 · https://alt.xyz/itm/f5a49608-5dad-4cbb-a1c0-b2a97d1c3989/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $31,200
+- **PSA 9**: 9 sales, newest 2026-11-22 at $630
+- **PSA 8**: 7 sales, newest 2026-12-19 at $153
+- **PSA 1**: 2 sales, newest 2026-11-22 at $121
+
+## 2016 Pokémon XY Black Star Promos Worlds 16 Staff Champions Festival #XY176
+`champions-festival-star-promo-staff-xy176` · checked 2026-12-22 · https://alt.xyz/itm/e7ea0a22-40f3-4b2f-bf5b-fb607aca4e60/sold
+
+- **PSA 8**: 2 sales, newest 2026-12-12 at $785
+- **PSA 7**: 2 sales, newest 2026-11-08 at $780
+- **CGC 8**: 3 sales, newest 2026-12-16 at $567
+- **CGC 7.5**: 1 sale, newest 2026-11-12 at $703
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Darkrai #23
+`darkrai-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/c87f3458-c144-4267-ae55-275a0b31ab3d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $144
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Victini #006
+`victini-jp-break-dream-shine-1st-edition-holo-6` · checked 2026-12-22 · https://alt.xyz/itm/e9d4d32a-8b7c-44d2-9fb1-35dab302d2ad/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-07 at $133
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Jirachi #027
+`jirachi-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/1c94481d-1264-4ce3-920f-47f3b813409a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-06 at $595
+- **PSA 9**: 4 sales, newest 2026-10-29 at $168
+- **PSA 8**: 1 sale, newest 2026-10-16 at $222
+- **CGC 10**: 1 sale, newest 2026-09-24 at $195
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Meloetta #019
+`meloetta-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/2c701ca9-8fd4-4d6f-ae9c-597308628357/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-07 at $173
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Mew #017
+`mew-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/0b586f6a-6828-4084-ac36-c3992ef582dd/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-20 at $361
+- **PSA 8**: 1 sale, newest 2026-10-15 at $281
+- **PSA 7**: 2 sales, newest 2026-11-01 at $293
+- **PSA 1**: 1 sale, newest 2026-10-11 at $133
+- **CGC 10**: 2 sales, newest 2026-11-06 at $1,000
+- **CGC 8.5**: 1 sale, newest 2026-12-03 at $280
+- **BGS 9.5**: 1 sale, newest 2026-11-22 at $650
+- **BGS 9**: 1 sale, newest 2026-10-04 at $456
+- **CGC 5**: 1 sale, newest 2026-10-18 at $156
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Yveltal Ex #037
+`yveltal-ex-jp-break-dream-shine-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/138db122-7a8b-4e7a-ac30-21a2e1f18600/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $930
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese Latios Ex #033
+`latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33` · checked 2026-12-22 · https://alt.xyz/itm/812b6faa-a4bc-461c-9213-76d3392ccade/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-23 at $164
+
+## 2016 Pokémon XY Break Pokekyun Collection 1st Edition Japanese Megagardevoir Ex Rr #20
+`megagardevoir-ex-rr-japanese-break-pokekyun-collection-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/8121d26f-e93d-4132-b386-6c4ae8553d61/sold
+
+- **BGS 10**: 1 sale, newest 2026-09-27 at $965
+- **BGS 9.5**: 2 sales, newest 2026-12-06 at $575
+
+## 2016 Pokémon XY Break Pokekyun Collection 1st Edition Japanese Swirlix #23
+`swirlix-japanese-break-pokekyun-collection-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/4d380b8f-f00a-4071-876a-78f4e23c3445/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-11 at $120
+
+## 2016 Pokémon XY Break Pokekyun Collection Japanese 1st Edition Dedenne U #12
+`dedenne-u-japanese-break-pokekyun-collection-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/1a802c40-1605-4d65-9b17-7b6a4438264f/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $213
+- **BGS 10**: 1 sale, newest 2026-10-15 at $242
+
+## 2016 Pokémon XY Break Pokekyun Collection Japanese 1st Edition Froslass #9
+`froslass-japanese-break-pokekyun-collection-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/9dc0e9d1-ae50-473d-8a8c-0ebcd0adf30a/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $134
+
+## 2016 Pokémon XY Break Pokekyun Collection Japanese 1st Edition Raichu #11
+`raichu-japanese-break-pokekyun-collection-1st-edition-11` · checked 2026-12-22 · https://alt.xyz/itm/c2638dd1-bbe4-4bdf-ad44-687a4f9d61c6/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $140
+
+## 2016 Pokémon XY Break Premium Champion Pack Japanese Beedrill Spirit Link #113
+`beedrill-spirit-link-japanese-break-premium-champion-pack-113` · checked 2026-12-22 · https://alt.xyz/itm/502fc056-b8c6-4b75-afa8-3394ac4f44f4/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-28 at $134
+
+## 2016 Pokémon XY Break Premium Champion Pack Japanese Holo Giratina Ex #91
+`giratina-ex-japanese-break-premium-champion-pack-holo-91` · checked 2026-12-22 · https://alt.xyz/itm/0afc0ad5-5a13-42e1-9022-9f54b404f4cf/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-17 at $265
+
+## 2016 Pokémon XY Break Promo Japanese Black Star Promo Special Box Luigi Pikachu #296
+`luigi-pikachu-japanese-break-promo-296` · checked 2026-12-22 · https://alt.xyz/itm/0bdaf895-a329-48a7-8626-0aa95db31a15/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-14 at $17,000
+- **PSA 9**: 16 sales, newest 2026-12-06 at $6,700
+- **PSA 8**: 5 sales, newest 2026-11-29 at $5,308
+- **PSA 1**: 1 sale, newest 2026-10-29 at $4,732
+- **BGS 10**: 2 sales, newest 2026-11-29 at $18,000
+- **BGS 9.5**: 3 sales, newest 2026-11-10 at $13,000
+- **BGS 9**: 1 sale, newest 2026-10-08 at $7,800
+
+## 2016 Pokémon XY Break Promo Japanese Special Pack Holo Pikachu Libre #247
+`pikachu-libre-japanese-break-promo-holo-247` · checked 2026-12-22 · https://alt.xyz/itm/e73fa561-d740-4243-be9a-5c5acedaae3f/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-29 at $1,867
+- **PSA 9**: 4 sales, newest 2026-12-05 at $400
+- **PSA 7**: 1 sale, newest 2026-10-18 at $165
+
+## 2016 Pokémon XY Break Promo Special Box Japanese Holo Luigi Pikachu #295
+`luigi-pikachu-japanese-break-special-box-promo-holo-295` · checked 2026-12-22 · https://alt.xyz/itm/c900007c-7c2d-4b98-b5e1-f3d82c735bfc/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $6,199
+- **PSA 9**: 14 sales, newest 2026-12-20 at $2,731
+- **PSA 5**: 1 sale, newest 2026-10-25 at $2,287
+- **CGC 10**: 1 sale, newest 2026-10-18 at $3,600
+- **BGS 10**: 1 sale, newest 2026-11-10 at $5,100
+- **BGS 9.5**: 2 sales, newest 2026-11-19 at $2,500
+- **BGS 9**: 1 sale, newest 2026-11-25 at $2,201
+
+## 2016 Pokémon XY Breakpoint All Night Party #96
+`all-night-party-breakpoint-96` · checked 2026-12-22 · https://alt.xyz/itm/00fa3915-efee-48eb-9b21-15f9a2023595/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-24 at $153
+- **PSA 8**: 2 sales, newest 2026-11-19 at $260
+
+## 2016 Pokémon XY Breakpoint Cosmos Sun & Moon Guardians Rising Blister Suicune-Holo #30
+`suicune-holo-breakpoint-cosmos-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/ec6dba87-efbe-426c-b044-f889ed709d68/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-11 at $839
+- **PSA 8**: 1 sale, newest 2026-12-12 at $173
+
+## 2016 Pokémon XY Breakpoint Darkrai Ex #118
+`darkrai-ex-breakpoint-118` · checked 2026-12-22 · https://alt.xyz/itm/8a365038-8a00-4909-a3a2-2ef392a6a556/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,700
+- **PSA 9**: 16 sales, newest 2026-12-19 at $186
+- **PSA 8**: 11 sales, newest 2026-12-13 at $151
+- **PSA 7**: 3 sales, newest 2026-11-28 at $154
+- **PSA 1**: 2 sales, newest 2026-10-25 at $124
+- **CGC 10**: 1 sale, newest 2026-11-01 at $435
+- **CGC 9**: 4 sales, newest 2026-11-01 at $144
+
+## 2016 Pokémon XY Breakpoint Darkrai Ex #74
+`darkrai-ex-breakpoint-74` · checked 2026-12-22 · https://alt.xyz/itm/b8bb9f57-e5a4-4ee0-a246-00f7312f5571/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-26 at $2,050
+- **PSA 9**: 4 sales, newest 2026-12-15 at $150
+- **PSA 8**: 1 sale, newest 2026-12-08 at $120
+
+## 2016 Pokémon XY Breakpoint Espeon Ex #117
+`espeon-ex-breakpoint-117` · checked 2026-12-22 · https://alt.xyz/itm/f8e1ea22-5c1f-41e7-b707-1aa2c0b1fadb/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,853
+- **PSA 9**: 16 sales, newest 2026-12-21 at $305
+- **PSA 8**: 16 sales, newest 2026-12-19 at $150
+- **PSA 7**: 1 sale, newest 2026-10-18 at $126
+- **PSA 1**: 4 sales, newest 2026-11-11 at $125
+- **CGC 10**: 3 sales, newest 2026-12-10 at $349
+- **CGC 9**: 4 sales, newest 2026-11-08 at $118
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $150
+- **BGS 9.5**: 1 sale, newest 2026-09-25 at $1,000
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $200
+- **CGC 6.5**: 1 sale, newest 2026-12-15 at $185
+
+## 2016 Pokémon XY Breakpoint Espeon Ex #52
+`espeon-ex-breakpoint-52` · checked 2026-12-22 · https://alt.xyz/itm/a8f200fe-533c-4924-9d8b-e004476b7bc1/sold
+
+- **PSA 10**: 6 sales, newest 2026-10-18 at $3,000
+- **PSA 9**: 2 sales, newest 2026-12-09 at $126
+- **CGC 10**: 1 sale, newest 2026-10-07 at $222
+
+## 2016 Pokémon XY Breakpoint Golduck Break #18
+`golduck-break-breakpoint-18` · checked 2026-12-22 · https://alt.xyz/itm/dd177532-36c4-45b5-9f02-348824e63931/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-13 at $1,025
+
+## 2016 Pokémon XY Breakpoint Greninja Break #41
+`greninja-break-breakpoint-41` · checked 2026-12-22 · https://alt.xyz/itm/a4a8d7f5-a578-40e5-b466-de35646f5462/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-15 at $1,750
+- **PSA 9**: 3 sales, newest 2026-12-21 at $120
+
+## 2016 Pokémon XY Breakpoint Gyarados Ex #114
+`gyarados-ex-breakpoint-114` · checked 2026-12-22 · https://alt.xyz/itm/2e26f2fe-6229-4548-ab20-0de32379acfd/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $2,025
+- **PSA 9**: 16 sales, newest 2026-12-19 at $224
+- **PSA 8**: 16 sales, newest 2026-12-20 at $126
+- **PSA 1**: 1 sale, newest 2026-10-03 at $120
+- **CGC 10**: 4 sales, newest 2026-10-11 at $540
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $180
+- **CGC 9**: 2 sales, newest 2026-11-24 at $135
+- **CGC 8**: 1 sale, newest 2026-12-02 at $130
+- **BGS 9**: 1 sale, newest 2026-10-20 at $200
+
+## 2016 Pokémon XY Breakpoint Gyarados Spirit Link #101
+`gyarados-spirit-link-breakpoint-101` · checked 2026-12-22 · https://alt.xyz/itm/97b5655e-2c75-4a85-ba0c-435f5ac1bddf/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $288
+
+## 2016 Pokémon XY Breakpoint Ho-Oh Ex #121
+`ho-oh-ex-breakpoint-121` · checked 2026-12-22 · https://alt.xyz/itm/34efa0f7-bac3-4563-9123-42ae9944f955/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,230
+- **PSA 9**: 16 sales, newest 2026-12-19 at $190
+- **PSA 8**: 6 sales, newest 2026-12-15 at $125
+- **CGC 10**: 2 sales, newest 2026-12-07 at $600
+- **CGC 9**: 2 sales, newest 2026-11-07 at $131
+- **BGS 9**: 1 sale, newest 2026-11-01 at $175
+- **SGC 10**: 1 sale, newest 2026-09-28 at $331
+
+## 2016 Pokémon XY Breakpoint Holo Gyarados Ex #26
+`gyarados-ex-breakpoint-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/43484706-6605-4e35-b6e3-75be4cfd41a3/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-13 at $1,440
+- **PSA 9**: 1 sale, newest 2026-10-27 at $130
+- **CGC 10**: 1 sale, newest 2026-10-22 at $150
+
+## 2016 Pokémon XY Breakpoint Holo Manaphy Ex #32
+`manaphy-ex-breakpoint-holo-32` · checked 2026-12-22 · https://alt.xyz/itm/f2291e72-4cef-4acb-b227-16bb59d2bc15/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $600
+
+## 2016 Pokémon XY Breakpoint Holo Palkia Ex #31
+`palkia-ex-breakpoint-holo-31` · checked 2026-12-22 · https://alt.xyz/itm/7aec6460-43d7-4c05-aebe-911b93864bd5/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $1,080
+- **PSA 9**: 1 sale, newest 2026-12-02 at $153
+
+## 2016 Pokémon XY Breakpoint Holo Scizor Ex #76
+`scizor-ex-breakpoint-holo-76` · checked 2026-12-22 · https://alt.xyz/itm/b5adaa90-38dc-410d-bac6-84f6e763e20b/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-11 at $1,650
+- **PSA 9**: 1 sale, newest 2026-10-27 at $160
+
+## 2016 Pokémon XY Breakpoint Holo Slowking #21
+`slowking-breakpoint-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/f02baa3c-8387-4edd-bebc-d6d4db89f28b/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $1,775
+- **PSA 9**: 2 sales, newest 2026-12-07 at $153
+
+## 2016 Pokémon XY Breakpoint Holo Suicune #30
+`suicune-breakpoint-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/0ae645d1-3327-42f2-9c84-cacd7db181ea/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-07 at $2,650
+- **PSA 9**: 5 sales, newest 2026-11-23 at $200
+
+## 2016 Pokémon XY Breakpoint Holo Togekiss Ex #83
+`togekiss-ex-breakpoint-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/969fe299-ce6d-4d9d-8c70-88c925f8a2c1/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-30 at $525
+
+## 2016 Pokémon XY Breakpoint Luxray Break #47
+`luxray-break-breakpoint-47` · checked 2026-12-22 · https://alt.xyz/itm/46052138-79d7-40d0-90cb-91b8cc6a1c71/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-04 at $800
+- **PSA 9**: 2 sales, newest 2026-10-20 at $130
+- **CGC 10**: 1 sale, newest 2026-12-17 at $300
+
+## 2016 Pokémon XY Breakpoint M Gyarados Ex #115
+`m-gyarados-ex-breakpoint-115` · checked 2026-12-22 · https://alt.xyz/itm/e227d080-1f9e-49e3-a55d-abd3cd66b506/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $1,625
+- **PSA 9**: 16 sales, newest 2026-12-21 at $203
+- **PSA 8**: 16 sales, newest 2026-12-15 at $145
+- **PSA 1**: 2 sales, newest 2026-11-12 at $120
+- **CGC 10**: 1 sale, newest 2026-10-05 at $600
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $141
+- **CGC 9**: 1 sale, newest 2026-10-22 at $200
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $138
+- **BGS 9.5**: 1 sale, newest 2026-11-15 at $564
+- **BGS 9**: 2 sales, newest 2026-10-28 at $330
+
+## 2016 Pokémon XY Breakpoint M Gyarados Ex #27
+`m-gyarados-ex-breakpoint-27` · checked 2026-12-22 · https://alt.xyz/itm/417dbe8d-f85f-4325-9ae8-6fcf4efbb891/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-02 at $1,508
+- **PSA 9**: 12 sales, newest 2026-12-08 at $220
+- **PSA 8**: 5 sales, newest 2026-11-21 at $120
+- **CGC 10**: 1 sale, newest 2026-10-12 at $550
+- **BGS 9.5**: 1 sale, newest 2026-10-01 at $575
+
+## 2016 Pokémon XY Breakpoint M Scizor Ex #77
+`m-scizor-ex-breakpoint-77` · checked 2026-12-22 · https://alt.xyz/itm/c80186af-a4a7-4f02-996a-f9256c0402c5/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-13 at $703
+- **PSA 9**: 1 sale, newest 2026-11-13 at $240
+
+## 2016 Pokémon XY Breakpoint Manaphy Ex #116
+`manaphy-ex-breakpoint-116` · checked 2026-12-22 · https://alt.xyz/itm/9ce7c97d-e409-4c30-a2dc-d0cbda2203e8/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $630
+- **PSA 9**: 8 sales, newest 2026-12-20 at $130
+- **CGC 10**: 3 sales, newest 2026-12-10 at $260
+- **BGS 9.5**: 1 sale, newest 2026-12-02 at $156
+
+## 2016 Pokémon XY Breakpoint Pokémon League-2nd Place Greninja-Reverse Foil #40
+`greninja-reverse-foil-breakpoint-reverse-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/3ca1e2c8-7552-4026-bb5a-4250246ae0b7/sold, https://alt.xyz/itm/269c6a94-5b2b-4a95-b48c-5ff0cb7d9d01/sold
+
+- **PSA 8**: 4 sales, newest 2026-11-07 at $332
+
+## 2016 Pokémon XY Breakpoint Pokémon League-3rd Place Greninja #40
+`greninja-breakpoint-40` · checked 2026-12-22 · https://alt.xyz/itm/c04fce45-28cb-4279-b0a9-a91870e968e9/sold
+
+- **PSA 8**: 2 sales, newest 2026-12-08 at $131
+- **PSA 7**: 1 sale, newest 2026-10-12 at $172
+- **PSA 6**: 1 sale, newest 2026-11-18 at $118
+
+## 2016 Pokémon XY Breakpoint Raticate Break #89
+`raticate-break-breakpoint-89` · checked 2026-12-22 · https://alt.xyz/itm/2510da30-b4ce-4950-84bc-258e74704396/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-07 at $315
+
+## 2016 Pokémon XY Breakpoint Reverse Foil All Night Party #96
+`all-night-party-breakpoint-reverse-holo-96` · checked 2026-12-22 · https://alt.xyz/itm/a674cc4d-bb9e-44df-b025-a4434f5ef8a8/sold
+
+- **PSA 9**: 5 sales, newest 2026-10-18 at $710
+- **PSA 8**: 8 sales, newest 2026-12-06 at $180
+- **PSA 7**: 1 sale, newest 2026-11-04 at $205
+- **CGC 10**: 1 sale, newest 2026-10-10 at $1,750
+
+## 2016 Pokémon XY Breakpoint Reverse Foil Suicune #30
+`suicune-breakpoint-reverse-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/1f36cb20-8f11-421a-a898-414a32d295b9/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-06 at $5,255
+- **PSA 9**: 1 sale, newest 2026-11-11 at $350
+- **CGC 10**: 1 sale, newest 2026-09-27 at $252
+
+## 2016 Pokémon XY Breakpoint Reverse Holo Arcanine #11
+`arcanine-breakpoint-reverse-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/133e63ed-59d8-4925-96e7-d77e2eaba3c2/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $2,000
+- **PSA 9**: 1 sale, newest 2026-10-27 at $220
+
+## 2016 Pokémon XY Breakpoint Reverse Holo Clefairy #81
+`clefairy-breakpoint-reverse-holo-81` · checked 2026-12-22 · https://alt.xyz/itm/361ed70b-4307-45e4-9f98-921497bb9fb5/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-20 at $308
+- **PSA 8**: 2 sales, newest 2026-12-06 at $150
+
+## 2016 Pokémon XY Breakpoint Reverse Holo Greninja #40
+`greninja-breakpoint-reverse-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/bf0e699b-546a-4799-a195-3e8bef79e247/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-20 at $2,070
+- **PSA 7**: 4 sales, newest 2026-12-20 at $163
+- **PSA 6**: 1 sale, newest 2026-12-13 at $158
+- **PSA 5**: 1 sale, newest 2026-12-13 at $120
+
+## 2016 Pokémon XY Breakpoint Reverse Holo Greninja Break #41
+`greninja-break-breakpoint-reverse-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/e846952e-39eb-4890-998b-f79c133e59b9/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-06 at $399
+- **PSA 8**: 2 sales, newest 2026-11-08 at $140
+
+## 2016 Pokémon XY Breakpoint Reverse Holo Gyarados Spirit Link #101
+`gyarados-spirit-link-breakpoint-reverse-holo-101` · checked 2026-12-22 · https://alt.xyz/itm/848a9938-9d16-41b3-af2c-def139f397f4/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $960
+- **PSA 9**: 2 sales, newest 2026-12-03 at $203
+
+## 2016 Pokémon XY Breakpoint Reverse Holo Psyduck #16
+`psyduck-breakpoint-reverse-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/94fc3b6c-49f2-45da-970b-f5fe22a4090b/sold
+
+- **PSA 9**: 7 sales, newest 2026-12-16 at $233
+- **PSA 8**: 5 sales, newest 2026-12-05 at $150
+- **BGS 9**: 1 sale, newest 2026-11-15 at $200
+
+## 2016 Pokémon XY Breakpoint Scizor Ex #119
+`scizor-ex-breakpoint-119` · checked 2026-12-22 · https://alt.xyz/itm/cfe6e656-f5e2-4225-8dc6-94aa963c732e/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,020
+- **PSA 9**: 15 sales, newest 2026-12-19 at $161
+- **PSA 8**: 1 sale, newest 2026-10-25 at $153
+- **CGC 10**: 4 sales, newest 2026-12-15 at $300
+
+## 2016 Pokémon XY Breakpoint Secret Rare Gyarados Ex #123
+`gyarados-ex-breakpoint-123` · checked 2026-12-22 · https://alt.xyz/itm/2835138a-7680-4934-b3f9-f68225e0e28b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $3,240
+- **PSA 9**: 16 sales, newest 2026-12-21 at $441
+- **PSA 8**: 16 sales, newest 2026-12-15 at $270
+- **PSA 7**: 11 sales, newest 2026-12-13 at $152
+- **PSA 6**: 14 sales, newest 2026-12-15 at $141
+- **PSA 5**: 5 sales, newest 2026-12-21 at $180
+- **PSA 3**: 1 sale, newest 2026-12-21 at $120
+- **PSA 1**: 8 sales, newest 2026-12-06 at $200
+- **CGC 10**: 10 sales, newest 2026-12-20 at $810
+- **CGC 9.5**: 3 sales, newest 2026-11-02 at $750
+- **CGC 9**: 6 sales, newest 2026-12-09 at $350
+- **CGC 8.5**: 4 sales, newest 2026-12-15 at $239
+- **CGC 8**: 4 sales, newest 2026-12-20 at $132
+- **BGS 9.5**: 3 sales, newest 2026-11-14 at $2,600
+- **BGS 9**: 1 sale, newest 2026-10-09 at $400
+- **BGS 8.5**: 3 sales, newest 2026-12-07 at $225
+- **CGC 4.5**: 1 sale, newest 2026-12-14 at $140
+- **CGC 6**: 1 sale, newest 2026-10-18 at $150
+- **CGC 7.5**: 2 sales, newest 2026-12-01 at $165
+
+## 2016 Pokémon XY Breakpoint Skyla #122
+`skyla-breakpoint-122` · checked 2026-12-22 · https://alt.xyz/itm/1a4ef24e-2686-445a-bafc-5461be27cceb/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $400
+- **CGC 10**: 2 sales, newest 2026-11-22 at $135
+
+## 2016 Pokémon XY Breakpoint Ultra Rare M Scizor Ex #120
+`m-scizor-ex-breakpoint-120` · checked 2026-12-22 · https://alt.xyz/itm/cd0e1c8b-14bd-4cea-9f35-c25de351dfe8/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $528
+- **PSA 9**: 16 sales, newest 2026-12-18 at $145
+- **CGC 10**: 1 sale, newest 2026-10-13 at $350
+- **CGC 9**: 1 sale, newest 2026-10-14 at $125
+
+## 2016 Pokémon XY Cruel Traitor Japanese 1st Edition M Gardevoir Ex #39
+`m-gardevoir-ex-japanese-cruel-traitor-1st-edition-39` · checked 2026-12-22 · https://alt.xyz/itm/f596387f-d4f7-4fba-8898-e04f60aa34b7/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-17 at $149
+
+## 2016 Pokémon XY Evolutions Blastoise Ex #21
+`blastoise-ex-evolutions-21` · checked 2026-12-22 · https://alt.xyz/itm/a1421edd-cc50-4403-ab62-acc4d27498ab/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $175
+
+## 2016 Pokémon XY Evolutions Charizard Ex #12
+`charizard-ex-evolutions-12` · checked 2026-12-22 · https://alt.xyz/itm/3634c4c5-9fd2-40ea-9cfc-030907511e56/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $146
+- **CGC 10**: 1 sale, newest 2026-12-01 at $150
+- **BGS 10**: 2 sales, newest 2026-10-18 at $420
+
+## 2016 Pokémon XY Evolutions Cracked Ice Holo Pikachu #35
+`pikachu-evolutions-cracked-ice-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/b2740b58-bdc9-40bc-8f6d-c82d26369b9a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-15 at $1,772
+- **PSA 9**: 11 sales, newest 2026-12-13 at $137
+- **PSA 8**: 1 sale, newest 2026-11-27 at $175
+- **CGC 9**: 1 sale, newest 2026-11-01 at $220
+
+## 2016 Pokémon XY Evolutions Cracked Ice Mewtwo #51
+`mewtwo-evolutions-cracked-ice-51` · checked 2026-12-22 · https://alt.xyz/itm/d5424503-4fb7-4cde-aa6b-2af6ae2ce60d/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-07 at $1,300
+- **PSA 9**: 16 sales, newest 2026-12-06 at $255
+- **PSA 8**: 3 sales, newest 2026-12-03 at $190
+- **PSA 6**: 1 sale, newest 2026-11-04 at $130
+
+## 2016 Pokémon XY Evolutions Dragonite Ex #72
+`dragonite-ex-evolutions-72` · checked 2026-12-22 · https://alt.xyz/itm/b491f3b3-bbe9-4328-88bf-a1ee5bba68e9/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-14 at $190
+
+## 2016 Pokémon XY Evolutions Holo Chansey #70
+`chansey-evolutions-holo-70` · checked 2026-12-22 · https://alt.xyz/itm/2cdba652-3624-4b48-9b73-e769504930a6/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $8,028
+- **PSA 8**: 1 sale, newest 2026-12-16 at $134
+- **CGC 10**: 1 sale, newest 2026-10-05 at $250
+
+## 2016 Pokémon XY Evolutions Holo Charizard #11
+`charizard-evolutions-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/9eb57a2b-6b13-4313-a6b0-e0621b57d51a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-03 at $9,300
+- **PSA 9**: 16 sales, newest 2026-12-21 at $200
+- **PSA 8**: 16 sales, newest 2026-12-19 at $116
+- **PSA 7**: 12 sales, newest 2026-12-06 at $439
+- **PSA 5**: 1 sale, newest 2026-10-20 at $1,043
+- **PSA 3**: 2 sales, newest 2026-10-26 at $136
+- **PSA 1**: 7 sales, newest 2026-12-20 at $145
+- **CGC 10**: 16 sales, newest 2026-12-20 at $1,300
+- **CGC 9.5**: 5 sales, newest 2026-12-13 at $126
+- **CGC 9**: 16 sales, newest 2026-12-13 at $165
+- **CGC 8.5**: 3 sales, newest 2026-12-15 at $115
+- **BGS 9.5**: 2 sales, newest 2026-10-11 at $578
+- **BGS 9**: 16 sales, newest 2026-12-19 at $213
+- **BGS 8.5**: 7 sales, newest 2026-12-21 at $148
+- **PSA 8.5**: 7 sales, newest 2026-12-10 at $163
+- **SGC 8**: 1 sale, newest 2026-09-25 at $145
+
+## 2016 Pokémon XY Evolutions Holo Clefairy #63
+`clefairy-evolutions-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/ec2452a5-203a-44e4-9c8b-d5eca56c7b4d/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $10,000
+- **CGC 10**: 6 sales, newest 2026-11-29 at $203
+
+## 2016 Pokémon XY Evolutions Holo Dragonite Ex #106
+`dragonite-ex-evolutions-holo-106` · checked 2026-12-22 · https://alt.xyz/itm/61bc6871-a733-46c3-b882-12e456f01ba7/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $608
+- **PSA 9**: 16 sales, newest 2026-12-18 at $140
+- **PSA 8**: 3 sales, newest 2026-12-04 at $175
+- **PSA 1**: 1 sale, newest 2026-10-27 at $125
+- **CGC 10**: 16 sales, newest 2026-12-20 at $168
+- **CGC 9.5**: 3 sales, newest 2026-12-17 at $117
+- **BGS 9.5**: 5 sales, newest 2026-10-29 at $400
+
+## 2016 Pokémon XY Evolutions Holo Gyarados #34
+`gyarados-evolutions-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/024b1f81-5272-4905-b6e0-dd791e4bf570/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $900
+- **CGC 10**: 5 sales, newest 2026-11-05 at $203
+- **CGC 9.5**: 1 sale, newest 2026-11-29 at $116
+- **BGS 9**: 1 sale, newest 2026-10-07 at $499
+
+## 2016 Pokémon XY Evolutions Holo Machamp #59
+`machamp-evolutions-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/d0f35526-fff4-4127-a571-c097c878d076/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-25 at $2,550
+- **PSA 9**: 1 sale, newest 2026-10-29 at $190
+
+## 2016 Pokémon XY Evolutions Holo Magneton #38
+`magneton-evolutions-holo-38` · checked 2026-12-22 · https://alt.xyz/itm/b709e788-4000-4732-bed0-4b5b60d6b13c/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $33,000
+- **CGC 10**: 3 sales, newest 2026-11-01 at $450
+- **CGC 9.5**: 1 sale, newest 2026-10-09 at $150
+
+## 2016 Pokémon XY Evolutions Holo Mew #53
+`mew-evolutions-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/29c02829-cc28-40b5-b78b-d6a4b96522f8/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-03 at $2,878
+- **PSA 9**: 16 sales, newest 2026-12-21 at $140
+- **CGC 10**: 4 sales, newest 2026-12-20 at $222
+
+## 2016 Pokémon XY Evolutions Holo Nidoking #45
+`nidoking-evolutions-holo-45` · checked 2026-12-22 · https://alt.xyz/itm/4b011681-d5f3-4e9d-9ade-4ae5221f741e/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $4,249
+- **CGC 10**: 1 sale, newest 2026-10-13 at $300
+
+## 2016 Pokémon XY Evolutions Holo Ninetales #15
+`ninetales-evolutions-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/3985ce0b-7272-462a-aa2d-8c468bb046e5/sold
+
+- **PSA 10**: 11 sales, newest 2026-11-19 at $1,482
+
+## 2016 Pokémon XY Evolutions Holo Poliwrath #25
+`poliwrath-evolutions-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/9d22559e-1203-4e49-92c4-f80f0f3733dc/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-03 at $287
+- **CGC 10**: 1 sale, newest 2026-11-22 at $300
+
+## 2016 Pokémon XY Evolutions Holo Prerelease Gyarados #34
+`gyarados-evolutions-prerelease-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/e08e51b7-59a9-4a2a-9ac0-36ec28cd1c64/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-10 at $9,605
+- **PSA 9**: 5 sales, newest 2026-11-16 at $578
+- **PSA 8**: 6 sales, newest 2026-11-23 at $290
+- **PSA 7**: 3 sales, newest 2026-11-12 at $160
+- **CGC 9**: 1 sale, newest 2026-11-16 at $270
+- **CGC 8.5**: 3 sales, newest 2026-12-09 at $133
+- **BGS 9**: 1 sale, newest 2026-12-12 at $350
+
+## 2016 Pokémon XY Evolutions Holo Raichu #36
+`raichu-evolutions-holo-36` · checked 2026-12-22 · https://alt.xyz/itm/92d01918-79cb-4975-b1f9-a8a9423997d7/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-26 at $18,000
+- **PSA 9**: 1 sale, newest 2026-12-05 at $255
+- **CGC 10**: 2 sales, newest 2026-12-02 at $165
+
+## 2016 Pokémon XY Evolutions Holo Slowbro Ex #26
+`slowbro-ex-evolutions-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/95ebe332-a6da-4b9a-9f38-931c6905f5f6/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-10 at $118
+
+## 2016 Pokémon XY Evolutions Holo Zapdos #42
+`zapdos-evolutions-holo-42` · checked 2026-12-22 · https://alt.xyz/itm/d4a22978-5c27-4e96-98a6-c8726566507b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-14 at $680
+- **PSA 9**: 1 sale, newest 2026-10-29 at $180
+
+## 2016 Pokémon XY Evolutions M Blastoise Ex #22
+`m-blastoise-ex-evolutions-22` · checked 2026-12-22 · https://alt.xyz/itm/47e439ae-f29f-49f1-a549-e9982de86043/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $174
+- **CGC 10**: 1 sale, newest 2026-11-01 at $150
+
+## 2016 Pokémon XY Evolutions M Charizard Ex #101
+`m-charizard-ex-evolutions-101` · checked 2026-12-22 · https://alt.xyz/itm/9b0acc00-5379-498f-b82f-2e2ba379f07d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $547
+- **PSA 9**: 16 sales, newest 2026-12-21 at $140
+- **PSA 8**: 16 sales, newest 2026-12-07 at $116
+- **PSA 7**: 4 sales, newest 2026-12-02 at $130
+- **PSA 1**: 1 sale, newest 2026-11-19 at $150
+- **CGC 10**: 16 sales, newest 2026-12-20 at $222
+- **CGC 9**: 8 sales, newest 2026-12-16 at $120
+- **CGC 8.5**: 1 sale, newest 2026-11-03 at $123
+- **BGS 9.5**: 3 sales, newest 2026-11-01 at $327
+- **BGS 9**: 2 sales, newest 2026-12-09 at $142
+- **BGS 8.5**: 2 sales, newest 2026-10-15 at $120
+- **BGS 8**: 1 sale, newest 2026-10-22 at $120
+- **SGC 9.5**: 1 sale, newest 2026-10-07 at $200
+
+## 2016 Pokémon XY Evolutions M Charizard Ex #13
+`m-charizard-ex-evolutions-13` · checked 2026-12-22 · https://alt.xyz/itm/9eac3fee-c522-4da8-b0ac-24ef317dac01/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $160
+- **PSA 9**: 1 sale, newest 2026-10-29 at $125
+- **CGC 10**: 3 sales, newest 2026-10-31 at $130
+- **BGS 9.5**: 1 sale, newest 2026-12-20 at $157
+- **BGS 9**: 1 sale, newest 2026-10-13 at $290
+- **BBlack Label 10**: 1 sale, newest 2026-11-19 at $3,768
+
+## 2016 Pokémon XY Evolutions M Pidgeot Ex #105
+`m-pidgeot-ex-evolutions-105` · checked 2026-12-22 · https://alt.xyz/itm/564dbe54-85a3-4342-80cb-2c78dad9cb40/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $165
+
+## 2016 Pokémon XY Evolutions M Slowbro Ex #27
+`m-slowbro-ex-evolutions-27` · checked 2026-12-22 · https://alt.xyz/itm/67220335-848a-4b9e-a07f-68c9affcfa78/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $255
+
+## 2016 Pokémon XY Evolutions M Venusaur Ex #2
+`m-venusaur-ex-evolutions-2` · checked 2026-12-22 · https://alt.xyz/itm/b801333a-8cf8-45d0-84a6-b8433c289390/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $133
+
+## 2016 Pokémon XY Evolutions Machamp Break #60
+`machamp-break-evolutions-60` · checked 2026-12-22 · https://alt.xyz/itm/24c87413-5601-45d0-a375-c99422b9a40a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $202
+
+## 2016 Pokémon XY Evolutions Mega Pidgeot Ex #65
+`mega-pidgeot-ex-evolutions-65` · checked 2026-12-22 · https://alt.xyz/itm/a9f5c4e1-d1ac-44f3-8ce1-afcd981701ca/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-09 at $125
+
+## 2016 Pokémon XY Evolutions Mewtwo Ex #103
+`mewtwo-ex-evolutions-103` · checked 2026-12-22 · https://alt.xyz/itm/bda0908f-27c4-49d4-b76c-63083eb55ff4/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $634
+- **PSA 9**: 16 sales, newest 2026-12-21 at $148
+- **CGC 10**: 8 sales, newest 2026-12-03 at $314
+- **CGC 9.5**: 1 sale, newest 2026-11-30 at $125
+- **BGS 9**: 2 sales, newest 2026-10-31 at $133
+
+## 2016 Pokémon XY Evolutions Mewtwo Ex #52
+`mewtwo-ex-evolutions-52` · checked 2026-12-22 · https://alt.xyz/itm/f88ee9e7-2f92-4d77-819a-e7b57494b1dc/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $170
+- **BGS 10**: 1 sale, newest 2026-09-28 at $330
+
+## 2016 Pokémon XY Evolutions Nidoking Break #46
+`nidoking-break-evolutions-46` · checked 2026-12-22 · https://alt.xyz/itm/e181a83d-68bc-4380-80a1-ec9e2c05b079/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $204
+
+## 2016 Pokémon XY Evolutions Ninetales Break #16
+`ninetales-break-evolutions-16` · checked 2026-12-22 · https://alt.xyz/itm/7f6a8255-5fea-4c88-b00b-740235e945bd/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $281
+
+## 2016 Pokémon XY Evolutions Pidgeot Ex #104
+`pidgeot-ex-evolutions-104` · checked 2026-12-22 · https://alt.xyz/itm/d0201699-0ede-44d6-9493-0994c9c9428d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-07 at $290
+
+## 2016 Pokémon XY Evolutions Pidgeot Ex #64
+`pidgeot-ex-evolutions-64` · checked 2026-12-22 · https://alt.xyz/itm/629f4c5e-b5be-4e5f-99b9-52985706643e/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-12 at $150
+
+## 2016 Pokémon XY Evolutions Prerelease Holo Charizard #11
+`charizard-evolutions-prerelease-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/799f9983-e325-4190-9355-38ed6d684228/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $18,600
+- **PSA 9**: 16 sales, newest 2026-12-09 at $816
+- **PSA 8**: 6 sales, newest 2026-12-04 at $610
+- **PSA 7**: 7 sales, newest 2026-11-21 at $511
+- **PSA 6**: 4 sales, newest 2026-12-07 at $315
+- **CGC 8**: 1 sale, newest 2026-11-22 at $1,350
+- **CGC 7**: 1 sale, newest 2026-11-04 at $1,375
+- **BGS 9**: 2 sales, newest 2026-12-18 at $900
+- **BGS 8**: 1 sale, newest 2026-10-01 at $580
+- **CGC 7.5**: 1 sale, newest 2026-12-20 at $1,890
+
+## 2016 Pokémon XY Evolutions Prerelease Holo Machamp #59
+`machamp-evolutions-prerelease-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/d7aff4b2-bb86-4f0b-97a9-b6885a8a4d4a/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-10 at $4,080
+- **PSA 9**: 3 sales, newest 2026-11-15 at $232
+- **PSA 8**: 4 sales, newest 2026-11-22 at $128
+
+## 2016 Pokémon XY Evolutions Prerelease Holo Mewtwo #51
+`mewtwo-evolutions-prerelease-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/452e593a-6e68-4ea9-aa98-cb03924b427b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $4,920
+- **PSA 9**: 3 sales, newest 2026-11-28 at $450
+- **PSA 8**: 6 sales, newest 2026-12-18 at $300
+- **PSA 7**: 2 sales, newest 2026-11-18 at $300
+- **PSA 6**: 2 sales, newest 2026-10-23 at $223
+- **CGC 9**: 2 sales, newest 2026-11-16 at $265
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $243
+- **CGC 8**: 1 sale, newest 2026-11-12 at $166
+
+## 2016 Pokémon XY Evolutions Prerelease Staff Holo Charizard #11
+`charizard-evolutions-staff-prerelease-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/b056b385-1c60-4a2d-8495-79dbbe8eb773/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $29,526
+- **PSA 9**: 8 sales, newest 2026-12-07 at $4,150
+- **PSA 8**: 1 sale, newest 2026-10-17 at $4,100
+- **PSA 7**: 2 sales, newest 2026-11-15 at $2,375
+- **BGS 9**: 1 sale, newest 2026-10-15 at $3,570
+- **PSA 8.5**: 1 sale, newest 2026-11-01 at $4,800
+
+## 2016 Pokémon XY Evolutions Prerelease Staff Holo Gyarados #34
+`gyarados-evolutions-staff-prerelease-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/707bc628-7842-428e-9cd3-4184ce7b04b9/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-22 at $1,080
+- **PSA 8**: 2 sales, newest 2026-11-22 at $664
+- **PSA 7**: 1 sale, newest 2026-11-03 at $810
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $927
+- **CGC 8**: 1 sale, newest 2026-10-15 at $1,263
+- **BGS 8**: 1 sale, newest 2026-10-27 at $1,250
+
+## 2016 Pokémon XY Evolutions Prerelease Staff Holo Machamp #59
+`machamp-evolutions-staff-prerelease-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/2ea38df6-0070-45b4-888e-9dc66830a305/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-01 at $468
+- **PSA 8**: 3 sales, newest 2026-12-06 at $675
+
+## 2016 Pokémon XY Evolutions Prerelease Staff Holo Mewtwo #51
+`mewtwo-evolutions-staff-prerelease-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/f04c8342-e371-443a-a1d3-ece02632138f/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $30,507
+- **PSA 9**: 9 sales, newest 2026-12-07 at $965
+- **PSA 8**: 2 sales, newest 2026-12-19 at $459
+- **PSA 7**: 1 sale, newest 2026-12-07 at $700
+- **PSA 5**: 1 sale, newest 2026-11-07 at $750
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $492
+- **CGC 4**: 1 sale, newest 2026-11-23 at $550
+
+## 2016 Pokémon XY Evolutions Promo Cosmos Holo Toys R US Electabuzz #41
+`electabuzz-evolutions-promo-cosmos-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/38aa42c2-6d91-4b22-9f14-51c5f1fc3466/sold
+
+- **PSA 9**: 5 sales, newest 2026-10-10 at $300
+- **PSA 8**: 1 sale, newest 2026-09-27 at $119
+- **PSA 1**: 1 sale, newest 2026-10-23 at $185
+- **CGC 9**: 1 sale, newest 2026-11-21 at $125
+
+## 2016 Pokémon XY Evolutions Promos Evo Prerelease Kit Nidoking #45
+`nidoking-evolutions-promo-prerelease-45` · checked 2026-12-22 · https://alt.xyz/itm/1ebe0937-7d29-409b-b89c-221be4b47678/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $600
+
+## 2016 Pokémon XY Evolutions Reverse Foil Mew #53
+`mew-evolutions-reverse-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/fa5e291e-3b7d-436a-bc74-f2a238728e2b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,350
+- **PSA 9**: 8 sales, newest 2026-11-15 at $152
+- **CGC 10**: 4 sales, newest 2026-12-17 at $118
+
+## 2016 Pokémon XY Evolutions Reverse Foil Ninetales #15
+`ninetales-evolutions-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/304838a3-98b5-4992-bdab-838d621e368d/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-04 at $665
+- **CGC 10**: 2 sales, newest 2026-10-12 at $150
+
+## 2016 Pokémon XY Evolutions Reverse Holo Beedrill #7
+`beedrill-evolutions-reverse-holo-7` · checked 2026-12-22 · https://alt.xyz/itm/8b7c0417-4731-4fd7-a006-17c908a5ed1d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-05 at $560
+
+## 2016 Pokémon XY Evolutions Reverse Holo Chansey #70
+`chansey-evolutions-reverse-holo-70` · checked 2026-12-22 · https://alt.xyz/itm/a12bba8e-69c5-4b90-8277-eda8971b6196/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-10 at $480
+
+## 2016 Pokémon XY Evolutions Reverse Holo Charizard #11
+`charizard-evolutions-reverse-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/ac64a57f-7b23-4862-9af7-060eb7ec987d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,282
+- **PSA 9**: 16 sales, newest 2026-12-21 at $215
+- **PSA 8**: 16 sales, newest 2026-12-16 at $135
+- **PSA 7**: 4 sales, newest 2026-11-28 at $130
+- **PSA 6**: 4 sales, newest 2026-12-16 at $276
+- **PSA 3**: 1 sale, newest 2026-09-25 at $150
+- **PSA 1**: 3 sales, newest 2026-10-15 at $160
+- **CGC 10**: 2 sales, newest 2026-12-20 at $878
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $117
+- **CGC 9**: 13 sales, newest 2026-12-18 at $120
+- **CGC 8.5**: 1 sale, newest 2026-12-16 at $200
+- **CGC 8**: 1 sale, newest 2026-10-06 at $180
+- **BGS 9.5**: 2 sales, newest 2026-10-29 at $600
+- **BGS 9**: 2 sales, newest 2026-12-19 at $160
+- **PSA 7.5**: 2 sales, newest 2026-11-22 at $125
+- **SGC 9.5**: 1 sale, newest 2026-09-26 at $200
+
+## 2016 Pokémon XY Evolutions Reverse Holo Charizard Spirit Link #75
+`charizard-spirit-link-evolutions-reverse-holo-75` · checked 2026-12-22 · https://alt.xyz/itm/7cdcc555-b00f-4e74-a027-e8102bb030a6/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-16 at $853
+- **PSA 9**: 7 sales, newest 2026-12-13 at $170
+- **CGC 10**: 3 sales, newest 2026-12-16 at $238
+
+## 2016 Pokémon XY Evolutions Reverse Holo Charmander #9
+`charmander-evolutions-reverse-holo-9` · checked 2026-12-22 · https://alt.xyz/itm/75a33976-b7b1-43b8-b946-46efc673c906/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $405
+
+## 2016 Pokémon XY Evolutions Reverse Holo Charmeleon #10
+`charmeleon-evolutions-reverse-holo-10` · checked 2026-12-22 · https://alt.xyz/itm/c31bdac2-d99a-437c-b406-02c089de6489/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $264
+- **PSA 9**: 1 sale, newest 2026-10-12 at $118
+- **CGC 10**: 2 sales, newest 2026-11-10 at $155
+
+## 2016 Pokémon XY Evolutions Reverse Holo Electrode #40
+`electrode-evolutions-reverse-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/5f87174b-93d0-4640-97fe-2cb7f7701426/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $405
+
+## 2016 Pokémon XY Evolutions Reverse Holo Gastly #47
+`gastly-evolutions-reverse-holo-47` · checked 2026-12-22 · https://alt.xyz/itm/58112e1b-5d99-4194-8f54-135f42260628/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-30 at $585
+- **CGC 10**: 1 sale, newest 2026-10-21 at $125
+
+## 2016 Pokémon XY Evolutions Reverse Holo Gyarados #34
+`gyarados-evolutions-reverse-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/4c08148c-b654-45d1-89d5-907fb56f9259/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-10 at $1,227
+- **PSA 9**: 12 sales, newest 2026-12-21 at $150
+- **CGC 10**: 1 sale, newest 2026-10-08 at $165
+
+## 2016 Pokémon XY Evolutions Reverse Holo Haunter #48
+`haunter-evolutions-reverse-holo-48` · checked 2026-12-22 · https://alt.xyz/itm/7986e101-86f2-4b19-93f8-d3869f81bb75/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $903
+
+## 2016 Pokémon XY Evolutions Reverse Holo Hitmonchan #62
+`hitmonchan-evolutions-reverse-holo-62` · checked 2026-12-22 · https://alt.xyz/itm/0f4f84f2-09bd-48cd-94e5-f9aa990f51ce/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-19 at $299
+- **CGC 10**: 1 sale, newest 2026-10-12 at $120
+
+## 2016 Pokémon XY Evolutions Reverse Holo Kakuna #6
+`kakuna-evolutions-reverse-holo-6` · checked 2026-12-22 · https://alt.xyz/itm/2f345239-a502-48dc-af11-f1ec9951d3b7/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $217
+
+## 2016 Pokémon XY Evolutions Reverse Holo Koffing #50
+`koffing-evolutions-reverse-holo-50` · checked 2026-12-22 · https://alt.xyz/itm/d2d7ee13-a03b-482f-8395-9522984cfed3/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-21 at $425
+
+## 2016 Pokémon XY Evolutions Reverse Holo Machamp #59
+`machamp-evolutions-reverse-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/6f72e727-e681-4791-8223-08a8c6cc8086/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-13 at $351
+
+## 2016 Pokémon XY Evolutions Reverse Holo Machoke #58
+`machoke-evolutions-reverse-holo-58` · checked 2026-12-22 · https://alt.xyz/itm/c1237462-29c1-4a3a-b582-ab864f35cd0d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $264
+
+## 2016 Pokémon XY Evolutions Reverse Holo Magikarp #33
+`magikarp-evolutions-reverse-holo-33` · checked 2026-12-22 · https://alt.xyz/itm/b53cf878-3478-47c7-a4cd-f743df8cded9/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-10 at $2,136
+- **PSA 9**: 3 sales, newest 2026-11-09 at $208
+- **CGC 10**: 2 sales, newest 2026-10-15 at $300
+
+## 2016 Pokémon XY Evolutions Reverse Holo Metapod #4
+`metapod-evolutions-reverse-holo-4` · checked 2026-12-22 · https://alt.xyz/itm/4fcdb329-64c1-46ba-937e-e9d8c11584a7/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-18 at $502
+- **CGC 9**: 1 sale, newest 2026-10-11 at $119
+
+## 2016 Pokémon XY Evolutions Reverse Holo Nidoking #45
+`nidoking-evolutions-reverse-holo-45` · checked 2026-12-22 · https://alt.xyz/itm/b2a98769-8126-499b-a267-2967675f90b7/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-15 at $431
+- **PSA 9**: 1 sale, newest 2026-11-08 at $200
+- **SGC 10**: 1 sale, newest 2026-11-05 at $180
+
+## 2016 Pokémon XY Evolutions Reverse Holo Pidgeot Spirit Link #81
+`pidgeot-spirit-link-evolutions-reverse-holo-81` · checked 2026-12-22 · https://alt.xyz/itm/36caab17-ecbf-4006-b99d-6982f01a3388/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-03 at $305
+
+## 2016 Pokémon XY Evolutions Reverse Holo Pikachu #35
+`pikachu-evolutions-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/ca9c042f-8108-4693-a039-8e0ebc3d53d1/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $511
+- **PSA 9**: 1 sale, newest 2026-12-07 at $120
+- **CGC 10**: 1 sale, newest 2026-11-01 at $162
+
+## 2016 Pokémon XY Evolutions Reverse Holo Poliwrath #25
+`poliwrath-evolutions-reverse-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/b5512fa3-5605-4a2a-9e4c-17bdbf58be46/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-19 at $212
+
+## 2016 Pokémon XY Evolutions Reverse Holo Top 8 North America Championship Double Colorless Energy #90
+`double-colorless-energy-evolutions-reverse-holo-90` · checked 2026-12-22 · https://alt.xyz/itm/2b5b6f8e-2ada-4407-8608-8f9edb67b8ee/sold, https://alt.xyz/itm/22644eb6-9364-4cc4-b3a4-5019a516c62a/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $1,700
+- **PSA 8**: 1 sale, newest 2026-10-28 at $800
+- **CGC 9**: 1 sale, newest 2026-11-29 at $750
+
+## 2016 Pokémon XY Evolutions Reverse Holo Venusaur Spirit Link #89
+`venusaur-spirit-link-evolutions-reverse-holo-89` · checked 2026-12-22 · https://alt.xyz/itm/9e5639b8-64aa-48c8-9279-04e429738335/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-17 at $336
+
+## 2016 Pokémon XY Evolutions Reverse Holo Vulpix #14
+`vulpix-evolutions-reverse-holo-14` · checked 2026-12-22 · https://alt.xyz/itm/d5169445-1837-4ff6-b116-31d2d71a3436/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-26 at $900
+
+## 2016 Pokémon XY Evolutions Reverse Holo Zapdos #42
+`zapdos-evolutions-reverse-holo-42` · checked 2026-12-22 · https://alt.xyz/itm/6401312d-ce94-41e6-8e8a-93f513e542e2/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-20 at $552
+- **CGC 10**: 2 sales, newest 2026-10-20 at $175
+- **BGS 10**: 1 sale, newest 2026-10-29 at $1,000
+- **BGS 9.5**: 1 sale, newest 2026-09-30 at $350
+
+## 2016 Pokémon XY Evolutions Starmie Break #32
+`starmie-break-32` · checked 2026-12-22 · https://alt.xyz/itm/3c12d127-c2aa-47c7-95b8-fa7d58e9fa7c/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $139
+
+## 2016 Pokémon XY Evolutions Ultra Rare M Blastoise Ex #102
+`m-blastoise-ex-evolutions-102` · checked 2026-12-22 · https://alt.xyz/itm/ebaec901-afd8-4753-88d3-86b0b7e479bb/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $360
+- **PSA 9**: 13 sales, newest 2026-12-13 at $120
+- **PSA 6**: 1 sale, newest 2026-12-05 at $120
+- **CGC 10**: 11 sales, newest 2026-12-16 at $153
+- **CGC 9**: 2 sales, newest 2026-11-22 at $170
+- **BGS 10**: 1 sale, newest 2026-10-28 at $1,250
+- **BGS 9.5**: 2 sales, newest 2026-10-08 at $190
+
+## 2016 Pokémon XY Evolutions Ultra Rare M Venusaur Ex #100
+`m-venusaur-ex-evolutions-100` · checked 2026-12-22 · https://alt.xyz/itm/17e027a1-47f8-4822-96e6-5627f576eb9e/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $230
+- **PSA 9**: 2 sales, newest 2026-11-26 at $120
+- **CGC 10**: 2 sales, newest 2026-10-31 at $175
+
+## 2016 Pokémon XY Evolutions Venusaur Ex #1
+`venusaur-ex-evolutions-1` · checked 2026-12-22 · https://alt.xyz/itm/406f4c5b-17ea-44e0-a802-46e449bd2f20/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-18 at $122
+
+## 2016 Pokémon XY Expansion 20th Anniversary Collection Japanese 1st Edition Holo Charizard Ex #012
+`charizard-ex-japanese-expansion-20th-anniversary-collection-1st-edition-holo-12` · checked 2026-12-22 · https://alt.xyz/itm/24bfd07f-b0e7-4edd-b743-cccc416106f1/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-22 at $159
+- **CGC 9**: 1 sale, newest 2026-11-15 at $150
+- **BGS 9.5**: 1 sale, newest 2026-10-12 at $210
+
+## 2016 Pokémon XY Fates Collide Alakazam Ex #117
+`alakazam-ex-fates-collide-117` · checked 2026-12-22 · https://alt.xyz/itm/88611c68-a1a3-4b27-a221-1ad2490dc3e3/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $893
+- **PSA 9**: 16 sales, newest 2026-12-21 at $160
+- **PSA 8**: 6 sales, newest 2026-11-13 at $150
+- **CGC 10**: 6 sales, newest 2026-12-21 at $255
+- **CGC 9**: 1 sale, newest 2026-10-27 at $145
+
+## 2016 Pokémon XY Fates Collide Alakazam Ex #25
+`alakazam-ex-fates-collide-25` · checked 2026-12-22 · https://alt.xyz/itm/65906e60-f0f8-40af-b95f-c0074a3d1353/sold
+
+- **PSA 10**: 15 sales, newest 2026-11-22 at $305
+- **CGC 10**: 1 sale, newest 2026-09-28 at $125
+
+## 2016 Pokémon XY Fates Collide Altaria Ex #123
+`altaria-ex-fates-collide-123` · checked 2026-12-22 · https://alt.xyz/itm/4bbcf19f-5202-4c51-b3e0-24165b319dc1/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,000
+- **PSA 9**: 13 sales, newest 2026-12-19 at $174
+- **CGC 10**: 1 sale, newest 2026-11-07 at $399
+
+## 2016 Pokémon XY Fates Collide Bronzong Break #62
+`bronzong-break-fates-collide-62` · checked 2026-12-22 · https://alt.xyz/itm/d0818473-0f67-43c8-9626-b65b0571df0e/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-19 at $500
+- **CGC 10**: 1 sale, newest 2026-12-20 at $120
+
+## 2016 Pokémon XY Fates Collide Carbink Break #51
+`carbink-break-fates-collide-51` · checked 2026-12-22 · https://alt.xyz/itm/72638036-9ba0-42cf-a0bf-70ea60b9d37f/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-19 at $362
+
+## 2016 Pokémon XY Fates Collide Cracked Ice Holo Lugia #78
+`lugia-fates-collide-cracked-ice-holo-78` · checked 2026-12-22 · https://alt.xyz/itm/a0d5061f-7d21-4cd1-80ad-4acb3fad1887/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $5,389
+- **PSA 9**: 16 sales, newest 2026-12-18 at $722
+- **PSA 8**: 16 sales, newest 2026-12-20 at $255
+- **PSA 7**: 8 sales, newest 2026-12-17 at $176
+- **PSA 6**: 5 sales, newest 2026-12-19 at $133
+- **CGC 10**: 3 sales, newest 2026-12-14 at $299
+- **CGC 9**: 3 sales, newest 2026-12-08 at $495
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $171
+- **CGC 8**: 2 sales, newest 2026-12-06 at $153
+- **BGS 8.5**: 1 sale, newest 2026-10-27 at $825
+- **CGC 5.5**: 1 sale, newest 2026-10-21 at $135
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $120
+
+## 2016 Pokémon XY Fates Collide Delphox Break #14
+`delphox-break-fates-collide-14` · checked 2026-12-22 · https://alt.xyz/itm/a06f47d7-7aa5-4dfa-bfcc-c4d1549738cc/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-04 at $1,049
+
+## 2016 Pokémon XY Fates Collide Diancie Ex #72
+`diancie-ex-fates-collide-72` · checked 2026-12-22 · https://alt.xyz/itm/8de3f312-5050-4b0c-9b48-06ef9be530ed/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-07 at $460
+
+## 2016 Pokémon XY Fates Collide Genesect Ex #120
+`genesect-ex-fates-collide-120` · checked 2026-12-22 · https://alt.xyz/itm/b2b675c7-3389-483d-9834-41598193d622/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-18 at $1,200
+- **PSA 9**: 14 sales, newest 2026-12-20 at $185
+- **CGC 10**: 1 sale, newest 2026-10-29 at $216
+- **PSA 8.5**: 1 sale, newest 2026-11-10 at $165
+
+## 2016 Pokémon XY Fates Collide Genesect Ex #64
+`genesect-ex-fates-collide-64` · checked 2026-12-22 · https://alt.xyz/itm/d25fe505-105e-416e-88df-eedd4a904b1a/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $276
+
+## 2016 Pokémon XY Fates Collide Glaceon Ex #116
+`glaceon-ex-fates-collide-116` · checked 2026-12-22 · https://alt.xyz/itm/6aaa8972-f9f3-4cb9-8932-8f4377fa18af/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-20 at $123
+- **CGC 10**: 2 sales, newest 2026-11-04 at $475
+- **CGC 9**: 3 sales, newest 2026-11-08 at $150
+- **CGC 7.5**: 1 sale, newest 2026-12-18 at $145
+
+## 2016 Pokémon XY Fates Collide Glaceon Ex #20
+`glaceon-ex-fates-collide-20` · checked 2026-12-22 · https://alt.xyz/itm/ef6f610a-e6f6-4fe2-adb0-3e4f1cc7df48/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $365
+- **PSA 9**: 3 sales, newest 2026-10-31 at $121
+- **CGC 10**: 1 sale, newest 2026-10-11 at $276
+- **SGC 10**: 1 sale, newest 2026-10-15 at $144
+
+## 2016 Pokémon XY Fates Collide Holo Fco 2017 Knock Out Collection Lucario #63
+`lucario-fates-collide-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/a893c128-58e3-48a5-93f1-d0d408aa61e4/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-22 at $3,240
+- **PSA 9**: 10 sales, newest 2026-12-21 at $180
+- **BGS 9.5**: 1 sale, newest 2026-11-16 at $116
+
+## 2016 Pokémon XY Fates Collide Holo Kingdra Ex #73
+`kingdra-ex-fates-collide-holo-73` · checked 2026-12-22 · https://alt.xyz/itm/d4731457-0d58-47a0-95b7-50b6adf3191e/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-29 at $435
+
+## 2016 Pokémon XY Fates Collide Holo Mew #29
+`mew-fates-collide-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/474e9f52-6a00-4c81-94f1-f3753b2f2a5f/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,625
+- **PSA 9**: 16 sales, newest 2026-11-27 at $154
+- **CGC 10**: 1 sale, newest 2026-11-01 at $1,050
+- **CGC 9**: 1 sale, newest 2026-11-04 at $161
+
+## 2016 Pokémon XY Fates Collide Holo Tyranitar #56
+`tyranitar-fates-collide-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/7117241f-49d2-4605-8f8d-a05ef439f700/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-10 at $1,864
+- **PSA 9**: 1 sale, newest 2026-12-06 at $150
+
+## 2016 Pokémon XY Fates Collide Kingdra Ex #122
+`kingdra-ex-fates-collide-122` · checked 2026-12-22 · https://alt.xyz/itm/09cee0f6-4040-4495-b150-287c0e67206a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $840
+- **PSA 9**: 16 sales, newest 2026-12-20 at $140
+- **PSA 7**: 1 sale, newest 2026-11-19 at $185
+- **CGC 10**: 2 sales, newest 2026-12-05 at $250
+
+## 2016 Pokémon XY Fates Collide Lugia Break #79
+`lugia-break-fates-collide-79` · checked 2026-12-22 · https://alt.xyz/itm/0fe8e7c0-055b-4f34-83e1-56b1fa1ab300/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $1,195
+- **PSA 9**: 16 sales, newest 2026-12-19 at $184
+- **PSA 8**: 2 sales, newest 2026-11-03 at $195
+- **CGC 10**: 1 sale, newest 2026-10-04 at $222
+- **BGS 9**: 1 sale, newest 2026-10-08 at $150
+
+## 2016 Pokémon XY Fates Collide M Alakazam Ex #118
+`m-alakazam-ex-fates-collide-118` · checked 2026-12-22 · https://alt.xyz/itm/45902e38-525f-4d02-b150-b46811642077/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $810
+- **PSA 9**: 16 sales, newest 2026-11-29 at $186
+- **PSA 8**: 9 sales, newest 2026-11-09 at $119
+- **CGC 10**: 1 sale, newest 2026-10-11 at $320
+
+## 2016 Pokémon XY Fates Collide M Alakazam Ex #26
+`m-alakazam-ex-fates-collide-26` · checked 2026-12-22 · https://alt.xyz/itm/2f246b07-f401-4a41-9539-155ccd0023be/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $312
+- **CGC 10**: 2 sales, newest 2026-11-05 at $199
+
+## 2016 Pokémon XY Fates Collide M Altaria Ex #121
+`m-altaria-ex-fates-collide-121` · checked 2026-12-22 · https://alt.xyz/itm/0c028393-2f81-4317-9bb6-edb56123fa41/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $447
+- **PSA 9**: 6 sales, newest 2026-11-23 at $151
+- **CGC 10**: 1 sale, newest 2026-10-11 at $159
+
+## 2016 Pokémon XY Fates Collide M Altaria Ex #69
+`m-altaria-ex-fates-collide-69` · checked 2026-12-22 · https://alt.xyz/itm/a325e0f8-31a0-4bd2-ac86-2523960e967a/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-29 at $240
+
+## 2016 Pokémon XY Fates Collide Omastar Break #19
+`omastar-break-fates-collide-19` · checked 2026-12-22 · https://alt.xyz/itm/ff3720b4-efc9-432a-8e72-89bc9b8255a0/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-06 at $550
+
+## 2016 Pokémon XY Fates Collide Regirock Ex #43
+`regirock-ex-fates-collide-43` · checked 2026-12-22 · https://alt.xyz/itm/18ff962f-0967-4d3b-8a86-7a36199e001c/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $782
+
+## 2016 Pokémon XY Fates Collide Reverse Holo Altaria Ex #83
+`altaria-ex-fates-collide-reverse-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/448a1bcc-a36e-46a3-824d-6eb38612fe5a/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-30 at $327
+
+## 2016 Pokémon XY Fates Collide Reverse Holo Dewgong #16
+`dewgong-fates-collide-reverse-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/b34beff5-5a11-44ff-b492-1fc056f0439f/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $1,350
+
+## 2016 Pokémon XY Fates Collide Reverse Holo Lugia #78
+`lugia-fates-collide-reverse-holo-78` · checked 2026-12-22 · https://alt.xyz/itm/74d7fd19-cdb7-4582-a2ad-e63cffa1466a/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-02 at $9,999
+- **PSA 9**: 3 sales, newest 2026-12-09 at $370
+- **PSA 8**: 5 sales, newest 2026-12-02 at $240
+- **PSA 7**: 1 sale, newest 2026-11-18 at $125
+- **CGC 7**: 1 sale, newest 2026-11-03 at $199
+
+## 2016 Pokémon XY Fates Collide Reverse Holo Mew #29
+`mew-fates-collide-reverse-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/f74078d4-30fb-4a18-bb76-7a5c5109705b/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $2,400
+- **PSA 9**: 3 sales, newest 2026-10-20 at $375
+- **PSA 8**: 5 sales, newest 2026-12-20 at $138
+- **BGS 9**: 1 sale, newest 2026-12-17 at $204
+
+## 2016 Pokémon XY Fates Collide Reverse Holo Snorlax #77
+`snorlax-fates-collide-reverse-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/76693865-dd8f-4d7b-bc26-622d9442044f/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $18,600
+- **PSA 9**: 2 sales, newest 2026-11-25 at $361
+- **PSA 8**: 2 sales, newest 2026-11-09 at $168
+- **PSA 7**: 1 sale, newest 2026-10-16 at $300
+- **CGC 9**: 1 sale, newest 2026-12-13 at $162
+
+## 2016 Pokémon XY Fates Collide Reverse Holo Tyranitar #56
+`tyranitar-fates-collide-reverse-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/442fb5c8-d371-4ee1-a590-0fc197d4134e/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $2,700
+- **PSA 8**: 1 sale, newest 2026-10-31 at $179
+
+## 2016 Pokémon XY Fates Collide Secret Rare Alakazam Ex #125
+`alakazam-ex-fates-collide-125` · checked 2026-12-22 · https://alt.xyz/itm/089473e5-a5b6-403c-96f9-7fec447624be/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $4,650
+- **PSA 9**: 16 sales, newest 2026-12-18 at $492
+- **PSA 8**: 16 sales, newest 2026-12-18 at $216
+- **PSA 7**: 16 sales, newest 2026-12-15 at $125
+- **PSA 6**: 9 sales, newest 2026-12-02 at $130
+- **PSA 5**: 1 sale, newest 2026-11-04 at $150
+- **PSA 1**: 5 sales, newest 2026-12-05 at $150
+- **CGC 10**: 5 sales, newest 2026-12-10 at $632
+- **CGC 9.5**: 1 sale, newest 2026-11-11 at $800
+- **CGC 9**: 3 sales, newest 2026-12-20 at $280
+- **CGC 8.5**: 5 sales, newest 2026-12-19 at $200
+- **CGC 8**: 5 sales, newest 2026-12-21 at $132
+- **BGS 9.5**: 1 sale, newest 2026-10-07 at $3,000
+- **BGS 9**: 1 sale, newest 2026-12-12 at $351
+- **BGS 8.5**: 6 sales, newest 2026-12-06 at $172
+- **BGS 8**: 1 sale, newest 2026-12-03 at $174
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $149
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $150
+- **PSA 8.5**: 2 sales, newest 2026-11-01 at $491
+
+## 2016 Pokémon XY Fates Collide Ultra Rare Umbreon Ex #119
+`umbreon-ex-fates-collide-119` · checked 2026-12-22 · https://alt.xyz/itm/49653d48-9ae4-4007-832a-6edc2ef90d0f/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $3,600
+- **PSA 9**: 16 sales, newest 2026-12-20 at $408
+- **PSA 8**: 16 sales, newest 2026-12-20 at $158
+- **PSA 7**: 16 sales, newest 2026-12-19 at $119
+- **PSA 6**: 2 sales, newest 2026-11-19 at $139
+- **PSA 5**: 3 sales, newest 2026-11-12 at $123
+- **PSA 3**: 1 sale, newest 2026-12-05 at $200
+- **PSA 1**: 4 sales, newest 2026-12-03 at $150
+- **CGC 10**: 7 sales, newest 2026-11-19 at $660
+- **CGC 9**: 7 sales, newest 2026-12-06 at $153
+- **CGC 8.5**: 4 sales, newest 2026-12-02 at $125
+- **CGC 8**: 4 sales, newest 2026-10-24 at $141
+- **BGS 9**: 2 sales, newest 2026-12-09 at $262
+
+## 2016 Pokémon XY Fates Collide Umbreon Ex #55
+`umbreon-ex-fates-collide-55` · checked 2026-12-22 · https://alt.xyz/itm/c61ffc15-8492-4c80-8265-bfc8794bedf7/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-14 at $1,550
+- **PSA 9**: 16 sales, newest 2026-12-15 at $280
+- **PSA 8**: 4 sales, newest 2026-12-09 at $151
+- **CGC 10**: 3 sales, newest 2026-12-18 at $599
+- **CGC 9**: 2 sales, newest 2026-10-27 at $165
+
+## 2016 Pokémon XY Generations Holo Charizard Ex #11
+`charizard-ex-generations-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/cc64a336-fc68-4d8c-a1ed-bf2fab74dee0/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-06 at $1,050
+- **PSA 9**: 7 sales, newest 2026-11-15 at $145
+- **CGC 10**: 1 sale, newest 2026-12-12 at $500
+
+## 2016 Pokémon XY Generations Holo Diancie #RC22
+`diancie-generations-holo-rc22` · checked 2026-12-22 · https://alt.xyz/itm/85843c4e-6439-41bc-9ab8-84d21ed2b37c/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-09 at $140
+- **CGC 10**: 2 sales, newest 2026-10-07 at $260
+
+## 2016 Pokémon XY Generations Holo M Charizard Ex #12
+`m-charizard-ex-generations-holo-12` · checked 2026-12-22 · https://alt.xyz/itm/e0003eaf-a1e4-4d00-8a3e-a1ab5fbd327d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $3,547
+- **PSA 9**: 16 sales, newest 2026-12-13 at $176
+- **PSA 8**: 16 sales, newest 2026-12-20 at $150
+- **PSA 7**: 4 sales, newest 2026-12-13 at $125
+- **PSA 6**: 2 sales, newest 2026-12-14 at $120
+- **PSA 1**: 3 sales, newest 2026-11-09 at $120
+- **CGC 10**: 1 sale, newest 2026-12-18 at $800
+- **CGC 9.5**: 1 sale, newest 2026-11-11 at $175
+- **CGC 9**: 1 sale, newest 2026-11-11 at $124
+- **CGC 8.5**: 1 sale, newest 2026-10-28 at $120
+- **CGC 8**: 2 sales, newest 2026-12-07 at $120
+- **BGS 9**: 1 sale, newest 2026-12-09 at $300
+- **BGS 8.5**: 2 sales, newest 2026-10-23 at $128
+- **CGC 7.5**: 1 sale, newest 2026-10-15 at $119
+- **PSA 8.5**: 1 sale, newest 2026-12-02 at $180
+
+## 2016 Pokémon XY Generations Holo Ninetales Ex #13
+`ninetales-ex-generations-holo-13` · checked 2026-12-22 · https://alt.xyz/itm/d2166a73-1b00-44d8-968b-1c8bae7ed7ca/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $771
+
+## 2016 Pokémon XY Generations Holo Venusaur Ex #1
+`venusaur-ex-generations-holo-1` · checked 2026-12-22 · https://alt.xyz/itm/4f68a93f-2f93-437a-82b9-ccce171428f3/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-22 at $470
+
+## 2016 Pokémon XY Generations Leafeon Ex #10
+`leafeon-ex-generations-10` · checked 2026-12-22 · https://alt.xyz/itm/4ff23cb0-11e1-4f5e-816c-c29dc5b3a405/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-22 at $1,140
+- **PSA 9**: 4 sales, newest 2026-12-10 at $127
+- **PSA 8**: 1 sale, newest 2026-11-06 at $200
+
+## 2016 Pokémon XY Generations M Blastoise Ex #18
+`m-blastoise-ex-generations-18` · checked 2026-12-22 · https://alt.xyz/itm/6691e1cd-0fd6-45dc-9050-da4fa8a99edd/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-04 at $890
+- **PSA 9**: 4 sales, newest 2026-11-01 at $220
+
+## 2016 Pokémon XY Generations M Venusaur Ex #2
+`m-venusaur-ex-generations-2` · checked 2026-12-22 · https://alt.xyz/itm/021e5547-4798-4e6b-8f73-e73344d8b8d0/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-06 at $405
+- **PSA 9**: 2 sales, newest 2026-10-31 at $130
+
+## 2016 Pokémon XY Generations Portuguese Radiant Collection M Gardevoir Ex #RC31
+`m-gardevoir-ex-generations-portuguese-rc31` · checked 2026-12-22 · https://alt.xyz/itm/83d0df39-a60b-445f-9506-a149b3910eec/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $250
+- **PSA 8**: 1 sale, newest 2026-10-15 at $150
+
+## 2016 Pokémon XY Generations Radiant Collection Altaria #RC24
+`altaria-generations-radiant-collection-rc24` · checked 2026-12-22 · https://alt.xyz/itm/292c5635-a37e-4371-8cb5-53ecc5dfbac7/sold
+
+- **PSA 9**: 8 sales, newest 2026-12-11 at $220
+- **CGC 10**: 2 sales, newest 2026-11-08 at $255
+
+## 2016 Pokémon XY Generations Radiant Collection Charizard #RC5
+`charizard-generations-radiant-collection-rc5` · checked 2026-12-22 · https://alt.xyz/itm/da07b29b-f328-4519-b803-f1e9bfa13098/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-18 at $1,950
+- **PSA 9**: 16 sales, newest 2026-12-20 at $121
+- **CGC 10**: 1 sale, newest 2026-10-08 at $490
+- **CGC 9**: 3 sales, newest 2026-12-12 at $236
+
+## 2016 Pokémon XY Generations Radiant Collection Charmander #RC3
+`charmander-generations-rc3` · checked 2026-12-22 · https://alt.xyz/itm/9db6918b-e474-4125-8e1a-f80eb404b5c0/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-18 at $5,000
+- **PSA 9**: 2 sales, newest 2026-10-14 at $145
+- **PSA 1**: 1 sale, newest 2026-11-17 at $115
+
+## 2016 Pokémon XY Generations Radiant Collection Charmeleon #RC4
+`charmeleon-generations-rc4` · checked 2026-12-22 · https://alt.xyz/itm/5fb2c5ff-3429-46dc-8086-f05e10b67ff0/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-19 at $1,860
+- **PSA 9**: 2 sales, newest 2026-10-16 at $130
+
+## 2016 Pokémon XY Generations Radiant Collection Dedenne #RC10
+`dedenne-generations-rc10` · checked 2026-12-22 · https://alt.xyz/itm/9549410f-2867-4708-b8d3-7a30448e07b8/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $9,976
+- **PSA 9**: 8 sales, newest 2026-12-14 at $161
+- **CGC 10**: 1 sale, newest 2026-10-01 at $300
+- **CGC 9**: 1 sale, newest 2026-12-16 at $150
+
+## 2016 Pokémon XY Generations Radiant Collection Flareon Ex #RC28
+`flareon-ex-generations-radiant-collection-rc28` · checked 2026-12-22 · https://alt.xyz/itm/7980b0db-2bfa-4150-9ecd-fa180fe98b36/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-11 at $8,201
+- **PSA 9**: 16 sales, newest 2026-12-21 at $675
+- **PSA 8**: 16 sales, newest 2026-12-19 at $184
+- **PSA 7**: 16 sales, newest 2026-12-19 at $145
+- **PSA 6**: 16 sales, newest 2026-12-09 at $118
+- **PSA 5**: 3 sales, newest 2026-10-25 at $146
+- **PSA 1**: 4 sales, newest 2026-11-27 at $155
+- **CGC 10**: 4 sales, newest 2026-12-07 at $1,700
+- **CGC 9.5**: 1 sale, newest 2026-10-22 at $350
+- **CGC 9**: 3 sales, newest 2026-12-20 at $210
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $175
+- **CGC 8**: 8 sales, newest 2026-12-02 at $125
+- **CGC 7**: 4 sales, newest 2026-12-17 at $145
+- **BGS 9.5**: 3 sales, newest 2026-12-17 at $896
+- **BGS 9**: 4 sales, newest 2026-11-22 at $385
+- **BGS 8.5**: 6 sales, newest 2026-12-12 at $163
+- **BGS 8**: 1 sale, newest 2026-10-15 at $138
+- **CGC 6**: 1 sale, newest 2026-09-30 at $149
+- **CGC 7.5**: 1 sale, newest 2026-11-17 at $150
+- **PSA 8.5**: 1 sale, newest 2026-10-26 at $450
+
+## 2016 Pokémon XY Generations Radiant Collection Flareon Ex #RC6
+`flareon-ex-generations-radiant-collection-rc6` · checked 2026-12-22 · https://alt.xyz/itm/316e298e-5d60-4f32-b9eb-55bcfba44c9e/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-03 at $2,945
+- **PSA 9**: 16 sales, newest 2026-12-18 at $258
+- **PSA 8**: 16 sales, newest 2026-12-17 at $120
+- **CGC 10**: 3 sales, newest 2026-12-13 at $1,230
+- **CGC 9**: 5 sales, newest 2026-11-11 at $187
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $120
+- **BGS 9**: 2 sales, newest 2026-12-08 at $220
+
+## 2016 Pokémon XY Generations Radiant Collection Floette #RC18
+`floette-generations-rc18` · checked 2026-12-22 · https://alt.xyz/itm/4ed63961-6b4d-4a59-8061-bda4b6770985/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $2,100
+
+## 2016 Pokémon XY Generations Radiant Collection Froslass #RC8
+`froslass-generations-rc8` · checked 2026-12-22 · https://alt.xyz/itm/5904abe9-d559-4697-bc4f-138f10bed3cb/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $10,800
+- **BGS 9.5**: 1 sale, newest 2026-12-15 at $165
+
+## 2016 Pokémon XY Generations Radiant Collection Gardevoir Ex #RC30
+`gardevoir-ex-generations-rc30` · checked 2026-12-22 · https://alt.xyz/itm/5755dd54-1703-4e4d-91c9-216aee4be10e/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-20 at $6,300
+- **PSA 9**: 16 sales, newest 2026-11-29 at $252
+- **PSA 8**: 16 sales, newest 2026-12-18 at $120
+- **BGS 8.5**: 1 sale, newest 2026-10-23 at $140
+- **PSA 8.5**: 1 sale, newest 2026-10-23 at $200
+
+## 2016 Pokémon XY Generations Radiant Collection Jirachi #RC13
+`jirachi-generations-rc13` · checked 2026-12-22 · https://alt.xyz/itm/e48a1d32-e776-40dd-8a19-0f0ab5d8c1b6/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $6,300
+- **PSA 9**: 14 sales, newest 2026-12-14 at $280
+- **CGC 10**: 2 sales, newest 2026-10-19 at $1,100
+
+## 2016 Pokémon XY Generations Radiant Collection M Gardevoir Ex #RC31
+`m-gardevoir-ex-generations-rc31` · checked 2026-12-22 · https://alt.xyz/itm/f65ad571-c8d5-4575-81fc-eee4830cb203/sold
+
+- **PSA 10**: 15 sales, newest 2026-11-15 at $2,640
+- **PSA 9**: 16 sales, newest 2026-12-20 at $220
+- **PSA 8**: 16 sales, newest 2026-12-08 at $120
+- **PSA 7**: 2 sales, newest 2026-12-06 at $115
+- **PSA 1**: 1 sale, newest 2026-10-16 at $120
+- **CGC 10**: 3 sales, newest 2026-11-11 at $1,183
+- **CGC 9**: 2 sales, newest 2026-12-12 at $140
+- **CGC 8.5**: 3 sales, newest 2026-11-03 at $119
+- **BGS 9.5**: 1 sale, newest 2026-11-30 at $1,750
+- **BGS 9**: 4 sales, newest 2026-11-26 at $143
+
+## 2016 Pokémon XY Generations Radiant Collection Meowstic #RC15
+`meowstic-generations-rc15` · checked 2026-12-22 · https://alt.xyz/itm/a7cdf1b7-8948-4343-940a-d152fa15231a/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $2,650
+- **PSA 9**: 4 sales, newest 2026-12-11 at $133
+- **CGC 10**: 2 sales, newest 2026-10-01 at $130
+
+## 2016 Pokémon XY Generations Radiant Collection Pikachu #RC29
+`pikachu-generations-radiant-collection-rc29` · checked 2026-12-22 · https://alt.xyz/itm/a12335b9-3f70-4eb1-b44a-16a5ae8f984d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-09 at $6,500
+- **PSA 9**: 16 sales, newest 2026-12-20 at $405
+- **PSA 8**: 16 sales, newest 2026-12-21 at $140
+- **PSA 7**: 16 sales, newest 2026-12-04 at $125
+- **PSA 6**: 5 sales, newest 2026-12-14 at $120
+- **PSA 1**: 4 sales, newest 2026-12-04 at $130
+- **CGC 10**: 3 sales, newest 2026-12-10 at $539
+- **CGC 9.5**: 1 sale, newest 2026-10-23 at $450
+- **CGC 9**: 6 sales, newest 2026-11-30 at $169
+- **CGC 8.5**: 11 sales, newest 2026-12-15 at $179
+- **CGC 8**: 2 sales, newest 2026-12-06 at $132
+- **BGS 9.5**: 1 sale, newest 2026-11-08 at $810
+- **BGS 9**: 1 sale, newest 2026-10-25 at $455
+- **BGS 8.5**: 5 sales, newest 2026-11-29 at $132
+- **BGS 8**: 4 sales, newest 2026-11-15 at $134
+- **BGS 7.5**: 1 sale, newest 2026-10-29 at $170
+- **PSA 8.5**: 1 sale, newest 2026-10-24 at $435
+
+## 2016 Pokémon XY Generations Radiant Collection Raichu #RC9
+`raichu-generations-rc9` · checked 2026-12-22 · https://alt.xyz/itm/5e636b76-7e00-4044-8e47-c999042f803d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $8,300
+- **PSA 9**: 2 sales, newest 2026-11-09 at $255
+- **CGC 10**: 1 sale, newest 2026-10-01 at $212
+
+## 2016 Pokémon XY Generations Radiant Collection Slurpuff #RC20
+`slurpuff-generations-rc20` · checked 2026-12-22 · https://alt.xyz/itm/4c21bf4a-2338-40ac-ad79-f0d8977050cf/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $6,958
+- **PSA 9**: 1 sale, newest 2026-10-18 at $150
+
+## 2016 Pokémon XY Generations Radiant Collection Swirlix #RC19
+`swirlix-generations-rc19` · checked 2026-12-22 · https://alt.xyz/itm/38ca19b2-13c7-4f55-90f6-401198c4a2c2/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $4,032
+- **PSA 9**: 2 sales, newest 2026-11-01 at $150
+
+## 2016 Pokémon XY Generations Radiant Collection Sylveon Ex #RC21
+`sylveon-ex-generations-radiant-collection-rc21` · checked 2026-12-22 · https://alt.xyz/itm/1bf0d1ba-b606-48e9-99d9-ba3ff3e2da11/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-16 at $2,275
+- **PSA 9**: 16 sales, newest 2026-12-18 at $295
+- **PSA 8**: 16 sales, newest 2026-11-24 at $125
+- **CGC 10**: 2 sales, newest 2026-11-26 at $460
+- **CGC 9**: 5 sales, newest 2026-11-29 at $118
+- **BGS 9**: 1 sale, newest 2026-10-10 at $303
+
+## 2016 Pokémon XY Generations Radiant Collection Sylveon Ex #RC32
+`sylveon-ex-generations-rc32` · checked 2026-12-22 · https://alt.xyz/itm/33ed9d04-b193-4efb-8878-bb0a92d5ded0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $6,000
+- **PSA 9**: 16 sales, newest 2026-12-21 at $640
+- **PSA 8**: 16 sales, newest 2026-12-19 at $193
+- **PSA 7**: 16 sales, newest 2026-12-20 at $123
+- **PSA 6**: 12 sales, newest 2026-12-17 at $125
+- **PSA 1**: 2 sales, newest 2026-12-06 at $135
+- **CGC 9.5**: 2 sales, newest 2026-10-24 at $529
+- **CGC 9**: 6 sales, newest 2026-12-19 at $300
+- **CGC 8.5**: 10 sales, newest 2026-11-17 at $185
+- **CGC 8**: 5 sales, newest 2026-12-20 at $144
+- **BGS 8.5**: 4 sales, newest 2026-12-21 at $180
+
+## 2016 Pokémon XY Generations Radiant Collection Yveltal #RC16
+`yveltal-generations-radiant-collection-rc16` · checked 2026-12-22 · https://alt.xyz/itm/5b914ba9-6d88-48fe-b3ac-ea6799439a29/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $3,977
+- **CGC 10**: 1 sale, newest 2026-09-27 at $199
+
+## 2016 Pokémon XY Generations Reverse Holo Gengar #35
+`gengar-generations-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/c553905e-5819-4ae4-91c9-b1ee2b47b6ea/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $14,400
+- **PSA 9**: 7 sales, newest 2026-12-13 at $564
+- **PSA 8**: 5 sales, newest 2026-12-09 at $247
+- **PSA 7**: 3 sales, newest 2026-11-24 at $180
+- **PSA 6**: 2 sales, newest 2026-11-28 at $120
+- **PSA 1**: 2 sales, newest 2026-11-14 at $150
+- **CGC 10**: 3 sales, newest 2026-12-18 at $1,750
+- **CGC 9**: 2 sales, newest 2026-10-24 at $425
+- **CGC 8.5**: 2 sales, newest 2026-12-04 at $355
+
+## 2016 Pokémon XY Generations Reverse Holo Pikachu #26
+`pikachu-generations-reverse-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/9f9126fd-9ac3-40a3-b31c-d19552ef9d0b/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $3,120
+- **CGC 10**: 1 sale, newest 2026-11-25 at $153
+
+## 2016 Pokémon XY Generations Toys R US Promo Meowth #53
+`meowth-generations-promo-53` · checked 2026-12-22 · https://alt.xyz/itm/b7d8a5f2-0d1b-4970-a4b4-0140cc8b95d5/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $2,100
+- **PSA 9**: 9 sales, newest 2026-12-12 at $200
+- **PSA 8**: 2 sales, newest 2026-12-15 at $175
+- **CGC 10**: 2 sales, newest 2026-10-03 at $310
+
+## 2016 Pokémon XY Japanese Pikachu Pokémon Center Kyoto Okuge-Sama/Maiko-Han #221XYP
+`okuge-sama-maiko-han-japanese-221` · checked 2026-12-22 · https://alt.xyz/itm/271accad-cccd-41e7-b343-e50bd224fc08/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,731
+- **PSA 9**: 15 sales, newest 2026-12-19 at $380
+- **PSA 8**: 2 sales, newest 2026-11-22 at $405
+- **PSA 7**: 2 sales, newest 2026-12-06 at $336
+- **PSA 6**: 2 sales, newest 2026-12-04 at $460
+- **PSA 3**: 1 sale, newest 2026-11-22 at $180
+- **BBlack Label 10**: 1 sale, newest 2026-10-29 at $22,000
+
+## 2016 Pokémon XY Japanese Pokekyun Collection Pikachu #10
+`pikachu-japanese-pokekyun-collection-10` · checked 2026-12-22 · https://alt.xyz/itm/58c83140-5411-4677-8032-142bd3af566d/sold
+
+- **CGC 8**: 1 sale, newest 2026-11-02 at $501
+- **CGC 4**: 1 sale, newest 2026-11-24 at $304
+
+## 2016 Pokémon XY Japanese Premium Champion Pack Wobbuffet Break #055
+`wobbuffet-break-japanese-55` · checked 2026-12-22 · https://alt.xyz/itm/4d113ef5-c3e3-4012-8287-51b757a6718c/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-17 at $161
+
+## 2016 Pokémon XY Japanese Promos Corocoro Ichiban! Mega Salamence Gym Battle M Salamence Ex #257XYP
+`m-salamence-ex-japanese-promo-257` · checked 2026-12-22 · https://alt.xyz/itm/4e63b243-3c10-48b7-a89c-c4d723631739/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $128
+- **BGS 9.5**: 1 sale, newest 2026-12-08 at $129
+
+## 2016 Pokémon XY Japanese Promos Pokémon Center Mega Battle Poncho Wearing Pikachu #274XYP
+`poncho-wearing-pikachu-japanese-promo-274` · checked 2026-12-22 · https://alt.xyz/itm/0df644a7-17f6-40da-a7f8-7476a2d07676/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-16 at $8,400
+- **PSA 8**: 1 sale, newest 2026-10-21 at $4,200
+- **BGS 9**: 1 sale, newest 2026-10-08 at $3,001
+- **PSA 8.5**: 1 sale, newest 2026-09-27 at $2,640
+
+## 2016 Pokémon XY Noctowl Break Battle Top 3 Prize Noctowl Break #216XYP
+`noctowl-break-battle-top-3-prize-216` · checked 2026-12-22 · https://alt.xyz/itm/7bb2c97d-2911-4d8d-9f9d-9cff670b098d/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-10 at $191
+
+## 2016 Pokémon XY Pokekyun Collection Gardevoir Ex #20
+`gardevoir-ex-pokekyun-collection-20` · checked 2026-12-22 · https://alt.xyz/itm/582b9f51-826d-47a5-9a31-b725e0dccca9/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $960
+- **PSA 9**: 4 sales, newest 2026-11-20 at $580
+- **CGC 10**: 1 sale, newest 2026-12-06 at $699
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Altaria #29
+`altaria-japanese-pokekyun-collection-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/129abdf2-91e4-4170-914a-978e170e5a8e/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $153
+- **PSA 9**: 1 sale, newest 2026-10-03 at $119
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Charizard #005
+`charizard-japanese-pokekyun-collection-1st-edition-5` · checked 2026-12-22 · https://alt.xyz/itm/7e06db8a-6429-4387-a4ee-369ad30795ba/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $245
+- **PSA 9**: 7 sales, newest 2026-12-06 at $126
+- **CGC 10**: 7 sales, newest 2026-12-12 at $134
+- **BGS 9.5**: 1 sale, newest 2026-10-22 at $165
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Charmander #003
+`charmander-japanese-pokekyun-collection-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/ed7124f8-35cc-4be2-be0c-ca66e462e385/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $174
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Espurr #016
+`espurr-japanese-pokekyun-collection-1st-edition-16` · checked 2026-12-22 · https://alt.xyz/itm/0debbb58-6af7-433a-8144-d9a31a6e03cb/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $198
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Flareon Ex #006
+`flareon-ex-japanese-pokekyun-collection-1st-edition-6` · checked 2026-12-22 · https://alt.xyz/itm/0ab1ff41-1edf-4441-842b-6a82f5bea654/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $813
+- **PSA 9**: 6 sales, newest 2026-12-14 at $230
+- **PSA 8**: 1 sale, newest 2026-11-08 at $157
+- **PSA 7**: 1 sale, newest 2026-12-15 at $187
+- **BGS 9.5**: 1 sale, newest 2026-10-25 at $250
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Flareon Ex #007
+`flareon-ex-japanese-pokekyun-collection-1st-edition-7` · checked 2026-12-22 · https://alt.xyz/itm/7e6a2787-f8e7-4035-8f3d-09c8f3763de5/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,882
+- **PSA 9**: 4 sales, newest 2026-12-08 at $700
+- **PSA 7**: 1 sale, newest 2026-12-01 at $331
+- **PSA 5**: 1 sale, newest 2026-11-23 at $250
+- **BGS 9**: 1 sale, newest 2026-10-05 at $590
+- **BBlack Label 10**: 1 sale, newest 2026-10-29 at $19,200
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Fletchling #30
+`fletchling-japanese-pokekyun-collection-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/5cd223bc-7a63-4d52-a7e2-490e1deffb6d/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-06 at $130
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Jirachi #15
+`jirachi-japanese-pokekyun-collection-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/f49d6979-f04c-4b89-99b7-0abccdd46591/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $246
+- **PSA 8**: 1 sale, newest 2026-10-30 at $120
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Pikachu #010
+`pikachu-japanese-pokekyun-collection-1st-edition-10` · checked 2026-12-22 · https://alt.xyz/itm/382307ba-ac6f-4141-b1f7-a59e5f12fd85/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-18 at $3,299
+- **PSA 9**: 6 sales, newest 2026-12-13 at $916
+- **PSA 8**: 1 sale, newest 2026-11-15 at $812
+- **PSA 3**: 1 sale, newest 2026-10-15 at $510
+- **BGS 9**: 1 sale, newest 2026-10-04 at $810
+- **BBlack Label 10**: 1 sale, newest 2026-10-29 at $32,326
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #025
+`sylveon-ex-japanese-pokekyun-collection-1st-edition-25` · checked 2026-12-22 · https://alt.xyz/itm/b44a2218-f5a4-42ef-944e-c4a430a685e1/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $610
+- **PSA 9**: 3 sales, newest 2026-11-19 at $200
+- **PSA 8**: 1 sale, newest 2026-10-26 at $191
+- **PSA 7**: 1 sale, newest 2026-12-15 at $220
+- **BGS 10**: 1 sale, newest 2026-09-28 at $809
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Yveltal #18
+`yveltal-japanese-pokekyun-collection-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/a774a19a-ac57-4bd5-87ea-6c875b0397dc/sold
+
+- **PSA 10**: 15 sales, newest 2026-11-24 at $120
+
+## 2016 Pokémon XY Pokeyun Collection Japanese 1st Edition Charmeleon #004
+`charmeleon-japanese-pokeyun-collection-1st-edition-4` · checked 2026-12-22 · https://alt.xyz/itm/d92dcad4-a8e8-4950-b6b7-06ba65d6f251/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $121
+
+## 2016 Pokémon XY Pokémon Center Pack Purchase Japanese Mega Rayquaza Ex #272XYP
+`mega-rayquaza-ex-japanese-center-pack-purchase-272` · checked 2026-12-22 · https://alt.xyz/itm/e0a24cc6-3287-4679-98ff-ae1b95df5749/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-21 at $810
+- **PSA 9**: 1 sale, newest 2026-11-27 at $208
+- **PSA 8**: 1 sale, newest 2026-10-04 at $118
+
+## 2016 Pokémon XY Promo 20th Anniversary Festa Battle Gym Badge Misty #XYP
+`gym-badge-misty-promo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/f26b0c15-60c7-49be-9684-33279c95dded/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-14 at $250
+
+## 2016 Pokémon XY Promo 20th Anniversary Festa Participation Prize Japanese Holo Pikachu #279
+`pikachu-japanese-20th-anniversary-festa-participation-prize-promo-holo-279` · checked 2026-12-22 · https://alt.xyz/itm/334a89a7-595a-440a-9c15-e76dd3de274d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-10 at $30,000
+- **PSA 9**: 3 sales, newest 2026-12-03 at $18,500
+- **BGS 9.5**: 1 sale, newest 2026-10-15 at $17,815
+
+## 2016 Pokémon XY Promo Card Gym Japanese Holo Absol #XYP
+`absol-japanese-card-gym-promo-holo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/ba31aef8-1519-4114-ac5e-59bda121adee/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-12 at $163
+- **PSA 9**: 1 sale, newest 2026-12-01 at $180
+- **CGC 10**: 1 sale, newest 2026-10-11 at $123
+
+## 2016 Pokémon XY Promo Game Art Collection Japanese Charizard Ex #276
+`charizard-ex-japanese-game-art-collection-promo-276` · checked 2026-12-22 · https://alt.xyz/itm/0cb79a2c-c810-4402-b7cf-e52d1b23746e/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $7,100
+- **PSA 9**: 5 sales, newest 2026-12-14 at $3,293
+- **PSA 8**: 4 sales, newest 2026-12-12 at $3,000
+- **PSA 7**: 1 sale, newest 2026-11-14 at $2,873
+- **PSA 6**: 1 sale, newest 2026-11-29 at $3,000
+- **PSA 5**: 1 sale, newest 2026-11-01 at $1,850
+- **CGC 10**: 2 sales, newest 2026-11-16 at $3,800
+
+## 2016 Pokémon XY Promo Ho-Oh Lugia Special Japanese Ho-Oh Break #225XYP
+`ho-oh-break-japanese-lugia-special-promo-225` · checked 2026-12-22 · https://alt.xyz/itm/2ab5daf0-e754-4bd6-a992-8f8b53f067bf/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-04 at $495
+
+## 2016 Pokémon XY Promo Japanese 20th Anniversary Special Pack Surfing Pikachu #264XYP
+`surfing-pikachu-japanese-promo-264` · checked 2026-12-22 · https://alt.xyz/itm/beeb8dc8-bf0c-4d0c-bc0b-36a1f40c02f0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $448
+- **PSA 9**: 1 sale, newest 2026-10-01 at $150
+- **PSA 8**: 1 sale, newest 2026-10-07 at $120
+
+## 2016 Pokémon XY Promo Japanese Campaign 20th Trade Please! #282XYP
+`trade-please-japanese-promo-282` · checked 2026-12-22 · https://alt.xyz/itm/c185b393-8731-454f-aceb-d442b526617f/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-20 at $398
+- **PSA 9**: 4 sales, newest 2026-12-11 at $234
+- **CGC 10**: 1 sale, newest 2026-11-16 at $195
+
+## 2016 Pokémon XY Promo Japanese Cracked Ice Pokémon Center Skytree Town Rayquaza #232XYP
+`rayquaza-japanese-promo-cracked-ice-232` · checked 2026-12-22 · https://alt.xyz/itm/ba188aad-c284-412f-b8b8-d4599e0cfafd/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,550
+- **PSA 9**: 16 sales, newest 2026-12-21 at $450
+- **PSA 8**: 10 sales, newest 2026-12-16 at $340
+- **PSA 7**: 2 sales, newest 2026-11-11 at $451
+- **PSA 6**: 4 sales, newest 2026-12-16 at $259
+- **PSA 5**: 3 sales, newest 2026-12-04 at $340
+- **PSA 4**: 1 sale, newest 2026-10-04 at $153
+- **CGC 10**: 2 sales, newest 2026-10-26 at $1,700
+- **CGC 9**: 2 sales, newest 2026-11-08 at $410
+- **CGC 8**: 1 sale, newest 2026-10-25 at $528
+
+## 2016 Pokémon XY Promo Japanese Daiichi Pan Pikachu #259
+`pikachu-japanese-promo-259` · checked 2026-12-22 · https://alt.xyz/itm/8e4161e8-4afc-4193-a790-8c3744b50f29/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-21 at $1,050
+- **PSA 9**: 2 sales, newest 2026-11-25 at $295
+
+## 2016 Pokémon XY Promo Japanese Ho-Oh and Lugia Special Set Totodile #226XYP
+`totodile-japanese-promo-226` · checked 2026-12-22 · https://alt.xyz/itm/ec6577aa-f263-45f4-afa2-dbd685b541bd/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $318
+
+## 2016 Pokémon XY Promo Japanese Let's Trade Please 20th Holo Charizard #280
+`charizard-japanese-promo-holo-280` · checked 2026-12-22 · https://alt.xyz/itm/135f38f3-93d9-4fd9-a35c-c50eadff6e82/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,230
+- **PSA 9**: 4 sales, newest 2026-11-29 at $642
+
+## 2016 Pokémon XY Promo Japanese Limited Edition B Cd Ash-Greninja Ex #290
+`ash-greninja-ex-japanese-promo-290` · checked 2026-12-22 · https://alt.xyz/itm/dfa343fc-81a8-43cf-875c-4ad3667b8527/sold
+
+- **PSA 10**: 10 sales, newest 2026-11-21 at $1,656
+- **PSA 9**: 2 sales, newest 2026-10-25 at $1,000
+- **PSA 4**: 1 sale, newest 2026-12-15 at $640
+- **CGC 8**: 1 sale, newest 2026-11-05 at $266
+- **CGC 6**: 1 sale, newest 2026-12-21 at $171
+
+## 2016 Pokémon XY Promo Japanese Pokémon Card Gym Holo Gym Badge Brock #XYP
+`gym-badge-brock-japanese-promo-holo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/82d24cf9-f134-418f-83d4-2396552dc5cc/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-12 at $750
+- **PSA 9**: 1 sale, newest 2026-12-06 at $142
+
+## 2016 Pokémon XY Promo Japanese Pokémon Center Ampharos #269XYP
+`ampharos-japanese-promo-269` · checked 2026-12-22 · https://alt.xyz/itm/09c0f5c0-9bec-46ca-ae56-64f64a345900/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-06 at $468
+- **PSA 9**: 2 sales, newest 2026-10-30 at $161
+
+## 2016 Pokémon XY Promo Japanese Pokémon Center Pikachu #206
+`pikachu-japanese-promo-206` · checked 2026-12-22 · https://alt.xyz/itm/ceafc6eb-b164-4c85-928e-c2e41f978244/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $470
+- **PSA 9**: 2 sales, newest 2026-10-29 at $159
+- **CGC 10**: 1 sale, newest 2026-10-11 at $222
+
+## 2016 Pokémon XY Promo Japanese Premium Champion Pack Jirachi #235XYP
+`jirachi-japanese-promo-235` · checked 2026-12-22 · https://alt.xyz/itm/a40fb45d-ac6f-4365-812d-afa64d2d079b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,558
+- **PSA 7**: 1 sale, newest 2026-12-13 at $810
+- **CGC 8.5**: 1 sale, newest 2026-11-13 at $811
+
+## 2016 Pokémon XY Promo Japanese Uniqlo Tshirt Campaign Charizard Ex #213XYP
+`charizard-ex-japanese-promo-213` · checked 2026-12-22 · https://alt.xyz/itm/aa44c87c-20d4-4cc9-958a-54a2c837eb51/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-18 at $862
+- **PSA 9**: 2 sales, newest 2026-12-12 at $193
+- **PSA 1**: 1 sale, newest 2026-11-07 at $125
+
+## 2016 Pokémon XY Promo Japanese Water Psychic Battle Strength Set Vaporeon Ex #194XYP
+`vaporeon-ex-japanese-promo-194` · checked 2026-12-22 · https://alt.xyz/itm/f508b81a-7ec9-40f7-9d5d-e377bbbe31ee/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-16 at $252
+
+## 2016 Pokémon XY Promo Mega Charizard Y Special Box Japanese Poncho Wearing Pikachu #208
+`poncho-wearing-pikachu-japanese-mega-charizard-special-box-promo-208` · checked 2026-12-22 · https://alt.xyz/itm/ffd62de7-2efa-4f99-8126-a477126a9dea/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $16,000
+- **PSA 9**: 6 sales, newest 2026-12-19 at $7,100
+- **PSA 8**: 1 sale, newest 2026-11-04 at $5,295
+- **PSA 3**: 1 sale, newest 2026-11-22 at $3,550
+- **PSA 2**: 1 sale, newest 2026-12-13 at $2,318
+- **BGS 10**: 5 sales, newest 2026-12-03 at $19,249
+- **BBlack Label 10**: 2 sales, newest 2026-10-08 at $75,200
+
+## 2016 Pokémon XY Promo Mythical Collection Meloetta #XY120
+`meloetta-promo-xy120` · checked 2026-12-22 · https://alt.xyz/itm/2a025d47-6529-49e1-ae1d-bef36adfe70a/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $11,818
+- **PSA 9**: 6 sales, newest 2026-12-19 at $213
+- **PSA 8**: 1 sale, newest 2026-12-13 at $275
+- **BGS 8.5**: 1 sale, newest 2026-10-06 at $650
+
+## 2016 Pokémon XY Promo Pokémon Center Kyoto Booster Pack Purchase Japanese Okuge-Sama and Maiko-Han Pikachu #221XYP
+`okuge-sama-and-maiko-han-pikachu-jp-center-kyoto-booster-pack-purchase-promo-221` · checked 2026-12-22 · https://alt.xyz/itm/0976892a-35b3-4bc3-9861-8b5e1b2be2b2/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-26 at $348
+- **BGS 10**: 1 sale, newest 2026-11-29 at $1,758
+
+## 2016 Pokémon XY Promo Special Box Japanese Holo Mario Pikachu #293
+`mario-pikachu-japanese-special-box-promo-holo-293` · checked 2026-12-22 · https://alt.xyz/itm/d3b1624b-5991-4888-874c-3c688a1d6f8c/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $7,098
+- **PSA 9**: 12 sales, newest 2026-12-20 at $4,392
+- **PSA 8**: 1 sale, newest 2026-10-11 at $3,600
+- **PSA 7**: 1 sale, newest 2026-10-31 at $3,401
+- **PSA 6**: 1 sale, newest 2026-10-05 at $2,325
+- **PSA 4**: 1 sale, newest 2026-11-24 at $2,325
+- **BGS 10**: 1 sale, newest 2026-11-07 at $9,408
+- **BBlack Label 10**: 1 sale, newest 2026-11-29 at $50,020
+
+## 2016 Pokémon XY Promo Special Box Japanese Mario Pikachu Holo Signed Charles Martinet #295XY-P
+`charles-martinet-japanese-special-box-promo-holo-295` · checked 2026-12-22 · https://alt.xyz/itm/6fde35ee-c67a-41f6-9b7e-51ccb757e982/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $6,092
+
+## 2016 Pokémon XY Promo World Champions 2016 Champions Festival #016
+`champions-festival-promo-16` · checked 2026-12-22 · https://alt.xyz/itm/03b4f735-b1e6-4c12-8dd6-306b8e89eca8/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $4,080
+
+## 2016 Pokémon XY Promo Worlds 16 - Top Thirty Two Champions Festival #XY176
+`champions-festival-promo-xy176` · checked 2026-12-22 · https://alt.xyz/itm/6f47d7c9-01b4-4472-82b1-1528e13605d0/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-22 at $720
+- **PSA 7**: 1 sale, newest 2026-12-17 at $813
+- **CGC 8**: 1 sale, newest 2026-10-28 at $830
+
+## 2016 Pokémon XY Promo Xerneas Ex #XY149
+`xerneas-ex-promo-xy149` · checked 2026-12-22 · https://alt.xyz/itm/3024d180-3338-41ef-bfeb-c5515da038f9/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $1,700
+- **PSA 9**: 3 sales, newest 2026-12-01 at $120
+
+## 2016 Pokémon XY Rayquaza Special Promo Japanese Rayquaza Poncho Wearing Pikachu Box Rayquaza Poncho Wearing Pikachu #231
+`rayquaza-poncho-wearing-pikachu-japanese-special-promo-231` · checked 2026-12-22 · https://alt.xyz/itm/eb8a91d6-e87a-4e92-8475-22332c7e8813/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $16,800
+- **PSA 9**: 12 sales, newest 2026-11-29 at $5,640
+- **PSA 8**: 7 sales, newest 2026-12-17 at $6,000
+- **PSA 7**: 1 sale, newest 2026-11-05 at $4,200
+- **PSA 6**: 1 sale, newest 2026-11-29 at $4,750
+- **PSA 2**: 1 sale, newest 2026-12-05 at $3,610
+- **PSA 1**: 1 sale, newest 2026-12-19 at $3,600
+- **CGC 10**: 2 sales, newest 2026-11-08 at $7,300
+- **CGC 9**: 1 sale, newest 2026-09-28 at $6,999
+- **BGS 10**: 3 sales, newest 2026-11-26 at $16,381
+- **BGS 9.5**: 3 sales, newest 2026-12-09 at $6,500
+- **BGS 9**: 1 sale, newest 2026-11-08 at $4,920
+- **BGS 8.5**: 1 sale, newest 2026-11-22 at $4,320
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $3,950
+
+## 2016 Pokémon XY Special Box Promo Japanese Rayquaza Poncho Wearing Pikachu Box Poncho Wearing Pikachu #230
+`poncho-wearing-pikachu-japanese-special-box-promo-230` · checked 2026-12-22 · https://alt.xyz/itm/8d4e51a1-115b-45c4-863c-8bddcabe4259/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $13,800
+- **PSA 9**: 16 sales, newest 2026-12-20 at $5,800
+- **PSA 8**: 7 sales, newest 2026-11-29 at $4,200
+- **PSA 6**: 1 sale, newest 2026-10-04 at $5,500
+- **CGC 10**: 3 sales, newest 2026-12-17 at $6,650
+- **CGC 9.5**: 1 sale, newest 2026-12-04 at $4,983
+- **BGS 10**: 2 sales, newest 2026-11-15 at $12,600
+- **BGS 9.5**: 3 sales, newest 2026-11-15 at $8,025
+- **BGS 8.5**: 1 sale, newest 2026-10-08 at $4,896
+
+## 2016 Pokémon XY Starter Pack Japanese Articuno #017
+`articuno-japanese-starter-pack-17` · checked 2026-12-22 · https://alt.xyz/itm/c003c7e7-1854-447b-a848-b7f889823829/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-13 at $449
+- **PSA 9**: 2 sales, newest 2026-10-20 at $141
+
+## 2016 Pokémon XY Starter Pack Japanese Charizard Ex #010
+`charizard-ex-japanese-starter-pack-10` · checked 2026-12-22 · https://alt.xyz/itm/408f5788-07cc-48ab-8c0c-ec07f6b60121/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $125
+
+## 2016 Pokémon XY Steam Siege 3rd Place Pokémon League Volcarona-Reverse Foil #15
+`volcarona-reverse-foil-steam-siege-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/c7f049e2-7934-4b92-a76a-7b6332472cf3/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $2,640
+
+## 2016 Pokémon XY Steam Siege Cosmos- 2017 Knock Out Collection Bisharp #64
+`bisharp-steam-siege-cosmos-64` · checked 2026-12-22 · https://alt.xyz/itm/f4507a3d-81fa-40a5-aefe-70d3a25bc9be/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-08 at $3,000
+- **PSA 9**: 8 sales, newest 2026-11-10 at $152
+- **CGC 10**: 2 sales, newest 2026-12-21 at $300
+
+## 2016 Pokémon XY Steam Siege Gardevoir Ex #111
+`gardevoir-ex-steam-siege-111` · checked 2026-12-22 · https://alt.xyz/itm/70335dbe-ecf9-43de-b596-73082f2fecd0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $660
+- **PSA 9**: 10 sales, newest 2026-12-07 at $200
+- **CGC 10**: 1 sale, newest 2026-10-25 at $204
+
+## 2016 Pokémon XY Steam Siege Gardevoir Ex #78
+`gardevoir-ex-steam-siege-78` · checked 2026-12-22 · https://alt.xyz/itm/58fdd98f-27c6-4fc1-9ddc-c848d3527b45/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-19 at $216
+
+## 2016 Pokémon XY Steam Siege Holo Ampharos #40
+`ampharos-steam-siege-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/116f6b7c-6575-49de-b99d-853845e5e1f6/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-08 at $2,000
+- **PSA 9**: 4 sales, newest 2026-12-07 at $129
+
+## 2016 Pokémon XY Steam Siege Holo Bisharp #64
+`bisharp-steam-siege-holo-64` · checked 2026-12-22 · https://alt.xyz/itm/5228b5b1-d12c-4fd5-9e52-0aea611f4096/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-11 at $2,025
+
+## 2016 Pokémon XY Steam Siege Holo Shiftry #11
+`shiftry-steam-siege-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/6e3f30aa-e57b-46d0-ae9b-6f43c625d1ae/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-06 at $1,468
+
+## 2016 Pokémon XY Steam Siege Holo Volcanion Ex #26
+`volcanion-ex-steam-siege-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/2f234b85-02f2-4d1f-872f-cb751da834a2/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-18 at $155
+
+## 2016 Pokémon XY Steam Siege Holo Xerneas #81
+`xerneas-steam-siege-holo-81` · checked 2026-12-22 · https://alt.xyz/itm/180f836d-0aca-4f25-9c9d-fb7ede15c86e/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-04 at $1,500
+
+## 2016 Pokémon XY Steam Siege Holo Xerneas Break #82
+`xerneas-break-steam-siege-holo-82` · checked 2026-12-22 · https://alt.xyz/itm/0b53f418-edae-4eb5-afed-fc129a55af73/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-02 at $675
+- **CGC 10**: 2 sales, newest 2026-11-24 at $128
+
+## 2016 Pokémon XY Steam Siege Hydreigon Break #87
+`hydreigon-break-steam-siege-87` · checked 2026-12-22 · https://alt.xyz/itm/110630c6-6259-4963-8daa-cd2eca98173d/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-19 at $600
+- **CGC 10**: 1 sale, newest 2026-10-14 at $124
+
+## 2016 Pokémon XY Steam Siege M Gardevoir Ex #112
+`m-gardevoir-ex-steam-siege-112` · checked 2026-12-22 · https://alt.xyz/itm/59bfbf55-943c-4c93-bf77-888f4a0042fd/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $395
+- **PSA 9**: 14 sales, newest 2026-12-02 at $150
+- **CGC 10**: 4 sales, newest 2026-11-22 at $162
+- **CGC 9**: 1 sale, newest 2026-10-09 at $125
+
+## 2016 Pokémon XY Steam Siege M Gardevoir Ex #79
+`m-gardevoir-ex-steam-siege-79` · checked 2026-12-22 · https://alt.xyz/itm/798c3f5d-d0aa-4999-a567-373ded350c2a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $196
+
+## 2016 Pokémon XY Steam Siege M Steelix Ex #109
+`m-steelix-ex-steam-siege-109` · checked 2026-12-22 · https://alt.xyz/itm/87e3e2ca-19d5-4048-889d-451bff4bf5b0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-15 at $393
+- **CGC 10**: 1 sale, newest 2026-10-17 at $200
+
+## 2016 Pokémon XY Steam Siege M Steelix Ex #68
+`m-steelix-ex-steam-siege-68` · checked 2026-12-22 · https://alt.xyz/itm/f8f277b5-c681-48c8-97c9-bcf27fae53c1/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-06 at $180
+
+## 2016 Pokémon XY Steam Siege Magearna Ex #110
+`magearna-ex-steam-siege-110` · checked 2026-12-22 · https://alt.xyz/itm/b17d6b9b-4950-4dca-a6a9-8d89b4252671/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-07 at $699
+
+## 2016 Pokémon XY Steam Siege Reverse Holo Azumarill #77
+`azumarill-steam-siege-reverse-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/d59f5e1f-d9bc-417b-94df-7a3422fd3218/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $3,416
+- **PSA 9**: 8 sales, newest 2026-12-14 at $202
+- **CGC 10**: 2 sales, newest 2026-12-15 at $250
+
+## 2016 Pokémon XY Steam Siege Reverse Holo Bisharp #64
+`bisharp-steam-siege-reverse-holo-64` · checked 2026-12-22 · https://alt.xyz/itm/a4fc1a18-6f4a-4f46-9034-f06dc274917e/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-02 at $2,500
+
+## 2016 Pokémon XY Steam Siege Reverse Holo Clawitzer Break #35
+`clawitzer-break-steam-siege-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/2cd8b3a4-e6bb-4e7b-a15a-a1a0d7ad95d8/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-15 at $560
+
+## 2016 Pokémon XY Steam Siege Reverse Holo Cobalion-Reverse Foil #74
+`cobalion-reverse-foil-steam-siege-reverse-holo-74` · checked 2026-12-22 · https://alt.xyz/itm/3dc87b0f-52c7-45ba-8d0c-7e9ca3262261/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-26 at $700
+
+## 2016 Pokémon XY Steam Siege Reverse Holo Nidoking #45
+`nidoking-steam-siege-reverse-holo-45` · checked 2026-12-22 · https://alt.xyz/itm/d612c754-67d6-49ad-96f1-60e4d7a15aac/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-08 at $120
+
+## 2016 Pokémon XY Steam Siege Reverse Holo Pyroar Break #24
+`pyroar-break-steam-siege-reverse-holo-24` · checked 2026-12-22 · https://alt.xyz/itm/eaa2d2cb-3ce5-41a1-9dc2-2e23ab9e5343/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-19 at $450
+
+## 2016 Pokémon XY Steam Siege Reverse Holo Volcarona #15
+`volcarona-steam-siege-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/277c9371-6c86-4f46-8e05-55d1f3e29f01/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $5,400
+
+## 2016 Pokémon XY Steam Siege Secret Rare Gardevoir Ex #116
+`gardevoir-ex-steam-siege-116` · checked 2026-12-22 · https://alt.xyz/itm/80def754-ec69-40e1-8b02-1326c8da7cb2/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $1,250
+- **PSA 9**: 16 sales, newest 2026-12-20 at $235
+- **PSA 8**: 11 sales, newest 2026-12-15 at $150
+- **PSA 7**: 1 sale, newest 2026-10-24 at $150
+- **PSA 6**: 1 sale, newest 2026-11-26 at $128
+- **PSA 1**: 1 sale, newest 2026-12-03 at $127
+- **CGC 10**: 6 sales, newest 2026-12-21 at $408
+- **CGC 9**: 9 sales, newest 2026-12-01 at $140
+- **CGC 8.5**: 2 sales, newest 2026-11-02 at $180
+
+## 2016 Pokémon XY Steam Siege Secret Volcanion Ex #115
+`volcanion-ex-steam-siege-115` · checked 2026-12-22 · https://alt.xyz/itm/add07842-1cec-4792-a3bc-526bd8c5ca11/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-10 at $712
+- **PSA 9**: 12 sales, newest 2026-12-01 at $130
+- **CGC 10**: 1 sale, newest 2026-10-04 at $146
+- **BGS 9.5**: 1 sale, newest 2026-10-12 at $200
+
+## 2016 Pokémon XY Steam Siege Steelix Ex #108
+`steelix-ex-steam-siege-108` · checked 2026-12-22 · https://alt.xyz/itm/ded6f9ca-74ae-4b4d-80eb-5581e17587df/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $642
+- **PSA 9**: 16 sales, newest 2026-12-06 at $120
+- **PSA 1**: 3 sales, newest 2026-11-19 at $155
+- **CGC 10**: 5 sales, newest 2026-11-16 at $150
+- **SGC 10**: 1 sale, newest 2026-10-12 at $299
+
+## 2016 Pokémon XY Steam Siege Talonflame Break #21
+`talonflame-break-steam-siege-21` · checked 2026-12-22 · https://alt.xyz/itm/337d8a79-935b-4d46-a658-c830219ec3f6/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-19 at $450
+- **CGC 10**: 1 sale, newest 2026-10-16 at $249
+
+## 2016 Pokémon XY Steam Siege Volcanion Ex #107
+`volcanion-ex-steam-siege-107` · checked 2026-12-22 · https://alt.xyz/itm/ce9c047f-a353-4598-bfe8-9bf4196121cd/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-04 at $500
+- **PSA 9**: 2 sales, newest 2026-12-06 at $160
+- **CGC 10**: 1 sale, newest 2026-10-03 at $180
+
+## 2016 Pokémon XY Steam Siege Yanmega Break #8
+`yanmega-break-steam-siege-8` · checked 2026-12-22 · https://alt.xyz/itm/b1c831fb-a1cd-434b-95d3-a1f4f86956eb/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-15 at $300
+
+## 2016 Pokémon XY Trainer Kit Half Deck Holo Pikachu Libre #30
+`pikachu-libre-trainer-kit-half-deck-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/9834e804-dd6f-4c7f-82f5-39cabece982d/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $7,600
+- **PSA 9**: 10 sales, newest 2026-12-06 at $800
+- **PSA 8**: 12 sales, newest 2026-12-21 at $226
+- **PSA 7**: 10 sales, newest 2026-12-19 at $150
+- **PSA 6**: 2 sales, newest 2026-11-03 at $125
+- **PSA 5**: 1 sale, newest 2026-10-21 at $118
+- **PSA 3**: 1 sale, newest 2026-10-18 at $135
+- **CGC 9**: 3 sales, newest 2026-10-25 at $450
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $167
+
+## 2016 Pokémon XY Volcanion Ex Special Jumbo Card Pack Magearna #268XYP
+`magearna-volcanion-ex-special-jumbo-card-pack-268` · checked 2026-12-22 · https://alt.xyz/itm/842684ff-23b6-4eb3-aa56-288bcfadd858/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-09 at $689
+- **PSA 9**: 1 sale, newest 2026-12-01 at $210
+- **PSA 8**: 1 sale, newest 2026-11-09 at $170
+
+## 2016 Pokémon Xy-P Black Star Promo Japanese Pokémon Art Collection Issue Insert Charizard Ex #276XYP
+`charizard-ex-japanese-p-star-promo-276` · checked 2026-12-22 · https://alt.xyz/itm/d0a2e70c-1c17-4b85-84eb-fc6a2570a701/sold
+
+- **BGS 9**: 2 sales, newest 2026-12-11 at $2,960
+
+## 2016 Premium Champion Pack - Cp4 Japanese Mewtwo Ex #52
+`mewtwo-ex-japanese-premium-champion-pack-cp4-52` · checked 2026-12-22 · https://alt.xyz/itm/cd842e60-3d31-410d-8cb9-de1c96477fe1/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-17 at $146
+- **PSA 9**: 1 sale, newest 2026-12-03 at $210
+
+## 2016 Star Pokémon Card Game Xy-P Black Promos Japanese Luigi Pikachu Stamp [Mario Pikachu]/(Luigi Pikachu Special Box) #295XYP
+`luigi-pikachu-stamp-mario-pikachu-luigi-pikachu-special-box-jp-star-promo-295` · checked 2026-12-22 · https://alt.xyz/itm/2c1dec69-39e7-4507-8d5a-3992ec346e08/sold
+
+- **BBlack Label 10**: 1 sale, newest 2026-11-29 at $40,260
+- **BGS 7.5**: 1 sale, newest 2026-10-01 at $200
+
+## 2016 Star Pokémon Card Game Xy-P Black Promos Japanese Poncho-Wearing Pikachu/(Special Box: Rayquaza Poncho-Wearing Pikachu) #231XYP
+`poncho-wearing-pikachu-special-box-rayquaza-poncho-wearing-pikachu-jp-star-promo` · checked 2026-12-22 · https://alt.xyz/itm/66904a64-3726-4899-9623-9aa81f88c63e/sold
+
+- **BGS 10**: 1 sale, newest 2026-11-22 at $15,128
+- **BGS 9**: 3 sales, newest 2026-10-25 at $4,920
+
+## 2016 Starter Pack - 20th Japanese M Blastoise Ex #74
+`m-blastoise-ex-japanese-starter-pack-20th-74` · checked 2026-12-22 · https://alt.xyz/itm/5841455c-2845-4d98-8806-a7bcc1a938be/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-14 at $224
+
+## 2016 Steam Siege English Magearna Ex #75
+`magearna-ex-steam-siege-75` · checked 2026-12-22 · https://alt.xyz/itm/77100a07-d3f7-45d6-a6f3-412b90c7c51e/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-14 at $350
+
+## 2016 Strong?Cute Pikachu 2 - Japanese Pokémon Center Purchase Mega Lucario Poncho Pikachu
+`mega-lucario-poncho-pikachu-japanese-strong-cute-2` · checked 2026-12-22 · https://alt.xyz/itm/e87e337d-bfb5-4645-9059-d2c06ed6cebe/sold
+
+- **CGC 10**: 1 sale, newest 2026-12-20 at $186
+- **CGC 9**: 1 sale, newest 2026-12-20 at $120
+
+## 2016 Sun & Moon Promos Japanese Toys "R" US Sm Gx Starter Pikachu #8
+`pikachu-japanese-promo-8` · checked 2026-12-22 · https://alt.xyz/itm/c0fd35e6-487a-4abf-b85e-9ffb03f43a09/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $890
+
+## 2016 World Championship Decks English Black Dragon Shuntu Sadahiro Darkrai Ex
+`darkrai-ex-world-championship-decks` · checked 2026-12-22 · https://alt.xyz/itm/0956cd0f-efed-49e3-b017-e0ee27454a4f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $2,070
+
+## 2016 XY & XY Break Promo Japanese Corocoro Ichiban! February 2016 Suicune #205
+`suicune-japanese-break-promo-205` · checked 2026-12-22 · https://alt.xyz/itm/f918aa0e-c619-4a91-880c-76313f065ed7/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $1,710
+- **CGC 10**: 1 sale, newest 2026-12-16 at $159
+- **CGC 8.5**: 1 sale, newest 2026-09-24 at $350
+
+## 2016 XY & XY Break Promo Japanese Double Mega Break Set: M Aerodactyl-Ex + M Mawile-Ex + Luxra M Mawile Ex #186
+`m-mawile-ex-japanese-break-promo-186` · checked 2026-12-22 · https://alt.xyz/itm/4a805cb4-2646-435f-ba69-21b592b9b9eb/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-01 at $121
+
+## 2016 XY & XY Break Promo Japanese Gym Karen Night Battle Prize Karen #256
+`karen-japanese-break-promo-256` · checked 2026-12-22 · https://alt.xyz/itm/da6f0a40-2d3c-4ca3-8e3d-32e809b87334/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-26 at $220
+
+## 2016 XY & XY Break Promo Japanese Ho-Oh + Lugia Special Set Cyndaquil #223
+`cyndaquil-japanese-break-promo-223` · checked 2026-12-22 · https://alt.xyz/itm/823fff8e-e046-4990-b0f7-5ad2604762cc/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $1,000
+- **PSA 8**: 1 sale, newest 2026-10-25 at $120
+
+## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Froakie #167
+`froakie-japanese-break-promo-167` · checked 2026-12-22 · https://alt.xyz/itm/6e2ff490-1f14-434e-af5d-32d0921deef2/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $126
+
+## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Vivillon #165
+`vivillon-japanese-break-promo-165` · checked 2026-12-22 · https://alt.xyz/itm/38dd04ed-fa86-4dd1-95d7-ee7665e89e1a/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-15 at $180
+
+## 2016 XY & XY Break Promo Japanese Pokémon Center Awakening Psychic King Booster Pack Purchase Alakazam Spirit Link #229
+`alakazam-spirit-link-japanese-break-promo-229` · checked 2026-12-22 · https://alt.xyz/itm/1cdfb3d6-da8a-4bd1-bc12-a5f756256578/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-19 at $225
+
+## 2016 XY & XY Break Promo Japanese September 2016 Corocoro Ichiban! Salamence #253
+`salamence-japanese-break-promo-253` · checked 2026-12-22 · https://alt.xyz/itm/58daddb0-d093-4486-83b9-c1a25af90406/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-30 at $450
+
+## 2016 XY & XY Break Promo Japanese World Hobby Fair Winter 2016 Ash-Greninja Ex #218
+`ash-greninja-ex-japanese-break-promo-218` · checked 2026-12-22 · https://alt.xyz/itm/0c37f0d7-7da1-4006-ac23-4037aee83371/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-09 at $350
+- **PSA 9**: 2 sales, newest 2026-12-21 at $150
+
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Rayquaza Ex #034
+`rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34` · checked 2026-12-22 · https://alt.xyz/itm/5a10ea32-af96-49dd-8aa9-bfee1bf61de6/sold
+
+- **PSA 10**: 10 sales, newest 2026-11-29 at $405
+- **PSA 9**: 1 sale, newest 2026-12-12 at $150
+- **CGC 10**: 1 sale, newest 2026-12-07 at $279
+
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Suicune #010
+`suicune-japanese-break-mythical-legendary-dream-shine-collection-10` · checked 2026-12-22 · https://alt.xyz/itm/8d00a1d0-3b69-4213-8223-5060134da531/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-07 at $145
+- **CGC 8**: 1 sale, newest 2026-11-19 at $120
+- **CGC 6**: 1 sale, newest 2026-11-17 at $124
+
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Volcanion #009
+`volcanion-japanese-break-mythical-legendary-dream-shine-collection-9` · checked 2026-12-22 · https://alt.xyz/itm/f25b971d-58c4-4d95-a314-c20b8cba8395/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-13 at $175
+
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Xerneas #032
+`xerneas-japanese-break-mythical-legendary-dream-shine-collection-32` · checked 2026-12-22 · https://alt.xyz/itm/43a108fe-26fc-41ce-964d-2151ca730e8a/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-15 at $150
+
+## 2016 XY Break Pokekyun Collection 1st Edition Japanese Gulpin #14
+`gulpin-japanese-break-pokekyun-collection-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/dd4f04f9-f9f0-414a-9ca1-731f77faaa30/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-19 at $135
+
+## 2016 XY Break Premium Champion Pack Japanese Gengar Spirit Link #111
+`gengar-spirit-link-japanese-break-premium-champion-pack-111` · checked 2026-12-22 · https://alt.xyz/itm/65467f86-a0d9-40c0-b614-31399172883b/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-20 at $121
+
+## 2016 XY Break Premium Champion Pack Japanese Mewtwo Spirit Link #114
+`mewtwo-spirit-link-japanese-break-premium-champion-pack-114` · checked 2026-12-22 · https://alt.xyz/itm/0bb79e45-8559-47cc-ac14-e43bd85a8a8b/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $285
+
+## 2016 XY Fates Collide Promos Regirock Ex #43a
+`regirock-ex-fates-collide-promo-43` · checked 2026-12-22 · https://alt.xyz/itm/4d72b585-91c0-4476-9fcc-69c5b0d743bd/sold
+
+- **PSA 9**: 4 sales, newest 2026-10-24 at $200
 
 ## 2017 Pokémon Japanese SM Promo Center Tohoku Reopening Tohoku's Pikachu #88
 `tohoku-reopening-pikachu-promo-center-88` · checked 2026-12-16 · https://alt.xyz/itm/70ab2c0c-2058-48cb-b557-0d8a08473708/sold

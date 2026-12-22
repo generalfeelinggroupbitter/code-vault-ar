@@ -1,0 +1,46 @@
+{
+ "id": "double-colorless-energy-evolutions-reverse-holo-90",
+ "name": "2016 Pokémon XY Evolutions Reverse Holo Top 8 North America Championship Double Colorless Energy #90",
+ "game": "pokemon",
+ "match": [
+  "DOUBLE COLORLESS ENERGY",
+  "EVOLUTIONS",
+  "90"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC 9",
+   "usd": 750,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 8",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 1700,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2b5b6f8e-2ada-4407-8608-8f9edb67b8ee/sold",
+  "https://alt.xyz/itm/22644eb6-9364-4cc4-b3a4-5019a516c62a/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

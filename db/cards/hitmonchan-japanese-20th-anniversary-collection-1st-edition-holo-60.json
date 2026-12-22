@@ -1,0 +1,45 @@
+{
+ "id": "hitmonchan-japanese-20th-anniversary-collection-1st-edition-holo-60",
+ "name": "2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Hitmonchan #60",
+ "game": "pokemon",
+ "match": [
+  "HITMONCHAN",
+  "20TH ANNIVERSARY COLLECTION",
+  "60"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 184,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ccc819de-28a2-4a24-b859-ddb82609eca7/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

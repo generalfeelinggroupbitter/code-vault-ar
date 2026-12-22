@@ -1,0 +1,39 @@
+{
+ "id": "meloetta-star-mythical-collection-portuguese-promo-xy120",
+ "name": "2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Meloetta Portuguese Meloetta #XY120",
+ "game": "pokemon",
+ "match": [
+  "MELOETTA",
+  "STAR MYTHICAL COLLECTION PORTUGUESE",
+  "XY120"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 4120,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 1260,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/66f0250e-7272-49af-83e7-087841986054/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

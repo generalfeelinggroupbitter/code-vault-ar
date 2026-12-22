@@ -1,0 +1,43 @@
+{
+ "id": "megagardevoir-ex-rr-japanese-break-pokekyun-collection-1st-edition-20",
+ "name": "2016 Pokémon XY Break Pokekyun Collection 1st Edition Japanese Megagardevoir Ex Rr #20",
+ "game": "pokemon",
+ "match": [
+  "MEGAGARDEVOIR EX RR",
+  "BREAK POKEKYUN COLLECTION",
+  "20"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "BGS 9.5",
+   "usd": 575,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "BGS 9.5",
+   "usd": 288,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "BGS 10",
+   "usd": 965,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8121d26f-e93d-4132-b386-6c4ae8553d61/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "umbreon-ex-japanese-awakening-psychic-king-42",
+ "name": "2016 Pokémon Awakening Psychic King Japanese Umbreon Ex #42",
+ "game": "pokemon",
+ "match": [
+  "UMBREON EX",
+  "AWAKENING PSYCHIC KING",
+  "42"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 1260,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 750,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/75f49468-a32a-49ce-84cc-7199076f5efe/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

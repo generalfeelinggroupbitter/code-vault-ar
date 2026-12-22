@@ -1,0 +1,38 @@
+{
+ "id": "queen-of-clubs-playing-cards-maiko-pikachu-okuge-pikachu",
+ "name": "2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Queen of Clubs",
+ "game": "pokemon",
+ "match": [
+  "QUEEN OF CLUBS",
+  "PLAYING CARDS MAIKO PIKACHU OKUGE PIKACHU"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 218,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 204,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/91e79359-9f49-4484-9ef2-ac7032e64169/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

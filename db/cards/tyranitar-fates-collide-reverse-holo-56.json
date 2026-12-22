@@ -1,0 +1,39 @@
+{
+ "id": "tyranitar-fates-collide-reverse-holo-56",
+ "name": "2016 Pokémon XY Fates Collide Reverse Holo Tyranitar #56",
+ "game": "pokemon",
+ "match": [
+  "TYRANITAR",
+  "FATES COLLIDE",
+  "56"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 2700,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 8",
+   "usd": 179,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/442fb5c8-d371-4ee1-a590-0fc197d4134e/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

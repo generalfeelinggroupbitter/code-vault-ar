@@ -1,0 +1,38 @@
+{
+ "id": "darkrai-ex-world-championship-decks",
+ "name": "2016 World Championship Decks English Black Dragon Shuntu Sadahiro Darkrai Ex",
+ "game": "pokemon",
+ "match": [
+  "DARKRAI EX",
+  "WORLD CHAMPIONSHIP DECKS"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 2070,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0956cd0f-efed-49e3-b017-e0ee27454a4f/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

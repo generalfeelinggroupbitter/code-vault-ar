@@ -1,0 +1,39 @@
+{
+ "id": "gyarados-spirit-link-breakpoint-101",
+ "name": "2016 Pokémon XY Breakpoint Gyarados Spirit Link #101",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS SPIRIT LINK",
+  "BREAKPOINT",
+  "101"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 288,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 312,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/97b5655e-2c75-4a85-ba0c-435f5ac1bddf/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

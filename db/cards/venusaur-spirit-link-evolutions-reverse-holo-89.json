@@ -1,0 +1,39 @@
+{
+ "id": "venusaur-spirit-link-evolutions-reverse-holo-89",
+ "name": "2016 Pokémon XY Evolutions Reverse Holo Venusaur Spirit Link #89",
+ "game": "pokemon",
+ "match": [
+  "VENUSAUR SPIRIT LINK",
+  "EVOLUTIONS",
+  "89"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 336,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9e5639b8-64aa-48c8-9279-04e429738335/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

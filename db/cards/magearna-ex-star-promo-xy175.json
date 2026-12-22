@@ -1,0 +1,39 @@
+{
+ "id": "magearna-ex-star-promo-xy175",
+ "name": "2016 Pokémon XY Black Star Promo Battle Heart Tins Magearna Ex #XY175",
+ "game": "pokemon",
+ "match": [
+  "MAGEARNA EX",
+  "STAR",
+  "XY175"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "CGC 10",
+   "usd": 252,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1bbd7bc4-21bb-4b51-8ea8-8d2fabbce6a0/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

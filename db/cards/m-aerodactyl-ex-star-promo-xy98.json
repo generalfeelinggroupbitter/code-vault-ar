@@ -1,0 +1,39 @@
+{
+ "id": "m-aerodactyl-ex-star-promo-xy98",
+ "name": "2016 Black Star Promos - XY English Mega Aerodactyl-Ex Premium Collection M Aerodactyl Ex #XY98",
+ "game": "pokemon",
+ "match": [
+  "M AERODACTYL EX",
+  "STAR",
+  "XY98"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 552,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c7461f66-2eeb-4bec-b0bd-10ac382dd4b4/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "volcarona-reverse-foil-steam-siege-reverse-holo-15",
+ "name": "2016 Pokémon XY Steam Siege 3rd Place Pokémon League Volcarona-Reverse Foil #15",
+ "game": "pokemon",
+ "match": [
+  "VOLCARONA REVERSE FOIL",
+  "STEAM SIEGE",
+  "15"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 2640,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 2760,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c7f049e2-7934-4b92-a76a-7b6332472cf3/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

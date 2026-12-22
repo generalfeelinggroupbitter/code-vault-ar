@@ -1,0 +1,40 @@
+{
+ "id": "suicune-holo-breakpoint-cosmos-holo-30",
+ "name": "2016 Pokémon XY Breakpoint Cosmos Sun & Moon Guardians Rising Blister Suicune-Holo #30",
+ "game": "pokemon",
+ "match": [
+  "SUICUNE HOLO",
+  "BREAKPOINT",
+  "30"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 8",
+   "usd": 173,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-11",
+   "g": "PSA 9",
+   "usd": 839,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ec6dba87-efbe-426c-b044-f889ed709d68/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

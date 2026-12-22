@@ -1,0 +1,43 @@
+{
+ "id": "suicune-japanese-break-promo-205",
+ "name": "2016 XY & XY Break Promo Japanese Corocoro Ichiban! February 2016 Suicune #205",
+ "game": "pokemon",
+ "match": [
+  "SUICUNE",
+  "BREAK",
+  "205"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "CGC 10",
+   "usd": 159,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 1710,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "CGC 8.5",
+   "usd": 350,
+   "v": "Alt-reported Heritage (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f918aa0e-c619-4a91-880c-76313f065ed7/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

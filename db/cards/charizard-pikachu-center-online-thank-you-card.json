@@ -1,0 +1,38 @@
+{
+ "id": "charizard-pikachu-center-online-thank-you-card",
+ "name": "2016 Pokémon Center Online Pikachu Thank You Card Charizard/Pikachu",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD PIKACHU",
+  "CENTER ONLINE THANK YOU CARD"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 202,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

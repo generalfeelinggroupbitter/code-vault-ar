@@ -1,0 +1,37 @@
+{
+ "id": "ampharos-japanese-cruel-traitor-1st-edition-19",
+ "name": "2016 Pokémon Japanese XY Cruel Traitor 1st Edition Ampharos #19",
+ "game": "pokemon",
+ "match": [
+  "AMPHAROS",
+  "CRUEL TRAITOR",
+  "19"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8625bd00-5d7c-49f3-a76c-c2815bf7f7b4/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

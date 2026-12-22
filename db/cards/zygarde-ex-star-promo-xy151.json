@@ -1,0 +1,39 @@
+{
+ "id": "zygarde-ex-star-promo-xy151",
+ "name": "2016 Pokémon XY Black Star Promo Shiny Kalos Tins Zygarde Ex #XY151",
+ "game": "pokemon",
+ "match": [
+  "ZYGARDE EX",
+  "STAR",
+  "XY151"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 770,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/eb2460c0-616a-4a85-b348-1728ce435567/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

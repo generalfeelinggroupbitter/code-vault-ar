@@ -1,0 +1,46 @@
+{
+ "id": "umbreon-star-portuguese-promo-cosmos-holo-xy96",
+ "name": "2016 Pokémon XY Black Star Promo Portuguese Breakpoint 3 Pack Cosmos Holo Umbreon #XY96",
+ "game": "pokemon",
+ "match": [
+  "UMBREON",
+  "STAR PORTUGUESE",
+  "XY96"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 5506,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 698,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 1525,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4ad26cd5-c9c7-4a38-8058-7c95e0c3db9c/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}

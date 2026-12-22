@@ -1,0 +1,43 @@
+{
+ "id": "fletchling-japanese-pokekyun-collection-1st-edition-30",
+ "name": "2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Fletchling #30",
+ "game": "pokemon",
+ "match": [
+  "FLETCHLING",
+  "POKEKYUN COLLECTION",
+  "30"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5cd223bc-7a63-4d52-a7e2-490e1deffb6d/sold"
+ ],
+ "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
+ "asOf": "2026-12-22"
+}
