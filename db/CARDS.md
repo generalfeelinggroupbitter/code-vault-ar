@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474551 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474607 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94486,10 +94486,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-16 at $77
 
 ## 2015 Breakthrough English Cr. Ice Holo Burning Spark Theme Deck Raichu #49
-`raichu-breakthrough-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/c8ebacd3-4032-4bb6-8a02-b06fc6c8acae/sold
+`raichu-breakthrough-holo-49` · checked 2026-12-22 · https://alt.xyz/itm/c8ebacd3-4032-4bb6-8a02-b06fc6c8acae/sold, https://alt.xyz/itm/0a5aa802-bfac-4b8e-838a-2187dde0f817/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-05 at $240
-- **PSA 7**: 2 sales, newest 2026-11-07 at $250
+- **PSA 10**: 2 sales, newest 2022-07-17 at $107
+- **PSA 9**: 10 sales, newest 2026-08-26 at $150
+- **PSA 8**: 13 sales, newest 2026-11-05 at $240
+- **PSA 7**: 9 sales, newest 2026-11-07 at $250
+- **PSA 6**: 5 sales, newest 2026-12-06 at $35
+- **PSA 5**: 1 sale, newest 2026-05-20 at $33
+- **PSA 2**: 1 sale, newest 2025-05-13 at $9
+- **CGC 9.5**: 1 sale, newest 2025-07-03 at $35
+- **CGC 9**: 3 sales, newest 2026-12-05 at $25
+- **CGC 8.5**: 2 sales, newest 2026-10-08 at $45
+- **CGC 8**: 2 sales, newest 2026-11-29 at $49
+- **CGC 5**: 2 sales, newest 2026-08-30 at $6
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $6
+- **PSA 4.5**: 1 sale, newest 2021-06-28 at $11
+- **SGC 6**: 1 sale, newest 2024-01-07 at $6
+- **SGC 8**: 1 sale, newest 2024-07-31 at $23
 
 ## 2015 Breakthrough English Holo Typhlosion #20
 `typhlosion-breakthrough-holo-20` · checked 2026-12-22 · https://alt.xyz/itm/1c112415-b150-46d5-882a-b57843486bfd/sold, https://alt.xyz/itm/696b8603-a4b2-4ac9-8f54-752fdfe72541/sold
@@ -95859,9 +95873,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-10-06 at $84
 
 ## 2015 Pokémon Japanese XY Rage of the Broken Heavens M Scizor Ex #58
-`m-scizor-ex-japanese-rage-of-broken-heavens-58` · checked 2026-12-20 · https://alt.xyz/itm/d5f01b3c-cdb3-4d3c-a635-c7a0169a179e/sold
+`m-scizor-ex-japanese-rage-of-broken-heavens-58` · checked 2026-12-22 · https://alt.xyz/itm/d5f01b3c-cdb3-4d3c-a635-c7a0169a179e/sold, https://alt.xyz/itm/960e3386-541b-4175-b489-5a56e30a8ecb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $152
+- **PSA 10**: 4 sales, newest 2026-12-19 at $152
+- **PSA 9**: 2 sales, newest 2026-10-18 at $38
 
 ## 2015 Pokémon Japanese XY Red Flash 1st Edition Doduo #49
 `doduo-japanese-red-flash-1st-edition-49` · checked 2026-12-20 · https://alt.xyz/itm/29d0ff0c-7cf6-4597-b637-8af94dbd3622/sold
