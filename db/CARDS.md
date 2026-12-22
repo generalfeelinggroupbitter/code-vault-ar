@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 517605 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 517992 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107569,21 +107569,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-01 at $150
 
 ## 2016 Pokémon XY Evolutions M Charizard Ex #101
-`m-charizard-ex-evolutions-101` · checked 2026-12-22 · https://alt.xyz/itm/9b0acc00-5379-498f-b82f-2e2ba379f07d/sold
+`m-charizard-ex-evolutions-101` · checked 2026-12-23 · https://alt.xyz/itm/9b0acc00-5379-498f-b82f-2e2ba379f07d/sold, https://alt.xyz/itm/5e3beff7-a33b-4b53-8fb0-7a915e6ab58c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $547
-- **PSA 9**: 16 sales, newest 2026-12-21 at $140
-- **PSA 8**: 16 sales, newest 2026-12-07 at $116
-- **PSA 7**: 4 sales, newest 2026-12-02 at $130
-- **PSA 1**: 1 sale, newest 2026-11-19 at $150
-- **CGC 10**: 16 sales, newest 2026-12-20 at $222
-- **CGC 9**: 8 sales, newest 2026-12-16 at $120
-- **CGC 8.5**: 1 sale, newest 2026-11-03 at $123
-- **BGS 9.5**: 3 sales, newest 2026-11-01 at $327
-- **BGS 9**: 2 sales, newest 2026-12-09 at $142
-- **BGS 8.5**: 2 sales, newest 2026-10-15 at $120
-- **BGS 8**: 1 sale, newest 2026-10-22 at $120
-- **SGC 9.5**: 1 sale, newest 2026-10-07 at $200
+- **PSA 10**: 13 sales, newest 2026-12-22 at $504
+- **PSA 9**: 11 sales, newest 2026-12-21 at $140
+- **PSA 8**: 15 sales, newest 2026-12-21 at $110
+- **PSA 7**: 15 sales, newest 2026-12-02 at $130
+- **PSA 6**: 15 sales, newest 2026-11-22 at $74
+- **PSA 5**: 16 sales, newest 2026-12-17 at $71
+- **PSA 4**: 15 sales, newest 2026-11-10 at $103
+- **PSA 3**: 11 sales, newest 2026-10-17 at $100
+- **PSA 2**: 7 sales, newest 2026-11-08 at $42
+- **PSA 1**: 13 sales, newest 2026-11-23 at $115
+- **CGC 10**: 14 sales, newest 2026-12-16 at $260
+- **CGC 9.5**: 16 sales, newest 2026-05-03 at $300
+- **CGC 9**: 15 sales, newest 2026-12-16 at $120
+- **CGC 8.5**: 14 sales, newest 2026-12-13 at $82
+- **CGC 8**: 16 sales, newest 2026-11-05 at $90
+- **CGC 7**: 3 sales, newest 2026-06-14 at $124
+- **BGS 10**: 14 sales, newest 2026-09-19 at $1,800
+- **BGS 9.5**: 13 sales, newest 2026-11-01 at $327
+- **BGS 9**: 16 sales, newest 2026-12-09 at $142
+- **BGS 8.5**: 16 sales, newest 2026-12-17 at $89
+- **BGS 8**: 12 sales, newest 2026-10-22 at $120
+- **BGS 5**: 1 sale, newest 2022-05-09 at $25
+- **BGS 6**: 2 sales, newest 2025-11-10 at $71
+- **BGS 6.5**: 1 sale, newest 2025-07-18 at $35
+- **BGS 7**: 2 sales, newest 2026-10-27 at $68
+- **BGS 7.5**: 4 sales, newest 2026-10-15 at $55
+- **CGC 2**: 2 sales, newest 2026-11-05 at $60
+- **CGC 3**: 1 sale, newest 2025-08-20 at $70
+- **CGC 4**: 2 sales, newest 2026-12-06 at $12
+- **CGC 4.5**: 1 sale, newest 2024-10-06 at $24
+- **CGC 5**: 3 sales, newest 2026-07-19 at $55
+- **CGC 5.5**: 3 sales, newest 2026-09-22 at $149
+- **CGC 6**: 3 sales, newest 2026-05-14 at $75
+- **CGC 6.5**: 3 sales, newest 2026-04-12 at $49
+- **CGC 7.5**: 15 sales, newest 2026-08-10 at $135
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $49
+- **CGC Pristine 10**: 16 sales, newest 2026-12-12 at $688
+- **PSA 8.5**: 6 sales, newest 2026-06-25 at $157
+- **PSA Authentic**: 1 sale, newest 2026-04-25 at $120
+- **SGC 10**: 15 sales, newest 2026-08-09 at $300
+- **SGC 6**: 3 sales, newest 2025-07-10 at $55
+- **SGC 7**: 1 sale, newest 2025-06-15 at $79
+- **SGC 8**: 1 sale, newest 2023-03-09 at $35
+- **SGC 8.5**: 8 sales, newest 2026-12-06 at $77
+- **SGC 9**: 14 sales, newest 2026-07-05 at $115
+- **SGC 9.5**: 16 sales, newest 2026-10-07 at $200
+- **TAG**: 1 sale, newest 2026-04-30 at $119
 
 ## 2016 Pokémon XY Evolutions M Charizard Ex #13
 `m-charizard-ex-evolutions-13` · checked 2026-12-23 · https://alt.xyz/itm/9eac3fee-c522-4da8-b0ac-24ef317dac01/sold, https://alt.xyz/itm/b02ff143-af95-4ae7-bf7b-a0d3cee599e7/sold
@@ -110556,10 +110590,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 7 sales, newest 2026-06-14 at $6
 
 ## 2016 Pokémon XY Steam Siege Holo Xerneas Break #82
-`xerneas-break-steam-siege-holo-82` · checked 2026-12-22 · https://alt.xyz/itm/0b53f418-edae-4eb5-afed-fc129a55af73/sold
+`xerneas-break-steam-siege-holo-82` · checked 2026-12-23 · https://alt.xyz/itm/0b53f418-edae-4eb5-afed-fc129a55af73/sold, https://alt.xyz/itm/9a41876a-2825-47c7-a874-0a58004d8246/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-02 at $675
-- **CGC 10**: 2 sales, newest 2026-11-24 at $128
+- **PSA 10**: 16 sales, newest 2026-12-02 at $675
+- **PSA 9**: 15 sales, newest 2026-11-02 at $35
+- **PSA 8**: 15 sales, newest 2026-12-20 at $29
+- **PSA 7**: 1 sale, newest 2025-09-05 at $10
+- **PSA 6**: 3 sales, newest 2026-03-05 at $10
+- **CGC 10**: 9 sales, newest 2026-11-24 at $128
+- **CGC 9**: 8 sales, newest 2026-05-30 at $13
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $10
+- **CGC 8**: 3 sales, newest 2026-10-05 at $18
+- **CGC 5**: 1 sale, newest 2026-11-29 at $7
+- **CGC 6**: 1 sale, newest 2025-11-19 at $10
 
 ## 2016 Pokémon XY Steam Siege Hydreigon Break #87
 `hydreigon-break-steam-siege-87` · checked 2026-12-23 · https://alt.xyz/itm/110630c6-6259-4963-8daa-cd2eca98173d/sold, https://alt.xyz/itm/fc71b70c-eef4-4734-809e-ef746523a946/sold

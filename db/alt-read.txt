@@ -13141,3 +13141,5 @@ m-alakazam-ex-fates-collide-26 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (
 pyroar-break-steam-siege-reverse-holo-24 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 22 grades
 yveltal-break-steam-siege-66 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 22 grades
 luxray-break-breakpoint-47 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
+xerneas-break-steam-siege-holo-82 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 20 grades
+m-charizard-ex-evolutions-101 | ONEREAD-DONE | 2026-12-23 | replaced 87 sales (last 12 months + Alt's span per grade) with 408 from Alt; pop 50 grades
