@@ -12741,3 +12741,5 @@ magnezone-japanese-giratina-vs-dialga-1st-edition-3 | ONEREAD-DONE | 2026-12-22 
 cherubi-stormfront-reverse-holo-56 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 10 grades
 milotic-supreme-victors-staff-prerelease-70 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 13 grades
 pikachu-japanese-promo-holo-16 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 7 grades
+drifblim-fb-supreme-victors-holo-3 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
+arceus-platinum-holo-ar5 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 166 from Alt; pop 34 grades
