@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 497354 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 497451 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103575,14 +103575,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-08 at $235
 
 ## 2016 Pokémon Generations Promo Toys R US Pikachu #26
-`pikachu-generations-promo-26` · checked 2026-12-22 · https://alt.xyz/itm/3f970c3e-6617-475f-b5a3-34ac3ece92ce/sold
+`pikachu-generations-promo-26` · checked 2026-12-23 · https://alt.xyz/itm/3f970c3e-6617-475f-b5a3-34ac3ece92ce/sold, https://alt.xyz/itm/180ab023-8c64-4b1a-9879-514aa1685434/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $10,200
-- **PSA 9**: 11 sales, newest 2026-11-27 at $400
-- **PSA 8**: 16 sales, newest 2026-12-20 at $129
-- **PSA 7**: 3 sales, newest 2026-11-30 at $122
-- **BGS 9**: 1 sale, newest 2026-09-25 at $233
-- **BGS 8.5**: 1 sale, newest 2026-12-20 at $135
+- **PSA 10**: 15 sales, newest 2026-11-08 at $10,200
+- **PSA 9**: 16 sales, newest 2026-11-27 at $400
+- **PSA 8**: 16 sales, newest 2026-12-20 at $200
+- **PSA 7**: 16 sales, newest 2026-12-20 at $80
+- **PSA 6**: 16 sales, newest 2026-11-21 at $90
+- **PSA 5**: 5 sales, newest 2023-08-27 at $6
+- **PSA 4**: 1 sale, newest 2026-05-13 at $39
+- **PSA 1**: 3 sales, newest 2025-11-14 at $65
+- **CGC 10**: 2 sales, newest 2026-07-02 at $508
+- **BGS 9.5**: 1 sale, newest 2025-10-07 at $300
+- **BGS 9**: 5 sales, newest 2026-09-25 at $233
+- **BGS 8.5**: 4 sales, newest 2026-12-20 at $135
+- **BGS 8**: 1 sale, newest 2024-06-23 at $17
+- **Factory Sealed**: 16 sales, newest 2026-12-21 at $180
+- **PSA 8.5**: 3 sales, newest 2025-08-21 at $109
+- **SGC 10**: 1 sale, newest 2022-03-13 at $60
 
 ## 2016 Pokémon Generations Promos Magikarp #22
 `magikarp-generations-promo-22` · checked 2026-12-22 · https://alt.xyz/itm/a770cf3f-d915-481c-85f5-4e0a84494f09/sold
@@ -105314,10 +105324,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-05 at $183
 
 ## 2016 Pokémon XY Black Star Promo Venusaur Ex Red and Blue Collection Portuguese Venusaur Ex #XY123
-`venusaur-ex-star-red-blue-collection-portuguese-promo-xy123` · checked 2026-12-22 · https://alt.xyz/itm/abebd530-2e33-481d-a7f9-e14d2f0d8fb2/sold
+`venusaur-ex-star-red-blue-collection-portuguese-promo-xy123` · checked 2026-12-23 · https://alt.xyz/itm/abebd530-2e33-481d-a7f9-e14d2f0d8fb2/sold, https://alt.xyz/itm/474a404d-266c-4cd7-9705-584aa5a217ba/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $5,500
-- **PSA 9**: 2 sales, newest 2026-12-15 at $334
+- **PSA 10**: 8 sales, newest 2026-12-06 at $5,500
+- **PSA 9**: 7 sales, newest 2026-12-15 at $334
 
 ## 2016 Pokémon XY Black Star Promo World Championship Semi Finalist Champions Festival #XY176
 `champions-festival-star-promo-xy176` · checked 2026-12-23 · https://alt.xyz/itm/413d3847-174d-473a-83b4-461bfd182eaa/sold, https://alt.xyz/itm/21954fc6-82d6-490f-9571-e5ef34fbd59e/sold, https://alt.xyz/itm/a0a73dba-3844-45e1-af3b-c4227ef6f6b8/sold, https://alt.xyz/itm/a077f1b1-0436-4a81-b08a-88e98b15f84e/sold
