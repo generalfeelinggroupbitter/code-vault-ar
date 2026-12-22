@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 493959 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 494181 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106684,19 +106684,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-10 at $303
 
 ## 2016 Pokémon XY Generations Radiant Collection Sylveon Ex #RC32
-`sylveon-ex-generations-rc32` · checked 2026-12-22 · https://alt.xyz/itm/33ed9d04-b193-4efb-8878-bb0a92d5ded0/sold
+`sylveon-ex-generations-rc32` · checked 2026-12-23 · https://alt.xyz/itm/33ed9d04-b193-4efb-8878-bb0a92d5ded0/sold, https://alt.xyz/itm/1c653c54-b94f-4021-8a19-79a39d9d89a1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $6,000
-- **PSA 9**: 16 sales, newest 2026-12-21 at $640
-- **PSA 8**: 16 sales, newest 2026-12-19 at $193
-- **PSA 7**: 16 sales, newest 2026-12-20 at $123
-- **PSA 6**: 12 sales, newest 2026-12-17 at $125
-- **PSA 1**: 2 sales, newest 2026-12-06 at $135
-- **CGC 9.5**: 2 sales, newest 2026-10-24 at $529
-- **CGC 9**: 6 sales, newest 2026-12-19 at $300
-- **CGC 8.5**: 10 sales, newest 2026-11-17 at $185
-- **CGC 8**: 5 sales, newest 2026-12-20 at $144
-- **BGS 8.5**: 4 sales, newest 2026-12-21 at $180
+- **PSA 10**: 12 sales, newest 2026-12-10 at $6,900
+- **PSA 9**: 15 sales, newest 2026-12-21 at $640
+- **PSA 8**: 15 sales, newest 2026-12-19 at $193
+- **PSA 7**: 15 sales, newest 2026-12-22 at $133
+- **PSA 6**: 16 sales, newest 2026-12-17 at $125
+- **PSA 5**: 15 sales, newest 2026-12-13 at $79
+- **PSA 4**: 12 sales, newest 2026-11-12 at $71
+- **PSA 3**: 6 sales, newest 2026-12-04 at $85
+- **PSA 2**: 3 sales, newest 2026-08-23 at $76
+- **PSA 1**: 15 sales, newest 2026-12-06 at $135
+- **CGC 10**: 5 sales, newest 2026-06-17 at $1,225
+- **CGC 9.5**: 7 sales, newest 2026-10-24 at $529
+- **CGC 9**: 16 sales, newest 2026-12-22 at $255
+- **CGC 8.5**: 16 sales, newest 2026-11-17 at $185
+- **CGC 8**: 14 sales, newest 2026-11-16 at $128
+- **CGC 7**: 7 sales, newest 2026-04-17 at $130
+- **BGS 9.5**: 4 sales, newest 2025-03-30 at $233
+- **BGS 9**: 9 sales, newest 2026-06-01 at $369
+- **BGS 8.5**: 9 sales, newest 2026-12-21 at $180
+- **BGS 8**: 3 sales, newest 2026-08-10 at $138
+- **BGS 7**: 3 sales, newest 2025-11-21 at $100
+- **BGS 7.5**: 4 sales, newest 2026-05-02 at $113
+- **CGC 3**: 1 sale, newest 2026-08-02 at $55
+- **CGC 4**: 1 sale, newest 2026-03-28 at $60
+- **CGC 6**: 5 sales, newest 2026-07-16 at $105
+- **CGC 6.5**: 2 sales, newest 2026-08-06 at $120
+- **CGC 7.5**: 15 sales, newest 2026-07-26 at $138
+- **CGC Authentic**: 4 sales, newest 2026-10-18 at $156
+- **PSA 8.5**: 6 sales, newest 2026-02-15 at $275
+- **PSA Authentic**: 2 sales, newest 2026-10-21 at $460
+- **SGC 6**: 1 sale, newest 2024-02-12 at $13
+- **SGC 7**: 4 sales, newest 2026-03-22 at $90
+- **SGC 8.5**: 1 sale, newest 2025-06-17 at $120
+- **SGC 9**: 2 sales, newest 2022-03-12 at $40
+- **SGC 9.5**: 2 sales, newest 2026-02-17 at $450
 
 ## 2016 Pokémon XY Generations Radiant Collection Yveltal #RC16
 `yveltal-generations-radiant-collection-rc16` · checked 2026-12-22 · https://alt.xyz/itm/5b914ba9-6d88-48fe-b3ac-ea6799439a29/sold
@@ -106827,14 +106851,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-25 at $250
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Flareon Ex #007
-`flareon-ex-japanese-pokekyun-collection-1st-edition-7` · checked 2026-12-22 · https://alt.xyz/itm/7e6a2787-f8e7-4035-8f3d-09c8f3763de5/sold
+`flareon-ex-japanese-pokekyun-collection-1st-edition-7` · checked 2026-12-23 · https://alt.xyz/itm/7e6a2787-f8e7-4035-8f3d-09c8f3763de5/sold, https://alt.xyz/itm/8d2db665-9d47-4573-9eed-0a445987b5bc/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $1,882
-- **PSA 9**: 4 sales, newest 2026-12-08 at $700
-- **PSA 7**: 1 sale, newest 2026-12-01 at $331
-- **PSA 5**: 1 sale, newest 2026-11-23 at $250
-- **BGS 9**: 1 sale, newest 2026-10-05 at $590
-- **BBlack Label 10**: 1 sale, newest 2026-10-29 at $19,200
+- **PSA 9**: 16 sales, newest 2026-12-08 at $700
+- **PSA 8**: 15 sales, newest 2026-06-01 at $545
+- **PSA 7**: 3 sales, newest 2026-12-01 at $331
+- **PSA 6**: 1 sale, newest 2026-04-29 at $166
+- **PSA 5**: 3 sales, newest 2026-11-23 at $250
+- **PSA 3**: 1 sale, newest 2024-05-16 at $85
+- **PSA 1**: 1 sale, newest 2026-05-30 at $650
+- **CGC 10**: 3 sales, newest 2026-08-29 at $1,500
+- **CGC 8.5**: 2 sales, newest 2025-08-15 at $325
+- **BGS 10**: 4 sales, newest 2026-04-05 at $3,240
+- **BGS 9.5**: 1 sale, newest 2026-07-06 at $757
+- **BGS 9**: 5 sales, newest 2026-10-05 at $590
+- **BGS 8**: 1 sale, newest 2026-04-29 at $306
+- **BGS Black Label 10**: 5 sales, newest 2026-10-29 at $19,200
+- **CGC Pristine 10**: 5 sales, newest 2026-08-20 at $6,103
+- **PSA Authentic**: 1 sale, newest 2023-12-16 at $240
+- **SGC 10**: 1 sale, newest 2026-07-12 at $1,220
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Fletchling #30
 `fletchling-japanese-pokekyun-collection-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/5cd223bc-7a63-4d52-a7e2-490e1deffb6d/sold
