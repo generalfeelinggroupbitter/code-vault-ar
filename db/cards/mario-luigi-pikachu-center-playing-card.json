@@ -15,27 +15,201 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-18",
+   "g": "BGS Black Label 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 271,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-15",
    "g": "PSA 10",
-   "usd": 387,
+   "usd": 319,
    "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-08",
    "g": "PSA 10",
-   "usd": 198,
+   "usd": 295,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-08",
+   "d": "2026-10-24",
    "g": "PSA 10",
-   "usd": 384,
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "BGS 10",
+   "usd": 499,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "BGS 10",
+   "usd": 400,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "BGS 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "BGS 10",
+   "usd": 300,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-03",
+   "d": "2026-08-16",
    "g": "PSA 10",
-   "usd": 700,
+   "usd": 316,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-10",
+   "g": "BGS Black Label 10",
+   "usd": 1650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-20",
+   "g": "BGS 10",
+   "usd": 516,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "PSA 10",
+   "usd": 333,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-05",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-03-05",
+   "g": "BGS 10",
+   "usd": 264,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-03-05",
+   "g": "SGC 10",
+   "usd": 139,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 10",
+   "usd": 545,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-29",
+   "g": "PSA 10",
+   "usd": 191,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-01-29",
+   "g": "PSA 10",
+   "usd": 174,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "BGS 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-11-12",
+   "g": "BGS Black Label 10",
+   "usd": 318,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-11-09",
+   "g": "BGS Black Label 10",
+   "usd": 774,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "PSA 10",
+   "usd": 161,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "BGS Black Label 10",
+   "usd": 550,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-06-13",
+   "g": "BGS 10",
+   "usd": 245,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-04-24",
+   "g": "BGS Black Label 10",
+   "usd": 281,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-25",
+   "g": "BGS 10",
+   "usd": 230,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-12-24",
+   "g": "BGS 10",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-11-02",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-07-27",
+   "g": "PSA 10",
+   "usd": 83,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-03-10",
+   "g": "PSA 10",
+   "usd": 200,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -43,8 +217,39 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/71f10d55-a9e5-4635-9c75-844c3b9ec99f/sold"
+  "https://alt.xyz/itm/71f10d55-a9e5-4635-9c75-844c3b9ec99f/sold",
+  "https://alt.xyz/itm/64732f78-f6e8-4e39-90cb-52c0d05350d1/sold"
  ],
  "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
- "asOf": "2026-12-22"
+ "asOf": "2026-12-23",
+ "pop": [
+  [
+   "PSA 10",
+   47
+  ],
+  [
+   "PSA 9",
+   1
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "BGS 10",
+   40
+  ],
+  [
+   "BGS 9.5",
+   14
+  ],
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "BGS Black Label 10",
+   30
+  ]
+ ]
 }

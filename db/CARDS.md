@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 518783 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519125 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103386,9 +103386,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $202
 
 ## 2016 Pokémon Center Playing Card King of Diamonds Mario/Luigi Pikachu
-`mario-luigi-pikachu-center-playing-card` · checked 2026-12-22 · https://alt.xyz/itm/71f10d55-a9e5-4635-9c75-844c3b9ec99f/sold
+`mario-luigi-pikachu-center-playing-card` · checked 2026-12-23 · https://alt.xyz/itm/71f10d55-a9e5-4635-9c75-844c3b9ec99f/sold, https://alt.xyz/itm/64732f78-f6e8-4e39-90cb-52c0d05350d1/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $387
+- **PSA 10**: 16 sales, newest 2026-12-06 at $271
+- **BGS 10**: 10 sales, newest 2026-10-12 at $499
+- **BGS Black Label 10**: 6 sales, newest 2026-12-18 at $2,000
+- **SGC 10**: 1 sale, newest 2026-03-05 at $139
 
 ## 2016 Pokémon Center Playing Cards Queen of Hearts Mario/Luigi Pikachu
 `mario-luigi-pikachu-center-playing-cards` · checked 2026-12-23 · https://alt.xyz/itm/542f2234-8b26-456f-b480-36f89e579483/sold, https://alt.xyz/itm/81a81244-4214-4a24-b6c1-727f83ecf003/sold, https://alt.xyz/itm/0cae247d-85b5-4460-8af5-df1c9bc2ef21/sold, https://alt.xyz/itm/64732f78-f6e8-4e39-90cb-52c0d05350d1/sold
@@ -107123,11 +107126,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $175
 
 ## 2016 Pokémon XY Evolutions Charizard Ex #12
-`charizard-ex-evolutions-12` · checked 2026-12-22 · https://alt.xyz/itm/3634c4c5-9fd2-40ea-9cfc-030907511e56/sold
+`charizard-ex-evolutions-12` · checked 2026-12-23 · https://alt.xyz/itm/3634c4c5-9fd2-40ea-9cfc-030907511e56/sold, https://alt.xyz/itm/cbb54b72-86e9-41e6-a986-775f2460c452/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $146
-- **CGC 10**: 1 sale, newest 2026-12-01 at $150
-- **BGS 10**: 2 sales, newest 2026-10-18 at $420
+- **PSA 10**: 16 sales, newest 2026-12-21 at $215
+- **PSA 9**: 15 sales, newest 2026-12-21 at $50
+- **PSA 8**: 14 sales, newest 2026-12-20 at $23
+- **PSA 7**: 15 sales, newest 2026-12-07 at $20
+- **PSA 6**: 16 sales, newest 2026-12-16 at $16
+- **PSA 5**: 16 sales, newest 2026-12-13 at $13
+- **PSA 4**: 8 sales, newest 2026-08-11 at $28
+- **PSA 3**: 3 sales, newest 2025-05-25 at $23
+- **PSA 2**: 1 sale, newest 2022-07-01 at $12
+- **PSA 1**: 4 sales, newest 2026-10-18 at $96
+- **CGC 10**: 15 sales, newest 2026-12-21 at $61
+- **CGC 9.5**: 8 sales, newest 2026-09-06 at $41
+- **CGC 9**: 16 sales, newest 2026-12-13 at $24
+- **CGC 8.5**: 16 sales, newest 2026-12-11 at $20
+- **CGC 8**: 14 sales, newest 2026-11-08 at $22
+- **CGC 7**: 4 sales, newest 2026-09-13 at $19
+- **BGS 10**: 5 sales, newest 2026-10-18 at $420
+- **BGS 9.5**: 15 sales, newest 2026-12-05 at $75
+- **BGS 9**: 16 sales, newest 2026-07-12 at $26
+- **BGS 8.5**: 6 sales, newest 2026-08-04 at $104
+- **BGS 8**: 7 sales, newest 2026-11-12 at $27
+- **BGS 7**: 3 sales, newest 2026-12-06 at $22
+- **BGS 7.5**: 3 sales, newest 2023-02-17 at $10
+- **CGC 4.5**: 2 sales, newest 2026-08-30 at $11
+- **CGC 5**: 1 sale, newest 2025-05-11 at $10
+- **CGC 5.5**: 2 sales, newest 2026-07-05 at $33
+- **CGC 6**: 7 sales, newest 2026-12-13 at $12
+- **CGC 6.5**: 6 sales, newest 2026-12-08 at $10
+- **CGC 7.5**: 11 sales, newest 2026-07-05 at $17
+- **CGC Authentic**: 6 sales, newest 2026-08-08 at $120
+- **CGC Pristine 10**: 10 sales, newest 2026-12-06 at $375
+- **PSA 8.5**: 6 sales, newest 2025-10-31 at $17
+- **SGC 10**: 11 sales, newest 2026-04-24 at $75
+- **SGC 5**: 2 sales, newest 2024-11-03 at $17
+- **SGC 6**: 1 sale, newest 2023-07-12 at $8
+- **SGC 8**: 4 sales, newest 2025-01-21 at $15
+- **SGC 8.5**: 3 sales, newest 2025-01-29 at $10
+- **SGC 9**: 14 sales, newest 2026-09-02 at $32
+- **SGC 9.5**: 10 sales, newest 2026-12-04 at $29
 
 ## 2016 Pokémon XY Evolutions Cracked Ice Holo Pikachu #35
 `pikachu-evolutions-cracked-ice-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/b2740b58-bdc9-40bc-8f6d-c82d26369b9a/sold

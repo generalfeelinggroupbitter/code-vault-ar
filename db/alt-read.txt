@@ -13158,3 +13158,5 @@ gengar-ex-japanese-premium-champion-pack-48 | ONEREAD-DONE | 2026-12-23 | replac
 ponyta-evolutions-reverse-holo-19 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
 mew-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-23 | replaced 38 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 33 grades
 cobalion-reverse-foil-steam-siege-reverse-holo-74 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 2 grades
+mario-luigi-pikachu-center-playing-card | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 7 grades
+charizard-ex-evolutions-12 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 332 from Alt; pop 45 grades

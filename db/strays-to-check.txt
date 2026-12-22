@@ -3361,3 +3361,6 @@ blastoise-ex-star-promo-xy122 | BGS 8.5 | $58 | 2023-05-07 | Alt-reported eBay (
 blastoise-ex-star-promo-xy122 | PSA 3 | $10 | 2023-04-23 | Alt-reported eBay (auction) | grade median $105 | OPEN
 gengar-ex-japanese-premium-champion-pack-48 | PSA 9 | $16 | 2024-08-25 | Alt-reported eBay (auction) | grade median $88 | OPEN
 ponyta-evolutions-reverse-holo-19 | PSA 6 | $2 | 2026-11-08 | Alt-reported eBay (auction) | grade median $10 | OPEN
+mario-luigi-pikachu-center-playing-card | PSA 10 | $71 | 2024-11-02 | Alt-reported eBay (auction) | grade median $300 | OPEN
+charizard-ex-evolutions-12 | BGS 9.5 | $10 | 2024-06-20 | Alt-reported eBay (auction) | grade median $47 | OPEN
+charizard-ex-evolutions-12 | CGC 6 | $2 | 2023-09-10 | Alt-reported eBay (auction) | grade median $12 | OPEN
