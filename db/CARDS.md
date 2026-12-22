@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 516737 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516860 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103181,10 +103181,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-08 at $185
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Glaceon Ex #79
-`glaceon-ex-japanese-awakening-psychic-king-1st-edition-79` · checked 2026-12-22 · https://alt.xyz/itm/99d54ed2-692e-49f7-8b8f-71ace644bc31/sold
+`glaceon-ex-japanese-awakening-psychic-king-1st-edition-79` · checked 2026-12-23 · https://alt.xyz/itm/99d54ed2-692e-49f7-8b8f-71ace644bc31/sold, https://alt.xyz/itm/4acec592-523c-46c8-8fc4-1bff71408e2a/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-08 at $750
-- **PSA 9**: 2 sales, newest 2026-11-16 at $350
+- **PSA 10**: 16 sales, newest 2026-12-08 at $750
+- **PSA 9**: 8 sales, newest 2026-11-16 at $350
+- **PSA 8**: 2 sales, newest 2026-09-12 at $150
+- **PSA 5**: 1 sale, newest 2025-01-05 at $56
+- **CGC 10**: 2 sales, newest 2026-05-20 at $399
+- **CGC 9**: 1 sale, newest 2024-02-06 at $93
+- **CGC 8.5**: 1 sale, newest 2025-12-03 at $69
+- **BGS 9.5**: 1 sale, newest 2023-11-20 at $550
+- **CGC 1.5**: 1 sale, newest 2026-01-06 at $22
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $53
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Lucario #50
 `lucario-japanese-awakening-psychic-king-1st-edition-50` · checked 2026-12-22 · https://alt.xyz/itm/51ce648b-4945-4a0d-947a-b8331c241d50/sold
@@ -108060,9 +108068,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-04-18 at $19
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Haunter #48
-`haunter-evolutions-reverse-holo-48` · checked 2026-12-22 · https://alt.xyz/itm/7986e101-86f2-4b19-93f8-d3869f81bb75/sold
+`haunter-evolutions-reverse-holo-48` · checked 2026-12-23 · https://alt.xyz/itm/7986e101-86f2-4b19-93f8-d3869f81bb75/sold, https://alt.xyz/itm/6c90f234-4fe3-4a2d-91de-8f4cb3d984aa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $903
+- **PSA 10**: 15 sales, newest 2026-11-12 at $903
+- **PSA 9**: 14 sales, newest 2026-11-04 at $75
+- **PSA 8**: 15 sales, newest 2026-12-17 at $21
+- **PSA 7**: 6 sales, newest 2026-07-12 at $10
+- **PSA 6**: 4 sales, newest 2026-09-25 at $29
+- **PSA 5**: 5 sales, newest 2026-08-07 at $5
+- **CGC 10**: 7 sales, newest 2026-07-02 at $55
+- **CGC 9.5**: 1 sale, newest 2025-05-18 at $24
+- **CGC 9**: 14 sales, newest 2026-11-16 at $16
+- **CGC 8.5**: 6 sales, newest 2026-01-02 at $14
+- **CGC 8**: 3 sales, newest 2025-01-15 at $8
+- **CGC 7**: 2 sales, newest 2026-03-29 at $11
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $14
+- **CGC Authentic**: 4 sales, newest 2026-07-22 at $80
+- **CGC Pristine 10**: 1 sale, newest 2024-04-02 at $150
+- **PSA 8.5**: 1 sale, newest 2026-08-18 at $42
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Hitmonchan #62
 `hitmonchan-evolutions-reverse-holo-62` · checked 2026-12-23 · https://alt.xyz/itm/0f4f84f2-09bd-48cd-94e5-f9aa990f51ce/sold, https://alt.xyz/itm/148289d2-f6ef-4bef-99d8-c8ab90f84d61/sold
