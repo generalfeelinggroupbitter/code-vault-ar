@@ -13079,3 +13079,5 @@ gardevoir-ex-japanese-cruel-traitor-xy11-1st-edition-59 | ONEREAD-DONE | 2026-12
 gym-badge-sabrina-star-promo-xy208 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 14 grades
 clefairy-evolutions-reverse-holo-63 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 25 grades
 umbreon-ex-japanese-awakening-psychic-king-42 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-2 | ONEREAD-DONE | 2026-12-23 | replaced 35 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 26 grades
+poliwrath-evolutions-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 192 from Alt; pop 31 grades

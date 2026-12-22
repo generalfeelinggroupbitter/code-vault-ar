@@ -3307,3 +3307,7 @@ dragonite-ex-evolutions-holo-106 | CGC 9 | $10 | 2026-09-21 | Alt-reported eBay 
 dragonite-ex-evolutions-holo-106 | BGS 9.5 | $21 | 2024-09-30 | Alt-reported eBay (auction) | grade median $180 | OPEN
 dragonite-ex-evolutions-holo-106 | PSA 5 | $2 | 2023-06-29 | Alt-reported eBay (best offer) | grade median $23 | OPEN
 gym-badge-sabrina-star-promo-xy208 | CGC 8 | $6 | 2024-11-11 | Alt-reported eBay (auction) | grade median $30 | OPEN
+celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-2 | PSA 8 | $17 | 2025-05-11 | Alt-reported eBay (auction) | grade median $80 | OPEN
+celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-2 | PSA 7 | $6 | 2023-05-20 | Alt-reported eBay (auction) | grade median $38 | OPEN
+poliwrath-evolutions-holo-25 | CGC 9.5 | $2 | 2026-12-16 | Alt-reported eBay (auction) | grade median $14 | OPEN
+poliwrath-evolutions-holo-25 | CGC 6.5 | $1 | 2024-02-14 | Alt-reported eBay (auction) | grade median $9 | OPEN
