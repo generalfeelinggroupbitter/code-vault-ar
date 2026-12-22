@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476752 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476802 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94977,9 +94977,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-04 at $93
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Porygon #64
-`porygon-japanese-bandit-ring-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/1e7c7fd8-4bae-4317-a4f7-b66e254aaa21/sold
+`porygon-japanese-bandit-ring-1st-edition-64` · checked 2026-12-22 · https://alt.xyz/itm/1e7c7fd8-4bae-4317-a4f7-b66e254aaa21/sold, https://alt.xyz/itm/a92609bc-5c39-42ec-bdcf-6edfa279972a/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-24 at $106
+- **PSA 10**: 14 sales, newest 2026-11-24 at $106
+- **PSA 9**: 1 sale, newest 2026-05-03 at $34
+- **CGC 10**: 1 sale, newest 2026-07-02 at $24
+- **CGC Pristine 10**: 3 sales, newest 2025-12-14 at $31
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Primal Groudon Ex #94
 `primal-groudon-ex-japanese-bandit-ring-1st-edition-94` · checked 2026-12-22 · https://alt.xyz/itm/cccec104-adcf-41e8-84ef-3e9899ecf757/sold, https://alt.xyz/itm/31abf830-e37e-4a70-8f01-420f94acc74f/sold
@@ -101180,10 +101183,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-15 at $24
 
 ## 2015 Pokémon XY Roaring Skies Holo Swellow #72
-`swellow-roaring-skies-holo-72` · checked 2026-12-20 · https://alt.xyz/itm/bff86c6a-989f-4a10-8901-3d7d7acf0d85/sold
+`swellow-roaring-skies-holo-72` · checked 2026-12-22 · https://alt.xyz/itm/bff86c6a-989f-4a10-8901-3d7d7acf0d85/sold, https://alt.xyz/itm/f3fd5805-c566-4e96-bd8f-32a7d6ae15e8/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-07 at $160
+- **PSA 10**: 4 sales, newest 2026-09-16 at $1,000
+- **PSA 9**: 16 sales, newest 2026-11-07 at $160
+- **PSA 8**: 9 sales, newest 2026-06-23 at $16
+- **PSA 7**: 3 sales, newest 2026-01-18 at $10
+- **PSA 6**: 1 sale, newest 2023-03-21 at $4
+- **CGC 9**: 2 sales, newest 2026-09-13 at $10
+- **CGC 8**: 1 sale, newest 2026-09-13 at $8
+- **CGC 7**: 1 sale, newest 2025-06-29 at $7
 - **BGS 9**: 1 sale, newest 2026-11-01 at $55
+- **CGC Authentic**: 2 sales, newest 2025-12-17 at $5
 
 ## 2015 Pokémon XY Roaring Skies Holo Thundurus Ex #26
 `thundurus-ex-roaring-skies-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/3bbb108b-fe0a-4193-afa4-356da02df77f/sold, https://alt.xyz/itm/a3b4aedf-ad5d-42b9-b98c-27a0bf99f473/sold
