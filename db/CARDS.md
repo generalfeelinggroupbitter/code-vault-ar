@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472396 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472496 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96332,10 +96332,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-22 at $47
 
 ## 2015 Pokémon XY Ancient Origins Ampharos Ex #27
-`ampharos-ex-ancient-origins-27` · checked 2026-12-20 · https://alt.xyz/itm/95fe7681-f77c-4b0f-a3e9-8537a153e222/sold
+`ampharos-ex-ancient-origins-27` · checked 2026-12-22 · https://alt.xyz/itm/95fe7681-f77c-4b0f-a3e9-8537a153e222/sold, https://alt.xyz/itm/b566d099-1d8b-414c-9ab0-c731c36ea54a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $475
-- **PSA 9**: 3 sales, newest 2026-12-12 at $121
+- **PSA 10**: 14 sales, newest 2026-11-30 at $475
+- **PSA 9**: 16 sales, newest 2026-12-12 at $121
+- **PSA 8**: 6 sales, newest 2026-07-30 at $23
+- **PSA 7**: 4 sales, newest 2026-04-07 at $8
+- **PSA 6**: 1 sale, newest 2026-04-07 at $13
+- **PSA 5**: 1 sale, newest 2024-11-23 at $4
+- **PSA 3**: 1 sale, newest 2026-03-13 at $16
+- **PSA 1**: 1 sale, newest 2026-11-14 at $32
+- **CGC 10**: 5 sales, newest 2026-03-27 at $14
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $22
+- **CGC 9**: 6 sales, newest 2026-10-20 at $39
+- **CGC 8.5**: 2 sales, newest 2026-11-06 at $14
+- **CGC 7**: 1 sale, newest 2026-10-04 at $13
+- **BGS 8**: 1 sale, newest 2022-07-24 at $23
+- **CGC 7.5**: 5 sales, newest 2026-10-06 at $18
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $6
+- **PSA 8.5**: 2 sales, newest 2021-11-09 at $34
 
 ## 2015 Pokémon XY Ancient Origins Ampharos Ex #87
 `ampharos-ex-ancient-origins-87` · checked 2026-12-22 · https://alt.xyz/itm/49c5fa52-ec2b-48b2-9bad-6a0ae7738385/sold, https://alt.xyz/itm/f957b018-ccee-4660-814d-38d8931db4d7/sold
@@ -97899,12 +97914,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-07-02 at $967
 
 ## 2015 Pokémon XY Break Promo Japanese Pokémon Center Booster Box Purchase Rayquaza Spirit Link #126
-`rayquaza-spirit-link-japanese-break-promo-126` · checked 2026-12-20 · https://alt.xyz/itm/ad578c76-de12-4db6-9862-9e884e25fce1/sold
+`rayquaza-spirit-link-japanese-break-promo-126` · checked 2026-12-22 · https://alt.xyz/itm/ad578c76-de12-4db6-9862-9e884e25fce1/sold, https://alt.xyz/itm/5f1bf425-fd8d-4383-afcb-93b7773d65de/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-08 at $375
-- **PSA 9**: 4 sales, newest 2026-11-27 at $179
-- **PSA 8**: 1 sale, newest 2026-10-13 at $165
+- **PSA 10**: 16 sales, newest 2026-12-19 at $340
+- **PSA 9**: 16 sales, newest 2026-11-27 at $179
+- **PSA 8**: 6 sales, newest 2026-12-06 at $44
+- **PSA 7**: 3 sales, newest 2026-07-07 at $50
+- **PSA 6**: 3 sales, newest 2026-11-29 at $45
 - **PSA 1**: 1 sale, newest 2026-11-08 at $56
+- **CGC 10**: 1 sale, newest 2026-06-18 at $350
+- **CGC 9.5**: 1 sale, newest 2025-06-20 at $30
+- **CGC 9**: 2 sales, newest 2026-05-20 at $180
+- **CGC 8.5**: 1 sale, newest 2025-01-04 at $20
+- **CGC 8**: 2 sales, newest 2026-06-18 at $130
+- **CGC Pristine 10**: 1 sale, newest 2026-08-30 at $312
 
 ## 2015 Pokémon XY Breakthrough Brigette #161
 `brigette-breakthrough-161` · checked 2026-12-22 · https://alt.xyz/itm/4f1373b6-863f-4842-a068-c582e3de7aeb/sold, https://alt.xyz/itm/ee174c07-72ae-48df-b7ee-4b9b7b921bb5/sold

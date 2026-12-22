@@ -12263,3 +12263,5 @@ celebi-japanese-promo-142 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 
 typhlosion-breakthrough-cosmos-20 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 26 grades
 haunter-breakthrough-reverse-holo-59 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 14 grades
 suicune-japanese-rage-of-broken-heavens-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 18 grades
+rayquaza-spirit-link-japanese-break-promo-126 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
+ampharos-ex-ancient-origins-27 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 26 grades
