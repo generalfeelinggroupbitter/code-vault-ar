@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474054 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474098 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96088,9 +96088,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-13 at $81
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Hypno #34
-`hypno-japanese-rage-of-broken-heavens-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/d8938682-f57c-4caf-8980-f2a405291f98/sold
+`hypno-japanese-rage-of-broken-heavens-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/d8938682-f57c-4caf-8980-f2a405291f98/sold, https://alt.xyz/itm/a9e66dfb-b5ea-494e-b56f-7792281ae09b/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-11 at $290
+- **PSA 10**: 13 sales, newest 2026-10-11 at $290
+- **PSA 9**: 2 sales, newest 2026-12-10 at $49
+- **CGC 10**: 2 sales, newest 2025-11-30 at $28
+- **CGC Authentic**: 1 sale, newest 2025-12-30 at $5
+- **CGC Pristine 10**: 9 sales, newest 2026-07-14 at $199
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Scizor #57
 `scizor-japanese-rage-of-broken-heavens-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/8dcd4429-fea3-4a1e-a26a-6ca5294a3ec4/sold
@@ -99656,10 +99660,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-26 at $43
 
 ## 2015 Pokémon XY Pokémon Center Promotion July Regigigas #160XYP
-`regigigas-center-promotion-july-160` · checked 2026-12-20 · https://alt.xyz/itm/1e3cb47a-360c-4a9e-a116-fe695d500ac2/sold
+`regigigas-center-promotion-july-160` · checked 2026-12-22 · https://alt.xyz/itm/1e3cb47a-360c-4a9e-a116-fe695d500ac2/sold, https://alt.xyz/itm/237250a4-626a-4b5b-b98e-cf47eee08bae/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $250
-- **PSA 9**: 1 sale, newest 2026-12-15 at $67
+- **PSA 10**: 16 sales, newest 2026-12-19 at $250
+- **PSA 9**: 5 sales, newest 2026-12-15 at $67
+- **PSA 8**: 1 sale, newest 2025-01-11 at $18
+- **CGC 8**: 1 sale, newest 2026-08-23 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-05-16 at $120
 
 ## 2015 Pokémon XY Pokémon Center Promotion July Reshiram #161XYP
 `reshiram-center-promotion-july-161` · checked 2026-12-22 · https://alt.xyz/itm/0df838f7-6a26-4df3-b61a-d39bbb681336/sold, https://alt.xyz/itm/2d53c772-e7fc-4148-b647-5f299faeac4c/sold

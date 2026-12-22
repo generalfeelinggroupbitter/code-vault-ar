@@ -12325,3 +12325,5 @@ raichu-break-card-game-evolution-pack-3 | ONEREAD-DONE | 2026-12-22 | replaced 1
 typhlosion-japanese-8-blue-shock-first-11 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
 dragonite-japanese-emerald-break-42 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 3 grades
 chespin-japanese-concept-pack-legendary-shine-collection-1 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 14 grades
+regigigas-center-promotion-july-160 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
+hypno-japanese-rage-of-broken-heavens-1st-edition-34 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 14 grades
