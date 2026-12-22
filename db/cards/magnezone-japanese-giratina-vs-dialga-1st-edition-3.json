@@ -17,10 +17,28 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-03",
    "g": "PSA 10",
    "usd": 81,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "BGS 9",
+   "usd": 43,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-22",
@@ -29,16 +47,228 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 48,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-10-11",
    "g": "PSA 8",
    "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 9",
+   "usd": 33,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 9",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-23",
+   "g": "PSA 9",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 9",
+   "usd": 21,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-12",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-05",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 9",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "PSA 9",
+   "usd": 12,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-10-23",
+   "g": "PSA 8",
+   "usd": 27,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-09-19",
+   "g": "PSA 10",
+   "usd": 36,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-07-12",
+   "g": "PSA 9",
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-06-06",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-02-12",
+   "g": "PSA 9",
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-02-12",
+   "g": "PSA 10",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-01-23",
+   "g": "PSA 10",
+   "usd": 31,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-12-09",
+   "g": "PSA 10",
+   "usd": 38,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-11-27",
+   "g": "PSA 10",
+   "usd": 33,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-10-13",
+   "g": "PSA 9",
+   "usd": 29,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-08-28",
+   "g": "PSA 9",
+   "usd": 6,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-06-19",
+   "g": "PSA 10",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-03-09",
+   "g": "PSA 8",
+   "usd": 2,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-09-28",
+   "g": "PSA 10",
+   "usd": 32,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-09-17",
+   "g": "PSA 10",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-07-18",
+   "g": "PSA 10",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-07-02",
+   "g": "PSA 10",
+   "usd": 29,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-04-02",
+   "g": "PSA 10",
+   "usd": 36,
    "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/7e7ac0a2-b6b0-4be2-8141-2e69ddfbe145/sold"
+ ],
  "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
- "asOf": "2026-12-16"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "PSA 10",
+   50
+  ],
+  [
+   "PSA 9",
+   62
+  ],
+  [
+   "PSA 8",
+   7
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA Authentic",
+   2
+  ],
+  [
+   "BGS 9",
+   1
+  ]
+ ]
 }

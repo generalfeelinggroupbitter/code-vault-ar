@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 488991 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489049 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55807,9 +55807,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-26 at $7
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Cherubi #56
-`cherubi-stormfront-reverse-holo-56` · checked 2026-12-16 · -
+`cherubi-stormfront-reverse-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/1d8af3b5-5a36-4a94-829e-f5cddbf05e07/sold
 
-- **CGC 9.5**: 3 sales, newest 2026-12-03 at $63
+- **PSA 10**: 1 sale, newest 2026-01-18 at $411
+- **PSA 8**: 3 sales, newest 2026-10-09 at $47
+- **PSA 6**: 1 sale, newest 2026-10-18 at $20
+- **CGC 9.5**: 11 sales, newest 2026-12-03 at $65
+- **CGC 9**: 8 sales, newest 2026-09-18 at $42
+- **CGC 8.5**: 4 sales, newest 2026-10-11 at $22
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Drifloon #SH1
 `drifloon-stormfront-reverse-holo-sh1` · checked 2026-12-16 · https://alt.xyz/itm/42996853-02ad-4e8a-85b2-662d25d047a7/sold
@@ -56871,11 +56876,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-07-13 at $14
 
 ## 2008 Pokémon Giratina Vs Dialga Japanese Dialga Half Deck 1st Edition Magnezone #003
-`magnezone-japanese-giratina-vs-dialga-1st-edition-3` · checked 2026-12-16 · -
+`magnezone-japanese-giratina-vs-dialga-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/7e7ac0a2-b6b0-4be2-8141-2e69ddfbe145/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $81
-- **PSA 9**: 1 sale, newest 2026-10-22 at $60
-- **PSA 8**: 1 sale, newest 2026-10-11 at $50
+- **PSA 10**: 16 sales, newest 2026-12-03 at $81
+- **PSA 9**: 16 sales, newest 2026-12-05 at $60
+- **PSA 8**: 3 sales, newest 2026-10-11 at $50
+- **BGS 9**: 1 sale, newest 2026-11-03 at $43
 
 ## 2008 Pokémon Great Encounters Promo Pokemon League Crosshatch Holo Claydol #15
 `claydol-great-encounters-promo-holo-15` · checked 2026-12-16 · https://alt.xyz/itm/7127a7a2-0652-4961-ba92-5ae3d10421b2/sold

@@ -12737,3 +12737,5 @@ croagunk-japanese-promo-122 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last
 gardevoir-japanese-galactics-conquest-1st-edition-holo-45 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 22 grades
 umbroen-japanese-bandai-kids-cards-2008-copyright-207 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades
 vespiquen-4-japanese-gallade-half-deck-3 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 2 grades
+magnezone-japanese-giratina-vs-dialga-1st-edition-3 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 7 grades
+cherubi-stormfront-reverse-holo-56 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 10 grades
