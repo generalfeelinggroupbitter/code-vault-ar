@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477931 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477968 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95625,9 +95625,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-03-23 at $49
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Dustox #8
-`dustox-japanese-emerald-break-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/662af0bd-9d38-4540-814a-621d4f07f4b3/sold
+`dustox-japanese-emerald-break-1st-edition-8` · checked 2026-12-22 · https://alt.xyz/itm/662af0bd-9d38-4540-814a-621d4f07f4b3/sold, https://alt.xyz/itm/75111636-8542-4f62-a06e-075ffe149019/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-18 at $79
+- **PSA 10**: 7 sales, newest 2026-10-20 at $50
+- **PSA 9**: 2 sales, newest 2025-12-28 at $8
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Electrode #20
 `electrode-japanese-emerald-break-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/2cc2fcc4-7896-458d-987a-af212177385d/sold
@@ -99409,9 +99410,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-11-22 at $43
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Fennekin #003
-`fennekin-japanese-concept-pack-legendary-shine-collection-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/af31a241-b78b-4795-a431-da1e347258a1/sold
+`fennekin-japanese-concept-pack-legendary-shine-collection-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/af31a241-b78b-4795-a431-da1e347258a1/sold, https://alt.xyz/itm/08dac018-252f-487f-be40-ab4c93108506/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $117
+- **PSA 10**: 16 sales, newest 2026-10-24 at $117
+- **PSA 9**: 7 sales, newest 2026-09-20 at $28
+- **PSA 8**: 3 sales, newest 2026-09-10 at $40
+- **CGC 10**: 5 sales, newest 2026-08-23 at $17
+- **CGC 8.5**: 2 sales, newest 2026-11-28 at $16
+- **CGC Pristine 10**: 1 sale, newest 2025-12-10 at $50
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Froakie #006
 `froakie-japanese-concept-pack-legendary-shine-collection-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/09395742-1179-40c3-a8f7-0147ff452ae6/sold
