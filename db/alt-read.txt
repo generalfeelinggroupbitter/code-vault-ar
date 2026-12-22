@@ -12259,3 +12259,5 @@ m-gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-19 | ONEREAD-DONE | 20
 deoxys-japanese-emerald-break-29 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
 mewtwo-ex-m-special-jumbo-card-pack-blue-shock-rage-of-broken-heavens-190 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
 mewtwo-ex-m-special-jumbo-card-pack-red-flash-rage-of-broken-heavens-191 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 12 grades
+celebi-japanese-promo-142 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 15 grades
+typhlosion-breakthrough-cosmos-20 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 26 grades

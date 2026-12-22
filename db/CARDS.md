@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472218 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472316 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97980,10 +97980,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-26 at $50
 
 ## 2015 Pokémon XY Breakthrough Cosmos-Sun & Moon Two Pack Blister Typhlosion #20
-`typhlosion-breakthrough-cosmos-20` · checked 2026-12-20 · https://alt.xyz/itm/7e693ed5-a3f6-4a64-b195-5255f57d2917/sold
+`typhlosion-breakthrough-cosmos-20` · checked 2026-12-22 · https://alt.xyz/itm/7e693ed5-a3f6-4a64-b195-5255f57d2917/sold, https://alt.xyz/itm/696b8603-a4b2-4ac9-8f54-752fdfe72541/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $480
-- **PSA 8**: 1 sale, newest 2026-11-26 at $84
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,425
+- **PSA 9**: 16 sales, newest 2026-10-06 at $140
+- **PSA 8**: 16 sales, newest 2026-10-24 at $80
+- **PSA 7**: 6 sales, newest 2025-05-28 at $10
+- **PSA 6**: 2 sales, newest 2025-10-09 at $25
+- **PSA 3**: 1 sale, newest 2021-12-12 at $4
+- **CGC 10**: 1 sale, newest 2026-02-21 at $52
+- **CGC 9.5**: 1 sale, newest 2024-12-22 at $25
+- **CGC 8.5**: 3 sales, newest 2026-09-12 at $13
+- **CGC 8**: 2 sales, newest 2025-11-01 at $25
+- **BGS 8.5**: 1 sale, newest 2023-02-14 at $35
+- **CGC 5**: 1 sale, newest 2026-12-02 at $26
+- **CGC 5.5**: 1 sale, newest 2024-09-27 at $9
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $17
+- **CGC 7.5**: 1 sale, newest 2025-05-04 at $16
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $7
 
 ## 2015 Pokémon XY Breakthrough Florges Break #104
 `florges-break-breakthrough-104` · checked 2026-12-20 · https://alt.xyz/itm/65b8a6df-b26d-4519-b29c-78e04a5530e8/sold
@@ -99877,11 +99891,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 3 sales, newest 2026-12-11 at $250
 
 ## 2015 Pokémon XY Promo Japanese Bandit Ring Celebi #142
-`celebi-japanese-promo-142` · checked 2026-12-20 · https://alt.xyz/itm/273bc104-177c-436f-a361-d012e9bb98be/sold
+`celebi-japanese-promo-142` · checked 2026-12-22 · https://alt.xyz/itm/273bc104-177c-436f-a361-d012e9bb98be/sold, https://alt.xyz/itm/6738fd89-e3c3-4647-aeb3-cd12c5bb2c35/sold
 
-- **PSA 10**: 9 sales, newest 2026-10-28 at $360
-- **PSA 9**: 2 sales, newest 2026-10-22 at $125
-- **CGC 9**: 1 sale, newest 2026-12-13 at $62
+- **PSA 10**: 16 sales, newest 2026-10-28 at $360
+- **PSA 9**: 13 sales, newest 2026-10-22 at $125
+- **PSA 8**: 2 sales, newest 2026-08-13 at $30
+- **PSA 7**: 3 sales, newest 2026-08-01 at $29
+- **CGC 10**: 1 sale, newest 2025-09-30 at $85
+- **CGC 9**: 2 sales, newest 2026-12-13 at $62
+- **CGC Pristine 10**: 4 sales, newest 2026-06-12 at $304
 
 ## 2015 Pokémon XY Promo Japanese Holo Pretend Magikarp Pikachu #150
 `pretend-magikarp-pikachu-japanese-promo-holo-150` · checked 2026-12-22 · https://alt.xyz/itm/5f3692c2-da97-40ae-847a-427bdfa9c39c/sold, https://alt.xyz/itm/435de117-bcd9-4eb6-ae2d-4106187db457/sold
