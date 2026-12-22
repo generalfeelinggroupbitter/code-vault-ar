@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 511739 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 511898 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107548,9 +107548,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-16 at $238
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charmander #9
-`charmander-evolutions-reverse-holo-9` · checked 2026-12-22 · https://alt.xyz/itm/75a33976-b7b1-43b8-b946-46efc673c906/sold
+`charmander-evolutions-reverse-holo-9` · checked 2026-12-23 · https://alt.xyz/itm/75a33976-b7b1-43b8-b946-46efc673c906/sold, https://alt.xyz/itm/909665f8-5181-486e-a74d-b8f64af1f8f2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $405
+- **PSA 10**: 14 sales, newest 2026-12-20 at $405
+- **PSA 9**: 15 sales, newest 2026-12-13 at $42
+- **PSA 8**: 12 sales, newest 2026-12-15 at $20
+- **PSA 7**: 15 sales, newest 2026-11-05 at $22
+- **PSA 6**: 10 sales, newest 2026-06-02 at $20
+- **PSA 5**: 4 sales, newest 2025-03-28 at $12
+- **PSA 4**: 2 sales, newest 2025-06-12 at $7
+- **PSA 2**: 1 sale, newest 2026-07-09 at $26
+- **CGC 10**: 11 sales, newest 2026-08-23 at $65
+- **CGC 9.5**: 9 sales, newest 2026-09-22 at $69
+- **CGC 9**: 16 sales, newest 2026-12-16 at $10
+- **CGC 8.5**: 16 sales, newest 2026-12-16 at $8
+- **CGC 8**: 5 sales, newest 2026-10-18 at $13
+- **CGC 7**: 1 sale, newest 2023-09-25 at $6
+- **BGS 9.5**: 13 sales, newest 2026-10-12 at $47
+- **BGS 9**: 15 sales, newest 2026-11-01 at $10
+- **BGS 8.5**: 2 sales, newest 2024-02-27 at $13
+- **BGS 8**: 2 sales, newest 2024-02-19 at $5
+- **CGC 7.5**: 1 sale, newest 2025-05-22 at $5
+- **CGC Authentic**: 9 sales, newest 2026-11-09 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-26 at $1,000
+- **PSA 8.5**: 1 sale, newest 2021-07-08 at $20
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charmeleon #10
 `charmeleon-evolutions-reverse-holo-10` · checked 2026-12-22 · https://alt.xyz/itm/c31bdac2-d99a-437c-b406-02c089de6489/sold
