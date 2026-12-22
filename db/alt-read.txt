@@ -12821,3 +12821,5 @@ team-magmas-aggron-japanese-double-crisis-1st-edition-holo-14 | MACHINE-FAIL | 2
 team-magmas-poochyena-japanese-double-crisis-1st-edition-17 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
 jolteon-japanese-bandit-ring-26 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 7 grades
 arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
+poncho-wearing-pikachu-japanese-star-promo-207 | ONEREAD-DONE | 2026-12-23 | replaced 33 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 39 grades
+lugia-holo-star-promo-holo-xy156 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
