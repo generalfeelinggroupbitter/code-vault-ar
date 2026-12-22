@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 513479 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 513590 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102997,10 +102997,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-15 at $191
 
 ## 2016 Cruel Traitor Japanese Super Rare Holo Gardevoir Ex #56
-`gardevoir-ex-japanese-cruel-traitor-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/0de73472-16db-494c-af55-c438e2f181a5/sold
+`gardevoir-ex-japanese-cruel-traitor-holo-56` · checked 2026-12-23 · https://alt.xyz/itm/0de73472-16db-494c-af55-c438e2f181a5/sold, https://alt.xyz/itm/a67e254d-9ad1-46bd-956b-4700a3b4f330/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $1,325
-- **PSA 9**: 1 sale, newest 2026-10-25 at $282
+- **PSA 10**: 4 sales, newest 2026-10-02 at $1,325
+- **PSA 9**: 2 sales, newest 2026-10-25 at $282
+- **CGC Pristine 10**: 1 sale, newest 2026-06-22 at $272
 
 ## 2016 Evolutions English Non-Holo Evolutions Prerelease Kit Hitmonchan #62
 `hitmonchan-evolutions-prerelease-holo-62` · checked 2026-12-22 · https://alt.xyz/itm/97367242-ad8e-4d8e-91a8-877e9d852cc7/sold
@@ -108691,10 +108692,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2025-04-24 at $50
 
 ## 2016 Pokémon XY Generations M Venusaur Ex #2
-`m-venusaur-ex-generations-2` · checked 2026-12-22 · https://alt.xyz/itm/021e5547-4798-4e6b-8f73-e73344d8b8d0/sold
+`m-venusaur-ex-generations-2` · checked 2026-12-23 · https://alt.xyz/itm/021e5547-4798-4e6b-8f73-e73344d8b8d0/sold, https://alt.xyz/itm/feb26599-9f53-4d96-8219-e9d807ff79fb/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $405
-- **PSA 9**: 2 sales, newest 2026-10-31 at $130
+- **PSA 10**: 15 sales, newest 2026-12-06 at $405
+- **PSA 9**: 14 sales, newest 2026-12-12 at $59
+- **PSA 8**: 16 sales, newest 2026-12-17 at $50
+- **PSA 7**: 12 sales, newest 2026-11-29 at $15
+- **PSA 6**: 16 sales, newest 2026-11-04 at $25
+- **PSA 5**: 1 sale, newest 2024-04-28 at $10
+- **PSA 2**: 1 sale, newest 2023-12-17 at $7
+- **PSA 1**: 1 sale, newest 2026-11-20 at $31
+- **CGC 10**: 3 sales, newest 2026-12-13 at $65
+- **CGC 9**: 11 sales, newest 2026-12-14 at $14
+- **CGC 8.5**: 7 sales, newest 2025-12-06 at $36
+- **CGC 8**: 6 sales, newest 2026-12-03 at $30
+- **BGS 9**: 3 sales, newest 2026-08-09 at $31
+- **BGS 8.5**: 1 sale, newest 2024-03-03 at $6
+- **BGS 8**: 1 sale, newest 2026-08-23 at $9
+- **CGC 5**: 1 sale, newest 2026-08-27 at $9
+- **CGC 6**: 1 sale, newest 2026-10-29 at $9
+- **CGC 7.5**: 1 sale, newest 2026-10-30 at $16
+- **CGC Authentic**: 3 sales, newest 2026-02-01 at $8
 
 ## 2016 Pokémon XY Generations Portuguese Radiant Collection M Gardevoir Ex #RC31
 `m-gardevoir-ex-generations-portuguese-rc31` · checked 2026-12-22 · https://alt.xyz/itm/83d0df39-a60b-445f-9506-a149b3910eec/sold

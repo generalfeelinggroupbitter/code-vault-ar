@@ -13073,3 +13073,5 @@ dragonite-ex-japanese-20th-anniversary-collection-98 | ONEREAD-DONE | 2026-12-23
 gardevoir-ex-pokekyun-collection-20 | ONEREAD-DONE | 2026-12-23 | replaced 21 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 25 grades
 victini-japanese-promo-248 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 10 grades
 dewgong-fates-collide-reverse-holo-16 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
+gardevoir-ex-japanese-cruel-traitor-holo-56 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades
+m-venusaur-ex-generations-2 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 29 grades
