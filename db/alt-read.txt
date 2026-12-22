@@ -12315,3 +12315,5 @@ tyrantrum-ex-japanese-break-promo-133 | ONEREAD-DONE | 2026-12-22 | replaced 4 s
 steven-japanese-promo-121 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 10 grades
 greninja-japanese-rage-of-broken-heavens-1st-edition-29 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 17 grades
 black-kyurem-japanese-legendary-shine-collection-1st-edition-20 | ONEREAD-DONE | 2026-12-22 | replaced 29 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 29 grades
+gyarados-japanese-bandit-ring-1st-edition-20 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 15 grades
+dragonite-japanese-emerald-break-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473806 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473884 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94750,9 +94750,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-22 at $92
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Gyarados #20
-`gyarados-japanese-bandit-ring-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/87f9baf8-f192-40c2-af9f-5c49554167b4/sold
+`gyarados-japanese-bandit-ring-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/87f9baf8-f192-40c2-af9f-5c49554167b4/sold, https://alt.xyz/itm/6e3555da-c3c7-43bb-8165-2097fd2c0d82/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-11 at $325
+- **PSA 10**: 16 sales, newest 2026-12-11 at $325
+- **PSA 9**: 9 sales, newest 2026-08-18 at $31
+- **PSA 8**: 2 sales, newest 2026-05-03 at $13
+- **PSA 6**: 1 sale, newest 2023-12-11 at $6
+- **CGC 10**: 7 sales, newest 2026-06-15 at $60
+- **CGC 9**: 1 sale, newest 2025-11-02 at $10
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $11
+- **BGS 10**: 1 sale, newest 2024-06-29 at $33
+- **BGS 9.5**: 1 sale, newest 2022-10-18 at $51
+- **BGS 8.5**: 1 sale, newest 2023-11-19 at $17
+- **CGC Authentic**: 10 sales, newest 2026-12-13 at $10
+- **CGC Pristine 10**: 8 sales, newest 2026-08-12 at $65
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Hoopa Ex #36
 `hoopa-ex-japanese-bandit-ring-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/d3663069-9824-44c6-b578-66caa6961b3a/sold
@@ -95358,10 +95369,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-08 at $76
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Dragonite #42
-`dragonite-japanese-emerald-break-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/6ca239eb-ca2a-4344-90d2-057c94406265/sold
+`dragonite-japanese-emerald-break-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/6ca239eb-ca2a-4344-90d2-057c94406265/sold, https://alt.xyz/itm/adfd566d-6460-4569-9912-a209f0bc04e2/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-08 at $166
+- **PSA 10**: 16 sales, newest 2026-12-08 at $166
+- **PSA 9**: 6 sales, newest 2026-06-14 at $28
+- **PSA 8**: 2 sales, newest 2026-09-13 at $19
+- **PSA 7**: 1 sale, newest 2023-03-09 at $10
+- **CGC 10**: 1 sale, newest 2026-01-01 at $33
+- **CGC 9**: 1 sale, newest 2025-01-23 at $12
 - **BGS 9.5**: 1 sale, newest 2026-11-29 at $50
+- **CGC Pristine 10**: 4 sales, newest 2026-03-29 at $91
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Dratini #40
 `dratini-japanese-emerald-break-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/31638c16-1672-4fa8-af05-4e61288644c8/sold
