@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 488967 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 488991 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50174,9 +50174,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-07-19 at $16
 
 ## 2008 Bandai Kids Cards (2008 Copyright) Japanese Umbroen #207
-`umbroen-japanese-bandai-kids-cards-2008-copyright-207` · checked 2026-12-16 · -
+`umbroen-japanese-bandai-kids-cards-2008-copyright-207` · checked 2026-12-22 · https://alt.xyz/itm/728f0f82-f944-4148-ade9-2b13282c6ba0/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-29 at $432
+- **CGC 10**: 5 sales, newest 2026-11-29 at $432
+- **CGC 9**: 1 sale, newest 2026-09-06 at $17
+- **CGC 8.5**: 1 sale, newest 2024-11-08 at $23
 
 ## 2008 Battle Road Promos English Spring 2007-2008 Victory Medal
 `victory-medal-battle-road-promo` · checked 2026-12-16 · https://alt.xyz/itm/ba710e34-8a58-4f3d-a903-d6bc1bccadb8/sold
@@ -58111,10 +58113,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-06-24 at $450
 
 ## 2008 Pokémon Japanese Gallade Half Deck Vespiquen 4 #3
-`vespiquen-4-japanese-gallade-half-deck-3` · checked 2026-12-16 · -
+`vespiquen-4-japanese-gallade-half-deck-3` · checked 2026-12-22 · https://alt.xyz/itm/2906f902-a911-4f4a-94ab-9e6db22b8723/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $200
-- **PSA 9**: 1 sale, newest 2026-10-02 at $51
+- **PSA 10**: 12 sales, newest 2026-12-17 at $155
+- **PSA 9**: 9 sales, newest 2026-11-15 at $22
 
 ## 2008 Pokémon Japanese Giratina Half Deck 1st Edition Turtwig #1
 `turtwig-japanese-giratina-half-deck-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/73ae65db-2179-4518-b14d-b07e8bb22cb4/sold
