@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473291 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473318 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97438,9 +97438,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-11-15 at $390
 
 ## 2015 Pokémon XY Bandit Ring Japanese Hoopa Ex #87
-`hoopa-ex-japanese-bandit-ring-87` · checked 2026-12-20 · https://alt.xyz/itm/ac0c7fef-32b0-4c23-be6b-7d8d22857bd3/sold
+`hoopa-ex-japanese-bandit-ring-87` · checked 2026-12-22 · https://alt.xyz/itm/ac0c7fef-32b0-4c23-be6b-7d8d22857bd3/sold, https://alt.xyz/itm/ec8dbde6-913d-4fec-b8a0-5d433253c459/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-14 at $297
+- **PSA 10**: 14 sales, newest 2026-12-14 at $297
+- **PSA 9**: 1 sale, newest 2025-05-04 at $30
+- **CGC 10**: 2 sales, newest 2024-05-17 at $67
+- **CGC 9.5**: 1 sale, newest 2026-01-28 at $72
 
 ## 2015 Pokémon XY Bandit Ring Japanese M Rayquaza Ex #95
 `m-rayquaza-ex-japanese-bandit-ring-95` · checked 2026-12-22 · https://alt.xyz/itm/2650fd28-7185-407e-a00a-0ff00d5354e7/sold, https://alt.xyz/itm/df8fc8e7-89fd-4c94-ba82-2e0f27990028/sold
@@ -99533,9 +99536,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-05 at $72
 
 ## 2015 Pokémon XY Pokémon Card Game and 7-Eleven Purchase Giveaway Kyogre Ex #152XYP
-`kyogre-ex-card-game-7-eleven-purchase-giveaway-152` · checked 2026-12-20 · https://alt.xyz/itm/b3607845-020b-47ca-99b4-09e4c8b17da7/sold
+`kyogre-ex-card-game-7-eleven-purchase-giveaway-152` · checked 2026-12-22 · https://alt.xyz/itm/b3607845-020b-47ca-99b4-09e4c8b17da7/sold, https://alt.xyz/itm/6a937dfe-52f8-4204-8078-6e7f72a62270/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $390
+- **PSA 10**: 11 sales, newest 2026-12-20 at $178
+- **PSA 9**: 2 sales, newest 2026-01-16 at $66
+- **PSA 8**: 1 sale, newest 2026-08-23 at $80
 
 ## 2015 Pokémon XY Pokémon Center Promo Japanese Rayquaza Ex #158
 `rayquaza-ex-japanese-center-promo-158` · checked 2026-12-22 · https://alt.xyz/itm/9dca13b1-baba-4e2c-8a8c-1c6144143042/sold, https://alt.xyz/itm/5df9cd43-399e-4439-8752-d00d3c872b06/sold
