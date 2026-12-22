@@ -12464,3 +12464,5 @@ mawile-spirit-link-double-mega-break-set-188 | ONEREAD-DONE | 2026-12-22 | repla
 latios-spirit-link-japanese-emerald-break-xy6-74 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 6 grades
 xerneas-japanese-power-22 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 1 grades
 swablu-japanese-break-promo-116 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 9 grades
+mega-gallade-ex-japanese-emerald-break-1st-edition-31 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 17 grades
+jolteon-japanese-bandit-ring-1st-edition-26 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 15 grades

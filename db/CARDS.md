@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477488 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477552 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94827,10 +94827,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-02 at $73
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Jolteon #26
-`jolteon-japanese-bandit-ring-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/47537a53-a635-46da-b9e9-7bec27432b5b/sold
+`jolteon-japanese-bandit-ring-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/47537a53-a635-46da-b9e9-7bec27432b5b/sold, https://alt.xyz/itm/6b91891c-88b9-4b01-8d40-ad5f807a0049/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $95
-- **PSA 9**: 1 sale, newest 2026-10-09 at $63
+- **PSA 10**: 16 sales, newest 2026-12-20 at $61
+- **PSA 9**: 13 sales, newest 2026-10-19 at $34
+- **PSA 8**: 2 sales, newest 2026-08-26 at $17
+- **PSA 5**: 1 sale, newest 2023-05-28 at $15
+- **CGC 10**: 3 sales, newest 2026-12-13 at $25
+- **CGC 9**: 2 sales, newest 2024-09-01 at $10
+- **CGC 8**: 1 sale, newest 2026-04-26 at $6
+- **BGS 9.5**: 1 sale, newest 2022-09-13 at $23
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-05-26 at $70
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Kyurem Ex #25
 `kyurem-ex-japanese-bandit-ring-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/f971c86d-1d13-4d10-996a-8703823afc8b/sold
@@ -95617,9 +95625,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-06-14 at $80
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Mega Gallade Ex #31
-`mega-gallade-ex-japanese-emerald-break-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/647a48d1-fccd-4eb4-9c92-2025b655c043/sold
+`mega-gallade-ex-japanese-emerald-break-1st-edition-31` · checked 2026-12-22 · https://alt.xyz/itm/647a48d1-fccd-4eb4-9c92-2025b655c043/sold, https://alt.xyz/itm/a9071ccd-841d-46d7-9e19-a2d056921500/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-15 at $81
+- **PSA 10**: 16 sales, newest 2026-11-15 at $81
+- **PSA 9**: 4 sales, newest 2026-05-30 at $34
+- **PSA 8**: 2 sales, newest 2026-10-22 at $40
+- **PSA 6**: 1 sale, newest 2025-09-29 at $19
+- **CGC 10**: 5 sales, newest 2026-05-10 at $31
+- **CGC Pristine 10**: 3 sales, newest 2026-04-20 at $50
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Mega Gallade Ex #81
 `mega-gallade-ex-japanese-emerald-break-1st-edition-81` · checked 2026-12-22 · https://alt.xyz/itm/02f75dd9-30cb-4617-8a8a-2e48b61a12b9/sold, https://alt.xyz/itm/1a70c9f5-0880-442a-b2e9-a44228bbc0ed/sold
