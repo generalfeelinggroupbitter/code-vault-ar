@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468967 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469076 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95842,10 +95842,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $70
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Darkrai Ex #85
-`darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-85` · checked 2026-12-20 · https://alt.xyz/itm/4fdefcc5-d042-4d12-9270-530f670bc18c/sold
+`darkrai-ex-japanese-rage-of-broken-heavens-1st-edition-85` · checked 2026-12-22 · https://alt.xyz/itm/4fdefcc5-d042-4d12-9270-530f670bc18c/sold, https://alt.xyz/itm/e80a2c19-71a6-48a8-aaed-1af476b6f4c5/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $1,021
-- **PSA 9**: 2 sales, newest 2026-12-02 at $550
+- **PSA 9**: 16 sales, newest 2026-12-02 at $550
+- **PSA 8**: 3 sales, newest 2024-07-10 at $31
+- **PSA 7**: 1 sale, newest 2022-04-17 at $21
+- **CGC 10**: 1 sale, newest 2026-04-26 at $400
+- **CGC 4**: 1 sale, newest 2026-08-27 at $60
+- **CGC 6**: 1 sale, newest 2026-05-19 at $95
+- **CGC Pristine 10**: 1 sale, newest 2024-06-12 at $204
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Espeon Ex #84
 `espeon-ex-japanese-rage-of-broken-heavens-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/244f1c45-3642-453c-9838-db7d70e8e236/sold, https://alt.xyz/itm/a1414737-4102-4a61-8d5e-79386e40d736/sold
@@ -100049,10 +100055,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-08 at $28
 
 ## 2015 Pokémon XY Roaring Skies Mega Gallade Ex #35
-`mega-gallade-ex-roaring-skies-35` · checked 2026-12-20 · https://alt.xyz/itm/501594dc-bd3d-4dde-b489-03c83318e86d/sold
+`mega-gallade-ex-roaring-skies-35` · checked 2026-12-22 · https://alt.xyz/itm/501594dc-bd3d-4dde-b489-03c83318e86d/sold, https://alt.xyz/itm/141ca60c-5048-490c-afd0-08ed997928b6/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $1,050
-- **PSA 9**: 3 sales, newest 2026-11-03 at $115
+- **PSA 10**: 15 sales, newest 2026-09-27 at $1,050
+- **PSA 9**: 14 sales, newest 2026-11-03 at $115
+- **PSA 8**: 15 sales, newest 2026-12-01 at $29
+- **PSA 7**: 10 sales, newest 2026-08-31 at $13
+- **PSA 6**: 9 sales, newest 2026-10-15 at $28
+- **PSA 3**: 1 sale, newest 2026-04-07 at $13
+- **PSA 1**: 4 sales, newest 2026-10-04 at $35
+- **CGC 9.5**: 2 sales, newest 2026-03-02 at $50
+- **CGC 9**: 4 sales, newest 2026-10-18 at $30
+- **CGC 8.5**: 9 sales, newest 2026-08-23 at $11
+- **CGC 8**: 2 sales, newest 2026-05-11 at $10
+- **CGC 7**: 1 sale, newest 2026-01-17 at $8
+- **BGS 9**: 1 sale, newest 2022-03-12 at $34
+- **BGS 8.5**: 1 sale, newest 2026-08-23 at $31
+- **CGC 7.5**: 3 sales, newest 2026-08-29 at $3
 
 ## 2015 Pokémon XY Roaring Skies Promo Storm Rider Theme Deck Exclusive Cracked Ice Holo Zapdos #23
 `zapdos-roaring-skies-storm-rider-theme-deck-exclusive-promo-cracked-ice-holo-23` · checked 2026-12-20 · https://alt.xyz/itm/1cfbf9e6-ec5a-4cbf-9b51-2a65f7670c9b/sold
