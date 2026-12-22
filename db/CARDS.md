@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479172 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479247 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96929,9 +96929,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-03-24 at $21
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Hydreigon Ex #50
-`hydreigon-ex-japanese-6-emerald-break-50` · checked 2026-12-20 · https://alt.xyz/itm/e71a2a56-37ca-4945-8e1d-f9a078748d9f/sold
+`hydreigon-ex-japanese-6-emerald-break-50` · checked 2026-12-22 · https://alt.xyz/itm/e71a2a56-37ca-4945-8e1d-f9a078748d9f/sold, https://alt.xyz/itm/9ad8ef5e-3c74-4a07-a5d0-da70ee825cd1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $55
+- **PSA 10**: 9 sales, newest 2026-11-05 at $55
+- **PSA 9**: 3 sales, newest 2026-04-07 at $16
+- **PSA 5**: 1 sale, newest 2025-05-27 at $9
+- **CGC 10**: 1 sale, newest 2025-08-04 at $22
+- **CGC 9**: 1 sale, newest 2026-02-01 at $10
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese M Gallade Ex #31
 `m-gallade-ex-japanese-6-emerald-break-31` · checked 2026-12-22 · https://alt.xyz/itm/aaf4a054-1234-43ea-9b7c-3c8d9b2947b5/sold, https://alt.xyz/itm/c2c4c6f5-e311-4346-9ac2-1ea7856808ae/sold
@@ -99300,11 +99304,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $492
 
 ## 2015 Pokémon XY Breakthrough Noivern Break #113
-`noivern-break-breakthrough-113` · checked 2026-12-20 · https://alt.xyz/itm/e62cc96a-cec9-49f0-858c-101b9088fadc/sold, https://alt.xyz/itm/1774ea73-415e-436e-a270-fb8ca90f5549/sold
+`noivern-break-breakthrough-113` · checked 2026-12-22 · https://alt.xyz/itm/e62cc96a-cec9-49f0-858c-101b9088fadc/sold, https://alt.xyz/itm/1774ea73-415e-436e-a270-fb8ca90f5549/sold, https://alt.xyz/itm/063b7e78-d836-4752-b91a-3a044b053122/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-14 at $54
-- **CGC 9**: 1 sale, newest 2026-11-19 at $75
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $56
+- **PSA 10**: 16 sales, newest 2026-09-13 at $281
+- **PSA 9**: 15 sales, newest 2026-12-14 at $54
+- **PSA 8**: 11 sales, newest 2026-11-23 at $11
+- **PSA 7**: 2 sales, newest 2025-02-15 at $15
+- **PSA 6**: 3 sales, newest 2023-10-30 at $6
+- **PSA 3**: 1 sale, newest 2023-03-17 at $16
+- **CGC 10**: 2 sales, newest 2026-09-12 at $35
+- **CGC 9**: 1 sale, newest 2026-11-08 at $12
+- **CGC 8.5**: 3 sales, newest 2026-12-03 at $56
+- **CGC 8**: 4 sales, newest 2026-11-08 at $7
+- **CGC 7.5**: 5 sales, newest 2026-08-23 at $10
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $11
 
 ## 2015 Pokémon XY Breakthrough Raichu #50
 `raichu-breakthrough-50` · checked 2026-12-22 · https://alt.xyz/itm/7eadff71-30f8-4b65-9688-3e056483627a/sold, https://alt.xyz/itm/d0ec5d63-f51e-44f1-89e7-2e0f7fc86d8a/sold

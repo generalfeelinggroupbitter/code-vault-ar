@@ -12547,3 +12547,5 @@ eevee-japanese-bandit-ring-1st-edition-63 | ONEREAD-DONE | 2026-12-22 | replaced
 mawile-ex-double-mega-break-set-185 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 11 grades
 meganium-japanese-rage-of-broken-heavens-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
 zorua-japanese-blue-shock-1st-edition-35 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 7 grades
+hydreigon-ex-japanese-6-emerald-break-50 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 13 grades
+noivern-break-breakthrough-113 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 28 grades
