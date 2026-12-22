@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 499083 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 499446 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106060,11 +106060,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-12-10 at $28
 
 ## 2016 Pokémon XY Evolutions Holo Mew #53
-`mew-evolutions-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/29c02829-cc28-40b5-b78b-d6a4b96522f8/sold
+`mew-evolutions-holo-53` · checked 2026-12-23 · https://alt.xyz/itm/29c02829-cc28-40b5-b78b-d6a4b96522f8/sold, https://alt.xyz/itm/c088884b-75d3-496d-88be-3082b42c1cfb/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-03 at $2,878
-- **PSA 9**: 16 sales, newest 2026-12-21 at $140
-- **CGC 10**: 4 sales, newest 2026-12-20 at $222
+- **PSA 10**: 16 sales, newest 2026-12-03 at $2,878
+- **PSA 9**: 15 sales, newest 2026-12-21 at $140
+- **PSA 8**: 16 sales, newest 2026-12-18 at $43
+- **PSA 7**: 12 sales, newest 2026-12-10 at $40
+- **PSA 6**: 16 sales, newest 2026-10-30 at $28
+- **PSA 5**: 5 sales, newest 2026-05-29 at $38
+- **PSA 4**: 1 sale, newest 2026-08-05 at $31
+- **PSA 1**: 3 sales, newest 2026-09-17 at $68
+- **CGC 10**: 14 sales, newest 2026-12-06 at $284
+- **CGC 9.5**: 12 sales, newest 2026-08-28 at $150
+- **CGC 9**: 14 sales, newest 2026-11-12 at $70
+- **CGC 8.5**: 14 sales, newest 2026-11-15 at $43
+- **CGC 8**: 14 sales, newest 2026-12-16 at $25
+- **CGC 7**: 2 sales, newest 2025-11-16 at $10
+- **BGS 9.5**: 9 sales, newest 2025-05-24 at $115
+- **BGS 9**: 16 sales, newest 2026-10-03 at $85
+- **BGS 8.5**: 16 sales, newest 2026-12-12 at $44
+- **BGS 8**: 2 sales, newest 2025-08-13 at $16
+- **BGS 7.5**: 3 sales, newest 2024-10-29 at $11
+- **CGC 4**: 1 sale, newest 2024-01-21 at $10
+- **CGC 4.5**: 2 sales, newest 2026-09-22 at $15
+- **CGC 5**: 1 sale, newest 2025-09-28 at $18
+- **CGC 6**: 1 sale, newest 2026-08-29 at $21
+- **CGC 6.5**: 3 sales, newest 2026-09-27 at $20
+- **CGC 7.5**: 7 sales, newest 2026-12-13 at $17
+- **CGC Authentic**: 2 sales, newest 2026-06-07 at $31
+- **PSA 8.5**: 14 sales, newest 2026-07-23 at $75
+- **SGC 10**: 2 sales, newest 2025-10-14 at $210
+- **SGC 7**: 1 sale, newest 2026-01-18 at $16
+- **SGC 8**: 1 sale, newest 2025-02-25 at $12
+- **SGC 8.5**: 4 sales, newest 2026-05-02 at $25
+- **SGC 9**: 12 sales, newest 2026-06-13 at $46
+- **SGC 9.5**: 3 sales, newest 2026-04-15 at $40
+- **TAG**: 1 sale, newest 2026-04-09 at $85
 
 ## 2016 Pokémon XY Evolutions Holo Nidoking #45
 `nidoking-evolutions-holo-45` · checked 2026-12-22 · https://alt.xyz/itm/4b011681-d5f3-4e9d-9ade-4ae5221f741e/sold
@@ -108047,17 +108078,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-15 at $300
 
 ## 2016 Pokémon XY Trainer Kit Half Deck Holo Pikachu Libre #30
-`pikachu-libre-trainer-kit-half-deck-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/9834e804-dd6f-4c7f-82f5-39cabece982d/sold
+`pikachu-libre-trainer-kit-half-deck-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/9834e804-dd6f-4c7f-82f5-39cabece982d/sold, https://alt.xyz/itm/14955c95-6060-4af2-b888-0a794e2b4a85/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $7,600
-- **PSA 9**: 10 sales, newest 2026-12-06 at $800
-- **PSA 8**: 12 sales, newest 2026-12-21 at $226
-- **PSA 7**: 10 sales, newest 2026-12-19 at $150
-- **PSA 6**: 2 sales, newest 2026-11-03 at $125
-- **PSA 5**: 1 sale, newest 2026-10-21 at $118
-- **PSA 3**: 1 sale, newest 2026-10-18 at $135
-- **CGC 9**: 3 sales, newest 2026-10-25 at $450
-- **CGC 8.5**: 2 sales, newest 2026-11-11 at $167
+- **PSA 10**: 13 sales, newest 2026-11-19 at $7,600
+- **PSA 9**: 11 sales, newest 2026-12-06 at $800
+- **PSA 8**: 16 sales, newest 2026-12-21 at $226
+- **PSA 7**: 15 sales, newest 2026-12-19 at $150
+- **PSA 6**: 16 sales, newest 2026-12-15 at $83
+- **PSA 5**: 16 sales, newest 2026-12-10 at $76
+- **PSA 4**: 6 sales, newest 2026-12-19 at $51
+- **PSA 3**: 3 sales, newest 2026-10-18 at $135
+- **PSA 2**: 4 sales, newest 2026-11-07 at $85
+- **PSA 1**: 2 sales, newest 2026-03-20 at $128
+- **CGC 9.5**: 1 sale, newest 2025-11-14 at $103
+- **CGC 9**: 14 sales, newest 2026-10-25 at $450
+- **CGC 8.5**: 13 sales, newest 2026-11-11 at $167
+- **CGC 8**: 15 sales, newest 2026-10-01 at $113
+- **CGC 7**: 5 sales, newest 2026-09-27 at $56
+- **BGS 8**: 1 sale, newest 2023-11-19 at $67
+- **BGS 2.5**: 1 sale, newest 2025-04-07 at $25
+- **BGS 7.5**: 1 sale, newest 2026-09-11 at $71
+- **CGC 4.5**: 2 sales, newest 2026-09-16 at $29
+- **CGC 5**: 2 sales, newest 2026-08-30 at $19
+- **CGC 5.5**: 2 sales, newest 2026-12-13 at $26
+- **CGC 6**: 2 sales, newest 2026-09-13 at $50
+- **CGC 6.5**: 3 sales, newest 2026-11-29 at $42
+- **CGC 7.5**: 8 sales, newest 2026-12-13 at $27
+- **CGC Authentic**: 7 sales, newest 2026-07-19 at $207
+- **PSA Authentic**: 4 sales, newest 2026-12-06 at $494
+- **SGC 7**: 1 sale, newest 2024-01-02 at $9
+- **SGC 8**: 1 sale, newest 2024-03-02 at $22
 
 ## 2016 Pokémon XY Volcanion Ex Special Jumbo Card Pack Magearna #268XYP
 `magearna-volcanion-ex-special-jumbo-card-pack-268` · checked 2026-12-22 · https://alt.xyz/itm/842684ff-23b6-4eb3-aa56-288bcfadd858/sold

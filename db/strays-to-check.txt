@@ -3158,3 +3158,5 @@ jirachi-generations-rc13 | PSA 10 | $134 | 2025-04-03 | Alt-reported Alt (auctio
 jirachi-generations-rc13 | PSA 10 | $128 | 2025-02-02 | Alt-reported eBay (auction) | grade median $2,113 | OPEN
 pikachu-star-promo-holo-sm157 | PSA 8 | $6 | 2024-08-27 | Alt-reported eBay (auction) | grade median $25 | OPEN
 pikachu-star-promo-holo-sm157 | PSA 9 | $7 | 2024-07-16 | Alt-reported eBay (auction) | grade median $34 | OPEN
+mew-evolutions-holo-53 | SGC 8.5 | $4 | 2023-10-28 | Alt-reported eBay (auction) | grade median $16 | OPEN
+pikachu-libre-trainer-kit-half-deck-holo-30 | PSA 5 | $9 | 2023-01-29 | Alt-reported eBay (auction) | grade median $38 | OPEN
