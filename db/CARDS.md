@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 501405 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501504 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107248,11 +107248,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-12-12 at $236
 
 ## 2016 Pokémon XY Generations Radiant Collection Charmander #RC3
-`charmander-generations-rc3` · checked 2026-12-22 · https://alt.xyz/itm/9db6918b-e474-4125-8e1a-f80eb404b5c0/sold
+`charmander-generations-rc3` · checked 2026-12-23 · https://alt.xyz/itm/9db6918b-e474-4125-8e1a-f80eb404b5c0/sold, https://alt.xyz/itm/bbb68dd3-d619-4a5f-aabf-e42abc43a4e2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $5,000
-- **PSA 9**: 2 sales, newest 2026-10-14 at $145
+- **PSA 10**: 14 sales, newest 2026-11-18 at $5,000
+- **PSA 9**: 15 sales, newest 2026-10-14 at $145
+- **PSA 8**: 16 sales, newest 2026-11-29 at $35
+- **PSA 7**: 14 sales, newest 2026-07-27 at $27
+- **PSA 6**: 7 sales, newest 2026-11-13 at $25
 - **PSA 1**: 1 sale, newest 2026-11-17 at $115
+- **CGC 10**: 1 sale, newest 2026-11-08 at $103
+- **CGC 9**: 10 sales, newest 2026-12-13 at $17
+- **CGC 8.5**: 8 sales, newest 2026-09-11 at $21
+- **CGC 8**: 3 sales, newest 2026-11-04 at $75
+- **BGS 9**: 1 sale, newest 2026-10-26 at $58
+- **BGS 8**: 1 sale, newest 2022-07-17 at $12
+- **CGC 7.5**: 4 sales, newest 2026-07-26 at $13
+- **CGC Authentic**: 9 sales, newest 2026-06-16 at $20
 
 ## 2016 Pokémon XY Generations Radiant Collection Charmeleon #RC4
 `charmeleon-generations-rc4` · checked 2026-12-22 · https://alt.xyz/itm/5fb2c5ff-3429-46dc-8086-f05e10b67ff0/sold
