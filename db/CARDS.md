@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 514881 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 514933 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102978,11 +102978,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-11-08 at $203
 
 ## 2016 Collection Moon - Sm1m Japanese Hyper Rare Holo Umbreon Gx #69
-`umbreon-gx-japanese-collection-sm1m-holo-69` · checked 2026-12-22 · https://alt.xyz/itm/3a11ca24-60d2-4d1a-b4c2-737a260999c9/sold
+`umbreon-gx-japanese-collection-sm1m-holo-69` · checked 2026-12-23 · https://alt.xyz/itm/3a11ca24-60d2-4d1a-b4c2-737a260999c9/sold, https://alt.xyz/itm/0cfdb151-f213-41a5-a57d-8bcd35325d33/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-28 at $1,063
-- **PSA 8**: 1 sale, newest 2026-10-15 at $156
-- **CGC 7**: 1 sale, newest 2026-12-21 at $136
+- **PSA 10**: 15 sales, newest 2026-11-28 at $1,063
+- **PSA 9**: 10 sales, newest 2026-06-04 at $500
+- **PSA 8**: 2 sales, newest 2026-10-15 at $156
+- **PSA 7**: 1 sale, newest 2023-06-24 at $66
+- **PSA 6**: 1 sale, newest 2025-11-23 at $52
+- **CGC 10**: 2 sales, newest 2026-01-20 at $360
+- **CGC 8**: 1 sale, newest 2025-09-21 at $132
+- **CGC Pristine 10**: 2 sales, newest 2026-02-03 at $850
 
 ## 2016 Collection Moon - Sm1m Japanese Super Rare Holo Umbreon Gx #63
 `umbreon-gx-japanese-collection-sm1m-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/2b892ea5-e010-400d-8500-0441e6c49406/sold
@@ -103917,14 +103922,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $252
 
 ## 2016 Pokémon Japanese XY Pokekyun Collection 1st Edition Gardevoir Ex #19
-`gardevoir-ex-japanese-pokekyun-collection-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/745fcda9-40d1-4065-bf5e-087ef4c95b51/sold, https://alt.xyz/itm/45d52bfe-e359-4f78-971d-5b8c5411582c/sold
+`gardevoir-ex-japanese-pokekyun-collection-1st-edition-19` · checked 2026-12-23 · https://alt.xyz/itm/745fcda9-40d1-4065-bf5e-087ef4c95b51/sold, https://alt.xyz/itm/45d52bfe-e359-4f78-971d-5b8c5411582c/sold, https://alt.xyz/itm/79b06fba-9563-477d-89c2-de75ab1f1393/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $680
-- **PSA 9**: 5 sales, newest 2026-12-09 at $219
-- **PSA 8**: 1 sale, newest 2026-11-12 at $171
+- **PSA 9**: 14 sales, newest 2026-12-09 at $219
+- **PSA 8**: 6 sales, newest 2026-11-12 at $171
+- **PSA 7**: 4 sales, newest 2026-05-16 at $355
+- **PSA 6**: 1 sale, newest 2026-09-13 at $203
 - **PSA 5**: 1 sale, newest 2026-11-13 at $153
-- **BGS 10**: 2 sales, newest 2026-12-06 at $675
-- **BGS 9.5**: 1 sale, newest 2026-10-01 at $313
+- **BGS 10**: 7 sales, newest 2026-02-02 at $550
 
 ## 2016 Pokémon Japanese XY Promo Black Mega Gardevoir Pikachu #64
 `pikachu-japanese-promo-64` · checked 2026-12-22 · https://alt.xyz/itm/51ae241a-b3b9-4625-b937-889047799a54/sold
