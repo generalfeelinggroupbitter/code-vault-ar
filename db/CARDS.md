@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478576 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478616 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95756,9 +95756,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-19 at $32
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Unfezant #67
-`unfezant-japanese-emerald-break-1st-edition-67` · checked 2026-12-20 · https://alt.xyz/itm/db7b6751-12e7-475c-91a8-9a329cf66666/sold
+`unfezant-japanese-emerald-break-1st-edition-67` · checked 2026-12-22 · https://alt.xyz/itm/db7b6751-12e7-475c-91a8-9a329cf66666/sold, https://alt.xyz/itm/58c8ef3b-6bc2-46e1-91b0-1e77b7f18daa/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $86
+- **PSA 10**: 3 sales, newest 2026-10-18 at $86
+- **PSA 9**: 2 sales, newest 2026-10-18 at $16
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $151
+- **CGC Pristine 10**: 3 sales, newest 2026-07-12 at $19
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Wally #89
 `wally-japanese-emerald-break-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/ff91042c-09fb-4bc2-ad09-5956ab75b3fc/sold, https://alt.xyz/itm/63c07fc4-866a-45f4-80af-057f45b6cb1b/sold
@@ -95854,9 +95857,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-18 at $292
 
 ## 2015 Pokémon Golduck Break and Palkia Ex Combo Deck Japanese Palkia Ex #7
-`palkia-ex-japanese-golduck-break-combo-deck-7` · checked 2026-12-20 · https://alt.xyz/itm/f368e7c3-1133-4910-8cb3-1320a0d9d40c/sold
+`palkia-ex-japanese-golduck-break-combo-deck-7` · checked 2026-12-22 · https://alt.xyz/itm/f368e7c3-1133-4910-8cb3-1320a0d9d40c/sold, https://alt.xyz/itm/a3c10171-40e1-4617-93e2-822b55bc8efb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $94
+- **PSA 10**: 16 sales, newest 2026-11-24 at $94
+- **PSA 9**: 7 sales, newest 2026-08-23 at $23
+- **CGC 10**: 3 sales, newest 2026-05-29 at $20
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $10
+- **CGC 9**: 1 sale, newest 2026-11-08 at $3
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $7
+- **CGC Pristine 10**: 6 sales, newest 2026-11-22 at $26
 
 ## 2015 Pokémon Insert Cards Welcome Kit Congratulations! Welcome To the Pokémon World Championships 2015
 `congratulations-welcome-to-the-pokemon-world-championships-2015-insert-cards` · checked 2026-12-22 · https://alt.xyz/itm/995afaa9-1ccc-47c6-b11d-1e706f8ab746/sold, https://alt.xyz/itm/bf2bc4f8-5441-4ad1-9dca-2dde34e52329/sold

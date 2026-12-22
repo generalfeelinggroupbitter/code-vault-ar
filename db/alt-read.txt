@@ -12519,3 +12519,5 @@ shuppet-japanese-emerald-break-26 | MACHINE-FAIL | 2026-12-22 | no exact match i
 jolteon-japanese-bandit-ring-26 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Bandit Ring 1st Edition Japanese Jolteon #26
 dialga-ex-japanese-card-game-m-master-deck-speed-style-build-box-20 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
 arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
+palkia-ex-japanese-golduck-break-combo-deck-7 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
+unfezant-japanese-emerald-break-1st-edition-67 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
