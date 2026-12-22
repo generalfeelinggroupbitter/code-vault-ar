@@ -12367,3 +12367,5 @@ pikachu-roaring-skies-reverse-holo-20 | ONEREAD-DONE | 2026-12-22 | replaced 4 s
 dratini-japanese-6-emerald-break-40 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
 groudon-double-mega-break-set-184 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 5 grades
 salamence-japanese-emerald-break-1st-edition-47 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 11 grades
+metagross-japanese-bandit-ring-1st-edition-50 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 8 grades
+leafeon-ex-japanese-promo-192 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 15 grades

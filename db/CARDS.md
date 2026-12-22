@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475239 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475261 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94867,9 +94867,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-09 at $113
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Metagross #50
-`metagross-japanese-bandit-ring-1st-edition-50` · checked 2026-12-20 · https://alt.xyz/itm/a0ff2c23-be00-45d5-acfc-226b1e65cda8/sold
+`metagross-japanese-bandit-ring-1st-edition-50` · checked 2026-12-22 · https://alt.xyz/itm/a0ff2c23-be00-45d5-acfc-226b1e65cda8/sold, https://alt.xyz/itm/a1f64797-040c-4d51-b5ab-aacfce6052ce/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $156
+- **CGC 10**: 4 sales, newest 2026-11-16 at $100
+- **CGC 9**: 3 sales, newest 2026-10-31 at $25
+- **CGC 8.5**: 1 sale, newest 2026-02-23 at $14
+- **CGC 5.5**: 1 sale, newest 2026-11-03 at $8
+- **CGC Pristine 10**: 8 sales, newest 2026-12-09 at $68
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Persian #62
 `persian-japanese-bandit-ring-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/220c73d4-f1ba-4688-a4f8-74bf04b2f6d7/sold
@@ -95832,10 +95836,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-06 at $298
 
 ## 2015 Pokémon Japanese XY Promo Grass/Fighting Battle Leafeon Ex #192
-`leafeon-ex-japanese-promo-192` · checked 2026-12-20 · https://alt.xyz/itm/32c8f19b-a3e1-4fad-aa07-c62f53c3c8e6/sold
+`leafeon-ex-japanese-promo-192` · checked 2026-12-22 · https://alt.xyz/itm/32c8f19b-a3e1-4fad-aa07-c62f53c3c8e6/sold, https://alt.xyz/itm/dcabe6b9-2368-4215-9ae5-ca9337deba0a/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $129
-- **PSA 9**: 2 sales, newest 2026-11-16 at $100
+- **PSA 10**: 16 sales, newest 2026-12-13 at $129
+- **PSA 9**: 3 sales, newest 2026-11-16 at $100
+- **CGC Pristine 10**: 1 sale, newest 2026-10-03 at $150
 
 ## 2015 Pokémon Japanese XY Promo Mega Campaign Center Poncho Wearing Pikachu #203
 `poncho-wearing-pikachu-mega-campaign-promo-center-203` · checked 2026-12-16 · https://alt.xyz/itm/81022f1f-fc48-44fc-9698-04072f964d2e/sold
