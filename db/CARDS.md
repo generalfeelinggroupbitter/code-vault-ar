@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 518596 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 518701 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103032,9 +103032,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-09-06 at $444
 
 ## 2016 Evolutions English Reverse Holo Ponyta #19
-`ponyta-evolutions-reverse-holo-19` · checked 2026-12-22 · https://alt.xyz/itm/f616a165-b0a7-40ae-8e02-322463a46181/sold
+`ponyta-evolutions-reverse-holo-19` · checked 2026-12-23 · https://alt.xyz/itm/f616a165-b0a7-40ae-8e02-322463a46181/sold, https://alt.xyz/itm/304639f1-b483-49c8-b227-1df0f7e62b24/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $700
+- **PSA 10**: 14 sales, newest 2026-10-18 at $700
+- **PSA 9**: 16 sales, newest 2026-11-19 at $25
+- **PSA 8**: 15 sales, newest 2026-10-24 at $23
+- **PSA 7**: 3 sales, newest 2026-04-09 at $7
+- **PSA 6**: 5 sales, newest 2026-11-08 at $2
+- **CGC 10**: 1 sale, newest 2024-05-28 at $9
+- **CGC 9.5**: 1 sale, newest 2026-10-21 at $29
+- **CGC 9**: 7 sales, newest 2026-11-19 at $14
+- **CGC 8.5**: 3 sales, newest 2026-03-13 at $15
+- **BGS 9**: 1 sale, newest 2023-04-02 at $7
+- **BGS 8**: 1 sale, newest 2023-04-02 at $6
+- **CGC 7.5**: 1 sale, newest 2026-12-13 at $8
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-03-27 at $150
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Imakuni's Doduo #102
 `imakunis-doduo-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-102` · checked 2026-12-22 · https://alt.xyz/itm/b8d45763-49ae-4705-b3b1-2b87221b0ad4/sold
@@ -104221,11 +104234,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-22 at $218
 
 ## 2016 Pokémon Premium Champion Pack Japanese Gengar Ex #048
-`gengar-ex-japanese-premium-champion-pack-48` · checked 2026-12-22 · https://alt.xyz/itm/501a670b-9b03-45e6-8547-7fff85d1a550/sold
+`gengar-ex-japanese-premium-champion-pack-48` · checked 2026-12-23 · https://alt.xyz/itm/501a670b-9b03-45e6-8547-7fff85d1a550/sold, https://alt.xyz/itm/6160d6dc-7a29-400f-a66c-1329e5bf682e/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-13 at $440
-- **PSA 9**: 1 sale, newest 2026-12-03 at $132
-- **PSA 8**: 1 sale, newest 2026-11-22 at $130
+- **PSA 10**: 16 sales, newest 2026-12-13 at $450
+- **PSA 9**: 14 sales, newest 2026-12-03 at $132
+- **PSA 8**: 7 sales, newest 2026-11-22 at $130
+- **PSA 7**: 1 sale, newest 2026-11-24 at $90
+- **PSA 6**: 1 sale, newest 2024-09-29 at $23
+- **PSA 5**: 2 sales, newest 2025-12-11 at $41
+- **CGC 10**: 3 sales, newest 2026-06-17 at $200
+- **CGC 9**: 5 sales, newest 2026-11-01 at $82
+- **CGC 8.5**: 1 sale, newest 2025-08-24 at $62
+- **CGC 8**: 1 sale, newest 2024-07-28 at $20
+- **CGC Pristine 10**: 1 sale, newest 2024-10-11 at $118
+- **PSA 8.5**: 1 sale, newest 2026-08-29 at $112
 
 ## 2016 Pokémon Premium Champion Pack Japanese M Manectric Ex #043
 `m-manectric-ex-japanese-premium-champion-pack-43` · checked 2026-12-22 · https://alt.xyz/itm/9e62827b-a5ab-45c2-9fa3-f8979cefccb9/sold
