@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470762 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470813 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96041,12 +96041,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-18 at $56
 
 ## 2015 Pokémon Red Flash Japanese XY 1st Edition Houndoom Ex #60
-`houndoom-ex-japanese-red-flash-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/0c8aae4e-c483-4af6-b067-6f343879b812/sold
+`houndoom-ex-japanese-red-flash-1st-edition-60` · checked 2026-12-22 · https://alt.xyz/itm/0c8aae4e-c483-4af6-b067-6f343879b812/sold, https://alt.xyz/itm/c9ec3ce7-fda7-4a16-8516-710f2064f05b/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-15 at $446
-- **PSA 8**: 1 sale, newest 2026-10-18 at $67
-- **CGC 10**: 1 sale, newest 2026-12-02 at $163
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $186
+- **PSA 10**: 16 sales, newest 2026-12-15 at $446
+- **PSA 9**: 15 sales, newest 2026-08-09 at $110
+- **PSA 8**: 3 sales, newest 2026-10-18 at $67
+- **PSA 6**: 1 sale, newest 2024-03-04 at $8
+- **CGC 10**: 2 sales, newest 2026-12-02 at $163
+- **CGC 8.5**: 1 sale, newest 2026-08-30 at $37
+- **BGS 10**: 1 sale, newest 2023-03-30 at $238
+- **BGS 9.5**: 5 sales, newest 2026-11-01 at $186
+- **BGS 9**: 1 sale, newest 2022-08-14 at $29
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $29
+- **CGC Pristine 10**: 2 sales, newest 2026-05-12 at $255
 
 ## 2015 Pokémon Roaring Skies M Latios Ex #102
 `m-latios-ex-roaring-skies-102` · checked 2026-12-22 · https://alt.xyz/itm/97587813-fef2-461f-aec5-2ec4da523401/sold, https://alt.xyz/itm/afa066fe-cbec-4a54-aab1-9c571de2303a/sold
@@ -98679,9 +98686,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $931
 
 ## 2015 Pokémon XY Daiichi Pan January 2015 Pokémon Promotion Meowth #106XYP
-`meowth-daiichi-pan-january-2015-promotion-106` · checked 2026-12-20 · https://alt.xyz/itm/95a696d9-d3fb-4936-b716-705b7a297e83/sold
+`meowth-daiichi-pan-january-2015-promotion-106` · checked 2026-12-22 · https://alt.xyz/itm/95a696d9-d3fb-4936-b716-705b7a297e83/sold, https://alt.xyz/itm/60745307-0fc4-4107-8cc7-373909bdfc80/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $456
+- **PSA 10**: 9 sales, newest 2026-10-08 at $456
+- **PSA 9**: 3 sales, newest 2026-09-14 at $77
+- **PSA 8**: 1 sale, newest 2021-10-28 at $16
+- **PSA 5**: 2 sales, newest 2026-07-22 at $70
+- **PSA 4**: 1 sale, newest 2022-01-10 at $10
 
 ## 2015 Pokémon XY Daiichi Pan January 2015 Pokémon Promotion Pikachu #064XYP
 `pikachu-daiichi-pan-january-2015-promotion-64` · checked 2026-12-22 · https://alt.xyz/itm/5fe0484e-db52-4c00-bc02-00da404b4769/sold, https://alt.xyz/itm/e88dd137-d087-4562-982a-a42599ca9bf4/sold
