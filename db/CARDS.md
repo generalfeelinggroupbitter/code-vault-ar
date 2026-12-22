@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 499799 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 499929 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105601,19 +105601,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-08 at $120
 
 ## 2016 Pokémon XY Breakpoint Espeon Ex #117
-`espeon-ex-breakpoint-117` · checked 2026-12-22 · https://alt.xyz/itm/f8e1ea22-5c1f-41e7-b707-1aa2c0b1fadb/sold
+`espeon-ex-breakpoint-117` · checked 2026-12-23 · https://alt.xyz/itm/f8e1ea22-5c1f-41e7-b707-1aa2c0b1fadb/sold, https://alt.xyz/itm/32d8724c-7c35-447f-9cf2-52e3f3836efb/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $1,853
+- **PSA 10**: 14 sales, newest 2026-12-16 at $1,853
 - **PSA 9**: 16 sales, newest 2026-12-21 at $305
-- **PSA 8**: 16 sales, newest 2026-12-19 at $150
-- **PSA 7**: 1 sale, newest 2026-10-18 at $126
-- **PSA 1**: 4 sales, newest 2026-11-11 at $125
-- **CGC 10**: 3 sales, newest 2026-12-10 at $349
-- **CGC 9**: 4 sales, newest 2026-11-08 at $118
-- **CGC 8.5**: 1 sale, newest 2026-11-01 at $150
-- **BGS 9.5**: 1 sale, newest 2026-09-25 at $1,000
-- **BGS 8.5**: 2 sales, newest 2026-11-29 at $200
-- **CGC 6.5**: 1 sale, newest 2026-12-15 at $185
+- **PSA 8**: 15 sales, newest 2026-12-19 at $150
+- **PSA 7**: 15 sales, newest 2026-12-18 at $63
+- **PSA 6**: 14 sales, newest 2026-11-26 at $50
+- **PSA 5**: 8 sales, newest 2026-11-27 at $60
+- **PSA 3**: 1 sale, newest 2026-06-21 at $37
+- **PSA 1**: 12 sales, newest 2026-11-11 at $125
+- **CGC 10**: 15 sales, newest 2026-12-10 at $372
+- **CGC 9.5**: 5 sales, newest 2026-09-07 at $300
+- **CGC 9**: 16 sales, newest 2026-11-08 at $144
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $74
+- **CGC 8**: 15 sales, newest 2026-11-22 at $82
+- **CGC 7**: 3 sales, newest 2025-11-25 at $59
+- **BGS 9.5**: 6 sales, newest 2026-09-25 at $1,000
+- **BGS 9**: 5 sales, newest 2026-08-10 at $162
+- **BGS 8.5**: 4 sales, newest 2026-11-29 at $200
+- **BGS 8**: 1 sale, newest 2025-10-25 at $75
+- **CGC 6**: 1 sale, newest 2026-06-25 at $45
+- **CGC 6.5**: 2 sales, newest 2026-12-15 at $185
+- **CGC 7.5**: 1 sale, newest 2025-09-11 at $43
+- **CGC Authentic**: 2 sales, newest 2026-08-10 at $37
+- **CGC Pristine 10**: 1 sale, newest 2025-08-14 at $1,035
+- **SGC 10**: 1 sale, newest 2024-10-21 at $56
+- **SGC 8**: 2 sales, newest 2026-04-30 at $44
+- **SGC 8.5**: 2 sales, newest 2022-11-13 at $19
+- **SGC 9**: 1 sale, newest 2025-05-18 at $85
+- **SGC 9.5**: 1 sale, newest 2025-02-21 at $58
 
 ## 2016 Pokémon XY Breakpoint Espeon Ex #52
 `espeon-ex-breakpoint-52` · checked 2026-12-22 · https://alt.xyz/itm/a8f200fe-533c-4924-9d8b-e004476b7bc1/sold

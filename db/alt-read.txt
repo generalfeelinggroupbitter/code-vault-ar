@@ -12905,3 +12905,4 @@ articuno-generations-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (la
 slurpuff-generations-rc20 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 20 grades
 mario-pikachu-japanese-star-promo-293 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 10 grades
 nidoking-evolutions-holo-45 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 164 from Alt; pop 37 grades
+espeon-ex-breakpoint-117 | ONEREAD-DONE | 2026-12-23 | replaced 65 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 36 grades
