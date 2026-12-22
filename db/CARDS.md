@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515011 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515250 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106482,10 +106482,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $600
 
 ## 2016 Pokémon XY Breakpoint Holo Palkia Ex #31
-`palkia-ex-breakpoint-holo-31` · checked 2026-12-22 · https://alt.xyz/itm/7aec6460-43d7-4c05-aebe-911b93864bd5/sold
+`palkia-ex-breakpoint-holo-31` · checked 2026-12-23 · https://alt.xyz/itm/7aec6460-43d7-4c05-aebe-911b93864bd5/sold, https://alt.xyz/itm/513a5936-77da-456b-9258-26fc86c66da1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $1,080
-- **PSA 9**: 1 sale, newest 2026-12-02 at $153
+- **PSA 10**: 15 sales, newest 2026-11-22 at $1,080
+- **PSA 9**: 16 sales, newest 2026-12-02 at $153
+- **PSA 8**: 15 sales, newest 2026-10-09 at $45
+- **PSA 7**: 6 sales, newest 2026-06-11 at $35
+- **CGC 9**: 2 sales, newest 2026-11-26 at $23
+- **CGC 8.5**: 4 sales, newest 2026-10-11 at $30
+- **CGC 8**: 1 sale, newest 2026-09-26 at $15
+- **CGC 7**: 2 sales, newest 2025-07-20 at $11
+- **CGC 6**: 1 sale, newest 2026-11-08 at $5
+- **CGC Authentic**: 3 sales, newest 2026-07-19 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-03-18 at $150
 
 ## 2016 Pokémon XY Breakpoint Holo Scizor Ex #76
 `scizor-ex-breakpoint-holo-76` · checked 2026-12-23 · https://alt.xyz/itm/b5adaa90-38dc-410d-bac6-84f6e763e20b/sold, https://alt.xyz/itm/abaa8ad3-8e9c-445a-8f49-153049beaaaa/sold
@@ -107879,11 +107888,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-07-08 at $20
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charmeleon #10
-`charmeleon-evolutions-reverse-holo-10` · checked 2026-12-22 · https://alt.xyz/itm/c31bdac2-d99a-437c-b406-02c089de6489/sold
+`charmeleon-evolutions-reverse-holo-10` · checked 2026-12-23 · https://alt.xyz/itm/c31bdac2-d99a-437c-b406-02c089de6489/sold, https://alt.xyz/itm/1249ae84-e07c-4e23-8ba6-44dd6ef85a72/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $264
-- **PSA 9**: 1 sale, newest 2026-10-12 at $118
-- **CGC 10**: 2 sales, newest 2026-11-10 at $155
+- **PSA 10**: 13 sales, newest 2026-12-13 at $264
+- **PSA 9**: 15 sales, newest 2026-12-03 at $45
+- **PSA 8**: 14 sales, newest 2026-11-27 at $36
+- **PSA 7**: 16 sales, newest 2026-12-19 at $15
+- **PSA 6**: 16 sales, newest 2026-05-31 at $20
+- **PSA 5**: 7 sales, newest 2024-09-22 at $3
+- **PSA 4**: 1 sale, newest 2022-05-14 at $6
+- **PSA 3**: 2 sales, newest 2023-05-21 at $6
+- **CGC 10**: 16 sales, newest 2026-12-17 at $55
+- **CGC 9.5**: 5 sales, newest 2026-06-14 at $8
+- **CGC 9**: 16 sales, newest 2026-12-16 at $11
+- **CGC 8.5**: 14 sales, newest 2026-12-06 at $8
+- **CGC 8**: 14 sales, newest 2026-12-01 at $20
+- **BGS 9.5**: 3 sales, newest 2024-03-31 at $70
+- **BGS 9**: 15 sales, newest 2024-10-22 at $20
+- **BGS 8.5**: 6 sales, newest 2025-01-21 at $60
+- **BGS 8**: 1 sale, newest 2024-10-02 at $20
+- **CGC 5.5**: 1 sale, newest 2026-08-16 at $8
+- **CGC 7.5**: 6 sales, newest 2026-05-25 at $8
+- **CGC Authentic**: 8 sales, newest 2026-09-24 at $17
+- **PSA 8.5**: 3 sales, newest 2024-01-13 at $14
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Electrode #40
 `electrode-evolutions-reverse-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/5f87174b-93d0-4640-97fe-2cb7f7701426/sold
