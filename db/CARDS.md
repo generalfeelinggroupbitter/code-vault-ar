@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 507289 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 507443 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105686,12 +105686,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-12-14 at $30
 
 ## 2016 Pokémon XY Black Star Promos Worlds 16 Staff Champions Festival #XY176
-`champions-festival-star-promo-staff-xy176` · checked 2026-12-22 · https://alt.xyz/itm/e7ea0a22-40f3-4b2f-bf5b-fb607aca4e60/sold
+`champions-festival-star-promo-staff-xy176` · checked 2026-12-23 · https://alt.xyz/itm/e7ea0a22-40f3-4b2f-bf5b-fb607aca4e60/sold, https://alt.xyz/itm/afe4e82e-ec5a-4b88-8d5e-4085b224fa29/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-12 at $785
-- **PSA 7**: 2 sales, newest 2026-11-08 at $780
-- **CGC 8**: 3 sales, newest 2026-12-16 at $567
-- **CGC 7.5**: 1 sale, newest 2026-11-12 at $703
+- **PSA 9**: 14 sales, newest 2026-03-29 at $2,640
+- **PSA 8**: 16 sales, newest 2026-12-12 at $785
+- **PSA 7**: 12 sales, newest 2026-11-08 at $780
+- **PSA 6**: 3 sales, newest 2026-07-09 at $715
+- **CGC 8.5**: 15 sales, newest 2026-06-17 at $750
+- **CGC 8**: 16 sales, newest 2026-12-16 at $567
+- **BGS 8.5**: 3 sales, newest 2023-04-27 at $650
+- **CGC 7.5**: 10 sales, newest 2026-11-12 at $703
+- **PSA 8.5**: 1 sale, newest 2025-03-30 at $312
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Darkrai #23
 `darkrai-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/c87f3458-c144-4267-ae55-275a0b31ab3d/sold
@@ -108263,11 +108268,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-01-24 at $65
 
 ## 2016 Pokémon XY Generations Radiant Collection Meowstic #RC15
-`meowstic-generations-rc15` · checked 2026-12-22 · https://alt.xyz/itm/a7cdf1b7-8948-4343-940a-d152fa15231a/sold
+`meowstic-generations-rc15` · checked 2026-12-23 · https://alt.xyz/itm/a7cdf1b7-8948-4343-940a-d152fa15231a/sold, https://alt.xyz/itm/45d48d31-b2b8-4701-bc64-e568f6f5e3cd/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $2,650
-- **PSA 9**: 4 sales, newest 2026-12-11 at $133
+- **PSA 10**: 7 sales, newest 2026-10-29 at $2,650
+- **PSA 9**: 14 sales, newest 2026-12-11 at $133
+- **PSA 8**: 16 sales, newest 2026-12-19 at $40
+- **PSA 7**: 10 sales, newest 2026-11-13 at $24
+- **PSA 6**: 3 sales, newest 2026-11-13 at $26
+- **PSA 5**: 1 sale, newest 2024-09-03 at $6
 - **CGC 10**: 2 sales, newest 2026-10-01 at $130
+- **CGC 9.5**: 2 sales, newest 2025-08-01 at $50
+- **CGC 9**: 11 sales, newest 2026-11-22 at $19
+- **CGC 8.5**: 4 sales, newest 2025-12-21 at $7
+- **CGC 8**: 3 sales, newest 2026-09-20 at $10
+- **CGC 7**: 1 sale, newest 2024-04-28 at $7
+- **BGS 9**: 1 sale, newest 2026-04-06 at $27
+- **BGS 8.5**: 1 sale, newest 2026-03-30 at $25
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $6
+- **CGC Authentic**: 1 sale, newest 2026-06-24 at $8
+- **TAG 7.5**: 1 sale, newest 2026-08-13 at $14
 
 ## 2016 Pokémon XY Generations Radiant Collection Pikachu #RC29
 `pikachu-generations-radiant-collection-rc29` · checked 2026-12-23 · https://alt.xyz/itm/a12335b9-3f70-4eb1-b44a-16a5ae8f984d/sold, https://alt.xyz/itm/152b8d48-0033-4a50-b354-c783270cdc97/sold
