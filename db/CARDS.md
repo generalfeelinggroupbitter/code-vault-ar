@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466027 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466042 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94451,14 +94451,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-21 at $10
 
 ## 2015 Black Star Promos English Holo Error Holo Pattern Groudon #XY52
-`groudon-star-promo-error-holo-xy52` · checked 2026-12-20 · https://alt.xyz/itm/5ca01fa4-3d3e-4c1f-86cb-0a74dcae7f89/sold
+`groudon-star-promo-error-holo-xy52` · checked 2026-12-22 · https://alt.xyz/itm/5ca01fa4-3d3e-4c1f-86cb-0a74dcae7f89/sold, https://alt.xyz/itm/6ddb9418-a425-421d-9d16-8b3e22ad24f3/sold
 
 - **PSA 9**: 1 sale, newest 2026-10-12 at $2,750
-- **PSA 7**: 1 sale, newest 2026-09-23 at $650
-- **PSA 6**: 1 sale, newest 2026-12-11 at $91
+- **PSA 8**: 2 sales, newest 2026-07-25 at $175
+- **PSA 7**: 2 sales, newest 2026-09-23 at $650
+- **PSA 6**: 3 sales, newest 2026-12-11 at $91
 - **PSA 5**: 1 sale, newest 2026-11-12 at $225
 - **PSA 4**: 1 sale, newest 2026-11-13 at $220
 - **PSA 3**: 1 sale, newest 2026-11-04 at $254
+- **CGC 8.5**: 2 sales, newest 2025-01-14 at $68
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $77
 
 ## 2015 Breakthrough English Cr. Ice Holo Burning Spark Theme Deck Raichu #49
 `raichu-breakthrough-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/c8ebacd3-4032-4bb6-8a02-b06fc6c8acae/sold
@@ -98452,10 +98455,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $75
 
 ## 2015 Pokémon XY Marumiya July 2015 Pokémon Promotion Snorlax #149XYP
-`snorlax-marumiya-july-2015-promotion-149` · checked 2026-12-20 · https://alt.xyz/itm/4d48c9aa-acb9-4865-b150-f3e65fa8b32c/sold
+`snorlax-marumiya-july-2015-promotion-149` · checked 2026-12-22 · https://alt.xyz/itm/4d48c9aa-acb9-4865-b150-f3e65fa8b32c/sold, https://alt.xyz/itm/fd8e4e02-04fa-49bb-8f40-869822b1c85c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $2,650
-- **PSA 9**: 1 sale, newest 2026-10-03 at $385
+- **PSA 10**: 2 sales, newest 2026-11-15 at $2,650
+- **PSA 9**: 5 sales, newest 2026-10-03 at $385
+- **PSA 8**: 1 sale, newest 2022-02-13 at $34
+- **CGC 5**: 1 sale, newest 2026-06-07 at $18
 
 ## 2015 Pokémon XY Pokémon Card Game and 7-Eleven Purchase Giveaway Groudon Ex #153XYP
 `groudon-ex-card-game-7-eleven-purchase-giveaway-153` · checked 2026-12-20 · https://alt.xyz/itm/883bac68-4ec3-4b5b-85a3-4b4ab3945627/sold
