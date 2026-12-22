@@ -13145,3 +13145,4 @@ xerneas-break-steam-siege-holo-82 | ONEREAD-DONE | 2026-12-23 | replaced 10 sale
 m-charizard-ex-evolutions-101 | ONEREAD-DONE | 2026-12-23 | replaced 87 sales (last 12 months + Alt's span per grade) with 408 from Alt; pop 50 grades
 magearna-volcanion-ex-special-jumbo-card-pack-268 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
 surfing-pikachu-japanese-promo-264 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 22 grades
+kyogre-star-promo-sm129 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2018 Pokemon Sun and Moon Black Star Promo Celestial Storm Prerelease Kyogre #SM129
