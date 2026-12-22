@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470451 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470503 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94808,10 +94808,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-13 at $80
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Ampharos Ex #85
-`ampharos-ex-japanese-bandit-ring-1st-edition-85` · checked 2026-12-20 · https://alt.xyz/itm/99b23620-ef6e-45ad-af17-9c5f718459cc/sold
+`ampharos-ex-japanese-bandit-ring-1st-edition-85` · checked 2026-12-22 · https://alt.xyz/itm/99b23620-ef6e-45ad-af17-9c5f718459cc/sold, https://alt.xyz/itm/2d17f03a-fe55-4385-9b45-a18930da6578/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-09 at $676
-- **PSA 9**: 5 sales, newest 2026-11-30 at $95
+- **PSA 10**: 14 sales, newest 2026-11-09 at $676
+- **PSA 9**: 16 sales, newest 2026-11-30 at $95
+- **PSA 8**: 2 sales, newest 2026-09-22 at $26
+- **BGS 9.5**: 2 sales, newest 2023-07-02 at $120
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Lugia Ex #68
 `lugia-ex-japanese-bandit-ring-1st-edition-68` · checked 2026-12-20 · https://alt.xyz/itm/cf9321bd-72b8-4153-a647-f042b6cd48b6/sold
@@ -97098,10 +97100,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2026-10-08 at $4,272
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition M Tyranitar Ex #90
-`m-tyranitar-ex-japanese-bandit-ring-1st-edition-90` · checked 2026-12-20 · https://alt.xyz/itm/440c6ce3-cc18-474c-8529-9f2df428911b/sold
+`m-tyranitar-ex-japanese-bandit-ring-1st-edition-90` · checked 2026-12-22 · https://alt.xyz/itm/440c6ce3-cc18-474c-8529-9f2df428911b/sold, https://alt.xyz/itm/3b66cfab-0a01-4c59-9245-9fe24c9add53/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-19 at $455
-- **PSA 9**: 3 sales, newest 2026-11-15 at $143
+- **PSA 10**: 16 sales, newest 2026-12-19 at $455
+- **PSA 9**: 10 sales, newest 2026-11-15 at $143
+- **PSA 8**: 5 sales, newest 2026-09-14 at $49
+- **PSA 6**: 1 sale, newest 2026-05-29 at $76
+- **CGC 9.5**: 2 sales, newest 2024-09-13 at $47
+- **CGC 9**: 1 sale, newest 2025-02-06 at $67
+- **BGS 9.5**: 1 sale, newest 2025-09-20 at $325
+- **BGS 9**: 1 sale, newest 2025-11-30 at $175
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Mega Rayquaza Ex #095
 `mega-rayquaza-ex-japanese-bandit-ring-1st-edition-95` · checked 2026-12-22 · https://alt.xyz/itm/a6cd4c30-b249-4e1c-95bd-209202447e60/sold, https://alt.xyz/itm/e33be0f5-8810-4aa4-8b63-1b10e29a4bc9/sold
