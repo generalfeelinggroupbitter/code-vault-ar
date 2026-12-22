@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470657 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470762 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94542,9 +94542,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-24 at $66
 
 ## 2015 Emerald Break - Xy6 Japanese Super Rare Holo M Latios Ex #83
-`m-latios-ex-japanese-emerald-break-xy6-holo-83` · checked 2026-12-20 · https://alt.xyz/itm/0aaca552-ea2c-4d3e-9ef3-13f24259b748/sold
+`m-latios-ex-japanese-emerald-break-xy6-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/0aaca552-ea2c-4d3e-9ef3-13f24259b748/sold, https://alt.xyz/itm/5b31d1b6-11ed-4e63-a083-d76d05e49286/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-04 at $560
+- **PSA 10**: 15 sales, newest 2026-12-04 at $560
+- **PSA 9**: 14 sales, newest 2026-10-09 at $569
+- **CGC 9**: 1 sale, newest 2026-05-10 at $79
+- **CGC 8.5**: 1 sale, newest 2025-03-16 at $56
 
 ## 2015 Emerald Break - Xy6 Japanese Super Rare Holo Shaymin Ex #87
 `shaymin-ex-japanese-emerald-break-xy6-holo-87` · checked 2026-12-20 · https://alt.xyz/itm/59aea857-36e2-45a5-a477-1697d3407ddd/sold
@@ -94624,11 +94627,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-05-07 at $40
 
 ## 2015 Pokémon Ancient Origins M Sceptile Ex #8
-`m-sceptile-ex-ancient-origins-8` · checked 2026-12-20 · https://alt.xyz/itm/946d32a4-588d-4443-9a50-31d8fd296c26/sold
+`m-sceptile-ex-ancient-origins-8` · checked 2026-12-22 · https://alt.xyz/itm/946d32a4-588d-4443-9a50-31d8fd296c26/sold, https://alt.xyz/itm/09c547fb-63a5-4a91-bdbe-1fbcacef6d43/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $375
-- **PSA 9**: 11 sales, newest 2026-12-14 at $91
-- **PSA 8**: 1 sale, newest 2026-09-22 at $65
+- **PSA 10**: 14 sales, newest 2026-12-13 at $375
+- **PSA 9**: 14 sales, newest 2026-12-14 at $91
+- **PSA 8**: 15 sales, newest 2026-11-07 at $42
+- **PSA 7**: 13 sales, newest 2026-10-29 at $35
+- **PSA 6**: 5 sales, newest 2026-10-08 at $22
+- **PSA 5**: 4 sales, newest 2025-11-19 at $9
+- **PSA 3**: 1 sale, newest 2023-01-29 at $4
+- **PSA 1**: 1 sale, newest 2026-06-23 at $50
+- **CGC 10**: 7 sales, newest 2025-10-05 at $98
+- **CGC 9**: 12 sales, newest 2026-12-15 at $44
+- **CGC 8.5**: 9 sales, newest 2026-12-05 at $16
+- **CGC 8**: 3 sales, newest 2026-11-23 at $9
+- **CGC 7**: 1 sale, newest 2026-09-13 at $11
+- **BGS 9.5**: 1 sale, newest 2025-12-23 at $77
+- **BGS 8**: 2 sales, newest 2026-06-18 at $29
+- **CGC 4**: 1 sale, newest 2026-08-05 at $6
+- **CGC 6**: 1 sale, newest 2025-11-02 at $14
+- **CGC 6.5**: 1 sale, newest 2026-12-18 at $25
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $11
+- **PSA Authentic**: 1 sale, newest 2025-10-09 at $581
+- **SGC 6**: 1 sale, newest 2025-11-23 at $3
+- **SGC 9.5**: 1 sale, newest 2026-11-01 at $35
 
 ## 2015 Pokémon Ancient Origins M Tyranitar Ex #92
 `m-tyranitar-ex-ancient-origins-92` · checked 2026-12-22 · https://alt.xyz/itm/6445581e-f7f7-41c7-adbb-7a828dd0aa14/sold, https://alt.xyz/itm/0c9765ee-99a2-47af-bf27-3374b1afb9a5/sold
