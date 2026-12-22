@@ -12434,3 +12434,5 @@ porygon-z-japanese-bandit-ring-holo-67 | ONEREAD-DONE | 2026-12-22 | replaced 3 
 m-ampharos-ex-japanese-bandit-ring-1st-edition-28 | ONEREAD-DONE | 2026-12-22 | replaced 13 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 7 grades
 vivillon-japanese-8-blue-shock-first-8 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 6 grades
 entei-japanese-bandit-ring-holo-15 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 7 grades
+m-latios-ex-japanese-emerald-break-1st-edition-49 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 18 grades
+gyarados-spirit-link-u-japanese-rage-of-broken-heavens-1st-edition-75 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
