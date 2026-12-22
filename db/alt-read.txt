@@ -12331,3 +12331,5 @@ primal-groudon-ex-japanese-m-master-deck-17 | ONEREAD-DONE | 2026-12-22 | replac
 latios-ex-japanese-emerald-break-48 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 10 grades
 m-diancie-ex-star-promo-xy44 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 26 grades
 regigigas-japanese-legendary-shine-collection-1st-edition-23 | ONEREAD-DONE | 2026-12-22 | replaced 27 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 22 grades
+piplup-japanese-red-flash-1st-edition-18 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
+kingdra-primal-clash-holo-108 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 23 grades

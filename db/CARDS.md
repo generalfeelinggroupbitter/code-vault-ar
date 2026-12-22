@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474209 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474284 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96264,9 +96264,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-04 at $55
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Piplup #18
-`piplup-japanese-red-flash-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/27be199c-acad-4074-b66c-d6dc398970cd/sold
+`piplup-japanese-red-flash-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/27be199c-acad-4074-b66c-d6dc398970cd/sold, https://alt.xyz/itm/b4d1fa9c-ad23-41a9-83da-697adb7f8ee7/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $120
+- **PSA 10**: 14 sales, newest 2026-11-22 at $120
+- **PSA 9**: 4 sales, newest 2026-11-22 at $26
+- **CGC 10**: 2 sales, newest 2025-01-05 at $32
+- **CGC 9**: 1 sale, newest 2026-09-06 at $7
+- **CGC 1**: 1 sale, newest 2026-04-19 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-06-21 at $89
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Raikou #26
 `raikou-japanese-red-flash-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/5be27573-b0ed-424d-adb6-af32685bc9c9/sold
@@ -99840,11 +99845,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-01 at $5
 
 ## 2015 Pokémon XY Primal Clash Holo Kingdra #108
-`kingdra-primal-clash-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/e0f7aa7f-2466-4b17-9721-cdb4173396e2/sold
+`kingdra-primal-clash-holo-108` · checked 2026-12-22 · https://alt.xyz/itm/e0f7aa7f-2466-4b17-9721-cdb4173396e2/sold, https://alt.xyz/itm/62a5a28f-df0c-4996-96a6-ec4a07734e59/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-19 at $235
-- **PSA 8**: 2 sales, newest 2026-10-18 at $113
-- **PSA 7**: 4 sales, newest 2026-10-10 at $72
+- **PSA 10**: 15 sales, newest 2026-07-06 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-19 at $235
+- **PSA 8**: 12 sales, newest 2026-10-18 at $113
+- **PSA 7**: 7 sales, newest 2026-10-10 at $72
+- **PSA 6**: 2 sales, newest 2026-10-07 at $40
+- **PSA 5**: 1 sale, newest 2025-12-08 at $18
+- **CGC 9**: 6 sales, newest 2026-07-12 at $29
+- **CGC 8.5**: 2 sales, newest 2026-07-30 at $14
+- **CGC 8**: 2 sales, newest 2026-02-24 at $24
+- **CGC 7**: 1 sale, newest 2024-07-07 at $17
 
 ## 2015 Pokémon XY Primal Clash Holo Kyogre Ex #54
 `kyogre-ex-primal-clash-holo-54` · checked 2026-12-22 · https://alt.xyz/itm/48b7e7f1-2ba4-4cca-bd12-8107d9048212/sold, https://alt.xyz/itm/5127aaee-17db-4e1d-935f-0e716b23eda7/sold
