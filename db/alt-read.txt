@@ -12438,3 +12438,5 @@ m-latios-ex-japanese-emerald-break-1st-edition-49 | ONEREAD-DONE | 2026-12-22 | 
 gyarados-spirit-link-u-japanese-rage-of-broken-heavens-1st-edition-75 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
 congratulations-welcome-to-the-pokemon-world-championships-2015-insert-cards | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 5 grades
 rayquaza-spirit-link-roaring-skies-reverse-holo-87 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 15 grades
+kyogre-double-mega-break-set-177 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 11 grades
+reshiram-japanese-emerald-break-1st-edition-51 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades

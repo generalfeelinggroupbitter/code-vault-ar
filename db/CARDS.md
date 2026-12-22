@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476937 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476985 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95615,9 +95615,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $56
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Reshiram #51
-`reshiram-japanese-emerald-break-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/948ac4fe-bf96-4ae5-8a0b-9aeccb650ea9/sold
+`reshiram-japanese-emerald-break-1st-edition-51` · checked 2026-12-22 · https://alt.xyz/itm/948ac4fe-bf96-4ae5-8a0b-9aeccb650ea9/sold, https://alt.xyz/itm/1e7ed459-2e87-4629-af7f-58198bbf10bc/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $86
+- **PSA 10**: 10 sales, newest 2026-11-21 at $86
+- **PSA 9**: 4 sales, newest 2026-07-19 at $49
+- **PSA 8**: 2 sales, newest 2026-03-31 at $38
+- **PSA 7**: 1 sale, newest 2026-07-25 at $14
+- **CGC 10**: 5 sales, newest 2026-12-13 at $22
+- **CGC 9.5**: 1 sale, newest 2026-02-08 at $6
+- **CGC 9**: 2 sales, newest 2026-12-15 at $3
+- **CGC 8**: 1 sale, newest 2026-12-06 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $62
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Salamence #47
 `salamence-japanese-emerald-break-1st-edition-47` · checked 2026-12-22 · https://alt.xyz/itm/2746a86c-ac11-43c1-aa6f-dcff9b1e105e/sold, https://alt.xyz/itm/a1b060da-8dfd-4aae-8bac-784748f6acb0/sold
@@ -99770,9 +99778,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-08 at $16
 
 ## 2015 Pokémon XY Double Mega Break Set Kyogre #177XYP
-`kyogre-double-mega-break-set-177` · checked 2026-12-20 · https://alt.xyz/itm/2d858f4d-189d-4467-917a-27c128a6ba5b/sold
+`kyogre-double-mega-break-set-177` · checked 2026-12-22 · https://alt.xyz/itm/2d858f4d-189d-4467-917a-27c128a6ba5b/sold, https://alt.xyz/itm/527a67ae-695e-4a7e-a7cf-475e46a85153/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $150
+- **PSA 10**: 16 sales, newest 2026-10-18 at $150
+- **PSA 9**: 5 sales, newest 2026-10-26 at $31
+- **CGC 10**: 1 sale, newest 2026-03-02 at $60
+- **CGC 9**: 2 sales, newest 2026-12-09 at $30
 
 ## 2015 Pokémon XY Double Mega Break Set Luxray #180XYP
 `luxray-double-mega-break-set-180` · checked 2026-12-20 · https://alt.xyz/itm/8b6e088b-c7e5-474e-9bdf-1b13d31e8a20/sold
