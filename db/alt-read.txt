@@ -12875,3 +12875,5 @@ gardevoir-ex-generations-rc30 | ONEREAD-DONE | 2026-12-23 | replaced 48 sales (l
 shaymin-ex-star-promo-xy148 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 156 from Alt; pop 32 grades
 celebi-star-promo-xy111 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 30 grades
 lugia-fates-collide-cracked-ice-holo-78 | ONEREAD-DONE | 2026-12-23 | replaced 73 sales (last 12 months + Alt's span per grade) with 149 from Alt; pop 28 grades
+flareon-ex-generations-radiant-collection-rc28 | ONEREAD-DONE | 2026-12-23 | replaced 132 sales (last 12 months + Alt's span per grade) with 327 from Alt; pop 46 grades
+charmander-20th-anniversary-toys-r-us-promo-holo-9 | ONEREAD-DONE | 2026-12-23 | replaced 57 sales (last 12 months + Alt's span per grade) with 201 from Alt; pop 34 grades

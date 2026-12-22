@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 496595 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 496934 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104447,17 +104447,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-10-18 at $5,100
 
 ## 2016 Pokémon XY 20th Anniversary Toys R US Promo Holo Charmander #9
-`charmander-20th-anniversary-toys-r-us-promo-holo-9` · checked 2026-12-22 · https://alt.xyz/itm/41abcedf-efd2-49c6-936d-841c014962f8/sold
+`charmander-20th-anniversary-toys-r-us-promo-holo-9` · checked 2026-12-23 · https://alt.xyz/itm/41abcedf-efd2-49c6-936d-841c014962f8/sold, https://alt.xyz/itm/14662ab3-15ae-4cdc-9ea0-1ac8c374ea2a/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-10 at $7,223
+- **PSA 10**: 15 sales, newest 2026-11-10 at $7,223
 - **PSA 9**: 16 sales, newest 2026-12-21 at $320
-- **PSA 8**: 16 sales, newest 2026-12-20 at $179
-- **PSA 7**: 8 sales, newest 2026-12-18 at $128
-- **PSA 6**: 3 sales, newest 2026-11-24 at $155
-- **PSA 5**: 1 sale, newest 2026-11-17 at $500
-- **PSA 1**: 1 sale, newest 2026-11-13 at $165
-- **CGC 9**: 3 sales, newest 2026-10-21 at $300
-- **CGC 8**: 3 sales, newest 2026-11-17 at $200
+- **PSA 8**: 14 sales, newest 2026-12-20 at $179
+- **PSA 7**: 16 sales, newest 2026-12-18 at $128
+- **PSA 6**: 15 sales, newest 2026-11-24 at $155
+- **PSA 5**: 16 sales, newest 2026-11-17 at $500
+- **PSA 4**: 6 sales, newest 2026-07-15 at $120
+- **PSA 3**: 1 sale, newest 2025-04-10 at $31
+- **PSA 1**: 5 sales, newest 2026-11-13 at $165
+- **CGC 10**: 4 sales, newest 2025-12-07 at $213
+- **CGC 9.5**: 3 sales, newest 2026-01-12 at $275
+- **CGC 9**: 14 sales, newest 2026-10-21 at $300
+- **CGC 8.5**: 14 sales, newest 2026-08-27 at $121
+- **CGC 8**: 16 sales, newest 2026-11-17 at $200
+- **CGC 7**: 6 sales, newest 2026-02-19 at $50
+- **BGS 8.5**: 2 sales, newest 2025-10-14 at $78
+- **BGS 8**: 3 sales, newest 2025-07-26 at $100
+- **BGS 7**: 1 sale, newest 2026-03-04 at $71
+- **CGC 5**: 3 sales, newest 2026-03-10 at $59
+- **CGC 6**: 1 sale, newest 2026-12-13 at $98
+- **CGC 6.5**: 2 sales, newest 2026-12-15 at $107
+- **CGC 7.5**: 6 sales, newest 2026-03-13 at $45
+- **Factory Sealed**: 15 sales, newest 2026-12-20 at $220
+- **PSA 8.5**: 4 sales, newest 2026-03-11 at $235
+- **PSA Authentic**: 2 sales, newest 2023-09-17 at $431
+- **SGC 9.5**: 1 sale, newest 2022-03-29 at $100
 
 ## 2016 Pokémon XY Awakening Psychic King Japanese 1st Edition Alakazam Ex #88
 `alakazam-ex-japanese-awakening-psychic-king-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/e43a1af6-aa1f-4488-bddd-2c02ecaa74d0/sold
@@ -106824,28 +106841,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-16 at $150
 
 ## 2016 Pokémon XY Generations Radiant Collection Flareon Ex #RC28
-`flareon-ex-generations-radiant-collection-rc28` · checked 2026-12-22 · https://alt.xyz/itm/7980b0db-2bfa-4150-9ecd-fa180fe98b36/sold
+`flareon-ex-generations-radiant-collection-rc28` · checked 2026-12-23 · https://alt.xyz/itm/7980b0db-2bfa-4150-9ecd-fa180fe98b36/sold, https://alt.xyz/itm/1c417537-3088-420e-88ce-83120ce53ea5/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-11 at $8,201
-- **PSA 9**: 16 sales, newest 2026-12-21 at $675
-- **PSA 8**: 16 sales, newest 2026-12-19 at $184
+- **PSA 10**: 9 sales, newest 2026-12-11 at $8,201
+- **PSA 9**: 14 sales, newest 2026-12-20 at $550
+- **PSA 8**: 16 sales, newest 2026-12-19 at $200
 - **PSA 7**: 16 sales, newest 2026-12-19 at $145
-- **PSA 6**: 16 sales, newest 2026-12-09 at $118
-- **PSA 5**: 3 sales, newest 2026-10-25 at $146
-- **PSA 1**: 4 sales, newest 2026-11-27 at $155
-- **CGC 10**: 4 sales, newest 2026-12-07 at $1,700
-- **CGC 9.5**: 1 sale, newest 2026-10-22 at $350
-- **CGC 9**: 3 sales, newest 2026-12-20 at $210
-- **CGC 8.5**: 10 sales, newest 2026-11-29 at $175
-- **CGC 8**: 8 sales, newest 2026-12-02 at $125
-- **CGC 7**: 4 sales, newest 2026-12-17 at $145
-- **BGS 9.5**: 3 sales, newest 2026-12-17 at $896
-- **BGS 9**: 4 sales, newest 2026-11-22 at $385
-- **BGS 8.5**: 6 sales, newest 2026-12-12 at $163
-- **BGS 8**: 1 sale, newest 2026-10-15 at $138
-- **CGC 6**: 1 sale, newest 2026-09-30 at $149
-- **CGC 7.5**: 1 sale, newest 2026-11-17 at $150
-- **PSA 8.5**: 1 sale, newest 2026-10-26 at $450
+- **PSA 6**: 16 sales, newest 2026-12-21 at $109
+- **PSA 5**: 14 sales, newest 2026-10-25 at $153
+- **PSA 4**: 12 sales, newest 2026-12-20 at $90
+- **PSA 3**: 9 sales, newest 2026-08-22 at $150
+- **PSA 2**: 4 sales, newest 2026-11-03 at $103
+- **PSA 1**: 14 sales, newest 2026-11-27 at $155
+- **CGC 10**: 11 sales, newest 2026-12-07 at $1,700
+- **CGC 9.5**: 7 sales, newest 2026-10-22 at $350
+- **CGC 9**: 13 sales, newest 2026-11-07 at $445
+- **CGC 8.5**: 14 sales, newest 2026-11-29 at $175
+- **CGC 8**: 16 sales, newest 2026-12-02 at $165
+- **CGC 7**: 16 sales, newest 2026-12-17 at $145
+- **BGS 9.5**: 8 sales, newest 2026-12-17 at $896
+- **BGS 9**: 16 sales, newest 2026-11-23 at $649
+- **BGS 8.5**: 16 sales, newest 2026-12-12 at $163
+- **BGS 8**: 5 sales, newest 2026-10-15 at $138
+- **BGS 7**: 2 sales, newest 2025-10-14 at $95
+- **BGS 7.5**: 2 sales, newest 2026-02-17 at $100
+- **BGS Authentic**: 1 sale, newest 2026-03-08 at $98
+- **CGC 3.5**: 1 sale, newest 2026-11-15 at $37
+- **CGC 5**: 1 sale, newest 2025-09-07 at $68
+- **CGC 5.5**: 6 sales, newest 2026-07-25 at $89
+- **CGC 6**: 5 sales, newest 2026-12-02 at $105
+- **CGC 6.5**: 6 sales, newest 2026-12-12 at $111
+- **CGC 7.5**: 13 sales, newest 2026-12-01 at $107
+- **CGC Authentic**: 16 sales, newest 2026-12-16 at $135
+- **PSA 7.5**: 2 sales, newest 2025-09-13 at $118
+- **PSA 8.5**: 6 sales, newest 2026-10-26 at $450
+- **PSA Authentic**: 2 sales, newest 2025-11-23 at $206
+- **SGC 5**: 3 sales, newest 2026-08-27 at $78
+- **SGC 6**: 2 sales, newest 2025-08-12 at $60
+- **SGC 7**: 3 sales, newest 2023-12-08 at $21
+- **SGC 8**: 1 sale, newest 2025-10-12 at $90
+- **SGC 8.5**: 1 sale, newest 2025-06-17 at $120
+- **SGC 9**: 5 sales, newest 2026-08-30 at $206
+- **SGC 9.5**: 3 sales, newest 2026-01-18 at $430
 
 ## 2016 Pokémon XY Generations Radiant Collection Flareon Ex #RC6
 `flareon-ex-generations-radiant-collection-rc6` · checked 2026-12-22 · https://alt.xyz/itm/316e298e-5d60-4f32-b9eb-55bcfba44c9e/sold

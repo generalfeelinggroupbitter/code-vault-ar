@@ -3123,3 +3123,11 @@ celebi-star-promo-xy111 | CGC 9 | $12 | 2025-04-13 | Alt-reported eBay (auction)
 celebi-star-promo-xy111 | PSA 7 | $11 | 2022-10-02 | Alt-reported eBay (auction) | grade median $65 | OPEN
 celebi-star-promo-xy111 | PSA 7 | $10 | 2022-06-20 | Alt-reported eBay (best offer) | grade median $65 | OPEN
 lugia-fates-collide-cracked-ice-holo-78 | BGS 8.5 | $8 | 2025-07-10 | Alt-reported Alt (auction) | grade median $42 | OPEN
+flareon-ex-generations-radiant-collection-rc28 | SGC 9 | $6 | 2024-10-06 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $62 | OPEN
+flareon-ex-generations-radiant-collection-rc28 | CGC 5.5 | $12 | 2024-10-06 | Alt-reported eBay (auction) | grade median $66 | OPEN
+flareon-ex-generations-radiant-collection-rc28 | CGC 6 | $20 | 2024-01-27 | Alt-reported eBay (best offer) | grade median $105 | OPEN
+flareon-ex-generations-radiant-collection-rc28 | PSA 4 | $13 | 2024-01-26 | Alt-reported eBay (best offer) | grade median $96 | OPEN
+flareon-ex-generations-radiant-collection-rc28 | PSA 2 | $10 | 2023-06-12 | Alt-reported Alt (best offer) | grade median $76 | OPEN
+flareon-ex-generations-radiant-collection-rc28 | BGS 9.5 | $139 | 2023-05-11 | Alt-reported eBay (best offer) | grade median $968 | OPEN
+charmander-20th-anniversary-toys-r-us-promo-holo-9 | PSA 6 | $13 | 2025-02-09 | Alt-reported eBay (auction) | grade median $59 | OPEN
+charmander-20th-anniversary-toys-r-us-promo-holo-9 | PSA 1 | $25 | 2024-07-14 | Alt-reported eBay (auction) | grade median $144 | OPEN
