@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471651 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471720 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95353,9 +95353,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-15 at $81
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Mega Gallade Ex #81
-`mega-gallade-ex-japanese-emerald-break-1st-edition-81` · checked 2026-12-20 · https://alt.xyz/itm/02f75dd9-30cb-4617-8a8a-2e48b61a12b9/sold
+`mega-gallade-ex-japanese-emerald-break-1st-edition-81` · checked 2026-12-22 · https://alt.xyz/itm/02f75dd9-30cb-4617-8a8a-2e48b61a12b9/sold, https://alt.xyz/itm/1a70c9f5-0880-442a-b2e9-a44228bbc0ed/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $500
+- **PSA 10**: 16 sales, newest 2026-10-23 at $500
+- **PSA 9**: 11 sales, newest 2026-09-16 at $81
+- **PSA 8**: 5 sales, newest 2025-09-07 at $44
+- **PSA 6**: 1 sale, newest 2026-12-19 at $47
+- **BGS 9.5**: 1 sale, newest 2024-11-24 at $120
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Natu #24
 `natu-japanese-emerald-break-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/43fb7ed1-f16d-48cb-a2db-78b0e1235be3/sold
@@ -99022,9 +99026,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-09 at $100
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition Articuno #16
-`articuno-japanese-emerald-break-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/7eab7748-40f2-4c6d-a18e-1b127db41abb/sold
+`articuno-japanese-emerald-break-1st-edition-16` · checked 2026-12-22 · https://alt.xyz/itm/7eab7748-40f2-4c6d-a18e-1b127db41abb/sold, https://alt.xyz/itm/78e5b5ab-46c5-45b0-9315-55e8785f4f5f/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-29 at $399
+- **PSA 10**: 13 sales, newest 2026-10-29 at $500
+- **PSA 9**: 8 sales, newest 2026-06-10 at $40
+- **CGC 10**: 7 sales, newest 2026-09-14 at $49
+- **CGC 9**: 2 sales, newest 2025-10-19 at $11
+- **CGC 8**: 2 sales, newest 2026-11-10 at $15
+- **CGC Pristine 10**: 10 sales, newest 2026-09-10 at $70
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition Holo Dragonite #43
 `dragonite-japanese-emerald-break-1st-edition-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/2c177f05-b0b8-41bc-919f-ccf1431e42b1/sold
