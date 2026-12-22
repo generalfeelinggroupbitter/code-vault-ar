@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 517145 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 517294 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106321,10 +106321,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-19 at $260
 
 ## 2016 Pokémon XY Breakpoint Cosmos Sun & Moon Guardians Rising Blister Suicune-Holo #30
-`suicune-holo-breakpoint-cosmos-holo-30` · checked 2026-12-22 · https://alt.xyz/itm/ec6dba87-efbe-426c-b044-f889ed709d68/sold
+`suicune-holo-breakpoint-cosmos-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/ec6dba87-efbe-426c-b044-f889ed709d68/sold, https://alt.xyz/itm/bcd544e7-7bed-4b69-9e4b-2eae9bfd66dc/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-11 at $839
-- **PSA 8**: 1 sale, newest 2026-12-12 at $173
+- **PSA 10**: 15 sales, newest 2026-11-07 at $2,650
+- **PSA 9**: 14 sales, newest 2026-12-07 at $103
+- **PSA 8**: 15 sales, newest 2026-12-15 at $100
+- **PSA 7**: 11 sales, newest 2026-11-27 at $25
+- **PSA 6**: 6 sales, newest 2026-10-16 at $17
+- **PSA 5**: 3 sales, newest 2025-01-24 at $12
+- **PSA 3**: 1 sale, newest 2022-07-04 at $11
+- **CGC 10**: 2 sales, newest 2025-08-17 at $44
+- **CGC 9.5**: 2 sales, newest 2025-03-28 at $20
+- **CGC 9**: 4 sales, newest 2026-11-07 at $80
+- **CGC 8.5**: 7 sales, newest 2026-11-13 at $19
+- **CGC 8**: 4 sales, newest 2026-12-02 at $18
+- **BGS 9.5**: 2 sales, newest 2023-05-10 at $14
+- **BGS 9**: 5 sales, newest 2025-07-13 at $10
+- **BGS 8**: 1 sale, newest 2023-10-15 at $10
+- **BGS Authentic**: 1 sale, newest 2026-06-24 at $50
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $7
+- **CGC Authentic**: 2 sales, newest 2026-05-31 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-10-15 at $1,032
+- **PSA 6.5**: 1 sale, newest 2024-07-26 at $10
+- **PSA Authentic**: 2 sales, newest 2023-08-29 at $910
+- **SGC 9**: 1 sale, newest 2026-01-07 at $10
 
 ## 2016 Pokémon XY Breakpoint Darkrai Ex #118
 `darkrai-ex-breakpoint-118` · checked 2026-12-23 · https://alt.xyz/itm/8a365038-8a00-4909-a3a2-2ef392a6a556/sold, https://alt.xyz/itm/7eb4dfa6-e8bc-4f21-aa74-f181bb39e2b5/sold
@@ -110641,9 +110661,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-13 at $8
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Clawitzer Break #35
-`clawitzer-break-steam-siege-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/2cd8b3a4-e6bb-4e7b-a15a-a1a0d7ad95d8/sold
+`clawitzer-break-steam-siege-reverse-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/2cd8b3a4-e6bb-4e7b-a15a-a1a0d7ad95d8/sold, https://alt.xyz/itm/2c58ff5c-833b-4e35-b782-ec84e1770c16/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-15 at $560
+- **PSA 10**: 16 sales, newest 2026-12-15 at $560
+- **PSA 9**: 15 sales, newest 2026-10-29 at $110
+- **PSA 8**: 4 sales, newest 2026-08-02 at $21
+- **PSA 7**: 3 sales, newest 2026-11-11 at $27
+- **PSA 6**: 1 sale, newest 2026-05-27 at $7
+- **PSA 3**: 2 sales, newest 2026-10-27 at $15
+- **CGC 10**: 5 sales, newest 2026-10-05 at $59
+- **CGC 8.5**: 1 sale, newest 2026-01-04 at $11
+- **CGC 8**: 2 sales, newest 2026-10-05 at $25
+- **CGC 7**: 1 sale, newest 2025-12-21 at $7
+- **CGC 7.5**: 2 sales, newest 2026-10-05 at $25
+- **PSA 8.5**: 1 sale, newest 2022-11-27 at $12
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Cobalion-Reverse Foil #74
 `cobalion-reverse-foil-steam-siege-reverse-holo-74` · checked 2026-12-22 · https://alt.xyz/itm/3dc87b0f-52c7-45ba-8d0c-7e9ca3262261/sold
