@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 511529 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 511739 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107670,11 +107670,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-03 at $305
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Pikachu #35
-`pikachu-evolutions-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/ca9c042f-8108-4693-a039-8e0ebc3d53d1/sold
+`pikachu-evolutions-reverse-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/ca9c042f-8108-4693-a039-8e0ebc3d53d1/sold, https://alt.xyz/itm/a9cabb65-00c8-4d2c-b14c-ceda32c132da/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $511
-- **PSA 9**: 1 sale, newest 2026-12-07 at $120
-- **CGC 10**: 1 sale, newest 2026-11-01 at $162
+- **PSA 10**: 12 sales, newest 2026-12-20 at $511
+- **PSA 9**: 15 sales, newest 2026-12-13 at $58
+- **PSA 8**: 14 sales, newest 2026-12-19 at $25
+- **PSA 7**: 14 sales, newest 2026-12-17 at $21
+- **PSA 6**: 15 sales, newest 2025-12-22 at $15
+- **PSA 5**: 5 sales, newest 2026-12-20 at $50
+- **PSA 4**: 2 sales, newest 2023-03-23 at $8
+- **PSA 3**: 1 sale, newest 2025-04-25 at $8
+- **PSA 2**: 1 sale, newest 2025-09-21 at $22
+- **CGC 10**: 13 sales, newest 2026-12-09 at $108
+- **CGC 9.5**: 9 sales, newest 2026-10-25 at $76
+- **CGC 9**: 14 sales, newest 2026-12-19 at $22
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $11
+- **CGC 8**: 16 sales, newest 2026-11-02 at $13
+- **BGS 9.5**: 11 sales, newest 2026-12-14 at $87
+- **BGS 9**: 16 sales, newest 2025-10-17 at $10
+- **BGS 8.5**: 9 sales, newest 2024-02-19 at $6
+- **BGS 8**: 2 sales, newest 2025-01-26 at $25
+- **CGC 6**: 2 sales, newest 2026-12-06 at $11
+- **CGC 7.5**: 7 sales, newest 2026-12-04 at $12
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $17
+- **CGC Pristine 10**: 5 sales, newest 2026-07-26 at $320
+- **PSA 7.5**: 1 sale, newest 2022-09-25 at $11
+- **PSA 8.5**: 2 sales, newest 2022-11-06 at $23
+- **PSA Authentic**: 4 sales, newest 2026-07-06 at $740
+- **SGC 6**: 4 sales, newest 2026-07-05 at $11
+- **SGC 7**: 10 sales, newest 2026-05-29 at $5
+- **SGC 8.5**: 1 sale, newest 2025-10-13 at $3
+- **SGC 9**: 4 sales, newest 2026-08-14 at $14
+- **SGC 9.5**: 2 sales, newest 2024-08-01 at $8
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Poliwrath #25
 `poliwrath-evolutions-reverse-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/b5512fa3-5605-4a2a-9e4c-17bdbf58be46/sold

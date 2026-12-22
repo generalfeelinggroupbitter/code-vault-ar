@@ -13051,3 +13051,4 @@ shaymin-ex-japanese-promo-212 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (l
 mewtwo-ex-evolutions-103 | ONEREAD-DONE | 2026-12-23 | replaced 43 sales (last 12 months + Alt's span per grade) with 284 from Alt; pop 42 grades
 charizard-ex-japanese-expansion-pack-20th-anniversary-1st-edition-90 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 13 grades
 shiftry-steam-siege-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades
+pikachu-evolutions-reverse-holo-35 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 228 from Alt; pop 35 grades
