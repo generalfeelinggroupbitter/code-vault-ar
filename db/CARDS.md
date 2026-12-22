@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470398 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470451 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94397,10 +94397,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $200
 
 ## 2015 Bandit Ring - Xy7 Japanese Super Rare Holo Sceptile Ex #82
-`sceptile-ex-japanese-bandit-ring-xy7-holo-82` · checked 2026-12-20 · https://alt.xyz/itm/4a1e7107-8f9a-4f3f-8509-e08157434a36/sold
+`sceptile-ex-japanese-bandit-ring-xy7-holo-82` · checked 2026-12-22 · https://alt.xyz/itm/4a1e7107-8f9a-4f3f-8509-e08157434a36/sold, https://alt.xyz/itm/5e58b40f-05e1-4dc6-8644-18c8c945c7f0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $760
-- **PSA 9**: 1 sale, newest 2026-11-11 at $131
+- **PSA 10**: 12 sales, newest 2026-10-09 at $760
+- **PSA 9**: 2 sales, newest 2026-11-11 at $131
+- **PSA 8**: 1 sale, newest 2025-03-30 at $41
+- **CGC 10**: 1 sale, newest 2026-06-30 at $237
 
 ## 2015 Bandit Ring - Xy7 Japanese Super Rare Holo Tyranitar Ex #89
 `tyranitar-ex-japanese-bandit-ring-xy7-holo-89` · checked 2026-12-22 · https://alt.xyz/itm/21642b6c-c0f7-4c29-8a88-c5a6ab6e4776/sold, https://alt.xyz/itm/b6c9134b-3800-4219-a248-adb1d54dbeff/sold
@@ -96912,11 +96914,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-01 at $200
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Jolteon #26
-`jolteon-ancient-origins-reverse-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/293defef-c1ad-419d-8ee8-f4183344b72f/sold
+`jolteon-ancient-origins-reverse-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/293defef-c1ad-419d-8ee8-f4183344b72f/sold, https://alt.xyz/itm/f51e490a-7fe3-4d2c-85ac-e5968da7afbf/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $760
-- **PSA 9**: 2 sales, newest 2026-11-22 at $250
-- **PSA 8**: 1 sale, newest 2026-10-08 at $88
+- **PSA 10**: 12 sales, newest 2026-12-09 at $760
+- **PSA 9**: 15 sales, newest 2026-11-22 at $250
+- **PSA 8**: 4 sales, newest 2026-10-08 at $88
+- **PSA 7**: 3 sales, newest 2025-02-23 at $11
+- **PSA 6**: 1 sale, newest 2026-01-22 at $10
+- **CGC 10**: 1 sale, newest 2026-04-04 at $85
+- **CGC 9.5**: 1 sale, newest 2025-02-12 at $10
+- **CGC 9**: 5 sales, newest 2026-12-11 at $25
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $10
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Metagross #50
 `metagross-ancient-origins-reverse-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/73f68d41-995f-40e3-ad04-4d6ee50aad0c/sold, https://alt.xyz/itm/93f8b852-3537-4da3-bc5d-61d6f63c1059/sold
