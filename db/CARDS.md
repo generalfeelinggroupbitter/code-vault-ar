@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472758 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472843 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99480,10 +99480,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-15 at $67
 
 ## 2015 Pokémon XY Pokémon Center Promotion July Reshiram #161XYP
-`reshiram-center-promotion-july-161` · checked 2026-12-20 · https://alt.xyz/itm/0df838f7-6a26-4df3-b61a-d39bbb681336/sold
+`reshiram-center-promotion-july-161` · checked 2026-12-22 · https://alt.xyz/itm/0df838f7-6a26-4df3-b61a-d39bbb681336/sold, https://alt.xyz/itm/2d53c772-e7fc-4148-b647-5f299faeac4c/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $278
-- **PSA 9**: 3 sales, newest 2026-11-07 at $65
+- **PSA 10**: 14 sales, newest 2026-12-06 at $278
+- **PSA 9**: 12 sales, newest 2026-11-07 at $65
+- **PSA 8**: 2 sales, newest 2026-04-16 at $44
+- **CGC 10**: 2 sales, newest 2025-11-23 at $44
+- **CGC 9.5**: 1 sale, newest 2026-04-16 at $110
+- **CGC Pristine 10**: 4 sales, newest 2026-12-04 at $199
 
 ## 2015 Pokémon XY Pretend Magikarp and Pretend Gyarados Special Box Promo Japanese Pretend Magikarp Pikachu #150XYP
 `pretend-magikarp-pikachu-japanese-gyarados-special-box-promo-150` · checked 2026-12-22 · https://alt.xyz/itm/2b8c8add-6c28-48c3-b176-22eeaa5d376a/sold, https://alt.xyz/itm/dd24e416-188d-4a16-a0a3-380848eda6b5/sold
@@ -100968,9 +100972,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-09 at $130
 
 ## 2015 Primal Clash English Camerupt Ex #29
-`camerupt-ex-primal-clash-29` · checked 2026-12-20 · https://alt.xyz/itm/6f08feff-1121-4a10-a83e-a9a63ebf87bd/sold
+`camerupt-ex-primal-clash-29` · checked 2026-12-22 · https://alt.xyz/itm/6f08feff-1121-4a10-a83e-a9a63ebf87bd/sold, https://alt.xyz/itm/dc80e4f8-143b-45d7-aaa3-1f435d322526/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $444
+- **PSA 10**: 16 sales, newest 2026-12-20 at $198
+- **PSA 9**: 16 sales, newest 2026-11-08 at $37
+- **PSA 8**: 10 sales, newest 2026-12-21 at $35
+- **PSA 7**: 6 sales, newest 2026-10-16 at $14
+- **PSA 6**: 1 sale, newest 2025-09-19 at $20
+- **PSA 1**: 1 sale, newest 2026-11-20 at $39
+- **CGC 9.5**: 2 sales, newest 2026-10-04 at $16
+- **CGC 9**: 2 sales, newest 2026-07-01 at $4
+- **CGC 8.5**: 5 sales, newest 2026-09-14 at $16
+- **BGS 8.5**: 2 sales, newest 2026-11-20 at $11
+- **CGC 5.5**: 1 sale, newest 2026-01-25 at $6
+- **CGC 7.5**: 1 sale, newest 2025-11-01 at $8
+- **CGC Authentic**: 1 sale, newest 2025-11-12 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-04-30 at $59
 
 ## 2015 Primal Clash English Cr. Ice Holo Earth's Pulse Theme Deck Groudon #84
 `groudon-primal-clash-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/d8814745-7279-4b4c-a0cb-a06dfc44dba1/sold
