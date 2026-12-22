@@ -12907,3 +12907,5 @@ mario-pikachu-japanese-star-promo-293 | ONEREAD-DONE | 2026-12-23 | replaced 2 s
 nidoking-evolutions-holo-45 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 164 from Alt; pop 37 grades
 espeon-ex-breakpoint-117 | ONEREAD-DONE | 2026-12-23 | replaced 65 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 36 grades
 lucario-fates-collide-holo-63 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 27 grades
+azumarill-steam-siege-reverse-holo-77 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
+champions-festival-promo-16 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 10 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 499992 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 500073 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107893,9 +107893,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $6,092
 
 ## 2016 Pokémon XY Promo World Champions 2016 Champions Festival #016
-`champions-festival-promo-16` · checked 2026-12-22 · https://alt.xyz/itm/03b4f735-b1e6-4c12-8dd6-306b8e89eca8/sold
+`champions-festival-promo-16` · checked 2026-12-23 · https://alt.xyz/itm/03b4f735-b1e6-4c12-8dd6-306b8e89eca8/sold, https://alt.xyz/itm/35e1922b-73d4-40d5-8715-fd9f32660709/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $4,080
+- **PSA 10**: 16 sales, newest 2026-11-22 at $4,080
+- **PSA 9**: 14 sales, newest 2026-07-24 at $1,900
+- **PSA 8**: 6 sales, newest 2025-10-09 at $700
+- **PSA 7**: 2 sales, newest 2023-08-03 at $1,000
+- **PSA 6**: 1 sale, newest 2025-08-27 at $346
 
 ## 2016 Pokémon XY Promo Worlds 16 - Top Thirty Two Champions Festival #XY176
 `champions-festival-promo-xy176` · checked 2026-12-22 · https://alt.xyz/itm/6f47d7c9-01b4-4472-82b1-1528e13605d0/sold
@@ -108073,11 +108077,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-07 at $699
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Azumarill #77
-`azumarill-steam-siege-reverse-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/d59f5e1f-d9bc-417b-94df-7a3422fd3218/sold
+`azumarill-steam-siege-reverse-holo-77` · checked 2026-12-23 · https://alt.xyz/itm/d59f5e1f-d9bc-417b-94df-7a3422fd3218/sold, https://alt.xyz/itm/f2de7bd4-1343-4d50-8501-93e869f952b6/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $3,416
-- **PSA 9**: 8 sales, newest 2026-12-14 at $202
-- **CGC 10**: 2 sales, newest 2026-12-15 at $250
+- **PSA 10**: 13 sales, newest 2026-11-29 at $3,416
+- **PSA 9**: 15 sales, newest 2026-12-14 at $202
+- **PSA 8**: 7 sales, newest 2026-09-26 at $51
+- **PSA 7**: 4 sales, newest 2026-08-24 at $21
+- **PSA 6**: 2 sales, newest 2026-07-19 at $21
+- **PSA 5**: 1 sale, newest 2026-06-29 at $26
+- **CGC 10**: 3 sales, newest 2026-12-15 at $250
+- **CGC 9**: 2 sales, newest 2026-06-06 at $175
+- **CGC 8.5**: 2 sales, newest 2026-10-13 at $49
+- **CGC 8**: 1 sale, newest 2026-02-01 at $4
+- **CGC 7**: 1 sale, newest 2026-12-13 at $16
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $20
+- **CGC Authentic**: 1 sale, newest 2025-12-21 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-12-17 at $2,000
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Bisharp #64
 `bisharp-steam-siege-reverse-holo-64` · checked 2026-12-22 · https://alt.xyz/itm/a4fc1a18-6f4a-4f46-9034-f06dc274917e/sold

@@ -3163,3 +3163,6 @@ pikachu-libre-trainer-kit-half-deck-holo-30 | PSA 5 | $9 | 2023-01-29 | Alt-repo
 espeon-ex-breakpoint-117 | CGC 8 | $18 | 2024-10-29 | Alt-reported eBay (auction) | grade median $74 | OPEN
 espeon-ex-breakpoint-117 | CGC 9.5 | $26 | 2023-11-22 | Alt-reported eBay (auction) | grade median $113 | OPEN
 espeon-ex-breakpoint-117 | BGS 8.5 | $15 | 2023-03-26 | Alt-reported eBay (auction) | grade median $94 | OPEN
+azumarill-steam-siege-reverse-holo-77 | PSA 10 | $75 | 2024-01-13 | Alt-reported eBay (auction) | grade median $500 | OPEN
+azumarill-steam-siege-reverse-holo-77 | PSA 10 | $35 | 2023-12-21 | Alt-reported eBay (auction) | grade median $500 | OPEN
+azumarill-steam-siege-reverse-holo-77 | PSA 10 | $30 | 2023-04-05 | Alt-reported eBay (best offer) | grade median $500 | OPEN
