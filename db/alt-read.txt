@@ -12788,3 +12788,5 @@ reshiram-legendary-treasures-reverse-holo-28 | ONEREAD-DONE | 2026-12-23 | repla
 tornadus-ex-promo-prerelease-bw96 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 19 grades
 machamp-star-promo-staff-xy13 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
 eevee-reverse-furious-fists-reverse-holo-80 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
+white-kyurem-star-promo-xy81 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 26 grades
+mewtwo-ex-breakthrough-164 | ONEREAD-DONE | 2026-12-23 | replaced 101 sales (last 12 months + Alt's span per grade) with 232 from Alt; pop 41 grades

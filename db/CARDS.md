@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490600 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490780 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98813,15 +98813,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-04-12 at $85
 
 ## 2015 Pokémon XY Black Star Promo White Kyurem #XY81
-`white-kyurem-star-promo-xy81` · checked 2026-12-20 · https://alt.xyz/itm/72b5f457-b30b-4f91-826c-b29858cc10c4/sold
+`white-kyurem-star-promo-xy81` · checked 2026-12-23 · https://alt.xyz/itm/72b5f457-b30b-4f91-826c-b29858cc10c4/sold, https://alt.xyz/itm/9f8be41a-2123-4d8e-9072-e4623d809af8/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $22,800
-- **PSA 9**: 2 sales, newest 2026-12-02 at $935
-- **PSA 8**: 7 sales, newest 2026-11-17 at $400
-- **PSA 7**: 9 sales, newest 2026-12-11 at $75
-- **PSA 6**: 5 sales, newest 2026-12-02 at $69
-- **CGC 5**: 1 sale, newest 2026-10-11 at $59
-- **CGC 7.5**: 1 sale, newest 2026-12-13 at $52
+- **PSA 10**: 2 sales, newest 2026-10-18 at $22,800
+- **PSA 9**: 14 sales, newest 2026-12-02 at $935
+- **PSA 8**: 15 sales, newest 2026-11-17 at $400
+- **PSA 7**: 15 sales, newest 2026-12-20 at $66
+- **PSA 6**: 6 sales, newest 2026-12-02 at $69
+- **PSA 5**: 2 sales, newest 2026-08-30 at $30
+- **PSA 4**: 1 sale, newest 2026-08-19 at $31
+- **PSA 1**: 1 sale, newest 2026-08-06 at $110
+- **CGC 8.5**: 4 sales, newest 2026-02-11 at $63
+- **CGC 8**: 3 sales, newest 2026-08-02 at $38
+- **BGS 8.5**: 1 sale, newest 2026-02-16 at $120
+- **CGC 5**: 2 sales, newest 2026-10-11 at $59
+- **CGC 5.5**: 1 sale, newest 2025-04-27 at $10
+- **CGC 6**: 2 sales, newest 2026-12-13 at $25
+- **CGC 6.5**: 1 sale, newest 2025-07-28 at $20
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $52
+- **CGC Authentic**: 3 sales, newest 2026-06-14 at $30
 
 ## 2015 Pokémon XY Black Star Promo World Championships Staff Champions Festival #XY91
 `champions-festival-star-world-championships-promo-staff-xy91` · checked 2026-12-22 · https://alt.xyz/itm/598466b0-b598-40bc-b384-5bf7595706b4/sold, https://alt.xyz/itm/e82fdf50-013e-479f-868c-47c002e58ff7/sold
@@ -99792,26 +99802,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-10-18 at $7
 
 ## 2015 Pokémon XY Breakthrough Secret Rare Mewtwo Ex #164
-`mewtwo-ex-breakthrough-164` · checked 2026-12-20 · https://alt.xyz/itm/78d17b23-93a7-4649-a87d-f325bbdf3250/sold
+`mewtwo-ex-breakthrough-164` · checked 2026-12-23 · https://alt.xyz/itm/78d17b23-93a7-4649-a87d-f325bbdf3250/sold, https://alt.xyz/itm/d13266fd-f377-4d12-a24c-7ccb4daf3918/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-06 at $4,560
-- **PSA 9**: 16 sales, newest 2026-12-13 at $711
-- **PSA 8**: 16 sales, newest 2026-12-19 at $280
-- **PSA 7**: 16 sales, newest 2026-12-16 at $193
-- **PSA 6**: 10 sales, newest 2026-12-12 at $144
-- **PSA 5**: 3 sales, newest 2026-12-13 at $84
-- **PSA 3**: 1 sale, newest 2026-10-15 at $100
-- **PSA 1**: 8 sales, newest 2026-12-14 at $160
-- **CGC 10**: 1 sale, newest 2026-10-09 at $4,500
-- **CGC 9.5**: 1 sale, newest 2026-10-10 at $850
-- **CGC 9**: 1 sale, newest 2026-10-02 at $312
-- **CGC 8.5**: 1 sale, newest 2026-10-15 at $500
-- **CGC 8**: 3 sales, newest 2026-12-14 at $215
-- **CGC 7**: 1 sale, newest 2026-11-25 at $160
-- **BGS 8.5**: 2 sales, newest 2026-11-19 at $208
-- **CGC 6**: 2 sales, newest 2026-11-07 at $85
-- **CGC 7.5**: 2 sales, newest 2026-12-09 at $141
-- **SGC 7**: 1 sale, newest 2026-10-18 at $128
+- **PSA 9**: 11 sales, newest 2026-12-13 at $835
+- **PSA 8**: 15 sales, newest 2026-12-19 at $280
+- **PSA 7**: 15 sales, newest 2026-12-16 at $193
+- **PSA 6**: 16 sales, newest 2026-12-12 at $144
+- **PSA 5**: 15 sales, newest 2026-12-13 at $84
+- **PSA 4**: 3 sales, newest 2025-08-10 at $45
+- **PSA 3**: 4 sales, newest 2026-10-15 at $100
+- **PSA 2**: 2 sales, newest 2026-04-15 at $80
+- **PSA 1**: 14 sales, newest 2026-12-14 at $160
+- **CGC 10**: 9 sales, newest 2026-10-09 at $4,500
+- **CGC 9.5**: 3 sales, newest 2026-10-10 at $850
+- **CGC 9**: 15 sales, newest 2026-10-02 at $312
+- **CGC 8.5**: 15 sales, newest 2026-10-15 at $500
+- **CGC 8**: 14 sales, newest 2026-12-14 at $215
+- **CGC 7**: 6 sales, newest 2026-11-25 at $160
+- **BGS 9.5**: 2 sales, newest 2024-08-13 at $325
+- **BGS 9**: 6 sales, newest 2025-08-28 at $235
+- **BGS 8.5**: 8 sales, newest 2026-11-19 at $358
+- **BGS 8**: 4 sales, newest 2025-11-16 at $218
+- **BGS 6**: 1 sale, newest 2025-08-27 at $30
+- **BGS 7.5**: 3 sales, newest 2026-08-16 at $140
+- **CGC 2.5**: 1 sale, newest 2026-04-20 at $75
+- **CGC 4**: 1 sale, newest 2024-12-27 at $16
+- **CGC 4.5**: 1 sale, newest 2026-08-16 at $56
+- **CGC 6**: 5 sales, newest 2026-11-07 at $85
+- **CGC 6.5**: 3 sales, newest 2025-06-01 at $52
+- **CGC 7.5**: 6 sales, newest 2026-12-09 at $141
+- **CGC Authentic**: 6 sales, newest 2026-09-27 at $77
+- **PSA 1.5**: 2 sales, newest 2026-09-17 at $525
+- **PSA 8.5**: 2 sales, newest 2026-02-28 at $270
+- **SGC 10**: 1 sale, newest 2023-03-13 at $178
+- **SGC 7**: 2 sales, newest 2026-10-18 at $128
+- **SGC 8**: 3 sales, newest 2026-04-26 at $140
+- **SGC 8.5**: 2 sales, newest 2024-02-06 at $42
 
 ## 2015 Pokémon XY Breakthrough Snorlax #118
 `snorlax-breakthrough-118` · checked 2026-12-22 · https://alt.xyz/itm/5087c323-592a-4ad3-9480-98ebb1b34506/sold, https://alt.xyz/itm/0697dd8d-c384-48a9-a274-deec126e0dc0/sold
