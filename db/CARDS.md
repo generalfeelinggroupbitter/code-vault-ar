@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 504316 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 504427 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104423,14 +104423,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-14 at $199
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Charizard Ex #090
-`charizard-ex-japanese-20th-anniversary-collection-1st-edition-90` · checked 2026-12-22 · https://alt.xyz/itm/61c59614-a4df-4836-af55-2accf8515bba/sold
+`charizard-ex-japanese-20th-anniversary-collection-1st-edition-90` · checked 2026-12-23 · https://alt.xyz/itm/61c59614-a4df-4836-af55-2accf8515bba/sold, https://alt.xyz/itm/08683b94-f78c-4671-a13f-8edb3c35695b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $2,796
-- **PSA 9**: 4 sales, newest 2026-12-20 at $880
-- **PSA 8**: 1 sale, newest 2026-11-01 at $900
-- **PSA 7**: 1 sale, newest 2026-12-03 at $500
-- **BGS 9**: 1 sale, newest 2026-10-15 at $601
+- **PSA 10**: 16 sales, newest 2026-12-10 at $2,874
+- **PSA 9**: 15 sales, newest 2026-12-20 at $880
+- **PSA 8**: 14 sales, newest 2026-11-01 at $900
+- **PSA 7**: 5 sales, newest 2026-12-03 at $500
+- **PSA 6**: 1 sale, newest 2026-07-07 at $445
+- **PSA 4**: 1 sale, newest 2024-08-22 at $275
+- **PSA 3**: 1 sale, newest 2025-01-15 at $100
+- **BGS 10**: 3 sales, newest 2025-02-27 at $1,162
+- **BGS 9.5**: 16 sales, newest 2026-08-06 at $2,500
+- **BGS 9**: 7 sales, newest 2026-10-15 at $601
 - **BGS 8.5**: 1 sale, newest 2026-11-11 at $991
+- **BGS Authentic**: 4 sales, newest 2025-09-28 at $1,040
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Clefairy #61
 `clefairy-japanese-20th-anniversary-collection-1st-edition-holo-61` · checked 2026-12-22 · https://alt.xyz/itm/99653b5b-e158-4f30-95a6-108c862e1e09/sold
@@ -108596,11 +108602,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $2,640
 
 ## 2016 Pokémon XY Steam Siege Cosmos- 2017 Knock Out Collection Bisharp #64
-`bisharp-steam-siege-cosmos-64` · checked 2026-12-22 · https://alt.xyz/itm/f4507a3d-81fa-40a5-aefe-70d3a25bc9be/sold
+`bisharp-steam-siege-cosmos-64` · checked 2026-12-23 · https://alt.xyz/itm/f4507a3d-81fa-40a5-aefe-70d3a25bc9be/sold, https://alt.xyz/itm/ddf21b17-4f72-47f1-aac8-ea7714c71137/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-08 at $3,000
-- **PSA 9**: 8 sales, newest 2026-11-10 at $152
-- **CGC 10**: 2 sales, newest 2026-12-21 at $300
+- **PSA 10**: 15 sales, newest 2026-12-08 at $3,000
+- **PSA 9**: 13 sales, newest 2026-12-13 at $90
+- **PSA 8**: 16 sales, newest 2026-11-15 at $25
+- **PSA 7**: 1 sale, newest 2026-10-21 at $25
+- **PSA 6**: 2 sales, newest 2026-02-01 at $6
+- **CGC 10**: 3 sales, newest 2026-11-20 at $41
+- **CGC 9.5**: 4 sales, newest 2026-09-13 at $11
+- **CGC 9**: 4 sales, newest 2026-09-13 at $10
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $18
+- **CGC 6**: 2 sales, newest 2026-02-20 at $14
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $6
 
 ## 2016 Pokémon XY Steam Siege Gardevoir Ex #111
 `gardevoir-ex-steam-siege-111` · checked 2026-12-22 · https://alt.xyz/itm/70335dbe-ecf9-43de-b596-73082f2fecd0/sold
