@@ -12833,3 +12833,5 @@ ash-greninja-ex-star-promo-xy133 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales
 mewtwo-ex-star-promo-xy125 | ONEREAD-DONE | 2026-12-23 | replaced 42 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 36 grades
 mew-ex-star-super-premium-collection-mewtwo-promo-xy126 | ONEREAD-DONE | 2026-12-23 | replaced 77 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 34 grades
 luigi-pikachu-stamp-mario-pikachu-luigi-pikachu-special-box-jp-star-promo-295 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 10 grades
+ho-oh-star-promo-holo-xy153 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
+mario-pikachu-japanese-star-promo-294 | ONEREAD-DONE | 2026-12-23 | replaced 48 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 34 grades
