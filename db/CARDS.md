@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475101 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475174 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96521,9 +96521,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-02-03 at $26
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Dratini #40
-`dratini-japanese-6-emerald-break-40` · checked 2026-12-20 · https://alt.xyz/itm/aba5be15-55b8-4bd5-8d01-a96b150d17bb/sold
+`dratini-japanese-6-emerald-break-40` · checked 2026-12-22 · https://alt.xyz/itm/aba5be15-55b8-4bd5-8d01-a96b150d17bb/sold, https://alt.xyz/itm/8614cfc1-3f85-454d-b637-71ca32875a55/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-07 at $153
+- **PSA 10**: 5 sales, newest 2026-11-07 at $153
+- **PSA 9**: 2 sales, newest 2026-07-05 at $30
+- **CGC 10**: 1 sale, newest 2026-03-01 at $10
+- **CGC 9**: 1 sale, newest 2026-10-11 at $10
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Gallade Ex #80
 `gallade-ex-japanese-6-emerald-break-80` · checked 2026-12-22 · https://alt.xyz/itm/d1cb5afd-8af4-466e-8ce6-76091a8be4e4/sold, https://alt.xyz/itm/c5f600d8-e46b-4c43-bf7e-595d420c8a98/sold
@@ -101253,11 +101256,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-29 at $200
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Pikachu #20
-`pikachu-roaring-skies-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/dce66e2e-694f-467b-8f79-693dd6c8e4fd/sold
+`pikachu-roaring-skies-reverse-holo-20` · checked 2026-12-22 · https://alt.xyz/itm/dce66e2e-694f-467b-8f79-693dd6c8e4fd/sold, https://alt.xyz/itm/cabb0ffa-febd-4e23-b137-4201eeec746b/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-18 at $220
-- **PSA 8**: 1 sale, newest 2026-10-28 at $75
+- **PSA 10**: 3 sales, newest 2022-06-02 at $100
+- **PSA 9**: 16 sales, newest 2026-12-18 at $220
+- **PSA 8**: 14 sales, newest 2026-12-06 at $38
+- **PSA 7**: 7 sales, newest 2026-11-22 at $24
+- **PSA 6**: 8 sales, newest 2026-03-16 at $31
 - **PSA 1**: 1 sale, newest 2026-10-13 at $77
+- **CGC 9**: 5 sales, newest 2026-04-14 at $30
+- **CGC 8.5**: 3 sales, newest 2026-09-13 at $9
+- **CGC 8**: 6 sales, newest 2026-12-13 at $30
+- **CGC 7**: 2 sales, newest 2026-09-03 at $21
+- **BGS 8.5**: 1 sale, newest 2026-11-16 at $25
+- **CGC 7.5**: 1 sale, newest 2024-08-22 at $9
+- **CGC Authentic**: 4 sales, newest 2026-09-08 at $12
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Reshiram #63
 `reshiram-roaring-skies-reverse-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/8437ee84-c20b-404d-b269-26a10cb364a2/sold, https://alt.xyz/itm/f633d3fd-ca56-4756-a288-1b1752c8d8b3/sold

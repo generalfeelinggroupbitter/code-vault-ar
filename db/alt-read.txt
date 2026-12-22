@@ -12363,3 +12363,5 @@ wooper-japanese-bandit-ring-1st-edition-38 | ONEREAD-DONE | 2026-12-22 | replace
 m-latios-ex-japanese-6-emerald-break-49 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
 gardevoir-japanese-bandit-ring-1st-edition-54 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
 metagross-ancient-origins-reverse-holo-50 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 11 grades
+pikachu-roaring-skies-reverse-holo-20 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 23 grades
+dratini-japanese-6-emerald-break-40 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
