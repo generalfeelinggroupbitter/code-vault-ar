@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526980 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527030 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104157,9 +104157,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-11-12 at $720
 
 ## 2016 Pokémon Japanese Sun & Moon Rockruff Full Power Deck Rayquaza #10
-`rayquaza-japanese-rockruff-full-power-deck-10` · checked 2026-12-22 · https://alt.xyz/itm/d9d9cbdb-a8b7-4ea3-a248-ee4c1b907d3c/sold
+`rayquaza-japanese-rockruff-full-power-deck-10` · checked 2026-12-23 · https://alt.xyz/itm/d9d9cbdb-a8b7-4ea3-a248-ee4c1b907d3c/sold, https://alt.xyz/itm/f411940f-29a8-4b58-ae14-5390f3328191/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $125
+- **PSA 10**: 16 sales, newest 2026-12-20 at $125
+- **PSA 9**: 4 sales, newest 2026-10-27 at $60
+- **PSA 8**: 1 sale, newest 2026-06-26 at $56
 
 ## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition Ampharos #19
 `ampharos-japanese-cruel-traitor-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/8625bd00-5d7c-49f3-a76c-c2815bf7f7b4/sold
@@ -105276,11 +105278,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6**: 1 sale, newest 2026-08-20 at $468
 
 ## 2016 Pokémon Usa, Inc. Evolutions Foil Pack F/P-Mega Venusaur Evolutions
-`evolutions-usa-inc-pack` · checked 2026-12-22 · https://alt.xyz/itm/d85efe7c-96fb-4e29-a83e-177e2b935679/sold
+`evolutions-usa-inc-pack` · checked 2026-12-23 · https://alt.xyz/itm/d85efe7c-96fb-4e29-a83e-177e2b935679/sold, https://alt.xyz/itm/a2b7ecf6-c407-4b3a-9943-464be2b32709/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $200
-- **PSA 9**: 2 sales, newest 2026-11-08 at $167
-- **PSA 8**: 1 sale, newest 2026-12-20 at $129
+- **PSA 10**: 15 sales, newest 2026-10-29 at $200
+- **PSA 9**: 16 sales, newest 2026-11-08 at $293
+- **PSA 8**: 10 sales, newest 2026-12-20 at $129
 
 ## 2016 Pokémon World Championships Promo Black Dragon Giratina Ex #57
 `giratina-ex-world-championships-promo-57` · checked 2026-12-23 · https://alt.xyz/itm/d54a1e11-c324-436b-9389-14bb95f9858c/sold, https://alt.xyz/itm/6cacbec8-4d25-4888-a0b0-51455ad2d3df/sold

@@ -13302,3 +13302,5 @@ noctowl-break-battle-top-3-prize-216 | ONEREAD-DONE | 2026-12-23 | replaced 5 sa
 mewtwo-ex-japanese-premium-champion-pack-cp4-52 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
 altaria-japanese-pokekyun-collection-1st-edition-29 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 18 grades
 glaceon-japanese-awakening-psychic-king-1st-edition-18 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
+rayquaza-japanese-rockruff-full-power-deck-10 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 7 grades
+evolutions-usa-inc-pack | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 5 grades
