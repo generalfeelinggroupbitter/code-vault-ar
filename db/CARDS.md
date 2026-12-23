@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522288 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522359 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103285,9 +103285,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-28 at $252
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Team Rocket's Handiwork #87
-`team-rockets-handiwork-japanese-awakening-psychic-king-1st-edition-87` · checked 2026-12-22 · https://alt.xyz/itm/cde24d8e-389c-4230-afe5-e1681b0a1586/sold
+`team-rockets-handiwork-japanese-awakening-psychic-king-1st-edition-87` · checked 2026-12-23 · https://alt.xyz/itm/cde24d8e-389c-4230-afe5-e1681b0a1586/sold, https://alt.xyz/itm/531b9dcf-ed67-4e08-9127-f746b3b6a296/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $435
+- **PSA 10**: 16 sales, newest 2026-12-06 at $435
+- **PSA 9**: 7 sales, newest 2026-08-16 at $214
+- **CGC 10**: 1 sale, newest 2026-06-07 at $299
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $79
+- **CGC Pristine 10**: 2 sales, newest 2024-12-07 at $171
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Alakazam Ex #080
 `alakazam-ex-japanese-awakening-psychic-king-1st-edition-80` · checked 2026-12-23 · https://alt.xyz/itm/c99b3d1f-b1df-4f61-aed9-fb02e3bf997b/sold, https://alt.xyz/itm/e0f3f9fd-41c5-4b3b-8b56-7515a131fe59/sold
@@ -104200,11 +104204,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2023-01-29 at $32
 
 ## 2016 Pokémon Japanese XY Promo Mega Campaign Business Card Charizard X Poncho Wearing Pikachu
-`poncho-wearing-pikachu-japanese-mega-campaign-business-card-promo` · checked 2026-12-22 · https://alt.xyz/itm/3a406083-8cff-4e44-a919-b16c62b069ea/sold
+`poncho-wearing-pikachu-japanese-mega-campaign-business-card-promo` · checked 2026-12-23 · https://alt.xyz/itm/3a406083-8cff-4e44-a919-b16c62b069ea/sold, https://alt.xyz/itm/43c8f5b6-4c2a-4006-95fe-5d09ab8fc812/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $438
-- **PSA 9**: 2 sales, newest 2026-12-10 at $255
-- **PSA 7**: 1 sale, newest 2026-10-23 at $180
+- **PSA 10**: 14 sales, newest 2026-10-29 at $516
+- **PSA 9**: 13 sales, newest 2026-12-14 at $450
+- **PSA 8**: 16 sales, newest 2026-12-20 at $165
+- **PSA 7**: 4 sales, newest 2025-10-13 at $85
+- **PSA 6**: 2 sales, newest 2024-11-25 at $59
+- **PSA 5**: 1 sale, newest 2023-07-30 at $70
 
 ## 2016 Pokémon Japanese XY Promo Premium Pokekyun Set Shaymin Ex #212
 `shaymin-ex-japanese-promo-212` · checked 2026-12-23 · https://alt.xyz/itm/d41d5970-5f6a-48ac-b923-7dde3152604e/sold, https://alt.xyz/itm/88c02d92-5c76-4a7f-abf0-d71e05441cbe/sold
