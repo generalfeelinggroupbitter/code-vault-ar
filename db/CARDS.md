@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530573 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530603 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103652,9 +103652,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-19 at $127
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack Groudon Ex #72
-`groudon-ex-cp-4-premium-champion-pack-72` · checked 2026-12-22 · https://alt.xyz/itm/bdaac7c8-7765-49d7-aebf-d6f9f7e2b2ec/sold
+`groudon-ex-cp-4-premium-champion-pack-72` · checked 2026-12-23 · https://alt.xyz/itm/bdaac7c8-7765-49d7-aebf-d6f9f7e2b2ec/sold, https://alt.xyz/itm/e72a5dab-eeff-45a3-ad69-fb53309b16bf/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-23 at $133
+- **PSA 10**: 16 sales, newest 2026-11-01 at $92
+- **PSA 9**: 11 sales, newest 2026-12-13 at $32
+- **PSA 8**: 1 sale, newest 2026-08-29 at $14
+- **PSA 6**: 1 sale, newest 2022-05-09 at $20
+- **CGC 10**: 1 sale, newest 2024-09-29 at $31
+- **CGC 8.5**: 2 sales, newest 2026-11-17 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-05-24 at $180
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack Lucario Ex #74
 `lucario-ex-cp-4-premium-champion-pack-74` · checked 2026-12-23 · https://alt.xyz/itm/836784c1-7671-436d-912a-5ebe7cba19b2/sold, https://alt.xyz/itm/e2220767-83de-4f36-b052-dcf85e16c4ef/sold
