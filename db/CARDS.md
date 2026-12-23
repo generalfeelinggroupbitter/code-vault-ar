@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527138 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527262 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108572,9 +108572,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 15 sales, newest 2026-10-04 at $46
 
 ## 2016 Pokémon XY Evolutions M Pidgeot Ex #105
-`m-pidgeot-ex-evolutions-105` · checked 2026-12-22 · https://alt.xyz/itm/564dbe54-85a3-4342-80cb-2c78dad9cb40/sold
+`m-pidgeot-ex-evolutions-105` · checked 2026-12-23 · https://alt.xyz/itm/564dbe54-85a3-4342-80cb-2c78dad9cb40/sold, https://alt.xyz/itm/4e582b80-aad5-4b56-b06c-7c9502dee25d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $165
+- **PSA 10**: 15 sales, newest 2026-12-12 at $165
+- **PSA 9**: 15 sales, newest 2026-12-20 at $27
+- **PSA 8**: 16 sales, newest 2026-12-19 at $16
+- **PSA 7**: 14 sales, newest 2026-10-05 at $34
+- **PSA 6**: 15 sales, newest 2026-09-14 at $13
+- **PSA 5**: 5 sales, newest 2025-10-30 at $9
+- **PSA 1**: 3 sales, newest 2026-08-23 at $35
+- **BGS 9.5**: 7 sales, newest 2026-12-20 at $39
+- **BGS 9**: 10 sales, newest 2026-11-07 at $21
+- **BGS 8.5**: 5 sales, newest 2025-06-03 at $19
+- **BGS 7.5**: 1 sale, newest 2026-03-10 at $28
+- **PSA 8.5**: 1 sale, newest 2026-04-21 at $24
+- **SGC 8**: 1 sale, newest 2024-01-07 at $6
+- **SGC 9**: 2 sales, newest 2025-11-23 at $11
+- **SGC 9.5**: 2 sales, newest 2026-04-09 at $28
 
 ## 2016 Pokémon XY Evolutions M Slowbro Ex #27
 `m-slowbro-ex-evolutions-27` · checked 2026-12-22 · https://alt.xyz/itm/67220335-848a-4b9e-a07f-68c9affcfa78/sold
@@ -112568,9 +112582,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-15 at $180
 
 ## 2016 XY & XY Break Promo Japanese Pokémon Center Awakening Psychic King Booster Pack Purchase Alakazam Spirit Link #229
-`alakazam-spirit-link-japanese-break-promo-229` · checked 2026-12-22 · https://alt.xyz/itm/1cdfb3d6-da8a-4bd1-bc12-a5f756256578/sold
+`alakazam-spirit-link-japanese-break-promo-229` · checked 2026-12-23 · https://alt.xyz/itm/1cdfb3d6-da8a-4bd1-bc12-a5f756256578/sold, https://alt.xyz/itm/b1731236-73c6-4280-8fe9-1dcf9ed70aa3/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $225
+- **PSA 10**: 16 sales, newest 2026-11-19 at $225
+- **PSA 9**: 3 sales, newest 2026-09-24 at $55
+- **CGC 10**: 7 sales, newest 2026-11-15 at $52
+- **CGC 9**: 3 sales, newest 2026-06-09 at $30
+- **CGC 8**: 1 sale, newest 2026-06-07 at $28
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $96
 
 ## 2016 XY & XY Break Promo Japanese September 2016 Corocoro Ichiban! Salamence #253
 `salamence-japanese-break-promo-253` · checked 2026-12-23 · https://alt.xyz/itm/58daddb0-d093-4486-83b9-c1a25af90406/sold, https://alt.xyz/itm/c9af3486-6b5e-4249-808a-98f476f500b8/sold
