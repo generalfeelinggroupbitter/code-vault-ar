@@ -13188,3 +13188,5 @@ pikachu-special-set-holo-3 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last
 m-aerodactyl-ex-star-promo-xy98 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 22 grades
 umbreon-gx-japanese-collection-sm1m-holo-63 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
 kakuna-evolutions-reverse-holo-6 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 21 grades
+m-altaria-ex-fates-collide-69 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 12 grades
+omastar-break-fates-collide-19 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 24 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520603 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520717 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -109217,14 +109217,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2022-09-23 at $12
 
 ## 2016 Pokémon XY Fates Collide M Altaria Ex #69
-`m-altaria-ex-fates-collide-69` · checked 2026-12-22 · https://alt.xyz/itm/a325e0f8-31a0-4bd2-ac86-2523960e967a/sold
+`m-altaria-ex-fates-collide-69` · checked 2026-12-23 · https://alt.xyz/itm/a325e0f8-31a0-4bd2-ac86-2523960e967a/sold, https://alt.xyz/itm/bbd2accb-acf9-4291-9460-3afea60b6da8/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $240
+- **PSA 10**: 15 sales, newest 2026-03-14 at $550
+- **PSA 9**: 16 sales, newest 2026-12-21 at $99
+- **PSA 8**: 16 sales, newest 2026-12-08 at $65
+- **PSA 7**: 6 sales, newest 2026-09-02 at $15
+- **PSA 6**: 3 sales, newest 2026-04-29 at $14
+- **PSA 5**: 1 sale, newest 2026-06-26 at $29
+- **BGS 9.5**: 1 sale, newest 2022-06-06 at $25
+- **BGS 8**: 1 sale, newest 2023-12-17 at $10
 
 ## 2016 Pokémon XY Fates Collide Omastar Break #19
-`omastar-break-fates-collide-19` · checked 2026-12-22 · https://alt.xyz/itm/ff3720b4-efc9-432a-8e72-89bc9b8255a0/sold
+`omastar-break-fates-collide-19` · checked 2026-12-23 · https://alt.xyz/itm/ff3720b4-efc9-432a-8e72-89bc9b8255a0/sold, https://alt.xyz/itm/061ebba1-294f-4cbd-8716-1fe7ed1c414a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $550
+- **PSA 10**: 15 sales, newest 2026-10-06 at $550
+- **PSA 9**: 15 sales, newest 2026-12-13 at $111
+- **PSA 8**: 8 sales, newest 2026-10-15 at $25
+- **PSA 7**: 4 sales, newest 2026-10-21 at $20
+- **PSA 6**: 2 sales, newest 2026-10-27 at $15
+- **PSA 5**: 1 sale, newest 2025-09-26 at $8
+- **CGC 9**: 1 sale, newest 2026-05-24 at $13
+- **CGC 8.5**: 1 sale, newest 2024-10-22 at $14
+- **CGC 8**: 3 sales, newest 2026-09-02 at $10
+- **CGC 7**: 3 sales, newest 2026-10-05 at $19
+- **BGS 9.5**: 1 sale, newest 2026-10-10 at $20
+- **BGS 8.5**: 2 sales, newest 2024-03-29 at $10
+- **CGC 5**: 1 sale, newest 2026-08-09 at $10
+- **CGC 6.5**: 4 sales, newest 2026-08-16 at $7
+- **CGC 7.5**: 2 sales, newest 2026-01-04 at $7
 
 ## 2016 Pokémon XY Fates Collide Regirock Ex #43
 `regirock-ex-fates-collide-43` · checked 2026-12-23 · https://alt.xyz/itm/18ff962f-0967-4d3b-8a86-7a36199e001c/sold, https://alt.xyz/itm/81ac12ba-c2b6-4386-af1b-acaf75d8f0b8/sold
