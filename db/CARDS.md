@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521263 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521386 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108928,10 +108928,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $516
 
 ## 2016 Pokémon XY Fates Collide Bronzong Break #62
-`bronzong-break-fates-collide-62` · checked 2026-12-22 · https://alt.xyz/itm/d0818473-0f67-43c8-9626-b65b0571df0e/sold
+`bronzong-break-fates-collide-62` · checked 2026-12-23 · https://alt.xyz/itm/d0818473-0f67-43c8-9626-b65b0571df0e/sold, https://alt.xyz/itm/fed41354-47ad-46b2-a6cb-d41a62571028/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $500
-- **CGC 10**: 1 sale, newest 2026-12-20 at $120
+- **PSA 10**: 16 sales, newest 2026-12-19 at $500
+- **PSA 9**: 15 sales, newest 2026-10-12 at $45
+- **PSA 8**: 6 sales, newest 2026-11-01 at $33
+- **PSA 7**: 3 sales, newest 2026-09-09 at $15
+- **PSA 6**: 3 sales, newest 2026-10-27 at $14
+- **PSA 5**: 1 sale, newest 2023-06-22 at $3
+- **CGC 10**: 6 sales, newest 2026-12-20 at $120
+- **CGC 9**: 1 sale, newest 2025-06-29 at $7
+- **CGC 8.5**: 7 sales, newest 2026-10-05 at $30
+- **CGC 8**: 4 sales, newest 2026-09-23 at $25
+- **CGC 7**: 2 sales, newest 2026-02-20 at $18
+- **CGC 6**: 2 sales, newest 2026-02-24 at $2
+- **CGC 6.5**: 4 sales, newest 2026-08-11 at $15
+- **CGC 7.5**: 5 sales, newest 2026-09-11 at $32
 
 ## 2016 Pokémon XY Fates Collide Carbink Break #51
 `carbink-break-fates-collide-51` · checked 2026-12-22 · https://alt.xyz/itm/72638036-9ba0-42cf-a0bf-70ea60b9d37f/sold
@@ -110355,10 +110367,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2026-10-29 at $22,000
 
 ## 2016 Pokémon XY Japanese Pokekyun Collection Pikachu #10
-`pikachu-japanese-pokekyun-collection-10` · checked 2026-12-22 · https://alt.xyz/itm/58c83140-5411-4677-8032-142bd3af566d/sold
+`pikachu-japanese-pokekyun-collection-10` · checked 2026-12-23 · https://alt.xyz/itm/58c83140-5411-4677-8032-142bd3af566d/sold, https://alt.xyz/itm/55e1261c-d957-4931-83c9-2ad2581e4dc8/sold
 
+- **PSA 10**: 16 sales, newest 2023-01-14 at $475
+- **PSA 9**: 8 sales, newest 2025-08-07 at $541
+- **CGC 10**: 4 sales, newest 2026-03-19 at $2,500
 - **CGC 8**: 1 sale, newest 2026-11-02 at $501
+- **BGS 10**: 4 sales, newest 2026-05-03 at $4,200
+- **BGS 9.5**: 2 sales, newest 2026-07-02 at $2,025
+- **BGS 8.5**: 2 sales, newest 2026-08-05 at $600
+- **BGS Black Label 10**: 1 sale, newest 2026-02-07 at $14,600
 - **CGC 4**: 1 sale, newest 2026-11-24 at $304
+- **CGC 4.5**: 1 sale, newest 2025-11-24 at $250
+- **CGC 6.5**: 1 sale, newest 2025-05-25 at $150
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $492
+- **CGC Pristine 10**: 13 sales, newest 2026-12-16 at $1,708
 
 ## 2016 Pokémon XY Japanese Premium Champion Pack Wobbuffet Break #055
 `wobbuffet-break-japanese-55` · checked 2026-12-22 · https://alt.xyz/itm/4d113ef5-c3e3-4012-8287-51b757a6718c/sold
