@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524185 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524280 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104507,9 +104507,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-04 at $175
 
 ## 2016 Pokémon Premium Champion Pack Japanese M Rayquaza Ex #97
-`m-rayquaza-ex-japanese-premium-champion-pack-97` · checked 2026-12-22 · https://alt.xyz/itm/bfba4ebc-ad05-4aa8-a671-7073445cfd4c/sold
+`m-rayquaza-ex-japanese-premium-champion-pack-97` · checked 2026-12-23 · https://alt.xyz/itm/bfba4ebc-ad05-4aa8-a671-7073445cfd4c/sold, https://alt.xyz/itm/3bf03ab9-7638-4467-b57d-044068258b1d/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-22 at $223
+- **PSA 10**: 13 sales, newest 2026-11-22 at $228
+- **PSA 9**: 14 sales, newest 2026-09-05 at $150
+- **PSA 8**: 5 sales, newest 2026-12-14 at $37
+- **PSA 7**: 1 sale, newest 2023-01-01 at $17
+- **CGC 10**: 5 sales, newest 2026-05-21 at $118
+- **CGC 9**: 1 sale, newest 2026-03-08 at $31
+- **CGC Pristine 10**: 1 sale, newest 2024-06-20 at $80
 
 ## 2016 Pokémon Premium Champion Pack Japanese Pikachu #36
 `pikachu-japanese-premium-champion-pack-36` · checked 2026-12-22 · https://alt.xyz/itm/3d3ad6c4-7cd3-469e-87d8-cbecaea77151/sold
@@ -111403,9 +111409,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-18 at $203
 
 ## 2016 Pokémon XY Starter Pack Japanese Charizard Ex #010
-`charizard-ex-japanese-starter-pack-10` · checked 2026-12-22 · https://alt.xyz/itm/408f5788-07cc-48ab-8c0c-ec07f6b60121/sold
+`charizard-ex-japanese-starter-pack-10` · checked 2026-12-23 · https://alt.xyz/itm/408f5788-07cc-48ab-8c0c-ec07f6b60121/sold, https://alt.xyz/itm/96418bf3-f7ac-440c-9b4f-4a57669f9211/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $125
+- **PSA 9**: 16 sales, newest 2026-12-13 at $57
+- **PSA 8**: 4 sales, newest 2026-01-10 at $35
+- **PSA 7**: 1 sale, newest 2023-12-17 at $19
+- **PSA 6**: 2 sales, newest 2023-06-05 at $15
+- **CGC 10**: 14 sales, newest 2026-12-13 at $35
+- **CGC 9.5**: 1 sale, newest 2025-05-04 at $20
+- **CGC 9**: 5 sales, newest 2026-10-25 at $31
+- **CGC 7**: 1 sale, newest 2025-01-19 at $8
+- **BGS 10**: 2 sales, newest 2024-09-01 at $58
+- **BGS 9.5**: 1 sale, newest 2025-09-05 at $99
+- **CGC 5.5**: 1 sale, newest 2025-11-21 at $12
+- **CGC 6**: 1 sale, newest 2026-11-27 at $7
+- **CGC 7.5**: 1 sale, newest 2025-08-24 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-10-25 at $72
 
 ## 2016 Pokémon XY Steam Siege 3rd Place Pokémon League Volcarona-Reverse Foil #15
 `volcarona-reverse-foil-steam-siege-reverse-holo-15` · checked 2026-12-23 · https://alt.xyz/itm/c7f049e2-7934-4b92-a76a-7b6332472cf3/sold, https://alt.xyz/itm/706320c0-8c09-4a8a-8016-c3366646fcf0/sold
