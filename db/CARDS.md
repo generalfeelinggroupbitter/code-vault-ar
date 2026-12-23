@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 523589 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 523728 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -109265,9 +109265,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 5 sales, newest 2026-09-11 at $32
 
 ## 2016 Pokémon XY Fates Collide Carbink Break #51
-`carbink-break-fates-collide-51` · checked 2026-12-22 · https://alt.xyz/itm/72638036-9ba0-42cf-a0bf-70ea60b9d37f/sold
+`carbink-break-fates-collide-51` · checked 2026-12-23 · https://alt.xyz/itm/72638036-9ba0-42cf-a0bf-70ea60b9d37f/sold, https://alt.xyz/itm/bb3c34a2-ccf2-4cc9-8396-f72b58ffd569/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $362
+- **PSA 10**: 16 sales, newest 2026-12-19 at $362
+- **PSA 9**: 16 sales, newest 2026-10-12 at $35
+- **PSA 8**: 4 sales, newest 2026-09-20 at $24
+- **PSA 7**: 4 sales, newest 2026-10-11 at $6
+- **PSA 6**: 1 sale, newest 2026-04-12 at $8
+- **CGC 10**: 3 sales, newest 2026-12-21 at $79
+- **CGC 9**: 3 sales, newest 2026-10-30 at $10
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $5
+- **CGC 7**: 1 sale, newest 2026-08-09 at $7
+- **CGC 6**: 1 sale, newest 2025-09-14 at $10
+- **CGC 7.5**: 1 sale, newest 2026-06-21 at $10
 
 ## 2016 Pokémon XY Fates Collide Cracked Ice Holo Lugia #78
 `lugia-fates-collide-cracked-ice-holo-78` · checked 2026-12-23 · https://alt.xyz/itm/a0d5061f-7d21-4cd1-80ad-4acb3fad1887/sold, https://alt.xyz/itm/f472a3a6-7eba-40a6-8f15-b9dfcdb9d3a3/sold
@@ -111591,9 +111601,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2025-05-24 at $18
 
 ## 2016 Pokémon XY Steam Siege M Steelix Ex #68
-`m-steelix-ex-steam-siege-68` · checked 2026-12-22 · https://alt.xyz/itm/f8f277b5-c681-48c8-97c9-bcf27fae53c1/sold
+`m-steelix-ex-steam-siege-68` · checked 2026-12-23 · https://alt.xyz/itm/f8f277b5-c681-48c8-97c9-bcf27fae53c1/sold, https://alt.xyz/itm/8308fded-fd54-4cdf-acd2-22d31f922d0c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $180
+- **PSA 10**: 14 sales, newest 2026-12-06 at $180
+- **PSA 9**: 16 sales, newest 2026-12-03 at $35
+- **PSA 8**: 16 sales, newest 2026-10-22 at $33
+- **PSA 7**: 10 sales, newest 2026-12-21 at $21
+- **PSA 6**: 6 sales, newest 2026-09-20 at $19
+- **PSA 5**: 1 sale, newest 2022-12-20 at $4
+- **PSA 4**: 2 sales, newest 2026-09-20 at $18
+- **PSA 3**: 1 sale, newest 2025-05-07 at $13
+- **PSA 1**: 1 sale, newest 2026-10-20 at $73
+- **CGC 10**: 3 sales, newest 2026-11-22 at $54
+- **CGC 9**: 9 sales, newest 2026-12-20 at $11
+- **CGC 8.5**: 8 sales, newest 2026-12-05 at $15
+- **CGC 8**: 2 sales, newest 2026-12-08 at $18
+- **BGS 9.5**: 3 sales, newest 2025-10-25 at $33
+- **BGS 9**: 2 sales, newest 2025-09-20 at $26
+- **BGS 8.5**: 1 sale, newest 2025-07-23 at $20
+- **CGC 6.5**: 1 sale, newest 2025-05-04 at $12
+- **CGC 7.5**: 1 sale, newest 2026-06-14 at $12
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $16
+- **CGC Pristine 10**: 7 sales, newest 2026-12-14 at $160
+- **SGC 10**: 1 sale, newest 2024-02-05 at $31
+- **SGC 8**: 1 sale, newest 2025-11-23 at $6
 
 ## 2016 Pokémon XY Steam Siege Magearna Ex #110
 `magearna-ex-steam-siege-110` · checked 2026-12-23 · https://alt.xyz/itm/b17d6b9b-4950-4dca-a6a9-8d89b4252671/sold, https://alt.xyz/itm/c91b40fb-b3cc-400f-a42f-fbb948867e2e/sold
