@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521137 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521186 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103326,10 +103326,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-21 at $125
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Snorlax #57
-`snorlax-japanese-awakening-psychic-king-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/9fd796b8-361d-423e-8efb-33d40e37d29c/sold
+`snorlax-japanese-awakening-psychic-king-1st-edition-57` · checked 2026-12-23 · https://alt.xyz/itm/9fd796b8-361d-423e-8efb-33d40e37d29c/sold, https://alt.xyz/itm/ab049091-805f-4d3a-be10-fa852f97a493/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $315
-- **PSA 9**: 2 sales, newest 2026-11-13 at $120
+- **PSA 10**: 16 sales, newest 2026-12-13 at $315
+- **PSA 9**: 12 sales, newest 2026-12-06 at $51
+- **PSA 8**: 4 sales, newest 2026-12-14 at $40
+- **PSA 7**: 1 sale, newest 2026-11-29 at $23
+- **BGS 8.5**: 1 sale, newest 2026-11-29 at $17
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Umbreon Ex #42
 `umbreon-ex-japanese-awakening-psychic-king-1st-edition-42` · checked 2026-12-23 · https://alt.xyz/itm/0d897179-e17a-46e3-81fd-8ee44facf421/sold, https://alt.xyz/itm/0b32dbd6-9614-4859-a4d4-d61ece48bbe8/sold
@@ -110460,10 +110463,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-06 at $130
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Jirachi #15
-`jirachi-japanese-pokekyun-collection-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/f49d6979-f04c-4b89-99b7-0abccdd46591/sold
+`jirachi-japanese-pokekyun-collection-1st-edition-15` · checked 2026-12-23 · https://alt.xyz/itm/f49d6979-f04c-4b89-99b7-0abccdd46591/sold, https://alt.xyz/itm/73fd9fe2-5187-423d-807f-36a50ac978c5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $246
-- **PSA 8**: 1 sale, newest 2026-10-30 at $120
+- **PSA 10**: 16 sales, newest 2026-12-18 at $250
+- **PSA 9**: 15 sales, newest 2026-12-19 at $87
+- **PSA 8**: 3 sales, newest 2026-10-30 at $120
+- **PSA 6**: 1 sale, newest 2023-05-21 at $13
+- **BGS 10**: 3 sales, newest 2025-01-25 at $85
+- **BGS 9.5**: 2 sales, newest 2026-05-11 at $103
+- **PSA 8.5**: 1 sale, newest 2026-05-05 at $71
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Pikachu #010
 `pikachu-japanese-pokekyun-collection-1st-edition-10` · checked 2026-12-23 · https://alt.xyz/itm/382307ba-ac6f-4141-b1f7-a59e5f12fd85/sold, https://alt.xyz/itm/40cc91d6-8e58-4ba1-9734-32831e2f27e8/sold
