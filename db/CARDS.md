@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529125 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529184 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103628,9 +103628,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-23 at $133
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack Lucario Ex #74
-`lucario-ex-cp-4-premium-champion-pack-74` · checked 2026-12-22 · https://alt.xyz/itm/836784c1-7671-436d-912a-5ebe7cba19b2/sold
+`lucario-ex-cp-4-premium-champion-pack-74` · checked 2026-12-23 · https://alt.xyz/itm/836784c1-7671-436d-912a-5ebe7cba19b2/sold, https://alt.xyz/itm/e2220767-83de-4f36-b052-dcf85e16c4ef/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $127
+- **PSA 10**: 16 sales, newest 2026-12-01 at $127
+- **PSA 9**: 6 sales, newest 2026-12-08 at $55
+- **PSA 8**: 2 sales, newest 2026-12-13 at $17
+- **CGC 10**: 2 sales, newest 2026-06-28 at $31
+- **CGC 9**: 1 sale, newest 2026-04-12 at $8
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Beedrill Ex #2
 `m-beedrill-ex-cp-4-premium-champion-pack-2` · checked 2026-12-22 · https://alt.xyz/itm/e84e4dcb-93e1-49c4-9db4-797b65c4d952/sold
@@ -112940,9 +112944,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-17 at $124
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Volcanion #009
-`volcanion-japanese-break-mythical-legendary-dream-shine-collection-9` · checked 2026-12-22 · https://alt.xyz/itm/f25b971d-58c4-4d95-a314-c20b8cba8395/sold
+`volcanion-japanese-break-mythical-legendary-dream-shine-collection-9` · checked 2026-12-23 · https://alt.xyz/itm/f25b971d-58c4-4d95-a314-c20b8cba8395/sold, https://alt.xyz/itm/b9d3a4d9-dced-46ba-8176-a03e8e33d7fa/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $175
+- **PSA 10**: 15 sales, newest 2026-12-13 at $175
+- **PSA 9**: 4 sales, newest 2024-07-24 at $22
+- **PSA 8**: 2 sales, newest 2026-12-13 at $30
+- **PSA 7**: 1 sale, newest 2024-02-28 at $10
+- **CGC 10**: 6 sales, newest 2026-12-06 at $37
+- **CGC 9.5**: 3 sales, newest 2026-02-13 at $35
+- **CGC 9**: 2 sales, newest 2024-10-06 at $14
+- **CGC 8.5**: 3 sales, newest 2026-06-28 at $37
+- **BGS 9.5**: 5 sales, newest 2025-08-31 at $46
+- **CGC Pristine 10**: 5 sales, newest 2026-11-29 at $63
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Xerneas #032
 `xerneas-japanese-break-mythical-legendary-dream-shine-collection-32` · checked 2026-12-22 · https://alt.xyz/itm/43a108fe-26fc-41ce-964d-2151ca730e8a/sold
