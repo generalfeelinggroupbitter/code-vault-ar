@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528647 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528672 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104164,9 +104164,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-03-16 at $175
 
 ## 2016 Pokémon Japanese Premium Champion Pack Cubone #68
-`cubone-japanese-68` · checked 2026-12-22 · https://alt.xyz/itm/9b240a3b-cacd-4b83-afe8-606f1b347bf6/sold
+`cubone-japanese-68` · checked 2026-12-23 · https://alt.xyz/itm/9b240a3b-cacd-4b83-afe8-606f1b347bf6/sold, https://alt.xyz/itm/78384bc1-c393-49e2-873c-a1b3779c4423/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-14 at $250
+- **PSA 10**: 16 sales, newest 2026-12-14 at $250
+- **PSA 9**: 5 sales, newest 2026-10-18 at $97
+- **PSA 5**: 1 sale, newest 2026-04-11 at $16
+- **CGC 10**: 1 sale, newest 2023-09-17 at $21
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $198
 
 ## 2016 Pokémon Japanese Premium Champion Pack Primal Groudon Ex #73
 `primal-groudon-ex-japanese-73` · checked 2026-12-23 · https://alt.xyz/itm/9d5cddb2-5fcd-4abb-a606-fa91af84af9f/sold, https://alt.xyz/itm/c0225812-e602-45ad-80e0-51bb40617db5/sold
@@ -104207,9 +104211,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-06-26 at $56
 
 ## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition Ampharos #19
-`ampharos-japanese-cruel-traitor-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/8625bd00-5d7c-49f3-a76c-c2815bf7f7b4/sold
+`ampharos-japanese-cruel-traitor-1st-edition-19` · checked 2026-12-23 · https://alt.xyz/itm/8625bd00-5d7c-49f3-a76c-c2815bf7f7b4/sold, https://alt.xyz/itm/0cc6f19c-e717-4bd9-af3c-f2d063fb7a6e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $250
+- **CGC 10**: 4 sales, newest 2026-11-22 at $22
+- **CGC 9**: 2 sales, newest 2026-10-04 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-10-21 at $200
 
 ## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition M Gardevoir Ex #57
 `m-gardevoir-ex-japanese-cruel-traitor-1st-edition-57` · checked 2026-12-23 · https://alt.xyz/itm/23530b9c-d3d8-4c88-949e-5a82befc488b/sold, https://alt.xyz/itm/04e710f2-9ac9-485f-afe1-f046ace82947/sold

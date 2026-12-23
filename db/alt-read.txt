@@ -13336,3 +13336,5 @@ m-gardevoir-ex-generations-portuguese-rc31 | ONEREAD-DONE | 2026-12-23 | replace
 machamp-break-japanese-20th-anniversary-collection-58 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
 wobbuffet-break-japanese-55 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
 pikachu-japanese-20th-anniversary-collection-1st-edition-33 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 171 from Alt; pop 27 grades
+cubone-japanese-68 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
+ampharos-japanese-cruel-traitor-1st-edition-19 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
