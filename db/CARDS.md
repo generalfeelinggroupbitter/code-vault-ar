@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 523166 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 523385 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108256,9 +108256,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-09-28 at $330
 
 ## 2016 Pokémon XY Evolutions Nidoking Break #46
-`nidoking-break-evolutions-46` · checked 2026-12-22 · https://alt.xyz/itm/e181a83d-68bc-4380-80a1-ec9e2c05b079/sold
+`nidoking-break-evolutions-46` · checked 2026-12-23 · https://alt.xyz/itm/e181a83d-68bc-4380-80a1-ec9e2c05b079/sold, https://alt.xyz/itm/53de70a5-1cba-4549-9d46-427bf704b222/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $204
+- **PSA 10**: 16 sales, newest 2026-12-19 at $275
+- **PSA 9**: 11 sales, newest 2026-12-03 at $29
+- **PSA 8**: 14 sales, newest 2026-11-06 at $21
+- **PSA 7**: 9 sales, newest 2026-10-21 at $19
+- **PSA 6**: 3 sales, newest 2026-09-12 at $14
+- **PSA 4**: 2 sales, newest 2024-01-23 at $14
+- **PSA 2**: 1 sale, newest 2026-04-21 at $8
+- **CGC 10**: 14 sales, newest 2026-12-07 at $80
+- **CGC 9.5**: 3 sales, newest 2025-08-17 at $25
+- **CGC 9**: 16 sales, newest 2026-12-16 at $6
+- **CGC 8.5**: 15 sales, newest 2026-10-05 at $26
+- **CGC 8**: 4 sales, newest 2026-10-05 at $14
+- **CGC 7**: 1 sale, newest 2025-12-21 at $12
+- **BGS 9.5**: 4 sales, newest 2026-11-02 at $46
+- **BGS 9**: 2 sales, newest 2025-07-23 at $14
+- **CGC 5.5**: 1 sale, newest 2024-12-01 at $8
+- **CGC 6**: 1 sale, newest 2026-08-30 at $7
+- **CGC 7.5**: 4 sales, newest 2026-10-05 at $20
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-11-14 at $290
+- **PSA 8.5**: 2 sales, newest 2022-11-06 at $14
+- **SGC 10**: 1 sale, newest 2026-09-08 at $49
+- **SGC 9**: 2 sales, newest 2023-10-30 at $8
 
 ## 2016 Pokémon XY Evolutions Ninetales Break #16
 `ninetales-break-evolutions-16` · checked 2026-12-23 · https://alt.xyz/itm/7f6a8255-5fea-4c88-b00b-740235e945bd/sold, https://alt.xyz/itm/3776341b-8f3d-40ec-bda8-218fc7c63757/sold
@@ -110714,12 +110736,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-03 at $119
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Charizard #005
-`charizard-japanese-pokekyun-collection-1st-edition-5` · checked 2026-12-22 · https://alt.xyz/itm/7e06db8a-6429-4387-a4ee-369ad30795ba/sold
+`charizard-japanese-pokekyun-collection-1st-edition-5` · checked 2026-12-23 · https://alt.xyz/itm/7e06db8a-6429-4387-a4ee-369ad30795ba/sold, https://alt.xyz/itm/e1c0d80c-2c49-4266-ad6b-524e2e95391b/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $245
-- **PSA 9**: 7 sales, newest 2026-12-06 at $126
-- **CGC 10**: 7 sales, newest 2026-12-12 at $134
-- **BGS 9.5**: 1 sale, newest 2026-10-22 at $165
+- **PSA 9**: 15 sales, newest 2026-12-13 at $87
+- **PSA 8**: 15 sales, newest 2026-12-19 at $57
+- **PSA 7**: 2 sales, newest 2026-07-26 at $67
+- **PSA 6**: 3 sales, newest 2024-06-09 at $12
+- **PSA 5**: 1 sale, newest 2022-12-03 at $24
+- **CGC 10**: 16 sales, newest 2026-12-12 at $134
+- **CGC 9.5**: 2 sales, newest 2024-09-14 at $30
+- **CGC 9**: 13 sales, newest 2026-11-15 at $66
+- **CGC 8.5**: 4 sales, newest 2026-08-30 at $72
+- **CGC 8**: 2 sales, newest 2026-04-25 at $75
+- **CGC 7**: 1 sale, newest 2026-12-13 at $40
+- **BGS 10**: 11 sales, newest 2026-01-13 at $750
+- **BGS 9.5**: 14 sales, newest 2026-10-22 at $165
+- **BGS Black Label 10**: 2 sales, newest 2025-03-10 at $1,250
+- **CGC 5.5**: 1 sale, newest 2025-12-01 at $31
+- **CGC 7.5**: 1 sale, newest 2025-07-12 at $19
+- **CGC Pristine 10**: 12 sales, newest 2026-12-13 at $278
+- **PSA 8.5**: 1 sale, newest 2026-02-13 at $102
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Charmander #003
 `charmander-japanese-pokekyun-collection-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/ed7124f8-35cc-4be2-be0c-ca66e462e385/sold
