@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530931 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531176 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104661,9 +104661,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-12-09 at $330
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese Holo 1st Edition Arceus #35
-`arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/fe597134-4280-4c52-92a9-87fe5f5b2720/sold
+`arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/fe597134-4280-4c52-92a9-87fe5f5b2720/sold, https://alt.xyz/itm/246543e7-0160-4966-bb04-a8cf61831251/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-29 at $127
+- **PSA 10**: 16 sales, newest 2026-12-21 at $115
+- **PSA 9**: 15 sales, newest 2026-11-03 at $51
+- **PSA 8**: 3 sales, newest 2026-11-15 at $16
+- **PSA 5**: 1 sale, newest 2026-09-26 at $12
+- **CGC 10**: 6 sales, newest 2026-11-07 at $55
+- **CGC 9.5**: 1 sale, newest 2025-08-17 at $12
+- **CGC 9**: 1 sale, newest 2025-10-31 at $22
+- **BGS 10**: 1 sale, newest 2026-04-26 at $82
+- **CGC Authentic**: 3 sales, newest 2026-09-08 at $18
+- **CGC Pristine 10**: 14 sales, newest 2026-12-19 at $119
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanesse 1st Edition Moltres #5
 `moltres-mythical-legendary-dream-shine-collection-japanesse-1st-edition-5` · checked 2026-12-23 · https://alt.xyz/itm/c702ea35-e0c9-4091-8da8-974e53b02cc7/sold, https://alt.xyz/itm/c00c2c50-9258-4bf0-8462-8c714755ed42/sold
@@ -105310,9 +105319,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 8 sales, newest 2026-11-12 at $720
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Snorlax Gx #001/SM-P
-`snorlax-gx-japanese-promo-1` · checked 2026-12-22 · https://alt.xyz/itm/486d5ae4-2c02-45e9-8ae1-444b7f2bddb4/sold
+`snorlax-gx-japanese-promo-1` · checked 2026-12-23 · https://alt.xyz/itm/486d5ae4-2c02-45e9-8ae1-444b7f2bddb4/sold, https://alt.xyz/itm/5f6f1fc1-6192-4cf8-980a-b90e697373e4/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $153
+- **PSA 10**: 14 sales, newest 2026-12-21 at $77
+- **PSA 9**: 14 sales, newest 2026-12-15 at $25
+- **PSA 8**: 13 sales, newest 2026-12-11 at $24
+- **PSA 7**: 8 sales, newest 2026-09-04 at $16
+- **PSA 6**: 7 sales, newest 2026-04-03 at $26
+- **PSA 5**: 6 sales, newest 2026-03-15 at $1
+- **PSA 4**: 1 sale, newest 2025-03-12 at $12
+- **PSA 3**: 2 sales, newest 2026-12-12 at $13
+- **PSA 2**: 1 sale, newest 2024-06-30 at $10
+- **CGC 10**: 16 sales, newest 2026-12-11 at $34
+- **CGC 9.5**: 16 sales, newest 2026-11-06 at $22
+- **CGC 9**: 16 sales, newest 2026-12-14 at $26
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $21
+- **CGC 8**: 10 sales, newest 2026-08-23 at $14
+- **CGC 7**: 1 sale, newest 2025-11-30 at $10
+- **BGS 9.5**: 6 sales, newest 2026-05-10 at $32
+- **CGC 4**: 2 sales, newest 2026-09-26 at $14
+- **CGC 5.5**: 3 sales, newest 2026-10-05 at $15
+- **CGC 6**: 7 sales, newest 2026-09-09 at $15
+- **CGC 6.5**: 1 sale, newest 2026-04-19 at $8
+- **CGC 7.5**: 14 sales, newest 2026-12-06 at $16
+- **CGC Authentic**: 8 sales, newest 2026-12-14 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-12-18 at $68
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Special Box Pretend Grunt Pikachu #014
 `pretend-grunt-pikachu-japanese-promo-14` · checked 2026-12-23 · https://alt.xyz/itm/5ee2a224-00a3-41a4-a128-93f97072287b/sold, https://alt.xyz/itm/70ab3fa2-8baa-4fac-a8f9-af8a0f959111/sold
