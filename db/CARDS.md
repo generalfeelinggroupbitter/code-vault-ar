@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522359 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522386 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103329,10 +103329,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2024-06-21 at $25
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Mew #27
-`mew-japanese-awakening-psychic-king-1st-edition-holo-27` · checked 2026-12-22 · https://alt.xyz/itm/5dbad52c-b260-4db2-9861-e8e5381dabb8/sold
+`mew-japanese-awakening-psychic-king-1st-edition-holo-27` · checked 2026-12-23 · https://alt.xyz/itm/5dbad52c-b260-4db2-9861-e8e5381dabb8/sold, https://alt.xyz/itm/9b545d45-b4f6-48fd-a4a6-ee1daff03f34/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $256
-- **PSA 9**: 1 sale, newest 2026-10-11 at $132
+- **PSA 9**: 15 sales, newest 2026-11-22 at $56
+- **PSA 8**: 4 sales, newest 2026-09-20 at $14
+- **PSA 7**: 1 sale, newest 2026-03-30 at $30
+- **PSA 6**: 2 sales, newest 2024-11-07 at $188
+- **BGS 9.5**: 1 sale, newest 2026-08-16 at $67
+- **PSA Authentic**: 1 sale, newest 2026-01-18 at $1,300
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Tyranitar #43
 `tyranitar-japanese-awakening-psychic-king-1st-edition-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/25817638-ed99-4d6f-8846-3c6e5c6dbbd9/sold
@@ -104565,9 +104570,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-06 at $115
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Dragon Majesty Pin Collection Latias #SM135
-`latias-star-promo-sm135` · checked 2026-12-22 · https://alt.xyz/itm/e33d4e0b-97dc-486a-aed1-1325e4ed198b/sold
+`latias-star-promo-sm135` · checked 2026-12-23 · https://alt.xyz/itm/e33d4e0b-97dc-486a-aed1-1325e4ed198b/sold, https://alt.xyz/itm/4a4558e0-9db8-4568-b3ea-82e1fd54ae56/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-03 at $450
+- **CGC 9**: 1 sale, newest 2026-10-03 at $125
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $14
+- **CGC 8**: 1 sale, newest 2026-11-08 at $40
+- **CGC 7.5**: 1 sale, newest 2026-04-24 at $8
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $11
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Holo Pikachu #SM04
 `pikachu-star-promo-holo-sm04` · checked 2026-12-23 · https://alt.xyz/itm/9c505d27-3a99-4761-9542-4c9d10fd314e/sold, https://alt.xyz/itm/fdf584f0-df02-471b-abef-d7768d23b1b2/sold, https://alt.xyz/itm/c25222cf-5f12-474c-a843-758072e365d8/sold
