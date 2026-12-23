@@ -13403,3 +13403,10 @@ snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8 | ONEREAD-DONE | 202
 arcanine-japanese-20th-anniversary-collection-18 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 13 grades
 onix-japanese-20th-anniversary-collection-59 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 10 grades
 nidoking-steam-siege-reverse-holo-45 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
+m-manectric-ex-japanese-premium-champion-pack-43 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+bellossom-japanese-wind-from-the-sea-holo-20 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2002 Pokemon Wind From the Sea Japanese 1st Edition Holo Bellossom #20
+celebi-japanese-neo-genesis-holo-251 | MACHINE-FAIL | 2026-12-23 | machine moved past it without a save (failed count rose); reason not captured because the Alt tab went offline before cvMachine.fail could be read
+charizard-skyridge-crystal-holo-146 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2003 Pokemon Skyridge Holo Charizard #146
+dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1998 Pokemon Vending Series 3 Japanese 3 Vs 3 Dugtrio Team Battle Extra Rule
+glalie-ex-hidden-legends-reverse-holo-34 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Glalie #34
+indeedee-sv-black-star-promo-154-holo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Black Star Promo Stamp Surging Sparks Professor Gift Prerelease Staff Indeedee #154 (twice)
