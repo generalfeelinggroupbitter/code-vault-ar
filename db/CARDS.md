@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520717 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520803 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103282,10 +103282,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $435
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Alakazam Ex #080
-`alakazam-ex-japanese-awakening-psychic-king-1st-edition-80` · checked 2026-12-22 · https://alt.xyz/itm/c99b3d1f-b1df-4f61-aed9-fb02e3bf997b/sold
+`alakazam-ex-japanese-awakening-psychic-king-1st-edition-80` · checked 2026-12-23 · https://alt.xyz/itm/c99b3d1f-b1df-4f61-aed9-fb02e3bf997b/sold, https://alt.xyz/itm/e0f3f9fd-41c5-4b3b-8b56-7515a131fe59/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-16 at $550
-- **PSA 9**: 6 sales, newest 2026-12-13 at $163
+- **PSA 10**: 16 sales, newest 2026-10-16 at $550
+- **PSA 9**: 16 sales, newest 2026-12-13 at $163
+- **PSA 8**: 3 sales, newest 2026-03-13 at $90
+- **CGC 10**: 1 sale, newest 2026-03-24 at $200
+- **CGC 9**: 1 sale, newest 2024-09-13 at $66
+- **BGS 9.5**: 1 sale, newest 2025-09-28 at $198
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Genesect Ex #83
 `genesect-ex-japanese-awakening-psychic-king-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/a04e066e-feb4-419e-a795-4d9cdbd134eb/sold
@@ -106901,9 +106905,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-01-07 at $10
 
 ## 2016 Pokémon XY Breakpoint Holo Togekiss Ex #83
-`togekiss-ex-breakpoint-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/969fe299-ce6d-4d9d-8c70-88c925f8a2c1/sold
+`togekiss-ex-breakpoint-holo-83` · checked 2026-12-23 · https://alt.xyz/itm/969fe299-ce6d-4d9d-8c70-88c925f8a2c1/sold, https://alt.xyz/itm/9713564f-1dc7-4348-bb15-381361e96132/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $525
+- **PSA 10**: 15 sales, newest 2026-10-30 at $525
+- **PSA 9**: 15 sales, newest 2026-10-05 at $70
+- **PSA 8**: 11 sales, newest 2026-10-19 at $25
+- **PSA 7**: 3 sales, newest 2026-10-27 at $23
+- **PSA 6**: 4 sales, newest 2026-10-27 at $20
+- **PSA 4**: 1 sale, newest 2026-10-07 at $19
+- **CGC 9**: 4 sales, newest 2026-12-15 at $6
+- **CGC 8.5**: 1 sale, newest 2026-07-12 at $12
+- **CGC 8**: 2 sales, newest 2026-10-27 at $15
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $6
 
 ## 2016 Pokémon XY Breakpoint Luxray Break #47
 `luxray-break-breakpoint-47` · checked 2026-12-23 · https://alt.xyz/itm/46052138-79d7-40d0-90cb-91b8cc6a1c71/sold, https://alt.xyz/itm/ec23e25a-a2b8-4074-8691-dedc851f9f21/sold
