@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520894 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521137 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105390,11 +105390,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2025-09-11 at $330
 
 ## 2016 Pokémon XY Black Star Promo Evolutions Single Pack Blisters Holo Greninja #XY162
-`greninja-star-promo-holo-xy162` · checked 2026-12-22 · https://alt.xyz/itm/6bc89740-bd4d-485c-8579-f96bc1d1470b/sold
+`greninja-star-promo-holo-xy162` · checked 2026-12-23 · https://alt.xyz/itm/6bc89740-bd4d-485c-8579-f96bc1d1470b/sold, https://alt.xyz/itm/88ad2b24-3fc0-41bd-89a7-a2fdbb157dcf/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-11 at $520
-- **PSA 8**: 1 sale, newest 2026-10-27 at $182
-- **CGC 9**: 1 sale, newest 2026-10-09 at $125
+- **PSA 10**: 2 sales, newest 2023-06-13 at $600
+- **PSA 9**: 16 sales, newest 2026-11-11 at $520
+- **PSA 8**: 13 sales, newest 2026-10-27 at $182
+- **PSA 7**: 5 sales, newest 2026-10-12 at $60
+- **PSA 6**: 6 sales, newest 2026-11-22 at $30
+- **PSA 5**: 1 sale, newest 2026-06-08 at $30
+- **CGC 9.5**: 1 sale, newest 2026-04-04 at $72
+- **CGC 9**: 2 sales, newest 2026-11-08 at $37
+- **CGC 8.5**: 1 sale, newest 2026-08-03 at $43
+- **CGC 8**: 2 sales, newest 2026-07-19 at $18
+- **CGC 5**: 1 sale, newest 2026-04-09 at $12
+- **CGC 6.5**: 2 sales, newest 2026-09-14 at $24
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $19
+- **CGC Authentic**: 7 sales, newest 2026-10-25 at $11
 
 ## 2016 Pokémon XY Black Star Promo Fates Collide Prerelease Moltres #XY127
 `moltres-star-fates-collide-promo-prerelease-xy127` · checked 2026-12-22 · https://alt.xyz/itm/b10445b0-8bd5-4018-888b-02895009c05f/sold
@@ -107252,10 +107263,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-02-21 at $95
 
 ## 2016 Pokémon XY Breakpoint Skyla #122
-`skyla-breakpoint-122` · checked 2026-12-22 · https://alt.xyz/itm/1a4ef24e-2686-445a-bafc-5461be27cceb/sold
+`skyla-breakpoint-122` · checked 2026-12-23 · https://alt.xyz/itm/1a4ef24e-2686-445a-bafc-5461be27cceb/sold, https://alt.xyz/itm/833e9cb0-a082-4428-8526-302cf4c9ff25/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $400
-- **CGC 10**: 2 sales, newest 2026-11-22 at $135
+- **PSA 10**: 15 sales, newest 2026-12-20 at $400
+- **PSA 9**: 14 sales, newest 2026-12-17 at $61
+- **PSA 8**: 15 sales, newest 2026-10-18 at $16
+- **PSA 7**: 15 sales, newest 2026-12-15 at $44
+- **PSA 6**: 15 sales, newest 2026-08-09 at $51
+- **PSA 5**: 10 sales, newest 2026-08-30 at $28
+- **PSA 2**: 1 sale, newest 2025-12-02 at $31
+- **PSA 1**: 4 sales, newest 2026-11-17 at $76
+- **CGC 10**: 15 sales, newest 2026-11-22 at $135
+- **CGC 9.5**: 6 sales, newest 2026-03-29 at $125
+- **CGC 9**: 16 sales, newest 2026-11-28 at $60
+- **CGC 8.5**: 16 sales, newest 2026-11-03 at $48
+- **CGC 8**: 15 sales, newest 2026-08-04 at $80
+- **CGC 7**: 1 sale, newest 2024-07-14 at $22
+- **BGS 10**: 1 sale, newest 2023-09-03 at $285
+- **BGS 9.5**: 8 sales, newest 2026-09-01 at $96
+- **BGS 9**: 11 sales, newest 2026-10-04 at $82
+- **BGS 8.5**: 6 sales, newest 2026-09-22 at $95
+- **CGC 4**: 1 sale, newest 2026-02-09 at $26
+- **CGC 6**: 2 sales, newest 2026-03-12 at $55
+- **CGC 6.5**: 1 sale, newest 2026-05-05 at $35
+- **CGC 7.5**: 5 sales, newest 2026-11-25 at $27
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $44
+- **CGC Pristine 10**: 6 sales, newest 2026-08-09 at $384
+- **SGC 10**: 2 sales, newest 2023-03-10 at $100
+- **SGC 8**: 1 sale, newest 2023-04-23 at $31
+- **SGC 9**: 2 sales, newest 2024-04-10 at $80
 
 ## 2016 Pokémon XY Breakpoint Ultra Rare M Scizor Ex #120
 `m-scizor-ex-breakpoint-120` · checked 2026-12-23 · https://alt.xyz/itm/cd0e1c8b-14bd-4cea-9f35-c25de351dfe8/sold, https://alt.xyz/itm/fb8d4e42-77d4-43ab-b9ef-62323503e715/sold

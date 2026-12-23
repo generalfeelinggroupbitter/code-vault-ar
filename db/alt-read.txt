@@ -13194,3 +13194,5 @@ alakazam-ex-japanese-awakening-psychic-king-1st-edition-80 | ONEREAD-DONE | 2026
 togekiss-ex-breakpoint-holo-83 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 22 grades
 victini-japanese-mythical-legendary-dream-shine-collection-1st-edition-7 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 24 grades
 lucario-japanese-awakening-psychic-king-1st-edition-50 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 15 grades
+greninja-star-promo-holo-xy162 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades
+skyla-breakpoint-122 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 205 from Alt; pop 41 grades
