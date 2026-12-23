@@ -13228,3 +13228,5 @@ m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89 | ONEREAD-DONE
 hitmonchan-evolutions-prerelease-holo-62 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
 sylveon-ex-pokekyun-collection-cp3-korean-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 7 grades
 steelix-ex-japanese-fever-burst-fighter-1st-edition-56 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 4 grades
+electrode-evolutions-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
+exeggutor-japanese-20th-anniversary-collection-101 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 16 grades
