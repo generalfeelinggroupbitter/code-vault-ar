@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529955 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530139 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -109967,9 +109967,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2025-07-10 at $53
 
 ## 2016 Pokémon XY Evolutions Venusaur Ex #1
-`venusaur-ex-evolutions-1` · checked 2026-12-22 · https://alt.xyz/itm/406f4c5b-17ea-44e0-a802-46e449bd2f20/sold
+`venusaur-ex-evolutions-1` · checked 2026-12-23 · https://alt.xyz/itm/406f4c5b-17ea-44e0-a802-46e449bd2f20/sold, https://alt.xyz/itm/55677c08-6408-4e69-9360-aaddb9923e91/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $122
+- **PSA 10**: 14 sales, newest 2026-12-18 at $122
+- **PSA 9**: 15 sales, newest 2026-12-19 at $23
+- **PSA 8**: 16 sales, newest 2026-12-04 at $92
+- **PSA 7**: 15 sales, newest 2026-12-06 at $13
+- **PSA 6**: 16 sales, newest 2026-12-10 at $11
+- **PSA 5**: 12 sales, newest 2026-06-06 at $21
+- **PSA 4**: 1 sale, newest 2022-12-14 at $10
+- **PSA 1**: 2 sales, newest 2026-11-09 at $84
+- **CGC 10**: 15 sales, newest 2026-11-20 at $34
+- **CGC 9.5**: 4 sales, newest 2026-09-22 at $29
+- **CGC 9**: 16 sales, newest 2026-12-13 at $12
+- **CGC 8.5**: 12 sales, newest 2026-11-02 at $24
+- **CGC 8**: 8 sales, newest 2026-11-05 at $20
+- **BGS 9.5**: 7 sales, newest 2025-07-06 at $30
+- **BGS 9**: 2 sales, newest 2023-06-18 at $11
+- **BGS 8.5**: 1 sale, newest 2022-08-14 at $11
+- **CGC 1**: 1 sale, newest 2026-07-05 at $26
+- **CGC 3**: 1 sale, newest 2026-05-17 at $15
+- **CGC 6**: 1 sale, newest 2026-08-17 at $60
+- **CGC 6.5**: 4 sales, newest 2026-08-11 at $13
+- **CGC 7.5**: 7 sales, newest 2026-10-26 at $15
+- **CGC Authentic**: 7 sales, newest 2026-12-13 at $6
+- **CGC Pristine 10**: 6 sales, newest 2026-04-06 at $140
+- **PSA 8.5**: 2 sales, newest 2022-10-05 at $16
+- **SGC 10**: 4 sales, newest 2026-12-18 at $55
+- **SGC 6**: 1 sale, newest 2023-12-15 at $12
+- **SGC 7**: 2 sales, newest 2025-12-28 at $6
+- **SGC 9**: 4 sales, newest 2026-01-08 at $10
+- **SGC 9.5**: 4 sales, newest 2024-07-17 at $20
 
 ## 2016 Pokémon XY Expansion 20th Anniversary Collection Japanese 1st Edition Holo Charizard Ex #012
 `charizard-ex-japanese-expansion-20th-anniversary-collection-1st-edition-holo-12` · checked 2026-12-23 · https://alt.xyz/itm/24bfd07f-b0e7-4edd-b743-cccc416106f1/sold, https://alt.xyz/itm/220c2df3-b97d-4837-b35b-60d47f9dbe9e/sold
