@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530268 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530296 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -111843,9 +111843,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-02-25 at $130
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Yveltal #18
-`yveltal-japanese-pokekyun-collection-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/a774a19a-ac57-4bd5-87ea-6c875b0397dc/sold
+`yveltal-japanese-pokekyun-collection-1st-edition-18` · checked 2026-12-23 · https://alt.xyz/itm/a774a19a-ac57-4bd5-87ea-6c875b0397dc/sold, https://alt.xyz/itm/dec425df-ddbf-47e5-a99b-fa4ae6313e7f/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-24 at $120
+- **PSA 10**: 16 sales, newest 2026-12-15 at $100
+- **PSA 9**: 16 sales, newest 2026-12-01 at $45
+- **PSA 8**: 6 sales, newest 2026-10-24 at $41
+- **BGS 10**: 1 sale, newest 2025-06-17 at $130
+- **BGS 9.5**: 4 sales, newest 2026-11-15 at $90
 
 ## 2016 Pokémon XY Pokeyun Collection Japanese 1st Edition Charmeleon #004
 `charmeleon-japanese-pokeyun-collection-1st-edition-4` · checked 2026-12-23 · https://alt.xyz/itm/d92dcad4-a8e8-4950-b6b7-06ba65d6f251/sold, https://alt.xyz/itm/62261215-8210-4ae8-98fd-4a11731d8250/sold
