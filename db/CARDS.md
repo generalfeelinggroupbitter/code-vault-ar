@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531789 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531873 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103791,9 +103791,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-05-03 at $62
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Yveltal Break #34
-`yveltal-break-japanese-cruel-traitor-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/25cfea41-a3f4-473a-9967-83ab7fff9dad/sold
+`yveltal-break-japanese-cruel-traitor-1st-edition-34` · checked 2026-12-23 · https://alt.xyz/itm/25cfea41-a3f4-473a-9967-83ab7fff9dad/sold, https://alt.xyz/itm/ea892a1d-1c1d-49ac-8054-8147a4e31759/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $141
+- **PSA 10**: 15 sales, newest 2026-10-23 at $141
+- **PSA 9**: 3 sales, newest 2026-10-03 at $17
+- **PSA 8**: 2 sales, newest 2026-02-27 at $20
+- **CGC 10**: 10 sales, newest 2026-10-18 at $80
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $18
+- **CGC 9**: 3 sales, newest 2026-07-26 at $12
+- **CGC 8**: 1 sale, newest 2026-05-24 at $12
+- **CGC Pristine 10**: 11 sales, newest 2026-12-06 at $47
 
 ## 2016 Pokémon Cruel Traitor Xy11 Japanese Ultra Rare 1st Edition Gardevoir Ex #059
 `gardevoir-ex-japanese-cruel-traitor-xy11-1st-edition-59` · checked 2026-12-23 · https://alt.xyz/itm/4eea30d2-bbed-4622-bd7a-70c5f720af14/sold, https://alt.xyz/itm/1e0d50fa-3174-44c5-a72e-7c216d1264a7/sold
@@ -105895,9 +105902,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-01 at $125
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Poliwag #23
-`poliwag-japanese-20th-anniversary-collection-23` · checked 2026-12-22 · https://alt.xyz/itm/838b7238-f099-4257-8024-5a4db4f1c496/sold
+`poliwag-japanese-20th-anniversary-collection-23` · checked 2026-12-23 · https://alt.xyz/itm/838b7238-f099-4257-8024-5a4db4f1c496/sold, https://alt.xyz/itm/41962b37-2602-4b60-abf7-ade3898885d9/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $125
+- **PSA 10**: 16 sales, newest 2026-12-20 at $45
+- **PSA 9**: 10 sales, newest 2026-11-16 at $13
+- **CGC 10**: 5 sales, newest 2026-10-04 at $11
+- **CGC 9**: 3 sales, newest 2026-10-13 at $10
+- **CGC Pristine 10**: 8 sales, newest 2026-11-01 at $25
 
 ## 2016 Pokémon XY 20th Anniversary Japanese 1st Edition Holo Nidoking #43
 `nidoking-japanese-20th-anniversary-1st-edition-holo-43` · checked 2026-12-23 · https://alt.xyz/itm/325c4813-ee0c-478b-bbc0-b314496a2e7c/sold, https://alt.xyz/itm/f90e9e1d-0ad2-4de8-a304-cd17d237eebf/sold

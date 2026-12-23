@@ -13393,3 +13393,5 @@ jirachi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-26 |
 mega-pidgeot-ex-evolutions-65 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 34 grades
 machamp-japanese-20th-anniversary-collection-1st-edition-holo-57 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 23 grades
 xerneas-japanese-break-mythical-legendary-dream-shine-collection-32 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 12 grades
+poliwag-japanese-20th-anniversary-collection-23 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 9 grades
+yveltal-break-japanese-cruel-traitor-1st-edition-34 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 10 grades
