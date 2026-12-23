@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530882 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530931 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102884,9 +102884,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-18 at $31
 
 ## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition M Alakazam Ex #24
-`m-alakazam-ex-japanese-awakening-psychic-king-xy10-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/7619c144-3f68-4a66-83a6-9ad5c4a8f60a/sold
+`m-alakazam-ex-japanese-awakening-psychic-king-xy10-1st-edition-24` · checked 2026-12-23 · https://alt.xyz/itm/7619c144-3f68-4a66-83a6-9ad5c4a8f60a/sold, https://alt.xyz/itm/64d55859-ff45-4a73-b238-2653e162ff35/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $156
+- **PSA 10**: 15 sales, newest 2026-11-29 at $156
+- **PSA 9**: 8 sales, newest 2026-12-20 at $26
+- **PSA 6**: 1 sale, newest 2025-05-05 at $15
+- **PSA 5**: 1 sale, newest 2024-05-02 at $9
+- **CGC 10**: 4 sales, newest 2025-11-08 at $110
+- **CGC 8.5**: 1 sale, newest 2026-10-13 at $55
+- **CGC 8**: 1 sale, newest 2026-03-29 at $13
 
 ## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition Super Rare Altaria Ex #86
 `altaria-ex-japanese-awakening-psychic-king-xy10-1st-edition-86` · checked 2026-12-23 · https://alt.xyz/itm/8dfddee5-e99f-4302-9127-43ca0d7c62d8/sold, https://alt.xyz/itm/e043a892-31f6-427d-9450-440cc1033f19/sold
@@ -107869,11 +107875,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-11 at $19
 
 ## 2016 Pokémon XY Breakpoint Pokémon League-3rd Place Greninja #40
-`greninja-breakpoint-40` · checked 2026-12-22 · https://alt.xyz/itm/c04fce45-28cb-4279-b0a9-a91870e968e9/sold
+`greninja-breakpoint-40` · checked 2026-12-23 · https://alt.xyz/itm/c04fce45-28cb-4279-b0a9-a91870e968e9/sold, https://alt.xyz/itm/ae26f657-b032-4580-9e5f-189216114ed4/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-08 at $131
-- **PSA 7**: 1 sale, newest 2026-10-12 at $172
-- **PSA 6**: 1 sale, newest 2026-11-18 at $118
+- **PSA 10**: 2 sales, newest 2026-06-04 at $699
+- **PSA 9**: 4 sales, newest 2026-11-18 at $50
+- **PSA 8**: 4 sales, newest 2026-12-21 at $50
+- **PSA 7**: 1 sale, newest 2026-10-24 at $41
+- **PSA 6**: 2 sales, newest 2025-10-09 at $25
+- **PSA 5**: 1 sale, newest 2026-05-24 at $9
+- **PSA 1**: 1 sale, newest 2026-10-18 at $66
+- **CGC 10**: 1 sale, newest 2026-08-09 at $25
+- **CGC 9.5**: 2 sales, newest 2026-11-05 at $20
+- **CGC 9**: 1 sale, newest 2026-11-10 at $40
+- **CGC 8**: 2 sales, newest 2026-09-07 at $5
+- **CGC 7**: 1 sale, newest 2025-05-12 at $13
+- **BGS 9.5**: 2 sales, newest 2026-05-21 at $52
+- **CGC 7.5**: 1 sale, newest 2024-10-11 at $5
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $6
 
 ## 2016 Pokémon XY Breakpoint Raticate Break #89
 `raticate-break-breakpoint-89` · checked 2026-12-23 · https://alt.xyz/itm/2510da30-b4ce-4950-84bc-258e74704396/sold, https://alt.xyz/itm/bb28b5f4-47bf-40ea-9d7e-7cc2b74d0069/sold
