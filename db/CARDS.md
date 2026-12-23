@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527616 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527757 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107069,10 +107069,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 4.5**: 1 sale, newest 2026-10-15 at $1,500
 
 ## 2016 Pokémon XY Breakpoint All Night Party #96
-`all-night-party-breakpoint-96` · checked 2026-12-22 · https://alt.xyz/itm/00fa3915-efee-48eb-9b21-15f9a2023595/sold
+`all-night-party-breakpoint-96` · checked 2026-12-23 · https://alt.xyz/itm/00fa3915-efee-48eb-9b21-15f9a2023595/sold, https://alt.xyz/itm/16592403-98d4-4c02-9473-c481a84b8c11/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-24 at $153
-- **PSA 8**: 2 sales, newest 2026-11-19 at $260
+- **PSA 10**: 1 sale, newest 2024-11-17 at $171
+- **PSA 9**: 11 sales, newest 2026-12-20 at $96
+- **PSA 8**: 15 sales, newest 2026-11-19 at $260
+- **PSA 7**: 3 sales, newest 2026-05-12 at $40
+- **CGC 10**: 1 sale, newest 2026-11-08 at $92
+- **CGC 9.5**: 3 sales, newest 2025-11-28 at $15
+- **CGC 9**: 6 sales, newest 2026-09-11 at $40
+- **CGC 8.5**: 5 sales, newest 2026-09-03 at $15
+- **CGC 8**: 3 sales, newest 2026-05-27 at $18
+- **CGC 4.5**: 1 sale, newest 2026-09-13 at $11
+- **CGC 6**: 1 sale, newest 2026-11-22 at $8
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $10
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $13
+- **CGC Authentic**: 4 sales, newest 2026-08-28 at $22
 
 ## 2016 Pokémon XY Breakpoint Cosmos Sun & Moon Guardians Rising Blister Suicune-Holo #30
 `suicune-holo-breakpoint-cosmos-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/ec6dba87-efbe-426c-b044-f889ed709d68/sold, https://alt.xyz/itm/bcd544e7-7bed-4b69-9e4b-2eae9bfd66dc/sold
@@ -110471,10 +110483,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-11-17 at $61
 
 ## 2016 Pokémon XY Generations Holo Diancie #RC22
-`diancie-generations-holo-rc22` · checked 2026-12-22 · https://alt.xyz/itm/85843c4e-6439-41bc-9ab8-84d21ed2b37c/sold
+`diancie-generations-holo-rc22` · checked 2026-12-23 · https://alt.xyz/itm/85843c4e-6439-41bc-9ab8-84d21ed2b37c/sold, https://alt.xyz/itm/3884965d-57a0-4bd8-b4d1-dbc22bd53603/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-09 at $140
+- **PSA 10**: 15 sales, newest 2026-06-01 at $1,000
+- **PSA 9**: 14 sales, newest 2026-11-15 at $62
+- **PSA 8**: 16 sales, newest 2026-11-29 at $20
+- **PSA 7**: 7 sales, newest 2026-10-20 at $35
+- **PSA 6**: 1 sale, newest 2026-04-30 at $11
+- **PSA 5**: 2 sales, newest 2026-11-13 at $14
+- **PSA 1**: 1 sale, newest 2026-06-30 at $40
 - **CGC 10**: 2 sales, newest 2026-10-07 at $260
+- **CGC 9**: 10 sales, newest 2026-12-14 at $34
+- **CGC 8.5**: 5 sales, newest 2026-11-12 at $13
+- **CGC 8**: 11 sales, newest 2026-11-12 at $12
+- **CGC 7**: 2 sales, newest 2025-03-10 at $10
+- **CGC 6**: 1 sale, newest 2026-05-24 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-04-11 at $350
+- **PSA 8.5**: 2 sales, newest 2024-07-10 at $7
 
 ## 2016 Pokémon XY Generations Holo M Charizard Ex #12
 `m-charizard-ex-generations-holo-12` · checked 2026-12-23 · https://alt.xyz/itm/e0003eaf-a1e4-4d00-8a3e-a1ab5fbd327d/sold, https://alt.xyz/itm/f69ad98d-4b24-40e0-b840-126e211ebad1/sold
