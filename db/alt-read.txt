@@ -13306,3 +13306,5 @@ rayquaza-japanese-rockruff-full-power-deck-10 | ONEREAD-DONE | 2026-12-23 | repl
 evolutions-usa-inc-pack | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 5 grades
 giratina-ex-japanese-break-premium-champion-pack-holo-91 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 14 grades
 mewtwo-spirit-link-japanese-break-premium-champion-pack-114 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 7 grades
+keldeo-japanese-mythical-legendary-dream-shine-collection-cp5-1st-edition-14 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 18 grades
+primal-groudon-ex-japanese-73 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades

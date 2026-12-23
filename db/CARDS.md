@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527074 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527138 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103190,9 +103190,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $444
 
 ## 2016 Mythical & Legendary Dream Shine Collection - Cp5 Japanese 1st Edition Keldeo #14
-`keldeo-japanese-mythical-legendary-dream-shine-collection-cp5-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/d081bedc-acfd-4971-a109-386dee582708/sold
+`keldeo-japanese-mythical-legendary-dream-shine-collection-cp5-1st-edition-14` · checked 2026-12-23 · https://alt.xyz/itm/d081bedc-acfd-4971-a109-386dee582708/sold, https://alt.xyz/itm/810ad628-2471-4f87-82f2-53ee940d53d9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $160
+- **PSA 10**: 15 sales, newest 2026-12-12 at $163
+- **PSA 9**: 16 sales, newest 2026-11-17 at $59
+- **PSA 8**: 6 sales, newest 2026-10-18 at $30
+- **PSA 7**: 2 sales, newest 2026-03-06 at $50
+- **PSA 6**: 1 sale, newest 2026-01-18 at $13
+- **CGC 10**: 4 sales, newest 2026-05-25 at $95
+- **CGC 8.5**: 1 sale, newest 2026-02-22 at $17
+- **BGS 9.5**: 4 sales, newest 2026-05-04 at $46
+- **BGS 9**: 1 sale, newest 2025-06-17 at $18
+- **BGS 6.5**: 1 sale, newest 2026-07-26 at $40
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-11-15 at $109
 
 ## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Chikorita #1
 `chikorita-japanese-pok-kyun-collection-cp3-1st-edition-holo-1` · checked 2026-12-22 · https://alt.xyz/itm/bb1efe62-3444-4dea-a268-4c56002d2601/sold
@@ -104130,10 +104141,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-14 at $250
 
 ## 2016 Pokémon Japanese Premium Champion Pack Primal Groudon Ex #73
-`primal-groudon-ex-japanese-73` · checked 2026-12-22 · https://alt.xyz/itm/9d5cddb2-5fcd-4abb-a606-fa91af84af9f/sold
+`primal-groudon-ex-japanese-73` · checked 2026-12-23 · https://alt.xyz/itm/9d5cddb2-5fcd-4abb-a606-fa91af84af9f/sold, https://alt.xyz/itm/c0225812-e602-45ad-80e0-51bb40617db5/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-19 at $178
-- **PSA 9**: 2 sales, newest 2026-11-14 at $135
+- **PSA 10**: 16 sales, newest 2026-12-22 at $230
+- **PSA 9**: 7 sales, newest 2026-11-14 at $135
+- **PSA 8**: 2 sales, newest 2026-09-20 at $85
+- **CGC 10**: 4 sales, newest 2025-09-12 at $160
+- **CGC 7**: 3 sales, newest 2025-01-26 at $17
+- **CGC Pristine 10**: 3 sales, newest 2026-06-14 at $200
 
 ## 2016 Pokémon Japanese Sun & Moon Collection Sun Arcanine-Holo #10
 `arcanine-holo-japanese-collection-holo-10` · checked 2026-12-23 · https://alt.xyz/itm/1e9c9909-da33-427f-bd05-114c44fb6416/sold, https://alt.xyz/itm/e1e88320-df60-4a75-b08c-7ca91ee98f2f/sold
