@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528672 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528774 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103826,11 +103826,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 7 sales, newest 2026-11-15 at $2,130
 
 ## 2016 Pokémon Expansion 20th Anniversary Korean Holo Charizard #11
-`charizard-expansion-20th-anniversary-korean-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/ad10726d-e887-49c4-803b-92d7129237a4/sold
+`charizard-expansion-20th-anniversary-korean-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/ad10726d-e887-49c4-803b-92d7129237a4/sold, https://alt.xyz/itm/481fa3ab-8114-4b8a-be80-ad6821565efd/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $248
-- **PSA 9**: 6 sales, newest 2026-11-29 at $173
-- **PSA 8**: 1 sale, newest 2026-09-26 at $139
+- **PSA 10**: 15 sales, newest 2026-11-29 at $537
+- **PSA 9**: 15 sales, newest 2026-11-30 at $103
+- **PSA 8**: 14 sales, newest 2026-09-26 at $139
+- **PSA 7**: 4 sales, newest 2025-02-27 at $50
+- **PSA 6**: 2 sales, newest 2025-10-06 at $55
+- **PSA 5**: 1 sale, newest 2026-02-16 at $46
+- **PSA 4**: 2 sales, newest 2026-06-04 at $350
+- **PSA 2**: 1 sale, newest 2025-02-10 at $50
+- **CGC 10**: 2 sales, newest 2026-05-24 at $384
+- **CGC 9**: 2 sales, newest 2026-10-18 at $77
+- **CGC 8.5**: 1 sale, newest 2023-10-08 at $41
+- **BGS 9.5**: 3 sales, newest 2026-05-03 at $425
+- **BGS 9**: 2 sales, newest 2025-09-25 at $58
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $720
+- **PSA Authentic**: 1 sale, newest 2023-02-12 at $677
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Blastoise Ex #92
 `blastoise-ex-japanese-expansion-pack-20th-anniversary-1st-edition-92` · checked 2026-12-23 · https://alt.xyz/itm/d1f5d4f0-14e7-4d55-9ff3-63e37b09c7bf/sold, https://alt.xyz/itm/94bcdd88-05b1-4055-b376-9488b14735c7/sold
@@ -111628,9 +111640,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 15 sales, newest 2026-11-24 at $120
 
 ## 2016 Pokémon XY Pokeyun Collection Japanese 1st Edition Charmeleon #004
-`charmeleon-japanese-pokeyun-collection-1st-edition-4` · checked 2026-12-22 · https://alt.xyz/itm/d92dcad4-a8e8-4950-b6b7-06ba65d6f251/sold
+`charmeleon-japanese-pokeyun-collection-1st-edition-4` · checked 2026-12-23 · https://alt.xyz/itm/d92dcad4-a8e8-4950-b6b7-06ba65d6f251/sold, https://alt.xyz/itm/62261215-8210-4ae8-98fd-4a11731d8250/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $121
+- **PSA 10**: 16 sales, newest 2026-12-13 at $150
+- **PSA 9**: 13 sales, newest 2026-12-21 at $29
+- **PSA 8**: 16 sales, newest 2026-11-29 at $26
+- **PSA 7**: 2 sales, newest 2025-03-15 at $9
+- **PSA 6**: 6 sales, newest 2026-09-02 at $55
+- **PSA 5**: 3 sales, newest 2023-01-29 at $14
+- **BGS 10**: 1 sale, newest 2025-10-19 at $63
+- **BGS 9.5**: 1 sale, newest 2024-06-16 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $210
 
 ## 2016 Pokémon XY Pokémon Center Pack Purchase Japanese Mega Rayquaza Ex #272XYP
 `mega-rayquaza-ex-japanese-center-pack-purchase-272` · checked 2026-12-23 · https://alt.xyz/itm/e0a24cc6-3287-4679-98ff-ae1b95df5749/sold, https://alt.xyz/itm/4607af00-f6e2-49e2-be4f-9122755bc809/sold
