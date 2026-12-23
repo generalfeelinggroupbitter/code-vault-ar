@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528366 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528441 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -111611,9 +111611,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-07-19 at $42
 
 ## 2016 Pokémon XY Promo 20th Anniversary Festa Battle Gym Badge Misty #XYP
-`gym-badge-misty-promo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/f26b0c15-60c7-49be-9684-33279c95dded/sold
+`gym-badge-misty-promo-xyp` · checked 2026-12-23 · https://alt.xyz/itm/f26b0c15-60c7-49be-9684-33279c95dded/sold, https://alt.xyz/itm/87ae52a6-29ae-412f-8f47-7cf9d3f7c4bb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $250
+- **PSA 10**: 16 sales, newest 2026-12-14 at $250
+- **PSA 9**: 16 sales, newest 2026-11-10 at $68
+- **PSA 8**: 5 sales, newest 2026-05-11 at $84
 
 ## 2016 Pokémon XY Promo 20th Anniversary Festa Participation Prize Japanese Holo Pikachu #279
 `pikachu-japanese-20th-anniversary-festa-participation-prize-promo-holo-279` · checked 2026-12-23 · https://alt.xyz/itm/334a89a7-595a-440a-9c15-e76dd3de274d/sold, https://alt.xyz/itm/561eb7a4-ec10-4006-9298-5d1799f4ea7f/sold
@@ -111829,9 +111831,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-19 at $22
 
 ## 2016 Pokémon XY Promo Japanese Water Psychic Battle Strength Set Vaporeon Ex #194XYP
-`vaporeon-ex-japanese-promo-194` · checked 2026-12-22 · https://alt.xyz/itm/f508b81a-7ec9-40f7-9d5d-e377bbbe31ee/sold
+`vaporeon-ex-japanese-promo-194` · checked 2026-12-23 · https://alt.xyz/itm/f508b81a-7ec9-40f7-9d5d-e377bbbe31ee/sold, https://alt.xyz/itm/ca904fb2-2e4c-4e54-bfa9-f7516843881f/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $252
+- **PSA 10**: 16 sales, newest 2026-12-16 at $252
+- **PSA 9**: 16 sales, newest 2026-11-21 at $76
+- **PSA 8**: 2 sales, newest 2025-05-22 at $13
+- **CGC 10**: 3 sales, newest 2026-05-03 at $36
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $16
+- **CGC Pristine 10**: 6 sales, newest 2026-09-27 at $132
+- **Factory Sealed**: 1 sale, newest 2026-11-18 at $199
 
 ## 2016 Pokémon XY Promo Mega Charizard Y Special Box Japanese Poncho Wearing Pikachu #208
 `poncho-wearing-pikachu-japanese-mega-charizard-special-box-promo-208` · checked 2026-12-23 · https://alt.xyz/itm/ffd62de7-2efa-4f99-8126-a477126a9dea/sold, https://alt.xyz/itm/48ab41f3-7e96-4b6a-a2b0-55ae4a3116ad/sold
