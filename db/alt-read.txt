@@ -13270,3 +13270,5 @@ electabuzz-evolutions-promo-cosmos-holo-41 | ONEREAD-DONE | 2026-12-23 | replace
 espeon-gx-japanese-collection-62 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
 king-of-spades-playing-cards-maiko-pikachu-okuge-pikachu | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 2 grades
 ace-of-diamonds-japanese-mario-pikachu-deck | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 3 grades
+m-blastoise-ex-evolutions-22 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 236 from Alt; pop 43 grades
+celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 21 grades

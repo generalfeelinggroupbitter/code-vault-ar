@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 525483 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 525762 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104360,9 +104360,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-06 at $168
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Celebi #1
-`celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-1` · checked 2026-12-22 · https://alt.xyz/itm/bbbc323d-1ed0-4582-9f63-85c1025aefc0/sold
+`celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-1` · checked 2026-12-23 · https://alt.xyz/itm/bbbc323d-1ed0-4582-9f63-85c1025aefc0/sold, https://alt.xyz/itm/c8372fc7-77bd-488b-b6a7-8dd00d794ced/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-08 at $180
+- **PSA 10**: 14 sales, newest 2026-12-08 at $180
+- **PSA 9**: 16 sales, newest 2026-11-03 at $100
+- **PSA 8**: 6 sales, newest 2026-10-13 at $56
+- **PSA 7**: 2 sales, newest 2025-12-04 at $16
+- **PSA 6**: 1 sale, newest 2026-10-31 at $25
+- **PSA 1**: 1 sale, newest 2026-10-25 at $92
+- **CGC 10**: 7 sales, newest 2026-03-15 at $52
+- **CGC 9.5**: 3 sales, newest 2026-01-26 at $27
+- **CGC 9**: 4 sales, newest 2026-09-05 at $10
+- **CGC 8.5**: 4 sales, newest 2026-11-03 at $42
+- **CGC 8**: 1 sale, newest 2026-10-11 at $20
+- **BGS 9.5**: 1 sale, newest 2026-04-26 at $98
+- **CGC Authentic**: 1 sale, newest 2026-06-22 at $19
+- **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $250
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Jirachi #026
 `jirachi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/c8439aa5-e2a1-4e3d-8df0-57e35148cb5c/sold
@@ -108222,10 +108235,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 6 sales, newest 2026-08-09 at $24
 
 ## 2016 Pokémon XY Evolutions M Blastoise Ex #22
-`m-blastoise-ex-evolutions-22` · checked 2026-12-22 · https://alt.xyz/itm/47e439ae-f29f-49f1-a549-e9982de86043/sold
+`m-blastoise-ex-evolutions-22` · checked 2026-12-23 · https://alt.xyz/itm/47e439ae-f29f-49f1-a549-e9982de86043/sold, https://alt.xyz/itm/0b7a0c2d-7ed1-4dbd-9ad1-8eedc6ce0be5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $174
-- **CGC 10**: 1 sale, newest 2026-11-01 at $150
+- **PSA 10**: 14 sales, newest 2026-12-20 at $200
+- **PSA 9**: 16 sales, newest 2026-12-16 at $53
+- **PSA 8**: 15 sales, newest 2026-12-10 at $49
+- **PSA 7**: 15 sales, newest 2026-11-25 at $24
+- **PSA 6**: 16 sales, newest 2026-12-13 at $25
+- **PSA 5**: 15 sales, newest 2026-11-12 at $12
+- **PSA 4**: 3 sales, newest 2026-04-21 at $22
+- **PSA 3**: 2 sales, newest 2026-05-07 at $16
+- **PSA 2**: 1 sale, newest 2026-10-31 at $13
+- **PSA 1**: 2 sales, newest 2026-10-18 at $75
+- **CGC 10**: 14 sales, newest 2026-11-01 at $150
+- **CGC 9.5**: 5 sales, newest 2025-07-27 at $70
+- **CGC 9**: 16 sales, newest 2026-12-20 at $18
+- **CGC 8.5**: 14 sales, newest 2026-12-03 at $27
+- **CGC 8**: 14 sales, newest 2026-12-12 at $25
+- **CGC 7**: 3 sales, newest 2026-11-17 at $35
+- **BGS 10**: 2 sales, newest 2021-09-19 at $150
+- **BGS 9.5**: 11 sales, newest 2026-11-05 at $68
+- **BGS 9**: 7 sales, newest 2026-10-30 at $36
+- **BGS 8.5**: 5 sales, newest 2026-01-21 at $21
+- **BGS 3**: 1 sale, newest 2025-06-08 at $19
+- **BGS 7**: 1 sale, newest 2022-09-11 at $14
+- **CGC 1**: 1 sale, newest 2026-07-05 at $37
+- **CGC 4.5**: 3 sales, newest 2026-12-19 at $22
+- **CGC 5**: 2 sales, newest 2025-10-19 at $28
+- **CGC 6**: 1 sale, newest 2025-04-10 at $13
+- **CGC 6.5**: 1 sale, newest 2026-12-08 at $16
+- **CGC 7.5**: 10 sales, newest 2026-11-16 at $30
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $7
+- **CGC Pristine 10**: 11 sales, newest 2026-11-08 at $250
+- **SGC 10**: 4 sales, newest 2024-04-26 at $20
+- **SGC 6**: 1 sale, newest 2023-07-03 at $11
+- **SGC 8**: 1 sale, newest 2023-05-13 at $5
+- **SGC 9**: 4 sales, newest 2023-07-02 at $16
+- **SGC 9.5**: 3 sales, newest 2024-08-01 at $28
 
 ## 2016 Pokémon XY Evolutions M Charizard Ex #101
 `m-charizard-ex-evolutions-101` · checked 2026-12-23 · https://alt.xyz/itm/9b0acc00-5379-498f-b82f-2e2ba379f07d/sold, https://alt.xyz/itm/5e3beff7-a33b-4b53-8fb0-7a915e6ab58c/sold
