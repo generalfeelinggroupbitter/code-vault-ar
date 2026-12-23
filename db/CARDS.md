@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520309 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520409 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104397,10 +104397,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-21 at $288
 
 ## 2016 Pokémon Starter Pack Japanese Pikachu #18
-`pikachu-japanese-starter-pack-18` · checked 2026-12-22 · https://alt.xyz/itm/72c147b1-b569-421a-9ebd-18a4f27a5356/sold
+`pikachu-japanese-starter-pack-18` · checked 2026-12-23 · https://alt.xyz/itm/72c147b1-b569-421a-9ebd-18a4f27a5356/sold, https://alt.xyz/itm/4de2f6d3-62fa-4e4d-b92e-1a216d7d5cb3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-16 at $405
-- **PSA 9**: 5 sales, newest 2026-11-07 at $160
+- **PSA 10**: 16 sales, newest 2026-12-16 at $405
+- **PSA 9**: 13 sales, newest 2026-11-29 at $81
+- **PSA 8**: 2 sales, newest 2026-10-20 at $86
+- **CGC 10**: 2 sales, newest 2026-03-29 at $168
+- **CGC 9**: 1 sale, newest 2026-07-23 at $148
+- **BGS 9.5**: 1 sale, newest 2025-06-25 at $128
+- **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $203
 
 ## 2016 Pokémon Starter Pack Japanese Snorlax #47
 `snorlax-japanese-starter-pack-47` · checked 2026-12-22 · https://alt.xyz/itm/260bd252-b045-47b2-92a4-eeba6935957c/sold
@@ -108206,9 +108211,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-19 at $13
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Beedrill #7
-`beedrill-evolutions-reverse-holo-7` · checked 2026-12-22 · https://alt.xyz/itm/8b7c0417-4731-4fd7-a006-17c908a5ed1d/sold
+`beedrill-evolutions-reverse-holo-7` · checked 2026-12-23 · https://alt.xyz/itm/8b7c0417-4731-4fd7-a006-17c908a5ed1d/sold, https://alt.xyz/itm/181729cd-dad4-462a-bb7c-0fbe5ccd4a42/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-05 at $560
+- **PSA 10**: 16 sales, newest 2026-10-05 at $560
+- **PSA 9**: 15 sales, newest 2026-12-17 at $25
+- **PSA 8**: 15 sales, newest 2026-12-05 at $21
+- **PSA 7**: 1 sale, newest 2022-09-04 at $7
+- **PSA 6**: 5 sales, newest 2026-09-20 at $11
+- **CGC 10**: 4 sales, newest 2026-08-28 at $50
+- **CGC 9.5**: 4 sales, newest 2026-12-06 at $26
+- **CGC 9**: 7 sales, newest 2026-12-07 at $22
+- **CGC 8.5**: 4 sales, newest 2026-11-07 at $11
+- **CGC 8**: 4 sales, newest 2026-10-03 at $58
+- **CGC 7.5**: 1 sale, newest 2025-10-19 at $9
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Chansey #70
 `chansey-evolutions-reverse-holo-70` · checked 2026-12-23 · https://alt.xyz/itm/a12bba8e-69c5-4b90-8277-eda8971b6196/sold, https://alt.xyz/itm/ae557043-54f0-4760-a813-f260726a5751/sold
