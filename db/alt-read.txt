@@ -13397,3 +13397,5 @@ poliwag-japanese-20th-anniversary-collection-23 | ONEREAD-DONE | 2026-12-23 | re
 yveltal-break-japanese-cruel-traitor-1st-edition-34 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 10 grades
 beedrill-spirit-link-japanese-break-premium-champion-pack-113 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades
 moltres-japanese-awakening-psychic-king-1st-edition-8 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
+blastoise-ex-japanese-starter-pack-73 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+froslass-japanese-break-pokekyun-collection-1st-edition-9 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 16 grades
