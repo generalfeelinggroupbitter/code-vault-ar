@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 523446 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 523589 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103319,9 +103319,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-09-28 at $198
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Genesect Ex #83
-`genesect-ex-japanese-awakening-psychic-king-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/a04e066e-feb4-419e-a795-4d9cdbd134eb/sold
+`genesect-ex-japanese-awakening-psychic-king-1st-edition-83` · checked 2026-12-23 · https://alt.xyz/itm/a04e066e-feb4-419e-a795-4d9cdbd134eb/sold, https://alt.xyz/itm/b7797f1f-3aba-4dee-b3a1-8978239ab95b/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-21 at $257
+- **PSA 10**: 16 sales, newest 2026-12-21 at $257
+- **PSA 9**: 11 sales, newest 2026-12-03 at $70
+- **PSA 8**: 1 sale, newest 2026-05-10 at $55
+- **CGC 10**: 1 sale, newest 2026-12-13 at $72
+- **BGS 10**: 1 sale, newest 2026-02-26 at $350
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Lugia #058
 `lugia-japanese-awakening-psychic-king-1st-edition-holo-58` · checked 2026-12-23 · https://alt.xyz/itm/0022036a-1516-4665-82de-5b50889ce1ac/sold, https://alt.xyz/itm/ce223ec5-f96c-430c-a281-3d110d75d788/sold
@@ -110064,10 +110068,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-15 at $150
 
 ## 2016 Pokémon XY Generations Radiant Collection Altaria #RC24
-`altaria-generations-radiant-collection-rc24` · checked 2026-12-22 · https://alt.xyz/itm/292c5635-a37e-4371-8cb5-53ecc5dfbac7/sold
+`altaria-generations-radiant-collection-rc24` · checked 2026-12-23 · https://alt.xyz/itm/292c5635-a37e-4371-8cb5-53ecc5dfbac7/sold, https://alt.xyz/itm/22a7a7f0-e0c8-45b9-be9e-b020cfc6ed85/sold
 
-- **PSA 9**: 8 sales, newest 2026-12-11 at $220
+- **PSA 10**: 11 sales, newest 2026-05-11 at $1,900
+- **PSA 9**: 16 sales, newest 2026-12-11 at $220
+- **PSA 8**: 15 sales, newest 2026-12-19 at $39
+- **PSA 7**: 16 sales, newest 2026-10-20 at $70
+- **PSA 6**: 14 sales, newest 2026-12-06 at $35
+- **PSA 1**: 1 sale, newest 2026-08-16 at $116
 - **CGC 10**: 2 sales, newest 2026-11-08 at $255
+- **CGC 9.5**: 1 sale, newest 2025-09-21 at $16
+- **CGC 9**: 15 sales, newest 2026-12-06 at $37
+- **CGC 8.5**: 15 sales, newest 2026-12-01 at $12
+- **CGC 8**: 11 sales, newest 2026-12-13 at $18
+- **CGC 7**: 1 sale, newest 2026-04-10 at $25
+- **BGS 9**: 1 sale, newest 2026-01-29 at $150
+- **CGC 5**: 1 sale, newest 2026-11-01 at $11
+- **CGC 6**: 1 sale, newest 2026-08-11 at $15
+- **CGC 7.5**: 4 sales, newest 2026-10-04 at $14
+- **CGC Authentic**: 4 sales, newest 2026-05-24 at $12
+- **PSA 7.5**: 1 sale, newest 2026-11-11 at $33
+- **PSA 8.5**: 1 sale, newest 2026-08-03 at $105
 
 ## 2016 Pokémon XY Generations Radiant Collection Charizard #RC5
 `charizard-generations-radiant-collection-rc5` · checked 2026-12-23 · https://alt.xyz/itm/da07b29b-f328-4519-b803-f1e9bfa13098/sold, https://alt.xyz/itm/342a150d-e4de-4680-9a5e-cecbb167bf21/sold

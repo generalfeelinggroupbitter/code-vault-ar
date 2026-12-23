@@ -13240,3 +13240,5 @@ charizard-japanese-pokekyun-collection-1st-edition-5 | ONEREAD-DONE | 2026-12-23
 nidoking-break-evolutions-46 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 30 grades
 volcanion-ex-japanese-fever-burst-fighter-1st-edition-59 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
 terrakion-star-promo-staff-prerelease-sm205 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 14 grades
+genesect-ex-japanese-awakening-psychic-king-1st-edition-83 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 10 grades
+altaria-generations-radiant-collection-rc24 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 27 grades
