@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529184 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529264 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105583,9 +105583,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-04 at $2,550
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Ninetales #16
-`ninetales-japanese-20th-anniversary-collection-1st-edition-16` · checked 2026-12-22 · https://alt.xyz/itm/64d21e00-0c03-4a24-970f-ca2e66affc22/sold
+`ninetales-japanese-20th-anniversary-collection-1st-edition-16` · checked 2026-12-23 · https://alt.xyz/itm/64d21e00-0c03-4a24-970f-ca2e66affc22/sold, https://alt.xyz/itm/a827a3b4-2eab-4096-b4b4-bf23a9c356ee/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $140
+- **PSA 10**: 13 sales, newest 2026-12-11 at $140
+- **PSA 9**: 5 sales, newest 2026-08-02 at $43
+- **PSA 8**: 3 sales, newest 2026-07-09 at $14
+- **PSA 7**: 1 sale, newest 2025-11-14 at $8
+- **CGC 10**: 4 sales, newest 2026-10-18 at $40
+- **BGS 9.5**: 1 sale, newest 2026-12-02 at $75
+- **CGC Pristine 10**: 6 sales, newest 2026-12-05 at $48
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Pidgeot Ex #96
 `pidgeot-ex-japanese-20th-anniversary-collection-1st-edition-96` · checked 2026-12-23 · https://alt.xyz/itm/fd560b4b-a035-4259-9695-6c1fdb010a6c/sold, https://alt.xyz/itm/30bbb84c-fc3b-4c06-998c-7c5f423ad7a1/sold
@@ -112869,9 +112875,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-01 at $121
 
 ## 2016 XY & XY Break Promo Japanese Gym Karen Night Battle Prize Karen #256
-`karen-japanese-break-promo-256` · checked 2026-12-22 · https://alt.xyz/itm/da6f0a40-2d3c-4ca3-8e3d-32e809b87334/sold
+`karen-japanese-break-promo-256` · checked 2026-12-23 · https://alt.xyz/itm/da6f0a40-2d3c-4ca3-8e3d-32e809b87334/sold, https://alt.xyz/itm/586de87d-7210-46e4-a793-bf133a418181/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $220
+- **PSA 10**: 15 sales, newest 2026-11-26 at $220
+- **PSA 9**: 16 sales, newest 2026-12-03 at $31
+- **PSA 8**: 1 sale, newest 2024-10-13 at $11
+- **PSA 7**: 1 sale, newest 2024-02-18 at $13
+- **CGC 10**: 10 sales, newest 2026-11-22 at $43
+- **CGC 9**: 1 sale, newest 2026-04-19 at $14
+- **CGC 8**: 2 sales, newest 2026-08-09 at $20
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $14
+- **CGC Pristine 10**: 6 sales, newest 2026-10-14 at $250
 
 ## 2016 XY & XY Break Promo Japanese Ho-Oh + Lugia Special Set Cyndaquil #223
 `cyndaquil-japanese-break-promo-223` · checked 2026-12-23 · https://alt.xyz/itm/823fff8e-e046-4990-b0f7-5ad2604762cc/sold, https://alt.xyz/itm/53f08822-0b42-4ef5-b50c-55fc1f7d4fde/sold

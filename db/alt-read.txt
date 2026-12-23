@@ -13350,3 +13350,5 @@ chikorita-japanese-pok-kyun-collection-cp3-1st-edition-holo-1 | ONEREAD-DONE | 2
 pidgeot-ex-japanese-20th-anniversary-collection-1st-edition-96 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades
 lucario-ex-cp-4-premium-champion-pack-74 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 9 grades
 volcanion-japanese-break-mythical-legendary-dream-shine-collection-9 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
+ninetales-japanese-20th-anniversary-collection-1st-edition-16 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 13 grades
+karen-japanese-break-promo-256 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 14 grades
