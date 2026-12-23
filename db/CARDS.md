@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528473 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528647 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105542,9 +105542,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-23 at $120
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Pikachu #033
-`pikachu-japanese-20th-anniversary-collection-1st-edition-33` · checked 2026-12-22 · https://alt.xyz/itm/2be690d0-48a5-4ea0-a947-40af23287028/sold
+`pikachu-japanese-20th-anniversary-collection-1st-edition-33` · checked 2026-12-23 · https://alt.xyz/itm/2be690d0-48a5-4ea0-a947-40af23287028/sold, https://alt.xyz/itm/cfee9655-ed66-4ee7-80c2-189ca537fd7e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $131
+- **PSA 10**: 13 sales, newest 2026-12-21 at $178
+- **PSA 9**: 16 sales, newest 2026-12-20 at $12
+- **PSA 8**: 14 sales, newest 2026-12-08 at $32
+- **PSA 7**: 6 sales, newest 2026-12-13 at $14
+- **PSA 5**: 1 sale, newest 2023-05-18 at $12
+- **CGC 10**: 13 sales, newest 2026-12-07 at $36
+- **CGC 9.5**: 14 sales, newest 2026-10-18 at $22
+- **CGC 9**: 16 sales, newest 2026-11-23 at $16
+- **CGC 8.5**: 9 sales, newest 2026-11-04 at $13
+- **CGC 8**: 3 sales, newest 2026-06-27 at $450
+- **CGC 7**: 1 sale, newest 2025-05-11 at $7
+- **BGS 10**: 15 sales, newest 2026-03-04 at $349
+- **BGS 9.5**: 16 sales, newest 2026-10-19 at $10
+- **BGS 9**: 2 sales, newest 2025-06-23 at $7
+- **BGS Black Label 10**: 2 sales, newest 2026-07-26 at $3,195
+- **CGC 5**: 1 sale, newest 2026-04-29 at $14
+- **CGC 7.5**: 5 sales, newest 2026-10-25 at $7
+- **CGC Authentic**: 4 sales, newest 2026-08-09 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $71
+- **PSA Authentic**: 4 sales, newest 2026-06-13 at $1,483
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Super Rare M Venusaur Ex #89
 `m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89` · checked 2026-12-23 · https://alt.xyz/itm/56bd6681-df24-4ba2-895e-4df0fb761303/sold, https://alt.xyz/itm/0a89100a-c695-4998-bc43-b1c48cbef398/sold
@@ -111402,9 +111421,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-16 at $1,708
 
 ## 2016 Pokémon XY Japanese Premium Champion Pack Wobbuffet Break #055
-`wobbuffet-break-japanese-55` · checked 2026-12-22 · https://alt.xyz/itm/4d113ef5-c3e3-4012-8287-51b757a6718c/sold
+`wobbuffet-break-japanese-55` · checked 2026-12-23 · https://alt.xyz/itm/4d113ef5-c3e3-4012-8287-51b757a6718c/sold, https://alt.xyz/itm/445a805a-d265-4cdb-b834-7dd8ef00beda/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-17 at $161
+- **PSA 10**: 16 sales, newest 2026-11-30 at $74
+- **PSA 9**: 5 sales, newest 2026-12-19 at $44
+- **CGC 10**: 2 sales, newest 2026-04-12 at $16
+- **CGC 7**: 1 sale, newest 2026-10-18 at $14
 
 ## 2016 Pokémon XY Japanese Promos Corocoro Ichiban! Mega Salamence Gym Battle M Salamence Ex #257XYP
 `m-salamence-ex-japanese-promo-257` · checked 2026-12-23 · https://alt.xyz/itm/4e63b243-3c10-48b7-a89c-c4d723631739/sold, https://alt.xyz/itm/37b96877-4480-4fb3-be68-6d940c9cfeac/sold
