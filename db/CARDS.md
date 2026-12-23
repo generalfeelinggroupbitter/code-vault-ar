@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524049 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524185 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104495,10 +104495,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-26 at $128
 
 ## 2016 Pokémon Premium Champion Pack Japanese M Mewtwo Ex #51
-`m-mewtwo-ex-japanese-premium-champion-pack-51` · checked 2026-12-22 · https://alt.xyz/itm/84407a6d-a557-4e85-9124-60899f0a5fb4/sold
+`m-mewtwo-ex-japanese-premium-champion-pack-51` · checked 2026-12-23 · https://alt.xyz/itm/84407a6d-a557-4e85-9124-60899f0a5fb4/sold, https://alt.xyz/itm/0bbd1db9-d37d-45e0-9151-3fb498569193/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-02 at $152
+- **PSA 10**: 16 sales, newest 2026-12-02 at $152
+- **PSA 9**: 7 sales, newest 2026-11-22 at $57
+- **PSA 8**: 3 sales, newest 2026-08-20 at $48
+- **PSA 7**: 1 sale, newest 2022-05-29 at $13
+- **PSA 5**: 1 sale, newest 2026-07-17 at $20
+- **CGC 10**: 1 sale, newest 2026-08-07 at $105
 - **BGS 10**: 2 sales, newest 2026-11-26 at $206
+- **CGC Pristine 10**: 3 sales, newest 2026-04-04 at $175
 
 ## 2016 Pokémon Premium Champion Pack Japanese M Rayquaza Ex #97
 `m-rayquaza-ex-japanese-premium-champion-pack-97` · checked 2026-12-22 · https://alt.xyz/itm/bfba4ebc-ad05-4aa8-a671-7073445cfd4c/sold
@@ -105209,11 +105215,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-14 at $150
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Mewtwo #49
-`mewtwo-japanese-20th-anniversary-collection-1st-edition-holo-49` · checked 2026-12-22 · https://alt.xyz/itm/85ed4978-e516-45f5-bb6a-1ffa776519f5/sold
+`mewtwo-japanese-20th-anniversary-collection-1st-edition-holo-49` · checked 2026-12-23 · https://alt.xyz/itm/85ed4978-e516-45f5-bb6a-1ffa776519f5/sold, https://alt.xyz/itm/4be486ab-3f1f-4c0e-8b5d-1f0187e4093d/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $205
-- **PSA 8**: 1 sale, newest 2026-11-25 at $150
-- **BGS 10**: 1 sale, newest 2026-11-15 at $222
+- **PSA 9**: 15 sales, newest 2026-12-04 at $78
+- **PSA 8**: 16 sales, newest 2026-11-27 at $28
+- **PSA 5**: 1 sale, newest 2022-06-18 at $13
+- **CGC 10**: 16 sales, newest 2026-12-12 at $99
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $55
+- **CGC 9**: 6 sales, newest 2026-10-30 at $41
+- **CGC 8.5**: 3 sales, newest 2026-12-11 at $34
+- **CGC 8**: 6 sales, newest 2026-10-11 at $35
+- **CGC 7**: 1 sale, newest 2024-06-16 at $11
+- **BGS 10**: 13 sales, newest 2026-11-15 at $222
+- **BGS 9.5**: 13 sales, newest 2026-09-20 at $210
+- **BGS 9**: 1 sale, newest 2023-06-15 at $25
+- **BGS Black Label 10**: 4 sales, newest 2024-05-20 at $281
+- **CGC 7.5**: 2 sales, newest 2026-03-11 at $21
+- **CGC Authentic**: 1 sale, newest 2026-11-23 at $17
+- **CGC Pristine 10**: 15 sales, newest 2026-12-19 at $144
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Ninetales #15
 `ninetales-japanese-20th-anniversary-collection-1st-edition-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/dd6b8eeb-84e1-4263-a853-5d4ecf686668/sold

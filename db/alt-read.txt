@@ -13248,3 +13248,5 @@ m-charizard-ex-japanese-20th-anniversary-collection-1st-edition-13 | ONEREAD-DON
 totodile-japanese-promo-226 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 14 grades
 dragonite-ex-evolutions-72 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 212 from Alt; pop 35 grades
 imakunis-doduo-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-102 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 16 grades
+m-mewtwo-ex-japanese-premium-champion-pack-51 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 16 grades
+mewtwo-japanese-20th-anniversary-collection-1st-edition-holo-49 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 28 grades
