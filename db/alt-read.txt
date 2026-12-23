@@ -13387,3 +13387,5 @@ slowbro-spirit-link-20th-anniversary-special-pack-m-ex-surfing-pikachu-265 | ONE
 hydreigon-break-japanese-cruel-traitor-1st-edition-43 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
 suicune-japanese-break-mythical-legendary-dream-shine-collection-10 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 16 grades
 fletchling-japanese-pokekyun-collection-1st-edition-30 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 18 grades
+swirlix-japanese-break-pokekyun-collection-1st-edition-23 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 18 grades
+solgaleo-gx-japanese-collection-40 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades

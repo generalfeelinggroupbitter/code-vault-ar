@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531352 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531442 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103668,9 +103668,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-10-17 at $55
 
 ## 2016 Pokémon Collection Sun Japanese Solgaleo Gx #40
-`solgaleo-gx-japanese-collection-40` · checked 2026-12-22 · https://alt.xyz/itm/b4ece1e2-3662-48b4-8770-ea3986b4b900/sold
+`solgaleo-gx-japanese-collection-40` · checked 2026-12-23 · https://alt.xyz/itm/b4ece1e2-3662-48b4-8770-ea3986b4b900/sold, https://alt.xyz/itm/4cd32431-2e76-4173-8509-5289dc6cb638/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $127
+- **PSA 10**: 15 sales, newest 2026-10-19 at $151
+- **PSA 9**: 3 sales, newest 2025-06-01 at $16
+- **CGC 10**: 7 sales, newest 2026-10-25 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $26
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack Groudon Ex #72
 `groudon-ex-cp-4-premium-champion-pack-72` · checked 2026-12-23 · https://alt.xyz/itm/bdaac7c8-7765-49d7-aebf-d6f9f7e2b2ec/sold, https://alt.xyz/itm/e72a5dab-eeff-45a3-ad69-fb53309b16bf/sold
@@ -107276,9 +107279,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2026-08-12 at $10,356
 
 ## 2016 Pokémon XY Break Pokekyun Collection 1st Edition Japanese Swirlix #23
-`swirlix-japanese-break-pokekyun-collection-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/4d380b8f-f00a-4071-876a-78f4e23c3445/sold
+`swirlix-japanese-break-pokekyun-collection-1st-edition-23` · checked 2026-12-23 · https://alt.xyz/itm/4d380b8f-f00a-4071-876a-78f4e23c3445/sold, https://alt.xyz/itm/ea42fc01-9b68-46af-833d-7ed7e27ccc60/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $120
+- **PSA 10**: 15 sales, newest 2026-12-11 at $120
+- **PSA 9**: 15 sales, newest 2026-10-18 at $66
+- **PSA 8**: 4 sales, newest 2026-10-11 at $31
+- **PSA 4**: 1 sale, newest 2023-12-27 at $9
+- **CGC 10**: 15 sales, newest 2026-05-17 at $25
+- **CGC 9**: 1 sale, newest 2026-11-01 at $35
+- **CGC 7**: 1 sale, newest 2024-11-24 at $9
+- **BGS 9.5**: 2 sales, newest 2024-07-24 at $30
+- **CGC Pristine 10**: 15 sales, newest 2026-09-01 at $85
 
 ## 2016 Pokémon XY Break Pokekyun Collection Japanese 1st Edition Dedenne U #12
 `dedenne-u-japanese-break-pokekyun-collection-1st-edition-12` · checked 2026-12-23 · https://alt.xyz/itm/1a802c40-1605-4d65-9b17-7b6a4438264f/sold, https://alt.xyz/itm/007e0d1d-d3a0-4f76-a3e7-f05a789c8ba2/sold
