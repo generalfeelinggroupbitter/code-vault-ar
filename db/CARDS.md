@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522698 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522897 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103808,9 +103808,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $826
 
 ## 2016 Pokémon Fates Collide M Audino Ex #85
-`m-audino-ex-fates-collide-85` · checked 2026-12-22 · https://alt.xyz/itm/41c37dc8-595c-43b6-9ee2-6907763ccefb/sold
+`m-audino-ex-fates-collide-85` · checked 2026-12-23 · https://alt.xyz/itm/41c37dc8-595c-43b6-9ee2-6907763ccefb/sold, https://alt.xyz/itm/08111721-a2d6-4b82-a8e2-89e39fe78bda/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $143
+- **PSA 10**: 15 sales, newest 2026-12-06 at $143
+- **PSA 9**: 16 sales, newest 2026-12-12 at $60
+- **PSA 8**: 15 sales, newest 2026-12-05 at $13
+- **PSA 7**: 4 sales, newest 2026-11-02 at $21
+- **PSA 6**: 1 sale, newest 2026-12-20 at $25
+- **PSA 5**: 2 sales, newest 2024-01-12 at $7
+- **CGC 9**: 4 sales, newest 2026-09-06 at $8
+- **CGC 8.5**: 3 sales, newest 2026-09-02 at $10
+- **CGC 8**: 2 sales, newest 2026-02-01 at $13
+- **BGS 9**: 2 sales, newest 2026-02-11 at $12
+- **CGC 4.5**: 2 sales, newest 2026-09-12 at $19
+- **CGC Authentic**: 2 sales, newest 2025-11-30 at $7
 
 ## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Chandelure #27
 `chandelure-japanese-fever-burst-fighter-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/bc2f76e8-4fb6-4c9d-850a-a27ef9317860/sold
@@ -108151,9 +108162,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-21 at $133
 
 ## 2016 Pokémon XY Evolutions Machamp Break #60
-`machamp-break-evolutions-60` · checked 2026-12-22 · https://alt.xyz/itm/24c87413-5601-45d0-a375-c99422b9a40a/sold
+`machamp-break-evolutions-60` · checked 2026-12-23 · https://alt.xyz/itm/24c87413-5601-45d0-a375-c99422b9a40a/sold, https://alt.xyz/itm/1f40b268-9a79-4e40-a435-c6511c8f5b2e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $202
+- **PSA 9**: 15 sales, newest 2026-11-27 at $25
+- **PSA 8**: 16 sales, newest 2026-11-12 at $10
+- **PSA 7**: 16 sales, newest 2026-11-05 at $9
+- **PSA 6**: 7 sales, newest 2026-08-08 at $12
+- **PSA 5**: 2 sales, newest 2026-10-27 at $15
+- **CGC 10**: 16 sales, newest 2026-12-16 at $31
+- **CGC 9.5**: 3 sales, newest 2026-10-31 at $34
+- **CGC 9**: 16 sales, newest 2026-11-18 at $12
+- **CGC 8.5**: 12 sales, newest 2026-07-16 at $8
+- **CGC 8**: 8 sales, newest 2026-12-01 at $10
+- **BGS 9.5**: 2 sales, newest 2024-04-18 at $6
+- **BGS 9**: 2 sales, newest 2024-01-28 at $6
+- **CGC 5**: 1 sale, newest 2026-10-25 at $8
+- **CGC 6**: 1 sale, newest 2026-10-05 at $29
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $10
+- **CGC Authentic**: 5 sales, newest 2026-08-09 at $11
+- **CGC Pristine 10**: 10 sales, newest 2026-12-16 at $163
+- **PSA 8.5**: 1 sale, newest 2024-10-23 at $18
+- **SGC 10**: 2 sales, newest 2024-01-28 at $8
+- **SGC 4.5**: 1 sale, newest 2024-06-20 at $3
 
 ## 2016 Pokémon XY Evolutions Mega Pidgeot Ex #65
 `mega-pidgeot-ex-evolutions-65` · checked 2026-12-22 · https://alt.xyz/itm/a9f5c4e1-d1ac-44f3-8ce1-afcd981701ca/sold

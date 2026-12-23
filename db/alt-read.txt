@@ -13230,3 +13230,5 @@ sylveon-ex-pokekyun-collection-cp3-korean-holo-25 | ONEREAD-DONE | 2026-12-23 | 
 steelix-ex-japanese-fever-burst-fighter-1st-edition-56 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 4 grades
 electrode-evolutions-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
 exeggutor-japanese-20th-anniversary-collection-101 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 16 grades
+m-audino-ex-fates-collide-85 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 31 grades
+machamp-break-evolutions-60 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 31 grades
