@@ -13260,3 +13260,5 @@ jack-of-spades-playing-cards-maiko-pikachu-okuge-pikachu | ONEREAD-DONE | 2026-1
 m-venusaur-ex-evolutions-100 | ONEREAD-DONE | 2026-12-23 | replaced 20 sales (last 12 months + Alt's span per grade) with 260 from Alt; pop 41 grades
 poliwrath-evolutions-reverse-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 26 grades
 steelix-ex-steam-siege-67 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 32 grades
+gengar-spirit-link-japanese-break-premium-champion-pack-111 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 12 grades
+dedenne-u-japanese-break-pokekyun-collection-1st-edition-12 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 11 grades

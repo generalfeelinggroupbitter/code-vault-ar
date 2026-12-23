@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524839 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524899 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106737,10 +106737,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-11 at $120
 
 ## 2016 Pokémon XY Break Pokekyun Collection Japanese 1st Edition Dedenne U #12
-`dedenne-u-japanese-break-pokekyun-collection-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/1a802c40-1605-4d65-9b17-7b6a4438264f/sold
+`dedenne-u-japanese-break-pokekyun-collection-1st-edition-12` · checked 2026-12-23 · https://alt.xyz/itm/1a802c40-1605-4d65-9b17-7b6a4438264f/sold, https://alt.xyz/itm/007e0d1d-d3a0-4f76-a3e7-f05a789c8ba2/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $213
-- **BGS 10**: 1 sale, newest 2026-10-15 at $242
+- **PSA 9**: 15 sales, newest 2026-12-03 at $65
+- **PSA 8**: 10 sales, newest 2026-05-05 at $65
+- **PSA 7**: 2 sales, newest 2025-12-04 at $43
+- **PSA 5**: 1 sale, newest 2023-01-11 at $18
+- **BGS 10**: 4 sales, newest 2026-10-15 at $242
+- **BGS 9.5**: 3 sales, newest 2026-05-22 at $100
+- **SGC 10**: 1 sale, newest 2023-11-07 at $31
 
 ## 2016 Pokémon XY Break Pokekyun Collection Japanese 1st Edition Froslass #9
 `froslass-japanese-break-pokekyun-collection-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/9dc0e9d1-ae50-473d-8a8c-0ebcd0adf30a/sold
@@ -112246,9 +112252,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-12-19 at $135
 
 ## 2016 XY Break Premium Champion Pack Japanese Gengar Spirit Link #111
-`gengar-spirit-link-japanese-break-premium-champion-pack-111` · checked 2026-12-22 · https://alt.xyz/itm/65467f86-a0d9-40c0-b614-31399172883b/sold
+`gengar-spirit-link-japanese-break-premium-champion-pack-111` · checked 2026-12-23 · https://alt.xyz/itm/65467f86-a0d9-40c0-b614-31399172883b/sold, https://alt.xyz/itm/e487876c-fb14-4186-988f-133acbb73ddc/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $121
+- **PSA 10**: 16 sales, newest 2026-12-20 at $121
+- **PSA 9**: 8 sales, newest 2026-12-03 at $100
+- **PSA 8**: 2 sales, newest 2026-11-29 at $36
+- **PSA 5**: 1 sale, newest 2025-01-14 at $6
+- **CGC 10**: 1 sale, newest 2026-04-04 at $471
+- **CGC 8**: 1 sale, newest 2025-08-29 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $222
 
 ## 2016 XY Break Premium Champion Pack Japanese Mewtwo Spirit Link #114
 `mewtwo-spirit-link-japanese-break-premium-champion-pack-114` · checked 2026-12-22 · https://alt.xyz/itm/0bb79e45-8559-47cc-ac14-e43bd85a8a8b/sold
