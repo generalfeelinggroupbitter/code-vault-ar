@@ -13401,3 +13401,5 @@ blastoise-ex-japanese-starter-pack-73 | ONEREAD-DONE | 2026-12-23 | replaced 2 s
 froslass-japanese-break-pokekyun-collection-1st-edition-9 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 16 grades
 snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 17 grades
 arcanine-japanese-20th-anniversary-collection-18 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 13 grades
+onix-japanese-20th-anniversary-collection-59 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 10 grades
+nidoking-steam-siege-reverse-holo-45 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades

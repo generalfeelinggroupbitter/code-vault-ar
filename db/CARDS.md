@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 532097 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 532155 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105923,9 +105923,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-10 at $115
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Onix #59
-`onix-japanese-20th-anniversary-collection-59` · checked 2026-12-22 · https://alt.xyz/itm/e6b90680-8876-4d61-95b5-32915d9f41d0/sold
+`onix-japanese-20th-anniversary-collection-59` · checked 2026-12-23 · https://alt.xyz/itm/e6b90680-8876-4d61-95b5-32915d9f41d0/sold, https://alt.xyz/itm/200fb80e-2384-4070-96d9-206093a3bf69/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-01 at $125
+- **PSA 10**: 16 sales, newest 2026-11-23 at $36
+- **PSA 9**: 8 sales, newest 2026-04-08 at $14
+- **PSA 8**: 2 sales, newest 2026-05-25 at $20
+- **CGC 10**: 3 sales, newest 2026-09-21 at $20
+- **CGC 9**: 2 sales, newest 2026-09-27 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-09-13 at $55
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Poliwag #23
 `poliwag-japanese-20th-anniversary-collection-23` · checked 2026-12-23 · https://alt.xyz/itm/838b7238-f099-4257-8024-5a4db4f1c496/sold, https://alt.xyz/itm/41962b37-2602-4b60-abf7-ade3898885d9/sold
@@ -112950,9 +112955,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-06 at $16
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Nidoking #45
-`nidoking-steam-siege-reverse-holo-45` · checked 2026-12-22 · https://alt.xyz/itm/d612c754-67d6-49ad-96f1-60e4d7a15aac/sold
+`nidoking-steam-siege-reverse-holo-45` · checked 2026-12-23 · https://alt.xyz/itm/d612c754-67d6-49ad-96f1-60e4d7a15aac/sold, https://alt.xyz/itm/ddab328a-5f2a-4df0-9df5-954bb119cb0d/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-08 at $120
+- **PSA 10**: 6 sales, newest 2024-08-01 at $135
+- **PSA 9**: 12 sales, newest 2026-12-08 at $120
+- **PSA 8**: 2 sales, newest 2026-08-08 at $46
+- **CGC 7.5**: 1 sale, newest 2026-10-30 at $11
+- **CGC Authentic**: 1 sale, newest 2026-12-07 at $93
+- **SGC 9**: 1 sale, newest 2026-10-08 at $37
+- **SGC 9.5**: 2 sales, newest 2026-10-08 at $45
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Pyroar Break #24
 `pyroar-break-steam-siege-reverse-holo-24` · checked 2026-12-23 · https://alt.xyz/itm/eaa2d2cb-3ce5-41a1-9dc2-2e23ab9e5343/sold, https://alt.xyz/itm/7c4fcd27-c179-4147-8cfa-b3b5c2ffb1c0/sold
