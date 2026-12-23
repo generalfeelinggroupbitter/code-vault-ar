@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529846 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529955 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105467,10 +105467,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Authentic**: 4 sales, newest 2025-09-28 at $1,040
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Clefairy #61
-`clefairy-japanese-20th-anniversary-collection-1st-edition-holo-61` · checked 2026-12-22 · https://alt.xyz/itm/99653b5b-e158-4f30-95a6-108c862e1e09/sold
+`clefairy-japanese-20th-anniversary-collection-1st-edition-holo-61` · checked 2026-12-23 · https://alt.xyz/itm/99653b5b-e158-4f30-95a6-108c862e1e09/sold, https://alt.xyz/itm/6c95c042-67b2-4064-a77a-c797ec5b8964/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $121
-- **BGS 10**: 1 sale, newest 2026-09-28 at $120
+- **PSA 10**: 16 sales, newest 2026-12-21 at $95
+- **PSA 9**: 16 sales, newest 2026-11-12 at $18
+- **PSA 8**: 16 sales, newest 2026-12-06 at $19
+- **PSA 7**: 2 sales, newest 2025-05-31 at $10
+- **PSA 6**: 2 sales, newest 2025-11-14 at $9
+- **CGC 10**: 14 sales, newest 2026-12-16 at $34
+- **CGC 9**: 8 sales, newest 2026-11-08 at $13
+- **CGC 8.5**: 2 sales, newest 2026-07-24 at $20
+- **BGS 10**: 8 sales, newest 2026-09-28 at $120
+- **BGS 9.5**: 14 sales, newest 2025-03-30 at $25
+- **BGS 9**: 2 sales, newest 2026-09-13 at $129
+- **BGS Black Label 10**: 2 sales, newest 2025-03-07 at $173
+- **CGC Pristine 10**: 15 sales, newest 2026-09-20 at $85
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Gyarados #32
 `gyarados-japanese-20th-anniversary-collection-1st-edition-holo-32` · checked 2026-12-23 · https://alt.xyz/itm/0fe0a26e-4008-4207-a61d-d9ad1de3cfe3/sold, https://alt.xyz/itm/6beaab03-3bdd-4c0d-85e9-b58d86b28fab/sold
