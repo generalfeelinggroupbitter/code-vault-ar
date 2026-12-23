@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527262 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527357 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103575,9 +103575,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-04-18 at $1,075
 
 ## 2016 Pokémon Collection Sun and Moon Japanese Umbreon Gx #37
-`umbreon-gx-japanese-collection-37` · checked 2026-12-22 · https://alt.xyz/itm/4667603e-bfd6-4d8a-b196-e04191743ec0/sold
+`umbreon-gx-japanese-collection-37` · checked 2026-12-23 · https://alt.xyz/itm/4667603e-bfd6-4d8a-b196-e04191743ec0/sold, https://alt.xyz/itm/72ce9377-3f11-4466-b62c-6702d0f46d0b/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $169
+- **PSA 9**: 16 sales, newest 2026-12-04 at $48
+- **PSA 8**: 3 sales, newest 2026-11-01 at $36
+- **PSA 6**: 1 sale, newest 2026-10-09 at $50
+- **PSA 5**: 1 sale, newest 2024-02-25 at $13
+- **CGC 10**: 13 sales, newest 2026-10-15 at $104
+- **CGC 9**: 7 sales, newest 2026-10-15 at $65
+- **CGC 8.5**: 3 sales, newest 2026-02-08 at $19
+- **BGS 9.5**: 3 sales, newest 2024-03-10 at $25
+- **BGS 8**: 1 sale, newest 2023-09-17 at $30
+- **CGC Pristine 10**: 16 sales, newest 2026-10-18 at $123
+- **SGC 9**: 1 sale, newest 2024-05-05 at $1
 
 ## 2016 Pokémon Collection Sun Japanese Espeon Gx #024
 `espeon-gx-japanese-collection-24` · checked 2026-12-22 · https://alt.xyz/itm/ecbfc919-0ed9-4042-aaac-8d5127c4fe27/sold
@@ -111239,10 +111250,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-17 at $161
 
 ## 2016 Pokémon XY Japanese Promos Corocoro Ichiban! Mega Salamence Gym Battle M Salamence Ex #257XYP
-`m-salamence-ex-japanese-promo-257` · checked 2026-12-22 · https://alt.xyz/itm/4e63b243-3c10-48b7-a89c-c4d723631739/sold
+`m-salamence-ex-japanese-promo-257` · checked 2026-12-23 · https://alt.xyz/itm/4e63b243-3c10-48b7-a89c-c4d723631739/sold, https://alt.xyz/itm/37b96877-4480-4fb3-be68-6d940c9cfeac/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $128
-- **BGS 9.5**: 1 sale, newest 2026-12-08 at $129
+- **PSA 10**: 16 sales, newest 2026-12-20 at $148
+- **PSA 9**: 14 sales, newest 2026-12-13 at $46
+- **PSA 8**: 5 sales, newest 2026-09-06 at $36
+- **CGC 10**: 7 sales, newest 2026-10-18 at $115
+- **BGS 9.5**: 2 sales, newest 2026-12-08 at $129
+- **CGC 7.5**: 1 sale, newest 2025-06-08 at $18
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $26
+- **CGC Pristine 10**: 1 sale, newest 2024-12-01 at $65
 
 ## 2016 Pokémon XY Japanese Promos Pokémon Center Mega Battle Poncho Wearing Pikachu #274XYP
 `poncho-wearing-pikachu-japanese-promo-274` · checked 2026-12-23 · https://alt.xyz/itm/0df644a7-17f6-40da-a7f8-7476a2d07676/sold, https://alt.xyz/itm/c85f85ab-b20b-47bb-9bf6-771570df4036/sold
