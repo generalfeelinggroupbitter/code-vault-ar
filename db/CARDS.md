@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519632 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519752 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106297,12 +106297,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-07 at $133
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Jirachi #027
-`jirachi-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/1c94481d-1264-4ce3-920f-47f3b813409a/sold
+`jirachi-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-27` · checked 2026-12-23 · https://alt.xyz/itm/1c94481d-1264-4ce3-920f-47f3b813409a/sold, https://alt.xyz/itm/fac1805f-fb9a-4dce-9c8e-e5f98a8c9d6e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-06 at $595
-- **PSA 9**: 4 sales, newest 2026-10-29 at $168
-- **PSA 8**: 1 sale, newest 2026-10-16 at $222
-- **CGC 10**: 1 sale, newest 2026-09-24 at $195
+- **PSA 9**: 16 sales, newest 2026-12-06 at $113
+- **PSA 8**: 16 sales, newest 2026-11-21 at $113
+- **PSA 7**: 3 sales, newest 2026-12-11 at $79
+- **PSA 6**: 3 sales, newest 2026-01-20 at $60
+- **PSA 1**: 2 sales, newest 2026-06-26 at $110
+- **CGC 10**: 6 sales, newest 2026-09-24 at $195
+- **CGC 9**: 3 sales, newest 2026-10-18 at $74
+- **CGC 8.5**: 1 sale, newest 2025-12-24 at $46
+- **CGC 8**: 1 sale, newest 2026-03-08 at $66
+- **BGS 9.5**: 1 sale, newest 2026-04-26 at $295
+- **CGC Authentic**: 1 sale, newest 2025-05-25 at $25
+- **CGC Pristine 10**: 6 sales, newest 2026-11-14 at $371
+- **PSA Authentic**: 1 sale, newest 2024-06-12 at $26
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Meloetta #019
 `meloetta-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/2c701ca9-8fd4-4d6f-ae9c-597308628357/sold
@@ -106964,9 +106974,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-18 at $118
 
 ## 2016 Pokémon XY Breakpoint Raticate Break #89
-`raticate-break-breakpoint-89` · checked 2026-12-22 · https://alt.xyz/itm/2510da30-b4ce-4950-84bc-258e74704396/sold
+`raticate-break-breakpoint-89` · checked 2026-12-23 · https://alt.xyz/itm/2510da30-b4ce-4950-84bc-258e74704396/sold, https://alt.xyz/itm/bb28b5f4-47bf-40ea-9d7e-7cc2b74d0069/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-07 at $315
+- **PSA 10**: 16 sales, newest 2026-12-07 at $315
+- **PSA 9**: 16 sales, newest 2026-10-25 at $75
+- **PSA 8**: 12 sales, newest 2026-08-09 at $18
+- **PSA 7**: 2 sales, newest 2026-06-24 at $18
+- **PSA 2**: 1 sale, newest 2026-10-28 at $16
+- **PSA 1**: 1 sale, newest 2026-08-24 at $30
+- **CGC 10**: 3 sales, newest 2026-02-01 at $25
+- **CGC 9**: 1 sale, newest 2026-04-04 at $9
+- **CGC 8.5**: 3 sales, newest 2026-08-11 at $25
+- **CGC 8**: 5 sales, newest 2026-10-05 at $29
+- **BGS 9.5**: 3 sales, newest 2026-11-04 at $85
+- **CGC 6**: 3 sales, newest 2026-09-22 at $15
+- **CGC 7.5**: 3 sales, newest 2026-08-11 at $13
 
 ## 2016 Pokémon XY Breakpoint Reverse Foil All Night Party #96
 `all-night-party-breakpoint-reverse-holo-96` · checked 2026-12-23 · https://alt.xyz/itm/a674cc4d-bb9e-44df-b025-a4434f5ef8a8/sold, https://alt.xyz/itm/0332369d-8624-4c40-a296-cd2de70bdabf/sold
