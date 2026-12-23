@@ -167,3 +167,4 @@
 2026-12-23 23:20 SGT | 2026-12-23 23:27 SGT | 7 | 0 | STOPPED BECAUSE: queue empty of new work; shift_start.py queued only virizion-ex-plasma-blast-9 (failed again, same reason), and running it again re-queued the same single card, so stopped rather than repeat a known fail. cvMachine.stop() done; nothing to take. Alt tab left open. | Alt rests: 1
 2026-12-24 01:20 SGT | 2026-12-24 01:21 SGT | 1 | 0 | STOPPED BECAUSE: owner pause (miners paused until 07:20 SGT; Alt not opened) | Alt rests: 0
 2026-12-24 03:20 SGT | 2026-12-24 03:21 SGT | 1 | 0 | STOPPED BECAUSE: owner pause until 07:20 SGT (shift_start.py) | Alt rests: 0
+2026-12-24 05:20 SGT | 2026-12-24 05:21 SGT | 1 | 0 | STOPPED BECAUSE: owner pause until 10:20 SGT (Alt not opened) | Alt rests: 0
