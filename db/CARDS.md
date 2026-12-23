@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531873 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531902 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103452,9 +103452,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-14 at $150
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Moltres #8
-`moltres-japanese-awakening-psychic-king-1st-edition-8` · checked 2026-12-22 · https://alt.xyz/itm/0fd20a6a-e64e-4a8b-a6bc-8e5e46b875a5/sold
+`moltres-japanese-awakening-psychic-king-1st-edition-8` · checked 2026-12-23 · https://alt.xyz/itm/0fd20a6a-e64e-4a8b-a6bc-8e5e46b875a5/sold, https://alt.xyz/itm/276435aa-9bbb-4471-8671-b490617d979c/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-21 at $125
+- **PSA 10**: 16 sales, newest 2026-12-22 at $125
+- **PSA 9**: 3 sales, newest 2026-08-21 at $45
+- **PSA 8**: 1 sale, newest 2026-01-18 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-05-24 at $199
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Snorlax #57
 `snorlax-japanese-awakening-psychic-king-1st-edition-57` · checked 2026-12-23 · https://alt.xyz/itm/9fd796b8-361d-423e-8efb-33d40e37d29c/sold, https://alt.xyz/itm/ab049091-805f-4d3a-be10-fa852f97a493/sold
@@ -107349,9 +107352,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-01-08 at $22
 
 ## 2016 Pokémon XY Break Premium Champion Pack Japanese Beedrill Spirit Link #113
-`beedrill-spirit-link-japanese-break-premium-champion-pack-113` · checked 2026-12-22 · https://alt.xyz/itm/502fc056-b8c6-4b75-afa8-3394ac4f44f4/sold
+`beedrill-spirit-link-japanese-break-premium-champion-pack-113` · checked 2026-12-23 · https://alt.xyz/itm/502fc056-b8c6-4b75-afa8-3394ac4f44f4/sold, https://alt.xyz/itm/6da3ee1b-ad00-4b08-a53c-3d278e67079b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $134
+- **PSA 10**: 7 sales, newest 2026-10-28 at $145
+- **PSA 9**: 3 sales, newest 2026-07-19 at $10
+- **PSA 8**: 1 sale, newest 2026-03-05 at $9
 
 ## 2016 Pokémon XY Break Premium Champion Pack Japanese Holo Giratina Ex #91
 `giratina-ex-japanese-break-premium-champion-pack-holo-91` · checked 2026-12-23 · https://alt.xyz/itm/0afc0ad5-5a13-42e1-9022-9f54b404f4cf/sold, https://alt.xyz/itm/b82bb36f-c049-49ae-9f60-c8226b5297b6/sold
