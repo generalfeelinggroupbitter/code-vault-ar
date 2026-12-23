@@ -13286,3 +13286,5 @@ raichu-japanese-break-pokekyun-collection-1st-edition-11 | ONEREAD-DONE | 2026-1
 pikachu-japanese-card-game-pikachus-new-friends-collection-4 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
 hitmonchan-japanese-20th-anniversary-collection-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 20 grades
 yanmega-break-steam-siege-8 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
+genesect-japanese-mythical-legendary-dream-shine-collection-1st-edition-29 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
+tyranitar-japanese-awakening-psychic-king-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 11 grades
