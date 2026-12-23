@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521186 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521263 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103519,12 +103519,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-21 at $201
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Gengar Ex #49
-`m-gengar-ex-cp-4-premium-champion-pack-49` · checked 2026-12-22 · https://alt.xyz/itm/11110aa6-0d62-4a1c-875e-606f7e4de6e1/sold
+`m-gengar-ex-cp-4-premium-champion-pack-49` · checked 2026-12-23 · https://alt.xyz/itm/11110aa6-0d62-4a1c-875e-606f7e4de6e1/sold, https://alt.xyz/itm/35234abd-4e10-425c-8f3c-6fb803709bc0/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-08 at $395
-- **PSA 9**: 2 sales, newest 2026-10-15 at $169
-- **PSA 8**: 1 sale, newest 2026-10-03 at $123
-- **CGC 9**: 1 sale, newest 2026-10-09 at $205
+- **PSA 10**: 16 sales, newest 2026-12-08 at $427
+- **PSA 9**: 16 sales, newest 2026-12-11 at $100
+- **PSA 8**: 3 sales, newest 2026-10-03 at $123
+- **PSA 7**: 2 sales, newest 2025-12-11 at $85
+- **PSA 6**: 1 sale, newest 2026-11-09 at $69
+- **CGC 10**: 5 sales, newest 2026-04-01 at $275
+- **CGC 9**: 2 sales, newest 2026-10-09 at $205
+- **CGC 8**: 1 sale, newest 2025-12-12 at $48
+- **CGC 7.5**: 1 sale, newest 2025-10-02 at $150
+- **CGC Pristine 10**: 5 sales, newest 2026-06-18 at $651
+- **SGC 9.5**: 1 sale, newest 2022-04-05 at $22
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Kangaskhan Ex #94
 `m-kangaskhan-ex-cp-4-premium-champion-pack-94` · checked 2026-12-22 · https://alt.xyz/itm/08e05adb-45ae-4660-834f-1551304a43ed/sold
@@ -103927,12 +103934,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 12 sales, newest 2026-12-19 at $95
 
 ## 2016 Pokémon Generations Promos Slowpoke #32
-`slowpoke-generations-promo-32` · checked 2026-12-22 · https://alt.xyz/itm/75a71935-a8b1-46d2-977d-982a6e59f8cd/sold
+`slowpoke-generations-promo-32` · checked 2026-12-23 · https://alt.xyz/itm/75a71935-a8b1-46d2-977d-982a6e59f8cd/sold, https://alt.xyz/itm/cb1b1062-13b3-473e-a672-638b9cf9027e/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-13 at $510
-- **PSA 8**: 1 sale, newest 2026-10-03 at $228
+- **PSA 9**: 16 sales, newest 2026-11-13 at $510
+- **PSA 8**: 16 sales, newest 2026-10-03 at $228
+- **PSA 7**: 2 sales, newest 2026-02-13 at $75
+- **PSA 5**: 1 sale, newest 2026-02-14 at $55
+- **CGC 9**: 1 sale, newest 2024-04-20 at $31
 - **CGC 8.5**: 1 sale, newest 2026-10-16 at $225
 - **CGC 8**: 1 sale, newest 2026-12-10 at $215
+- **Factory Sealed**: 9 sales, newest 2026-12-17 at $200
 
 ## 2016 Pokémon Generations Promos Toys R US Clefairy #50
 `clefairy-generations-promo-50` · checked 2026-12-23 · https://alt.xyz/itm/7ad83d2f-41c5-4b4c-b0d8-4870b406b9ca/sold, https://alt.xyz/itm/0eb4a6d8-83fd-4f98-b19f-b737f4489e87/sold, https://alt.xyz/itm/758ce3c3-7030-4717-ba95-fb2dc41bb202/sold

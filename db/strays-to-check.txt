@@ -3384,3 +3384,5 @@ kakuna-evolutions-reverse-holo-6 | PSA 9 | $3 | 2026-09-10 | Alt-reported eBay (
 kakuna-evolutions-reverse-holo-6 | PSA 8 | $2 | 2024-02-04 | Alt-reported eBay (auction) | grade median $11 | OPEN
 m-altaria-ex-fates-collide-69 | PSA 9 | $5 | 2026-01-11 | Alt-reported eBay (auction) | grade median $37 | OPEN
 victini-japanese-mythical-legendary-dream-shine-collection-1st-edition-7 | CGC 10 | $25 | 2025-05-04 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $150 | OPEN
+slowpoke-generations-promo-32 | Factory Sealed | $43 | 2026-10-05 | Alt-reported eBay (auction) | grade median $188 | OPEN
+slowpoke-generations-promo-32 | Factory Sealed | $37 | 2026-10-05 | Alt-reported eBay (best offer) | grade median $188 | OPEN

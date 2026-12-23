@@ -13198,3 +13198,5 @@ greninja-star-promo-holo-xy162 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (l
 skyla-breakpoint-122 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 205 from Alt; pop 41 grades
 snorlax-japanese-awakening-psychic-king-1st-edition-57 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 7 grades
 jirachi-japanese-pokekyun-collection-1st-edition-15 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 13 grades
+m-gengar-ex-cp-4-premium-champion-pack-49 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 24 grades
+slowpoke-generations-promo-32 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 16 grades
