@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526283 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526491 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105303,9 +105303,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-02-09 at $60
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Hitmonchan #60
-`hitmonchan-japanese-20th-anniversary-collection-1st-edition-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/ccc819de-28a2-4a24-b859-ddb82609eca7/sold
+`hitmonchan-japanese-20th-anniversary-collection-1st-edition-holo-60` · checked 2026-12-23 · https://alt.xyz/itm/ccc819de-28a2-4a24-b859-ddb82609eca7/sold, https://alt.xyz/itm/65bf4ac4-23b5-45b2-95b6-8f22617edeca/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $300
+- **PSA 10**: 16 sales, newest 2026-12-06 at $101
+- **PSA 9**: 15 sales, newest 2026-12-13 at $28
+- **PSA 8**: 15 sales, newest 2026-11-04 at $21
+- **PSA 7**: 2 sales, newest 2024-09-13 at $17
+- **PSA 6**: 3 sales, newest 2025-11-03 at $10
+- **CGC 10**: 16 sales, newest 2026-12-12 at $55
+- **CGC 9.5**: 4 sales, newest 2026-09-06 at $11
+- **CGC 9**: 16 sales, newest 2026-12-06 at $10
+- **CGC 8.5**: 11 sales, newest 2026-10-19 at $16
+- **CGC 8**: 4 sales, newest 2025-10-19 at $12
+- **BGS 10**: 6 sales, newest 2025-08-17 at $26
+- **BGS 9.5**: 16 sales, newest 2026-11-26 at $59
+- **BGS 9**: 1 sale, newest 2023-01-02 at $25
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $16
+- **CGC Pristine 10**: 15 sales, newest 2026-12-19 at $80
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Machamp #57
 `machamp-japanese-20th-anniversary-collection-1st-edition-holo-57` · checked 2026-12-22 · https://alt.xyz/itm/3b9ed40c-49e6-4ad5-8c8b-dfdd65762559/sold
@@ -112270,9 +112284,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-10-14 at $30
 
 ## 2016 Pokémon XY Steam Siege Yanmega Break #8
-`yanmega-break-steam-siege-8` · checked 2026-12-22 · https://alt.xyz/itm/b1c831fb-a1cd-434b-95d3-a1f4f86956eb/sold
+`yanmega-break-steam-siege-8` · checked 2026-12-23 · https://alt.xyz/itm/b1c831fb-a1cd-434b-95d3-a1f4f86956eb/sold, https://alt.xyz/itm/80bbb4e4-43f2-4ca4-806f-b8f63320b6fd/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $300
+- **PSA 10**: 16 sales, newest 2026-11-15 at $300
+- **PSA 9**: 15 sales, newest 2026-11-12 at $40
+- **PSA 8**: 4 sales, newest 2026-07-06 at $10
+- **PSA 7**: 5 sales, newest 2026-06-07 at $14
+- **PSA 6**: 1 sale, newest 2023-06-22 at $3
+- **CGC 10**: 8 sales, newest 2026-11-07 at $29
+- **CGC 9.5**: 3 sales, newest 2026-11-06 at $30
+- **CGC 9**: 2 sales, newest 2025-10-01 at $8
+- **CGC 8.5**: 5 sales, newest 2026-10-05 at $16
+- **CGC 8**: 1 sale, newest 2026-10-05 at $25
+- **CGC 7**: 2 sales, newest 2026-11-01 at $30
+- **BGS 10**: 1 sale, newest 2023-03-27 at $20
+- **BGS 8.5**: 1 sale, newest 2023-04-02 at $6
+- **CGC 6**: 1 sale, newest 2025-12-10 at $5
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $8
+- **CGC Authentic**: 3 sales, newest 2026-10-05 at $7
+- **CGC Pristine 10**: 4 sales, newest 2026-10-09 at $250
 
 ## 2016 Pokémon XY Trainer Kit Half Deck Holo Pikachu Libre #30
 `pikachu-libre-trainer-kit-half-deck-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/9834e804-dd6f-4c7f-82f5-39cabece982d/sold, https://alt.xyz/itm/14955c95-6060-4af2-b888-0a794e2b4a85/sold

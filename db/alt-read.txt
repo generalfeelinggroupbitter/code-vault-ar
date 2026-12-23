@@ -13284,3 +13284,5 @@ gyarados-spirit-link-breakpoint-101 | MACHINE-FAIL | 2026-12-23 | no exact match
 magearna-japanese-dream-shine-collection-1st-edition-31 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
 raichu-japanese-break-pokekyun-collection-1st-edition-11 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
 pikachu-japanese-card-game-pikachus-new-friends-collection-4 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
+hitmonchan-japanese-20th-anniversary-collection-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 20 grades
+yanmega-break-steam-siege-8 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
