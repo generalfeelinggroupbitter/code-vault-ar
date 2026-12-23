@@ -13441,3 +13441,26 @@ black-kyurem-ex-fa-japanese-paradise-dragona-77 | MACHINE-FAIL | 2026-12-23 | no
 charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Ruler of the Black Flame Japanese Ultra Rare Charizard Ex #139
 charizard-japanese-base-expansion-pack-71 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese 1st Edition Charizard #71
 double-pikachu-bandai-carddass-vending-1998-prism-3 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1998 Bandai Carddass Pokemon Anime Series Prism Pikachu #3 (x3)
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2010 Unleashed English Bottom Half Entei/Suicune Legend #95
+feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2007 Topps Allen & Ginter Relic Tommie Smith #AGR-TS
+gengar-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Vending Japanese Green Prism Gengar #94
+gengar-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Vending Japanese Green Prism Gengar #94 (x3)
+gengar-ex-fa-japanese-wild-force-88 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+golem-bandai-carddass-vending-1996-green-prism-76 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Vending Japanese Prism Golem #76
+happiny-pop-series-8-holo-14 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2008 Pokemon Organized Play Series 8 Happiny #14 (x2) / 2008 Pokemon Pop Series 8 Happiny #14
+jet-energy-gold-japanese-paradise-dragona-94 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+jigglypuff-corocoro-comics-promo-glossy-039 | MACHINE-FAIL | 2026-12-23 | reason not captured (Alt tab reloaded on its own and the machine's fail list was lost)
+kyogre-japanese-shiny-star-v-amazing-rare-036 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2020 Pokemon Sword and Shield Shiny Star V Japanese Kyogre #36
+machamp-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Japanese Prism Machamp #068
+meowth-japanese-base-expansion-pack-29 | MACHINE-FAIL | 2026-12-23 | reason not captured (Alt tab reloaded on its own and the machine's fail list was lost)
+mismagius-diamond-pearl-reverse-holo-10 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2007 Pokemon Diamond & Pearl Mismagius #10
+misty-s-tentacruel-japanese-hanada-city-gym-deck-73-holo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1998 Pokemon Gym 1 Leader's Stadium Japanese Holo Misty's Tentacruel #073
+moltres-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Vending Red Card Prism Holo Moltres #146
+perrin-fa-japanese-crimson-haze-87 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+rayquaza-vmax-japanese-vmax-climax-csr-252 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2021 Pokemon Sword and Shield Vmax Climax Japanese Character Super Rare Rayquaza Vmax #252 (x3)
+registeel-japanese-mirage-forest-gold-star-1st-edition-076 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2005 Pokemon Mirage Forest Japanese Holo Registeel Gold Star #076
+scovillain-ex-fa-japanese-super-electric-breaker-120 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+squirtle-pop-series-4-holo-14 | MACHINE-FAIL | 2026-12-23 | reason not captured (Alt tab reloaded on its own and the machine's fail list was lost)
+suicune-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-032 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2005 Pokemon Japanese Golden Sky, Silvery Ocean Gold Star Holo Suicune #032
+tornadus-master-ball-japanese-white-flare-78 | MACHINE-FAIL | 2026-12-23 | reason not captured (Alt tab reloaded on its own and the machine's fail list was lost)
+turtwig-pop-series-6-holo-17 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2007 Pokemon Pop Series 6 Pop Series 6 Turtwig #17
