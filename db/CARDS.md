@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526767 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526835 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104699,9 +104699,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-10-23 at $159
 
 ## 2016 Pokémon Starter Pack Japanese Magikarp #15
-`magikarp-japanese-starter-pack-15` · checked 2026-12-22 · https://alt.xyz/itm/eed2ab5c-50a3-40f1-9d96-f8189f2a9712/sold
+`magikarp-japanese-starter-pack-15` · checked 2026-12-23 · https://alt.xyz/itm/eed2ab5c-50a3-40f1-9d96-f8189f2a9712/sold, https://alt.xyz/itm/e25a6348-d798-497d-bc04-4ca9cb5639f9/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-21 at $288
+- **PSA 10**: 16 sales, newest 2026-11-21 at $288
+- **PSA 9**: 9 sales, newest 2026-10-24 at $28
+- **CGC 10**: 2 sales, newest 2026-10-25 at $42
+- **CGC 9**: 1 sale, newest 2026-05-13 at $40
+- **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $86
 
 ## 2016 Pokémon Starter Pack Japanese Pikachu #18
 `pikachu-japanese-starter-pack-18` · checked 2026-12-23 · https://alt.xyz/itm/72c147b1-b569-421a-9ebd-18a4f27a5356/sold, https://alt.xyz/itm/4de2f6d3-62fa-4e4d-b92e-1a216d7d5cb3/sold
@@ -104937,9 +104941,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-12-18 at $30
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Glaceon #SM238
-`glaceon-star-promo-sm238` · checked 2026-12-22 · https://alt.xyz/itm/7bc97b03-c0cf-4f38-97d5-9570149e01ab/sold
+`glaceon-star-promo-sm238` · checked 2026-12-23 · https://alt.xyz/itm/7bc97b03-c0cf-4f38-97d5-9570149e01ab/sold, https://alt.xyz/itm/f27fb43e-60fc-4dfe-afe4-0ea3aef51cdc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $270
+- **PSA 10**: 16 sales, newest 2026-11-21 at $270
+- **PSA 9**: 16 sales, newest 2026-10-09 at $50
+- **PSA 8**: 6 sales, newest 2026-09-29 at $10
+- **PSA 6**: 4 sales, newest 2026-10-09 at $30
+- **PSA 5**: 1 sale, newest 2024-02-28 at $1
+- **PSA 4**: 1 sale, newest 2024-11-05 at $7
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Kyogre #SM129
 `kyogre-star-promo-sm129` · checked 2026-12-22 · https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold
