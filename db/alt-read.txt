@@ -13352,3 +13352,5 @@ lucario-ex-cp-4-premium-champion-pack-74 | ONEREAD-DONE | 2026-12-23 | replaced 
 volcanion-japanese-break-mythical-legendary-dream-shine-collection-9 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
 ninetales-japanese-20th-anniversary-collection-1st-edition-16 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 13 grades
 karen-japanese-break-promo-256 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 14 grades
+slowbro-ex-evolutions-holo-26 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 32 grades
+queen-of-clubs-playing-cards-maiko-pikachu-okuge-pikachu | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 1 grades

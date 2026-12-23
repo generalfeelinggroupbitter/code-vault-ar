@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529264 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529436 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104640,9 +104640,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-03-14 at $55
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Queen of Clubs
-`queen-of-clubs-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/91e79359-9f49-4484-9ef2-ac7032e64169/sold
+`queen-of-clubs-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-23 · https://alt.xyz/itm/91e79359-9f49-4484-9ef2-ac7032e64169/sold, https://alt.xyz/itm/a197642c-e0ef-479e-bca1-38943903f142/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $218
+- **PSA 10**: 6 sales, newest 2026-10-22 at $218
 
 ## 2016 Pokémon Premium Champion Pack Japanese Gengar Ex #048
 `gengar-ex-japanese-premium-champion-pack-48` · checked 2026-12-23 · https://alt.xyz/itm/501a670b-9b03-45e6-8547-7fff85d1a550/sold, https://alt.xyz/itm/6160d6dc-7a29-400f-a66c-1329e5bf682e/sold
@@ -108567,9 +108567,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 2 sales, newest 2026-10-08 at $10
 
 ## 2016 Pokémon XY Evolutions Holo Slowbro Ex #26
-`slowbro-ex-evolutions-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/95ebe332-a6da-4b9a-9f38-931c6905f5f6/sold
+`slowbro-ex-evolutions-holo-26` · checked 2026-12-23 · https://alt.xyz/itm/95ebe332-a6da-4b9a-9f38-931c6905f5f6/sold, https://alt.xyz/itm/988c0e98-6682-49f2-b547-be5dc6a56155/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-10 at $118
+- **PSA 10**: 14 sales, newest 2026-12-10 at $118
+- **PSA 9**: 14 sales, newest 2026-12-19 at $35
+- **PSA 8**: 16 sales, newest 2026-12-05 at $92
+- **PSA 7**: 12 sales, newest 2026-03-29 at $12
+- **PSA 6**: 16 sales, newest 2026-10-06 at $17
+- **PSA 5**: 2 sales, newest 2026-08-16 at $17
+- **PSA 4**: 1 sale, newest 2025-09-19 at $10
+- **PSA 1**: 2 sales, newest 2026-09-08 at $45
+- **CGC 10**: 15 sales, newest 2026-12-17 at $18
+- **CGC 9.5**: 3 sales, newest 2026-02-08 at $12
+- **CGC 9**: 16 sales, newest 2026-11-12 at $20
+- **CGC 8.5**: 15 sales, newest 2026-09-27 at $11
+- **CGC 8**: 12 sales, newest 2026-12-21 at $8
+- **CGC 7**: 4 sales, newest 2026-09-30 at $10
+- **BGS 9.5**: 2 sales, newest 2023-03-02 at $24
+- **BGS 9**: 2 sales, newest 2023-02-09 at $13
+- **BGS 8.5**: 2 sales, newest 2023-08-27 at $8
+- **CGC 6**: 1 sale, newest 2023-10-10 at $9
+- **CGC 7.5**: 7 sales, newest 2026-11-11 at $10
+- **CGC Authentic**: 7 sales, newest 2026-11-15 at $7
+- **CGC Pristine 10**: 9 sales, newest 2026-08-16 at $77
+- **SGC 10**: 3 sales, newest 2026-08-10 at $25
+- **SGC 7**: 1 sale, newest 2023-03-16 at $9
+- **SGC 8**: 1 sale, newest 2023-01-10 at $12
+- **SGC 8.5**: 1 sale, newest 2024-10-05 at $8
+- **SGC 9**: 1 sale, newest 2025-04-01 at $23
 
 ## 2016 Pokémon XY Evolutions Holo Zapdos #42
 `zapdos-evolutions-holo-42` · checked 2026-12-23 · https://alt.xyz/itm/d4a22978-5c27-4e96-98a6-c8726566507b/sold, https://alt.xyz/itm/11627cd9-0937-4202-abde-346e70e20755/sold
