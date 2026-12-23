@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527453 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527546 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103932,9 +103932,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-05-27 at $255
 
 ## 2016 Pokémon Fever Burst Fighter Japanese 1st Edition Steelix Ex #57
-`steelix-ex-japanese-fever-burst-fighter-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/c36b7972-81cd-41dc-af6b-94427804943f/sold
+`steelix-ex-japanese-fever-burst-fighter-1st-edition-57` · checked 2026-12-23 · https://alt.xyz/itm/c36b7972-81cd-41dc-af6b-94427804943f/sold, https://alt.xyz/itm/973c6285-12d4-4ead-ae64-bd38b3844e15/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $243
+- **PSA 10**: 16 sales, newest 2026-12-13 at $243
+- **PSA 9**: 6 sales, newest 2026-08-09 at $76
+- **PSA 8**: 1 sale, newest 2025-03-19 at $17
+- **CGC 9.5**: 1 sale, newest 2025-10-05 at $67
+- **BGS 9**: 1 sale, newest 2026-08-17 at $45
+- **CGC Pristine 10**: 1 sale, newest 2026-03-15 at $260
 
 ## 2016 Pokémon Generations Holo Articuno #25
 `articuno-generations-holo-25` · checked 2026-12-23 · https://alt.xyz/itm/7badc81e-baed-44b7-bc99-46c5cfd9ecf8/sold, https://alt.xyz/itm/71c39b70-f2a8-455c-9365-f05dfeab5692/sold
@@ -112027,9 +112032,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-04-23 at $25
 
 ## 2016 Pokémon XY Steam Siege Holo Volcanion Ex #26
-`volcanion-ex-steam-siege-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/2f234b85-02f2-4d1f-872f-cb751da834a2/sold
+`volcanion-ex-steam-siege-holo-26` · checked 2026-12-23 · https://alt.xyz/itm/2f234b85-02f2-4d1f-872f-cb751da834a2/sold, https://alt.xyz/itm/52a5e21e-e99b-4bcc-bf3f-9f3dbd1ec7d9/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-18 at $155
+- **PSA 10**: 16 sales, newest 2026-12-18 at $155
+- **PSA 9**: 14 sales, newest 2026-12-07 at $48
+- **PSA 8**: 13 sales, newest 2026-12-06 at $20
+- **PSA 6**: 2 sales, newest 2026-07-11 at $9
+- **PSA 4**: 2 sales, newest 2026-07-15 at $47
+- **PSA 1**: 1 sale, newest 2026-06-29 at $60
+- **CGC 10**: 6 sales, newest 2026-11-23 at $49
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $11
+- **CGC 9**: 6 sales, newest 2026-10-26 at $12
+- **CGC 8.5**: 6 sales, newest 2026-10-27 at $13
+- **CGC 8**: 1 sale, newest 2026-03-08 at $10
+- **CGC 7**: 2 sales, newest 2026-12-14 at $7
+- **BGS 9.5**: 1 sale, newest 2026-10-21 at $32
+- **CGC 6.5**: 1 sale, newest 2025-07-01 at $8
+- **CGC Authentic**: 5 sales, newest 2026-06-28 at $6
 
 ## 2016 Pokémon XY Steam Siege Holo Xerneas #81
 `xerneas-steam-siege-holo-81` · checked 2026-12-23 · https://alt.xyz/itm/180f836d-0aca-4f25-9c9d-fb7ede15c86e/sold, https://alt.xyz/itm/4e428996-91f0-40ae-8bb2-5d17ac8acab8/sold

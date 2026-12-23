@@ -13314,3 +13314,5 @@ umbreon-gx-japanese-collection-37 | ONEREAD-DONE | 2026-12-23 | replaced 16 sale
 m-salamence-ex-japanese-promo-257 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 16 grades
 genesect-ex-fates-collide-64 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 26 grades
 snorlax-japanese-starter-pack-47 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
+volcanion-ex-steam-siege-holo-26 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 29 grades
+steelix-ex-japanese-fever-burst-fighter-1st-edition-57 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 13 grades
