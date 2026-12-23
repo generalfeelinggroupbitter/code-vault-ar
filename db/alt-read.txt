@@ -13326,3 +13326,5 @@ mega-pidgeot-ex-japanese-20th-anniversary-collection-97 | ONEREAD-DONE | 2026-12
 m-slowbro-ex-evolutions-27 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 38 grades
 butterfree-nr-japanese-starter-pack-5 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 6 grades
 charmander-japanese-pokekyun-collection-1st-edition-3 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 17 grades
+absol-japanese-card-gym-promo-holo-xyp | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
+meloetta-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-19 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 22 grades

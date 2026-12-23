@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528052 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528134 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106919,9 +106919,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-06-12 at $26
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Meloetta #019
-`meloetta-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/2c701ca9-8fd4-4d6f-ae9c-597308628357/sold
+`meloetta-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-19` · checked 2026-12-23 · https://alt.xyz/itm/2c701ca9-8fd4-4d6f-ae9c-597308628357/sold, https://alt.xyz/itm/75f7e935-3002-4616-94b5-d3df6394efda/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-07 at $173
+- **PSA 9**: 15 sales, newest 2026-11-22 at $59
+- **PSA 8**: 6 sales, newest 2026-09-28 at $59
+- **PSA 7**: 2 sales, newest 2024-08-23 at $10
+- **PSA 4**: 1 sale, newest 2024-03-05 at $15
+- **CGC 10**: 6 sales, newest 2026-12-19 at $77
+- **CGC 9**: 2 sales, newest 2025-09-11 at $26
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $25
+- **CGC 8**: 1 sale, newest 2026-11-14 at $31
+- **CGC 7**: 1 sale, newest 2026-11-11 at $21
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $26
+- **CGC Pristine 10**: 7 sales, newest 2026-12-06 at $156
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Mew #017
 `mew-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-17` · checked 2026-12-23 · https://alt.xyz/itm/0b586f6a-6828-4084-ac36-c3992ef582dd/sold, https://alt.xyz/itm/acb9ff54-4c59-44b8-8eca-b1c270407b21/sold
@@ -111588,11 +111599,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-06-18 at $13,000
 
 ## 2016 Pokémon XY Promo Card Gym Japanese Holo Absol #XYP
-`absol-japanese-card-gym-promo-holo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/ba31aef8-1519-4114-ac5e-59bda121adee/sold
+`absol-japanese-card-gym-promo-holo-xyp` · checked 2026-12-23 · https://alt.xyz/itm/ba31aef8-1519-4114-ac5e-59bda121adee/sold, https://alt.xyz/itm/27e7be2c-b333-4a35-ae90-1278424fed85/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-12 at $163
-- **PSA 9**: 1 sale, newest 2026-12-01 at $180
-- **CGC 10**: 1 sale, newest 2026-10-11 at $123
+- **PSA 10**: 16 sales, newest 2026-12-12 at $163
+- **PSA 9**: 16 sales, newest 2026-12-01 at $180
+- **CGC 10**: 6 sales, newest 2026-10-11 at $123
+- **CGC 9**: 5 sales, newest 2026-11-22 at $36
+- **CGC 8.5**: 2 sales, newest 2026-11-23 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $800
 
 ## 2016 Pokémon XY Promo Game Art Collection Japanese Charizard Ex #276
 `charizard-ex-japanese-game-art-collection-promo-276` · checked 2026-12-23 · https://alt.xyz/itm/0cb79a2c-c810-4402-b7cf-e52d1b23746e/sold, https://alt.xyz/itm/0574e088-6b48-4be4-91ac-561ebecc4a63/sold
