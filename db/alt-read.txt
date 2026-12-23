@@ -13202,3 +13202,5 @@ m-gengar-ex-cp-4-premium-champion-pack-49 | ONEREAD-DONE | 2026-12-23 | replaced
 slowpoke-generations-promo-32 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 16 grades
 pikachu-japanese-pokekyun-collection-10 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 29 grades
 bronzong-break-fates-collide-62 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 24 grades
+pidgeot-spirit-link-evolutions-reverse-holo-81 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 16 grades
+venusaur-spirit-link-evolutions-reverse-holo-89 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 21 grades

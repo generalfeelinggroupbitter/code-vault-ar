@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521386 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521508 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108682,9 +108682,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2024-01-07 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Pidgeot Spirit Link #81
-`pidgeot-spirit-link-evolutions-reverse-holo-81` · checked 2026-12-22 · https://alt.xyz/itm/36caab17-ecbf-4006-b99d-6982f01a3388/sold
+`pidgeot-spirit-link-evolutions-reverse-holo-81` · checked 2026-12-23 · https://alt.xyz/itm/36caab17-ecbf-4006-b99d-6982f01a3388/sold, https://alt.xyz/itm/bd1fad78-7dbe-42cb-9acf-06de88c5d235/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-03 at $305
+- **PSA 10**: 15 sales, newest 2026-11-03 at $305
+- **PSA 9**: 16 sales, newest 2026-10-30 at $45
+- **PSA 8**: 15 sales, newest 2026-10-16 at $30
+- **PSA 7**: 1 sale, newest 2026-09-20 at $14
+- **PSA 6**: 1 sale, newest 2026-11-13 at $12
+- **CGC 9**: 3 sales, newest 2026-10-18 at $7
+- **CGC 8.5**: 1 sale, newest 2025-02-17 at $5
+- **CGC 8**: 1 sale, newest 2025-03-10 at $8
+- **BGS 9**: 1 sale, newest 2025-10-12 at $8
+- **CGC Authentic**: 1 sale, newest 2026-11-07 at $7
+- **PSA 8.5**: 1 sale, newest 2023-05-07 at $8
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Pikachu #35
 `pikachu-evolutions-reverse-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/ca9c042f-8108-4693-a039-8e0ebc3d53d1/sold, https://alt.xyz/itm/a9cabb65-00c8-4d2c-b14c-ceda32c132da/sold
@@ -108739,9 +108749,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-04-26 at $50
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Venusaur Spirit Link #89
-`venusaur-spirit-link-evolutions-reverse-holo-89` · checked 2026-12-22 · https://alt.xyz/itm/9e5639b8-64aa-48c8-9279-04e429738335/sold
+`venusaur-spirit-link-evolutions-reverse-holo-89` · checked 2026-12-23 · https://alt.xyz/itm/9e5639b8-64aa-48c8-9279-04e429738335/sold, https://alt.xyz/itm/48e569cb-57e8-41ba-915b-297d2fbd55cb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $336
+- **PSA 10**: 15 sales, newest 2026-12-17 at $336
+- **PSA 9**: 14 sales, newest 2026-11-03 at $52
+- **PSA 8**: 16 sales, newest 2026-12-04 at $28
+- **PSA 7**: 3 sales, newest 2026-11-10 at $11
+- **PSA 6**: 2 sales, newest 2026-03-28 at $8
+- **CGC 10**: 1 sale, newest 2025-03-24 at $50
+- **CGC 9.5**: 1 sale, newest 2026-03-12 at $16
+- **CGC 9**: 4 sales, newest 2026-12-20 at $8
+- **CGC 8.5**: 3 sales, newest 2024-08-05 at $4
+- **CGC 8**: 8 sales, newest 2026-11-05 at $16
+- **BGS 9.5**: 1 sale, newest 2023-06-25 at $11
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $7
+- **PSA 8.5**: 1 sale, newest 2023-05-07 at $8
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Vulpix #14
 `vulpix-evolutions-reverse-holo-14` · checked 2026-12-23 · https://alt.xyz/itm/d5169445-1837-4ff6-b116-31d2d71a3436/sold, https://alt.xyz/itm/92167774-e117-4df4-9d5b-6ab92b818f67/sold
