@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520499 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520603 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103004,11 +103004,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-02-03 at $850
 
 ## 2016 Collection Moon - Sm1m Japanese Super Rare Holo Umbreon Gx #63
-`umbreon-gx-japanese-collection-sm1m-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/2b892ea5-e010-400d-8500-0441e6c49406/sold
+`umbreon-gx-japanese-collection-sm1m-holo-63` · checked 2026-12-23 · https://alt.xyz/itm/2b892ea5-e010-400d-8500-0441e6c49406/sold, https://alt.xyz/itm/916776ed-cdda-4f72-b5e0-966258366296/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-02 at $450
-- **PSA 9**: 1 sale, newest 2026-12-18 at $126
-- **CGC 10**: 5 sales, newest 2026-12-12 at $178
+- **PSA 10**: 16 sales, newest 2026-12-16 at $3,660
+- **PSA 9**: 16 sales, newest 2026-12-18 at $126
+- **PSA 7**: 1 sale, newest 2026-06-24 at $120
+- **PSA 5**: 1 sale, newest 2026-09-25 at $17
+- **CGC 10**: 8 sales, newest 2026-12-12 at $178
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $65
+- **BGS 9**: 1 sale, newest 2024-05-14 at $101
+- **BGS 8.5**: 1 sale, newest 2025-04-16 at $100
+- **CGC Pristine 10**: 2 sales, newest 2026-11-29 at $338
 
 ## 2016 Cruel Traitor - Xy11 (Teal) Japanese 1st Edition Super Rare Magearna Ex #55
 `magearna-ex-japanese-cruel-traitor-xy11-teal-1st-edition-55` · checked 2026-12-22 · https://alt.xyz/itm/dc71724d-c349-47d8-8b0f-d1de94e98ef0/sold
@@ -108479,9 +108485,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-11-27 at $7
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Kakuna #6
-`kakuna-evolutions-reverse-holo-6` · checked 2026-12-22 · https://alt.xyz/itm/2f345239-a502-48dc-af11-f1ec9951d3b7/sold
+`kakuna-evolutions-reverse-holo-6` · checked 2026-12-23 · https://alt.xyz/itm/2f345239-a502-48dc-af11-f1ec9951d3b7/sold, https://alt.xyz/itm/84c578bc-58e8-4295-826a-a978c6c819bf/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $217
+- **PSA 10**: 14 sales, newest 2026-12-13 at $217
+- **PSA 9**: 13 sales, newest 2026-11-26 at $40
+- **PSA 8**: 14 sales, newest 2026-12-19 at $12
+- **PSA 7**: 5 sales, newest 2026-05-10 at $7
+- **PSA 6**: 1 sale, newest 2021-10-25 at $7
+- **CGC 10**: 1 sale, newest 2026-11-03 at $59
+- **CGC 9.5**: 2 sales, newest 2026-01-04 at $7
+- **CGC 9**: 11 sales, newest 2026-11-03 at $30
+- **CGC 8.5**: 8 sales, newest 2026-11-08 at $8
+- **BGS 9**: 1 sale, newest 2023-04-02 at $7
+- **CGC Authentic**: 4 sales, newest 2025-08-31 at $4
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Koffing #50
 `koffing-evolutions-reverse-holo-50` · checked 2026-12-23 · https://alt.xyz/itm/d2d7ee13-a03b-482f-8395-9522984cfed3/sold, https://alt.xyz/itm/6e289f6f-d8ef-448b-90e3-94ac795ad7ff/sold
