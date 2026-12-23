@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529543 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529570 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103668,9 +103668,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-04-05 at $22
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Kangaskhan Ex #94
-`m-kangaskhan-ex-cp-4-premium-champion-pack-94` · checked 2026-12-22 · https://alt.xyz/itm/08e05adb-45ae-4660-834f-1551304a43ed/sold
+`m-kangaskhan-ex-cp-4-premium-champion-pack-94` · checked 2026-12-23 · https://alt.xyz/itm/08e05adb-45ae-4660-834f-1551304a43ed/sold, https://alt.xyz/itm/5d08ad70-c3e7-4954-9b8f-8164d645806b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $133
+- **PSA 10**: 14 sales, newest 2026-11-24 at $133
+- **PSA 9**: 5 sales, newest 2026-12-13 at $16
+- **PSA 8**: 2 sales, newest 2026-05-11 at $25
+- **CGC 10**: 4 sales, newest 2026-10-17 at $28
+- **CGC 9**: 1 sale, newest 2025-12-06 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-11-24 at $80
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Lucario Ex #75
 `m-lucario-ex-cp-4-premium-champion-pack-75` · checked 2026-12-22 · https://alt.xyz/itm/42f9b089-2c7f-460b-a7bb-6ea0213c0f9c/sold
