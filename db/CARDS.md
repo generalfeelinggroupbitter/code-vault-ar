@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528134 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528366 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108688,9 +108688,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2024-04-14 at $13
 
 ## 2016 Pokémon XY Evolutions M Venusaur Ex #2
-`m-venusaur-ex-evolutions-2` · checked 2026-12-22 · https://alt.xyz/itm/b801333a-8cf8-45d0-84a6-b8433c289390/sold
+`m-venusaur-ex-evolutions-2` · checked 2026-12-23 · https://alt.xyz/itm/b801333a-8cf8-45d0-84a6-b8433c289390/sold, https://alt.xyz/itm/87c0429d-6728-423c-9944-11c9245c2d24/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $133
+- **PSA 10**: 13 sales, newest 2026-12-21 at $223
+- **PSA 9**: 16 sales, newest 2026-12-22 at $25
+- **PSA 8**: 14 sales, newest 2026-12-18 at $18
+- **PSA 7**: 16 sales, newest 2026-12-01 at $25
+- **PSA 6**: 15 sales, newest 2026-09-08 at $26
+- **PSA 5**: 16 sales, newest 2026-12-03 at $22
+- **PSA 4**: 4 sales, newest 2025-09-17 at $5
+- **PSA 3**: 1 sale, newest 2022-03-13 at $9
+- **PSA 1**: 3 sales, newest 2026-04-08 at $20
+- **CGC 10**: 15 sales, newest 2026-12-18 at $68
+- **CGC 9.5**: 13 sales, newest 2026-11-08 at $23
+- **CGC 9**: 15 sales, newest 2026-12-16 at $80
+- **CGC 8.5**: 16 sales, newest 2026-12-15 at $20
+- **CGC 8**: 14 sales, newest 2026-10-18 at $14
+- **CGC 7**: 6 sales, newest 2026-11-15 at $17
+- **BGS 9.5**: 5 sales, newest 2026-02-18 at $30
+- **BGS 9**: 10 sales, newest 2026-07-19 at $22
+- **BGS 8**: 2 sales, newest 2022-10-15 at $17
+- **CGC 2.5**: 1 sale, newest 2025-03-09 at $13
+- **CGC 5**: 1 sale, newest 2025-11-19 at $5
+- **CGC 5.5**: 1 sale, newest 2024-08-21 at $4
+- **CGC 6**: 2 sales, newest 2026-05-24 at $10
+- **CGC 6.5**: 1 sale, newest 2025-08-31 at $15
+- **CGC 7.5**: 9 sales, newest 2026-12-09 at $7
+- **CGC Authentic**: 3 sales, newest 2026-11-09 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-11-29 at $106
+- **PSA 8.5**: 3 sales, newest 2022-09-29 at $17
+- **SGC 10**: 6 sales, newest 2026-09-30 at $50
+- **SGC 2**: 3 sales, newest 2025-09-01 at $8
+- **SGC 7**: 1 sale, newest 2026-05-04 at $6
+- **SGC 8.5**: 1 sale, newest 2023-08-23 at $9
+- **SGC 9**: 3 sales, newest 2025-09-17 at $15
+- **SGC 9.5**: 1 sale, newest 2025-09-22 at $25
 
 ## 2016 Pokémon XY Evolutions Machamp Break #60
 `machamp-break-evolutions-60` · checked 2026-12-23 · https://alt.xyz/itm/24c87413-5601-45d0-a375-c99422b9a40a/sold, https://alt.xyz/itm/1f40b268-9a79-4e40-a435-c6511c8f5b2e/sold
@@ -112734,9 +112766,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-09-06 at $82
 
 ## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Froakie #167
-`froakie-japanese-break-promo-167` · checked 2026-12-22 · https://alt.xyz/itm/6e2ff490-1f14-434e-af5d-32d0921deef2/sold
+`froakie-japanese-break-promo-167` · checked 2026-12-23 · https://alt.xyz/itm/6e2ff490-1f14-434e-af5d-32d0921deef2/sold, https://alt.xyz/itm/e2cd5f39-a6fe-4ad2-aa46-2d1cbec79dc1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $126
+- **PSA 10**: 11 sales, newest 2026-10-25 at $126
+- **PSA 9**: 1 sale, newest 2026-09-20 at $21
+- **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $56
 
 ## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Vivillon #165
 `vivillon-japanese-break-promo-165` · checked 2026-12-22 · https://alt.xyz/itm/38dd04ed-fa86-4dd1-95d7-ee7665e89e1a/sold
