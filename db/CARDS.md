@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521738 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521867 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103550,9 +103550,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-29 at $260
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Azumarill #37
-`azumarill-japanese-cruel-traitor-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/3ebc6449-08ac-4c59-addc-65fb7fbddb0f/sold
+`azumarill-japanese-cruel-traitor-1st-edition-37` · checked 2026-12-23 · https://alt.xyz/itm/3ebc6449-08ac-4c59-addc-65fb7fbddb0f/sold, https://alt.xyz/itm/3e52af14-20a8-46ef-92b3-b7eef59de3c4/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-09 at $301
+- **PSA 10**: 16 sales, newest 2026-12-09 at $301
+- **PSA 9**: 2 sales, newest 2026-12-20 at $28
+- **CGC 10**: 2 sales, newest 2026-04-04 at $16
+- **CGC 9.5**: 1 sale, newest 2025-02-19 at $12
+- **CGC 8.5**: 1 sale, newest 2024-09-29 at $6
+- **BGS 9.5**: 1 sale, newest 2022-09-25 at $52
+- **CGC Pristine 10**: 4 sales, newest 2026-07-19 at $96
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Gardevoir Ex #56
 `gardevoir-ex-japanese-cruel-traitor-1st-edition-56` · checked 2026-12-23 · https://alt.xyz/itm/d74bc5f9-2fdd-427e-9211-e8c14cd83a6c/sold, https://alt.xyz/itm/7c79718d-e881-489c-b414-277e719af15f/sold
@@ -108613,9 +108619,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-07-07 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Machamp #59
-`machamp-evolutions-reverse-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/6f72e727-e681-4791-8223-08a8c6cc8086/sold
+`machamp-evolutions-reverse-holo-59` · checked 2026-12-23 · https://alt.xyz/itm/6f72e727-e681-4791-8223-08a8c6cc8086/sold, https://alt.xyz/itm/fd020cd1-dfd4-40d6-a119-dada70ae10ff/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $351
+- **PSA 10**: 14 sales, newest 2026-12-13 at $351
+- **PSA 9**: 12 sales, newest 2026-11-16 at $65
+- **PSA 8**: 16 sales, newest 2026-10-13 at $33
+- **PSA 7**: 10 sales, newest 2026-09-22 at $15
+- **PSA 6**: 4 sales, newest 2026-12-13 at $17
+- **PSA 5**: 2 sales, newest 2026-07-07 at $13
+- **PSA 4**: 1 sale, newest 2023-03-22 at $5
+- **CGC 10**: 15 sales, newest 2026-11-30 at $53
+- **CGC 9.5**: 3 sales, newest 2026-06-06 at $35
+- **CGC 9**: 12 sales, newest 2026-11-17 at $37
+- **CGC 8.5**: 7 sales, newest 2026-11-15 at $12
+- **CGC 8**: 1 sale, newest 2026-02-12 at $18
+- **CGC 7**: 1 sale, newest 2024-04-28 at $8
+- **BGS 9.5**: 4 sales, newest 2023-01-13 at $16
+- **BGS 9**: 3 sales, newest 2022-09-27 at $20
+- **BGS 8.5**: 3 sales, newest 2025-07-10 at $7
+- **CGC 5**: 1 sale, newest 2024-06-16 at $8
+- **CGC 6**: 1 sale, newest 2024-04-28 at $7
+- **CGC 6.5**: 1 sale, newest 2024-08-04 at $6
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $2
+- **CGC Authentic**: 5 sales, newest 2026-08-30 at $23
+- **PSA 8.5**: 1 sale, newest 2022-10-30 at $12
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Machoke #58
 `machoke-evolutions-reverse-holo-58` · checked 2026-12-23 · https://alt.xyz/itm/c1237462-29c1-4a3a-b582-ab864f35cd0d/sold, https://alt.xyz/itm/0f4fc808-8be4-4f7a-81e0-2939545801e0/sold
