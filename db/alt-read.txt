@@ -13232,3 +13232,5 @@ electrode-evolutions-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 3 sa
 exeggutor-japanese-20th-anniversary-collection-101 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 16 grades
 m-audino-ex-fates-collide-85 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 31 grades
 machamp-break-evolutions-60 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 31 grades
+pidgeot-ex-evolutions-104 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 175 from Alt; pop 36 grades
+psyduck-breakpoint-reverse-holo-16 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 21 grades

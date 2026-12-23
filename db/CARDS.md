@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522897 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 523076 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107342,11 +107342,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-29 at $6
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Psyduck #16
-`psyduck-breakpoint-reverse-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/94fc3b6c-49f2-45da-970b-f5fe22a4090b/sold
+`psyduck-breakpoint-reverse-holo-16` · checked 2026-12-23 · https://alt.xyz/itm/94fc3b6c-49f2-45da-970b-f5fe22a4090b/sold, https://alt.xyz/itm/6d4a33c3-7664-4432-b729-30726d11e30f/sold
 
-- **PSA 9**: 7 sales, newest 2026-12-16 at $233
-- **PSA 8**: 5 sales, newest 2026-12-05 at $150
+- **PSA 10**: 3 sales, newest 2025-12-10 at $1,000
+- **PSA 9**: 13 sales, newest 2026-12-16 at $233
+- **PSA 8**: 8 sales, newest 2026-12-05 at $150
+- **PSA 7**: 3 sales, newest 2026-11-22 at $80
+- **PSA 6**: 1 sale, newest 2026-10-01 at $39
+- **CGC 9**: 2 sales, newest 2025-10-12 at $50
+- **CGC 8.5**: 1 sale, newest 2026-04-26 at $12
 - **BGS 9**: 1 sale, newest 2026-11-15 at $200
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $21
 
 ## 2016 Pokémon XY Breakpoint Scizor Ex #119
 `scizor-ex-breakpoint-119` · checked 2026-12-23 · https://alt.xyz/itm/cfe6e656-f5e2-4225-8dc6-94aa963c732e/sold, https://alt.xyz/itm/657f1871-f3de-4a1f-9fb6-bb7d059e3dc2/sold
@@ -108264,9 +108270,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-28 at $127
 
 ## 2016 Pokémon XY Evolutions Pidgeot Ex #104
-`pidgeot-ex-evolutions-104` · checked 2026-12-22 · https://alt.xyz/itm/d0201699-0ede-44d6-9493-0994c9c9428d/sold
+`pidgeot-ex-evolutions-104` · checked 2026-12-23 · https://alt.xyz/itm/d0201699-0ede-44d6-9493-0994c9c9428d/sold, https://alt.xyz/itm/94906b92-0d0c-4ab0-b46c-6425b569fe24/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-07 at $290
+- **PSA 10**: 13 sales, newest 2026-12-07 at $290
+- **PSA 9**: 16 sales, newest 2026-12-14 at $25
+- **PSA 8**: 15 sales, newest 2026-12-13 at $12
+- **PSA 7**: 16 sales, newest 2026-08-23 at $32
+- **PSA 6**: 15 sales, newest 2026-08-10 at $20
+- **PSA 5**: 5 sales, newest 2026-05-25 at $14
+- **PSA 1**: 3 sales, newest 2026-10-18 at $48
+- **CGC 10**: 14 sales, newest 2026-10-22 at $65
+- **CGC 9.5**: 9 sales, newest 2026-12-06 at $19
+- **CGC 9**: 15 sales, newest 2026-12-13 at $14
+- **CGC 8.5**: 16 sales, newest 2026-11-20 at $20
+- **CGC 8**: 8 sales, newest 2026-11-11 at $9
+- **BGS 9.5**: 4 sales, newest 2026-06-14 at $55
+- **BGS 9**: 3 sales, newest 2023-06-18 at $12
+- **BGS 8.5**: 5 sales, newest 2024-07-04 at $9
+- **BGS 8**: 1 sale, newest 2021-11-01 at $16
+- **CGC 6**: 1 sale, newest 2026-12-13 at $6
+- **CGC 6.5**: 2 sales, newest 2025-11-11 at $9
+- **CGC 7.5**: 3 sales, newest 2024-09-26 at $8
+- **CGC Authentic**: 4 sales, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-10-11 at $180
+- **SGC 10**: 1 sale, newest 2024-05-24 at $16
+- **SGC 8.5**: 1 sale, newest 2024-03-27 at $6
+- **SGC 9**: 1 sale, newest 2025-12-09 at $20
 
 ## 2016 Pokémon XY Evolutions Pidgeot Ex #64
 `pidgeot-ex-evolutions-64` · checked 2026-12-22 · https://alt.xyz/itm/629f4c5e-b5be-4e5f-99b9-52985706643e/sold
