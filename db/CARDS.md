@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 532155 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 532184 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104521,9 +104521,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-12-11 at $368
 
 ## 2016 Pokémon Japanese XY Starter Pack M Venusaur Ex #2
-`m-venusaur-ex-japanese-starter-pack-2` · checked 2026-12-22 · https://alt.xyz/itm/60c42ee0-9c12-4f10-a15d-fa438b0e6686/sold
+`m-venusaur-ex-japanese-starter-pack-2` · checked 2026-12-23 · https://alt.xyz/itm/60c42ee0-9c12-4f10-a15d-fa438b0e6686/sold, https://alt.xyz/itm/04c578b6-2477-4008-a4e5-d9f4a038ef6c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $120
+- **PSA 10**: 16 sales, newest 2026-12-18 at $90
+- **PSA 9**: 10 sales, newest 2026-12-14 at $42
+- **PSA 8**: 2 sales, newest 2025-02-02 at $25
+- **PSA 6**: 1 sale, newest 2023-01-22 at $25
+- **CGC 10**: 1 sale, newest 2026-11-06 at $70
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $140
 
 ## 2016 Pokémon Korean Premium Champion Pack M Gengar Ex #49
 `m-gengar-ex-korean-premium-champion-pack-49` · checked 2026-12-23 · https://alt.xyz/itm/707bca74-80c6-4e43-bde3-91514e746842/sold, https://alt.xyz/itm/c7377f66-3956-44c2-9d20-3d1cf0a0e090/sold
