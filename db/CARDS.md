@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529787 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529806 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103619,9 +103619,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 2 sales, newest 2025-04-13 at $324
 
 ## 2016 Pokémon Collection Sun Japanese Lapras #67
-`lapras-japanese-collection-67` · checked 2026-12-22 · https://alt.xyz/itm/1c1ab9e4-65e7-46fa-b9a0-9ca9cba0314f/sold
+`lapras-japanese-collection-67` · checked 2026-12-23 · https://alt.xyz/itm/1c1ab9e4-65e7-46fa-b9a0-9ca9cba0314f/sold, https://alt.xyz/itm/243c605c-4954-408b-aa5d-183665eff250/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $200
+- **PSA 10**: 16 sales, newest 2026-11-08 at $200
+- **PSA 9**: 3 sales, newest 2026-11-17 at $46
+- **CGC 10**: 1 sale, newest 2023-08-17 at $125
+- **CGC Pristine 10**: 1 sale, newest 2025-06-08 at $126
 
 ## 2016 Pokémon Collection Sun Japanese Lapras Gx #16
 `lapras-gx-japanese-collection-16` · checked 2026-12-23 · https://alt.xyz/itm/6fa53cee-3164-4413-a8da-a71329c2e721/sold, https://alt.xyz/itm/f8623e08-e516-4195-aa3a-7375258fa090/sold
