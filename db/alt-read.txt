@@ -13266,3 +13266,5 @@ greninja-reverse-foil-breakpoint-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | r
 mewtwo-ex-evolutions-52 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 245 from Alt; pop 42 grades
 raichu-japanese-20th-anniversary-collection-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 26 grades
 altaria-ex-fates-collide-reverse-holo-83 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 26 grades
+electabuzz-evolutions-promo-cosmos-holo-41 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 25 grades
+espeon-gx-japanese-collection-62 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades

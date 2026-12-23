@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 525356 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 525468 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104986,9 +104986,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-15 at $299
 
 ## 2016 Pokémon Sun and Moon Collection Sun Japanese Espeon Gx #62
-`espeon-gx-japanese-collection-62` · checked 2026-12-22 · https://alt.xyz/itm/6c90ea35-4b20-4927-8812-944a0ac8c804/sold
+`espeon-gx-japanese-collection-62` · checked 2026-12-23 · https://alt.xyz/itm/6c90ea35-4b20-4927-8812-944a0ac8c804/sold, https://alt.xyz/itm/b8d90e3c-6ceb-4bed-9c90-76b2f3317f26/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-21 at $325
+- **PSA 10**: 15 sales, newest 2026-10-21 at $325
+- **PSA 9**: 10 sales, newest 2026-11-08 at $66
+- **CGC 10**: 2 sales, newest 2026-09-13 at $65
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $16
+- **BGS 9**: 2 sales, newest 2026-08-16 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-09-13 at $150
 
 ## 2016 Pokémon Sun and Moon Japanese Collection Moon Holo Dragonite #44
 `dragonite-japanese-holo-44` · checked 2026-12-22 · https://alt.xyz/itm/ba797008-b43c-412f-b6db-8f0fe580e50e/sold
@@ -108645,12 +108650,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-18 at $444
 
 ## 2016 Pokémon XY Evolutions Promo Cosmos Holo Toys R US Electabuzz #41
-`electabuzz-evolutions-promo-cosmos-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/38aa42c2-6d91-4b22-9f14-51c5f1fc3466/sold
+`electabuzz-evolutions-promo-cosmos-holo-41` · checked 2026-12-23 · https://alt.xyz/itm/38aa42c2-6d91-4b22-9f14-51c5f1fc3466/sold, https://alt.xyz/itm/4b71e36e-587c-440f-8a7f-884d1a35c012/sold
 
-- **PSA 9**: 5 sales, newest 2026-10-10 at $300
-- **PSA 8**: 1 sale, newest 2026-09-27 at $119
-- **PSA 1**: 1 sale, newest 2026-10-23 at $185
-- **CGC 9**: 1 sale, newest 2026-11-21 at $125
+- **PSA 10**: 3 sales, newest 2023-08-04 at $300
+- **PSA 9**: 16 sales, newest 2026-10-10 at $300
+- **PSA 8**: 14 sales, newest 2026-11-02 at $99
+- **PSA 7**: 7 sales, newest 2025-12-13 at $23
+- **PSA 6**: 12 sales, newest 2026-07-09 at $130
+- **PSA 5**: 2 sales, newest 2025-03-13 at $19
+- **PSA 4**: 2 sales, newest 2026-05-31 at $27
+- **PSA 1**: 2 sales, newest 2026-10-23 at $185
+- **CGC 9.5**: 1 sale, newest 2026-07-08 at $90
+- **CGC 9**: 3 sales, newest 2026-11-21 at $125
+- **CGC 8.5**: 7 sales, newest 2025-12-21 at $5
+- **CGC 8**: 5 sales, newest 2026-11-19 at $39
+- **CGC 7**: 1 sale, newest 2025-04-23 at $22
+- **CGC 6.5**: 1 sale, newest 2025-07-04 at $10
+- **Factory Sealed**: 16 sales, newest 2026-12-21 at $66
+- **SGC 9**: 1 sale, newest 2022-11-08 at $29
 
 ## 2016 Pokémon XY Evolutions Promos Evo Prerelease Kit Nidoking #45
 `nidoking-evolutions-promo-prerelease-45` · checked 2026-12-23 · https://alt.xyz/itm/1ebe0937-7d29-409b-b89c-221be4b47678/sold, https://alt.xyz/itm/99db11ab-9ad4-4702-bdee-f23f2ee9b11e/sold
