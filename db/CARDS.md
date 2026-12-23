@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529570 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529635 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103624,9 +103624,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $200
 
 ## 2016 Pokémon Collection Sun Japanese Lapras Gx #16
-`lapras-gx-japanese-collection-16` · checked 2026-12-22 · https://alt.xyz/itm/6fa53cee-3164-4413-a8da-a71329c2e721/sold
+`lapras-gx-japanese-collection-16` · checked 2026-12-23 · https://alt.xyz/itm/6fa53cee-3164-4413-a8da-a71329c2e721/sold, https://alt.xyz/itm/f8623e08-e516-4195-aa3a-7375258fa090/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $175
+- **PSA 10**: 13 sales, newest 2026-10-19 at $175
+- **PSA 9**: 8 sales, newest 2026-05-19 at $40
+- **PSA 8**: 1 sale, newest 2024-03-08 at $11
+- **CGC 10**: 16 sales, newest 2026-10-25 at $28
+- **CGC 9.5**: 2 sales, newest 2026-01-18 at $12
+- **CGC 9**: 7 sales, newest 2026-09-13 at $10
+- **CGC 8.5**: 2 sales, newest 2026-08-31 at $10
+- **CGC 8**: 1 sale, newest 2026-09-13 at $8
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-10-17 at $55
 
 ## 2016 Pokémon Collection Sun Japanese Solgaleo Gx #40
 `solgaleo-gx-japanese-collection-40` · checked 2026-12-22 · https://alt.xyz/itm/b4ece1e2-3662-48b4-8770-ea3986b4b900/sold
