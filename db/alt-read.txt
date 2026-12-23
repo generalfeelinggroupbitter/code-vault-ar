@@ -13258,3 +13258,5 @@ latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33 | ONEREAD-
 rayquaza-spirit-link-japanese-premium-champion-pack-116 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades
 jack-of-spades-playing-cards-maiko-pikachu-okuge-pikachu | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 2 grades
 m-venusaur-ex-evolutions-100 | ONEREAD-DONE | 2026-12-23 | replaced 20 sales (last 12 months + Alt's span per grade) with 260 from Alt; pop 41 grades
+poliwrath-evolutions-reverse-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 26 grades
+steelix-ex-steam-siege-67 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 32 grades

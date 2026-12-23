@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524642 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524839 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104658,10 +104658,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-08-20 at $12
 
 ## 2016 Pokémon Steam Siege Steelix Ex #67
-`steelix-ex-steam-siege-67` · checked 2026-12-22 · https://alt.xyz/itm/48d3e467-e301-4328-ac68-70bf2748e9e9/sold
+`steelix-ex-steam-siege-67` · checked 2026-12-23 · https://alt.xyz/itm/48d3e467-e301-4328-ac68-70bf2748e9e9/sold, https://alt.xyz/itm/2211692b-07f0-47c5-a86d-865a65e88e26/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-12 at $282
+- **PSA 10**: 15 sales, newest 2026-11-12 at $282
+- **PSA 9**: 14 sales, newest 2026-11-02 at $31
+- **PSA 8**: 15 sales, newest 2026-12-01 at $17
+- **PSA 7**: 14 sales, newest 2026-10-02 at $22
+- **PSA 6**: 2 sales, newest 2026-10-22 at $50
+- **PSA 5**: 2 sales, newest 2026-10-20 at $20
 - **PSA 1**: 1 sale, newest 2026-11-06 at $115
+- **CGC 10**: 8 sales, newest 2026-04-06 at $19
+- **CGC 9.5**: 1 sale, newest 2026-01-31 at $15
+- **CGC 9**: 7 sales, newest 2026-12-13 at $3
+- **CGC 8.5**: 4 sales, newest 2026-09-15 at $17
+- **CGC 8**: 3 sales, newest 2026-11-22 at $8
+- **BGS 9**: 2 sales, newest 2025-09-16 at $23
+- **BGS 8**: 1 sale, newest 2022-07-24 at $16
+- **CGC 5**: 1 sale, newest 2025-09-14 at $7
+- **CGC 5.5**: 1 sale, newest 2025-06-09 at $6
+- **CGC 6.5**: 2 sales, newest 2026-07-24 at $5
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $5
+- **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $62
+- **SGC 10**: 1 sale, newest 2024-09-12 at $12
+- **SGC 9.5**: 1 sale, newest 2026-12-14 at $50
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Dragon Majesty Pin Collection Latias #SM135
 `latias-star-promo-sm135` · checked 2026-12-23 · https://alt.xyz/itm/e33d4e0b-97dc-486a-aed1-1325e4ed198b/sold, https://alt.xyz/itm/4a4558e0-9db8-4568-b3ea-82e1fd54ae56/sold
@@ -109092,9 +109111,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2024-08-01 at $8
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Poliwrath #25
-`poliwrath-evolutions-reverse-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/b5512fa3-5605-4a2a-9e4c-17bdbf58be46/sold
+`poliwrath-evolutions-reverse-holo-25` · checked 2026-12-23 · https://alt.xyz/itm/b5512fa3-5605-4a2a-9e4c-17bdbf58be46/sold, https://alt.xyz/itm/d527b9de-012f-4fc1-8380-4682844f8c27/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $212
+- **PSA 10**: 12 sales, newest 2026-12-19 at $212
+- **PSA 9**: 15 sales, newest 2026-11-01 at $50
+- **PSA 8**: 16 sales, newest 2026-10-22 at $20
+- **PSA 7**: 12 sales, newest 2026-11-28 at $13
+- **PSA 6**: 2 sales, newest 2026-06-28 at $11
+- **PSA 5**: 1 sale, newest 2023-07-02 at $1
+- **CGC 10**: 10 sales, newest 2026-07-07 at $40
+- **CGC 9.5**: 4 sales, newest 2026-11-26 at $47
+- **CGC 9**: 9 sales, newest 2026-10-31 at $18
+- **CGC 8.5**: 11 sales, newest 2026-10-25 at $20
+- **CGC 8**: 7 sales, newest 2026-11-19 at $95
+- **CGC 7**: 1 sale, newest 2026-09-16 at $11
+- **BGS 9.5**: 1 sale, newest 2022-10-02 at $26
+- **BGS 9**: 3 sales, newest 2025-06-18 at $10
+- **BGS 8.5**: 2 sales, newest 2023-05-21 at $8
+- **CGC 7.5**: 1 sale, newest 2026-05-24 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-08 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Top 8 North America Championship Double Colorless Energy #90
 `double-colorless-energy-evolutions-reverse-holo-90` · checked 2026-12-23 · https://alt.xyz/itm/2b5b6f8e-2ada-4407-8608-8f9edb67b8ee/sold, https://alt.xyz/itm/22644eb6-9364-4cc4-b3a4-5019a516c62a/sold, https://alt.xyz/itm/71a5caf4-beba-4021-a639-c37e0bdedb10/sold
