@@ -3453,3 +3453,5 @@ slowbro-ex-evolutions-holo-26 | CGC 8.5 | $1 | 2026-09-20 | Alt-reported eBay (a
 slowbro-ex-evolutions-holo-26 | PSA 6 | $2 | 2022-05-15 | Alt-reported eBay (auction) | grade median $9 | OPEN
 slowking-breakpoint-cosmos-holo-21 | PSA 7 | $3 | 2026-10-11 | Alt-reported eBay (auction) | grade median $14 | OPEN
 slowking-breakpoint-cosmos-holo-21 | PSA 7 | $3 | 2025-03-22 | Alt-reported eBay (auction) | grade median $14 | OPEN
+karen-star-battle-arena-decks-keldeo-vs-rayquaza-promo-xy177 | PSA 8 | $2 | 2024-10-28 | Alt-reported eBay (auction) | grade median $30 | OPEN
+karen-star-battle-arena-decks-keldeo-vs-rayquaza-promo-xy177 | PSA 9 | $3 | 2023-04-30 | Alt-reported eBay (auction) | grade median $27 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529670 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529713 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105859,10 +105859,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-07-03 at $128
 
 ## 2016 Pokémon XY Black Star Battle Arena Decks Keldeo Vs Rayquaza Promo Karen #XY177
-`karen-star-battle-arena-decks-keldeo-vs-rayquaza-promo-xy177` · checked 2026-12-22 · https://alt.xyz/itm/d027554d-bbd2-4ae7-ab5f-f34c0828be1f/sold
+`karen-star-battle-arena-decks-keldeo-vs-rayquaza-promo-xy177` · checked 2026-12-23 · https://alt.xyz/itm/d027554d-bbd2-4ae7-ab5f-f34c0828be1f/sold, https://alt.xyz/itm/977800cf-4d10-4969-8552-271f1e4314f9/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-09 at $200
-- **CGC 9.5**: 1 sale, newest 2026-12-18 at $199
+- **PSA 9**: 9 sales, newest 2026-11-09 at $200
+- **PSA 8**: 7 sales, newest 2026-11-09 at $75
+- **PSA 7**: 5 sales, newest 2026-11-08 at $15
+- **PSA 6**: 1 sale, newest 2026-02-01 at $24
+- **CGC 10**: 1 sale, newest 2024-03-03 at $26
+- **CGC 9.5**: 3 sales, newest 2026-12-18 at $199
+- **CGC 9**: 8 sales, newest 2026-12-13 at $25
+- **CGC 8.5**: 1 sale, newest 2026-07-09 at $13
+- **CGC 8**: 3 sales, newest 2026-11-15 at $39
+- **CGC 6**: 1 sale, newest 2026-12-13 at $7
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $8
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC Authentic**: 4 sales, newest 2026-11-09 at $10
 
 ## 2016 Pokémon XY Black Star Promo Alola Collector's Pin 2 Pack Blister Absol #XY178
 `absol-star-promo-xy178` · checked 2026-12-23 · https://alt.xyz/itm/65a4734a-6aa2-400e-bd77-cc8be7fc0231/sold, https://alt.xyz/itm/02fd32c8-da46-4b85-8bd0-048f61fbea91/sold
