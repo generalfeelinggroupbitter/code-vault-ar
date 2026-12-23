@@ -13414,3 +13414,30 @@ m-venusaur-ex-japanese-starter-pack-2 | ONEREAD-DONE | 2026-12-23 | replaced 3 s
 raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 10 grades
 lucario-diamond-pearl-reverse-holo-6 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 29 grades
 alakazam-lv-x-japanese-bonds-end-of-time-holo-42 | ONEREAD-DONE | 2026-12-23 | replaced 1 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 10 grades
+ledyba-japanese-southern-islands-165 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1999 Southern Islands Japanese Reverse Holo Ledyba (x3)
+metagross-ex-hidden-legends-reverse-holo-11 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Metagross #11 (x3)
+omastar-japanese-topsun-green-back-139 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1996 Pokemon Topsun Japanese Omastar #139
+pidgeotto-ex-holon-phantoms-reverse-holo-49 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Holon Phantoms Holo Pidgeotto #49
+pokemon-retransfer-trainer-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+team-magmas-claydol-ex-team-magma-vs-team-aqua-reverse-holo-33 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Team Magma Vs Team Aqua Team Magma's Claydol #33
+charizard-ex-fa-shiny-japanese-shiny-treasure-331 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+regice-japanese-mirage-forest-gold-star-033 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2005 Pokemon Mirage Forest Gold Star Japanese 1st Edition Holo Regice #33
+bianca-devotion-sar-japanese-cyber-judge-97 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+charizard-japanese-dragon-frontiers-gold-star-052 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Dragon Frontiers Japanese 1st Edition Gold Star Holo Charizard #052
+lapras-ex-fa-japanese-stellar-miracle-117 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+dark-persian-wizards-black-star-promo-17-holo-60-hp | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2000 Pokemon Wizards of the Coast Black Star Promo Nintendo Magazine Dark Persian #17
+grey-star-ivy-pikachu-corocoro-comics-promo-glossy-025 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+kangaskhan-family-event-trophy-1998-jp | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1998 Gym Booster 1: Leaders' Stadium Japanese Holo (No Rarity) Kuchiba City Gym Deck Lt. Surge's Magneton
+lucario-lv-x-japanese-black-star-promo-4 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2008 Pokemon Diamond and Pearl Japanese Holo Moonlit Pursuit Dawn Dash Special Pack Palkia Lv X #105DPP (x3)
+pikachu-japanese-base-expansion-pack-16 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2001 Pokemon Base Expansion Pack Japanese 1st Edition Pikachu #016
+ramos-select-la-liga-2023-white-sparkle-183 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+torterra-lv-x-japanese-space-time-creation-1st-edition-promo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+tyranitar-japanese-base-expansion-pack-1st-edition-95 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese Holo Tyranitar #95
+black-kyurem-ex-fa-japanese-paradise-dragona-77 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Ruler of the Black Flame Japanese Ultra Rare Charizard Ex #139
+charizard-japanese-base-expansion-pack-71 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese 1st Edition Charizard #71
+double-pikachu-bandai-carddass-vending-1998-prism-3 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 1998 Bandai Carddass Pokemon Anime Series Prism Pikachu #3 (x3)
