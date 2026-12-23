@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530574 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530573 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -113020,10 +113020,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-10-22 at $6
 
 ## 2016 Strong?Cute Pikachu 2 - Japanese Pokémon Center Purchase Mega Lucario Poncho Pikachu
-`mega-lucario-poncho-pikachu-japanese-strong-cute-2` · checked 2026-12-22 · https://alt.xyz/itm/e87e337d-bfb5-4645-9059-d2c06ed6cebe/sold
+`mega-lucario-poncho-pikachu-japanese-strong-cute-2` · checked 2026-12-23 · https://alt.xyz/itm/e87e337d-bfb5-4645-9059-d2c06ed6cebe/sold, https://alt.xyz/itm/1e3c43ce-661e-4d0b-b6fb-4ed0d8cc00ba/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-20 at $186
-- **CGC 9**: 1 sale, newest 2026-12-20 at $120
+- **CGC 5**: 1 sale, newest 2026-01-16 at $38
 
 ## 2016 Sun & Moon Promos Japanese Toys "R" US Sm Gx Starter Pikachu #8
 `pikachu-japanese-promo-8` · checked 2026-12-23 · https://alt.xyz/itm/c0fd35e6-487a-4abf-b85e-9ffb03f43a09/sold, https://alt.xyz/itm/92e70576-3793-4b72-9571-1bdd8e6e6a41/sold
