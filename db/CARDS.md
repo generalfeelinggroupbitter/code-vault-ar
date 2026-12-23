@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529713 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529787 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -113082,9 +113082,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-08-09 at $37
 
 ## 2016 XY Fates Collide Promos Regirock Ex #43a
-`regirock-ex-fates-collide-promo-43` · checked 2026-12-22 · https://alt.xyz/itm/4d72b585-91c0-4476-9fcc-69c5b0d743bd/sold
+`regirock-ex-fates-collide-promo-43` · checked 2026-12-23 · https://alt.xyz/itm/4d72b585-91c0-4476-9fcc-69c5b0d743bd/sold, https://alt.xyz/itm/741aa4bf-8668-465d-9e6d-ead8d1f6a003/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-24 at $200
+- **PSA 10**: 12 sales, newest 2026-10-08 at $4,200
+- **PSA 9**: 15 sales, newest 2026-10-24 at $200
+- **PSA 8**: 16 sales, newest 2026-11-27 at $50
+- **PSA 7**: 16 sales, newest 2026-12-07 at $45
+- **PSA 6**: 7 sales, newest 2026-11-30 at $26
+- **CGC 8.5**: 3 sales, newest 2026-01-18 at $30
+- **CGC 8**: 3 sales, newest 2026-11-16 at $8
+- **CGC 7**: 1 sale, newest 2026-10-18 at $23
+- **BGS 9**: 2 sales, newest 2026-03-02 at $90
+- **CGC 7.5**: 2 sales, newest 2026-08-11 at $29
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $8
 
 ## 2017 Pokémon Japanese SM Promo Center Tohoku Reopening Tohoku's Pikachu #88
 `tohoku-reopening-pikachu-promo-center-88` · checked 2026-12-16 · https://alt.xyz/itm/70ab2c0c-2058-48cb-b557-0d8a08473708/sold
