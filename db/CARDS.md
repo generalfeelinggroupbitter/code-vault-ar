@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526615 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526657 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104122,9 +104122,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-14 at $135
 
 ## 2016 Pokémon Japanese Sun & Moon Collection Sun Arcanine-Holo #10
-`arcanine-holo-japanese-collection-holo-10` · checked 2026-12-22 · https://alt.xyz/itm/1e9c9909-da33-427f-bd05-114c44fb6416/sold
+`arcanine-holo-japanese-collection-holo-10` · checked 2026-12-23 · https://alt.xyz/itm/1e9c9909-da33-427f-bd05-114c44fb6416/sold, https://alt.xyz/itm/e1e88320-df60-4a75-b08c-7ca91ee98f2f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $240
+- **CGC 10**: 2 sales, newest 2026-04-14 at $23
+- **CGC 9**: 2 sales, newest 2026-08-11 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $77
 
 ## 2016 Pokémon Japanese Sun & Moon Promo Center Sapporo's Pikachu #5
 `sapporo-pikachu-sm-promo-center-5` · checked 2026-12-11 · https://alt.xyz/itm/2903d2ee-0d6d-4a39-9b63-b2a3d7054d5d/sold
@@ -105279,9 +105281,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-05 at $250
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Brock's Guts #100
-`brocks-guts-japanese-20th-anniversary-collection-1st-edition-100` · checked 2026-12-22 · https://alt.xyz/itm/138730c1-08e2-483c-955d-1f970b46698f/sold
+`brocks-guts-japanese-20th-anniversary-collection-1st-edition-100` · checked 2026-12-23 · https://alt.xyz/itm/138730c1-08e2-483c-955d-1f970b46698f/sold, https://alt.xyz/itm/f6a10d50-1e6c-493f-bf8d-a0d3c5f46f2a/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-14 at $199
+- **PSA 10**: 16 sales, newest 2026-11-14 at $199
+- **PSA 9**: 15 sales, newest 2026-10-11 at $79
+- **PSA 8**: 1 sale, newest 2025-05-11 at $87
+- **CGC 10**: 4 sales, newest 2026-06-25 at $230
+- **CGC 9**: 1 sale, newest 2025-05-04 at $100
+- **BGS 10**: 1 sale, newest 2025-07-09 at $187
+- **BGS 9.5**: 2 sales, newest 2026-01-09 at $103
+- **CGC 6.5**: 1 sale, newest 2026-10-18 at $55
+- **CGC Pristine 10**: 3 sales, newest 2026-06-07 at $200
+- **PSA Authentic**: 1 sale, newest 2026-10-23 at $301
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Charizard Ex #090
 `charizard-ex-japanese-20th-anniversary-collection-1st-edition-90` · checked 2026-12-23 · https://alt.xyz/itm/61c59614-a4df-4836-af55-2accf8515bba/sold, https://alt.xyz/itm/08683b94-f78c-4671-a13f-8edb3c35695b/sold

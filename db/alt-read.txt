@@ -13290,3 +13290,5 @@ genesect-japanese-mythical-legendary-dream-shine-collection-1st-edition-29 | ONE
 tyranitar-japanese-awakening-psychic-king-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 11 grades
 chandelure-japanese-fever-burst-fighter-1st-edition-27 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 7 grades
 charizard-spirit-link-japanese-expansion-pack-20th-anniversary-1st-edition-83 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 18 grades
+brocks-guts-japanese-20th-anniversary-collection-1st-edition-100 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 16 grades
+arcanine-holo-japanese-collection-holo-10 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades
