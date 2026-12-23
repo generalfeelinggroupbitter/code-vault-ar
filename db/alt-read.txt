@@ -13254,3 +13254,5 @@ m-rayquaza-ex-japanese-premium-champion-pack-97 | ONEREAD-DONE | 2026-12-23 | re
 charizard-ex-japanese-starter-pack-10 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 22 grades
 charizard-pikachu-center-online-thank-you-card | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 2 grades
 magearna-ex-steam-siege-75 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 29 grades
+latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 13 grades
+rayquaza-spirit-link-japanese-premium-champion-pack-116 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades

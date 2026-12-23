@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524341 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524396 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104523,9 +104523,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-19 at $218
 
 ## 2016 Pokémon Premium Champion Pack Japanese Rayquaza Spirit Link #116
-`rayquaza-spirit-link-japanese-premium-champion-pack-116` · checked 2026-12-22 · https://alt.xyz/itm/9123f928-70b0-40fa-b131-e2319f6dba56/sold
+`rayquaza-spirit-link-japanese-premium-champion-pack-116` · checked 2026-12-23 · https://alt.xyz/itm/9123f928-70b0-40fa-b131-e2319f6dba56/sold, https://alt.xyz/itm/e83922bb-6561-4ed7-a889-47fb0e5a9db3/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $350
+- **PSA 10**: 14 sales, newest 2026-11-26 at $350
+- **PSA 9**: 9 sales, newest 2026-11-08 at $40
+- **PSA 8**: 1 sale, newest 2025-12-30 at $31
+- **PSA 6**: 2 sales, newest 2026-06-05 at $65
+- **PSA 5**: 1 sale, newest 2026-06-25 at $55
+- **CGC 9**: 1 sale, newest 2025-12-03 at $32
+- **CGC Pristine 10**: 6 sales, newest 2026-12-03 at $313
 
 ## 2016 Pokémon Premium Champion Pack Japanese Reverse Holo Rayquaza Ex #96
 `rayquaza-ex-japanese-premium-champion-pack-reverse-holo-96` · checked 2026-12-23 · https://alt.xyz/itm/965d267c-a027-4f2a-8be2-f61345645916/sold, https://alt.xyz/itm/5600f3e1-4502-4a71-9d4e-eb625546f155/sold
@@ -106691,9 +106697,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-05-17 at $560
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese Latios Ex #033
-`latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33` · checked 2026-12-22 · https://alt.xyz/itm/812b6faa-a4bc-461c-9213-76d3392ccade/sold
+`latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33` · checked 2026-12-23 · https://alt.xyz/itm/812b6faa-a4bc-461c-9213-76d3392ccade/sold, https://alt.xyz/itm/ad4f069a-dd25-49c8-a11b-a165f69b6717/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-23 at $164
+- **PSA 10**: 16 sales, newest 2026-11-01 at $103
+- **PSA 9**: 4 sales, newest 2026-06-04 at $60
+- **PSA 8**: 1 sale, newest 2026-01-28 at $12
+- **CGC 10**: 8 sales, newest 2026-11-29 at $75
 
 ## 2016 Pokémon XY Break Pokekyun Collection 1st Edition Japanese Megagardevoir Ex Rr #20
 `megagardevoir-ex-rr-japanese-break-pokekyun-collection-1st-edition-20` · checked 2026-12-23 · https://alt.xyz/itm/8121d26f-e93d-4132-b386-6c4ae8553d61/sold, https://alt.xyz/itm/bf159471-5f9e-486d-8c31-d8534845787a/sold
