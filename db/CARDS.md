@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527546 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527616 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103330,10 +103330,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-06-21 at $725
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese M Altaria Ex #84
-`m-altaria-ex-japanese-awakening-psychic-king-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/2f7dee49-2cd8-4bdd-8843-28ebdfd6317e/sold
+`m-altaria-ex-japanese-awakening-psychic-king-1st-edition-84` · checked 2026-12-23 · https://alt.xyz/itm/2f7dee49-2cd8-4bdd-8843-28ebdfd6317e/sold, https://alt.xyz/itm/116a0a7c-b403-4a91-bee9-cd55e5566a02/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $263
-- **PSA 9**: 1 sale, newest 2026-10-28 at $252
+- **PSA 10**: 15 sales, newest 2026-10-15 at $263
+- **PSA 9**: 3 sales, newest 2026-10-28 at $252
+- **CGC 4**: 1 sale, newest 2026-11-08 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $222
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Team Rocket's Handiwork #87
 `team-rockets-handiwork-japanese-awakening-psychic-king-1st-edition-87` · checked 2026-12-23 · https://alt.xyz/itm/cde24d8e-389c-4230-afe5-e1681b0a1586/sold, https://alt.xyz/itm/531b9dcf-ed67-4e08-9127-f746b3b6a296/sold
@@ -109675,11 +109677,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-18 at $122
 
 ## 2016 Pokémon XY Expansion 20th Anniversary Collection Japanese 1st Edition Holo Charizard Ex #012
-`charizard-ex-japanese-expansion-20th-anniversary-collection-1st-edition-holo-12` · checked 2026-12-22 · https://alt.xyz/itm/24bfd07f-b0e7-4edd-b743-cccc416106f1/sold
+`charizard-ex-japanese-expansion-20th-anniversary-collection-1st-edition-holo-12` · checked 2026-12-23 · https://alt.xyz/itm/24bfd07f-b0e7-4edd-b743-cccc416106f1/sold, https://alt.xyz/itm/220c2df3-b97d-4837-b35b-60d47f9dbe9e/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $159
-- **CGC 9**: 1 sale, newest 2026-11-15 at $150
-- **BGS 9.5**: 1 sale, newest 2026-10-12 at $210
+- **PSA 10**: 15 sales, newest 2026-11-22 at $159
+- **PSA 9**: 14 sales, newest 2026-11-17 at $100
+- **PSA 8**: 3 sales, newest 2026-11-08 at $23
+- **PSA 7**: 1 sale, newest 2023-05-24 at $21
+- **PSA 5**: 1 sale, newest 2022-10-03 at $7
+- **PSA 2**: 1 sale, newest 2025-10-18 at $26
+- **CGC 10**: 6 sales, newest 2026-07-07 at $175
+- **CGC 9**: 2 sales, newest 2026-11-15 at $150
+- **BGS 10**: 2 sales, newest 2025-01-29 at $52
+- **BGS 9.5**: 9 sales, newest 2026-10-12 at $210
+- **BGS 9**: 1 sale, newest 2026-10-18 at $43
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $29
+- **CGC Pristine 10**: 6 sales, newest 2026-12-07 at $180
 
 ## 2016 Pokémon XY Fates Collide Alakazam Ex #117
 `alakazam-ex-fates-collide-117` · checked 2026-12-23 · https://alt.xyz/itm/88611c68-a1a3-4b27-a221-1ad2490dc3e3/sold, https://alt.xyz/itm/83ceedff-8b78-4605-83f4-7f845584715f/sold

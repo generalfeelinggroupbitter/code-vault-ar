@@ -13316,3 +13316,5 @@ genesect-ex-fates-collide-64 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (las
 snorlax-japanese-starter-pack-47 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
 volcanion-ex-steam-siege-holo-26 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 29 grades
 steelix-ex-japanese-fever-burst-fighter-1st-edition-57 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 13 grades
+charizard-ex-japanese-expansion-20th-anniversary-collection-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 18 grades
+m-altaria-ex-japanese-awakening-psychic-king-1st-edition-84 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades
