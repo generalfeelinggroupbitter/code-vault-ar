@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524396 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524642 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104459,9 +104459,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-27 at $252
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Jack of Spades
-`jack-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/936e365f-acda-463b-b4eb-8b896cf4f699/sold
+`jack-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-23 · https://alt.xyz/itm/936e365f-acda-463b-b4eb-8b896cf4f699/sold, https://alt.xyz/itm/02a7c595-311e-4c50-a390-3cbdd6695780/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $204
+- **PSA 10**: 7 sales, newest 2026-10-07 at $204
+- **PSA 9**: 1 sale, newest 2026-01-25 at $31
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu King of Spades
 `king-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/9c61530c-8d86-462d-a689-d350f6accf89/sold
@@ -109235,11 +109236,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 10 sales, newest 2026-05-22 at $150
 
 ## 2016 Pokémon XY Evolutions Ultra Rare M Venusaur Ex #100
-`m-venusaur-ex-evolutions-100` · checked 2026-12-22 · https://alt.xyz/itm/17e027a1-47f8-4822-96e6-5627f576eb9e/sold
+`m-venusaur-ex-evolutions-100` · checked 2026-12-23 · https://alt.xyz/itm/17e027a1-47f8-4822-96e6-5627f576eb9e/sold, https://alt.xyz/itm/2d56830c-5282-4eb2-9e49-8b8239b150ea/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $230
-- **PSA 9**: 2 sales, newest 2026-11-26 at $120
-- **CGC 10**: 2 sales, newest 2026-10-31 at $175
+- **PSA 10**: 15 sales, newest 2026-12-21 at $250
+- **PSA 9**: 14 sales, newest 2026-12-21 at $65
+- **PSA 8**: 13 sales, newest 2026-12-19 at $30
+- **PSA 7**: 16 sales, newest 2026-11-20 at $30
+- **PSA 6**: 16 sales, newest 2026-11-15 at $34
+- **PSA 5**: 8 sales, newest 2026-08-18 at $35
+- **PSA 4**: 6 sales, newest 2026-08-15 at $20
+- **PSA 1**: 3 sales, newest 2026-09-01 at $73
+- **CGC 10**: 15 sales, newest 2026-12-13 at $70
+- **CGC 9.5**: 16 sales, newest 2026-11-01 at $38
+- **CGC 9**: 15 sales, newest 2026-12-21 at $34
+- **CGC 8.5**: 16 sales, newest 2026-12-21 at $19
+- **CGC 8**: 12 sales, newest 2026-05-24 at $25
+- **CGC 7**: 3 sales, newest 2026-03-05 at $37
+- **BGS 10**: 3 sales, newest 2026-08-31 at $760
+- **BGS 9.5**: 15 sales, newest 2026-08-27 at $90
+- **BGS 9**: 16 sales, newest 2026-12-19 at $48
+- **BGS 8.5**: 10 sales, newest 2026-05-03 at $23
+- **BGS 8**: 1 sale, newest 2022-01-30 at $25
+- **BGS 6.5**: 1 sale, newest 2022-06-14 at $15
+- **BGS 7.5**: 2 sales, newest 2026-11-07 at $21
+- **CGC 2.5**: 1 sale, newest 2026-10-04 at $17
+- **CGC 5.5**: 1 sale, newest 2025-04-29 at $20
+- **CGC 6**: 2 sales, newest 2025-10-01 at $80
+- **CGC 7.5**: 9 sales, newest 2026-12-14 at $36
+- **CGC Authentic**: 3 sales, newest 2026-04-09 at $150
+- **CGC Pristine 10**: 10 sales, newest 2026-12-05 at $425
+- **SGC 10**: 7 sales, newest 2026-01-05 at $500
+- **SGC 2**: 1 sale, newest 2024-06-15 at $10
+- **SGC 8**: 3 sales, newest 2025-07-21 at $38
+- **SGC 8.5**: 1 sale, newest 2024-09-04 at $16
+- **SGC 9**: 2 sales, newest 2024-04-12 at $30
+- **SGC 9.5**: 4 sales, newest 2025-07-10 at $53
 
 ## 2016 Pokémon XY Evolutions Venusaur Ex #1
 `venusaur-ex-evolutions-1` · checked 2026-12-22 · https://alt.xyz/itm/406f4c5b-17ea-44e0-a802-46e449bd2f20/sold
