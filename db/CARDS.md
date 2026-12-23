@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522115 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522217 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104099,10 +104099,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 7 sales, newest 2026-02-02 at $550
 
 ## 2016 Pokémon Japanese XY Promo Black Mega Gardevoir Pikachu #64
-`pikachu-japanese-promo-64` · checked 2026-12-22 · https://alt.xyz/itm/51ae241a-b3b9-4625-b937-889047799a54/sold
+`pikachu-japanese-promo-64` · checked 2026-12-23 · https://alt.xyz/itm/51ae241a-b3b9-4625-b937-889047799a54/sold, https://alt.xyz/itm/cdac7688-8ff5-4fe6-a261-a89ac4f282ea/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-28 at $373
-- **PSA 9**: 1 sale, newest 2026-10-23 at $148
+- **PSA 10**: 16 sales, newest 2026-11-16 at $621
+- **PSA 9**: 11 sales, newest 2026-11-19 at $108
+- **PSA 8**: 5 sales, newest 2026-04-13 at $135
+- **PSA 7**: 1 sale, newest 2025-08-30 at $24
+- **PSA 6**: 1 sale, newest 2026-09-10 at $100
+- **PSA 5**: 1 sale, newest 2026-12-06 at $18
+- **PSA 3**: 1 sale, newest 2026-08-06 at $60
+- **PSA 1**: 16 sales, newest 2026-12-21 at $80
+- **CGC 9.5**: 1 sale, newest 2026-11-04 at $26
+- **CGC 9**: 3 sales, newest 2026-03-16 at $85
+- **CGC 6**: 1 sale, newest 2025-12-01 at $14
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-09-26 at $130
 
 ## 2016 Pokémon Japanese XY Promo Center Kyoto Okuge-Sama & Maiko-Han Pikachu #221
 `kyoto-okuge-sama-maiko-han-pikachu-promo-center-221` · checked 2026-12-11 · https://alt.xyz/itm/eec1867a-8ab8-4dfc-8a34-647ebaeb4296/sold
@@ -104338,10 +104349,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-11 at $195
 
 ## 2016 Pokémon Mythical Legendary Dream Shine Collection Japanese 1st Edition Shaymin #4
-`shaymin-japanese-mythical-legendary-dream-shine-collection-1st-edition-4` · checked 2026-12-22 · https://alt.xyz/itm/fb409b4e-a980-4ded-9dd3-dece7663d712/sold
+`shaymin-japanese-mythical-legendary-dream-shine-collection-1st-edition-4` · checked 2026-12-23 · https://alt.xyz/itm/fb409b4e-a980-4ded-9dd3-dece7663d712/sold, https://alt.xyz/itm/1f7989e5-9c92-4e77-b10c-99f7b6f66fb4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $330
-- **PSA 9**: 1 sale, newest 2026-10-28 at $140
+- **PSA 10**: 16 sales, newest 2026-12-10 at $332
+- **PSA 9**: 16 sales, newest 2026-12-05 at $87
+- **PSA 8**: 4 sales, newest 2026-10-19 at $80
+- **PSA 7**: 4 sales, newest 2026-10-07 at $89
+- **PSA 6**: 2 sales, newest 2026-09-05 at $50
+- **PSA 5**: 1 sale, newest 2023-01-30 at $35
+- **PSA 3**: 1 sale, newest 2025-09-14 at $17
+- **CGC 10**: 5 sales, newest 2026-06-28 at $150
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $49
+- **CGC 9**: 5 sales, newest 2026-11-01 at $59
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $44
+- **CGC 8**: 2 sales, newest 2026-06-10 at $19
+- **BGS 9.5**: 3 sales, newest 2023-05-21 at $62
+- **CGC Pristine 10**: 5 sales, newest 2026-10-23 at $325
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Jack of Hearts
 `jack-of-hearts-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/c06ff8e9-ce57-48c6-a3ba-686ec25e54a2/sold

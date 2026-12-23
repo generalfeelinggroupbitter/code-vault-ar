@@ -3390,3 +3390,4 @@ starmie-break-32 | CGC 9 | $2 | 2026-08-30 | Alt-reported eBay (auction) | grade
 starmie-break-32 | PSA 8 | $3 | 2026-08-19 | Alt-reported eBay (auction) | grade median $12 | OPEN
 pikachu-star-shining-legends-premium-powers-collection-promo-holo-sm81 | CGC 8.5 | $2 | 2024-07-28 | Alt-reported eBay (auction) | grade median $18 | OPEN
 machamp-evolutions-reverse-holo-59 | CGC 9.5 | $4 | 2024-01-26 | Alt-reported eBay (auction) | grade median $25 | OPEN
+pikachu-japanese-promo-64 | PSA 8 | $11 | 2022-05-16 | Alt-reported eBay (auction) | grade median $51 | OPEN
