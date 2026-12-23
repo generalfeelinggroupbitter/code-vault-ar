@@ -13264,3 +13264,5 @@ gengar-spirit-link-japanese-break-premium-champion-pack-111 | ONEREAD-DONE | 202
 dedenne-u-japanese-break-pokekyun-collection-1st-edition-12 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 11 grades
 greninja-reverse-foil-breakpoint-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
 mewtwo-ex-evolutions-52 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 245 from Alt; pop 42 grades
+raichu-japanese-20th-anniversary-collection-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 26 grades
+altaria-ex-fates-collide-reverse-holo-83 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 26 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 525166 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 525356 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105273,9 +105273,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-19 at $115
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Raichu #34
-`raichu-japanese-20th-anniversary-collection-1st-edition-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/e9965dee-51b0-43e1-a148-60f3a49ee25f/sold
+`raichu-japanese-20th-anniversary-collection-1st-edition-holo-34` · checked 2026-12-23 · https://alt.xyz/itm/e9965dee-51b0-43e1-a148-60f3a49ee25f/sold, https://alt.xyz/itm/839bbe4f-b953-4355-ad26-1b42ffba3b7f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $144
+- **PSA 10**: 16 sales, newest 2026-12-20 at $147
+- **PSA 9**: 14 sales, newest 2026-12-07 at $37
+- **PSA 8**: 15 sales, newest 2026-11-19 at $25
+- **PSA 7**: 5 sales, newest 2026-10-25 at $44
+- **PSA 6**: 1 sale, newest 2025-04-04 at $30
+- **CGC 10**: 16 sales, newest 2026-12-15 at $60
+- **CGC 9.5**: 6 sales, newest 2025-11-25 at $17
+- **CGC 9**: 16 sales, newest 2026-11-01 at $18
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $28
+- **CGC 8**: 3 sales, newest 2026-11-26 at $20
+- **BGS 10**: 9 sales, newest 2025-05-29 at $80
+- **BGS 9.5**: 16 sales, newest 2026-10-28 at $51
+- **BGS 9**: 3 sales, newest 2025-05-30 at $15
+- **BGS Black Label 10**: 1 sale, newest 2026-05-20 at $3,500
+- **CGC 7.5**: 3 sales, newest 2026-05-03 at $14
+- **CGC Authentic**: 3 sales, newest 2026-03-01 at $20
+- **CGC Pristine 10**: 15 sales, newest 2026-12-16 at $75
+- **SGC 10**: 2 sales, newest 2022-04-04 at $60
+- **SGC 9**: 2 sales, newest 2024-12-02 at $14
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Zapdos #40
 `zapdos-japanese-20th-anniversary-collection-1st-edition-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/37debcec-0b13-4386-9ed0-7fb181faf84c/sold
@@ -109877,9 +109895,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-28 at $13
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Altaria Ex #83
-`altaria-ex-fates-collide-reverse-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/448a1bcc-a36e-46a3-824d-6eb38612fe5a/sold
+`altaria-ex-fates-collide-reverse-holo-83` · checked 2026-12-23 · https://alt.xyz/itm/448a1bcc-a36e-46a3-824d-6eb38612fe5a/sold, https://alt.xyz/itm/1f24363f-45ec-4177-85f6-ff13f5d8806f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $327
+- **PSA 10**: 14 sales, newest 2026-11-30 at $327
+- **PSA 9**: 16 sales, newest 2026-10-28 at $28
+- **PSA 8**: 9 sales, newest 2026-08-27 at $18
+- **PSA 5**: 1 sale, newest 2022-05-08 at $12
+- **CGC 10**: 1 sale, newest 2026-04-07 at $12
+- **CGC 9.5**: 1 sale, newest 2025-12-28 at $12
+- **CGC 9**: 3 sales, newest 2026-12-04 at $8
+- **CGC 8.5**: 4 sales, newest 2026-04-30 at $12
+- **CGC 8**: 2 sales, newest 2026-09-14 at $9
+- **CGC 7**: 1 sale, newest 2025-05-27 at $8
+- **BGS 9.5**: 1 sale, newest 2022-06-26 at $19
+- **BGS 9**: 1 sale, newest 2022-06-12 at $21
+- **BGS 8.5**: 2 sales, newest 2026-06-21 at $14
+- **CGC 4**: 1 sale, newest 2024-10-21 at $2
+- **CGC 7.5**: 2 sales, newest 2025-12-26 at $7
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $6
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Dewgong #16
 `dewgong-fates-collide-reverse-holo-16` · checked 2026-12-23 · https://alt.xyz/itm/b34beff5-5a11-44ff-b492-1fc056f0439f/sold, https://alt.xyz/itm/bccf0b40-bc25-46cf-92da-57121d3eb895/sold
