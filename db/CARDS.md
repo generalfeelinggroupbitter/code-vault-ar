@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526037 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526095 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104541,9 +104541,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-06-20 at $80
 
 ## 2016 Pokémon Premium Champion Pack Japanese Pikachu #36
-`pikachu-japanese-premium-champion-pack-36` · checked 2026-12-22 · https://alt.xyz/itm/3d3ad6c4-7cd3-469e-87d8-cbecaea77151/sold
+`pikachu-japanese-premium-champion-pack-36` · checked 2026-12-23 · https://alt.xyz/itm/3d3ad6c4-7cd3-469e-87d8-cbecaea77151/sold, https://alt.xyz/itm/d3002262-1653-4e84-b158-6a5fa9e9ba61/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-19 at $218
+- **PSA 10**: 16 sales, newest 2026-12-17 at $183
+- **PSA 9**: 15 sales, newest 2026-10-19 at $75
+- **PSA 8**: 9 sales, newest 2026-09-27 at $47
+- **PSA 7**: 4 sales, newest 2026-09-23 at $22
+- **PSA 6**: 3 sales, newest 2026-09-02 at $14
+- **PSA 1**: 1 sale, newest 2026-07-10 at $100
+- **CGC 10**: 4 sales, newest 2026-05-28 at $125
+- **CGC 9.5**: 1 sale, newest 2026-10-24 at $21
+- **CGC 9**: 2 sales, newest 2026-04-30 at $83
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-10-23 at $250
 
 ## 2016 Pokémon Premium Champion Pack Japanese Rayquaza Spirit Link #116
 `rayquaza-spirit-link-japanese-premium-champion-pack-116` · checked 2026-12-23 · https://alt.xyz/itm/9123f928-70b0-40fa-b131-e2319f6dba56/sold, https://alt.xyz/itm/e83922bb-6561-4ed7-a889-47fb0e5a9db3/sold
@@ -107481,10 +107491,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-11-26 at $61
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Clefairy #81
-`clefairy-breakpoint-reverse-holo-81` · checked 2026-12-22 · https://alt.xyz/itm/361ed70b-4307-45e4-9f98-921497bb9fb5/sold
+`clefairy-breakpoint-reverse-holo-81` · checked 2026-12-23 · https://alt.xyz/itm/361ed70b-4307-45e4-9f98-921497bb9fb5/sold, https://alt.xyz/itm/5150213e-a1de-4622-8466-aa8fd60ba9bb/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-20 at $308
-- **PSA 8**: 2 sales, newest 2026-12-06 at $150
+- **PSA 9**: 3 sales, newest 2026-12-20 at $308
+- **PSA 8**: 4 sales, newest 2026-12-06 at $150
+- **PSA 7**: 1 sale, newest 2022-02-28 at $7
+- **PSA 6**: 1 sale, newest 2026-04-30 at $15
+- **CGC 9.5**: 1 sale, newest 2025-09-28 at $20
+- **CGC 9**: 2 sales, newest 2026-12-06 at $70
+- **CGC 8.5**: 2 sales, newest 2024-03-13 at $85
+- **CGC Authentic**: 1 sale, newest 2025-06-08 at $11
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Greninja #40
 `greninja-breakpoint-reverse-holo-40` · checked 2026-12-23 · https://alt.xyz/itm/bf0e699b-546a-4799-a195-3e8bef79e247/sold, https://alt.xyz/itm/d043534f-4b59-4f67-a1ca-fce6cad3af66/sold

@@ -13276,3 +13276,5 @@ blastoise-ex-evolutions-21 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last
 darkrai-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-23 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 19 grades
 jirachi-swampert-mario-pikachu-hanafuda | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 8 grades
 jack-of-hearts-playing-cards-maiko-pikachu-okuge-pikachu | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 2 grades
+pikachu-japanese-premium-champion-pack-36 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 19 grades
+clefairy-breakpoint-reverse-holo-81 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 16 grades
