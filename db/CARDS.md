@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529839 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529846 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105053,9 +105053,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-24 at $500
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Unified Minds Prerelease Staff Necrozma #SM204
-`necrozma-star-promo-staff-prerelease-sm204` · checked 2026-12-22 · https://alt.xyz/itm/2269102a-06d0-4996-9d3d-d02e7efc880d/sold
+`necrozma-star-promo-staff-prerelease-sm204` · checked 2026-12-23 · https://alt.xyz/itm/2269102a-06d0-4996-9d3d-d02e7efc880d/sold, https://alt.xyz/itm/b8660251-aed0-4f7a-ad58-efdc9227ab26/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $148
+- **CGC 8.5**: 1 sale, newest 2025-05-18 at $14
+- **CGC 8**: 1 sale, newest 2026-07-12 at $17
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $23
+- **CGC Authentic**: 6 sales, newest 2026-12-17 at $50
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Unified Minds Prerelease Staff Terrakion #SM205
 `terrakion-star-promo-staff-prerelease-sm205` · checked 2026-12-23 · https://alt.xyz/itm/19a10950-9ed5-4e31-9eb2-c842f3eed489/sold, https://alt.xyz/itm/af2be53d-1fb1-474d-9b8f-229a49f25627/sold
