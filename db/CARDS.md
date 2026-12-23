@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529806 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529839 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103126,9 +103126,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $630
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Starmie Break #30
-`starmie-break-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/b6345140-209a-4900-a893-da56259771b3/sold
+`starmie-break-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-30` · checked 2026-12-23 · https://alt.xyz/itm/b6345140-209a-4900-a893-da56259771b3/sold, https://alt.xyz/itm/8979f01b-b33e-4a93-9589-f87436948857/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $134
+- **PSA 10**: 16 sales, newest 2026-12-19 at $56
+- **PSA 9**: 10 sales, newest 2026-12-19 at $17
+- **PSA 8**: 1 sale, newest 2021-10-28 at $10
+- **CGC 10**: 3 sales, newest 2026-07-07 at $39
+- **CGC 9**: 1 sale, newest 2025-01-12 at $7
+- **BGS 10**: 1 sale, newest 2026-10-14 at $85
+- **CGC Pristine 10**: 4 sales, newest 2026-10-04 at $50
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese Holo 1st Edition Chansey #68
 `chansey-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-holo-68` · checked 2026-12-22 · https://alt.xyz/itm/5e2264f3-9920-4829-b5d4-54afb187c917/sold
