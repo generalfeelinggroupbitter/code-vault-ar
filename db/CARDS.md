@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527357 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527453 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104755,9 +104755,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $203
 
 ## 2016 Pokémon Starter Pack Japanese Snorlax #47
-`snorlax-japanese-starter-pack-47` · checked 2026-12-22 · https://alt.xyz/itm/260bd252-b045-47b2-92a4-eeba6935957c/sold
+`snorlax-japanese-starter-pack-47` · checked 2026-12-23 · https://alt.xyz/itm/260bd252-b045-47b2-92a4-eeba6935957c/sold, https://alt.xyz/itm/4e85e28c-0440-44ef-97cd-42458792a25e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $271
+- **PSA 10**: 11 sales, newest 2026-11-29 at $271
+- **PSA 9**: 6 sales, newest 2026-12-21 at $98
+- **PSA 8**: 2 sales, newest 2026-11-22 at $65
+- **CGC 10**: 3 sales, newest 2026-05-31 at $37
+- **CGC 7.5**: 2 sales, newest 2026-01-18 at $10
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $7
 
 ## 2016 Pokémon Starter Pack Japanese Zapdos #20
 `zapdos-japanese-starter-pack-20` · checked 2026-12-23 · https://alt.xyz/itm/223a18b3-e7e6-4faf-8eee-0154aeb96f43/sold, https://alt.xyz/itm/3d1adf1f-c79a-42d2-ac78-37ecdfec6af4/sold
@@ -109861,9 +109866,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-10 at $165
 
 ## 2016 Pokémon XY Fates Collide Genesect Ex #64
-`genesect-ex-fates-collide-64` · checked 2026-12-22 · https://alt.xyz/itm/d25fe505-105e-416e-88df-eedd4a904b1a/sold
+`genesect-ex-fates-collide-64` · checked 2026-12-23 · https://alt.xyz/itm/d25fe505-105e-416e-88df-eedd4a904b1a/sold, https://alt.xyz/itm/2771ae2c-367e-497c-a03c-d3cd58b0897c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $276
+- **PSA 10**: 16 sales, newest 2026-12-13 at $276
+- **PSA 9**: 15 sales, newest 2026-11-16 at $40
+- **PSA 8**: 8 sales, newest 2026-10-26 at $20
+- **PSA 7**: 4 sales, newest 2025-11-23 at $12
+- **PSA 6**: 4 sales, newest 2026-06-04 at $12
+- **PSA 4**: 1 sale, newest 2023-02-05 at $4
+- **CGC 10**: 3 sales, newest 2026-10-14 at $65
+- **CGC 9.5**: 2 sales, newest 2026-10-26 at $69
+- **CGC 9**: 1 sale, newest 2024-03-19 at $6
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $14
+- **CGC 8**: 5 sales, newest 2026-09-07 at $22
+- **CGC 7**: 2 sales, newest 2026-11-17 at $38
+- **BGS 9.5**: 3 sales, newest 2024-01-16 at $9
+- **CGC 5.5**: 1 sale, newest 2026-11-25 at $4
+- **CGC 7.5**: 4 sales, newest 2026-09-11 at $26
+- **CGC Authentic**: 3 sales, newest 2026-09-18 at $9
 
 ## 2016 Pokémon XY Fates Collide Glaceon Ex #116
 `glaceon-ex-fates-collide-116` · checked 2026-12-23 · https://alt.xyz/itm/6aaa8972-f9f3-4cb9-8932-8f4377fa18af/sold, https://alt.xyz/itm/abbf13ca-5a87-46f8-b95e-a32db1b92bd0/sold
