@@ -13212,3 +13212,5 @@ machamp-evolutions-reverse-holo-59 | ONEREAD-DONE | 2026-12-23 | replaced 7 sale
 azumarill-japanese-cruel-traitor-1st-edition-37 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades
 lugia-japanese-awakening-psychic-king-1st-edition-holo-58 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 21 grades
 rayquaza-ex-japanese-premium-champion-pack-reverse-holo-96 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
+ampharos-japanese-promo-269 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 13 grades
+m-gardevoir-ex-steam-siege-79 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 35 grades

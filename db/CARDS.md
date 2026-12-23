@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521940 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522115 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -110814,10 +110814,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2025-03-08 at $50
 
 ## 2016 Pokémon XY Promo Japanese Pokémon Center Ampharos #269XYP
-`ampharos-japanese-promo-269` · checked 2026-12-22 · https://alt.xyz/itm/09c0f5c0-9bec-46ca-ae56-64f64a345900/sold
+`ampharos-japanese-promo-269` · checked 2026-12-23 · https://alt.xyz/itm/09c0f5c0-9bec-46ca-ae56-64f64a345900/sold, https://alt.xyz/itm/9c010d04-1934-4909-a77b-fecb47694d5b/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $468
-- **PSA 9**: 2 sales, newest 2026-10-30 at $161
+- **PSA 10**: 16 sales, newest 2026-12-06 at $468
+- **PSA 9**: 14 sales, newest 2026-10-30 at $161
+- **PSA 7**: 1 sale, newest 2023-11-26 at $22
+- **PSA 6**: 1 sale, newest 2025-10-17 at $38
+- **PSA 5**: 1 sale, newest 2026-12-06 at $32
+- **CGC 10**: 2 sales, newest 2026-04-06 at $200
+- **CGC 8.5**: 1 sale, newest 2024-02-07 at $20
+- **CGC 7**: 1 sale, newest 2025-10-05 at $57
+- **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $288
 
 ## 2016 Pokémon XY Promo Japanese Pokémon Center Pikachu #206
 `pikachu-japanese-promo-206` · checked 2026-12-23 · https://alt.xyz/itm/ceafc6eb-b164-4c85-928e-c2e41f978244/sold, https://alt.xyz/itm/140ffb6b-4701-40c0-b932-a2c403a20f49/sold
@@ -111277,9 +111284,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6**: 1 sale, newest 2025-12-04 at $24
 
 ## 2016 Pokémon XY Steam Siege M Gardevoir Ex #79
-`m-gardevoir-ex-steam-siege-79` · checked 2026-12-22 · https://alt.xyz/itm/798c3f5d-d0aa-4999-a567-373ded350c2a/sold
+`m-gardevoir-ex-steam-siege-79` · checked 2026-12-23 · https://alt.xyz/itm/798c3f5d-d0aa-4999-a567-373ded350c2a/sold, https://alt.xyz/itm/8de829ac-27a1-4cf2-9113-01edb9230fea/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $196
+- **PSA 9**: 15 sales, newest 2026-12-04 at $50
+- **PSA 8**: 16 sales, newest 2026-12-21 at $35
+- **PSA 7**: 14 sales, newest 2026-10-11 at $18
+- **PSA 6**: 15 sales, newest 2026-11-30 at $15
+- **PSA 5**: 5 sales, newest 2026-10-04 at $20
+- **PSA 4**: 4 sales, newest 2026-10-11 at $22
+- **PSA 1**: 4 sales, newest 2026-12-03 at $70
+- **CGC 10**: 14 sales, newest 2026-11-08 at $104
+- **CGC 9.5**: 5 sales, newest 2026-07-30 at $28
+- **CGC 9**: 16 sales, newest 2026-12-14 at $60
+- **CGC 8.5**: 8 sales, newest 2026-12-02 at $35
+- **CGC 8**: 5 sales, newest 2025-11-30 at $29
+- **BGS 9.5**: 2 sales, newest 2026-06-16 at $160
+- **BGS 9**: 3 sales, newest 2026-03-01 at $28
+- **BGS 8.5**: 2 sales, newest 2026-08-23 at $110
+- **CGC 5**: 1 sale, newest 2025-12-01 at $10
+- **CGC 5.5**: 2 sales, newest 2026-12-21 at $13
+- **CGC 6.5**: 1 sale, newest 2025-04-20 at $14
+- **CGC 7.5**: 2 sales, newest 2026-11-07 at $19
+- **CGC Authentic**: 3 sales, newest 2026-07-12 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-07-19 at $340
+- **SGC 8**: 2 sales, newest 2026-07-12 at $466
+- **SGC 8.5**: 1 sale, newest 2025-04-29 at $27
 
 ## 2016 Pokémon XY Steam Siege M Steelix Ex #109
 `m-steelix-ex-steam-siege-109` · checked 2026-12-23 · https://alt.xyz/itm/87e3e2ca-19d5-4048-889d-451bff4bf5b0/sold, https://alt.xyz/itm/875427c9-9179-43f8-80fc-f016e90b42b0/sold
