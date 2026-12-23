@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531236 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531352 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -111943,9 +111943,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-07-12 at $1,220
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Fletchling #30
-`fletchling-japanese-pokekyun-collection-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/5cd223bc-7a63-4d52-a7e2-490e1deffb6d/sold
+`fletchling-japanese-pokekyun-collection-1st-edition-30` · checked 2026-12-23 · https://alt.xyz/itm/5cd223bc-7a63-4d52-a7e2-490e1deffb6d/sold, https://alt.xyz/itm/00e3bd7b-fd19-4443-96af-dd1a51f4d97b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-06 at $130
+- **PSA 10**: 16 sales, newest 2026-12-16 at $53
+- **PSA 9**: 16 sales, newest 2026-12-12 at $26
+- **PSA 8**: 6 sales, newest 2026-06-25 at $35
+- **PSA 7**: 1 sale, newest 2026-04-18 at $16
+- **PSA 5**: 1 sale, newest 2026-05-13 at $35
+- **CGC 10**: 9 sales, newest 2026-11-18 at $60
+- **CGC 9**: 3 sales, newest 2026-05-31 at $30
+- **CGC 8.5**: 2 sales, newest 2026-07-05 at $18
+- **BGS 10**: 1 sale, newest 2025-12-13 at $105
+- **BGS 9.5**: 1 sale, newest 2026-05-19 at $26
+- **CGC Pristine 10**: 11 sales, newest 2026-07-19 at $60
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Jirachi #15
 `jirachi-japanese-pokekyun-collection-1st-edition-15` · checked 2026-12-23 · https://alt.xyz/itm/f49d6979-f04c-4b89-99b7-0abccdd46591/sold, https://alt.xyz/itm/73fd9fe2-5187-423d-807f-36a50ac978c5/sold
@@ -113249,11 +113259,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $285
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Suicune #010
-`suicune-japanese-break-mythical-legendary-dream-shine-collection-10` · checked 2026-12-22 · https://alt.xyz/itm/8d00a1d0-3b69-4213-8223-5060134da531/sold
+`suicune-japanese-break-mythical-legendary-dream-shine-collection-10` · checked 2026-12-23 · https://alt.xyz/itm/8d00a1d0-3b69-4213-8223-5060134da531/sold, https://alt.xyz/itm/5ce6a00c-0f43-4132-96e1-e037fe8f6909/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-07 at $145
+- **PSA 10**: 16 sales, newest 2026-12-01 at $110
+- **PSA 9**: 7 sales, newest 2026-11-22 at $25
+- **PSA 8**: 3 sales, newest 2026-10-05 at $55
+- **CGC 10**: 5 sales, newest 2026-03-26 at $49
+- **CGC 9.5**: 1 sale, newest 2024-11-17 at $8
+- **CGC 9**: 2 sales, newest 2026-09-26 at $15
+- **CGC 8.5**: 2 sales, newest 2026-09-13 at $13
 - **CGC 8**: 1 sale, newest 2026-11-19 at $120
+- **BGS 9.5**: 2 sales, newest 2026-09-06 at $22
 - **CGC 6**: 1 sale, newest 2026-11-17 at $124
+- **CGC 7.5**: 1 sale, newest 2025-08-26 at $12
+- **CGC Authentic**: 4 sales, newest 2026-01-28 at $130
+- **CGC Pristine 10**: 10 sales, newest 2026-12-10 at $90
+- **PSA Authentic**: 1 sale, newest 2026-07-15 at $260
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Volcanion #009
 `volcanion-japanese-break-mythical-legendary-dream-shine-collection-9` · checked 2026-12-23 · https://alt.xyz/itm/f25b971d-58c4-4d95-a314-c20b8cba8395/sold, https://alt.xyz/itm/b9d3a4d9-dced-46ba-8176-a03e8e33d7fa/sold
