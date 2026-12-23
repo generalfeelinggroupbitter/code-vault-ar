@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519421 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519511 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102894,10 +102894,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-06 at $394
 
 ## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition Super Rare Kingdra Ex #85
-`kingdra-ex-japanese-awakening-psychic-king-xy10-1st-edition-85` · checked 2026-12-22 · https://alt.xyz/itm/60c84ba6-7195-4a67-ad7f-3255c66ef627/sold
+`kingdra-ex-japanese-awakening-psychic-king-xy10-1st-edition-85` · checked 2026-12-23 · https://alt.xyz/itm/60c84ba6-7195-4a67-ad7f-3255c66ef627/sold, https://alt.xyz/itm/f0e461bc-54db-42b3-b51b-c6cc0acc7d0d/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-12 at $511
-- **PSA 9**: 2 sales, newest 2026-12-10 at $138
+- **PSA 10**: 15 sales, newest 2026-11-12 at $511
+- **PSA 9**: 9 sales, newest 2026-12-10 at $138
+- **CGC 10**: 1 sale, newest 2026-08-30 at $108
+- **CGC 9.5**: 1 sale, newest 2025-08-11 at $59
 
 ## 2016 Black Star Promos - XY English Fates Collide Prerelease White Kyurem #XY128
 `white-kyurem-star-promo-prerelease-xy128` · checked 2026-12-23 · https://alt.xyz/itm/5006ac62-7ee4-4a9d-a5e9-d206c2226448/sold, https://alt.xyz/itm/30ec4cee-b267-4a8b-9c38-b8f36b15a8e7/sold
@@ -108394,10 +108396,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2025-12-21 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Metapod #4
-`metapod-evolutions-reverse-holo-4` · checked 2026-12-22 · https://alt.xyz/itm/4fcdb329-64c1-46ba-937e-e9d8c11584a7/sold
+`metapod-evolutions-reverse-holo-4` · checked 2026-12-23 · https://alt.xyz/itm/4fcdb329-64c1-46ba-937e-e9d8c11584a7/sold, https://alt.xyz/itm/1dc64f06-8d56-49df-b2ad-beb2abcacaab/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-18 at $502
-- **CGC 9**: 1 sale, newest 2026-10-11 at $119
+- **PSA 10**: 16 sales, newest 2026-11-18 at $502
+- **PSA 9**: 15 sales, newest 2026-12-02 at $30
+- **PSA 8**: 15 sales, newest 2026-11-14 at $19
+- **PSA 7**: 2 sales, newest 2022-10-29 at $9
+- **PSA 6**: 2 sales, newest 2026-04-30 at $8
+- **CGC 10**: 1 sale, newest 2025-03-13 at $39
+- **CGC 9.5**: 1 sale, newest 2026-04-01 at $14
+- **CGC 9**: 5 sales, newest 2026-10-11 at $119
+- **CGC 8.5**: 7 sales, newest 2026-01-26 at $5
+- **CGC 8**: 2 sales, newest 2025-01-15 at $7
+- **CGC 7**: 4 sales, newest 2026-07-09 at $13
+- **CGC Authentic**: 4 sales, newest 2025-07-17 at $2
+- **PSA 8.5**: 1 sale, newest 2026-06-28 at $34
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Nidoking #45
 `nidoking-evolutions-reverse-holo-45` · checked 2026-12-23 · https://alt.xyz/itm/b2a98769-8126-499b-a267-2967675f90b7/sold, https://alt.xyz/itm/3e94221c-6e79-405f-bd2a-4fedb7df80c7/sold

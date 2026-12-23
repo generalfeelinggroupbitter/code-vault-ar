@@ -13168,3 +13168,5 @@ zapdos-japanese-starter-pack-20 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (
 giratina-ex-world-championships-promo-57 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
 gardevoir-ex-steam-siege-78 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 29 grades
 nidoqueen-star-promo-prerelease-sm160 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 17 grades
+kingdra-ex-japanese-awakening-psychic-king-xy10-1st-edition-85 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 11 grades
+metapod-evolutions-reverse-holo-4 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 22 grades
