@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526163 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526201 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103643,11 +103643,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-11 at $700
 
 ## 2016 Pokémon Dream Shine Collection Japanese 1st Edition Magearna #031
-`magearna-japanese-dream-shine-collection-1st-edition-31` · checked 2026-12-22 · https://alt.xyz/itm/3740a3f3-0a31-45e7-bc96-a2211e2e98fb/sold
+`magearna-japanese-dream-shine-collection-1st-edition-31` · checked 2026-12-23 · https://alt.xyz/itm/3740a3f3-0a31-45e7-bc96-a2211e2e98fb/sold, https://alt.xyz/itm/5a3c7fe1-faef-48bf-a312-bb191e4319b7/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $208
-- **PSA 9**: 1 sale, newest 2026-09-27 at $120
-- **CGC 10**: 1 sale, newest 2026-11-20 at $120
+- **PSA 10**: 14 sales, newest 2026-12-21 at $208
+- **PSA 9**: 16 sales, newest 2026-10-18 at $74
+- **PSA 8**: 4 sales, newest 2026-12-21 at $50
+- **PSA 7**: 3 sales, newest 2026-06-18 at $36
+- **PSA 6**: 1 sale, newest 2025-04-27 at $12
+- **CGC 10**: 8 sales, newest 2026-11-20 at $120
+- **CGC 9**: 2 sales, newest 2025-10-04 at $89
+- **CGC 8.5**: 1 sale, newest 2024-12-22 at $15
+- **CGC 8**: 1 sale, newest 2026-06-28 at $49
+- **CGC Pristine 10**: 6 sales, newest 2026-10-25 at $225
 
 ## 2016 Pokémon Evolutions Reverse Holo Clefairy #63
 `clefairy-evolutions-reverse-holo-63` · checked 2026-12-23 · https://alt.xyz/itm/71ce50bd-74e0-42a5-83e3-8fdbf89948ff/sold, https://alt.xyz/itm/e9942c62-aa0b-4b1b-82af-e7b36aa611bf/sold

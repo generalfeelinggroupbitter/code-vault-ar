@@ -13281,3 +13281,4 @@ clefairy-breakpoint-reverse-holo-81 | ONEREAD-DONE | 2026-12-23 | replaced 4 sal
 moltres-mythical-legendary-dream-shine-collection-japanesse-1st-edition-5 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 20 grades
 full-art-magearna-ex-japanese-cruel-traitor-55 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2016 Cruel Traitor - Xy11 (Teal) Japanese 1st Edition Super Rare Magearna Ex #55
 gyarados-spirit-link-breakpoint-101 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2016 Pokemon XY Breakpoint Reverse Holo Gyarados Spirit Link #101
+magearna-japanese-dream-shine-collection-1st-edition-31 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
