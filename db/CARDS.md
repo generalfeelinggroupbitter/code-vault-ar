@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522478 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522554 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103030,9 +103030,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-22 at $272
 
 ## 2016 Evolutions English Non-Holo Evolutions Prerelease Kit Hitmonchan #62
-`hitmonchan-evolutions-prerelease-holo-62` · checked 2026-12-22 · https://alt.xyz/itm/97367242-ad8e-4d8e-91a8-877e9d852cc7/sold
+`hitmonchan-evolutions-prerelease-holo-62` · checked 2026-12-23 · https://alt.xyz/itm/97367242-ad8e-4d8e-91a8-877e9d852cc7/sold, https://alt.xyz/itm/844943b2-714c-41a2-b583-845e4a7e6ccb/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $271
+- **PSA 10**: 16 sales, newest 2026-12-13 at $271
+- **PSA 9**: 15 sales, newest 2026-08-23 at $31
+- **PSA 8**: 2 sales, newest 2026-05-10 at $11
+- **CGC 9**: 2 sales, newest 2025-02-03 at $9
+- **CGC 8.5**: 6 sales, newest 2026-10-17 at $10
+- **CGC 8**: 1 sale, newest 2026-08-09 at $10
+- **CGC 6**: 1 sale, newest 2026-09-07 at $2
+- **PSA 8.5**: 2 sales, newest 2024-12-08 at $10
 
 ## 2016 Evolutions English Non-Holo Evolutions Prerelease Kit Mew #53
 `mew-evolutions-prerelease-holo-53` · checked 2026-12-23 · https://alt.xyz/itm/21c1c6af-5d99-4d9b-8f4a-8ff7e4f2f4ef/sold, https://alt.xyz/itm/af59972d-5808-4f5b-be01-996e8cae77a7/sold
@@ -105207,10 +105214,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $131
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Super Rare M Venusaur Ex #89
-`m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/56bd6681-df24-4ba2-895e-4df0fb761303/sold
+`m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89` · checked 2026-12-23 · https://alt.xyz/itm/56bd6681-df24-4ba2-895e-4df0fb761303/sold, https://alt.xyz/itm/0a89100a-c695-4998-bc43-b1c48cbef398/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-01 at $305
-- **PSA 9**: 2 sales, newest 2026-11-04 at $218
+- **PSA 10**: 16 sales, newest 2026-11-01 at $305
+- **PSA 9**: 8 sales, newest 2026-11-04 at $218
+- **PSA 8**: 1 sale, newest 2024-03-15 at $35
+- **PSA 6**: 1 sale, newest 2025-09-25 at $86
+- **CGC 10**: 1 sale, newest 2025-10-26 at $192
+- **CGC 9.5**: 2 sales, newest 2026-05-17 at $126
+- **CGC 9**: 2 sales, newest 2026-11-22 at $35
+- **BGS 10**: 4 sales, newest 2026-03-15 at $515
+- **BGS 9.5**: 3 sales, newest 2024-09-29 at $225
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $348
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Arcanine #18
 `arcanine-japanese-20th-anniversary-collection-18` · checked 2026-12-22 · https://alt.xyz/itm/5eabfa43-84f6-4a4a-8208-eee2089c2516/sold

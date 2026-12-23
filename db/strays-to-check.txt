@@ -3396,3 +3396,5 @@ mew-evolutions-prerelease-holo-53 | PSA 9 | $20 | 2023-12-28 | Alt-reported eBay
 mew-evolutions-prerelease-holo-53 | PSA 8 | $12 | 2022-05-14 | Alt-reported eBay (auction) | grade median $50 | OPEN
 arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-36 | PSA 8 | $9 | 2024-12-23 | Alt-reported eBay (auction) | grade median $50 | OPEN
 arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-36 | PSA 8 | $8 | 2024-08-06 | Alt-reported eBay (auction) | grade median $50 | OPEN
+hitmonchan-evolutions-prerelease-holo-62 | PSA 9 | $5 | 2022-12-20 | Alt-reported eBay (auction) | grade median $21 | OPEN
+hitmonchan-evolutions-prerelease-holo-62 | PSA 9 | $4 | 2022-06-12 | Alt-reported eBay (auction) | grade median $21 | OPEN
