@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520158 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520309 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107974,9 +107974,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $204
 
 ## 2016 Pokémon XY Evolutions Ninetales Break #16
-`ninetales-break-evolutions-16` · checked 2026-12-22 · https://alt.xyz/itm/7f6a8255-5fea-4c88-b00b-740235e945bd/sold
+`ninetales-break-evolutions-16` · checked 2026-12-23 · https://alt.xyz/itm/7f6a8255-5fea-4c88-b00b-740235e945bd/sold, https://alt.xyz/itm/3776341b-8f3d-40ec-bda8-218fc7c63757/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $281
+- **PSA 10**: 15 sales, newest 2026-12-17 at $336
+- **PSA 9**: 13 sales, newest 2026-12-17 at $57
+- **PSA 8**: 16 sales, newest 2026-11-05 at $28
+- **PSA 7**: 9 sales, newest 2026-10-22 at $15
+- **PSA 6**: 8 sales, newest 2026-09-20 at $16
+- **PSA 4**: 1 sale, newest 2022-10-29 at $4
+- **PSA 1**: 1 sale, newest 2026-10-28 at $96
+- **CGC 10**: 14 sales, newest 2026-12-16 at $50
+- **CGC 9.5**: 8 sales, newest 2026-10-05 at $39
+- **CGC 9**: 16 sales, newest 2026-12-21 at $17
+- **CGC 8.5**: 16 sales, newest 2026-11-01 at $13
+- **CGC 8**: 7 sales, newest 2026-10-05 at $17
+- **BGS 9.5**: 3 sales, newest 2026-05-24 at $40
+- **BGS 9**: 3 sales, newest 2026-11-22 at $39
+- **CGC 5.5**: 1 sale, newest 2026-08-04 at $3
+- **CGC 6.5**: 3 sales, newest 2026-08-11 at $14
+- **CGC 7.5**: 1 sale, newest 2026-12-13 at $10
+- **CGC Authentic**: 6 sales, newest 2026-08-09 at $7
+- **CGC Pristine 10**: 12 sales, newest 2026-11-28 at $127
 
 ## 2016 Pokémon XY Evolutions Pidgeot Ex #104
 `pidgeot-ex-evolutions-104` · checked 2026-12-22 · https://alt.xyz/itm/d0201699-0ede-44d6-9493-0994c9c9428d/sold
@@ -110418,9 +110436,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7**: 1 sale, newest 2026-11-26 at $2,280
 
 ## 2016 Pokémon XY Promo Ho-Oh Lugia Special Japanese Ho-Oh Break #225XYP
-`ho-oh-break-japanese-lugia-special-promo-225` · checked 2026-12-22 · https://alt.xyz/itm/2ab5daf0-e754-4bd6-a992-8f8b53f067bf/sold
+`ho-oh-break-japanese-lugia-special-promo-225` · checked 2026-12-23 · https://alt.xyz/itm/2ab5daf0-e754-4bd6-a992-8f8b53f067bf/sold, https://alt.xyz/itm/696b3bed-99ea-411d-92a4-867d2a4b8fc7/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-04 at $495
+- **PSA 10**: 16 sales, newest 2026-12-04 at $530
+- **PSA 9**: 1 sale, newest 2022-01-12 at $33
+- **PSA 8**: 1 sale, newest 2022-09-18 at $16
 
 ## 2016 Pokémon XY Promo Japanese 20th Anniversary Special Pack Surfing Pikachu #264XYP
 `surfing-pikachu-japanese-promo-264` · checked 2026-12-23 · https://alt.xyz/itm/beeb8dc8-bf0c-4d0c-bc0b-36a1f40c02f0/sold, https://alt.xyz/itm/5aba6f01-ae2b-49fe-b4d1-4090050977f7/sold
