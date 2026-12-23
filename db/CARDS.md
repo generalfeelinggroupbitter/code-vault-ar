@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527997 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528052 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104739,9 +104739,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-10 at $140
 
 ## 2016 Pokémon Starter Pack Japanese Butterfree Nr #5
-`butterfree-nr-japanese-starter-pack-5` · checked 2026-12-22 · https://alt.xyz/itm/5071c50c-7af7-4132-9fc1-9ee2fd866a5a/sold
+`butterfree-nr-japanese-starter-pack-5` · checked 2026-12-23 · https://alt.xyz/itm/5071c50c-7af7-4132-9fc1-9ee2fd866a5a/sold, https://alt.xyz/itm/56b1203f-b968-433d-8ad5-2050736df0a8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $200
+- **PSA 10**: 13 sales, newest 2026-11-29 at $200
+- **PSA 9**: 1 sale, newest 2026-11-11 at $36
+- **CGC 10**: 1 sale, newest 2025-06-22 at $13
+- **CGC 9**: 2 sales, newest 2026-07-24 at $35
+- **CGC Pristine 10**: 1 sale, newest 2025-03-30 at $20
 
 ## 2016 Pokémon Starter Pack Japanese Gengar #26
 `gengar-japanese-starter-pack-26` · checked 2026-12-23 · https://alt.xyz/itm/63dd7636-be5b-4d98-b845-034a3b6f5b16/sold, https://alt.xyz/itm/362b514c-3ed8-49ec-8879-6b393f61764f/sold
@@ -111439,9 +111443,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-13 at $102
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Charmander #003
-`charmander-japanese-pokekyun-collection-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/ed7124f8-35cc-4be2-be0c-ca66e462e385/sold
+`charmander-japanese-pokekyun-collection-1st-edition-3` · checked 2026-12-23 · https://alt.xyz/itm/ed7124f8-35cc-4be2-be0c-ca66e462e385/sold, https://alt.xyz/itm/0a251e52-c0c1-4cd2-a0dc-cdcce4517e0d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $174
+- **CGC 10**: 16 sales, newest 2026-11-29 at $50
+- **CGC 9.5**: 6 sales, newest 2026-10-30 at $39
+- **CGC 9**: 10 sales, newest 2026-06-07 at $30
+- **CGC 8.5**: 3 sales, newest 2026-07-30 at $41
+- **CGC 8**: 1 sale, newest 2026-01-18 at $13
+- **BGS 9.5**: 1 sale, newest 2024-06-16 at $20
+- **CGC 6**: 1 sale, newest 2025-11-07 at $18
+- **CGC 7.5**: 1 sale, newest 2025-07-12 at $6
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $17
+- **CGC Pristine 10**: 16 sales, newest 2026-12-03 at $229
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Espurr #016
 `espurr-japanese-pokekyun-collection-1st-edition-16` · checked 2026-12-22 · https://alt.xyz/itm/0debbb58-6af7-433a-8144-d9a31a6e03cb/sold
