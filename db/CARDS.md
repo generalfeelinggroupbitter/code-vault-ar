@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526557 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526615 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103812,9 +103812,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8**: 3 sales, newest 2026-07-16 at $452
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Charizard Spirit Link #83
-`charizard-spirit-link-japanese-expansion-pack-20th-anniversary-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/5bc295e5-a7db-4941-bf54-7460c05d8281/sold
+`charizard-spirit-link-japanese-expansion-pack-20th-anniversary-1st-edition-83` · checked 2026-12-23 · https://alt.xyz/itm/5bc295e5-a7db-4941-bf54-7460c05d8281/sold, https://alt.xyz/itm/b44c6380-7d8e-4d5d-84e2-4b2d3c2a21d2/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $232
+- **PSA 9**: 13 sales, newest 2026-10-27 at $69
+- **PSA 8**: 7 sales, newest 2026-12-08 at $21
+- **PSA 7**: 2 sales, newest 2026-02-06 at $48
+- **PSA 6**: 1 sale, newest 2026-02-03 at $50
+- **CGC 10**: 11 sales, newest 2026-11-29 at $79
+- **CGC 9.5**: 1 sale, newest 2026-03-31 at $21
+- **CGC 9**: 3 sales, newest 2025-11-03 at $75
+- **BGS 10**: 1 sale, newest 2022-08-22 at $106
+- **CGC Pristine 10**: 4 sales, newest 2026-12-13 at $54
+- **PSA Authentic**: 2 sales, newest 2026-09-30 at $133
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Misty's Determination #99
 `mistys-determination-japanese-expansion-pack-20th-anniversary-1st-edition-99` · checked 2026-12-23 · https://alt.xyz/itm/62e1a1dc-f359-40e7-b5b8-e20e5c3002d5/sold, https://alt.xyz/itm/8a074939-f258-4aaf-ae38-366e36a9d6f7/sold
@@ -103863,9 +103873,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2025-11-30 at $7
 
 ## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Chandelure #27
-`chandelure-japanese-fever-burst-fighter-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/bc2f76e8-4fb6-4c9d-850a-a27ef9317860/sold
+`chandelure-japanese-fever-burst-fighter-1st-edition-27` · checked 2026-12-23 · https://alt.xyz/itm/bc2f76e8-4fb6-4c9d-850a-a27ef9317860/sold, https://alt.xyz/itm/fb7c8862-50ec-4615-94c6-68debd912e11/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $300
+- **PSA 10**: 7 sales, newest 2026-10-29 at $300
+- **PSA 9**: 1 sale, newest 2025-11-12 at $25
+- **PSA 8**: 2 sales, newest 2026-09-12 at $14
+- **CGC 10**: 1 sale, newest 2026-08-16 at $37
+- **CGC 9**: 1 sale, newest 2026-06-14 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $74
 
 ## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Volcanion Ex #59
 `volcanion-ex-japanese-fever-burst-fighter-1st-edition-59` · checked 2026-12-23 · https://alt.xyz/itm/6b3b6aa0-3b27-4728-9f54-1811837d34c3/sold, https://alt.xyz/itm/bb52de37-de3b-4b76-9b12-8b2e60fb204e/sold
