@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 523815 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524049 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103084,9 +103084,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-27 at $150
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Imakuni's Doduo #102
-`imakunis-doduo-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-102` · checked 2026-12-22 · https://alt.xyz/itm/b8d45763-49ae-4705-b3b1-2b87221b0ad4/sold
+`imakunis-doduo-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-102` · checked 2026-12-23 · https://alt.xyz/itm/b8d45763-49ae-4705-b3b1-2b87221b0ad4/sold, https://alt.xyz/itm/368efc91-7b0a-4f13-863f-b2cabb1d956b/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $183
+- **PSA 10**: 16 sales, newest 2026-12-17 at $183
+- **PSA 9**: 14 sales, newest 2026-11-25 at $66
+- **PSA 8**: 4 sales, newest 2026-11-11 at $65
+- **PSA 6**: 1 sale, newest 2022-02-27 at $12
+- **CGC 10**: 3 sales, newest 2026-11-01 at $62
+- **CGC 9.5**: 1 sale, newest 2025-11-25 at $56
+- **CGC 9**: 1 sale, newest 2026-12-22 at $30
+- **CGC 8.5**: 1 sale, newest 2026-03-19 at $73
+- **BGS 9.5**: 3 sales, newest 2026-01-21 at $33
+- **BGS 9**: 1 sale, newest 2023-10-13 at $13
+- **CGC Pristine 10**: 4 sales, newest 2026-09-19 at $241
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition M Blastoise Ex #93
 `m-blastoise-ex-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-93` · checked 2026-12-23 · https://alt.xyz/itm/1029035f-2eaf-4f87-afe5-5fd84e353540/sold, https://alt.xyz/itm/cf959994-fad5-40cf-b3cc-3d7c2aa00594/sold
@@ -107614,9 +107624,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-04-22 at $50
 
 ## 2016 Pokémon XY Evolutions Dragonite Ex #72
-`dragonite-ex-evolutions-72` · checked 2026-12-22 · https://alt.xyz/itm/b491f3b3-bbe9-4328-88bf-a1ee5bba68e9/sold
+`dragonite-ex-evolutions-72` · checked 2026-12-23 · https://alt.xyz/itm/b491f3b3-bbe9-4328-88bf-a1ee5bba68e9/sold, https://alt.xyz/itm/12ccd971-fb33-401a-9d48-54f2bc8acf70/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $190
+- **PSA 10**: 15 sales, newest 2026-12-14 at $190
+- **PSA 9**: 16 sales, newest 2026-12-19 at $41
+- **PSA 8**: 14 sales, newest 2026-12-06 at $18
+- **PSA 7**: 16 sales, newest 2026-10-29 at $26
+- **PSA 6**: 15 sales, newest 2026-11-29 at $18
+- **PSA 5**: 15 sales, newest 2026-10-25 at $11
+- **PSA 4**: 3 sales, newest 2026-12-03 at $12
+- **PSA 3**: 1 sale, newest 2025-05-27 at $9
+- **PSA 1**: 1 sale, newest 2026-05-03 at $50
+- **CGC 10**: 12 sales, newest 2026-12-18 at $35
+- **CGC 9.5**: 11 sales, newest 2026-11-15 at $34
+- **CGC 9**: 14 sales, newest 2026-12-13 at $14
+- **CGC 8.5**: 14 sales, newest 2026-12-13 at $14
+- **CGC 8**: 8 sales, newest 2026-09-15 at $15
+- **CGC 7**: 4 sales, newest 2026-10-15 at $20
+- **BGS 9.5**: 9 sales, newest 2026-12-01 at $16
+- **BGS 9**: 7 sales, newest 2026-08-07 at $12
+- **BGS 8.5**: 2 sales, newest 2026-01-20 at $12
+- **BGS 8**: 1 sale, newest 2026-03-03 at $30
+- **BGS 7.5**: 1 sale, newest 2022-02-12 at $24
+- **CGC 1**: 1 sale, newest 2026-07-05 at $21
+- **CGC 5**: 2 sales, newest 2026-09-30 at $12
+- **CGC 6**: 1 sale, newest 2026-03-22 at $6
+- **CGC 6.5**: 2 sales, newest 2026-07-05 at $15
+- **CGC 7.5**: 14 sales, newest 2026-12-13 at $10
+- **CGC Authentic**: 5 sales, newest 2026-09-13 at $11
+- **CGC Pristine 10**: 7 sales, newest 2026-11-08 at $153
+- **SGC 10**: 1 sale, newest 2022-05-13 at $31
 
 ## 2016 Pokémon XY Evolutions Holo Chansey #70
 `chansey-evolutions-holo-70` · checked 2026-12-23 · https://alt.xyz/itm/2cdba652-3624-4b48-9b73-e769504930a6/sold, https://alt.xyz/itm/13bc4f3b-d0a2-45ff-af24-a29eb4af315b/sold
