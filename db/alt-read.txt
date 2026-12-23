@@ -13300,3 +13300,5 @@ magikarp-japanese-starter-pack-15 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales
 glaceon-star-promo-sm238 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 8 grades
 noctowl-break-battle-top-3-prize-216 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades
 mewtwo-ex-japanese-premium-champion-pack-cp4-52 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
+altaria-japanese-pokekyun-collection-1st-edition-29 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 18 grades
+glaceon-japanese-awakening-psychic-king-1st-edition-18 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades

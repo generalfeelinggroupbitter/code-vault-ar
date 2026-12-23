@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526880 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526980 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103267,9 +103267,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-12-08 at $2,500
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Glaceon #18
-`glaceon-japanese-awakening-psychic-king-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/2ef93bad-9b49-4df0-a7a2-d7349592dab4/sold
+`glaceon-japanese-awakening-psychic-king-1st-edition-18` · checked 2026-12-23 · https://alt.xyz/itm/2ef93bad-9b49-4df0-a7a2-d7349592dab4/sold, https://alt.xyz/itm/21f3a92e-65a1-44e3-a617-49319328dba5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $185
+- **PSA 10**: 16 sales, newest 2026-11-08 at $185
+- **PSA 9**: 8 sales, newest 2026-06-30 at $32
+- **PSA 8**: 1 sale, newest 2023-11-21 at $14
+- **CGC 10**: 2 sales, newest 2026-05-26 at $50
+- **CGC 9**: 3 sales, newest 2026-05-24 at $16
+- **CGC 8**: 1 sale, newest 2025-05-10 at $9
+- **BGS 10**: 1 sale, newest 2023-11-09 at $111
+- **CGC Pristine 10**: 2 sales, newest 2026-09-14 at $150
+- **PSA Authentic**: 1 sale, newest 2024-06-09 at $132
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Glaceon Ex #79
 `glaceon-ex-japanese-awakening-psychic-king-1st-edition-79` · checked 2026-12-23 · https://alt.xyz/itm/99d54ed2-692e-49f7-8b8f-71ace644bc31/sold, https://alt.xyz/itm/4acec592-523c-46c8-8fc4-1bff71408e2a/sold
@@ -111236,10 +111244,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-11-16 at $176
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Altaria #29
-`altaria-japanese-pokekyun-collection-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/129abdf2-91e4-4170-914a-978e170e5a8e/sold
+`altaria-japanese-pokekyun-collection-1st-edition-29` · checked 2026-12-23 · https://alt.xyz/itm/129abdf2-91e4-4170-914a-978e170e5a8e/sold, https://alt.xyz/itm/085aa66a-02ea-438b-a500-bb7ef7e3dc7b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $153
-- **PSA 9**: 1 sale, newest 2026-10-03 at $119
+- **PSA 10**: 16 sales, newest 2026-12-20 at $165
+- **PSA 9**: 16 sales, newest 2026-12-13 at $42
+- **PSA 8**: 5 sales, newest 2026-12-02 at $39
+- **PSA 7**: 2 sales, newest 2026-03-27 at $65
+- **PSA 6**: 1 sale, newest 2025-02-03 at $30
+- **CGC 10**: 16 sales, newest 2026-12-22 at $75
+- **CGC 9.5**: 5 sales, newest 2026-05-03 at $19
+- **CGC 9**: 6 sales, newest 2026-09-07 at $38
+- **CGC 7**: 1 sale, newest 2026-11-29 at $14
+- **BGS 10**: 3 sales, newest 2024-01-30 at $46
+- **CGC Pristine 10**: 15 sales, newest 2026-12-09 at $118
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Charizard #005
 `charizard-japanese-pokekyun-collection-1st-edition-5` · checked 2026-12-23 · https://alt.xyz/itm/7e06db8a-6429-4387-a4ee-369ad30795ba/sold, https://alt.xyz/itm/e1c0d80c-2c49-4266-ad6b-524e2e95391b/sold
