@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 525762 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 525992 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106690,9 +106690,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-03-30 at $312
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Darkrai #23
-`darkrai-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/c87f3458-c144-4267-ae55-275a0b31ab3d/sold
+`darkrai-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-23` · checked 2026-12-23 · https://alt.xyz/itm/c87f3458-c144-4267-ae55-275a0b31ab3d/sold, https://alt.xyz/itm/fc4d029b-7ba2-4a00-b26f-95618f076dcd/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $144
+- **PSA 10**: 15 sales, newest 2026-12-11 at $134
+- **PSA 9**: 16 sales, newest 2026-12-08 at $27
+- **PSA 8**: 10 sales, newest 2026-12-03 at $40
+- **PSA 7**: 1 sale, newest 2026-05-01 at $60
+- **PSA 6**: 2 sales, newest 2026-12-21 at $26
+- **CGC 10**: 9 sales, newest 2026-09-12 at $45
+- **CGC 9.5**: 2 sales, newest 2026-10-04 at $28
+- **CGC 9**: 1 sale, newest 2026-05-03 at $20
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $16
+- **BGS 9.5**: 1 sale, newest 2026-07-06 at $56
+- **BGS 9**: 1 sale, newest 2025-01-17 at $49
+- **CGC 4**: 1 sale, newest 2024-11-10 at $6
+- **CGC Authentic**: 1 sale, newest 2026-01-02 at $7
+- **CGC Pristine 10**: 4 sales, newest 2026-06-02 at $350
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Victini #006
 `victini-jp-break-dream-shine-1st-edition-holo-6` · checked 2026-12-22 · https://alt.xyz/itm/e9d4d32a-8b7c-44d2-9fb1-35dab302d2ad/sold
@@ -107647,9 +107660,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-17 at $149
 
 ## 2016 Pokémon XY Evolutions Blastoise Ex #21
-`blastoise-ex-evolutions-21` · checked 2026-12-22 · https://alt.xyz/itm/a1421edd-cc50-4403-ab62-acc4d27498ab/sold
+`blastoise-ex-evolutions-21` · checked 2026-12-23 · https://alt.xyz/itm/a1421edd-cc50-4403-ab62-acc4d27498ab/sold, https://alt.xyz/itm/c3e48520-1cb8-4de2-bda6-a391750f9aac/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $175
+- **PSA 10**: 15 sales, newest 2026-12-20 at $175
+- **PSA 9**: 16 sales, newest 2026-12-21 at $31
+- **PSA 8**: 12 sales, newest 2026-12-11 at $25
+- **PSA 7**: 16 sales, newest 2026-11-04 at $25
+- **PSA 6**: 14 sales, newest 2026-11-15 at $2
+- **PSA 5**: 13 sales, newest 2026-08-30 at $11
+- **PSA 4**: 2 sales, newest 2026-03-27 at $8
+- **PSA 3**: 1 sale, newest 2026-03-30 at $20
+- **PSA 1**: 1 sale, newest 2025-02-11 at $19
+- **CGC 10**: 16 sales, newest 2026-12-16 at $41
+- **CGC 9.5**: 7 sales, newest 2026-11-15 at $2
+- **CGC 9**: 15 sales, newest 2026-12-13 at $13
+- **CGC 8.5**: 16 sales, newest 2026-11-30 at $18
+- **CGC 8**: 8 sales, newest 2026-12-09 at $15
+- **BGS 10**: 2 sales, newest 2025-05-11 at $70
+- **BGS 9.5**: 3 sales, newest 2026-04-23 at $60
+- **BGS 9**: 7 sales, newest 2026-11-17 at $30
+- **BGS 8.5**: 2 sales, newest 2022-07-25 at $15
+- **CGC 4.5**: 2 sales, newest 2025-07-31 at $9
+- **CGC 6.5**: 2 sales, newest 2026-09-06 at $25
+- **CGC 7.5**: 6 sales, newest 2026-10-30 at $16
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-01-18 at $86
+- **PSA 8.5**: 1 sale, newest 2022-10-05 at $15
+- **PSA Authentic**: 2 sales, newest 2025-03-08 at $10
+- **SGC 10**: 4 sales, newest 2026-11-07 at $80
+- **SGC 8**: 2 sales, newest 2026-07-31 at $10
+- **SGC 8.5**: 1 sale, newest 2023-07-28 at $10
+- **SGC 9**: 2 sales, newest 2025-12-17 at $18
+- **SGC 9.5**: 2 sales, newest 2025-12-21 at $20
 
 ## 2016 Pokémon XY Evolutions Charizard Ex #12
 `charizard-ex-evolutions-12` · checked 2026-12-23 · https://alt.xyz/itm/3634c4c5-9fd2-40ea-9cfc-030907511e56/sold, https://alt.xyz/itm/cbb54b72-86e9-41e6-a986-775f2460c452/sold
