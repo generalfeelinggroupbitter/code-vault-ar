@@ -13346,3 +13346,5 @@ gulpin-japanese-break-pokekyun-collection-1st-edition-14 | ONEREAD-DONE | 2026-1
 passimian-star-promo-staff-prerelease-sm12 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
 espeon-gx-japanese-collection-24 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades
 m-gardevoir-ex-japanese-cruel-traitor-1st-edition-39 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
+chikorita-japanese-pok-kyun-collection-cp3-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 21 grades
+pidgeot-ex-japanese-20th-anniversary-collection-1st-edition-96 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades

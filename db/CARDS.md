@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529036 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529125 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103206,11 +103206,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-15 at $109
 
 ## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Chikorita #1
-`chikorita-japanese-pok-kyun-collection-cp3-1st-edition-holo-1` · checked 2026-12-22 · https://alt.xyz/itm/bb1efe62-3444-4dea-a268-4c56002d2601/sold
+`chikorita-japanese-pok-kyun-collection-cp3-1st-edition-holo-1` · checked 2026-12-23 · https://alt.xyz/itm/bb1efe62-3444-4dea-a268-4c56002d2601/sold, https://alt.xyz/itm/694c7cf0-3379-4943-bd47-ae9ff3a52b1f/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-16 at $138
-- **PSA 9**: 1 sale, newest 2026-10-19 at $149
-- **CGC 10**: 1 sale, newest 2026-10-19 at $180
+- **PSA 10**: 14 sales, newest 2026-12-16 at $138
+- **PSA 9**: 15 sales, newest 2026-12-13 at $40
+- **PSA 8**: 3 sales, newest 2026-11-04 at $43
+- **PSA 7**: 2 sales, newest 2026-03-02 at $14
+- **PSA 6**: 1 sale, newest 2025-05-15 at $11
+- **CGC 10**: 16 sales, newest 2026-10-19 at $180
+- **CGC 9**: 1 sale, newest 2025-11-30 at $16
+- **CGC 7.5**: 1 sale, newest 2025-12-07 at $10
+- **CGC Pristine 10**: 11 sales, newest 2026-09-28 at $210
 
 ## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Snorunt #8
 `snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8` · checked 2026-12-22 · https://alt.xyz/itm/dc400017-1d55-4eeb-adb4-9ebebf93871f/sold
@@ -105578,10 +105584,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-11 at $140
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Pidgeot Ex #96
-`pidgeot-ex-japanese-20th-anniversary-collection-1st-edition-96` · checked 2026-12-22 · https://alt.xyz/itm/fd560b4b-a035-4259-9695-6c1fdb010a6c/sold
+`pidgeot-ex-japanese-20th-anniversary-collection-1st-edition-96` · checked 2026-12-23 · https://alt.xyz/itm/fd560b4b-a035-4259-9695-6c1fdb010a6c/sold, https://alt.xyz/itm/30bbb84c-fc3b-4c06-998c-7c5f423ad7a1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $229
-- **PSA 9**: 1 sale, newest 2026-10-23 at $120
+- **PSA 10**: 16 sales, newest 2026-11-25 at $229
+- **PSA 9**: 11 sales, newest 2026-10-23 at $120
+- **PSA 8**: 3 sales, newest 2026-09-03 at $30
+- **PSA 6**: 1 sale, newest 2024-02-25 at $13
+- **PSA 5**: 1 sale, newest 2026-02-25 at $24
+- **PSA 3**: 1 sale, newest 2026-04-02 at $11
+- **CGC 10**: 2 sales, newest 2026-06-28 at $50
+- **CGC 9.5**: 1 sale, newest 2025-06-05 at $33
+- **BGS 9.5**: 4 sales, newest 2026-02-19 at $48
+- **CGC 7.5**: 1 sale, newest 2024-09-29 at $26
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $37
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Pikachu #033
 `pikachu-japanese-20th-anniversary-collection-1st-edition-33` · checked 2026-12-23 · https://alt.xyz/itm/2be690d0-48a5-4ea0-a947-40af23287028/sold, https://alt.xyz/itm/cfee9655-ed66-4ee7-80c2-189ca537fd7e/sold
