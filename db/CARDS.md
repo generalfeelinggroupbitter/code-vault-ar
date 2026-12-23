@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519752 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519898 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104344,10 +104344,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-14 at $850
 
 ## 2016 Pokémon Promo Pokken Tournament Pokken Tnmt-Bana Passport Darkrai
-`darkrai-pokken-tournament-promo` · checked 2026-12-22 · https://alt.xyz/itm/5e98c041-18a8-4bc5-9a34-afabe1f34111/sold
+`darkrai-pokken-tournament-promo` · checked 2026-12-23 · https://alt.xyz/itm/5e98c041-18a8-4bc5-9a34-afabe1f34111/sold, https://alt.xyz/itm/0b55d972-5436-44a7-b58e-24cae9ef4da5/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $600
-- **PSA 9**: 1 sale, newest 2026-12-15 at $222
+- **PSA 10**: 2 sales, newest 2026-02-22 at $312
+- **PSA 9**: 1 sale, newest 2024-09-08 at $34
+- **PSA 8**: 1 sale, newest 2026-12-15 at $227
 
 ## 2016 Pokémon Starter Pack Japanese Blastoise Ex #73
 `blastoise-ex-japanese-starter-pack-73` · checked 2026-12-22 · https://alt.xyz/itm/11115c2c-d239-4a77-8626-1fd68ec8184d/sold
@@ -104428,12 +104429,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-03 at $450
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Holo Pikachu #SM04
-`pikachu-star-promo-holo-sm04` · checked 2026-12-22 · https://alt.xyz/itm/9c505d27-3a99-4761-9542-4c9d10fd314e/sold, https://alt.xyz/itm/fdf584f0-df02-471b-abef-d7768d23b1b2/sold
+`pikachu-star-promo-holo-sm04` · checked 2026-12-23 · https://alt.xyz/itm/9c505d27-3a99-4761-9542-4c9d10fd314e/sold, https://alt.xyz/itm/fdf584f0-df02-471b-abef-d7768d23b1b2/sold, https://alt.xyz/itm/c25222cf-5f12-474c-a843-758072e365d8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $2,460
-- **PSA 9**: 5 sales, newest 2026-10-16 at $200
-- **PSA 8**: 7 sales, newest 2026-11-25 at $130
-- **BGS 7.5**: 1 sale, newest 2026-10-01 at $120
+- **PSA 10**: 15 sales, newest 2026-11-12 at $2,460
+- **PSA 9**: 16 sales, newest 2026-11-21 at $86
+- **PSA 8**: 16 sales, newest 2026-11-06 at $30
+- **PSA 7**: 7 sales, newest 2026-08-05 at $41
+- **PSA 6**: 5 sales, newest 2026-12-14 at $34
+- **PSA 5**: 1 sale, newest 2022-10-07 at $6
+- **PSA 4**: 1 sale, newest 2025-02-09 at $13
+- **PSA 3**: 2 sales, newest 2026-05-19 at $26
+- **PSA 2**: 1 sale, newest 2022-01-10 at $11
+- **CGC 9**: 6 sales, newest 2026-03-03 at $80
+- **CGC 8.5**: 16 sales, newest 2026-05-23 at $45
+- **CGC 8**: 16 sales, newest 2026-12-13 at $10
+- **CGC 7**: 8 sales, newest 2026-03-17 at $6
+- **BGS 6**: 1 sale, newest 2026-09-07 at $20
+- **CGC 5.5**: 1 sale, newest 2026-03-12 at $7
+- **CGC 6**: 9 sales, newest 2026-03-19 at $14
+- **CGC 6.5**: 16 sales, newest 2026-10-04 at $14
+- **CGC 7.5**: 10 sales, newest 2026-03-17 at $25
+- **Factory Sealed**: 12 sales, newest 2026-12-14 at $28
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Holo Pokeball Collection Pikachu #SM157
 `pikachu-star-promo-holo-sm157` · checked 2026-12-23 · https://alt.xyz/itm/4a1c4ee3-aa87-4047-8a11-52f8bad8cd87/sold, https://alt.xyz/itm/9129724a-e5a8-433e-b4ca-422c79da380d/sold

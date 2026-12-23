@@ -13174,3 +13174,5 @@ machoke-evolutions-reverse-holo-58 | ONEREAD-DONE | 2026-12-23 | replaced 2 sale
 ho-oh-japanese-promo-224 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 15 grades
 raticate-break-breakpoint-89 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 24 grades
 jirachi-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-27 | ONEREAD-DONE | 2026-12-23 | replaced 22 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 24 grades
+pikachu-star-promo-holo-sm04 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 28 grades
+darkrai-pokken-tournament-promo | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
