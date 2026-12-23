@@ -13184,3 +13184,5 @@ ninetales-break-evolutions-16 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (l
 ho-oh-break-japanese-lugia-special-promo-225 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 7 grades
 beedrill-evolutions-reverse-holo-7 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 22 grades
 pikachu-japanese-starter-pack-18 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
+pikachu-special-set-holo-3 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 9 grades
+m-aerodactyl-ex-star-promo-xy98 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 22 grades

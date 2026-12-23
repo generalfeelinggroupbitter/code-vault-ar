@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520409 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520499 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102941,10 +102941,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-09 at $225
 
 ## 2016 Black Star Promos - XY English Mega Aerodactyl-Ex Premium Collection M Aerodactyl Ex #XY98
-`m-aerodactyl-ex-star-promo-xy98` · checked 2026-12-22 · https://alt.xyz/itm/c7461f66-2eeb-4bec-b0bd-10ac382dd4b4/sold
+`m-aerodactyl-ex-star-promo-xy98` · checked 2026-12-23 · https://alt.xyz/itm/c7461f66-2eeb-4bec-b0bd-10ac382dd4b4/sold, https://alt.xyz/itm/d643af18-9c66-41bf-8c29-309aeb1f147a/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-18 at $552
-- **PSA 8**: 1 sale, newest 2026-11-12 at $150
+- **PSA 9**: 2 sales, newest 2026-10-18 at $552
+- **PSA 8**: 16 sales, newest 2026-11-25 at $175
+- **PSA 7**: 12 sales, newest 2026-12-13 at $45
+- **PSA 6**: 13 sales, newest 2026-12-13 at $45
+- **PSA 5**: 8 sales, newest 2026-07-17 at $35
+- **PSA 4**: 2 sales, newest 2026-07-19 at $35
+- **PSA 1**: 2 sales, newest 2026-09-14 at $33
+- **CGC 9**: 1 sale, newest 2026-10-18 at $110
+- **CGC 8.5**: 2 sales, newest 2026-07-30 at $34
+- **CGC 8**: 2 sales, newest 2026-02-15 at $16
+- **CGC 5**: 1 sale, newest 2025-11-23 at $10
+- **CGC 5.5**: 2 sales, newest 2026-12-13 at $11
+- **CGC 6**: 2 sales, newest 2025-06-08 at $22
+- **CGC 6.5**: 1 sale, newest 2025-03-08 at $15
 
 ## 2016 Black Star Promos - XY Promo Battle Heart Tins Pikachu Ex #XY174
 `pikachu-ex-star-promo-xy174` · checked 2026-12-23 · https://alt.xyz/itm/6095a7a1-d699-4ca7-9ad1-2d7a39995c5f/sold, https://alt.xyz/itm/d009e939-c150-4d97-a3a9-df57119307a4/sold
@@ -104815,10 +104827,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-09-15 at $1,200
 
 ## 2016 Pokémon Sun and Moon Special Set Holo Pikachu #003SMP
-`pikachu-special-set-holo-3` · checked 2026-12-22 · https://alt.xyz/itm/043ee3da-e72a-4ca1-ad5e-73a1a6837e86/sold
+`pikachu-special-set-holo-3` · checked 2026-12-23 · https://alt.xyz/itm/043ee3da-e72a-4ca1-ad5e-73a1a6837e86/sold, https://alt.xyz/itm/54066069-cbcd-4f14-b034-7114ef23e494/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-20 at $273
-- **PSA 9**: 1 sale, newest 2026-11-22 at $137
+- **PSA 10**: 16 sales, newest 2026-12-20 at $405
+- **PSA 9**: 16 sales, newest 2026-11-22 at $137
+- **PSA 8**: 3 sales, newest 2026-08-14 at $123
+- **PSA 7**: 1 sale, newest 2024-06-09 at $12
+- **PSA 6**: 1 sale, newest 2024-09-05 at $20
 
 ## 2016 Pokémon TCG XY Black Star Promos Arceus #XY116
 `arceus-star-promo-xy116` · checked 2026-12-23 · https://alt.xyz/itm/530185d3-83b7-45f1-a05a-75a19934dda3/sold, https://alt.xyz/itm/a8a01cb9-7e44-442d-a1ae-5776d38f9291/sold
