@@ -13383,3 +13383,5 @@ m-alakazam-ex-japanese-awakening-psychic-king-xy10-1st-edition-24 | ONEREAD-DONE
 greninja-breakpoint-40 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 24 grades
 snorlax-gx-japanese-promo-1 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 198 from Alt; pop 31 grades
 arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-35 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 19 grades
+slowbro-spirit-link-20th-anniversary-special-pack-m-ex-surfing-pikachu-265 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
+hydreigon-break-japanese-cruel-traitor-1st-edition-43 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades

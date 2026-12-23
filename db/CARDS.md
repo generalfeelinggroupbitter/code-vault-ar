@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531176 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531236 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103775,9 +103775,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-29 at $131
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Hydreigon Break #43
-`hydreigon-break-japanese-cruel-traitor-1st-edition-43` · checked 2026-12-22 · https://alt.xyz/itm/0916f748-505c-497e-a69a-4afe50d6da63/sold
+`hydreigon-break-japanese-cruel-traitor-1st-edition-43` · checked 2026-12-23 · https://alt.xyz/itm/0916f748-505c-497e-a69a-4afe50d6da63/sold, https://alt.xyz/itm/2a473b64-f007-466d-8ebe-0d8301287840/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $120
+- **PSA 10**: 16 sales, newest 2026-11-21 at $78
+- **PSA 9**: 3 sales, newest 2026-07-09 at $21
+- **PSA 8**: 1 sale, newest 2026-07-09 at $16
+- **CGC 10**: 1 sale, newest 2026-09-20 at $29
+- **CGC 9.5**: 2 sales, newest 2025-12-31 at $26
+- **CGC 9**: 1 sale, newest 2026-06-07 at $12
+- **CGC 8.5**: 3 sales, newest 2026-05-31 at $10
+- **CGC 7.5**: 1 sale, newest 2026-03-26 at $4
+- **CGC Pristine 10**: 4 sales, newest 2026-05-03 at $62
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Yveltal Break #34
 `yveltal-break-japanese-cruel-traitor-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/25cfea41-a3f4-473a-9967-83ab7fff9dad/sold
@@ -105904,9 +105912,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $52
 
 ## 2016 Pokémon XY 20th Anniversary Special Pack M Slowbro Ex Surfing Pikachu Slowbro Spirit Link #265XYP
-`slowbro-spirit-link-20th-anniversary-special-pack-m-ex-surfing-pikachu-265` · checked 2026-12-22 · https://alt.xyz/itm/c072fb50-c8d4-48c9-9023-38f413b70a0f/sold
+`slowbro-spirit-link-20th-anniversary-special-pack-m-ex-surfing-pikachu-265` · checked 2026-12-23 · https://alt.xyz/itm/c072fb50-c8d4-48c9-9023-38f413b70a0f/sold, https://alt.xyz/itm/b9771e83-96c4-4828-8a41-bd1901d7fdb7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $162
+- **PSA 10**: 16 sales, newest 2026-12-12 at $162
+- **PSA 9**: 4 sales, newest 2026-11-26 at $34
+- **PSA 8**: 2 sales, newest 2024-10-27 at $16
+- **PSA 7**: 1 sale, newest 2022-05-05 at $22
+- **PSA 6**: 1 sale, newest 2024-04-03 at $9
+- **CGC 10**: 4 sales, newest 2026-10-25 at $17
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $3
+- **CGC 8**: 1 sale, newest 2025-05-11 at $11
+- **BGS 9.5**: 2 sales, newest 2025-07-20 at $24
+- **CGC Pristine 10**: 5 sales, newest 2026-05-17 at $82
 
 ## 2016 Pokémon XY 20th Anniversary Starter Pack Japanese M Charizard Ex #11
 `m-charizard-ex-japanese-20th-anniversary-starter-pack-11` · checked 2026-12-23 · https://alt.xyz/itm/f308463c-3395-4ab9-b214-feb69203146c/sold, https://alt.xyz/itm/86a6a33f-ec6e-46c7-bda2-47096ff8b551/sold
