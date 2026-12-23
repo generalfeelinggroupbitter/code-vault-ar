@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528980 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529036 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103593,9 +103593,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2024-05-05 at $1
 
 ## 2016 Pokémon Collection Sun Japanese Espeon Gx #024
-`espeon-gx-japanese-collection-24` · checked 2026-12-22 · https://alt.xyz/itm/ecbfc919-0ed9-4042-aaac-8d5127c4fe27/sold
+`espeon-gx-japanese-collection-24` · checked 2026-12-23 · https://alt.xyz/itm/ecbfc919-0ed9-4042-aaac-8d5127c4fe27/sold, https://alt.xyz/itm/b798ed4c-9402-45f8-b245-c3a6a04978e9/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-24 at $137
+- **PSA 10**: 16 sales, newest 2026-12-01 at $108
+- **PSA 9**: 15 sales, newest 2026-11-23 at $22
+- **PSA 8**: 3 sales, newest 2026-04-30 at $19
+- **PSA 6**: 1 sale, newest 2026-08-17 at $21
+- **BGS Black Label 10**: 2 sales, newest 2025-04-13 at $324
 
 ## 2016 Pokémon Collection Sun Japanese Lapras #67
 `lapras-japanese-collection-67` · checked 2026-12-22 · https://alt.xyz/itm/1c1ab9e4-65e7-46fa-b9a0-9ca9cba0314f/sold
@@ -107942,9 +107946,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-11-26 at $41
 
 ## 2016 Pokémon XY Cruel Traitor Japanese 1st Edition M Gardevoir Ex #39
-`m-gardevoir-ex-japanese-cruel-traitor-1st-edition-39` · checked 2026-12-22 · https://alt.xyz/itm/f596387f-d4f7-4fba-8898-e04f60aa34b7/sold
+`m-gardevoir-ex-japanese-cruel-traitor-1st-edition-39` · checked 2026-12-23 · https://alt.xyz/itm/f596387f-d4f7-4fba-8898-e04f60aa34b7/sold, https://alt.xyz/itm/d55033a7-0de1-4339-8dea-a5df90eac3cc/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-17 at $149
+- **PSA 10**: 16 sales, newest 2026-12-17 at $149
+- **PSA 9**: 9 sales, newest 2026-12-15 at $20
+- **CGC 10**: 2 sales, newest 2025-05-12 at $55
+- **CGC 9**: 1 sale, newest 2025-11-23 at $33
+- **BGS 10**: 1 sale, newest 2026-09-04 at $380
+- **BGS 9.5**: 3 sales, newest 2026-06-14 at $82
+- **CGC Authentic**: 2 sales, newest 2026-10-31 at $12
+- **CGC Pristine 10**: 1 sale, newest 2024-09-29 at $34
 
 ## 2016 Pokémon XY Evolutions Blastoise Ex #21
 `blastoise-ex-evolutions-21` · checked 2026-12-23 · https://alt.xyz/itm/a1421edd-cc50-4403-ab62-acc4d27498ab/sold, https://alt.xyz/itm/c3e48520-1cb8-4de2-bda6-a391750f9aac/sold

@@ -13344,3 +13344,5 @@ ninetales-japanese-20th-anniversary-collection-1st-edition-holo-15 | ONEREAD-DON
 espurr-japanese-pokekyun-collection-1st-edition-16 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 21 grades
 gulpin-japanese-break-pokekyun-collection-1st-edition-14 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
 passimian-star-promo-staff-prerelease-sm12 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
+espeon-gx-japanese-collection-24 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades
+m-gardevoir-ex-japanese-cruel-traitor-1st-edition-39 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
