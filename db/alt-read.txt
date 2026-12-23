@@ -13226,3 +13226,5 @@ mew-evolutions-prerelease-holo-53 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales
 arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-36 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 28 grades
 m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 15 grades
 hitmonchan-evolutions-prerelease-holo-62 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
+sylveon-ex-pokekyun-collection-cp3-korean-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 7 grades
+steelix-ex-japanese-fever-burst-fighter-1st-edition-56 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 4 grades

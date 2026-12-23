@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522554 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522578 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103229,9 +103229,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-07 at $114
 
 ## 2016 Pokékyun Collection - Cp3 - Korean Holo Sylveon Ex #025
-`sylveon-ex-pokekyun-collection-cp3-korean-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/d3c94e36-8817-44e6-a792-0a29cce1a31f/sold
+`sylveon-ex-pokekyun-collection-cp3-korean-holo-25` · checked 2026-12-23 · https://alt.xyz/itm/d3c94e36-8817-44e6-a792-0a29cce1a31f/sold, https://alt.xyz/itm/edc2aaf4-3e81-42f1-8c97-db0e67bc430f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $410
+- **PSA 10**: 3 sales, newest 2026-10-29 at $410
+- **PSA 9**: 1 sale, newest 2024-12-23 at $19
+- **CGC 10**: 1 sale, newest 2026-05-03 at $52
 
 ## 2016 Pokémon 20th Anniversary Expansion Pack Japanese 1st Edition Super Rare M Charizard Ex #091
 `m-charizard-ex-japanese-20th-anniversary-expansion-pack-1st-edition-91` · checked 2026-12-23 · https://alt.xyz/itm/09061d93-4bd7-4775-9ed2-86d3e3e83afa/sold, https://alt.xyz/itm/1632b16d-f628-40fc-aedf-33936f521185/sold
@@ -104105,9 +104107,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $416
 
 ## 2016 Pokémon Japanese XY Fever Burst Fighter 1st Edition Steelix Ex #56
-`steelix-ex-japanese-fever-burst-fighter-1st-edition-56` · checked 2026-12-22 · https://alt.xyz/itm/7c51d78d-5288-4f1d-ac97-bb98f4a380a1/sold
+`steelix-ex-japanese-fever-burst-fighter-1st-edition-56` · checked 2026-12-23 · https://alt.xyz/itm/7c51d78d-5288-4f1d-ac97-bb98f4a380a1/sold, https://alt.xyz/itm/1fd560b7-7327-4ff7-bf32-7900405e20d5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $252
+- **PSA 10**: 16 sales, newest 2026-11-08 at $252
+- **PSA 9**: 3 sales, newest 2026-12-01 at $80
+- **PSA 8**: 4 sales, newest 2026-10-22 at $50
 
 ## 2016 Pokémon Japanese XY Pokekyun Collection 1st Edition Gardevoir Ex #19
 `gardevoir-ex-japanese-pokekyun-collection-1st-edition-19` · checked 2026-12-23 · https://alt.xyz/itm/745fcda9-40d1-4065-bf5e-087ef4c95b51/sold, https://alt.xyz/itm/45d52bfe-e359-4f78-971d-5b8c5411582c/sold, https://alt.xyz/itm/79b06fba-9563-477d-89c2-de75ab1f1393/sold
