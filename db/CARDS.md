@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 523076 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 523166 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104369,9 +104369,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $360
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Manaphy #12
-`manaphy-japanese-mythical-legendary-dream-shine-collection-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/d2beceda-42d1-40d1-8719-496d687638db/sold
+`manaphy-japanese-mythical-legendary-dream-shine-collection-1st-edition-12` · checked 2026-12-23 · https://alt.xyz/itm/d2beceda-42d1-40d1-8719-496d687638db/sold, https://alt.xyz/itm/656c5bbe-660f-4dd4-8da2-8e86a2cf5e12/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $204
+- **PSA 9**: 16 sales, newest 2026-12-17 at $62
+- **PSA 8**: 13 sales, newest 2026-09-03 at $59
+- **PSA 7**: 3 sales, newest 2026-05-26 at $56
+- **PSA 6**: 2 sales, newest 2026-05-26 at $42
+- **CGC 10**: 6 sales, newest 2026-09-13 at $126
+- **CGC 9**: 4 sales, newest 2026-12-20 at $46
+- **CGC 8.5**: 1 sale, newest 2023-08-15 at $42
+- **BGS 9.5**: 5 sales, newest 2026-07-05 at $80
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $39
+- **CGC 4**: 1 sale, newest 2024-09-29 at $8
+- **CGC 7.5**: 2 sales, newest 2025-04-27 at $14
+- **CGC Pristine 10**: 6 sales, newest 2026-11-17 at $225
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Victini #007
 `victini-japanese-mythical-legendary-dream-shine-collection-1st-edition-7` · checked 2026-12-23 · https://alt.xyz/itm/d3f4f6a1-2d85-4de8-abc9-9636b5f710df/sold, https://alt.xyz/itm/1f42e394-23f9-49a0-b324-1179d1d955bc/sold
@@ -107323,10 +107335,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-11 at $19
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Greninja Break #41
-`greninja-break-breakpoint-reverse-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/e846952e-39eb-4890-998b-f79c133e59b9/sold
+`greninja-break-breakpoint-reverse-holo-41` · checked 2026-12-23 · https://alt.xyz/itm/e846952e-39eb-4890-998b-f79c133e59b9/sold, https://alt.xyz/itm/b7d71207-3128-467e-ab6c-b40d5f27a508/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-06 at $399
-- **PSA 8**: 2 sales, newest 2026-11-08 at $140
+- **PSA 10**: 9 sales, newest 2026-07-17 at $1,400
+- **PSA 9**: 14 sales, newest 2026-10-06 at $399
+- **PSA 8**: 8 sales, newest 2026-11-08 at $140
+- **PSA 7**: 2 sales, newest 2026-06-07 at $17
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Gyarados Spirit Link #101
 `gyarados-spirit-link-breakpoint-reverse-holo-101` · checked 2026-12-23 · https://alt.xyz/itm/848a9938-9d16-41b3-af2c-def139f397f4/sold, https://alt.xyz/itm/43c38301-1448-4971-bf0f-cfc9c4f80906/sold
