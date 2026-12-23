@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526201 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526283 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103490,10 +103490,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-03-06 at $90
 
 ## 2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Pikachu #004
-`pikachu-japanese-card-game-pikachus-new-friends-collection-4` · checked 2026-12-22 · https://alt.xyz/itm/3070d6ca-fe41-4cbf-8f4e-8d21c61b6e92/sold
+`pikachu-japanese-card-game-pikachus-new-friends-collection-4` · checked 2026-12-23 · https://alt.xyz/itm/3070d6ca-fe41-4cbf-8f4e-8d21c61b6e92/sold, https://alt.xyz/itm/a3a88029-e46d-4fc0-b0c9-aac40f525dab/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-11 at $150
-- **PSA 9**: 1 sale, newest 2026-09-25 at $120
+- **PSA 9**: 16 sales, newest 2026-12-20 at $41
+- **PSA 8**: 4 sales, newest 2026-11-15 at $26
+- **PSA 7**: 1 sale, newest 2025-09-08 at $13
+- **PSA 6**: 1 sale, newest 2025-01-25 at $16
+- **PSA 5**: 3 sales, newest 2026-01-18 at $26
+- **PSA 4**: 1 sale, newest 2024-12-11 at $12
+- **CGC 10**: 15 sales, newest 2026-08-09 at $77
+- **CGC 9**: 4 sales, newest 2026-12-06 at $26
+- **BGS 9**: 2 sales, newest 2026-10-12 at $13
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $27
+- **CGC 7.5**: 1 sale, newest 2024-04-28 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-07-08 at $199
 
 ## 2016 Pokémon Center Online Pikachu Thank You Card Charizard/Pikachu
 `charizard-pikachu-center-online-thank-you-card` · checked 2026-12-23 · https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold, https://alt.xyz/itm/c2289c7f-e7e3-4b1f-b6d7-57a3f1e34cc8/sold
@@ -106841,9 +106852,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-06 at $134
 
 ## 2016 Pokémon XY Break Pokekyun Collection Japanese 1st Edition Raichu #11
-`raichu-japanese-break-pokekyun-collection-1st-edition-11` · checked 2026-12-22 · https://alt.xyz/itm/c2638dd1-bbe4-4bdf-ad44-687a4f9d61c6/sold
+`raichu-japanese-break-pokekyun-collection-1st-edition-11` · checked 2026-12-23 · https://alt.xyz/itm/c2638dd1-bbe4-4bdf-ad44-687a4f9d61c6/sold, https://alt.xyz/itm/571a6a1f-07ba-49c9-a705-5523c52815b1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $140
+- **PSA 10**: 14 sales, newest 2026-12-21 at $140
+- **PSA 9**: 16 sales, newest 2026-12-06 at $67
+- **PSA 8**: 12 sales, newest 2026-12-15 at $60
+- **PSA 6**: 3 sales, newest 2026-09-02 at $50
+- **PSA 5**: 1 sale, newest 2026-01-08 at $22
 
 ## 2016 Pokémon XY Break Premium Champion Pack Japanese Beedrill Spirit Link #113
 `beedrill-spirit-link-japanese-break-premium-champion-pack-113` · checked 2026-12-22 · https://alt.xyz/itm/502fc056-b8c6-4b75-afa8-3394ac4f44f4/sold
