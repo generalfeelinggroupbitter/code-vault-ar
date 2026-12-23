@@ -13,15 +13,81 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 113,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-15",
    "g": "PSA 10",
    "usd": 321,
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-10-25",
+   "g": "CGC Pristine 10",
+   "usd": 444,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "CGC Pristine 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-10-10",
    "g": "PSA 10",
    "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 10",
+   "usd": 159,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "PSA 10",
+   "usd": 106,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "CGC Pristine 10",
+   "usd": 129,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-07-27",
+   "g": "CGC Pristine 10",
+   "usd": 43,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-06-05",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-11-02",
+   "g": "PSA 10",
+   "usd": 36,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -29,8 +95,23 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/7ee974c4-d183-4b37-bbbf-6a3c00161c1a/sold"
+  "https://alt.xyz/itm/7ee974c4-d183-4b37-bbbf-6a3c00161c1a/sold",
+  "https://alt.xyz/itm/cdb3b56c-e359-4ec5-b4c1-d41c201386f8/sold"
  ],
  "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
- "asOf": "2026-12-22"
+ "asOf": "2026-12-23",
+ "pop": [
+  [
+   "PSA 10",
+   26
+  ],
+  [
+   "CGC 9",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   5
+  ]
+ ]
 }

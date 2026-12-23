@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 525468 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 525483 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103178,9 +103178,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-04-22 at $43
 
 ## 2016 Mario Pikachu Deck - Japanese Ace of Diamonds #
-`ace-of-diamonds-japanese-mario-pikachu-deck` · checked 2026-12-22 · https://alt.xyz/itm/7ee974c4-d183-4b37-bbbf-6a3c00161c1a/sold
+`ace-of-diamonds-japanese-mario-pikachu-deck` · checked 2026-12-23 · https://alt.xyz/itm/7ee974c4-d183-4b37-bbbf-6a3c00161c1a/sold, https://alt.xyz/itm/cdb3b56c-e359-4ec5-b4c1-d41c201386f8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $321
+- **PSA 10**: 9 sales, newest 2026-12-21 at $113
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $444
 
 ## 2016 Mythical & Legendary Dream Shine Collection - Cp5 Japanese 1st Edition Keldeo #14
 `keldeo-japanese-mythical-legendary-dream-shine-collection-cp5-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/d081bedc-acfd-4971-a109-386dee582708/sold
@@ -104465,9 +104466,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-01-25 at $31
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu King of Spades
-`king-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/9c61530c-8d86-462d-a689-d350f6accf89/sold
+`king-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-23 · https://alt.xyz/itm/9c61530c-8d86-462d-a689-d350f6accf89/sold, https://alt.xyz/itm/d89f0c54-9638-42da-adb9-a14310c1f00d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $322
+- **PSA 10**: 4 sales, newest 2026-10-22 at $322
+- **PSA 9**: 2 sales, newest 2026-03-14 at $55
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Queen of Clubs
 `queen-of-clubs-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/91e79359-9f49-4484-9ef2-ac7032e64169/sold

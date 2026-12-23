@@ -13268,3 +13268,5 @@ raichu-japanese-20th-anniversary-collection-1st-edition-holo-34 | ONEREAD-DONE |
 altaria-ex-fates-collide-reverse-holo-83 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 26 grades
 electabuzz-evolutions-promo-cosmos-holo-41 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 25 grades
 espeon-gx-japanese-collection-62 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+king-of-spades-playing-cards-maiko-pikachu-okuge-pikachu | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 2 grades
+ace-of-diamonds-japanese-mario-pikachu-deck | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 3 grades
