@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526095 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526163 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104451,9 +104451,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-11-29 at $127
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanesse 1st Edition Moltres #5
-`moltres-mythical-legendary-dream-shine-collection-japanesse-1st-edition-5` · checked 2026-12-22 · https://alt.xyz/itm/c702ea35-e0c9-4091-8da8-974e53b02cc7/sold
+`moltres-mythical-legendary-dream-shine-collection-japanesse-1st-edition-5` · checked 2026-12-23 · https://alt.xyz/itm/c702ea35-e0c9-4091-8da8-974e53b02cc7/sold, https://alt.xyz/itm/c00c2c50-9258-4bf0-8462-8c714755ed42/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-11 at $195
+- **PSA 9**: 16 sales, newest 2026-11-07 at $60
+- **PSA 8**: 8 sales, newest 2026-10-14 at $42
+- **PSA 7**: 1 sale, newest 2026-03-29 at $18
+- **PSA 5**: 1 sale, newest 2022-07-24 at $14
+- **CGC 10**: 15 sales, newest 2026-11-07 at $60
+- **CGC 9.5**: 2 sales, newest 2025-11-25 at $16
+- **CGC 9**: 5 sales, newest 2026-01-25 at $17
+- **BGS 9.5**: 1 sale, newest 2026-04-26 at $91
+- **BGS 9**: 1 sale, newest 2025-06-08 at $15
+- **BGS Black Label 10**: 2 sales, newest 2025-03-27 at $300
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $71
 
 ## 2016 Pokémon Mythical Legendary Dream Shine Collection Japanese 1st Edition Shaymin #4
 `shaymin-japanese-mythical-legendary-dream-shine-collection-1st-edition-4` · checked 2026-12-23 · https://alt.xyz/itm/fb409b4e-a980-4ded-9dd3-dece7663d712/sold, https://alt.xyz/itm/1f7989e5-9c92-4e77-b10c-99f7b6f66fb4/sold
