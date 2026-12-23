@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520803 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520894 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103253,9 +103253,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-14 at $53
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Lucario #50
-`lucario-japanese-awakening-psychic-king-1st-edition-50` · checked 2026-12-22 · https://alt.xyz/itm/51ce648b-4945-4a0d-947a-b8331c241d50/sold
+`lucario-japanese-awakening-psychic-king-1st-edition-50` · checked 2026-12-23 · https://alt.xyz/itm/51ce648b-4945-4a0d-947a-b8331c241d50/sold, https://alt.xyz/itm/59f8428c-c40d-49bd-888a-49c4be588cfb/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $185
+- **PSA 10**: 14 sales, newest 2026-11-29 at $185
+- **PSA 9**: 6 sales, newest 2026-12-06 at $32
+- **PSA 8**: 3 sales, newest 2026-08-25 at $43
+- **CGC 10**: 7 sales, newest 2026-05-17 at $19
+- **CGC 9**: 3 sales, newest 2026-12-06 at $12
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $13
+- **CGC 6.5**: 1 sale, newest 2026-06-28 at $10
+- **CGC Pristine 10**: 8 sales, newest 2026-07-30 at $210
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Lugia Break #59
 `lugia-break-japanese-awakening-psychic-king-1st-edition-59` · checked 2026-12-23 · https://alt.xyz/itm/d7025ba2-0cac-420d-b9bd-d994d571303f/sold, https://alt.xyz/itm/7e5b64d3-1ccb-4276-b7b5-16bfafed59a5/sold
@@ -104268,11 +104275,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-14 at $204
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Victini #007
-`victini-japanese-mythical-legendary-dream-shine-collection-1st-edition-7` · checked 2026-12-22 · https://alt.xyz/itm/d3f4f6a1-2d85-4de8-abc9-9636b5f710df/sold
+`victini-japanese-mythical-legendary-dream-shine-collection-1st-edition-7` · checked 2026-12-23 · https://alt.xyz/itm/d3f4f6a1-2d85-4de8-abc9-9636b5f710df/sold, https://alt.xyz/itm/1f42e394-23f9-49a0-b324-1179d1d955bc/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $400
-- **PSA 9**: 11 sales, newest 2026-11-29 at $122
-- **CGC 9**: 1 sale, newest 2026-10-27 at $145
+- **PSA 10**: 14 sales, newest 2026-12-12 at $400
+- **PSA 9**: 16 sales, newest 2026-11-29 at $122
+- **PSA 8**: 16 sales, newest 2026-12-14 at $55
+- **PSA 7**: 3 sales, newest 2026-02-28 at $59
+- **PSA 6**: 1 sale, newest 2023-10-22 at $14
+- **PSA 5**: 2 sales, newest 2026-04-03 at $66
+- **CGC 10**: 10 sales, newest 2026-06-09 at $280
+- **CGC 9**: 4 sales, newest 2026-11-11 at $61
+- **CGC 8.5**: 4 sales, newest 2026-07-25 at $86
+- **BGS 9.5**: 1 sale, newest 2025-08-31 at $193
+- **BGS 9**: 1 sale, newest 2026-12-13 at $75
+- **CGC 1.5**: 1 sale, newest 2024-09-29 at $6
+- **CGC 6**: 1 sale, newest 2025-07-13 at $22
+- **CGC Pristine 10**: 7 sales, newest 2026-12-09 at $330
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese Holo 1st Edition Arceus #35
 `arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/fe597134-4280-4c52-92a9-87fe5f5b2720/sold
