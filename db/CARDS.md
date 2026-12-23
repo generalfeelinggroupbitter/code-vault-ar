@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529436 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529543 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102988,9 +102988,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-05-27 at $185
 
 ## 2016 Breakpoint English Cosmos Holo (Cos. Holo) Legacy Evolution Pin Collection Slowking #21
-`slowking-breakpoint-cosmos-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/10db26ae-36f6-4835-b5a0-83d52779515e/sold
+`slowking-breakpoint-cosmos-holo-21` · checked 2026-12-23 · https://alt.xyz/itm/10db26ae-36f6-4835-b5a0-83d52779515e/sold, https://alt.xyz/itm/d14af400-6e92-4cc2-af91-c3eefacebace/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-08 at $203
+- **PSA 10**: 13 sales, newest 2026-11-08 at $1,775
+- **PSA 9**: 16 sales, newest 2026-12-07 at $153
+- **PSA 8**: 15 sales, newest 2026-10-07 at $100
+- **PSA 7**: 7 sales, newest 2026-10-29 at $44
+- **PSA 6**: 1 sale, newest 2025-06-18 at $14
+- **CGC 10**: 1 sale, newest 2025-06-08 at $36
+- **CGC 9**: 7 sales, newest 2026-11-08 at $20
+- **CGC 8.5**: 6 sales, newest 2026-09-22 at $30
+- **CGC 8**: 3 sales, newest 2026-12-19 at $17
+- **CGC 7**: 1 sale, newest 2026-09-12 at $15
+- **CGC 7.5**: 4 sales, newest 2026-09-14 at $25
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $8
 
 ## 2016 Collection Moon - Sm1m Japanese Hyper Rare Holo Umbreon Gx #69
 `umbreon-gx-japanese-collection-sm1m-holo-69` · checked 2026-12-23 · https://alt.xyz/itm/3a11ca24-60d2-4d1a-b4c2-737a260999c9/sold, https://alt.xyz/itm/0cfdb151-f213-41a5-a57d-8bcd35325d33/sold
@@ -105730,10 +105741,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-12-02 at $179
 
 ## 2016 Pokémon XY 20th Anniversary Special Pack M Slowbro Ex Surfing Pikachu Slowbro Ex #263XYP
-`slowbro-ex-20th-anniversary-special-pack-m-surfing-pikachu-263` · checked 2026-12-22 · https://alt.xyz/itm/5cc09ec0-78e5-4183-a6e8-12ff3b0381bd/sold
+`slowbro-ex-20th-anniversary-special-pack-m-surfing-pikachu-263` · checked 2026-12-23 · https://alt.xyz/itm/5cc09ec0-78e5-4183-a6e8-12ff3b0381bd/sold, https://alt.xyz/itm/ef877b45-0b7e-4022-9d61-0dc44389c5e1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $132
-- **PSA 9**: 1 sale, newest 2026-12-18 at $120
+- **PSA 10**: 16 sales, newest 2026-11-08 at $132
+- **PSA 9**: 11 sales, newest 2026-12-18 at $120
+- **PSA 8**: 1 sale, newest 2025-03-19 at $14
+- **PSA 7**: 1 sale, newest 2023-11-01 at $16
+- **CGC 10**: 3 sales, newest 2026-03-22 at $40
+- **CGC 9**: 2 sales, newest 2026-07-26 at $60
+- **CGC 8**: 1 sale, newest 2026-10-18 at $19
+- **BGS 9.5**: 2 sales, newest 2025-07-20 at $56
+- **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $52
 
 ## 2016 Pokémon XY 20th Anniversary Special Pack M Slowbro Ex Surfing Pikachu Slowbro Spirit Link #265XYP
 `slowbro-spirit-link-20th-anniversary-special-pack-m-ex-surfing-pikachu-265` · checked 2026-12-22 · https://alt.xyz/itm/c072fb50-c8d4-48c9-9023-38f413b70a0f/sold
