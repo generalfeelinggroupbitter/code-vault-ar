@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 520032 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 520158 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103085,9 +103085,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-01 at $260
 
 ## 2016 Generations English Blastoise Ex #17
-`blastoise-ex-generations-17` · checked 2026-12-22 · https://alt.xyz/itm/695cf3d0-05a2-4581-b6f5-089983283fd2/sold
+`blastoise-ex-generations-17` · checked 2026-12-23 · https://alt.xyz/itm/695cf3d0-05a2-4581-b6f5-089983283fd2/sold, https://alt.xyz/itm/fc594cd8-43a1-44a5-a688-404dd92369c2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $585
+- **PSA 10**: 14 sales, newest 2026-11-15 at $585
+- **PSA 9**: 16 sales, newest 2026-11-02 at $100
+- **PSA 8**: 15 sales, newest 2026-09-23 at $29
+- **PSA 7**: 15 sales, newest 2026-11-13 at $80
+- **PSA 6**: 5 sales, newest 2026-05-20 at $15
+- **PSA 5**: 4 sales, newest 2026-05-03 at $12
+- **PSA 1**: 1 sale, newest 2026-09-01 at $45
+- **CGC 10**: 2 sales, newest 2025-07-03 at $90
+- **CGC 9**: 8 sales, newest 2026-11-29 at $30
+- **CGC 8.5**: 4 sales, newest 2026-06-05 at $70
+- **CGC 8**: 5 sales, newest 2026-09-26 at $7
+- **CGC 7**: 1 sale, newest 2026-09-07 at $9
+- **BGS 9.5**: 1 sale, newest 2025-09-13 at $35
+- **BGS 9**: 1 sale, newest 2023-06-05 at $38
+- **BGS 8**: 1 sale, newest 2026-02-01 at $17
+- **CGC 6**: 1 sale, newest 2025-07-08 at $9
+- **CGC 7.5**: 3 sales, newest 2026-10-12 at $14
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $8
+- **PSA 7.5**: 1 sale, newest 2026-04-26 at $17
+- **PSA 8.5**: 2 sales, newest 2026-04-22 at $21
 
 ## 2016 Jumbo Promo Cards English Charizard Ex Box - Fire Blast Charizard Ex #11
 `charizard-ex-jumbo-cards-promo-11` · checked 2026-12-23 · https://alt.xyz/itm/171ab7c5-5ec7-476b-995d-d656783d2ab8/sold, https://alt.xyz/itm/6d86e58e-c2ce-4891-b96f-331d7b71559d/sold
@@ -103496,10 +103515,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-09 at $301
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Gardevoir Ex #56
-`gardevoir-ex-japanese-cruel-traitor-1st-edition-56` · checked 2026-12-22 · https://alt.xyz/itm/d74bc5f9-2fdd-427e-9211-e8c14cd83a6c/sold
+`gardevoir-ex-japanese-cruel-traitor-1st-edition-56` · checked 2026-12-23 · https://alt.xyz/itm/d74bc5f9-2fdd-427e-9211-e8c14cd83a6c/sold, https://alt.xyz/itm/7c79718d-e881-489c-b414-277e719af15f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $355
-- **PSA 9**: 2 sales, newest 2026-11-12 at $140
+- **PSA 10**: 16 sales, newest 2026-11-08 at $355
+- **PSA 9**: 10 sales, newest 2026-11-12 at $140
+- **CGC 10**: 2 sales, newest 2026-02-21 at $262
+- **CGC 8**: 1 sale, newest 2026-07-10 at $32
+- **BGS 9.5**: 3 sales, newest 2026-09-02 at $216
+- **PSA 8.5**: 1 sale, newest 2026-07-29 at $131
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Hydreigon Break #43
 `hydreigon-break-japanese-cruel-traitor-1st-edition-43` · checked 2026-12-22 · https://alt.xyz/itm/0916f748-505c-497e-a69a-4afe50d6da63/sold

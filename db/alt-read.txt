@@ -13178,3 +13178,5 @@ pikachu-star-promo-holo-sm04 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (la
 darkrai-pokken-tournament-promo | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
 magearna-ex-star-promo-xy175 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 24 grades
 gastly-evolutions-reverse-holo-47 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 22 grades
+blastoise-ex-generations-17 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 29 grades
+gardevoir-ex-japanese-cruel-traitor-1st-edition-56 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 14 grades
