@@ -13262,3 +13262,5 @@ poliwrath-evolutions-reverse-holo-25 | ONEREAD-DONE | 2026-12-23 | replaced 3 sa
 steelix-ex-steam-siege-67 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 32 grades
 gengar-spirit-link-japanese-break-premium-champion-pack-111 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 12 grades
 dedenne-u-japanese-break-pokekyun-collection-1st-edition-12 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 11 grades
+greninja-reverse-foil-breakpoint-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
+mewtwo-ex-evolutions-52 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 245 from Alt; pop 42 grades

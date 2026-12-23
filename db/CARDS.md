@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524899 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 525166 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107345,9 +107345,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-01-01 at $25
 
 ## 2016 Pokémon XY Breakpoint Pokémon League-2nd Place Greninja-Reverse Foil #40
-`greninja-reverse-foil-breakpoint-reverse-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/3ca1e2c8-7552-4026-bb5a-4250246ae0b7/sold, https://alt.xyz/itm/269c6a94-5b2b-4a95-b48c-5ff0cb7d9d01/sold
+`greninja-reverse-foil-breakpoint-reverse-holo-40` · checked 2026-12-23 · https://alt.xyz/itm/3ca1e2c8-7552-4026-bb5a-4250246ae0b7/sold, https://alt.xyz/itm/269c6a94-5b2b-4a95-b48c-5ff0cb7d9d01/sold, https://alt.xyz/itm/d043534f-4b59-4f67-a1ca-fce6cad3af66/sold
 
-- **PSA 8**: 4 sales, newest 2026-11-07 at $332
+- **PSA 9**: 8 sales, newest 2026-10-08 at $2,500
+- **PSA 8**: 5 sales, newest 2026-08-21 at $500
+- **PSA 7**: 16 sales, newest 2026-12-20 at $163
+- **PSA 6**: 4 sales, newest 2026-12-13 at $158
+- **PSA 5**: 1 sale, newest 2026-12-13 at $120
+- **CGC 9**: 5 sales, newest 2026-10-08 at $80
+- **CGC 8.5**: 2 sales, newest 2026-05-13 at $35
+- **CGC 7**: 1 sale, newest 2026-08-16 at $62
+- **CGC 7.5**: 1 sale, newest 2026-09-11 at $19
 
 ## 2016 Pokémon XY Breakpoint Pokémon League-3rd Place Greninja #40
 `greninja-breakpoint-40` · checked 2026-12-22 · https://alt.xyz/itm/c04fce45-28cb-4279-b0a9-a91870e968e9/sold
@@ -108376,10 +108384,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 10 sales, newest 2025-06-04 at $25
 
 ## 2016 Pokémon XY Evolutions Mewtwo Ex #52
-`mewtwo-ex-evolutions-52` · checked 2026-12-22 · https://alt.xyz/itm/f88ee9e7-2f92-4d77-819a-e7b57494b1dc/sold
+`mewtwo-ex-evolutions-52` · checked 2026-12-23 · https://alt.xyz/itm/f88ee9e7-2f92-4d77-819a-e7b57494b1dc/sold, https://alt.xyz/itm/d30af9fc-31cb-4884-912f-0abf87eeabd9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $170
+- **PSA 10**: 16 sales, newest 2026-12-20 at $180
+- **PSA 9**: 15 sales, newest 2026-12-07 at $39
+- **PSA 8**: 12 sales, newest 2026-12-21 at $40
+- **PSA 7**: 16 sales, newest 2026-11-29 at $25
+- **PSA 6**: 16 sales, newest 2026-10-11 at $20
+- **PSA 5**: 14 sales, newest 2026-08-02 at $10
+- **PSA 4**: 3 sales, newest 2026-10-03 at $34
+- **PSA 3**: 1 sale, newest 2026-01-27 at $6
+- **PSA 1**: 2 sales, newest 2026-09-21 at $38
+- **CGC 10**: 15 sales, newest 2026-12-21 at $53
+- **CGC 9.5**: 14 sales, newest 2026-11-09 at $17
+- **CGC 9**: 15 sales, newest 2026-12-15 at $20
+- **CGC 8.5**: 13 sales, newest 2026-12-22 at $36
+- **CGC 8**: 15 sales, newest 2026-12-12 at $20
+- **CGC 7**: 6 sales, newest 2026-12-09 at $5
 - **BGS 10**: 1 sale, newest 2026-09-28 at $330
+- **BGS 9.5**: 15 sales, newest 2026-12-18 at $34
+- **BGS 9**: 6 sales, newest 2026-12-05 at $17
+- **BGS 8.5**: 4 sales, newest 2026-11-22 at $56
+- **CGC 4.5**: 1 sale, newest 2026-09-14 at $40
+- **CGC 5.5**: 1 sale, newest 2024-06-03 at $11
+- **CGC 6**: 1 sale, newest 2024-09-28 at $10
+- **CGC 6.5**: 2 sales, newest 2026-09-06 at $11
+- **CGC 7.5**: 8 sales, newest 2026-11-10 at $20
+- **CGC Authentic**: 5 sales, newest 2026-11-01 at $19
+- **CGC Pristine 10**: 14 sales, newest 2026-11-22 at $180
+- **PSA 8.5**: 1 sale, newest 2022-10-30 at $12
+- **SGC 10**: 8 sales, newest 2026-09-30 at $65
+- **SGC 8**: 1 sale, newest 2025-02-20 at $12
+- **SGC 9**: 2 sales, newest 2023-04-03 at $10
+- **SGC 9.5**: 1 sale, newest 2023-04-21 at $10
+- **TAG**: 1 sale, newest 2026-04-09 at $17
 
 ## 2016 Pokémon XY Evolutions Nidoking Break #46
 `nidoking-break-evolutions-46` · checked 2026-12-23 · https://alt.xyz/itm/e181a83d-68bc-4380-80a1-ec9e2c05b079/sold, https://alt.xyz/itm/53de70a5-1cba-4549-9d46-427bf704b222/sold
