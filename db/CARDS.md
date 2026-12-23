@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527030 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527074 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106947,9 +106947,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-28 at $134
 
 ## 2016 Pokémon XY Break Premium Champion Pack Japanese Holo Giratina Ex #91
-`giratina-ex-japanese-break-premium-champion-pack-holo-91` · checked 2026-12-22 · https://alt.xyz/itm/0afc0ad5-5a13-42e1-9022-9f54b404f4cf/sold
+`giratina-ex-japanese-break-premium-champion-pack-holo-91` · checked 2026-12-23 · https://alt.xyz/itm/0afc0ad5-5a13-42e1-9022-9f54b404f4cf/sold, https://alt.xyz/itm/b82bb36f-c049-49ae-9f60-c8226b5297b6/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-17 at $265
+- **PSA 10**: 16 sales, newest 2026-11-17 at $265
+- **PSA 9**: 7 sales, newest 2026-11-15 at $36
+- **PSA 8**: 1 sale, newest 2026-08-07 at $17
+- **CGC 9.5**: 1 sale, newest 2025-10-05 at $36
+- **CGC 9**: 1 sale, newest 2026-06-28 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-05-16 at $61
 
 ## 2016 Pokémon XY Break Promo Japanese Black Star Promo Special Box Luigi Pikachu #296
 `luigi-pikachu-japanese-break-promo-296` · checked 2026-12-23 · https://alt.xyz/itm/0bdaf895-a329-48a7-8626-0aa95db31a15/sold, https://alt.xyz/itm/6ed46d04-81b3-48c6-b86d-c4cecd47e8c4/sold
@@ -112616,9 +112621,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $222
 
 ## 2016 XY Break Premium Champion Pack Japanese Mewtwo Spirit Link #114
-`mewtwo-spirit-link-japanese-break-premium-champion-pack-114` · checked 2026-12-22 · https://alt.xyz/itm/0bb79e45-8559-47cc-ac14-e43bd85a8a8b/sold
+`mewtwo-spirit-link-japanese-break-premium-champion-pack-114` · checked 2026-12-23 · https://alt.xyz/itm/0bb79e45-8559-47cc-ac14-e43bd85a8a8b/sold, https://alt.xyz/itm/9a26c4b1-2f12-4703-980a-8dd1c814ed74/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $285
+- **PSA 10**: 16 sales, newest 2026-11-01 at $285
+- **PSA 9**: 6 sales, newest 2026-08-16 at $48
+- **PSA 8**: 1 sale, newest 2023-11-15 at $6
+- **BGS 9**: 2 sales, newest 2026-08-09 at $37
 
 ## 2016 XY Fates Collide Promos Regirock Ex #43a
 `regirock-ex-fates-collide-promo-43` · checked 2026-12-22 · https://alt.xyz/itm/4d72b585-91c0-4476-9fcc-69c5b0d743bd/sold
