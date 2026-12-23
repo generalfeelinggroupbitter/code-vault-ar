@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527820 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527997 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105600,10 +105600,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $250
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Mega Pidgeot Ex #97
-`mega-pidgeot-ex-japanese-20th-anniversary-collection-97` · checked 2026-12-22 · https://alt.xyz/itm/f7efa4e0-def1-4e49-8441-425449c8cefb/sold
+`mega-pidgeot-ex-japanese-20th-anniversary-collection-97` · checked 2026-12-23 · https://alt.xyz/itm/f7efa4e0-def1-4e49-8441-425449c8cefb/sold, https://alt.xyz/itm/e73d2d7d-546b-4c4a-b964-391d1c8d191f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-16 at $180
-- **CGC 10**: 1 sale, newest 2026-10-23 at $135
+- **PSA 10**: 16 sales, newest 2026-12-16 at $180
+- **PSA 9**: 11 sales, newest 2026-04-21 at $125
+- **PSA 8**: 6 sales, newest 2026-10-28 at $59
+- **PSA 4**: 2 sales, newest 2021-10-28 at $10
+- **CGC 10**: 2 sales, newest 2026-10-23 at $135
+- **BGS 9.5**: 2 sales, newest 2024-08-01 at $47
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Mewtwo Ex #050
 `mewtwo-ex-japanese-20th-anniversary-collection-50` · checked 2026-12-23 · https://alt.xyz/itm/8d678a1a-494f-41bc-b99f-ca5f4ab2aac1/sold, https://alt.xyz/itm/1b021522-982f-4abe-b2ab-0cc00975e5c4/sold
@@ -108640,9 +108644,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-04-09 at $28
 
 ## 2016 Pokémon XY Evolutions M Slowbro Ex #27
-`m-slowbro-ex-evolutions-27` · checked 2026-12-22 · https://alt.xyz/itm/67220335-848a-4b9e-a07f-68c9affcfa78/sold
+`m-slowbro-ex-evolutions-27` · checked 2026-12-23 · https://alt.xyz/itm/67220335-848a-4b9e-a07f-68c9affcfa78/sold, https://alt.xyz/itm/4861d033-103c-4e32-ac16-ed993384bb32/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $255
+- **PSA 9**: 13 sales, newest 2026-12-05 at $74
+- **PSA 8**: 14 sales, newest 2026-12-02 at $20
+- **PSA 7**: 16 sales, newest 2026-12-18 at $15
+- **PSA 6**: 15 sales, newest 2026-12-13 at $16
+- **PSA 5**: 5 sales, newest 2026-07-26 at $10
+- **PSA 4**: 1 sale, newest 2025-09-26 at $9
+- **PSA 1**: 1 sale, newest 2026-10-18 at $36
+- **CGC 10**: 14 sales, newest 2026-12-01 at $33
+- **CGC 9.5**: 3 sales, newest 2025-10-16 at $14
+- **CGC 9**: 16 sales, newest 2026-11-29 at $18
+- **CGC 8.5**: 15 sales, newest 2026-12-05 at $12
+- **CGC 8**: 7 sales, newest 2026-11-16 at $16
+- **CGC 7**: 1 sale, newest 2026-01-31 at $3
+- **BGS 9.5**: 6 sales, newest 2026-08-26 at $31
+- **BGS 9**: 3 sales, newest 2026-11-04 at $26
+- **BGS 8.5**: 3 sales, newest 2024-02-19 at $3
+- **CGC 5.5**: 1 sale, newest 2026-04-18 at $10
+- **CGC 6**: 1 sale, newest 2026-12-08 at $8
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-09-30 at $180
+- **PSA 8.5**: 1 sale, newest 2022-10-05 at $15
+- **PSA Authentic**: 1 sale, newest 2022-10-31 at $4
+- **SGC 10**: 1 sale, newest 2026-08-10 at $25
+- **SGC 7**: 1 sale, newest 2024-04-14 at $13
 
 ## 2016 Pokémon XY Evolutions M Venusaur Ex #2
 `m-venusaur-ex-evolutions-2` · checked 2026-12-22 · https://alt.xyz/itm/b801333a-8cf8-45d0-84a6-b8433c289390/sold

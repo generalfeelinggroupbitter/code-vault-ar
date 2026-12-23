@@ -13322,3 +13322,5 @@ diancie-generations-holo-rc22 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (la
 all-night-party-breakpoint-96 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 26 grades
 mewtwo-ex-cp-4-premium-champion-pack-50 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades
 mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades
+mega-pidgeot-ex-japanese-20th-anniversary-collection-97 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 15 grades
+m-slowbro-ex-evolutions-27 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 38 grades
