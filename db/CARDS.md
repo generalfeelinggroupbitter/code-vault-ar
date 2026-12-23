@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528441 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528473 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105599,9 +105599,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2024-12-22 at $86
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Machamp Break #58
-`machamp-break-japanese-20th-anniversary-collection-58` · checked 2026-12-22 · https://alt.xyz/itm/4ace0853-5bee-40dc-9dec-02de7d0e8738/sold
+`machamp-break-japanese-20th-anniversary-collection-58` · checked 2026-12-23 · https://alt.xyz/itm/4ace0853-5bee-40dc-9dec-02de7d0e8738/sold, https://alt.xyz/itm/0c36120f-95c5-43c0-aaa4-ea44f4353600/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $250
+- **PSA 10**: 16 sales, newest 2026-11-29 at $112
+- **PSA 9**: 5 sales, newest 2026-07-25 at $14
+- **PSA 8**: 1 sale, newest 2026-07-09 at $17
+- **CGC 10**: 1 sale, newest 2025-10-29 at $27
+- **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $62
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Mega Pidgeot Ex #97
 `mega-pidgeot-ex-japanese-20th-anniversary-collection-97` · checked 2026-12-23 · https://alt.xyz/itm/f7efa4e0-def1-4e49-8441-425449c8cefb/sold, https://alt.xyz/itm/e73d2d7d-546b-4c4a-b964-391d1c8d191f/sold
@@ -110738,10 +110742,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-02-01 at $8
 
 ## 2016 Pokémon XY Generations Portuguese Radiant Collection M Gardevoir Ex #RC31
-`m-gardevoir-ex-generations-portuguese-rc31` · checked 2026-12-22 · https://alt.xyz/itm/83d0df39-a60b-445f-9506-a149b3910eec/sold
+`m-gardevoir-ex-generations-portuguese-rc31` · checked 2026-12-23 · https://alt.xyz/itm/83d0df39-a60b-445f-9506-a149b3910eec/sold, https://alt.xyz/itm/94c0a32b-f045-43ab-af4c-c7bb92412e4f/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $250
-- **PSA 8**: 1 sale, newest 2026-10-15 at $150
+- **PSA 10**: 2 sales, newest 2026-06-17 at $4,150
+- **PSA 9**: 2 sales, newest 2026-11-30 at $250
+- **PSA 8**: 2 sales, newest 2026-10-15 at $150
+- **CGC 9**: 1 sale, newest 2025-07-02 at $58
 
 ## 2016 Pokémon XY Generations Radiant Collection Altaria #RC24
 `altaria-generations-radiant-collection-rc24` · checked 2026-12-23 · https://alt.xyz/itm/292c5635-a37e-4371-8cb5-53ecc5dfbac7/sold, https://alt.xyz/itm/22a7a7f0-e0c8-45b9-be9e-b020cfc6ed85/sold

@@ -13332,3 +13332,5 @@ froakie-japanese-break-promo-167 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales 
 m-venusaur-ex-evolutions-2 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 237 from Alt; pop 40 grades
 vaporeon-ex-japanese-promo-194 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
 gym-badge-misty-promo-xyp | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 5 grades
+m-gardevoir-ex-generations-portuguese-rc31 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
+machamp-break-japanese-20th-anniversary-collection-58 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
