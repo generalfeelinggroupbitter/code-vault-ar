@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 528924 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 528980 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105090,9 +105090,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 8 sales, newest 2026-11-29 at $25
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Prerelease Staff Passimian #SM12
-`passimian-star-promo-staff-prerelease-sm12` · checked 2026-12-22 · https://alt.xyz/itm/3c72c045-44e1-4cf2-bb57-730b4ca28ce1/sold
+`passimian-star-promo-staff-prerelease-sm12` · checked 2026-12-23 · https://alt.xyz/itm/3c72c045-44e1-4cf2-bb57-730b4ca28ce1/sold, https://alt.xyz/itm/1c6c594e-32d1-427d-846d-53ae646cef09/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-17 at $239
+- **PSA 9**: 3 sales, newest 2026-12-17 at $239
+- **PSA 8**: 9 sales, newest 2026-12-06 at $60
+- **CGC 8.5**: 3 sales, newest 2026-07-12 at $12
+- **CGC 8**: 1 sale, newest 2026-07-12 at $13
+- **CGC 7**: 1 sale, newest 2025-06-22 at $25
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Snorlax Gx Box Holo Snorlax Gx #SM05
 `snorlax-gx-star-promo-holo-sm05` · checked 2026-12-23 · https://alt.xyz/itm/075be9fc-680f-4e2b-bfab-fd0aa3d5f00a/sold, https://alt.xyz/itm/e71cc00e-7146-44c6-96cf-b99228eadcf9/sold
@@ -112920,9 +112924,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-15 at $150
 
 ## 2016 XY Break Pokekyun Collection 1st Edition Japanese Gulpin #14
-`gulpin-japanese-break-pokekyun-collection-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/dd4f04f9-f9f0-414a-9ca1-731f77faaa30/sold
+`gulpin-japanese-break-pokekyun-collection-1st-edition-14` · checked 2026-12-23 · https://alt.xyz/itm/dd4f04f9-f9f0-414a-9ca1-731f77faaa30/sold, https://alt.xyz/itm/47abb7d7-1434-478e-837e-bae44b2dbfed/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-19 at $135
+- **PSA 10**: 16 sales, newest 2026-12-19 at $135
+- **PSA 9**: 15 sales, newest 2026-12-13 at $43
+- **PSA 8**: 3 sales, newest 2026-10-25 at $38
+- **PSA 6**: 1 sale, newest 2026-04-07 at $30
+- **CGC 10**: 11 sales, newest 2026-09-09 at $143
+- **CGC 9**: 1 sale, newest 2026-08-20 at $50
+- **BGS 10**: 2 sales, newest 2025-11-02 at $63
+- **CGC Pristine 10**: 6 sales, newest 2026-11-15 at $84
 
 ## 2016 XY Break Premium Champion Pack Japanese Gengar Spirit Link #111
 `gengar-spirit-link-japanese-break-premium-champion-pack-111` · checked 2026-12-23 · https://alt.xyz/itm/65467f86-a0d9-40c0-b614-31399172883b/sold, https://alt.xyz/itm/e487876c-fb14-4186-988f-133acbb73ddc/sold

@@ -13342,3 +13342,5 @@ charmeleon-japanese-pokeyun-collection-1st-edition-4 | ONEREAD-DONE | 2026-12-23
 charizard-expansion-20th-anniversary-korean-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 32 grades
 ninetales-japanese-20th-anniversary-collection-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 23 grades
 espurr-japanese-pokekyun-collection-1st-edition-16 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 21 grades
+gulpin-japanese-break-pokekyun-collection-1st-edition-14 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
+passimian-star-promo-staff-prerelease-sm12 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
