@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519511 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519632 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104090,9 +104090,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $1,830
 
 ## 2016 Pokémon Japanese XY Promo Ho-Oh/Lugia Special Set Ho-Oh #224
-`ho-oh-japanese-promo-224` · checked 2026-12-22 · https://alt.xyz/itm/8efcd035-4dce-46dd-af8e-91e5984061f9/sold
+`ho-oh-japanese-promo-224` · checked 2026-12-23 · https://alt.xyz/itm/8efcd035-4dce-46dd-af8e-91e5984061f9/sold, https://alt.xyz/itm/0ef368de-665b-43f4-8c3d-8c26bb92eeb2/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $250
+- **PSA 10**: 15 sales, newest 2026-12-06 at $250
+- **PSA 9**: 10 sales, newest 2026-08-30 at $80
+- **PSA 7**: 1 sale, newest 2023-08-05 at $21
+- **CGC 10**: 1 sale, newest 2025-05-03 at $50
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $45
+- **CGC 8**: 1 sale, newest 2023-09-07 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-09-04 at $170
+- **PSA 8.5**: 1 sale, newest 2023-01-29 at $32
 
 ## 2016 Pokémon Japanese XY Promo Mega Campaign Business Card Charizard X Poncho Wearing Pikachu
 `poncho-wearing-pikachu-japanese-mega-campaign-business-card-promo` · checked 2026-12-22 · https://alt.xyz/itm/3a406083-8cff-4e44-a919-b16c62b069ea/sold
@@ -108369,9 +108376,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-13 at $351
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Machoke #58
-`machoke-evolutions-reverse-holo-58` · checked 2026-12-22 · https://alt.xyz/itm/c1237462-29c1-4a3a-b582-ab864f35cd0d/sold
+`machoke-evolutions-reverse-holo-58` · checked 2026-12-23 · https://alt.xyz/itm/c1237462-29c1-4a3a-b582-ab864f35cd0d/sold, https://alt.xyz/itm/0f4fc808-8be4-4f7a-81e0-2939545801e0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $264
+- **PSA 10**: 14 sales, newest 2026-12-13 at $109
+- **PSA 9**: 14 sales, newest 2026-12-14 at $20
+- **PSA 8**: 16 sales, newest 2026-12-08 at $8
+- **PSA 7**: 13 sales, newest 2026-10-04 at $14
+- **PSA 6**: 5 sales, newest 2026-11-25 at $14
+- **PSA 3**: 4 sales, newest 2023-09-30 at $6
+- **CGC 10**: 6 sales, newest 2026-04-28 at $34
+- **CGC 9**: 7 sales, newest 2025-09-07 at $7
+- **CGC 8.5**: 5 sales, newest 2026-05-10 at $11
+- **CGC 8**: 3 sales, newest 2026-12-13 at $10
+- **BGS 9.5**: 4 sales, newest 2024-12-15 at $12
+- **CGC 7.5**: 3 sales, newest 2026-08-01 at $7
+- **PSA 8.5**: 2 sales, newest 2026-11-26 at $24
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Magikarp #33
 `magikarp-evolutions-reverse-holo-33` · checked 2026-12-23 · https://alt.xyz/itm/b53cf878-3478-47c7-a4cd-f743df8cded9/sold, https://alt.xyz/itm/328079db-9d32-4635-9519-227bb2f40b23/sold
