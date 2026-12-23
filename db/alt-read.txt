@@ -13411,3 +13411,5 @@ dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 20
 glalie-ex-hidden-legends-reverse-holo-34 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Glalie #34
 indeedee-sv-black-star-promo-154-holo | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Black Star Promo Stamp Surging Sparks Professor Gift Prerelease Staff Indeedee #154 (twice)
 m-venusaur-ex-japanese-starter-pack-2 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
+raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 10 grades
+lucario-diamond-pearl-reverse-holo-6 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 29 grades

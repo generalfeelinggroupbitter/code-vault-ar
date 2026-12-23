@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 532184 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 532222 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47291,14 +47291,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 5 sales, newest 2026-07-19 at $103
 
 ## 2007 Pokémon Diamond & Pearl #6 Lucario Reverse Holo
-`lucario-diamond-pearl-reverse-holo-6` · checked 2026-12-08 · -
+`lucario-diamond-pearl-reverse-holo-6` · checked 2026-12-23 · https://alt.xyz/itm/2d377439-192b-453f-a910-df4ea64be3ec/sold
 
 - **PSA 10**: 1 sale, newest 2026-05-25 at $9,000
-- **PSA 9**: 3 sales, newest 2026-10-21 at $2,950
-- **PSA 8**: 18 sales, newest 2026-11-24 at $128
-- **CGC 10**: 1 sale, newest 2026-08-09 at $305
-- **CGC 9**: 2 sales, newest 2026-08-01 at $123
-- **CGC 8.5**: 5 sales, newest 2026-09-04 at $55
+- **PSA 9**: 12 sales, newest 2026-10-21 at $2,950
+- **PSA 8**: 16 sales, newest 2026-11-24 at $128
+- **PSA 7**: 5 sales, newest 2026-08-13 at $25
+- **PSA 6**: 4 sales, newest 2026-07-04 at $36
+- **PSA 5**: 3 sales, newest 2026-05-07 at $8
+- **PSA 4**: 2 sales, newest 2026-10-04 at $20
+- **PSA 3**: 1 sale, newest 2023-09-17 at $7
+- **PSA 1**: 2 sales, newest 2026-10-13 at $71
+- **CGC 10**: 3 sales, newest 2026-08-09 at $305
+- **CGC 9.5**: 2 sales, newest 2024-05-31 at $65
+- **CGC 9**: 3 sales, newest 2026-08-01 at $123
+- **CGC 8.5**: 6 sales, newest 2026-12-21 at $29
+- **CGC 8**: 1 sale, newest 2025-10-23 at $95
+- **CGC 7**: 2 sales, newest 2026-09-13 at $13
+- **BGS 7**: 1 sale, newest 2025-08-04 at $18
+- **CGC 6.5**: 3 sales, newest 2026-06-05 at $26
+- **CGC 7.5**: 2 sales, newest 2026-06-05 at $40
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $10
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #10 Infernape Lv.X
 `infernape-lv-x-diamond-pearl-black-star-promo-10` · checked 2026-12-12 · https://alt.xyz/itm/7b70a426-8893-49ec-91a1-7d68140d6f3b/sold
@@ -49627,11 +49640,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-07 at $29
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Raichu #27 1st Edition Holo
-`raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27` · checked 2026-12-08 · -
+`raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27` · checked 2026-12-23 · https://alt.xyz/itm/2a52c95e-8e65-47b8-b123-eee70b4c7804/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-26 at $990
-- **PSA 9**: 4 sales, newest 2026-10-22 at $213
-- **PSA 8**: 2 sales, newest 2026-10-06 at $60
+- **CGC 10**: 3 sales, newest 2026-09-22 at $180
+- **CGC 8**: 1 sale, newest 2026-11-02 at $38
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-12-20 at $735
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Raichu Holo
 `raichu-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-11 · https://alt.xyz/itm/b4e2ba6d-e1c3-42b5-bfc3-2aa4c3df7cd2/sold

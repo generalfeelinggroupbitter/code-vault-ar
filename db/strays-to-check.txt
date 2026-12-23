@@ -3465,3 +3465,6 @@ pidgeot-ex-evolutions-64 | CGC 8 | $2 | 2025-11-30 | Alt-reported eBay (auction)
 pidgeot-ex-evolutions-64 | PSA 5 | $1 | 2025-11-14 | Alt-reported eBay (auction) | grade median $12 | OPEN
 pidgeot-ex-evolutions-64 | PSA 7 | $2 | 2024-06-22 | Alt-reported eBay (auction) | grade median $9 | OPEN
 snorlax-gx-japanese-promo-1 | PSA 5 | $1 | 2026-03-15 | Alt-reported eBay (auction) | grade median $12 | OPEN
+raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | CGC 10 | $29 | 2025-07-27 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $180 | OPEN
+raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | CGC Pristine 10 | $53 | 2025-07-13 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $294 | OPEN
+lucario-diamond-pearl-reverse-holo-6 | PSA 9 | $22 | 2023-05-15 | Alt-reported eBay (auction) | grade median $114 | OPEN
