@@ -13465,3 +13465,14 @@ suicune-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-032 | MACHINE-FA
 tornadus-master-ball-japanese-white-flare-78 | MACHINE-FAIL | 2026-12-23 | reason not captured (Alt tab reloaded on its own and the machine's fail list was lost)
 turtwig-pop-series-6-holo-17 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2007 Pokemon Pop Series 6 Pop Series 6 Turtwig #17
 virizion-ex-plasma-blast-9 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Plasma Blast Holo Virizion Ex #96
+charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2023 Pokemon Scarlet and Violet Ruler of the Black Flame Japanese Ultra Rare Charizard Ex #139
+charizard-skyridge-crystal-holo-146 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2003 Pokemon Skyridge Holo Charizard #146
+dialga-japanese-legendary-present-campaign-promo-holo-74 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2010 Pokemon Legendary Promo Japanese Holo Dialga #074
+dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 1998 Pokemon Vending Series 3 Japanese 3 Vs 3 Dugtrio Team Battle Extra Rule
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2010 Unleashed English Bottom Half Entei/Suicune Legend #95
+gengar-bandai-carddass-vending-1996-green-prism | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 1996 Pokemon Bandai Carddass Vending Japanese Green Prism Gengar #94
+kyogre-japanese-shiny-star-v-amazing-rare-036 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2020 Pokemon Sword and Shield Shiny Star V Japanese Kyogre #36
+kyogre-star-promo-sm129 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2018 Pokemon Sun and Moon Black Star Promo Celestial Storm Prerelease Kyogre #SM129
+lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 1998 Gym Booster 1: Leaders' Stadium Japanese Holo (No Rarity) Kuchiba City Gym Deck Lt. Surge's Magneton
+moltres-bandai-carddass-vending-1996-red-prism | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 1996 Pokemon Bandai Carddass Vending Red Card Prism Holo Moltres #146
+rayquaza-vmax-japanese-vmax-climax-csr-252 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2021 Pokemon Sword and Shield Vmax Climax Japanese Character Super Rare Rayquaza Vmax #252
