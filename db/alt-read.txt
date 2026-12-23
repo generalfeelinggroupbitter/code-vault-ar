@@ -13294,3 +13294,5 @@ brocks-guts-japanese-20th-anniversary-collection-1st-edition-100 | ONEREAD-DONE 
 arcanine-holo-japanese-collection-holo-10 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades
 volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 7 grades
 m-blastoise-ex-japanese-starter-pack-20th-74 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 13 grades
+magearna-ex-japanese-cruel-traitor-xy11-teal-1st-edition-55 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 10 grades
+mewtwo-ex-japanese-20th-anniversary-collection-50 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 17 grades
