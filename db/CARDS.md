@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522386 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522478 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103035,10 +103035,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-13 at $271
 
 ## 2016 Evolutions English Non-Holo Evolutions Prerelease Kit Mew #53
-`mew-evolutions-prerelease-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/21c1c6af-5d99-4d9b-8f4a-8ff7e4f2f4ef/sold
+`mew-evolutions-prerelease-holo-53` · checked 2026-12-23 · https://alt.xyz/itm/21c1c6af-5d99-4d9b-8f4a-8ff7e4f2f4ef/sold, https://alt.xyz/itm/af59972d-5808-4f5b-be01-996e8cae77a7/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-18 at $450
-- **PSA 8**: 2 sales, newest 2026-12-17 at $179
+- **PSA 10**: 4 sales, newest 2025-11-30 at $630
+- **PSA 9**: 16 sales, newest 2026-11-18 at $450
+- **PSA 8**: 7 sales, newest 2026-12-17 at $179
+- **PSA 7**: 2 sales, newest 2026-01-13 at $95
+- **CGC 8.5**: 1 sale, newest 2026-05-18 at $192
+- **CGC 8**: 1 sale, newest 2026-05-11 at $67
+- **CGC 7**: 1 sale, newest 2025-09-03 at $138
+- **CGC 7.5**: 1 sale, newest 2026-08-09 at $62
 
 ## 2016 Evolutions English Prerelease Promo Charizard #11
 `charizard-evolutions-promo-prerelease-11` · checked 2026-12-23 · https://alt.xyz/itm/44fb49ed-626b-4488-ae46-baae7eac248f/sold, https://alt.xyz/itm/21813b3a-307a-41d3-a36f-eb20d546d5a1/sold
@@ -104245,11 +104251,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-11 at $123
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Arceus #36
-`arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-36` · checked 2026-12-22 · https://alt.xyz/itm/ec946692-3bf8-4050-a603-3da7d3b58202/sold
+`arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-36` · checked 2026-12-23 · https://alt.xyz/itm/ec946692-3bf8-4050-a603-3da7d3b58202/sold, https://alt.xyz/itm/c9300a90-48cd-4469-a7a7-ca0496bdfd24/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $290
-- **PSA 9**: 1 sale, newest 2026-10-29 at $120
-- **CGC 10**: 1 sale, newest 2026-11-01 at $132
+- **PSA 9**: 15 sales, newest 2026-11-15 at $81
+- **PSA 8**: 16 sales, newest 2026-11-25 at $50
+- **PSA 7**: 3 sales, newest 2026-01-28 at $34
+- **PSA 6**: 2 sales, newest 2024-12-29 at $13
+- **PSA 5**: 1 sale, newest 2026-10-07 at $28
+- **PSA 3**: 1 sale, newest 2026-10-15 at $36
+- **PSA 2**: 1 sale, newest 2023-11-15 at $15
+- **CGC 10**: 7 sales, newest 2026-12-06 at $91
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $79
+- **CGC 9**: 2 sales, newest 2025-10-03 at $66
+- **BGS 10**: 2 sales, newest 2026-08-02 at $432
+- **BGS 9.5**: 2 sales, newest 2026-04-26 at $107
+- **BGS Black Label 10**: 3 sales, newest 2026-02-09 at $1,600
+- **CGC 6**: 1 sale, newest 2026-08-02 at $25
+- **CGC Pristine 10**: 7 sales, newest 2026-11-30 at $275
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Celebi #2
 `celebi-japanese-mythical-legendary-dream-shine-collection-1st-edition-2` · checked 2026-12-23 · https://alt.xyz/itm/236d10ab-0b30-46d6-a8f7-8f6ce1971bf3/sold, https://alt.xyz/itm/7b1fc304-a50f-4c0b-99fb-1ed0c688d389/sold
