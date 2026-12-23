@@ -13358,3 +13358,4 @@ slowbro-ex-20th-anniversary-special-pack-m-surfing-pikachu-263 | ONEREAD-DONE | 
 slowking-breakpoint-cosmos-holo-21 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 23 grades
 m-kangaskhan-ex-cp-4-premium-champion-pack-94 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 14 grades
 lapras-gx-japanese-collection-16 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 17 grades
+dragonite-japanese-holo-44 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades

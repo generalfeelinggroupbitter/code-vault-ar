@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 529635 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 529670 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105223,9 +105223,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-13 at $150
 
 ## 2016 Pokémon Sun and Moon Japanese Collection Moon Holo Dragonite #44
-`dragonite-japanese-holo-44` · checked 2026-12-22 · https://alt.xyz/itm/ba797008-b43c-412f-b6db-8f0fe580e50e/sold
+`dragonite-japanese-holo-44` · checked 2026-12-23 · https://alt.xyz/itm/ba797008-b43c-412f-b6db-8f0fe580e50e/sold, https://alt.xyz/itm/2c743beb-ac13-4e47-82bd-3c5556334e6e/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-21 at $180
+- **PSA 10**: 16 sales, newest 2026-12-21 at $180
+- **PSA 9**: 3 sales, newest 2026-09-27 at $40
+- **CGC 10**: 9 sales, newest 2026-12-06 at $40
+- **CGC 9.5**: 2 sales, newest 2026-05-24 at $12
+- **CGC 9**: 1 sale, newest 2026-09-06 at $10
+- **CGC 8.5**: 2 sales, newest 2026-09-25 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-11-14 at $100
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Pokémon Center Sapporo's Pikachu #005SMP
 `sapporos-pikachu-japanese-promo-5` · checked 2026-12-23 · https://alt.xyz/itm/2faf27dc-e19b-4c06-82e6-0f0724d6d902/sold, https://alt.xyz/itm/8f09dc71-ccee-4307-a4d5-925787749be6/sold
