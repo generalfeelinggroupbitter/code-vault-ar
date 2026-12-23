@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531442 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531634 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104610,9 +104610,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $250
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Jirachi #026
-`jirachi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/c8439aa5-e2a1-4e3d-8df0-57e35148cb5c/sold
+`jirachi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-26` · checked 2026-12-23 · https://alt.xyz/itm/c8439aa5-e2a1-4e3d-8df0-57e35148cb5c/sold, https://alt.xyz/itm/251f5c35-7d4e-4d33-a90a-c766a085946f/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $131
+- **PSA 10**: 16 sales, newest 2026-11-29 at $131
+- **PSA 9**: 15 sales, newest 2026-11-03 at $43
+- **PSA 8**: 1 sale, newest 2026-05-03 at $19
+- **PSA 7**: 1 sale, newest 2022-07-17 at $7
+- **CGC 10**: 10 sales, newest 2026-10-15 at $35
+- **CGC 9**: 2 sales, newest 2026-12-15 at $31
+- **CGC Pristine 10**: 13 sales, newest 2026-11-19 at $105
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Mew #16
 `mew-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-16` · checked 2026-12-23 · https://alt.xyz/itm/8cc08c81-b0a3-4a56-ac98-dd13123a0e61/sold, https://alt.xyz/itm/e696d338-8277-4bac-9cd3-057052f7d578/sold
@@ -109099,9 +109105,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4.5**: 1 sale, newest 2024-06-20 at $3
 
 ## 2016 Pokémon XY Evolutions Mega Pidgeot Ex #65
-`mega-pidgeot-ex-evolutions-65` · checked 2026-12-22 · https://alt.xyz/itm/a9f5c4e1-d1ac-44f3-8ce1-afcd981701ca/sold
+`mega-pidgeot-ex-evolutions-65` · checked 2026-12-23 · https://alt.xyz/itm/a9f5c4e1-d1ac-44f3-8ce1-afcd981701ca/sold, https://alt.xyz/itm/91d15689-35c3-4d04-b472-562db14a32b5/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-09 at $125
+- **PSA 10**: 16 sales, newest 2026-12-09 at $125
+- **PSA 9**: 15 sales, newest 2026-12-10 at $31
+- **PSA 8**: 16 sales, newest 2026-11-11 at $20
+- **PSA 7**: 16 sales, newest 2026-09-20 at $14
+- **PSA 6**: 16 sales, newest 2026-10-25 at $9
+- **PSA 5**: 4 sales, newest 2026-06-14 at $23
+- **PSA 4**: 1 sale, newest 2026-11-15 at $9
+- **CGC 10**: 16 sales, newest 2026-12-16 at $21
+- **CGC 9.5**: 3 sales, newest 2026-12-07 at $25
+- **CGC 9**: 13 sales, newest 2026-11-28 at $16
+- **CGC 8.5**: 8 sales, newest 2026-11-13 at $15
+- **CGC 8**: 9 sales, newest 2026-11-29 at $7
+- **CGC 7**: 2 sales, newest 2026-07-31 at $18
+- **BGS 9.5**: 1 sale, newest 2022-06-10 at $20
+- **BGS 8.5**: 1 sale, newest 2022-07-25 at $14
+- **BGS 7**: 1 sale, newest 2022-06-26 at $15
+- **CGC 4.5**: 1 sale, newest 2025-08-30 at $14
+- **CGC 7.5**: 2 sales, newest 2026-08-16 at $7
+- **CGC Authentic**: 3 sales, newest 2026-06-25 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-06-29 at $100
+- **PSA 8.5**: 1 sale, newest 2022-01-05 at $15
 
 ## 2016 Pokémon XY Evolutions Mewtwo Ex #103
 `mewtwo-ex-evolutions-103` · checked 2026-12-23 · https://alt.xyz/itm/bda0908f-27c4-49d4-b76c-63083eb55ff4/sold, https://alt.xyz/itm/6bec8aeb-9073-4dd5-bbbf-23835b4cbcf2/sold
