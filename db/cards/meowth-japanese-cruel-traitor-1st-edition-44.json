@@ -1,0 +1,43 @@
+{
+ "id": "meowth-japanese-cruel-traitor-1st-edition-44",
+ "name": "2016 Pokémon Cruel Traitor 1st Edition Japanese Meowth #44",
+ "game": "pokemon",
+ "match": [
+  "MEOWTH",
+  "CRUEL TRAITOR",
+  "44"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 109,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0da500c6-e8af-430e-b2cd-346de77fb397/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

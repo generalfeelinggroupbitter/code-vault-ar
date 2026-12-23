@@ -1,0 +1,73 @@
+{
+ "id": "slurpuff-japanese-pokekyun-collection-1st-edition-24",
+ "name": "2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Slurpuff #24",
+ "game": "pokemon",
+ "match": [
+  "SLURPUFF",
+  "POKEKYUN COLLECTION",
+  "24"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 10",
+   "usd": 101,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 87,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 101,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 78,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 115,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/91f3d3f3-b541-43ac-a2c9-2f31dc608061/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

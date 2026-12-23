@@ -1,0 +1,43 @@
+{
+ "id": "koffing-japanese-20th-anniversary-collection-48",
+ "name": "2016 Pokémon XY 20th Anniversary Collection Japanese Koffing #48",
+ "game": "pokemon",
+ "match": [
+  "KOFFING",
+  "20TH ANNIVERSARY COLLECTION",
+  "48"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/72988dfd-fae1-4884-a4aa-55440a8b7825/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

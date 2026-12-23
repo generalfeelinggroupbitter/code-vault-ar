@@ -1,0 +1,37 @@
+{
+ "id": "gyarados-japanese-starter-pack-16",
+ "name": "2016 Pokémon Japanese XY Starter Pack Gyarados #16",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS",
+  "STARTER PACK",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 106,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0196cbf6-be5f-4fdc-8ace-d82571e10a18/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

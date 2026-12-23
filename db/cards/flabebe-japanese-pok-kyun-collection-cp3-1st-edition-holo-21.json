@@ -1,0 +1,45 @@
+{
+ "id": "flabebe-japanese-pok-kyun-collection-cp3-1st-edition-holo-21",
+ "name": "2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Flabébé #21",
+ "game": "pokemon",
+ "match": [
+  "FLABEBE",
+  "POK KYUN COLLECTION CP3",
+  "21"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b23b96b0-90ad-481d-9e91-214988badcc4/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

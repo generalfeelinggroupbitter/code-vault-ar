@@ -1,0 +1,37 @@
+{
+ "id": "vulpix-japanese-expansion-pack-20th-anniversary-1st-edition-14",
+ "name": "2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Vulpix #014",
+ "game": "pokemon",
+ "match": [
+  "VULPIX",
+  "EXPANSION PACK 20TH ANNIVERSARY",
+  "14"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 83,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f52390f7-0895-4b8e-bdd4-914c7bb58a65/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

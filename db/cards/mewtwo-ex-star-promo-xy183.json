@@ -1,0 +1,39 @@
+{
+ "id": "mewtwo-ex-star-promo-xy183",
+ "name": "2016 Pokémon Black Star Promo Mewtwo Ex #XY183",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO EX",
+  "STAR",
+  "XY183"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "CGC 9",
+   "usd": 80,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 9",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/58c39119-c532-4e9d-a540-c2b302d43787/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

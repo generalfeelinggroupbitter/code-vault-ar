@@ -1,0 +1,39 @@
+{
+ "id": "zygarde-star-promo-xy129",
+ "name": "2016 Pokémon XY Black Star Promo Fates Collide Zygarde #XY129",
+ "game": "pokemon",
+ "match": [
+  "ZYGARDE",
+  "STAR",
+  "XY129"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 9",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8d3f6e73-1cf2-4562-b647-64738ed4880f/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

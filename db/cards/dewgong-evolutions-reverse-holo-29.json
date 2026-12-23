@@ -1,0 +1,39 @@
+{
+ "id": "dewgong-evolutions-reverse-holo-29",
+ "name": "2016 Pokémon XY Evolutions Reverse Foil Dewgong #29",
+ "game": "pokemon",
+ "match": [
+  "DEWGONG",
+  "EVOLUTIONS",
+  "29"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "CGC 10",
+   "usd": 59,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/45b7b407-8514-4403-bec9-3aed7f3995a4/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

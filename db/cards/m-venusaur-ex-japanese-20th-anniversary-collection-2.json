@@ -1,0 +1,37 @@
+{
+ "id": "m-venusaur-ex-japanese-20th-anniversary-collection-2",
+ "name": "2016 Pokémon XY 20th Anniversary Collection Japanese M Venusaur Ex #2",
+ "game": "pokemon",
+ "match": [
+  "M VENUSAUR EX",
+  "20TH ANNIVERSARY COLLECTION",
+  "2"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2158ca5f-dd25-4f5f-85ee-f68dde64c5ec/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

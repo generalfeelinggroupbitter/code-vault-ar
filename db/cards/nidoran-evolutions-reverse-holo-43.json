@@ -1,0 +1,39 @@
+{
+ "id": "nidoran-evolutions-reverse-holo-43",
+ "name": "2016 Pokémon XY Evolutions Reverse Holo Nidoran #43",
+ "game": "pokemon",
+ "match": [
+  "NIDORAN",
+  "EVOLUTIONS",
+  "43"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "CGC 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/64abeb5a-c472-4cb2-a379-3a72aa35b452/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

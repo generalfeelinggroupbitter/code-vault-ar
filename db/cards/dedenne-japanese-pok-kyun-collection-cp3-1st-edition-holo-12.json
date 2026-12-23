@@ -1,0 +1,39 @@
+{
+ "id": "dedenne-japanese-pok-kyun-collection-cp3-1st-edition-holo-12",
+ "name": "2016 Pok^Kyun Collection - Cp3 Japanese Holo 1st Edition Dedenne #12",
+ "game": "pokemon",
+ "match": [
+  "DEDENNE",
+  "POK KYUN COLLECTION CP3",
+  "12"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5f54599c-ad93-46b2-ae64-2a1486b425a4/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

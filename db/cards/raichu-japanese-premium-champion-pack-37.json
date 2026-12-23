@@ -1,0 +1,37 @@
+{
+ "id": "raichu-japanese-premium-champion-pack-37",
+ "name": "2016 Pokémon Premium Champion Pack Japanese Raichu #37",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "PREMIUM CHAMPION PACK",
+  "37"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b3bf5d7e-56ac-40dc-bf7a-dcefe84fa097/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

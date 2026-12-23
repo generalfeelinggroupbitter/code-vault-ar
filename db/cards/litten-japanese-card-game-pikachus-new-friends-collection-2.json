@@ -1,0 +1,37 @@
+{
+ "id": "litten-japanese-card-game-pikachus-new-friends-collection-2",
+ "name": "2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Litten #002",
+ "game": "pokemon",
+ "match": [
+  "LITTEN",
+  "CARD GAME PIKACHUS NEW FRIENDS COLLECTION",
+  "2"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4d5f7cff-8abb-4f4f-99ad-e9e35ad8646f/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

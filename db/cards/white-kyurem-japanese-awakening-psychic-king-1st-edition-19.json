@@ -1,0 +1,37 @@
+{
+ "id": "white-kyurem-japanese-awakening-psychic-king-1st-edition-19",
+ "name": "2016 Pokémon Awakening Psychic King 1st Edition Japanese White Kyurem #19",
+ "game": "pokemon",
+ "match": [
+  "WHITE KYUREM",
+  "AWAKENING PSYCHIC KING",
+  "19"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f8819985-6dfa-472c-8148-abe82f93ff7c/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

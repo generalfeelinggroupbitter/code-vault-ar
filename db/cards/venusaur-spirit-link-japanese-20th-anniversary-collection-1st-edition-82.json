@@ -1,0 +1,49 @@
+{
+ "id": "venusaur-spirit-link-japanese-20th-anniversary-collection-1st-edition-82",
+ "name": "2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Venusaur Spirit Link #82",
+ "game": "pokemon",
+ "match": [
+  "VENUSAUR SPIRIT LINK",
+  "20TH ANNIVERSARY COLLECTION",
+  "82"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ea4bd88c-1bed-4158-a9c6-b618886b6513/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

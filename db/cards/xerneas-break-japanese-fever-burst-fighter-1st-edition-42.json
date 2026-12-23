@@ -1,0 +1,37 @@
+{
+ "id": "xerneas-break-japanese-fever-burst-fighter-1st-edition-42",
+ "name": "2016 Pokémon Fever Burst Fighter 1st Edition Japanese Xerneas Break #42",
+ "game": "pokemon",
+ "match": [
+  "XERNEAS BREAK",
+  "FEVER BURST FIGHTER",
+  "42"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2a6c8a1d-5821-4989-908b-eea7f50acb60/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

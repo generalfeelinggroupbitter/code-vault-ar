@@ -1,0 +1,37 @@
+{
+ "id": "delphox-break-japanese-awakening-psychic-king-xy10-1st-edition-12",
+ "name": "2016 Awakening Psychic King - Xy10 - Japanese 1st Edition Delphox Break #012",
+ "game": "pokemon",
+ "match": [
+  "DELPHOX BREAK",
+  "AWAKENING PSYCHIC KING XY10",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a0004ded-0cbf-423f-81f1-73b06f41e101/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

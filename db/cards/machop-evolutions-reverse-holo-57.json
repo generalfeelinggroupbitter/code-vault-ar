@@ -1,0 +1,39 @@
+{
+ "id": "machop-evolutions-reverse-holo-57",
+ "name": "2016 Pokémon XY Evolutions Reverse Holo Machop #57",
+ "game": "pokemon",
+ "match": [
+  "MACHOP",
+  "EVOLUTIONS",
+  "57"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "CGC 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/79050ba9-4cda-42df-9718-78b31febf875/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

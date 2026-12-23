@@ -1,0 +1,43 @@
+{
+ "id": "aerodactyl-japanese-awakening-psychic-king-1st-edition-56",
+ "name": "2016 Pokémon Awakening Psychic King Japanese 1st Edition Aerodactyl #56",
+ "game": "pokemon",
+ "match": [
+  "AERODACTYL",
+  "AWAKENING PSYCHIC KING",
+  "56"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ef5af55e-ed52-4648-900a-c9dc6ad4fde0/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

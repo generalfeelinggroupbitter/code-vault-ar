@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 532249 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7196 cards, 532590 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102901,6 +102901,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-05 at $150
 - **PSA 8.5**: 1 sale, newest 2026-08-18 at $31
 
+## 2016 Awakening Psychic King - Xy10 - Japanese 1st Edition Delphox Break #012
+`delphox-break-japanese-awakening-psychic-king-xy10-1st-edition-12` · checked 2026-12-24 · https://alt.xyz/itm/a0004ded-0cbf-423f-81f1-73b06f41e101/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-06 at $105
+- **PSA 9**: 1 sale, newest 2026-10-01 at $53
+
 ## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition M Alakazam Ex #24
 `m-alakazam-ex-japanese-awakening-psychic-king-xy10-1st-edition-24` · checked 2026-12-23 · https://alt.xyz/itm/7619c144-3f68-4a66-83a6-9ad5c4a8f60a/sold, https://alt.xyz/itm/64d55859-ff45-4a73-b238-2653e162ff35/sold
 
@@ -103027,6 +103033,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 4 sales, newest 2026-09-14 at $25
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $8
 
+## 2016 Breakpoint English Trevenant Break #66
+`trevenant-break-breakpoint-66` · checked 2026-12-24 · https://alt.xyz/itm/ee78b0f9-7073-4384-ab20-5e383545701b/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-04 at $83
+
 ## 2016 Collection Moon - Sm1m Japanese Hyper Rare Holo Umbreon Gx #69
 `umbreon-gx-japanese-collection-sm1m-holo-69` · checked 2026-12-23 · https://alt.xyz/itm/3a11ca24-60d2-4d1a-b4c2-737a260999c9/sold, https://alt.xyz/itm/0cfdb151-f213-41a5-a57d-8bcd35325d33/sold
 
@@ -103103,6 +103114,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-03-16 at $350
 - **CGC 7.5**: 3 sales, newest 2026-09-06 at $444
 
+## 2016 Evolutions English Prerelease Promo Machamp #59
+`machamp-evolutions-promo-prerelease-59` · checked 2026-12-24 · https://alt.xyz/itm/077ad4b7-df68-4d44-a70e-a1deefd3f3b6/sold
+
+- **CGC 8.5**: 2 sales, newest 2026-12-16 at $56
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $53
+
 ## 2016 Evolutions English Reverse Holo Ponyta #19
 `ponyta-evolutions-reverse-holo-19` · checked 2026-12-23 · https://alt.xyz/itm/f616a165-b0a7-40ae-8e02-322463a46181/sold, https://alt.xyz/itm/304639f1-b483-49c8-b227-1df0f7e62b24/sold
 
@@ -103149,6 +103166,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-09-29 at $62
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $630
 
+## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Poliwhirl #24
+`poliwhirl-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-24` · checked 2026-12-24 · https://alt.xyz/itm/c8c36741-13bb-4f09-8721-c1188cc588d4/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-15 at $67
+
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Starmie Break #30
 `starmie-break-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-30` · checked 2026-12-23 · https://alt.xyz/itm/b6345140-209a-4900-a893-da56259771b3/sold, https://alt.xyz/itm/8979f01b-b33e-4a93-9589-f87436948857/sold
 
@@ -103179,6 +103201,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2023-12-08 at $27
 - **BGS 8.5**: 1 sale, newest 2024-06-02 at $10
 - **CGC Pristine 10**: 15 sales, newest 2026-11-17 at $51
+
+## 2016 Fever-Burst Fighter - Xy11 (Purple) Japanese 1st Edition Steelix Ex #33
+`steelix-ex-japanese-fever-burst-fighter-xy11-purple-1st-edition-33` · checked 2026-12-24 · https://alt.xyz/itm/c45fa9ec-c676-440d-b3a6-3ae19c471c56/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $106
 
 ## 2016 Fever-Burst Fighter - Xy11 (Purple) Japanese Super Rare Holo Volcanion Ex #55
 `volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55` · checked 2026-12-23 · https://alt.xyz/itm/8156c805-2d34-4784-a3e6-355df508f2c3/sold, https://alt.xyz/itm/2ac38cbf-6ad0-4595-ba67-30c9b6dcba1c/sold
@@ -103211,6 +103238,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-03 at $8
 - **PSA 7.5**: 1 sale, newest 2026-04-26 at $17
 - **PSA 8.5**: 2 sales, newest 2026-04-22 at $21
+
+## 2016 Generations English Reverse Holo Raichu #27
+`raichu-generations-reverse-holo-27` · checked 2026-12-24 · https://alt.xyz/itm/32694745-3128-4af1-86b7-f76f9ecdc81f/sold
+
+- **PSA 1**: 1 sale, newest 2026-11-04 at $100
+- **CGC 10**: 1 sale, newest 2026-11-04 at $100
+
+## 2016 Generations English Vaporeon Ex #24
+`vaporeon-ex-generations-24` · checked 2026-12-24 · https://alt.xyz/itm/78787800-4219-40fd-8745-71194c0a41ac/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-03 at $65
+- **PSA 8**: 2 sales, newest 2026-11-15 at $75
 
 ## 2016 Jumbo Promo Cards English Charizard Ex Box - Fire Blast Charizard Ex #11
 `charizard-ex-jumbo-cards-promo-11` · checked 2026-12-23 · https://alt.xyz/itm/171ab7c5-5ec7-476b-995d-d656783d2ab8/sold, https://alt.xyz/itm/6d86e58e-c2ce-4891-b96f-331d7b71559d/sold
@@ -103245,6 +103284,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-21 at $113
 - **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $444
 
+## 2016 Mario Pikachu Hanafuda (2016) - Japanese June Beautifly
+`beautifly-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/b1531d1a-a8eb-4d0f-963b-2d251cd2164b/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-19 at $95
+
+## 2016 Mario Pikachu Hanafuda (2016) Japanese August Pidgeot/Pidgeotto
+`pidgeot-pidgeotto-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/98cb175a-247f-47ee-a6a1-e8c068580413/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-20 at $108
+
+## 2016 Mario Pikachu Hanafuda (2016) Japanese January Tropius
+`tropius-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/af3b07a3-ba9e-4c7b-aea3-d1387dbba7d9/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-22 at $66
+
+## 2016 Mario Pikachu Hanafuda (2016) Japanese June Roselia
+`roselia-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/a839b847-032b-4b99-a373-199c2b559ecc/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-23 at $51
+
+## 2016 Mario Pikachu Hanafuda (2016) Japanese October Deerling
+`deerling-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/56375c25-99d1-4c3d-8b9a-a4eb410e7e7e/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $83
+
 ## 2016 Mythical & Legendary Dream Shine Collection - Cp5 Japanese 1st Edition Keldeo #14
 `keldeo-japanese-mythical-legendary-dream-shine-collection-cp5-1st-edition-14` · checked 2026-12-23 · https://alt.xyz/itm/d081bedc-acfd-4971-a109-386dee582708/sold, https://alt.xyz/itm/810ad628-2471-4f87-82f2-53ee940d53d9/sold
 
@@ -103274,6 +103338,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-12-07 at $10
 - **CGC Pristine 10**: 11 sales, newest 2026-09-28 at $210
 
+## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Flabébé #21
+`flabebe-japanese-pok-kyun-collection-cp3-1st-edition-holo-21` · checked 2026-12-24 · https://alt.xyz/itm/b23b96b0-90ad-481d-9e91-214988badcc4/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-18 at $66
+
 ## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Snorunt #8
 `snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8` · checked 2026-12-23 · https://alt.xyz/itm/dc400017-1d55-4eeb-adb4-9ebebf93871f/sold, https://alt.xyz/itm/af669204-412f-4c17-9157-3ae1252670d3/sold
 
@@ -103288,6 +103357,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-03-22 at $7
 - **BGS 9.5**: 1 sale, newest 2024-04-14 at $19
 - **CGC Pristine 10**: 7 sales, newest 2026-06-02 at $100
+
+## 2016 Pok^Kyun Collection - Cp3 Japanese Holo 1st Edition Dedenne #12
+`dedenne-japanese-pok-kyun-collection-cp3-1st-edition-holo-12` · checked 2026-12-24 · https://alt.xyz/itm/5f54599c-ad93-46b2-ae64-2a1486b425a4/sold
+
+- **CGC 10**: 2 sales, newest 2026-12-01 at $100
 
 ## 2016 Pokemo XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #026
 `sylveon-ex-japanese-pokemo-pokekyun-collection-1st-edition-26` · checked 2026-12-23 · https://alt.xyz/itm/8e0b9cd7-2325-4138-964c-7cd422828432/sold, https://alt.xyz/itm/d8851be1-73c4-434d-bae8-051974ded684/sold
@@ -103348,6 +103422,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2024-01-14 at $1,400
 - **BGS 9.5**: 6 sales, newest 2026-11-08 at $1,923
 - **CGC Pristine 10**: 7 sales, newest 2026-12-08 at $2,500
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Alakazam Ex #23
+`alakazam-ex-japanese-awakening-psychic-king-1st-edition-23` · checked 2026-12-24 · https://alt.xyz/itm/81e72699-6527-4375-bb7d-4936b3f60d32/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $110
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Glaceon #18
 `glaceon-japanese-awakening-psychic-king-1st-edition-18` · checked 2026-12-23 · https://alt.xyz/itm/2ef93bad-9b49-4df0-a7a2-d7349592dab4/sold, https://alt.xyz/itm/21f3a92e-65a1-44e3-a617-49319328dba5/sold
@@ -103417,6 +103496,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-06-07 at $299
 - **CGC Authentic**: 1 sale, newest 2025-06-15 at $79
 - **CGC Pristine 10**: 2 sales, newest 2024-12-07 at $171
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese White Kyurem #19
+`white-kyurem-japanese-awakening-psychic-king-1st-edition-19` · checked 2026-12-24 · https://alt.xyz/itm/f8819985-6dfa-472c-8148-abe82f93ff7c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-11 at $52
+
+## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Wigglytuff #53
+`wigglytuff-japanese-awakening-psychic-king-1st-edition-53` · checked 2026-12-24 · https://alt.xyz/itm/5101c54e-0eb1-4698-a1da-6089574a5730/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-24 at $80
+
+## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Aerodactyl #56
+`aerodactyl-japanese-awakening-psychic-king-1st-edition-56` · checked 2026-12-24 · https://alt.xyz/itm/ef5af55e-ed52-4648-900a-c9dc6ad4fde0/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-20 at $54
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Alakazam Ex #080
 `alakazam-ex-japanese-awakening-psychic-king-1st-edition-80` · checked 2026-12-23 · https://alt.xyz/itm/c99b3d1f-b1df-4f61-aed9-fb02e3bf997b/sold, https://alt.xyz/itm/e0f3f9fd-41c5-4b3b-8b56-7515a131fe59/sold
@@ -103538,6 +103632,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-11-22 at $216
 - **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $405
 
+## 2016 Pokémon Black Star Promo Mewtwo Ex #XY183
+`mewtwo-ex-star-promo-xy183` · checked 2026-12-24 · https://alt.xyz/itm/58c39119-c532-4e9d-a540-c2b302d43787/sold
+
+- **CGC 9**: 2 sales, newest 2026-10-25 at $80
+
 ## 2016 Pokémon Black Star Promo Mythical Pokémon Collection Darkrai #XY114
 `darkrai-star-promo-xy114` · checked 2026-12-23 · https://alt.xyz/itm/c5c28c39-df6a-4e57-afbc-b75c0de9e074/sold, https://alt.xyz/itm/313dec41-6ae7-4ff3-8373-92be3ed35e18/sold
 
@@ -103597,6 +103696,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-08-02 at $47
 - **CGC 7.5**: 1 sale, newest 2025-03-06 at $90
 
+## 2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Litten #002
+`litten-japanese-card-game-pikachus-new-friends-collection-2` · checked 2026-12-24 · https://alt.xyz/itm/4d5f7cff-8abb-4f4f-99ad-e9e35ad8646f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-18 at $50
+
 ## 2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Pikachu #004
 `pikachu-japanese-card-game-pikachus-new-friends-collection-4` · checked 2026-12-23 · https://alt.xyz/itm/3070d6ca-fe41-4cbf-8f4e-8d21c61b6e92/sold, https://alt.xyz/itm/a3a88029-e46d-4fc0-b0c9-aac40f525dab/sold
 
@@ -103613,6 +103717,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-12-13 at $27
 - **CGC 7.5**: 1 sale, newest 2024-04-28 at $8
 - **CGC Pristine 10**: 4 sales, newest 2026-07-08 at $199
+
+## 2016 Pokémon Card Game XY Break Zygarde Ex Perfect Battle Deck Japanese Riolu #004
+`riolu-japanese-card-game-break-zygarde-ex-perfect-battle-deck-4` · checked 2026-12-24 · https://alt.xyz/itm/f1a7d023-1066-4e95-ae84-5ae0c3cf4293/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-04 at $75
 
 ## 2016 Pokémon Center Online Pikachu Thank You Card Charizard/Pikachu
 `charizard-pikachu-center-online-thank-you-card` · checked 2026-12-23 · https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold, https://alt.xyz/itm/c2289c7f-e7e3-4b1f-b6d7-57a3f1e34cc8/sold
@@ -103772,6 +103881,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2023-11-19 at $65
 - **CGC Pristine 10**: 2 sales, newest 2026-07-16 at $128
 
+## 2016 Pokémon Cp 4 Premium Champion Pack Manectric Ex #42
+`manectric-ex-cp-4-premium-champion-pack-42` · checked 2026-12-24 · https://alt.xyz/itm/6a1ca481-6407-4f31-be81-91c4271085e4/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-21 at $100
+
 ## 2016 Pokémon Cp 4 Premium Champion Pack Mewtwo Ex #50
 `mewtwo-ex-cp-4-premium-champion-pack-50` · checked 2026-12-23 · https://alt.xyz/itm/bc376343-bf8c-4b83-af64-b47ae8700cb1/sold, https://alt.xyz/itm/8c1de666-3df6-49fc-836f-a450d997a770/sold
 
@@ -103787,6 +103901,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $21
 - **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $170
 
+## 2016 Pokémon Cp 4 Premium Champion Pack Shaymin Ex #98
+`shaymin-ex-cp-4-premium-champion-pack-98` · checked 2026-12-24 · https://alt.xyz/itm/a77280e3-8327-410d-a115-51febb18c130/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $67
+
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Azumarill #37
 `azumarill-japanese-cruel-traitor-1st-edition-37` · checked 2026-12-23 · https://alt.xyz/itm/3ebc6449-08ac-4c59-addc-65fb7fbddb0f/sold, https://alt.xyz/itm/3e52af14-20a8-46ef-92b3-b7eef59de3c4/sold
 
@@ -103798,6 +103917,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2022-09-25 at $52
 - **CGC Pristine 10**: 4 sales, newest 2026-07-19 at $96
 
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Chimchar #11
+`chimchar-japanese-cruel-traitor-1st-edition-11` · checked 2026-12-24 · https://alt.xyz/itm/b6472523-cb26-4389-895c-fd209ddacce0/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-25 at $53
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Gardevoir Ex #38
+`gardevoir-ex-japanese-cruel-traitor-1st-edition-38` · checked 2026-12-24 · https://alt.xyz/itm/ac1d8c5e-e90e-4a44-b98e-60636150aa6e/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-23 at $90
+
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Gardevoir Ex #56
 `gardevoir-ex-japanese-cruel-traitor-1st-edition-56` · checked 2026-12-23 · https://alt.xyz/itm/d74bc5f9-2fdd-427e-9211-e8c14cd83a6c/sold, https://alt.xyz/itm/7c79718d-e881-489c-b414-277e719af15f/sold
 
@@ -103807,6 +103936,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-07-10 at $32
 - **BGS 9.5**: 3 sales, newest 2026-09-02 at $216
 - **PSA 8.5**: 1 sale, newest 2026-07-29 at $131
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Hoppip #3
+`hoppip-japanese-cruel-traitor-1st-edition-3` · checked 2026-12-24 · https://alt.xyz/itm/17efad86-2142-417a-b98d-5d0722077bd0/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $55
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Hydreigon Break #43
 `hydreigon-break-japanese-cruel-traitor-1st-edition-43` · checked 2026-12-23 · https://alt.xyz/itm/0916f748-505c-497e-a69a-4afe50d6da63/sold, https://alt.xyz/itm/2a473b64-f007-466d-8ebe-0d8301287840/sold
@@ -103820,6 +103954,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-05-31 at $10
 - **CGC 7.5**: 1 sale, newest 2026-03-26 at $4
 - **CGC Pristine 10**: 4 sales, newest 2026-05-03 at $62
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Meowth #44
+`meowth-japanese-cruel-traitor-1st-edition-44` · checked 2026-12-24 · https://alt.xyz/itm/0da500c6-e8af-430e-b2cd-346de77fb397/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $100
+
+## 2016 Pokémon Cruel Traitor 1st Edition Japanese Persian #45
+`persian-japanese-cruel-traitor-1st-edition-45` · checked 2026-12-24 · https://alt.xyz/itm/6d161e31-ecc2-43e3-9ecd-f5f57db5bac9/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-13 at $108
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Yveltal Break #34
 `yveltal-break-japanese-cruel-traitor-1st-edition-34` · checked 2026-12-23 · https://alt.xyz/itm/25cfea41-a3f4-473a-9967-83ab7fff9dad/sold, https://alt.xyz/itm/ea892a1d-1c1d-49ac-8054-8147a4e31759/sold
@@ -103979,6 +104123,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $720
 - **PSA Authentic**: 1 sale, newest 2023-02-12 at $677
 
+## 2016 Pokémon Expansion Base Pack 20th Anniversary Korean Zapdos R Holo #42
+`zapdos-r-holo-expansion-base-pack-20th-anniversary-korean-holo-42` · checked 2026-12-24 · https://alt.xyz/itm/dd974138-f49e-4fa7-8b32-f6de9610f00b/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $110
+
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Blastoise Ex #92
 `blastoise-ex-japanese-expansion-pack-20th-anniversary-1st-edition-92` · checked 2026-12-23 · https://alt.xyz/itm/d1f5d4f0-14e7-4d55-9ff3-63e37b09c7bf/sold, https://alt.xyz/itm/94bcdd88-05b1-4055-b376-9488b14735c7/sold
 
@@ -104051,6 +104200,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 5 sales, newest 2026-12-07 at $325
 - **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $826
 
+## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Vulpix #014
+`vulpix-japanese-expansion-pack-20th-anniversary-1st-edition-14` · checked 2026-12-24 · https://alt.xyz/itm/f52390f7-0895-4b8e-bdd4-914c7bb58a65/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-04 at $83
+
 ## 2016 Pokémon Fates Collide M Audino Ex #85
 `m-audino-ex-fates-collide-85` · checked 2026-12-23 · https://alt.xyz/itm/41c37dc8-595c-43b6-9ee2-6907763ccefb/sold, https://alt.xyz/itm/08111721-a2d6-4b82-a8e2-89e39fe78bda/sold
 
@@ -104077,6 +104231,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-06-14 at $11
 - **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $74
 
+## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Steelix Ex #32
+`steelix-ex-japanese-fever-burst-fighter-1st-edition-32` · checked 2026-12-24 · https://alt.xyz/itm/31b71f74-beaa-4e74-ab02-b48004922f72/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-16 at $76
+
 ## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Volcanion Ex #59
 `volcanion-ex-japanese-fever-burst-fighter-1st-edition-59` · checked 2026-12-23 · https://alt.xyz/itm/6b3b6aa0-3b27-4728-9f54-1811837d34c3/sold, https://alt.xyz/itm/bb52de37-de3b-4b76-9b12-8b2e60fb204e/sold
 
@@ -104089,6 +104248,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2025-12-20 at $49
 - **CGC 4.5**: 1 sale, newest 2026-05-22 at $20
 - **PSA Authentic**: 1 sale, newest 2024-05-27 at $255
+
+## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Xerneas Break #42
+`xerneas-break-japanese-fever-burst-fighter-1st-edition-42` · checked 2026-12-24 · https://alt.xyz/itm/2a6c8a1d-5821-4989-908b-eea7f50acb60/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-11 at $99
 
 ## 2016 Pokémon Fever Burst Fighter Japanese 1st Edition Steelix Ex #57
 `steelix-ex-japanese-fever-burst-fighter-1st-edition-57` · checked 2026-12-23 · https://alt.xyz/itm/c36b7972-81cd-41dc-af6b-94427804943f/sold, https://alt.xyz/itm/973c6285-12d4-4ead-ae64-bd38b3844e15/sold
@@ -104301,6 +104465,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-08-24 at $240
 - **CGC 7**: 1 sale, newest 2025-01-24 at $150
 - **CGC Pristine 10**: 2 sales, newest 2025-06-08 at $810
+
+## 2016 Pokémon Hanafuda Mario Pikachu May Inkay/Poliwag
+`inkay-poliwag-hanafuda-mario-pikachu` · checked 2026-12-24 · https://alt.xyz/itm/bf4be4d7-bc81-456d-a8cc-ef635b1e328c/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $63
+- **PSA 9**: 1 sale, newest 2026-10-10 at $65
 
 ## 2016 Pokémon Hanafuda Mario Pikachu November Luigi Pikachu/Slowpoke
 `luigi-pikachu-slowpoke-hanafuda-mario` · checked 2026-12-23 · https://alt.xyz/itm/67a8bb72-bf4a-40ae-9b02-e6264899cf82/sold, https://alt.xyz/itm/79b230e5-cf1e-4f85-ab86-982e06f8dfac/sold
@@ -104537,6 +104707,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-14 at $700
 - **BGS 10**: 1 sale, newest 2026-10-04 at $1,250
 - **BGS 9.5**: 1 sale, newest 2025-12-11 at $368
+
+## 2016 Pokémon Japanese XY Starter Pack Gyarados #16
+`gyarados-japanese-starter-pack-16` · checked 2026-12-24 · https://alt.xyz/itm/0196cbf6-be5f-4fdc-8ace-d82571e10a18/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-05 at $106
 
 ## 2016 Pokémon Japanese XY Starter Pack M Venusaur Ex #2
 `m-venusaur-ex-japanese-starter-pack-2` · checked 2026-12-23 · https://alt.xyz/itm/60c42ee0-9c12-4f10-a15d-fa438b0e6686/sold, https://alt.xyz/itm/04c578b6-2477-4008-a4e5-d9f4a038ef6c/sold
@@ -104792,6 +104967,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-10-22 at $218
 
+## 2016 Pokémon Premium Champion Pack Japanese Articuno #23
+`articuno-japanese-premium-champion-pack-23` · checked 2026-12-24 · https://alt.xyz/itm/9803d059-5e1f-4f1e-bd8c-ee92080f9db4/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-14 at $100
+
 ## 2016 Pokémon Premium Champion Pack Japanese Gengar Ex #048
 `gengar-ex-japanese-premium-champion-pack-48` · checked 2026-12-23 · https://alt.xyz/itm/501a670b-9b03-45e6-8547-7fff85d1a550/sold, https://alt.xyz/itm/6160d6dc-7a29-400f-a66c-1329e5bf682e/sold
 
@@ -104850,6 +105030,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-04-30 at $83
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $11
 - **CGC Pristine 10**: 3 sales, newest 2026-10-23 at $250
+
+## 2016 Pokémon Premium Champion Pack Japanese Raichu #37
+`raichu-japanese-premium-champion-pack-37` · checked 2026-12-24 · https://alt.xyz/itm/b3bf5d7e-56ac-40dc-bf7a-dcefe84fa097/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-11 at $52
 
 ## 2016 Pokémon Premium Champion Pack Japanese Rayquaza Spirit Link #116
 `rayquaza-spirit-link-japanese-premium-champion-pack-116` · checked 2026-12-23 · https://alt.xyz/itm/9123f928-70b0-40fa-b131-e2319f6dba56/sold, https://alt.xyz/itm/e83922bb-6561-4ed7-a889-47fb0e5a9db3/sold
@@ -104930,6 +105115,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-07-24 at $35
 - **CGC Pristine 10**: 1 sale, newest 2025-03-30 at $20
 
+## 2016 Pokémon Starter Pack Japanese Gastly #24
+`gastly-japanese-starter-pack-24` · checked 2026-12-24 · https://alt.xyz/itm/4ddeff8b-f348-4b88-8dd7-56c9089f2a46/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $103
+
 ## 2016 Pokémon Starter Pack Japanese Gengar #26
 `gengar-japanese-starter-pack-26` · checked 2026-12-23 · https://alt.xyz/itm/63dd7636-be5b-4d98-b845-034a3b6f5b16/sold, https://alt.xyz/itm/362b514c-3ed8-49ec-8879-6b393f61764f/sold
 
@@ -104947,6 +105137,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-05-13 at $40
 - **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $86
 
+## 2016 Pokémon Starter Pack Japanese Meowth #42
+`meowth-japanese-starter-pack-42` · checked 2026-12-24 · https://alt.xyz/itm/1cc179d1-dc27-414e-bb06-62f32045c9db/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $91
+
 ## 2016 Pokémon Starter Pack Japanese Pikachu #18
 `pikachu-japanese-starter-pack-18` · checked 2026-12-23 · https://alt.xyz/itm/72c147b1-b569-421a-9ebd-18a4f27a5356/sold, https://alt.xyz/itm/4de2f6d3-62fa-4e4d-b92e-1a216d7d5cb3/sold
 
@@ -104958,6 +105153,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-06-25 at $128
 - **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $203
 
+## 2016 Pokémon Starter Pack Japanese Ponyta #12
+`ponyta-japanese-starter-pack-12` · checked 2026-12-24 · https://alt.xyz/itm/1ce28f65-5718-492a-8a33-a185ff3fa30e/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $75
+
 ## 2016 Pokémon Starter Pack Japanese Snorlax #47
 `snorlax-japanese-starter-pack-47` · checked 2026-12-23 · https://alt.xyz/itm/260bd252-b045-47b2-92a4-eeba6935957c/sold, https://alt.xyz/itm/4e85e28c-0440-44ef-97cd-42458792a25e/sold
 
@@ -104967,6 +105167,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-05-31 at $37
 - **CGC 7.5**: 2 sales, newest 2026-01-18 at $10
 - **CGC Authentic**: 1 sale, newest 2026-03-01 at $7
+
+## 2016 Pokémon Starter Pack Japanese Venusaur Ex #1
+`venusaur-ex-japanese-starter-pack-1` · checked 2026-12-24 · https://alt.xyz/itm/c3d654bf-5f40-4f9d-9fb3-41332d43cdcb/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $56
 
 ## 2016 Pokémon Starter Pack Japanese Zapdos #20
 `zapdos-japanese-starter-pack-20` · checked 2026-12-23 · https://alt.xyz/itm/223a18b3-e7e6-4faf-8eee-0154aeb96f43/sold, https://alt.xyz/itm/3d1adf1f-c79a-42d2-ac78-37ecdfec6af4/sold
@@ -105575,6 +105780,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2024-10-02 at $4
 - **CGC 10**: 1 sale, newest 2026-11-05 at $250
 
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Blastoise Spirit Link #080
+`blastoise-spirit-link-japanese-20th-anniversary-collection-1st-edition-80` · checked 2026-12-24 · https://alt.xyz/itm/43c55b37-ed48-440d-a746-3bd6703b0e7f/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-22 at $110
+
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Brock's Guts #100
 `brocks-guts-japanese-20th-anniversary-collection-1st-edition-100` · checked 2026-12-23 · https://alt.xyz/itm/138730c1-08e2-483c-955d-1f970b46698f/sold, https://alt.xyz/itm/f6a10d50-1e6c-493f-bf8d-a0d3c5f46f2a/sold
 
@@ -105604,6 +105814,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 7 sales, newest 2026-10-15 at $601
 - **BGS 8.5**: 1 sale, newest 2026-11-11 at $991
 - **BGS Authentic**: 4 sales, newest 2025-09-28 at $1,040
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Charmander #9
+`charmander-japanese-20th-anniversary-collection-1st-edition-9` · checked 2026-12-24 · https://alt.xyz/itm/41ab0bca-94b7-4777-a1f4-bfaf0d202426/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-19 at $61
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Dragonite Ex #70
+`dragonite-ex-japanese-20th-anniversary-collection-1st-edition-70` · checked 2026-12-24 · https://alt.xyz/itm/352fab0d-f6ee-4d73-a185-c42d4dbf3647/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-28 at $107
+- **PSA 9**: 1 sale, newest 2026-10-01 at $80
+- **CGC 10**: 2 sales, newest 2026-12-21 at $50
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Haunter #046
+`haunter-japanese-20th-anniversary-collection-1st-edition-46` · checked 2026-12-24 · https://alt.xyz/itm/f682207b-4d9f-46f4-8c32-10be3303f1aa/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-20 at $113
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Clefairy #61
 `clefairy-japanese-20th-anniversary-collection-1st-edition-holo-61` · checked 2026-12-23 · https://alt.xyz/itm/99653b5b-e158-4f30-95a6-108c862e1e09/sold, https://alt.xyz/itm/6c95c042-67b2-4064-a77a-c797ec5b8964/sold
@@ -105783,6 +106010,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-07 at $750
 - **SGC 9.5**: 1 sale, newest 2026-12-09 at $40
 
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Magikarp #31
+`magikarp-japanese-20th-anniversary-collection-1st-edition-31` · checked 2026-12-24 · https://alt.xyz/itm/d52f9334-a018-4f7a-81d4-afcb28d9e628/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $67
+
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Mega Blastoise Ex #22
 `mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22` · checked 2026-12-23 · https://alt.xyz/itm/c4770811-8b2c-406e-a2a8-a491c7be548f/sold, https://alt.xyz/itm/ab1b9b0f-6a8c-4013-9980-2c98b5cdcb03/sold
 
@@ -105853,6 +106085,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $71
 - **PSA Authentic**: 4 sales, newest 2026-06-13 at $1,483
 
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Poliwrath #25
+`poliwrath-japanese-20th-anniversary-collection-1st-edition-25` · checked 2026-12-24 · https://alt.xyz/itm/1f5c335a-13b3-4754-8be6-978b2d68a721/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-20 at $71
+- **CGC 10**: 1 sale, newest 2026-12-16 at $100
+
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Super Rare M Venusaur Ex #89
 `m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89` · checked 2026-12-23 · https://alt.xyz/itm/56bd6681-df24-4ba2-895e-4df0fb761303/sold, https://alt.xyz/itm/0a89100a-c695-4998-bc43-b1c48cbef398/sold
 
@@ -105866,6 +106104,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 4 sales, newest 2026-03-15 at $515
 - **BGS 9.5**: 3 sales, newest 2024-09-29 at $225
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $348
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Venusaur Spirit Link #82
+`venusaur-spirit-link-japanese-20th-anniversary-collection-1st-edition-82` · checked 2026-12-24 · https://alt.xyz/itm/ea4bd88c-1bed-4158-a9c6-b618886b6513/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-19 at $67
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Arcanine #18
 `arcanine-japanese-20th-anniversary-collection-18` · checked 2026-12-23 · https://alt.xyz/itm/5eabfa43-84f6-4a4a-8208-eee2089c2516/sold, https://alt.xyz/itm/de7703bf-3887-4ab9-8cbf-94226b81318d/sold
@@ -105881,6 +106124,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-05-09 at $25
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $8
 - **CGC Pristine 10**: 13 sales, newest 2026-11-15 at $28
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Charmeleon #10
+`charmeleon-japanese-20th-anniversary-collection-10` · checked 2026-12-24 · https://alt.xyz/itm/171058f0-4c34-4981-a759-36576ef5fe6d/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-25 at $114
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Diglett #53
+`diglett-japanese-20th-anniversary-collection-53` · checked 2026-12-24 · https://alt.xyz/itm/3085387f-156f-4524-bd27-b8a53b2df6d4/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-24 at $52
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Dragonite Ex #098
 `dragonite-ex-japanese-20th-anniversary-collection-98` · checked 2026-12-23 · https://alt.xyz/itm/51135669-eb51-40ba-aa5b-38259e3ece4c/sold, https://alt.xyz/itm/b06dae91-d447-4d4c-af8d-f1e48490af1b/sold
@@ -105915,6 +106168,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2022-08-21 at $12
 - **CGC Pristine 10**: 2 sales, newest 2024-12-22 at $86
 
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Gastly #45
+`gastly-japanese-20th-anniversary-collection-45` · checked 2026-12-24 · https://alt.xyz/itm/745408b3-7b93-4247-aa1b-2cad53692bce/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $89
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Holo Magneton #36
+`magneton-japanese-20th-anniversary-collection-holo-36` · checked 2026-12-24 · https://alt.xyz/itm/8f5a4bf2-ebca-4d6b-b56e-9be0a51edee9/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-20 at $65
+- **CGC 10**: 1 sale, newest 2026-10-15 at $68
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Koffing #48
+`koffing-japanese-20th-anniversary-collection-48` · checked 2026-12-24 · https://alt.xyz/itm/72988dfd-fae1-4884-a4aa-55440a8b7825/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-02 at $99
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese M Venusaur Ex #2
+`m-venusaur-ex-japanese-20th-anniversary-collection-2` · checked 2026-12-24 · https://alt.xyz/itm/2158ca5f-dd25-4f5f-85ee-f68dde64c5ec/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $53
+
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Machamp Break #58
 `machamp-break-japanese-20th-anniversary-collection-58` · checked 2026-12-23 · https://alt.xyz/itm/4ace0853-5bee-40dc-9dec-02de7d0e8738/sold, https://alt.xyz/itm/0c36120f-95c5-43c0-aaa4-ea44f4353600/sold
 
@@ -105923,6 +106197,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-07-09 at $17
 - **CGC 10**: 1 sale, newest 2025-10-29 at $27
 - **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $62
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Magmar #20
+`magmar-japanese-20th-anniversary-collection-20` · checked 2026-12-24 · https://alt.xyz/itm/59c0da5a-a6b7-4b1b-91d0-86f570a11c1c/sold
+
+- **PSA 10**: 2 sales, newest 2026-09-27 at $100
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Mega Pidgeot Ex #97
 `mega-pidgeot-ex-japanese-20th-anniversary-collection-97` · checked 2026-12-23 · https://alt.xyz/itm/f7efa4e0-def1-4e49-8441-425449c8cefb/sold, https://alt.xyz/itm/e73d2d7d-546b-4c4a-b964-391d1c8d191f/sold
@@ -105945,6 +106224,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 6 sales, newest 2026-03-02 at $61
 - **CGC Pristine 10**: 10 sales, newest 2026-12-10 at $115
 
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Misty's Determination #85
+`mistys-determination-japanese-20th-anniversary-collection-85` · checked 2026-12-24 · https://alt.xyz/itm/e92a9605-3a3a-4311-882a-a85b3f1cbd79/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-17 at $51
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Nidoking Break #44
+`nidoking-break-japanese-20th-anniversary-collection-44` · checked 2026-12-24 · https://alt.xyz/itm/238bf792-7023-434b-b43f-8054cdea28cc/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $89
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Nidorino #42
+`nidorino-japanese-20th-anniversary-collection-42` · checked 2026-12-24 · https://alt.xyz/itm/4e2cb7c1-0bae-4953-a6d6-852673d4f265/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $54
+
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Onix #59
 `onix-japanese-20th-anniversary-collection-59` · checked 2026-12-23 · https://alt.xyz/itm/e6b90680-8876-4d61-95b5-32915d9f41d0/sold, https://alt.xyz/itm/200fb80e-2384-4070-96d9-206093a3bf69/sold
 
@@ -105955,6 +106249,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-09-27 at $10
 - **CGC Pristine 10**: 7 sales, newest 2026-09-13 at $55
 
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Pidgeot Spirit Link #81
+`pidgeot-spirit-link-japanese-20th-anniversary-collection-81` · checked 2026-12-24 · https://alt.xyz/itm/42fc84e2-bced-41d7-bbb9-1ddc1dcc5561/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $58
+
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Poliwag #23
 `poliwag-japanese-20th-anniversary-collection-23` · checked 2026-12-23 · https://alt.xyz/itm/838b7238-f099-4257-8024-5a4db4f1c496/sold, https://alt.xyz/itm/41962b37-2602-4b60-abf7-ade3898885d9/sold
 
@@ -105963,6 +106262,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-10-04 at $11
 - **CGC 9**: 3 sales, newest 2026-10-13 at $10
 - **CGC Pristine 10**: 8 sales, newest 2026-11-01 at $25
+
+## 2016 Pokémon XY 20th Anniversary Collection Japanese Team Rocket #103
+`team-rocket-japanese-20th-anniversary-collection-103` · checked 2026-12-24 · https://alt.xyz/itm/1b13c370-31c9-4c70-8efa-1cf5047c0e96/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-12 at $86
 
 ## 2016 Pokémon XY 20th Anniversary Japanese 1st Edition Holo Nidoking #43
 `nidoking-japanese-20th-anniversary-1st-edition-holo-43` · checked 2026-12-23 · https://alt.xyz/itm/325c4813-ee0c-478b-bbc0-b314496a2e7c/sold, https://alt.xyz/itm/f90e9e1d-0ad2-4de8-a304-cd17d237eebf/sold
@@ -106123,6 +106427,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-07-05 at $22
 - **CGC 6.5**: 1 sale, newest 2025-05-25 at $8
 - **PSA 6.5**: 1 sale, newest 2021-07-21 at $30
+
+## 2016 Pokémon XY Black Star Promo Ancient Origins Single Pack Blisters Fearow #XY57
+`fearow-star-promo-xy57` · checked 2026-12-24 · https://alt.xyz/itm/1599d8b1-5910-4463-9db4-574af0acd212/sold
+
+- **PSA 1**: 1 sale, newest 2026-09-28 at $66
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $64
 
 ## 2016 Pokémon XY Black Star Promo Ash Greninja Ex Box Ash Greninja Ex #XY133
 `ash-greninja-ex-star-promo-xy133` · checked 2026-12-23 · https://alt.xyz/itm/764faf3a-6d69-4453-bc71-9cad6f978855/sold, https://alt.xyz/itm/e000de2f-8cfc-40b1-ae99-081abad9005d/sold, https://alt.xyz/itm/f8cbad14-6ac9-4b88-b725-c274d6f304be/sold
@@ -106300,6 +106610,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2026-05-14 at $45
 - **CGC 7.5**: 2 sales, newest 2026-07-12 at $20
 - **Factory Sealed**: 2 sales, newest 2026-12-18 at $209
+
+## 2016 Pokémon XY Black Star Promo Fates Collide Zygarde #XY129
+`zygarde-star-promo-xy129` · checked 2026-12-24 · https://alt.xyz/itm/8d3f6e73-1cf2-4562-b647-64738ed4880f/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-09 at $90
+- **PSA 8**: 1 sale, newest 2026-10-11 at $100
 
 ## 2016 Pokémon XY Black Star Promo Holo Collector Chest M Gengar Ex #XY166
 `m-gengar-ex-star-promo-holo-xy166` · checked 2026-12-23 · https://alt.xyz/itm/279c9cfe-771f-4e68-9b52-22e5346fb64f/sold, https://alt.xyz/itm/1677e4b0-9c9c-4107-a9a3-8d4b96dbc196/sold
@@ -107251,6 +107567,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 10 sales, newest 2026-11-12 at $703
 - **PSA 8.5**: 1 sale, newest 2025-03-30 at $312
 
+## 2016 Pokémon XY Break Collection Japanese 1st Edition Diancie #27
+`diancie-japanese-break-collection-1st-edition-27` · checked 2026-12-24 · https://alt.xyz/itm/05c23f12-b8f4-41a0-830a-f77d6dc48934/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-06 at $72
+
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Darkrai #23
 `darkrai-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-23` · checked 2026-12-23 · https://alt.xyz/itm/c87f3458-c144-4267-ae55-275a0b31ab3d/sold, https://alt.xyz/itm/fc4d029b-7ba2-4a00-b26f-95618f076dcd/sold
 
@@ -107269,6 +107590,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-01-02 at $7
 - **CGC Pristine 10**: 4 sales, newest 2026-06-02 at $350
 
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Meloetta #018
+`meloetta-jp-break-dream-shine-1st-edition-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/9a8a522f-f745-4eaa-9e0c-0af57133fb80/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-30 at $65
+
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Victini #006
 `victini-jp-break-dream-shine-1st-edition-holo-6` · checked 2026-12-23 · https://alt.xyz/itm/e9d4d32a-8b7c-44d2-9fb1-35dab302d2ad/sold, https://alt.xyz/itm/0ebd2f7d-0fbc-45dc-91dd-64964780d1de/sold
 
@@ -107281,6 +107607,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-07-23 at $8
 - **BGS 10**: 2 sales, newest 2025-12-08 at $60
 - **CGC Pristine 10**: 13 sales, newest 2026-12-05 at $46
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo White Kyurem #015
+`white-kyurem-jp-break-dream-shine-1st-edition-holo-15` · checked 2026-12-24 · https://alt.xyz/itm/b567e25b-38b8-47c4-adc3-68fa449d5ad3/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-29 at $51
+- **PSA 9**: 1 sale, newest 2026-10-22 at $70
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Jirachi #027
 `jirachi-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-27` · checked 2026-12-23 · https://alt.xyz/itm/1c94481d-1264-4ce3-920f-47f3b813409a/sold, https://alt.xyz/itm/fac1805f-fb9a-4dce-9c8e-e5f98a8c9d6e/sold
@@ -107347,6 +107679,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-19 at $930
 - **PSA 9**: 2 sales, newest 2026-08-30 at $300
 - **CGC Pristine 10**: 1 sale, newest 2024-05-17 at $560
+
+## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese Genesect #028
+`genesect-japanese-break-mythical-legendary-dream-shine-collection-28` · checked 2026-12-24 · https://alt.xyz/itm/de53f4bf-1ec9-4014-8911-5723e447ae93/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $85
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese Latios Ex #033
 `latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33` · checked 2026-12-23 · https://alt.xyz/itm/812b6faa-a4bc-461c-9213-76d3392ccade/sold, https://alt.xyz/itm/ad4f069a-dd25-49c8-a11b-a165f69b6717/sold
@@ -107424,6 +107761,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2025-10-05 at $36
 - **CGC 9**: 1 sale, newest 2026-06-28 at $20
 - **CGC Pristine 10**: 1 sale, newest 2026-05-16 at $61
+
+## 2016 Pokémon XY Break Premium Champion Pack Japanese Sceptile Ex #006
+`sceptile-ex-japanese-break-premium-champion-pack-6` · checked 2026-12-24 · https://alt.xyz/itm/ffd792ca-ac39-4ab3-b9c0-950cd6b66d10/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $79
+
+## 2016 Pokémon XY Break Premium Champion Pack Japanese Wobbuffet #054
+`wobbuffet-japanese-break-premium-champion-pack-54` · checked 2026-12-24 · https://alt.xyz/itm/e84b28d1-ac36-499d-8a3f-84a709e0b605/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $86
 
 ## 2016 Pokémon XY Break Promo Japanese Black Star Promo Special Box Luigi Pikachu #296
 `luigi-pikachu-japanese-break-promo-296` · checked 2026-12-23 · https://alt.xyz/itm/0bdaf895-a329-48a7-8626-0aa95db31a15/sold, https://alt.xyz/itm/6ed46d04-81b3-48c6-b86d-c4cecd47e8c4/sold
@@ -107774,6 +108121,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-07-12 at $19
 - **CGC 6.5**: 1 sale, newest 2026-01-21 at $10
 - **CGC 7.5**: 1 sale, newest 2026-09-10 at $10
+
+## 2016 Pokémon XY Breakpoint Holo Ho-Oh Ex #92
+`ho-oh-ex-breakpoint-holo-92` · checked 2026-12-24 · https://alt.xyz/itm/805dee67-e327-4fb0-9b75-1a74453f9cfb/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-29 at $100
+- **CGC 10**: 1 sale, newest 2026-11-20 at $60
 
 ## 2016 Pokémon XY Breakpoint Holo Manaphy Ex #32
 `manaphy-ex-breakpoint-holo-32` · checked 2026-12-23 · https://alt.xyz/itm/f2291e72-4cef-4acb-b227-16bb59d2bc15/sold, https://alt.xyz/itm/20133935-8e00-4076-8f39-952a7e432035/sold
@@ -109550,6 +109903,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-08-09 at $44
 - **CGC 8.5**: 4 sales, newest 2025-12-03 at $6
 
+## 2016 Pokémon XY Evolutions Reverse Foil Dewgong #29
+`dewgong-evolutions-reverse-holo-29` · checked 2026-12-24 · https://alt.xyz/itm/45b7b407-8514-4403-bec9-3aed7f3995a4/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-15 at $50
+- **CGC 10**: 1 sale, newest 2026-10-10 at $59
+
 ## 2016 Pokémon XY Evolutions Reverse Foil Mew #53
 `mew-evolutions-reverse-holo-53` · checked 2026-12-23 · https://alt.xyz/itm/fa5e291e-3b7d-436a-bc74-f2a238728e2b/sold, https://alt.xyz/itm/eff453f9-3292-4a38-8ae7-39f87a85c56c/sold
 
@@ -109619,6 +109978,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2026-11-07 at $11
 - **CGC 8**: 4 sales, newest 2026-10-03 at $58
 - **CGC 7.5**: 1 sale, newest 2025-10-19 at $9
+
+## 2016 Pokémon XY Evolutions Reverse Holo Blastoise Spirit Link #73
+`blastoise-spirit-link-evolutions-reverse-holo-73` · checked 2026-12-24 · https://alt.xyz/itm/3a39fbf7-3ffa-4dd0-9157-bed8b8915452/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-01 at $62
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Chansey #70
 `chansey-evolutions-reverse-holo-70` · checked 2026-12-23 · https://alt.xyz/itm/a12bba8e-69c5-4b90-8277-eda8971b6196/sold, https://alt.xyz/itm/ae557043-54f0-4760-a813-f260726a5751/sold
@@ -109769,6 +110133,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 6 sales, newest 2026-05-25 at $8
 - **CGC Authentic**: 8 sales, newest 2026-09-24 at $17
 - **PSA 8.5**: 3 sales, newest 2024-01-13 at $14
+
+## 2016 Pokémon XY Evolutions Reverse Holo Electabuzz #41
+`electabuzz-evolutions-reverse-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/49f12430-e140-4b16-8971-5658a4fdfed1/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-30 at $66
+- **CGC 10**: 1 sale, newest 2026-10-19 at $59
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Electrode #40
 `electrode-evolutions-reverse-holo-40` · checked 2026-12-23 · https://alt.xyz/itm/5f87174b-93d0-4640-97fe-2cb7f7701426/sold, https://alt.xyz/itm/bc587cfc-a9e5-495c-a1d9-79a7cb000965/sold
@@ -109948,6 +110318,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-08-01 at $7
 - **PSA 8.5**: 2 sales, newest 2026-11-26 at $24
 
+## 2016 Pokémon XY Evolutions Reverse Holo Machop #57
+`machop-evolutions-reverse-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/79050ba9-4cda-42df-9718-78b31febf875/sold
+
+- **CGC 10**: 2 sales, newest 2026-11-05 at $51
+
 ## 2016 Pokémon XY Evolutions Reverse Holo Magikarp #33
 `magikarp-evolutions-reverse-holo-33` · checked 2026-12-23 · https://alt.xyz/itm/b53cf878-3478-47c7-a4cd-f743df8cded9/sold, https://alt.xyz/itm/328079db-9d32-4635-9519-227bb2f40b23/sold
 
@@ -110008,6 +110383,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-10-30 at $12
 - **SGC 10**: 1 sale, newest 2026-11-05 at $180
 - **SGC 8.5**: 1 sale, newest 2024-01-07 at $10
+
+## 2016 Pokémon XY Evolutions Reverse Holo Nidoran #43
+`nidoran-evolutions-reverse-holo-43` · checked 2026-12-24 · https://alt.xyz/itm/64abeb5a-c472-4cb2-a379-3a72aa35b452/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-26 at $55
+- **CGC 10**: 1 sale, newest 2026-10-10 at $80
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Pidgeot Spirit Link #81
 `pidgeot-spirit-link-evolutions-reverse-holo-81` · checked 2026-12-23 · https://alt.xyz/itm/36caab17-ecbf-4006-b99d-6982f01a3388/sold, https://alt.xyz/itm/bd1fad78-7dbe-42cb-9acf-06de88c5d235/sold
@@ -110304,6 +110685,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-18 at $43
 - **CGC Authentic**: 1 sale, newest 2026-07-12 at $29
 - **CGC Pristine 10**: 6 sales, newest 2026-12-07 at $180
+
+## 2016 Pokémon XY Fates Collide 2nd Place Pokémon League Lucario-Reverse #63
+`lucario-reverse-fates-collide-reverse-holo-63` · checked 2026-12-24 · https://alt.xyz/itm/dcd24d84-ee44-4969-9e62-44911c883b7c/sold
+
+- **PSA 7**: 2 sales, newest 2026-10-22 at $100
 
 ## 2016 Pokémon XY Fates Collide Alakazam Ex #117
 `alakazam-ex-fates-collide-117` · checked 2026-12-23 · https://alt.xyz/itm/88611c68-a1a3-4b27-a221-1ad2490dc3e3/sold, https://alt.xyz/itm/83ceedff-8b78-4605-83f4-7f845584715f/sold
@@ -111874,6 +112260,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-01 at $24
 - **Factory Sealed**: 12 sales, newest 2026-12-20 at $40
 
+## 2016 Pokémon XY Japanese '16 Stamp Campaign Venusaur Ex #233/XY-P
+`venusaur-ex-japanese-233` · checked 2026-12-24 · https://alt.xyz/itm/34a65c34-66e8-4fba-9baa-a0e3eef8ecc0/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-29 at $75
+
 ## 2016 Pokémon XY Japanese Pikachu Pokémon Center Kyoto Okuge-Sama/Maiko-Han #221XYP
 `okuge-sama-maiko-han-japanese-221` · checked 2026-12-23 · https://alt.xyz/itm/271accad-cccd-41e7-b343-e50bd224fc08/sold, https://alt.xyz/itm/f9234d32-0a61-4442-9d45-fb56885b6cc1/sold
 
@@ -111942,6 +112333,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-11-20 at $1,000
 - **BGS 9**: 2 sales, newest 2026-10-08 at $3,001
 - **PSA 8.5**: 2 sales, newest 2026-09-27 at $2,640
+
+## 2016 Pokémon XY Kamex Mega Battle Special Pack Blastoise Ex #234XYP
+`blastoise-ex-kamex-mega-battle-special-pack-234` · checked 2026-12-24 · https://alt.xyz/itm/9720b9cd-0b3c-4db3-a3a5-93a0b6c84dee/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-15 at $97
 
 ## 2016 Pokémon XY Noctowl Break Battle Top 3 Prize Noctowl Break #216XYP
 `noctowl-break-battle-top-3-prize-216` · checked 2026-12-23 · https://alt.xyz/itm/7bb2c97d-2911-4d8d-9f9d-9cff670b098d/sold, https://alt.xyz/itm/c5841875-e8ed-470d-a8a9-290321815e81/sold
@@ -112081,6 +112477,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-05-19 at $26
 - **CGC Pristine 10**: 11 sales, newest 2026-07-19 at $60
 
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Floette #22
+`floette-japanese-pokekyun-collection-1st-edition-22` · checked 2026-12-24 · https://alt.xyz/itm/12b6eb78-151d-40bd-8dda-6155635be1c4/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-25 at $109
+- **PSA 9**: 1 sale, newest 2026-10-18 at $51
+
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Jirachi #15
 `jirachi-japanese-pokekyun-collection-1st-edition-15` · checked 2026-12-23 · https://alt.xyz/itm/f49d6979-f04c-4b89-99b7-0abccdd46591/sold, https://alt.xyz/itm/73fd9fe2-5187-423d-807f-36a50ac978c5/sold
 
@@ -112091,6 +112493,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 3 sales, newest 2025-01-25 at $85
 - **BGS 9.5**: 2 sales, newest 2026-05-11 at $103
 - **PSA 8.5**: 1 sale, newest 2026-05-05 at $71
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Meowstic #17
+`meowstic-japanese-pokekyun-collection-1st-edition-17` · checked 2026-12-24 · https://alt.xyz/itm/b11dd2c4-3286-4dbe-97bb-cf0625db5aca/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-06 at $81
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Pikachu #010
 `pikachu-japanese-pokekyun-collection-1st-edition-10` · checked 2026-12-23 · https://alt.xyz/itm/382307ba-ac6f-4141-b1f7-a59e5f12fd85/sold, https://alt.xyz/itm/40cc91d6-8e58-4ba1-9734-32831e2f27e8/sold
@@ -112109,6 +112516,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 2 sales, newest 2026-10-29 at $32,326
 - **PSA Authentic**: 3 sales, newest 2025-11-22 at $2,300
 
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Shroomish #2
+`shroomish-japanese-pokekyun-collection-1st-edition-2` · checked 2026-12-24 · https://alt.xyz/itm/e8bdb4a5-8b5a-44f2-ba6d-4d36beb41586/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $69
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Slurpuff #24
+`slurpuff-japanese-pokekyun-collection-1st-edition-24` · checked 2026-12-24 · https://alt.xyz/itm/91f3d3f3-b541-43ac-a2c9-2f31dc608061/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-09 at $101
+
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #025
 `sylveon-ex-japanese-pokekyun-collection-1st-edition-25` · checked 2026-12-23 · https://alt.xyz/itm/b44a2218-f5a4-42ef-944e-c4a430a685e1/sold, https://alt.xyz/itm/1a76e88e-aa70-4944-8010-a34dcf2ebf18/sold
 
@@ -112120,6 +112537,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2025-06-07 at $97
 - **BGS 10**: 2 sales, newest 2026-09-28 at $809
 - **PSA Authentic**: 1 sale, newest 2024-02-25 at $130
+
+## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Wally #32
+`wally-japanese-pokekyun-collection-1st-edition-32` · checked 2026-12-24 · https://alt.xyz/itm/aed37cef-6b5c-449a-8a6a-fc82f4475eb1/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-06 at $67
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Yveltal #18
 `yveltal-japanese-pokekyun-collection-1st-edition-18` · checked 2026-12-23 · https://alt.xyz/itm/a774a19a-ac57-4bd5-87ea-6c875b0397dc/sold, https://alt.xyz/itm/dec425df-ddbf-47e5-a99b-fa4ae6313e7f/sold
@@ -112507,6 +112929,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-22 at $8
 - **PSA 8.5**: 2 sales, newest 2025-12-27 at $10
 - **SGC 7**: 1 sale, newest 2024-05-05 at $7
+
+## 2016 Pokémon XY Promos Fever Burst Fighter Cruel Traitor Booster Box Japanese Professor Sycamore #246XYP
+`professor-sycamore-jp-fever-burst-fighter-box-promo-246` · checked 2026-12-24 · https://alt.xyz/itm/d4b1fd5b-e9c9-4092-b55f-19aefd3ce83f/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-20 at $57
 
 ## 2016 Pokémon XY Rayquaza Special Promo Japanese Rayquaza Poncho Wearing Pikachu Box Rayquaza Poncho Wearing Pikachu #231
 `rayquaza-poncho-wearing-pikachu-japanese-special-promo-231` · checked 2026-12-23 · https://alt.xyz/itm/eb8a91d6-e87a-4e92-8475-22332c7e8813/sold, https://alt.xyz/itm/9abbd656-a528-455d-9cfe-fd93a54307ed/sold
@@ -112988,6 +113415,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-08 at $37
 - **SGC 9.5**: 2 sales, newest 2026-10-08 at $45
 
+## 2016 Pokémon XY Steam Siege Reverse Holo Oshawott #30
+`oshawott-steam-siege-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/d505901f-af96-400f-91cf-29450bfa61ba/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-18 at $99
+
 ## 2016 Pokémon XY Steam Siege Reverse Holo Pyroar Break #24
 `pyroar-break-steam-siege-reverse-holo-24` · checked 2026-12-23 · https://alt.xyz/itm/eaa2d2cb-3ce5-41a1-9dc2-2e23ab9e5343/sold, https://alt.xyz/itm/7c4fcd27-c179-4147-8cfa-b3b5c2ffb1c0/sold
 
@@ -113335,6 +113767,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2025-07-20 at $324
 - **CGC 5.5**: 1 sale, newest 2026-09-06 at $82
 
+## 2016 XY & XY Break Promo Japanese May - July 2016 Gym Pack Talonflame Break #238
+`talonflame-break-japanese-promo-238` · checked 2026-12-24 · https://alt.xyz/itm/774f85df-b618-464c-81e0-ed4b48b17915/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-21 at $81
+- **PSA 9**: 1 sale, newest 2026-12-15 at $100
+
 ## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Froakie #167
 `froakie-japanese-break-promo-167` · checked 2026-12-23 · https://alt.xyz/itm/6e2ff490-1f14-434e-af5d-32d0921deef2/sold, https://alt.xyz/itm/e2cd5f39-a6fe-4ad2-aa46-2d1cbec79dc1/sold
 
@@ -113380,6 +113818,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-09-06 at $38
 - **CGC Pristine 10**: 1 sale, newest 2024-06-07 at $194
 
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Manaphy #011
+`manaphy-japanese-break-mythical-legendary-dream-shine-collection-11` · checked 2026-12-24 · https://alt.xyz/itm/55e4d462-da56-4911-8c55-5861c3827bb7/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-06 at $61
+
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Rayquaza Ex #034
 `rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34` · checked 2026-12-23 · https://alt.xyz/itm/5a10ea32-af96-49dd-8aa9-bfee1bf61de6/sold, https://alt.xyz/itm/5c7d42ba-a0cf-4ba1-a792-69f6f9377096/sold
 
@@ -113387,6 +113830,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 7 sales, newest 2026-12-12 at $150
 - **CGC 10**: 5 sales, newest 2026-12-07 at $279
 - **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $285
+
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Shaymin #003
+`shaymin-japanese-break-mythical-legendary-dream-shine-collection-3` · checked 2026-12-24 · https://alt.xyz/itm/0309a08f-76ed-4645-a912-9cd5258c4e3e/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-22 at $87
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Suicune #010
 `suicune-japanese-break-mythical-legendary-dream-shine-collection-10` · checked 2026-12-23 · https://alt.xyz/itm/8d00a1d0-3b69-4213-8223-5060134da531/sold, https://alt.xyz/itm/5ce6a00c-0f43-4132-96e1-e037fe8f6909/sold
@@ -113430,6 +113878,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-08-30 at $8
 - **CGC 8.5**: 2 sales, newest 2026-08-30 at $11
 - **CGC Pristine 10**: 15 sales, newest 2026-10-31 at $60
+
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Yveltal #025
+`yveltal-japanese-break-mythical-legendary-dream-shine-collection-25` · checked 2026-12-24 · https://alt.xyz/itm/d1d0b35a-b956-4c59-9bdb-5856b6668722/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-18 at $70
+
+## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Zygarde #021
+`zygarde-japanese-break-mythical-legendary-dream-shine-collection-21` · checked 2026-12-24 · https://alt.xyz/itm/310fced8-3da5-4bc0-b34d-d0dfecb5edcc/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-01 at $61
+
+## 2016 XY Break Pokekyun Collection 1st Edition Japanese Crown of Flowers #31
+`crown-of-flowers-japanese-break-pokekyun-collection-1st-edition-31` · checked 2026-12-24 · https://alt.xyz/itm/c16a4af2-5362-414d-aabc-f73c9e43b123/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-11 at $115
 
 ## 2016 XY Break Pokekyun Collection 1st Edition Japanese Gulpin #14
 `gulpin-japanese-break-pokekyun-collection-1st-edition-14` · checked 2026-12-23 · https://alt.xyz/itm/dd4f04f9-f9f0-414a-9ca1-731f77faaa30/sold, https://alt.xyz/itm/47abb7d7-1434-478e-837e-bae44b2dbfed/sold

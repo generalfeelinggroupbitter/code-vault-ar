@@ -1,0 +1,37 @@
+{
+ "id": "gastly-japanese-20th-anniversary-collection-45",
+ "name": "2016 Pokémon XY 20th Anniversary Collection Japanese Gastly #45",
+ "game": "pokemon",
+ "match": [
+  "GASTLY",
+  "20TH ANNIVERSARY COLLECTION",
+  "45"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 89,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/745408b3-7b93-4247-aa1b-2cad53692bce/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

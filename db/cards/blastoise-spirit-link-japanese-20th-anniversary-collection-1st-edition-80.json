@@ -1,0 +1,43 @@
+{
+ "id": "blastoise-spirit-link-japanese-20th-anniversary-collection-1st-edition-80",
+ "name": "2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Blastoise Spirit Link #080",
+ "game": "pokemon",
+ "match": [
+  "BLASTOISE SPIRIT LINK",
+  "20TH ANNIVERSARY COLLECTION",
+  "80"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 78,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/43c55b37-ed48-440d-a746-3bd6703b0e7f/sold"
+ ],
+ "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}
