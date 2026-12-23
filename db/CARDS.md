@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521508 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521622 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108808,9 +108808,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2022-01-10 at $10
 
 ## 2016 Pokémon XY Evolutions Starmie Break #32
-`starmie-break-32` · checked 2026-12-22 · https://alt.xyz/itm/3c12d127-c2aa-47c7-95b8-fa7d58e9fa7c/sold
+`starmie-break-32` · checked 2026-12-23 · https://alt.xyz/itm/3c12d127-c2aa-47c7-95b8-fa7d58e9fa7c/sold, https://alt.xyz/itm/0096d206-361b-44ca-be36-31c635b3e6ea/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $139
+- **PSA 9**: 12 sales, newest 2026-12-03 at $36
+- **PSA 8**: 16 sales, newest 2026-11-08 at $22
+- **PSA 7**: 12 sales, newest 2026-12-15 at $7
+- **PSA 6**: 3 sales, newest 2026-05-15 at $14
+- **PSA 4**: 1 sale, newest 2026-05-21 at $12
+- **CGC 10**: 11 sales, newest 2026-12-06 at $25
+- **CGC 9.5**: 4 sales, newest 2026-08-25 at $20
+- **CGC 9**: 13 sales, newest 2026-10-05 at $25
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $8
+- **CGC 8**: 7 sales, newest 2026-11-28 at $15
+- **CGC 7**: 1 sale, newest 2026-06-21 at $10
+- **BGS 10**: 2 sales, newest 2026-08-09 at $190
+- **BGS 9.5**: 2 sales, newest 2022-07-31 at $20
+- **BGS 9**: 2 sales, newest 2026-04-19 at $8
+- **BGS 8**: 1 sale, newest 2023-04-02 at $6
+- **CGC 6.5**: 1 sale, newest 2024-07-11 at $6
+- **CGC 7.5**: 1 sale, newest 2025-01-01 at $10
+- **CGC Authentic**: 4 sales, newest 2026-11-29 at $7
+- **CGC Pristine 10**: 6 sales, newest 2026-09-22 at $175
 
 ## 2016 Pokémon XY Evolutions Ultra Rare M Blastoise Ex #102
 `m-blastoise-ex-evolutions-102` · checked 2026-12-23 · https://alt.xyz/itm/ebaec901-afd8-4753-88d3-86b0b7e479bb/sold, https://alt.xyz/itm/91f1b78a-ba2b-472b-b2f9-d136cc025cc8/sold
