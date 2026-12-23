@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530475 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530504 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103702,9 +103702,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-24 at $80
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Lucario Ex #75
-`m-lucario-ex-cp-4-premium-champion-pack-75` · checked 2026-12-22 · https://alt.xyz/itm/42f9b089-2c7f-460b-a7bb-6ea0213c0f9c/sold
+`m-lucario-ex-cp-4-premium-champion-pack-75` · checked 2026-12-23 · https://alt.xyz/itm/42f9b089-2c7f-460b-a7bb-6ea0213c0f9c/sold, https://alt.xyz/itm/d84ec286-7946-4036-b14b-11c35aa7f629/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $173
+- **PSA 10**: 16 sales, newest 2026-12-19 at $173
+- **PSA 9**: 8 sales, newest 2026-09-10 at $66
+- **PSA 8**: 5 sales, newest 2026-12-10 at $25
+- **PSA 6**: 1 sale, newest 2025-11-26 at $16
+- **BGS 9.5**: 1 sale, newest 2023-11-19 at $65
+- **CGC Pristine 10**: 2 sales, newest 2026-07-16 at $128
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack Mewtwo Ex #50
 `mewtwo-ex-cp-4-premium-champion-pack-50` · checked 2026-12-23 · https://alt.xyz/itm/bc376343-bf8c-4b83-af64-b47ae8700cb1/sold, https://alt.xyz/itm/8c1de666-3df6-49fc-836f-a450d997a770/sold
