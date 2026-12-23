@@ -13238,3 +13238,5 @@ manaphy-japanese-mythical-legendary-dream-shine-collection-1st-edition-12 | ONER
 greninja-break-breakpoint-reverse-holo-41 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 7 grades
 charizard-japanese-pokekyun-collection-1st-edition-5 | ONEREAD-DONE | 2026-12-23 | replaced 31 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 30 grades
 nidoking-break-evolutions-46 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 30 grades
+volcanion-ex-japanese-fever-burst-fighter-1st-edition-59 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
+terrakion-star-promo-staff-prerelease-sm205 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 14 grades
