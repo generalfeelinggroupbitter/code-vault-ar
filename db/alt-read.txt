@@ -13298,3 +13298,5 @@ magearna-ex-japanese-cruel-traitor-xy11-teal-1st-edition-55 | ONEREAD-DONE | 202
 mewtwo-ex-japanese-20th-anniversary-collection-50 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 17 grades
 magikarp-japanese-starter-pack-15 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 9 grades
 glaceon-star-promo-sm238 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 8 grades
+noctowl-break-battle-top-3-prize-216 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades
+mewtwo-ex-japanese-premium-champion-pack-cp4-52 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526835 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526880 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -111216,9 +111216,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-27 at $2,640
 
 ## 2016 Pokémon XY Noctowl Break Battle Top 3 Prize Noctowl Break #216XYP
-`noctowl-break-battle-top-3-prize-216` · checked 2026-12-22 · https://alt.xyz/itm/7bb2c97d-2911-4d8d-9f9d-9cff670b098d/sold
+`noctowl-break-battle-top-3-prize-216` · checked 2026-12-23 · https://alt.xyz/itm/7bb2c97d-2911-4d8d-9f9d-9cff670b098d/sold, https://alt.xyz/itm/c5841875-e8ed-470d-a8a9-290321815e81/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-10 at $191
+- **PSA 10**: 15 sales, newest 2026-11-10 at $191
+- **PSA 9**: 1 sale, newest 2021-10-28 at $24
 
 ## 2016 Pokémon XY Pokekyun Collection Gardevoir Ex #20
 `gardevoir-ex-pokekyun-collection-20` · checked 2026-12-23 · https://alt.xyz/itm/582b9f51-826d-47a5-9a31-b725e0dccca9/sold, https://alt.xyz/itm/dd8bfb4a-0284-4264-bbfb-56ef782b36b2/sold
@@ -112409,10 +112410,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-12-11 at $2,960
 
 ## 2016 Premium Champion Pack - Cp4 Japanese Mewtwo Ex #52
-`mewtwo-ex-japanese-premium-champion-pack-cp4-52` · checked 2026-12-22 · https://alt.xyz/itm/cd842e60-3d31-410d-8cb9-de1c96477fe1/sold
+`mewtwo-ex-japanese-premium-champion-pack-cp4-52` · checked 2026-12-23 · https://alt.xyz/itm/cd842e60-3d31-410d-8cb9-de1c96477fe1/sold, https://alt.xyz/itm/97ebe9f7-0c0d-4b94-84d7-a28f13fbd26d/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $146
-- **PSA 9**: 1 sale, newest 2026-12-03 at $210
+- **PSA 10**: 16 sales, newest 2026-12-17 at $146
+- **PSA 9**: 12 sales, newest 2026-12-03 at $210
+- **PSA 8**: 5 sales, newest 2026-08-20 at $44
+- **CGC 10**: 1 sale, newest 2025-05-17 at $52
+- **CGC 8.5**: 2 sales, newest 2026-01-07 at $35
+- **CGC 7**: 1 sale, newest 2025-05-06 at $18
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-08-05 at $188
 
 ## 2016 Star Pokémon Card Game Xy-P Black Promos Japanese Luigi Pikachu Stamp [Mario Pikachu]/(Luigi Pikachu Special Box) #295XYP
 `luigi-pikachu-stamp-mario-pikachu-luigi-pikachu-special-box-jp-star-promo-295` · checked 2026-12-23 · https://alt.xyz/itm/2c1dec69-39e7-4507-8d5a-3992ec346e08/sold, https://alt.xyz/itm/875251ef-4b6a-4b36-b597-ae82da34d29b/sold
