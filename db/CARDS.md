@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530631 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530743 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105817,9 +105817,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-06 at $125
 
 ## 2016 Pokémon XY 20th Anniversary Japanese 1st Edition Holo Nidoking #43
-`nidoking-japanese-20th-anniversary-1st-edition-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/325c4813-ee0c-478b-bbc0-b314496a2e7c/sold
+`nidoking-japanese-20th-anniversary-1st-edition-holo-43` · checked 2026-12-23 · https://alt.xyz/itm/325c4813-ee0c-478b-bbc0-b314496a2e7c/sold, https://alt.xyz/itm/f90e9e1d-0ad2-4de8-a304-cd17d237eebf/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-02 at $179
+- **PSA 10**: 16 sales, newest 2026-12-18 at $105
+- **PSA 9**: 15 sales, newest 2026-11-24 at $28
+- **PSA 8**: 16 sales, newest 2026-04-17 at $20
+- **PSA 6**: 1 sale, newest 2026-10-04 at $14
+- **PSA 5**: 3 sales, newest 2026-11-08 at $12
+- **CGC 10**: 16 sales, newest 2026-12-16 at $49
+- **CGC 9.5**: 1 sale, newest 2026-07-26 at $14
+- **CGC 9**: 7 sales, newest 2026-04-12 at $10
+- **CGC 8.5**: 3 sales, newest 2026-04-12 at $10
+- **BGS 10**: 8 sales, newest 2026-02-18 at $94
+- **BGS 9.5**: 15 sales, newest 2026-11-29 at $36
+- **BGS 9**: 3 sales, newest 2025-12-30 at $13
+- **BGS 8.5**: 1 sale, newest 2023-12-08 at $10
+- **BGS Black Label 10**: 1 sale, newest 2025-11-27 at $975
+- **CGC 6.5**: 1 sale, newest 2024-07-07 at $10
+- **CGC Authentic**: 1 sale, newest 2025-06-29 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-16 at $70
+- **SGC 9.5**: 2 sales, newest 2022-10-01 at $11
 
 ## 2016 Pokémon XY 20th Anniversary Special Pack M Slowbro Ex Surfing Pikachu Slowbro Ex #263XYP
 `slowbro-ex-20th-anniversary-special-pack-m-surfing-pikachu-263` · checked 2026-12-23 · https://alt.xyz/itm/5cc09ec0-78e5-4183-a6e8-12ff3b0381bd/sold, https://alt.xyz/itm/ef877b45-0b7e-4022-9d61-0dc44389c5e1/sold
