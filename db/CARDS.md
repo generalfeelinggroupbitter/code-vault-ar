@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521867 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521940 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103305,10 +103305,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-21 at $257
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Lugia #058
-`lugia-japanese-awakening-psychic-king-1st-edition-holo-58` · checked 2026-12-22 · https://alt.xyz/itm/0022036a-1516-4665-82de-5b50889ce1ac/sold
+`lugia-japanese-awakening-psychic-king-1st-edition-holo-58` · checked 2026-12-23 · https://alt.xyz/itm/0022036a-1516-4665-82de-5b50889ce1ac/sold, https://alt.xyz/itm/ce223ec5-f96c-430c-a281-3d110d75d788/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $248
-- **PSA 9**: 3 sales, newest 2026-10-07 at $124
+- **PSA 10**: 15 sales, newest 2026-12-15 at $248
+- **PSA 9**: 16 sales, newest 2026-12-19 at $76
+- **PSA 8**: 4 sales, newest 2026-10-01 at $55
+- **PSA 6**: 1 sale, newest 2026-08-24 at $64
+- **PSA 5**: 1 sale, newest 2024-05-19 at $4
+- **PSA 4**: 2 sales, newest 2026-07-29 at $21
+- **CGC 10**: 5 sales, newest 2026-06-01 at $110
+- **CGC 9.5**: 1 sale, newest 2026-04-21 at $55
+- **CGC 9**: 3 sales, newest 2026-09-29 at $21
+- **CGC 7**: 1 sale, newest 2026-04-19 at $10
+- **BGS 9.5**: 5 sales, newest 2026-02-12 at $91
+- **BGS 9**: 1 sale, newest 2026-02-12 at $69
+- **CGC 6.5**: 2 sales, newest 2026-10-25 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $521
+- **PSA Authentic**: 1 sale, newest 2024-08-18 at $300
+- **SGC 10**: 2 sales, newest 2024-06-21 at $25
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Holo Mew #27
 `mew-japanese-awakening-psychic-king-1st-edition-holo-27` · checked 2026-12-22 · https://alt.xyz/itm/5dbad52c-b260-4db2-9861-e8e5381dabb8/sold
@@ -104392,9 +104406,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-26 at $350
 
 ## 2016 Pokémon Premium Champion Pack Japanese Reverse Holo Rayquaza Ex #96
-`rayquaza-ex-japanese-premium-champion-pack-reverse-holo-96` · checked 2026-12-22 · https://alt.xyz/itm/965d267c-a027-4f2a-8be2-f61345645916/sold
+`rayquaza-ex-japanese-premium-champion-pack-reverse-holo-96` · checked 2026-12-23 · https://alt.xyz/itm/965d267c-a027-4f2a-8be2-f61345645916/sold, https://alt.xyz/itm/5600f3e1-4502-4a71-9d4e-eb625546f155/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $203
+- **PSA 9**: 15 sales, newest 2026-12-13 at $67
+- **PSA 8**: 2 sales, newest 2025-06-27 at $31
+- **PSA 7**: 1 sale, newest 2026-07-23 at $53
+- **CGC 10**: 6 sales, newest 2026-07-20 at $350
+- **CGC 9.5**: 2 sales, newest 2026-10-15 at $78
+- **CGC 9**: 2 sales, newest 2026-12-02 at $52
+- **BGS 9**: 1 sale, newest 2026-10-12 at $67
+- **CGC Pristine 10**: 1 sale, newest 2025-10-17 at $196
 
 ## 2016 Pokémon Premium Trainer XY Collection Promo Shauna #111a
 `shauna-premium-trainer-collection-promo-111` · checked 2026-12-23 · https://alt.xyz/itm/3c5f454e-aff5-4a13-a884-7188f1563712/sold, https://alt.xyz/itm/f70355f5-a5a7-44e1-8dfb-8b98435e6c82/sold
