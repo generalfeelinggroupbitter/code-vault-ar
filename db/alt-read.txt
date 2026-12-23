@@ -13374,3 +13374,4 @@ m-lucario-ex-cp-4-premium-champion-pack-75 | ONEREAD-DONE | 2026-12-23 | replace
 victini-jp-break-dream-shine-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 18 grades
 mega-lucario-poncho-pikachu-japanese-strong-cute-2 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 7 grades
 groudon-ex-cp-4-premium-champion-pack-72 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
+nidoking-japanese-cruel-traitor-1st-edition-22 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 10 grades

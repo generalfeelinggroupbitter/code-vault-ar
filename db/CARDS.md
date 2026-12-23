@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530603 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530631 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104303,9 +104303,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2023-10-22 at $38
 
 ## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition Nidoking #22
-`nidoking-japanese-cruel-traitor-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/e5345afd-daa9-42f2-98c4-0e6752a9940c/sold
+`nidoking-japanese-cruel-traitor-1st-edition-22` · checked 2026-12-23 · https://alt.xyz/itm/e5345afd-daa9-42f2-98c4-0e6752a9940c/sold, https://alt.xyz/itm/6413c90f-dc96-4936-8fc9-26e8bc093757/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-27 at $183
+- **PSA 10**: 16 sales, newest 2026-10-27 at $183
+- **PSA 9**: 2 sales, newest 2026-09-12 at $21
+- **CGC 10**: 7 sales, newest 2026-07-12 at $34
+- **CGC 9**: 3 sales, newest 2025-05-04 at $10
+- **CGC 8.5**: 1 sale, newest 2026-01-30 at $13
+- **CGC 7**: 2 sales, newest 2026-02-03 at $12
+- **BGS 9**: 1 sale, newest 2026-10-05 at $45
+- **CGC Pristine 10**: 1 sale, newest 2024-12-01 at $31
 
 ## 2016 Pokémon Japanese XY Cruel Traitor Full Art/Gardevoir Ex-Secret #59
 `full-art-gardevoir-ex-secret-japanese-cruel-traitor-59` · checked 2026-12-23 · https://alt.xyz/itm/a5fa3ed9-3ff2-4ebe-b950-228cb91c356d/sold, https://alt.xyz/itm/28fa0156-33af-4155-aecd-32b365777834/sold
