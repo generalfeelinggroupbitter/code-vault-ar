@@ -85,6 +85,38 @@ SKIP |= {
     "mareep-legend-promo-8", "phanpy-japanese-hgss-campaign-promo-holo-9", "totodile-japanese-legend-promo-holo-7",   # HGSS campaign promos saved twice
     "michina-temple-dpt-series-promo-44",         # copy of michina-temple-japanese-advent-of-arceus-promo-holo-44
 }
+# 23 Dec 2026 deep dive (claude/picks-deep-dive-2026-12-23.md): new files from the 2016 and promo sweeps
+# (a) two DIFFERENT cards holding the same sales and the same PSA 10 count: which file is right is unknown, so both are out
+SKIP |= {
+    "gyarados-holo-123", "gyarados-ex-breakpoint-123",                         # HGSS Gyarados vs BREAKpoint Gyarados EX: 26 shared sales, PSA 10 pop 1541/1544
+    "azumarill-neo-genesis-unlimited-holo-2", "azumarill-holo-2",              # Neo Genesis vs HGSS Azumarill #2: 21 shared sales, both PSA 10 pop 15
+    "blaine-s-arcanine-gym-challenge-unlimited-holo-1", "arcanine-holo-1",     # Gym Challenge Blaine's Arcanine vs HGSS Arcanine #1: 22 shared, both pop 61
+    "m-venusaur-ex-2", "m-venusaur-ex-evolutions-2",                           # XY vs Evolutions M Venusaur EX #2: 24 shared, both pop 2,682
+    "pikachu-japanese-promo-99", "cosplay-pikachu-japanese-illustration-collection-promo-99", "pikachu-japanese-promo",   # 2008 Yokohama Pikachu #99, 2014 Cosplay Pikachu #99, Charizard Y business card Pikachu: ~30 shared, pop ~1,427
+    "pikachu-japanese-promo-151", "pretend-gyarados-pikachu-japanese-special-box-promo-holo-151",   # Card Game Classroom Pikachu vs Pretend Gyarados Pikachu #151: 27 shared, pop 2,455
+    "warm-pikachu-japanese-promo-95", "pikachu-japanese-promo-holo-95",        # Uniqlo Warm Pikachu vs Spring Battle Road Pikachu #95: 30 shared, pop 240
+    "houndoom-japanese-sp-1st-edition-10", "m-houndoom-ex-japanese-red-flash-1st-edition-10",   # 2008 SP half deck Houndoom vs 2015 Red Flash M Houndoom EX: 29 shared
+    "diancie-japanese-promo-92", "diancie-ex-japanese-promo-92",               # Diancie vs Diancie EX #092 XY-P: all 20 sales shared
+    "yveltal-japanese-collection-63", "yveltal-japanese-collection-first-63",  # Collection Y unlimited vs 1st Edition: all 30 sales and pop 244 the same
+    "m-blastoise-ex-japanese-collection-15", "m-blastoise-ex-japanese-collection-first-15",   # Collection Y unlimited vs 1st Edition: all 28 sales the same
+    "gyarados-ancient-origins-cosmos-holo-21", "gyarados-ancient-origins-holo-21",   # cosmos vs regular holo: all 31 sales and pop 152 the same
+    "nidoking-evolutions-promo-prerelease-45",                                 # prerelease file holds 2 PSA 10 sales ($2,400) at the regular holo's price, between its own ~$600 ones
+}
+# (b) the same card saved twice: the copy is out, the file with more sales stays
+SKIP |= {
+    "mega-tokyos-pikachu-japanese-promo-98",            # copy of mega-tokyo-pikachu-xy-promo-center-98
+    "poncho-wearing-pikachu-japanese-promo-203", "poncho-wearing-pikachu-japanese-promo",   # copies of poncho-wearing-pikachu-mega-campaign-promo-center-203
+    "pikachu-japanese-promo-229",                       # copy of 15th-anniversary-full-art-pikachu-bw-promo-center-229
+    "mewtwo-ex-star-promo-xy125",                       # copy of mewtwo-ex-promo-xy125
+    "pikachu-ex-star-promo-xy124",                      # copy of pikachu-ex-star-red-blue-collection-promo-xy124
+    "giratina-star-promo-holo-bw74",                    # copy of giratina-star-promo-bw74
+    "gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo",   # copy of gliscor-lv-x-japanese-heatran-half-deck-1st-edition-holo
+    "pikachu-japanese-promo-64",                        # copy of pikachu-japanese-break-promo-64
+    "sapporos-pikachu-japanese-promo-5",                # copy of sapporo-pikachu-sm-promo-center-5
+    "m-gengar-ex-japanese-promo-79",                    # copy of m-gengar-ex-xy-promo-center-79
+    "charizard-japanese-ex-battle-boost-11",            # copy of charizard-japanese-ex-battle-boost-holo-11 (same Alt link)
+    "shaymin-ex-japanese-6-emerald-break-87",           # copy of shaymin-ex-japanese-emerald-break-xy6-holo-87 (same Alt link)
+}
 VINTAGE_UNTIL = 2007          # owner: vintage and modern are two different spectrums
 
 
