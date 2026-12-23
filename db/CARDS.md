@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 524280 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 524341 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103495,7 +103495,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-25 at $120
 
 ## 2016 Pokémon Center Online Pikachu Thank You Card Charizard/Pikachu
-`charizard-pikachu-center-online-thank-you-card` · checked 2026-12-22 · https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold
+`charizard-pikachu-center-online-thank-you-card` · checked 2026-12-23 · https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold, https://alt.xyz/itm/c2289c7f-e7e3-4b1f-b6d7-57a3f1e34cc8/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-29 at $202
 
@@ -112032,9 +112032,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-14 at $224
 
 ## 2016 Steam Siege English Magearna Ex #75
-`magearna-ex-steam-siege-75` · checked 2026-12-22 · https://alt.xyz/itm/77100a07-d3f7-45d6-a6f3-412b90c7c51e/sold
+`magearna-ex-steam-siege-75` · checked 2026-12-23 · https://alt.xyz/itm/77100a07-d3f7-45d6-a6f3-412b90c7c51e/sold, https://alt.xyz/itm/3b2551a0-c000-43b3-bef5-a3d1c662f01f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $350
+- **PSA 10**: 16 sales, newest 2026-11-14 at $350
+- **PSA 9**: 16 sales, newest 2026-12-05 at $30
+- **PSA 8**: 8 sales, newest 2026-06-29 at $6
+- **PSA 5**: 2 sales, newest 2026-02-25 at $15
+- **PSA 3**: 1 sale, newest 2026-07-15 at $14
+- **PSA 1**: 1 sale, newest 2026-06-22 at $31
+- **CGC 10**: 2 sales, newest 2026-09-22 at $36
+- **CGC 9.5**: 3 sales, newest 2026-06-17 at $14
+- **CGC 9**: 4 sales, newest 2026-10-27 at $15
+- **BGS 9.5**: 1 sale, newest 2022-12-16 at $20
+- **CGC 3**: 1 sale, newest 2025-11-23 at $8
+- **CGC 6.5**: 1 sale, newest 2024-11-17 at $3
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $10
+- **CGC Authentic**: 5 sales, newest 2026-10-22 at $6
 
 ## 2016 Strong?Cute Pikachu 2 - Japanese Pokémon Center Purchase Mega Lucario Poncho Pikachu
 `mega-lucario-poncho-pikachu-japanese-strong-cute-2` · checked 2026-12-22 · https://alt.xyz/itm/e87e337d-bfb5-4645-9059-d2c06ed6cebe/sold

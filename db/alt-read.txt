@@ -13252,3 +13252,5 @@ m-mewtwo-ex-japanese-premium-champion-pack-51 | ONEREAD-DONE | 2026-12-23 | repl
 mewtwo-japanese-20th-anniversary-collection-1st-edition-holo-49 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 28 grades
 m-rayquaza-ex-japanese-premium-champion-pack-97 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
 charizard-ex-japanese-starter-pack-10 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 22 grades
+charizard-pikachu-center-online-thank-you-card | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 2 grades
+magearna-ex-steam-siege-75 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 29 grades

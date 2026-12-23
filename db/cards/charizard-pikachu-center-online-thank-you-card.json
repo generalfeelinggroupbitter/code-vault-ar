@@ -31,8 +31,19 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold"
+  "https://alt.xyz/itm/bc747eae-ead5-410e-94dc-b30bf70b7f49/sold",
+  "https://alt.xyz/itm/c2289c7f-e7e3-4b1f-b6d7-57a3f1e34cc8/sold"
  ],
  "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
- "asOf": "2026-12-22"
+ "asOf": "2026-12-23",
+ "pop": [
+  [
+   "PSA 10",
+   3
+  ],
+  [
+   "PSA 8",
+   1
+  ]
+ ]
 }
