@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531977 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 532097 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103257,9 +103257,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-09-28 at $210
 
 ## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Snorunt #8
-`snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8` · checked 2026-12-22 · https://alt.xyz/itm/dc400017-1d55-4eeb-adb4-9ebebf93871f/sold
+`snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8` · checked 2026-12-23 · https://alt.xyz/itm/dc400017-1d55-4eeb-adb4-9ebebf93871f/sold, https://alt.xyz/itm/af669204-412f-4c17-9157-3ae1252670d3/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-27 at $131
+- **PSA 10**: 14 sales, newest 2026-12-16 at $66
+- **PSA 9**: 16 sales, newest 2026-12-20 at $19
+- **PSA 8**: 2 sales, newest 2026-11-13 at $22
+- **PSA 6**: 1 sale, newest 2026-05-05 at $14
+- **PSA 5**: 1 sale, newest 2024-07-05 at $11
+- **PSA 3**: 1 sale, newest 2026-07-23 at $14
+- **CGC 10**: 13 sales, newest 2026-06-07 at $38
+- **CGC 9**: 5 sales, newest 2026-12-22 at $20
+- **CGC 8**: 2 sales, newest 2026-03-22 at $7
+- **BGS 9.5**: 1 sale, newest 2024-04-14 at $19
+- **CGC Pristine 10**: 7 sales, newest 2026-06-02 at $100
 
 ## 2016 Pokemo XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #026
 `sylveon-ex-japanese-pokemo-pokekyun-collection-1st-edition-26` · checked 2026-12-23 · https://alt.xyz/itm/8e0b9cd7-2325-4138-964c-7cd422828432/sold, https://alt.xyz/itm/d8851be1-73c4-434d-bae8-051974ded684/sold
@@ -105835,9 +105845,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $348
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Arcanine #18
-`arcanine-japanese-20th-anniversary-collection-18` · checked 2026-12-22 · https://alt.xyz/itm/5eabfa43-84f6-4a4a-8208-eee2089c2516/sold
+`arcanine-japanese-20th-anniversary-collection-18` · checked 2026-12-23 · https://alt.xyz/itm/5eabfa43-84f6-4a4a-8208-eee2089c2516/sold, https://alt.xyz/itm/de7703bf-3887-4ab9-8cbf-94226b81318d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $128
+- **PSA 10**: 16 sales, newest 2026-12-20 at $60
+- **PSA 9**: 6 sales, newest 2026-12-12 at $25
+- **PSA 8**: 2 sales, newest 2026-11-23 at $19
+- **CGC 10**: 16 sales, newest 2026-11-01 at $17
+- **CGC 9.5**: 1 sale, newest 2024-06-25 at $5
+- **CGC 9**: 5 sales, newest 2026-08-17 at $10
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $7
+- **BGS 10**: 2 sales, newest 2024-11-21 at $40
+- **BGS 9.5**: 1 sale, newest 2024-05-09 at $25
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $8
+- **CGC Pristine 10**: 13 sales, newest 2026-11-15 at $28
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Dragonite Ex #098
 `dragonite-ex-japanese-20th-anniversary-collection-98` · checked 2026-12-23 · https://alt.xyz/itm/51135669-eb51-40ba-aa5b-38259e3ece4c/sold, https://alt.xyz/itm/b06dae91-d447-4d4c-af8d-f1e48490af1b/sold

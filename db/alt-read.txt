@@ -13399,3 +13399,5 @@ beedrill-spirit-link-japanese-break-premium-champion-pack-113 | ONEREAD-DONE | 2
 moltres-japanese-awakening-psychic-king-1st-edition-8 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
 blastoise-ex-japanese-starter-pack-73 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
 froslass-japanese-break-pokekyun-collection-1st-edition-9 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 16 grades
+snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 17 grades
+arcanine-japanese-20th-anniversary-collection-18 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 13 grades
