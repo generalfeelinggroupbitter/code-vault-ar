@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530139 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530243 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105596,10 +105596,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2024-12-02 at $14
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Zapdos #40
-`zapdos-japanese-20th-anniversary-collection-1st-edition-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/37debcec-0b13-4386-9ed0-7fb181faf84c/sold
+`zapdos-japanese-20th-anniversary-collection-1st-edition-holo-40` · checked 2026-12-23 · https://alt.xyz/itm/37debcec-0b13-4386-9ed0-7fb181faf84c/sold, https://alt.xyz/itm/e1411872-e0a1-4b5a-862c-7673ddb3e524/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-07 at $124
-- **BGS 10**: 1 sale, newest 2026-11-08 at $200
+- **PSA 10**: 15 sales, newest 2026-12-13 at $85
+- **PSA 9**: 15 sales, newest 2026-12-10 at $34
+- **PSA 8**: 8 sales, newest 2026-08-29 at $29
+- **PSA 7**: 5 sales, newest 2026-10-14 at $18
+- **PSA 6**: 4 sales, newest 2026-10-25 at $21
+- **CGC 10**: 14 sales, newest 2026-12-16 at $70
+- **CGC 9.5**: 1 sale, newest 2024-09-07 at $12
+- **CGC 9**: 6 sales, newest 2026-10-08 at $40
+- **CGC 8.5**: 6 sales, newest 2026-11-29 at $17
+- **CGC 8**: 1 sale, newest 2025-08-23 at $11
+- **BGS 10**: 11 sales, newest 2026-11-08 at $200
+- **BGS 9.5**: 15 sales, newest 2026-12-02 at $85
+- **BGS 9**: 2 sales, newest 2024-05-23 at $18
+- **CGC 7.5**: 1 sale, newest 2026-08-27 at $28
+- **CGC Authentic**: 1 sale, newest 2025-06-29 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-16 at $75
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition M Charizard Ex #013
 `m-charizard-ex-japanese-20th-anniversary-collection-1st-edition-13` · checked 2026-12-23 · https://alt.xyz/itm/bb276937-2e14-4514-988b-dcd3b17cf316/sold, https://alt.xyz/itm/9c38e21a-fa9e-45d9-8e5d-430a156f1445/sold

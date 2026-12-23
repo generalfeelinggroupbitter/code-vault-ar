@@ -13366,3 +13366,4 @@ starmie-break-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-30 | ONER
 necrozma-star-promo-staff-prerelease-sm204 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
 clefairy-japanese-20th-anniversary-collection-1st-edition-holo-61 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 117 from Alt; pop 20 grades
 venusaur-ex-evolutions-1 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 200 from Alt; pop 38 grades
+zapdos-japanese-20th-anniversary-collection-1st-edition-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 21 grades
