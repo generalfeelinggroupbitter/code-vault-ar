@@ -13292,3 +13292,5 @@ chandelure-japanese-fever-burst-fighter-1st-edition-27 | ONEREAD-DONE | 2026-12-
 charizard-spirit-link-japanese-expansion-pack-20th-anniversary-1st-edition-83 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 18 grades
 brocks-guts-japanese-20th-anniversary-collection-1st-edition-100 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 16 grades
 arcanine-holo-japanese-collection-holo-10 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades
+volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 7 grades
+m-blastoise-ex-japanese-starter-pack-20th-74 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 13 grades

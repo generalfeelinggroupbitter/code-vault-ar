@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 526657 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526694 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103122,9 +103122,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-16 at $124
 
 ## 2016 Fever-Burst Fighter - Xy11 (Purple) Japanese Super Rare Holo Volcanion Ex #55
-`volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55` · checked 2026-12-22 · https://alt.xyz/itm/8156c805-2d34-4784-a3e6-355df508f2c3/sold
+`volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55` · checked 2026-12-23 · https://alt.xyz/itm/8156c805-2d34-4784-a3e6-355df508f2c3/sold, https://alt.xyz/itm/2ac38cbf-6ad0-4595-ba67-30c9b6dcba1c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $260
+- **PSA 10**: 15 sales, newest 2026-11-01 at $267
+- **PSA 9**: 6 sales, newest 2026-09-27 at $82
+- **PSA 8**: 2 sales, newest 2026-11-06 at $75
+- **CGC 9**: 1 sale, newest 2025-10-12 at $19
 
 ## 2016 Generations English Blastoise Ex #17
 `blastoise-ex-generations-17` · checked 2026-12-23 · https://alt.xyz/itm/695cf3d0-05a2-4581-b6f5-089983283fd2/sold, https://alt.xyz/itm/fc594cd8-43a1-44a5-a688-404dd92369c2/sold
@@ -112409,9 +112412,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 6 sales, newest 2026-10-25 at $4,920
 
 ## 2016 Starter Pack - 20th Japanese M Blastoise Ex #74
-`m-blastoise-ex-japanese-starter-pack-20th-74` · checked 2026-12-22 · https://alt.xyz/itm/5841455c-2845-4d98-8806-a7bcc1a938be/sold
+`m-blastoise-ex-japanese-starter-pack-20th-74` · checked 2026-12-23 · https://alt.xyz/itm/5841455c-2845-4d98-8806-a7bcc1a938be/sold, https://alt.xyz/itm/78be4a6c-b926-4c61-8411-e62b70391ab4/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $224
+- **PSA 10**: 14 sales, newest 2026-11-14 at $224
+- **PSA 9**: 3 sales, newest 2026-11-09 at $89
+- **PSA 6**: 1 sale, newest 2026-05-23 at $69
+- **CGC 10**: 1 sale, newest 2026-04-27 at $90
+- **CGC 9**: 1 sale, newest 2026-03-23 at $51
+- **CGC Pristine 10**: 1 sale, newest 2023-11-12 at $61
 
 ## 2016 Steam Siege English Magearna Ex #75
 `magearna-ex-steam-siege-75` · checked 2026-12-23 · https://alt.xyz/itm/77100a07-d3f7-45d6-a6f3-412b90c7c51e/sold, https://alt.xyz/itm/3b2551a0-c000-43b3-bef5-a3d1c662f01f/sold
