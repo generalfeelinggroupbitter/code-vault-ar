@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 522217 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 522288 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -111568,10 +111568,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2024-03-08 at $15
 
 ## 2016 Pokémon XY Steam Siege Talonflame Break #21
-`talonflame-break-steam-siege-21` · checked 2026-12-22 · https://alt.xyz/itm/337d8a79-935b-4d46-a658-c830219ec3f6/sold
+`talonflame-break-steam-siege-21` · checked 2026-12-23 · https://alt.xyz/itm/337d8a79-935b-4d46-a658-c830219ec3f6/sold, https://alt.xyz/itm/620919e2-032f-4afe-a16f-6857fff93337/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-19 at $450
-- **CGC 10**: 1 sale, newest 2026-10-16 at $249
+- **PSA 10**: 15 sales, newest 2026-12-19 at $450
+- **PSA 9**: 15 sales, newest 2026-11-06 at $45
+- **PSA 8**: 10 sales, newest 2026-08-20 at $11
+- **PSA 7**: 1 sale, newest 2026-10-19 at $23
+- **PSA 6**: 2 sales, newest 2025-09-16 at $12
+- **PSA 5**: 1 sale, newest 2025-02-09 at $12
+- **CGC 10**: 9 sales, newest 2026-12-16 at $103
+- **CGC 9.5**: 1 sale, newest 2026-10-12 at $30
+- **CGC 9**: 1 sale, newest 2026-05-03 at $8
+- **CGC 8.5**: 4 sales, newest 2026-08-23 at $12
+- **CGC 8**: 1 sale, newest 2026-08-09 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $203
 
 ## 2016 Pokémon XY Steam Siege Volcanion Ex #107
 `volcanion-ex-steam-siege-107` · checked 2026-12-23 · https://alt.xyz/itm/ce9c047f-a353-4598-bfe8-9bf4196121cd/sold, https://alt.xyz/itm/afec1ebe-2e24-4a3c-a14f-4bb67fd854a5/sold
@@ -111751,9 +111761,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-19 at $225
 
 ## 2016 XY & XY Break Promo Japanese September 2016 Corocoro Ichiban! Salamence #253
-`salamence-japanese-break-promo-253` · checked 2026-12-22 · https://alt.xyz/itm/58daddb0-d093-4486-83b9-c1a25af90406/sold
+`salamence-japanese-break-promo-253` · checked 2026-12-23 · https://alt.xyz/itm/58daddb0-d093-4486-83b9-c1a25af90406/sold, https://alt.xyz/itm/c9af3486-6b5e-4249-808a-98f476f500b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $450
+- **PSA 10**: 16 sales, newest 2026-10-30 at $450
+- **PSA 9**: 4 sales, newest 2026-12-20 at $46
+- **CGC 10**: 1 sale, newest 2025-12-14 at $31
 
 ## 2016 XY & XY Break Promo Japanese World Hobby Fair Winter 2016 Ash-Greninja Ex #218
 `ash-greninja-ex-japanese-break-promo-218` · checked 2026-12-23 · https://alt.xyz/itm/0c37f0d7-7da1-4006-ac23-4037aee83371/sold, https://alt.xyz/itm/cb9202a6-8268-42ee-97fd-396ec8c2b474/sold
