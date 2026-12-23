@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 531634 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 531789 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105618,10 +105618,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-19 at $80
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Machamp #57
-`machamp-japanese-20th-anniversary-collection-1st-edition-holo-57` · checked 2026-12-22 · https://alt.xyz/itm/3b9ed40c-49e6-4ad5-8c8b-dfdd65762559/sold
+`machamp-japanese-20th-anniversary-collection-1st-edition-holo-57` · checked 2026-12-23 · https://alt.xyz/itm/3b9ed40c-49e6-4ad5-8c8b-dfdd65762559/sold, https://alt.xyz/itm/c1fe534e-7cbf-44ab-93c7-997e6e8babe3/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $115
-- **BGS 10**: 1 sale, newest 2026-10-14 at $150
+- **PSA 10**: 14 sales, newest 2026-12-12 at $115
+- **PSA 9**: 13 sales, newest 2026-11-22 at $43
+- **PSA 8**: 13 sales, newest 2026-10-09 at $41
+- **PSA 7**: 2 sales, newest 2025-05-31 at $9
+- **PSA 6**: 1 sale, newest 2026-05-07 at $7
+- **PSA 5**: 2 sales, newest 2026-11-11 at $13
+- **CGC 10**: 15 sales, newest 2026-12-16 at $50
+- **CGC 9**: 7 sales, newest 2026-07-26 at $13
+- **CGC 8**: 1 sale, newest 2025-07-17 at $11
+- **BGS 10**: 10 sales, newest 2026-10-14 at $150
+- **BGS 9.5**: 15 sales, newest 2026-11-16 at $19
+- **BGS 9**: 3 sales, newest 2026-02-18 at $13
+- **BGS Black Label 10**: 1 sale, newest 2021-03-21 at $575
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $83
+- **CGC Pristine 10**: 15 sales, newest 2026-12-17 at $125
+- **PSA 8.5**: 1 sale, newest 2021-07-16 at $25
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Mewtwo #49
 `mewtwo-japanese-20th-anniversary-collection-1st-edition-holo-49` · checked 2026-12-23 · https://alt.xyz/itm/85ed4978-e516-45f5-bb6a-1ffa776519f5/sold, https://alt.xyz/itm/4be486ab-3f1f-4c0e-8b5d-1f0187e4093d/sold
@@ -113328,9 +113342,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-29 at $63
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Xerneas #032
-`xerneas-japanese-break-mythical-legendary-dream-shine-collection-32` · checked 2026-12-22 · https://alt.xyz/itm/43a108fe-26fc-41ce-964d-2151ca730e8a/sold
+`xerneas-japanese-break-mythical-legendary-dream-shine-collection-32` · checked 2026-12-23 · https://alt.xyz/itm/43a108fe-26fc-41ce-964d-2151ca730e8a/sold, https://alt.xyz/itm/9d107737-0472-44a3-8053-c01569096060/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-15 at $150
+- **PSA 10**: 16 sales, newest 2026-11-29 at $65
+- **PSA 9**: 7 sales, newest 2026-05-13 at $36
+- **PSA 5**: 2 sales, newest 2026-05-20 at $10
+- **CGC 10**: 7 sales, newest 2026-10-18 at $19
+- **CGC 9**: 3 sales, newest 2026-08-30 at $8
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-10-31 at $60
 
 ## 2016 XY Break Pokekyun Collection 1st Edition Japanese Gulpin #14
 `gulpin-japanese-break-pokekyun-collection-1st-edition-14` · checked 2026-12-23 · https://alt.xyz/itm/dd4f04f9-f9f0-414a-9ca1-731f77faaa30/sold, https://alt.xyz/itm/47abb7d7-1434-478e-837e-bae44b2dbfed/sold

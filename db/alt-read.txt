@@ -13391,3 +13391,5 @@ swirlix-japanese-break-pokekyun-collection-1st-edition-23 | ONEREAD-DONE | 2026-
 solgaleo-gx-japanese-collection-40 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades
 jirachi-japanese-mythical-legendary-dream-shine-collection-1st-edition-holo-26 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 14 grades
 mega-pidgeot-ex-evolutions-65 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 34 grades
+machamp-japanese-20th-anniversary-collection-1st-edition-holo-57 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 23 grades
+xerneas-japanese-break-mythical-legendary-dream-shine-collection-32 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 12 grades
