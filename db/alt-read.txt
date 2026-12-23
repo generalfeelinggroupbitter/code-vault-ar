@@ -13206,3 +13206,5 @@ pidgeot-spirit-link-evolutions-reverse-holo-81 | ONEREAD-DONE | 2026-12-23 | rep
 venusaur-spirit-link-evolutions-reverse-holo-89 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 21 grades
 espeon-gx-japanese-collection-68 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
 starmie-break-32 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 29 grades
+pikachu-star-shining-legends-premium-powers-collection-promo-holo-sm81 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 117 from Alt; pop 28 grades
+altaria-ex-japanese-awakening-psychic-king-xy10-1st-edition-86 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 9 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 521622 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 521738 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102889,9 +102889,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-29 at $156
 
 ## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition Super Rare Altaria Ex #86
-`altaria-ex-japanese-awakening-psychic-king-xy10-1st-edition-86` · checked 2026-12-22 · https://alt.xyz/itm/8dfddee5-e99f-4302-9127-43ca0d7c62d8/sold
+`altaria-ex-japanese-awakening-psychic-king-xy10-1st-edition-86` · checked 2026-12-23 · https://alt.xyz/itm/8dfddee5-e99f-4302-9127-43ca0d7c62d8/sold, https://alt.xyz/itm/e043a892-31f6-427d-9450-440cc1033f19/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $394
+- **PSA 10**: 14 sales, newest 2026-12-06 at $394
+- **PSA 9**: 4 sales, newest 2026-12-13 at $78
 
 ## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition Super Rare Kingdra Ex #85
 `kingdra-ex-japanese-awakening-psychic-king-xy10-1st-edition-85` · checked 2026-12-23 · https://alt.xyz/itm/60c84ba6-7195-4a67-ad7f-3255c66ef627/sold, https://alt.xyz/itm/f0e461bc-54db-42b3-b51b-c6cc0acc7d0d/sold
@@ -104624,12 +104625,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-07-01 at $20
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Shining Legends Premium Powers Collection Holo Pikachu #SM81
-`pikachu-star-shining-legends-premium-powers-collection-promo-holo-sm81` · checked 2026-12-22 · https://alt.xyz/itm/350d9bb4-4715-4741-821a-75fbf65af568/sold
+`pikachu-star-shining-legends-premium-powers-collection-promo-holo-sm81` · checked 2026-12-23 · https://alt.xyz/itm/350d9bb4-4715-4741-821a-75fbf65af568/sold, https://alt.xyz/itm/e572363c-e8b0-4e79-9a9d-66ab3b8d566f/sold
 
-- **PSA 9**: 10 sales, newest 2026-12-06 at $225
-- **PSA 8**: 4 sales, newest 2026-11-10 at $200
-- **CGC 9.5**: 1 sale, newest 2026-10-12 at $500
-- **CGC 9**: 1 sale, newest 2026-11-15 at $181
+- **PSA 10**: 13 sales, newest 2026-09-17 at $7,000
+- **PSA 9**: 15 sales, newest 2026-12-06 at $225
+- **PSA 8**: 15 sales, newest 2026-12-19 at $81
+- **PSA 7**: 16 sales, newest 2026-10-29 at $72
+- **PSA 6**: 10 sales, newest 2026-12-14 at $47
+- **PSA 5**: 4 sales, newest 2024-06-05 at $12
+- **CGC 9.5**: 2 sales, newest 2026-10-12 at $500
+- **CGC 9**: 2 sales, newest 2026-11-15 at $181
+- **CGC 8.5**: 9 sales, newest 2026-08-23 at $37
+- **CGC 8**: 6 sales, newest 2026-12-02 at $46
+- **BGS 9**: 9 sales, newest 2025-06-28 at $40
+- **BGS 8.5**: 2 sales, newest 2024-03-10 at $14
+- **BGS 8**: 2 sales, newest 2023-10-17 at $22
+- **CGC 5.5**: 2 sales, newest 2026-11-08 at $17
+- **CGC 7.5**: 3 sales, newest 2026-06-14 at $19
+- **CGC Authentic**: 6 sales, newest 2026-11-24 at $30
+- **PSA Authentic**: 1 sale, newest 2026-11-24 at $500
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Unified Minds Prerelease Staff Necrozma #SM204
 `necrozma-star-promo-staff-prerelease-sm204` · checked 2026-12-22 · https://alt.xyz/itm/2269102a-06d0-4996-9d3d-d02e7efc880d/sold
