@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530243 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530268 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103666,9 +103666,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-04-12 at $8
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Beedrill Ex #2
-`m-beedrill-ex-cp-4-premium-champion-pack-2` · checked 2026-12-22 · https://alt.xyz/itm/e84e4dcb-93e1-49c4-9db4-797b65c4d952/sold
+`m-beedrill-ex-cp-4-premium-champion-pack-2` · checked 2026-12-23 · https://alt.xyz/itm/e84e4dcb-93e1-49c4-9db4-797b65c4d952/sold, https://alt.xyz/itm/3dab34cd-ecbe-4347-bbb2-356a6bd2acdd/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $201
+- **PSA 10**: 16 sales, newest 2026-12-20 at $95
+- **PSA 9**: 5 sales, newest 2026-05-25 at $87
+- **PSA 8**: 1 sale, newest 2026-01-18 at $39
+- **PSA 7**: 2 sales, newest 2026-07-16 at $13
+- **PSA 6**: 1 sale, newest 2026-02-04 at $29
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $88
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack M Gengar Ex #49
 `m-gengar-ex-cp-4-premium-champion-pack-49` · checked 2026-12-23 · https://alt.xyz/itm/11110aa6-0d62-4a1c-875e-606f7e4de6e1/sold, https://alt.xyz/itm/35234abd-4e10-425c-8f3c-6fb803709bc0/sold
