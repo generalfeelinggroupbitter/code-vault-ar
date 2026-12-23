@@ -13371,3 +13371,4 @@ m-beedrill-ex-cp-4-premium-champion-pack-2 | ONEREAD-DONE | 2026-12-23 | replace
 yveltal-japanese-pokekyun-collection-1st-edition-18 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 13 grades
 pidgeot-ex-evolutions-64 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 186 from Alt; pop 32 grades
 m-lucario-ex-cp-4-premium-champion-pack-75 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 13 grades
+victini-jp-break-dream-shine-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 18 grades

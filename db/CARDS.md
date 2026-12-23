@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530504 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530574 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107083,9 +107083,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-06-02 at $350
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Victini #006
-`victini-jp-break-dream-shine-1st-edition-holo-6` · checked 2026-12-22 · https://alt.xyz/itm/e9d4d32a-8b7c-44d2-9fb1-35dab302d2ad/sold
+`victini-jp-break-dream-shine-1st-edition-holo-6` · checked 2026-12-23 · https://alt.xyz/itm/e9d4d32a-8b7c-44d2-9fb1-35dab302d2ad/sold, https://alt.xyz/itm/0ebd2f7d-0fbc-45dc-91dd-64964780d1de/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-07 at $133
+- **PSA 10**: 15 sales, newest 2026-12-19 at $85
+- **PSA 9**: 13 sales, newest 2026-11-13 at $20
+- **PSA 8**: 7 sales, newest 2026-10-29 at $32
+- **CGC 10**: 16 sales, newest 2026-10-09 at $33
+- **CGC 9.5**: 2 sales, newest 2026-03-15 at $8
+- **CGC 9**: 9 sales, newest 2026-11-11 at $11
+- **CGC 8.5**: 2 sales, newest 2026-07-23 at $8
+- **BGS 10**: 2 sales, newest 2025-12-08 at $60
+- **CGC Pristine 10**: 13 sales, newest 2026-12-05 at $46
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Jirachi #027
 `jirachi-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-27` · checked 2026-12-23 · https://alt.xyz/itm/1c94481d-1264-4ce3-920f-47f3b813409a/sold, https://alt.xyz/itm/fac1805f-fb9a-4dce-9c8e-e5f98a8c9d6e/sold
