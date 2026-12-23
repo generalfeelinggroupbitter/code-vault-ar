@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530748 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530765 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -113082,9 +113082,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-11-29 at $52
 
 ## 2016 XY & XY Break Promo Japanese Double Mega Break Set: M Aerodactyl-Ex + M Mawile-Ex + Luxra M Mawile Ex #186
-`m-mawile-ex-japanese-break-promo-186` · checked 2026-12-22 · https://alt.xyz/itm/4a805cb4-2646-435f-ba69-21b592b9b9eb/sold
+`m-mawile-ex-japanese-break-promo-186` · checked 2026-12-23 · https://alt.xyz/itm/4a805cb4-2646-435f-ba69-21b592b9b9eb/sold, https://alt.xyz/itm/0705d6d3-2aa1-4600-88f5-387593e36241/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-01 at $121
+- **PSA 10**: 16 sales, newest 2026-12-19 at $46
+- **PSA 9**: 3 sales, newest 2025-11-26 at $45
+- **PSA 8**: 1 sale, newest 2025-09-06 at $37
+- **CGC 10**: 2 sales, newest 2026-03-08 at $35
+- **CGC 8**: 1 sale, newest 2026-10-11 at $14
 
 ## 2016 XY & XY Break Promo Japanese Gym Karen Night Battle Prize Karen #256
 `karen-japanese-break-promo-256` · checked 2026-12-23 · https://alt.xyz/itm/da6f0a40-2d3c-4ca3-8e3d-32e809b87334/sold, https://alt.xyz/itm/586de87d-7210-46e4-a793-bf133a418181/sold
