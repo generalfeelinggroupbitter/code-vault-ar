@@ -13320,3 +13320,5 @@ charizard-ex-japanese-expansion-20th-anniversary-collection-1st-edition-holo-12 
 m-altaria-ex-japanese-awakening-psychic-king-1st-edition-84 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades
 diancie-generations-holo-rc22 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 26 grades
 all-night-party-breakpoint-96 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 26 grades
+mewtwo-ex-cp-4-premium-champion-pack-50 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades
+mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades

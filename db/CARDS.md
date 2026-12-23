@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 527757 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 527820 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103653,9 +103653,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-19 at $173
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack Mewtwo Ex #50
-`mewtwo-ex-cp-4-premium-champion-pack-50` · checked 2026-12-22 · https://alt.xyz/itm/bc376343-bf8c-4b83-af64-b47ae8700cb1/sold
+`mewtwo-ex-cp-4-premium-champion-pack-50` · checked 2026-12-23 · https://alt.xyz/itm/bc376343-bf8c-4b83-af64-b47ae8700cb1/sold, https://alt.xyz/itm/8c1de666-3df6-49fc-836f-a450d997a770/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $260
+- **PSA 10**: 15 sales, newest 2026-10-29 at $260
+- **PSA 9**: 13 sales, newest 2026-09-13 at $21
+- **PSA 8**: 1 sale, newest 2022-12-25 at $24
+- **PSA 7**: 1 sale, newest 2023-08-27 at $11
+- **PSA 4**: 1 sale, newest 2026-02-11 at $11
+- **CGC 10**: 4 sales, newest 2026-06-28 at $62
+- **CGC 9.5**: 3 sales, newest 2026-11-15 at $6
+- **CGC 9**: 3 sales, newest 2026-11-22 at $19
+- **CGC 8.5**: 1 sale, newest 2025-09-21 at $25
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $21
+- **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $170
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Azumarill #37
 `azumarill-japanese-cruel-traitor-1st-edition-37` · checked 2026-12-23 · https://alt.xyz/itm/3ebc6449-08ac-4c59-addc-65fb7fbddb0f/sold, https://alt.xyz/itm/3e52af14-20a8-46ef-92b3-b7eef59de3c4/sold
@@ -105497,9 +105507,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-12-09 at $40
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Mega Blastoise Ex #22
-`mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/c4770811-8b2c-406e-a2a8-a491c7be548f/sold
+`mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22` · checked 2026-12-23 · https://alt.xyz/itm/c4770811-8b2c-406e-a2a8-a491c7be548f/sold, https://alt.xyz/itm/ab1b9b0f-6a8c-4013-9980-2c98b5cdcb03/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-11 at $260
+- **PSA 9**: 15 sales, newest 2026-11-15 at $54
+- **PSA 8**: 1 sale, newest 2023-08-01 at $14
+- **BGS 9.5**: 4 sales, newest 2026-03-22 at $37
+- **BGS 9**: 1 sale, newest 2024-01-07 at $8
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Mewtwo Ex #95
 `mewtwo-ex-japanese-20th-anniversary-collection-1st-edition-95` · checked 2026-12-23 · https://alt.xyz/itm/66853c68-3431-45bb-995d-89dcbda094ed/sold, https://alt.xyz/itm/ba2cf9e5-806a-4414-956a-540766c8b1c8/sold
