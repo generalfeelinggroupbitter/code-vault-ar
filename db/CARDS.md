@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 525992 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 526037 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104290,10 +104290,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-07-05 at $68
 
 ## 2016 Pokémon Mario Pikachu Hanafuda Jirachi/Swampert #NNO
-`jirachi-swampert-mario-pikachu-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/e98caa82-0cac-474f-bc1b-bd08a78a97c4/sold
+`jirachi-swampert-mario-pikachu-hanafuda` · checked 2026-12-23 · https://alt.xyz/itm/e98caa82-0cac-474f-bc1b-bd08a78a97c4/sold, https://alt.xyz/itm/e9c2224a-3904-41c6-bd69-74902358f331/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $157
-- **PSA 9**: 1 sale, newest 2026-12-11 at $123
+- **PSA 10**: 16 sales, newest 2026-10-29 at $157
+- **PSA 9**: 14 sales, newest 2026-12-11 at $123
+- **PSA 8**: 2 sales, newest 2026-10-04 at $53
+- **PSA 6**: 1 sale, newest 2026-01-04 at $163
+- **CGC 10**: 1 sale, newest 2025-08-17 at $77
+- **CGC 9**: 2 sales, newest 2026-08-30 at $132
+- **BGS 9**: 1 sale, newest 2022-04-14 at $86
+- **CGC Pristine 10**: 4 sales, newest 2026-11-08 at $276
 
 ## 2016 Pokémon Mythical and Legendary Dream Shine Collection Japanese 1st Edition Arceus #36
 `arceus-japanese-mythical-legendary-dream-shine-collection-1st-edition-36` · checked 2026-12-23 · https://alt.xyz/itm/ec946692-3bf8-4050-a603-3da7d3b58202/sold, https://alt.xyz/itm/c9300a90-48cd-4469-a7a7-ca0496bdfd24/sold
@@ -104468,9 +104474,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-23 at $325
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Jack of Hearts
-`jack-of-hearts-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-22 · https://alt.xyz/itm/c06ff8e9-ce57-48c6-a3ba-686ec25e54a2/sold
+`jack-of-hearts-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-23 · https://alt.xyz/itm/c06ff8e9-ce57-48c6-a3ba-686ec25e54a2/sold, https://alt.xyz/itm/3accdce2-10a7-4ce6-8ba0-6599a691d158/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $252
+- **PSA 10**: 8 sales, newest 2026-10-27 at $252
+- **PSA 9**: 1 sale, newest 2026-10-07 at $36
 
 ## 2016 Pokémon Playing Cards Maiko Pikachu & Okuge Pikachu Jack of Spades
 `jack-of-spades-playing-cards-maiko-pikachu-okuge-pikachu` · checked 2026-12-23 · https://alt.xyz/itm/936e365f-acda-463b-b4eb-8b896cf4f699/sold, https://alt.xyz/itm/02a7c595-311e-4c50-a390-3cbdd6695780/sold
