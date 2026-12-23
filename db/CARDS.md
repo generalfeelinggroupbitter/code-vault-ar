@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530296 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530475 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -109121,9 +109121,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-12-09 at $20
 
 ## 2016 Pokémon XY Evolutions Pidgeot Ex #64
-`pidgeot-ex-evolutions-64` · checked 2026-12-22 · https://alt.xyz/itm/629f4c5e-b5be-4e5f-99b9-52985706643e/sold
+`pidgeot-ex-evolutions-64` · checked 2026-12-23 · https://alt.xyz/itm/629f4c5e-b5be-4e5f-99b9-52985706643e/sold, https://alt.xyz/itm/d9a97425-ef9c-4962-ad97-74fa1ccb6336/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $150
+- **PSA 10**: 16 sales, newest 2026-12-12 at $150
+- **PSA 9**: 15 sales, newest 2026-12-02 at $23
+- **PSA 8**: 16 sales, newest 2026-11-01 at $14
+- **PSA 7**: 16 sales, newest 2026-10-01 at $23
+- **PSA 6**: 15 sales, newest 2026-09-20 at $17
+- **PSA 5**: 8 sales, newest 2026-10-04 at $20
+- **CGC 10**: 16 sales, newest 2026-12-17 at $26
+- **CGC 9.5**: 4 sales, newest 2026-06-14 at $13
+- **CGC 9**: 16 sales, newest 2026-12-11 at $16
+- **CGC 8.5**: 11 sales, newest 2026-12-16 at $6
+- **CGC 8**: 16 sales, newest 2026-11-05 at $6
+- **CGC 7**: 2 sales, newest 2026-12-13 at $6
+- **BGS 10**: 2 sales, newest 2023-05-22 at $45
+- **BGS 9.5**: 4 sales, newest 2023-03-22 at $13
+- **BGS 9**: 4 sales, newest 2023-03-06 at $10
+- **BGS 8.5**: 2 sales, newest 2023-04-04 at $9
+- **BGS 7**: 1 sale, newest 2025-07-14 at $6
+- **CGC 4**: 1 sale, newest 2026-09-07 at $230
+- **CGC 6.5**: 2 sales, newest 2026-05-20 at $5
+- **CGC 7.5**: 3 sales, newest 2026-10-25 at $13
+- **CGC Authentic**: 6 sales, newest 2026-05-10 at $6
+- **CGC Pristine 10**: 10 sales, newest 2026-11-22 at $46
 
 ## 2016 Pokémon XY Evolutions Prerelease Holo Charizard #11
 `charizard-evolutions-prerelease-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/799f9983-e325-4190-9355-38ed6d684228/sold, https://alt.xyz/itm/7684b79c-404c-48bd-b929-c65582ca6e9a/sold
