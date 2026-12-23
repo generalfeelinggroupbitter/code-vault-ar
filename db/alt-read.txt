@@ -13378,3 +13378,4 @@ nidoking-japanese-cruel-traitor-1st-edition-22 | ONEREAD-DONE | 2026-12-23 | rep
 nidoking-japanese-20th-anniversary-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 22 grades
 vivillon-japanese-break-promo-165 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades
 m-mawile-ex-japanese-break-promo-186 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 13 grades
+chansey-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-holo-68 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 21 grades

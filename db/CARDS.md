@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530765 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530882 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103137,9 +103137,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-04 at $50
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese Holo 1st Edition Chansey #68
-`chansey-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-holo-68` · checked 2026-12-22 · https://alt.xyz/itm/5e2264f3-9920-4829-b5d4-54afb187c917/sold
+`chansey-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-holo-68` · checked 2026-12-23 · https://alt.xyz/itm/5e2264f3-9920-4829-b5d4-54afb187c917/sold, https://alt.xyz/itm/903d07c5-0f98-4604-a0b8-ed48c501b938/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-16 at $124
+- **PSA 10**: 15 sales, newest 2026-12-16 at $143
+- **PSA 9**: 14 sales, newest 2026-12-13 at $38
+- **PSA 8**: 16 sales, newest 2026-12-22 at $37
+- **PSA 7**: 2 sales, newest 2026-09-27 at $13
+- **PSA 6**: 2 sales, newest 2026-10-04 at $18
+- **CGC 10**: 16 sales, newest 2026-12-20 at $36
+- **CGC 9.5**: 5 sales, newest 2026-07-26 at $17
+- **CGC 9**: 14 sales, newest 2026-10-25 at $19
+- **CGC 8.5**: 6 sales, newest 2026-08-19 at $18
+- **CGC 8**: 1 sale, newest 2024-04-28 at $10
+- **CGC 7**: 3 sales, newest 2026-02-20 at $15
+- **BGS 10**: 2 sales, newest 2026-05-24 at $103
+- **BGS 9.5**: 14 sales, newest 2026-12-19 at $21
+- **BGS 9**: 1 sale, newest 2023-12-08 at $27
+- **BGS 8.5**: 1 sale, newest 2024-06-02 at $10
+- **CGC Pristine 10**: 15 sales, newest 2026-11-17 at $51
 
 ## 2016 Fever-Burst Fighter - Xy11 (Purple) Japanese Super Rare Holo Volcanion Ex #55
 `volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55` · checked 2026-12-23 · https://alt.xyz/itm/8156c805-2d34-4784-a3e6-355df508f2c3/sold, https://alt.xyz/itm/2ac38cbf-6ad0-4595-ba67-30c9b6dcba1c/sold
