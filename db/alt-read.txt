@@ -13376,3 +13376,4 @@ mega-lucario-poncho-pikachu-japanese-strong-cute-2 | ONEREAD-DONE | 2026-12-23 |
 groudon-ex-cp-4-premium-champion-pack-72 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
 nidoking-japanese-cruel-traitor-1st-edition-22 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 10 grades
 nidoking-japanese-20th-anniversary-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 22 grades
+vivillon-japanese-break-promo-165 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades

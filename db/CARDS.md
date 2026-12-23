@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 530743 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 530748 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -113118,9 +113118,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $56
 
 ## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Vivillon #165
-`vivillon-japanese-break-promo-165` · checked 2026-12-22 · https://alt.xyz/itm/38dd04ed-fa86-4dd1-95d7-ee7665e89e1a/sold
+`vivillon-japanese-break-promo-165` · checked 2026-12-23 · https://alt.xyz/itm/38dd04ed-fa86-4dd1-95d7-ee7665e89e1a/sold, https://alt.xyz/itm/4a2ef4f2-ce23-460d-ae0c-3a6738a33614/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $180
+- **PSA 10**: 6 sales, newest 2026-12-15 at $180
+- **CGC 10**: 1 sale, newest 2026-05-03 at $12
 
 ## 2016 XY & XY Break Promo Japanese Pokémon Center Awakening Psychic King Booster Pack Purchase Alakazam Spirit Link #229
 `alakazam-spirit-link-japanese-break-promo-229` · checked 2026-12-23 · https://alt.xyz/itm/1cdfb3d6-da8a-4bd1-bc12-a5f756256578/sold, https://alt.xyz/itm/b1731236-73c6-4280-8fe9-1dcf9ed70aa3/sold
