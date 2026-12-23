@@ -13244,3 +13244,5 @@ genesect-ex-japanese-awakening-psychic-king-1st-edition-83 | ONEREAD-DONE | 2026
 altaria-generations-radiant-collection-rc24 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 27 grades
 carbink-break-fates-collide-51 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 21 grades
 m-steelix-ex-steam-siege-68 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 36 grades
+m-charizard-ex-japanese-20th-anniversary-collection-1st-edition-13 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 23 grades
+totodile-japanese-promo-226 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 14 grades

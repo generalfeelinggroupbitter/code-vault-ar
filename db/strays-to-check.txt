@@ -3407,3 +3407,4 @@ psyduck-breakpoint-reverse-holo-16 | PSA 9 | $50 | 2025-07-26 | Alt-reported eBa
 psyduck-breakpoint-reverse-holo-16 | PSA 9 | $21 | 2025-03-30 | Alt-reported eBay (auction) | grade median $233 | OPEN
 carbink-break-fates-collide-51 | PSA 9 | $3 | 2026-05-13 | Alt-reported eBay (auction) | grade median $24 | OPEN
 carbink-break-fates-collide-51 | PSA 9 | $6 | 2026-02-09 | Alt-reported eBay (auction) | grade median $24 | OPEN
+m-charizard-ex-japanese-20th-anniversary-collection-1st-edition-13 | CGC 10 | $26 | 2024-07-01 | Alt-reported eBay (auction) | grade median $123 | OPEN

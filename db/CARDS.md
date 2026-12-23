@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 523728 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 523815 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105222,9 +105222,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-08 at $200
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition M Charizard Ex #013
-`m-charizard-ex-japanese-20th-anniversary-collection-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/bb276937-2e14-4514-988b-dcd3b17cf316/sold
+`m-charizard-ex-japanese-20th-anniversary-collection-1st-edition-13` · checked 2026-12-23 · https://alt.xyz/itm/bb276937-2e14-4514-988b-dcd3b17cf316/sold, https://alt.xyz/itm/9c38e21a-fa9e-45d9-8e5d-430a156f1445/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-20 at $222
+- **PSA 10**: 15 sales, newest 2026-12-20 at $222
+- **PSA 9**: 14 sales, newest 2026-08-21 at $91
+- **PSA 8**: 4 sales, newest 2026-05-28 at $100
+- **PSA 7**: 1 sale, newest 2025-04-05 at $33
+- **PSA 6**: 2 sales, newest 2025-06-27 at $23
+- **PSA 4**: 1 sale, newest 2023-03-19 at $12
+- **CGC 10**: 12 sales, newest 2026-12-13 at $89
+- **CGC 8**: 1 sale, newest 2026-12-20 at $30
+- **BGS 9.5**: 6 sales, newest 2026-06-24 at $154
+- **CGC Pristine 10**: 8 sales, newest 2026-12-07 at $750
+- **SGC 9.5**: 1 sale, newest 2026-12-09 at $40
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Mega Blastoise Ex #22
 `mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/c4770811-8b2c-406e-a2a8-a491c7be548f/sold
@@ -111030,9 +111040,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-27 at $43
 
 ## 2016 Pokémon XY Promo Japanese Ho-Oh and Lugia Special Set Totodile #226XYP
-`totodile-japanese-promo-226` · checked 2026-12-22 · https://alt.xyz/itm/ec6577aa-f263-45f4-afa2-dbd685b541bd/sold
+`totodile-japanese-promo-226` · checked 2026-12-23 · https://alt.xyz/itm/ec6577aa-f263-45f4-afa2-dbd685b541bd/sold, https://alt.xyz/itm/a1fdaf58-a09a-4293-a830-d4de18bb4fc1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $318
+- **PSA 10**: 14 sales, newest 2026-11-19 at $318
+- **PSA 9**: 15 sales, newest 2026-08-05 at $71
+- **PSA 8**: 3 sales, newest 2026-07-22 at $80
+- **CGC 7.5**: 1 sale, newest 2026-11-25 at $41
 
 ## 2016 Pokémon XY Promo Japanese Let's Trade Please 20th Holo Charizard #280
 `charizard-japanese-promo-holo-280` · checked 2026-12-23 · https://alt.xyz/itm/135f38f3-93d9-4fd9-a35c-c50eadff6e82/sold, https://alt.xyz/itm/46c30056-b4e1-4990-ad4f-fb928a49bbfb/sold
