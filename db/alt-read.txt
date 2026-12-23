@@ -13464,3 +13464,4 @@ squirtle-pop-series-4-holo-14 | MACHINE-FAIL | 2026-12-23 | reason not captured 
 suicune-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-032 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2005 Pokemon Japanese Golden Sky, Silvery Ocean Gold Star Holo Suicune #032
 tornadus-master-ball-japanese-white-flare-78 | MACHINE-FAIL | 2026-12-23 | reason not captured (Alt tab reloaded on its own and the machine's fail list was lost)
 turtwig-pop-series-6-holo-17 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2007 Pokemon Pop Series 6 Pop Series 6 Turtwig #17
+virizion-ex-plasma-blast-9 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Plasma Blast Holo Virizion Ex #96
