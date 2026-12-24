@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 561910 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562088 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117567,20 +117567,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-20 at $222
 
 ## 2017 Pokémon Sun and Moon Secret Umbreon Gx #154
-`umbreon-gx-154` · checked 2026-12-24 · https://alt.xyz/itm/507157d4-074a-465d-b81c-03af2ae341ec/sold
+`umbreon-gx-154` · checked 2026-12-24 · https://alt.xyz/itm/507157d4-074a-465d-b81c-03af2ae341ec/sold, https://alt.xyz/itm/6045a4e1-9cb0-43ef-af01-d2f15ee87588/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $1,025
-- **PSA 9**: 16 sales, newest 2026-12-21 at $128
-- **PSA 8**: 6 sales, newest 2026-12-18 at $115
-- **PSA 7**: 1 sale, newest 2026-12-21 at $85
-- **PSA 5**: 1 sale, newest 2026-11-04 at $78
-- **PSA 1**: 1 sale, newest 2026-12-07 at $140
-- **CGC 10**: 3 sales, newest 2026-12-08 at $225
-- **CGC 9**: 5 sales, newest 2026-11-12 at $103
-- **CGC 8.5**: 1 sale, newest 2026-12-07 at $110
-- **CGC 8**: 1 sale, newest 2026-11-08 at $82
+- **PSA 10**: 14 sales, newest 2026-12-19 at $1,100
+- **PSA 9**: 16 sales, newest 2026-12-24 at $200
+- **PSA 8**: 15 sales, newest 2026-12-18 at $115
+- **PSA 7**: 15 sales, newest 2026-12-21 at $85
+- **PSA 6**: 8 sales, newest 2026-06-23 at $100
+- **PSA 5**: 5 sales, newest 2026-11-04 at $78
+- **PSA 4**: 2 sales, newest 2025-10-10 at $41
+- **PSA 1**: 5 sales, newest 2026-12-07 at $140
+- **CGC 10**: 16 sales, newest 2026-12-08 at $225
+- **CGC 9.5**: 8 sales, newest 2026-08-13 at $135
+- **CGC 9**: 16 sales, newest 2026-11-12 at $103
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $110
+- **CGC 8**: 11 sales, newest 2026-11-08 at $82
+- **CGC 7**: 2 sales, newest 2024-12-26 at $48
+- **BGS 10**: 1 sale, newest 2025-10-18 at $1,005
+- **BGS 9.5**: 5 sales, newest 2026-08-06 at $440
+- **BGS 9**: 3 sales, newest 2025-01-24 at $83
+- **BGS 8.5**: 4 sales, newest 2026-09-15 at $170
+- **BGS 8**: 10 sales, newest 2026-09-13 at $106
+- **BGS 7**: 1 sale, newest 2023-08-26 at $22
+- **BGS 7.5**: 3 sales, newest 2024-01-06 at $30
 - **CGC 5**: 1 sale, newest 2026-10-18 at $54
+- **CGC 5.5**: 1 sale, newest 2025-10-18 at $12
+- **CGC 6.5**: 1 sale, newest 2026-02-01 at $52
+- **CGC 7.5**: 3 sales, newest 2026-12-09 at $44
 - **PSA 1.5**: 1 sale, newest 2026-12-15 at $132
+- **PSA Authentic**: 1 sale, newest 2025-03-20 at $155
+- **SGC 10**: 1 sale, newest 2023-09-04 at $126
+- **SGC 7**: 1 sale, newest 2024-05-05 at $18
+- **SGC 8.5**: 3 sales, newest 2026-05-24 at $70
+- **SGC 9**: 3 sales, newest 2025-08-09 at $52
+- **SGC 9.5**: 1 sale, newest 2024-04-28 at $52
 
 ## 2017 Pokémon Sun and Moon Shining Legends '19 Yellow A Alternate Art Hidden Fates Great Ball Collection Zoroark Gx #77A
 `zoroark-gx-shining-legends-77` · checked 2026-12-24 · https://alt.xyz/itm/7b00a21a-cb2e-40e5-9e91-ae487fba934a/sold, https://alt.xyz/itm/00066844-3370-440b-bb05-59e9b25e5a5e/sold
@@ -118094,10 +118114,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-22 at $180
 
 ## 2017 Pokémon Sun and Moon To Have Seen the Battle Rainbow Japanese Charizard Gx #52
-`charizard-gx-japanese-to-have-seen-battle-rainbow-52` · checked 2026-12-24 · https://alt.xyz/itm/1a510cdf-1078-48ed-aae4-47f2fc4e0063/sold
+`charizard-gx-japanese-to-have-seen-battle-rainbow-52` · checked 2026-12-24 · https://alt.xyz/itm/1a510cdf-1078-48ed-aae4-47f2fc4e0063/sold, https://alt.xyz/itm/3cb2a8ef-c342-4588-9b6c-c95ff93e15d1/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-17 at $1,225
-- **PSA 9**: 3 sales, newest 2026-11-30 at $400
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,225
+- **PSA 9**: 16 sales, newest 2026-11-30 at $400
+- **PSA 8**: 7 sales, newest 2026-07-19 at $171
+- **PSA 7**: 1 sale, newest 2026-01-25 at $104
+- **PSA 6**: 1 sale, newest 2024-03-10 at $66
+- **PSA 4**: 1 sale, newest 2026-08-13 at $58
+- **CGC 10**: 2 sales, newest 2026-08-25 at $349
+- **CGC 9**: 1 sale, newest 2025-11-12 at $213
+- **CGC 8.5**: 1 sale, newest 2026-04-25 at $82
+- **BGS 9.5**: 1 sale, newest 2026-08-17 at $710
+- **BGS 9**: 1 sale, newest 2023-12-07 at $196
 
 ## 2017 Pokémon Sun and Moon To Have Seen the Battle Rainbow Japanese Holo Darkrai #34
 `darkrai-japanese-to-have-seen-battle-rainbow-holo-34` · checked 2026-12-24 · https://alt.xyz/itm/1d9abf6e-08a9-4cce-9c4b-431ef4ad2cc7/sold
