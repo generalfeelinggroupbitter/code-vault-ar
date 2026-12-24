@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 560614 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 560674 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114809,11 +114809,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-21 at $57
 
 ## 2017 Best Pokémon the of XY Yveltal Ex #187
-`yveltal-ex-best-187` · checked 2026-12-24 · https://alt.xyz/itm/81d72cfa-198f-4615-b949-ca7a0730f6d8/sold
+`yveltal-ex-best-187` · checked 2026-12-24 · https://alt.xyz/itm/81d72cfa-198f-4615-b949-ca7a0730f6d8/sold, https://alt.xyz/itm/d1606bfb-6305-4981-af0c-3e58ce54036e/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-20 at $1,440
-- **PSA 9**: 1 sale, newest 2026-12-13 at $750
-- **CGC 10**: 1 sale, newest 2026-12-04 at $484
+- **PSA 10**: 16 sales, newest 2026-12-09 at $1,575
+- **PSA 9**: 16 sales, newest 2026-12-13 at $750
+- **PSA 8**: 4 sales, newest 2026-07-31 at $520
+- **PSA 7**: 1 sale, newest 2025-05-24 at $183
+- **PSA 6**: 4 sales, newest 2025-06-29 at $108
+- **CGC 10**: 7 sales, newest 2026-12-04 at $484
+- **BGS 10**: 2 sales, newest 2025-07-13 at $1,600
+- **BGS 9.5**: 3 sales, newest 2024-02-26 at $285
+- **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $1,284
 
 ## 2017 Best Pokémon the of XY Zoroark Break #75
 `zoroark-break-best-75` · checked 2026-12-24 · https://alt.xyz/itm/135c65fe-2602-40ba-9338-01a03e734f04/sold
@@ -117812,12 +117818,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-16 at $50
 
 ## 2017 Pokémon Sun and Moon Shining Legends Reverse Holo Latios #41
-`latios-shining-legends-reverse-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/14369adb-f0b7-44ea-9f03-fd6de08eb32a/sold
+`latios-shining-legends-reverse-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/14369adb-f0b7-44ea-9f03-fd6de08eb32a/sold, https://alt.xyz/itm/31755b22-3ae9-4897-afd1-e7a24e821846/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-31 at $2,480
-- **PSA 9**: 1 sale, newest 2026-10-28 at $125
-- **PSA 8**: 1 sale, newest 2026-10-26 at $71
+- **PSA 10**: 9 sales, newest 2026-10-31 at $2,480
+- **PSA 9**: 5 sales, newest 2026-10-28 at $125
+- **PSA 8**: 4 sales, newest 2026-10-26 at $71
 - **CGC 10**: 1 sale, newest 2026-11-12 at $163
+- **CGC 9**: 2 sales, newest 2026-07-23 at $25
+- **CGC Authentic**: 2 sales, newest 2026-10-28 at $13
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Entei Gx #74
 `entei-gx-shining-legends-74` · checked 2026-12-24 · https://alt.xyz/itm/3e16bd05-220e-46a6-bbc8-988951131732/sold

@@ -13638,3 +13638,5 @@ shaymin-ex-japanese-best-of-188 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales 
 darkrai-burning-shadows-reverse-holo-87 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 14 grades
 darkrai-gx-burning-shadows-88 | ONEREAD-DONE | 2026-12-24 | replaced 37 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 34 grades
 machamp-gx-burning-shadows-154 | ONEREAD-DONE | 2026-12-24 | replaced 12 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 28 grades
+latios-shining-legends-reverse-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 13 grades
+yveltal-ex-best-187 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 15 grades
