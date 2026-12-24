@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572147 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572305 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118977,11 +118977,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-03-25 at $120
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shining Genesect #9
-`shining-genesect-legends-holo-9` · checked 2026-12-24 · https://alt.xyz/itm/da9247a4-d520-480a-9cbf-4ddaaaeb21d9/sold
+`shining-genesect-legends-holo-9` · checked 2026-12-25 · https://alt.xyz/itm/da9247a4-d520-480a-9cbf-4ddaaaeb21d9/sold, https://alt.xyz/itm/7c3fb791-e12b-4a5b-91bd-e1a75b75b3eb/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $193
-- **PSA 9**: 2 sales, newest 2026-11-05 at $61
-- **CGC 10**: 2 sales, newest 2026-09-27 at $60
+- **PSA 9**: 15 sales, newest 2026-12-13 at $28
+- **PSA 8**: 16 sales, newest 2026-12-13 at $25
+- **PSA 7**: 12 sales, newest 2026-09-21 at $19
+- **PSA 6**: 5 sales, newest 2025-01-29 at $7
+- **PSA 5**: 4 sales, newest 2025-12-14 at $30
+- **CGC 10**: 14 sales, newest 2026-09-27 at $79
+- **CGC 9.5**: 5 sales, newest 2026-10-25 at $10
+- **CGC 9**: 15 sales, newest 2026-12-16 at $25
+- **CGC 8.5**: 16 sales, newest 2026-12-20 at $17
+- **CGC 8**: 7 sales, newest 2026-12-13 at $8
+- **BGS 9.5**: 16 sales, newest 2024-12-31 at $33
+- **BGS 9**: 4 sales, newest 2022-08-21 at $18
+- **BGS 8.5**: 3 sales, newest 2025-11-20 at $7
+- **BGS 8**: 1 sale, newest 2026-05-03 at $15
+- **CGC 6**: 1 sale, newest 2025-01-05 at $7
+- **CGC 6.5**: 2 sales, newest 2026-06-26 at $9
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $14
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shining Jirachi #42
 `shining-jirachi-legends-holo-42` · checked 2026-12-25 · https://alt.xyz/itm/4e1a6ce2-8c95-42ae-aaec-232459dd5e15/sold, https://alt.xyz/itm/9b4551df-992a-46fb-b72a-44385278a658/sold
@@ -120499,10 +120514,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-19 at $304
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Ash's Friendship #025
-`ashs-friendship-japanese-ash-vs-team-rocket-deck-kit-25` · checked 2026-12-24 · https://alt.xyz/itm/bf0abd7a-1b28-49f9-8320-5fe245b1a483/sold
+`ashs-friendship-japanese-ash-vs-team-rocket-deck-kit-25` · checked 2026-12-25 · https://alt.xyz/itm/bf0abd7a-1b28-49f9-8320-5fe245b1a483/sold, https://alt.xyz/itm/e65bc3fd-7ccd-46be-a171-e79244c5db96/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-04 at $185
-- **PSA 9**: 1 sale, newest 2026-10-11 at $63
+- **PSA 10**: 16 sales, newest 2026-12-24 at $251
+- **PSA 9**: 13 sales, newest 2026-10-11 at $63
+- **CGC 10**: 3 sales, newest 2026-05-03 at $37
+- **CGC 9**: 2 sales, newest 2026-04-10 at $76
+- **CGC Pristine 10**: 1 sale, newest 2025-11-04 at $188
+- **PSA Authentic**: 1 sale, newest 2024-05-28 at $120
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Bewear #018
 `bewear-japanese-ash-vs-team-rocket-deck-kit-18` · checked 2026-12-25 · https://alt.xyz/itm/4f9d48df-a5de-448b-91da-96f344c5b67c/sold, https://alt.xyz/itm/e721c585-476d-4965-a272-33bf42633121/sold
