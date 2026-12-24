@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579661 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579688 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -121135,9 +121135,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-09-13 at $82
 
 ## 2017 Pokémon the Best of XY Japanese Volcanion Ex #15
-`volcanion-ex-japanese-best-of-15` · checked 2026-12-24 · https://alt.xyz/itm/d5498874-5a57-4eba-8e5b-cc1be0949d0a/sold
+`volcanion-ex-japanese-best-of-15` · checked 2026-12-25 · https://alt.xyz/itm/d5498874-5a57-4eba-8e5b-cc1be0949d0a/sold, https://alt.xyz/itm/813a7606-2cb6-4021-a711-5a56243bb0d0/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-27 at $50
+- **PSA 10**: 16 sales, newest 2026-12-23 at $70
+- **PSA 9**: 2 sales, newest 2025-08-27 at $12
+- **PSA 8**: 2 sales, newest 2026-11-06 at $22
+- **PSA 7**: 1 sale, newest 2022-06-03 at $13
+- **CGC 10**: 2 sales, newest 2026-10-18 at $13
+- **CGC 9**: 5 sales, newest 2026-12-13 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-02-01 at $49
 
 ## 2017 Pokémon the Best of XY Lugia Ex #103
 `lugia-ex-best-of-103` · checked 2026-12-25 · https://alt.xyz/itm/db409a14-c0e9-45b6-907b-7133f0d31985/sold, https://alt.xyz/itm/3f0076d4-0eef-4dac-9727-11556df94b4a/sold

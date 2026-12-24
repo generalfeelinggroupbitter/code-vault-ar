@@ -14055,3 +14055,4 @@ rowlet-japanese-collection-enhanced-expansion-1 | ONEREAD-DONE | 2026-12-25 | re
 manaphy-star-promo-holo-xy190 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 16 grades
 bronzong-break-best-83 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 7 grades
 silvally-gx-sparkling-get-campaign-122 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 10 grades
+volcanion-ex-japanese-best-of-15 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 10 grades
