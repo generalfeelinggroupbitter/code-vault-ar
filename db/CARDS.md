@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554792 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554881 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108093,9 +108093,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-16 at $61
 
 ## 2016 Pokémon XY Break Premium Champion Pack Japanese Sceptile Ex #006
-`sceptile-ex-japanese-break-premium-champion-pack-6` · checked 2026-12-24 · https://alt.xyz/itm/ffd792ca-ac39-4ab3-b9c0-950cd6b66d10/sold
+`sceptile-ex-japanese-break-premium-champion-pack-6` · checked 2026-12-24 · https://alt.xyz/itm/ffd792ca-ac39-4ab3-b9c0-950cd6b66d10/sold, https://alt.xyz/itm/8eed5f2d-8ed6-453a-b421-6083caa0e493/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $79
+- **PSA 10**: 16 sales, newest 2026-10-25 at $79
+- **PSA 7**: 1 sale, newest 2026-08-29 at $16
+- **CGC 10**: 2 sales, newest 2026-09-20 at $18
+- **CGC 8.5**: 1 sale, newest 2026-04-24 at $15
 
 ## 2016 Pokémon XY Break Premium Champion Pack Japanese Wobbuffet #054
 `wobbuffet-japanese-break-premium-champion-pack-54` · checked 2026-12-24 · https://alt.xyz/itm/e84b28d1-ac36-499d-8a3f-84a709e0b605/sold
@@ -110731,10 +110734,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2024-01-07 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Nidoran #43
-`nidoran-evolutions-reverse-holo-43` · checked 2026-12-24 · https://alt.xyz/itm/64abeb5a-c472-4cb2-a379-3a72aa35b452/sold
+`nidoran-evolutions-reverse-holo-43` · checked 2026-12-24 · https://alt.xyz/itm/64abeb5a-c472-4cb2-a379-3a72aa35b452/sold, https://alt.xyz/itm/5482512e-3f16-4259-9f4b-4b35e9d46eef/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-26 at $55
-- **CGC 10**: 1 sale, newest 2026-10-10 at $80
+- **PSA 10**: 16 sales, newest 2026-10-24 at $899
+- **PSA 9**: 15 sales, newest 2026-11-26 at $55
+- **PSA 8**: 15 sales, newest 2026-12-19 at $11
+- **PSA 7**: 4 sales, newest 2026-11-05 at $28
+- **PSA 6**: 3 sales, newest 2026-05-10 at $8
+- **CGC 10**: 3 sales, newest 2026-11-05 at $36
+- **CGC 9**: 5 sales, newest 2026-03-20 at $18
+- **CGC 8.5**: 7 sales, newest 2026-10-25 at $14
+- **CGC 8**: 1 sale, newest 2025-09-04 at $2
+- **BGS 8.5**: 1 sale, newest 2023-04-02 at $6
+- **CGC 7.5**: 1 sale, newest 2024-08-11 at $5
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $7
+- **PSA 8.5**: 1 sale, newest 2025-11-27 at $15
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Pidgeot Spirit Link #81
 `pidgeot-spirit-link-evolutions-reverse-holo-81` · checked 2026-12-23 · https://alt.xyz/itm/36caab17-ecbf-4006-b99d-6982f01a3388/sold, https://alt.xyz/itm/bd1fad78-7dbe-42cb-9acf-06de88c5d235/sold
