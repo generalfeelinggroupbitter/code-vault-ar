@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565035 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565114 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117854,9 +117854,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-16 at $173
 
 ## 2017 Pokémon Sun and Moon Reverse Holo Dragonair #95
-`dragonair-reverse-holo-95` · checked 2026-12-24 · https://alt.xyz/itm/63e42115-3725-460c-9aec-cfd25f941e8a/sold
+`dragonair-reverse-holo-95` · checked 2026-12-25 · https://alt.xyz/itm/63e42115-3725-460c-9aec-cfd25f941e8a/sold, https://alt.xyz/itm/333220f1-352f-4ba3-bb26-ff41ee0a93e1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $598
+- **PSA 10**: 7 sales, newest 2026-11-08 at $598
+- **PSA 9**: 4 sales, newest 2026-09-21 at $35
+- **PSA 8**: 3 sales, newest 2026-05-08 at $32
+- **PSA 7**: 2 sales, newest 2022-08-10 at $5
+- **CGC 10**: 1 sale, newest 2026-12-13 at $29
+- **CGC Pristine 10**: 2 sales, newest 2026-09-29 at $450
 
 ## 2017 Pokémon Sun and Moon Reverse Holo Psyduck #28
 `psyduck-reverse-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/2388e30e-ef72-4f10-8ed8-e575fbc27da0/sold, https://alt.xyz/itm/c18e4e05-7a0c-44fe-ad10-f5ba274fe51e/sold
@@ -118082,9 +118087,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-26 at $75
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Reshiram #14
-`reshiram-shining-legends-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/a3a72f96-1806-4018-9f22-e7343a8df495/sold
+`reshiram-shining-legends-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/a3a72f96-1806-4018-9f22-e7343a8df495/sold, https://alt.xyz/itm/985a976f-dde1-40bd-8091-7ac3f3702831/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $1,000
+- **PSA 10**: 16 sales, newest 2026-10-09 at $1,000
+- **PSA 9**: 15 sales, newest 2026-11-08 at $40
+- **PSA 8**: 16 sales, newest 2026-12-19 at $23
+- **PSA 7**: 3 sales, newest 2026-12-04 at $11
+- **CGC 9**: 8 sales, newest 2026-12-13 at $8
+- **CGC 8**: 1 sale, newest 2026-09-26 at $11
+- **CGC 5**: 1 sale, newest 2025-03-30 at $36
+- **CGC 6**: 2 sales, newest 2026-12-12 at $6
+- **CGC 7.5**: 1 sale, newest 2026-02-27 at $2
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $6
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shaymin #7
 `shaymin-shining-legends-holo-7` · checked 2026-12-24 · https://alt.xyz/itm/2b7b1c0b-94b9-4695-9ffa-436af034cb6e/sold
