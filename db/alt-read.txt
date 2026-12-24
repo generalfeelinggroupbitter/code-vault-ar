@@ -13716,3 +13716,5 @@ ashs-pikachu-japanese-72 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 1
 gyarados-gx-crimson-invasion-18 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 29 grades
 jirachi-japanese-89 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 14 grades
 ashs-pikachu-ho-oh-gx-special-jumbo-card-pack-86 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 25 grades
+mewtwo-spirit-link-japanese-best-reverse-holo-133 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 11 grades
+ho-oh-gx-burning-shadows-21 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 31 grades

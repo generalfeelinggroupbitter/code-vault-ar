@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565510 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565654 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114687,10 +114687,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-11 at $57
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Mewtwo Spirit Link #133
-`mewtwo-spirit-link-japanese-best-reverse-holo-133` · checked 2026-12-24 · https://alt.xyz/itm/044a345a-e24c-4cac-a3d5-04f03048fc74/sold
+`mewtwo-spirit-link-japanese-best-reverse-holo-133` · checked 2026-12-25 · https://alt.xyz/itm/044a345a-e24c-4cac-a3d5-04f03048fc74/sold, https://alt.xyz/itm/9fd66e12-e14d-481d-8031-e197d5b8a4af/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-06 at $552
+- **PSA 10**: 16 sales, newest 2026-12-23 at $435
+- **PSA 9**: 15 sales, newest 2026-09-11 at $162
+- **PSA 8**: 1 sale, newest 2025-03-18 at $17
+- **CGC 10**: 2 sales, newest 2026-08-02 at $200
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $157
+- **CGC Pristine 10**: 2 sales, newest 2024-06-09 at $150
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Parallel City #159
 `parallel-city-japanese-best-reverse-holo-159` · checked 2026-12-24 · https://alt.xyz/itm/b1eba023-e656-46da-b890-6f0218bc79f6/sold
@@ -116370,10 +116374,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-17 at $300
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Ho Oh Gx #21
-`ho-oh-gx-burning-shadows-21` · checked 2026-12-24 · https://alt.xyz/itm/a809e49b-ae22-46a6-91e5-a2570d35d617/sold
+`ho-oh-gx-burning-shadows-21` · checked 2026-12-25 · https://alt.xyz/itm/a809e49b-ae22-46a6-91e5-a2570d35d617/sold, https://alt.xyz/itm/747d3d83-f016-44d6-b10d-8c336885f9aa/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $700
-- **PSA 9**: 3 sales, newest 2026-12-11 at $90
+- **PSA 10**: 14 sales, newest 2026-12-06 at $700
+- **PSA 9**: 15 sales, newest 2026-12-11 at $90
+- **PSA 8**: 16 sales, newest 2026-11-03 at $30
+- **PSA 7**: 15 sales, newest 2026-11-18 at $15
+- **PSA 6**: 7 sales, newest 2026-11-03 at $17
+- **PSA 5**: 2 sales, newest 2026-02-07 at $8
+- **PSA 3**: 2 sales, newest 2025-09-27 at $9
+- **CGC 10**: 2 sales, newest 2025-11-02 at $60
+- **CGC 9.5**: 4 sales, newest 2026-10-17 at $15
+- **CGC 9**: 14 sales, newest 2026-12-10 at $16
+- **CGC 8.5**: 16 sales, newest 2026-12-12 at $10
+- **CGC 8**: 3 sales, newest 2026-11-11 at $6
+- **CGC 7**: 2 sales, newest 2026-06-07 at $10
+- **BGS 9**: 1 sale, newest 2024-07-28 at $5
+- **BGS 8.5**: 2 sales, newest 2025-06-03 at $10
+- **CGC 7.5**: 2 sales, newest 2026-11-24 at $3
+- **CGC Authentic**: 2 sales, newest 2026-10-22 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-06-18 at $180
+- **PSA 8.5**: 3 sales, newest 2022-05-13 at $15
+- **SGC 10**: 1 sale, newest 2026-10-18 at $29
+- **SGC 6**: 1 sale, newest 2026-01-10 at $7
+- **SGC 8**: 1 sale, newest 2025-11-02 at $13
+- **SGC 9**: 1 sale, newest 2025-03-02 at $11
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Ho-Oh Gx #131
 `ho-oh-gx-burning-shadows-131` · checked 2026-12-24 · https://alt.xyz/itm/2553358c-7747-4d28-8c25-9f0cae0d1fb4/sold, https://alt.xyz/itm/5121c133-fcc7-45db-8230-46950a8b8417/sold
