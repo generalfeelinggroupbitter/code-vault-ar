@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568367 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568392 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119271,12 +119271,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-02 at $51
 
 ## 2017 Pokémon the Best of XY Japanese Jolteon Ex #173
-`jolteon-ex-japanese-best-of-173` · checked 2026-12-24 · https://alt.xyz/itm/09b6b312-a86c-40d3-bba3-6054b975f3f4/sold
+`jolteon-ex-japanese-best-of-173` · checked 2026-12-25 · https://alt.xyz/itm/09b6b312-a86c-40d3-bba3-6054b975f3f4/sold, https://alt.xyz/itm/00a98a9a-3fc7-412e-936f-c6f46901c70c/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $530
-- **PSA 9**: 3 sales, newest 2026-11-28 at $138
-- **CGC 9**: 1 sale, newest 2026-11-01 at $86
+- **PSA 10**: 16 sales, newest 2026-12-16 at $530
+- **PSA 9**: 16 sales, newest 2026-11-28 at $138
+- **PSA 6**: 1 sale, newest 2024-08-29 at $12
+- **CGC 10**: 1 sale, newest 2024-05-03 at $128
+- **CGC 9**: 2 sales, newest 2026-11-01 at $86
 - **CGC 7**: 1 sale, newest 2026-09-26 at $162
+- **BGS Black Label 10**: 1 sale, newest 2026-07-12 at $4,200
 
 ## 2017 Pokémon the Best of XY Japanese Lucario Ex #62
 `lucario-ex-japanese-best-of-62` · checked 2026-12-24 · https://alt.xyz/itm/3dc13368-3621-443f-90b7-7ef798a76d51/sold
