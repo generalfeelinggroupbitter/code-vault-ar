@@ -13963,3 +13963,5 @@ kartana-gx-crimson-invasion-106 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (
 hoopa-japanese-best-reverse-holo-57 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 7 grades
 m-gardevoir-ex-japanese-best-of-92 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
 m-alakazam-ex-japanese-best-of-41 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
+stufful-burning-shadows-cosmos-holo-110 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 21 grades
+sylveon-gx-high-class-pack-battle-boost-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades

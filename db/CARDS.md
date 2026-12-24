@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576414 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576536 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115559,9 +115559,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-10 at $380
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Sylveon Gx #73
-`sylveon-gx-high-class-pack-battle-boost-73` · checked 2026-12-24 · https://alt.xyz/itm/47fb39ab-e607-47e4-9441-4da63c82eb62/sold
+`sylveon-gx-high-class-pack-battle-boost-73` · checked 2026-12-25 · https://alt.xyz/itm/47fb39ab-e607-47e4-9441-4da63c82eb62/sold, https://alt.xyz/itm/f5ffb487-800a-4e90-870a-fb43bf80d07a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $62
+- **PSA 10**: 16 sales, newest 2026-12-20 at $62
+- **PSA 9**: 15 sales, newest 2026-10-26 at $22
+- **PSA 8**: 1 sale, newest 2023-11-06 at $11
+- **CGC 10**: 6 sales, newest 2026-09-13 at $24
+- **BGS 9.5**: 1 sale, newest 2024-04-05 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-04-19 at $43
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Victini #14
 `victini-high-class-pack-gx-battle-boost-14` · checked 2026-12-25 · https://alt.xyz/itm/4578e233-0774-43b3-a635-2cbeff48ee4b/sold, https://alt.xyz/itm/4bc283a2-8158-4724-828c-cd2afde3b59b/sold
@@ -117395,10 +117400,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2025-04-12 at $21
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Toys R US Cosmos Holo Stufful #110
-`stufful-burning-shadows-cosmos-holo-110` · checked 2026-12-24 · https://alt.xyz/itm/5b1863fe-26ef-4d95-97e4-52a99ad13ce8/sold
+`stufful-burning-shadows-cosmos-holo-110` · checked 2026-12-25 · https://alt.xyz/itm/5b1863fe-26ef-4d95-97e4-52a99ad13ce8/sold, https://alt.xyz/itm/99525182-3f6b-4e4c-b1eb-666513a49aac/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $160
-- **PSA 8**: 2 sales, newest 2026-12-20 at $60
+- **PSA 10**: 7 sales, newest 2026-07-25 at $1,400
+- **PSA 9**: 16 sales, newest 2026-11-29 at $160
+- **PSA 8**: 16 sales, newest 2026-12-20 at $60
+- **PSA 7**: 2 sales, newest 2024-11-06 at $13
+- **CGC 9.5**: 1 sale, newest 2025-06-12 at $23
+- **CGC 9**: 6 sales, newest 2026-11-26 at $43
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $25
+- **CGC 8**: 7 sales, newest 2026-11-15 at $35
+- **CGC 7**: 2 sales, newest 2026-11-22 at $13
+- **CGC 6**: 1 sale, newest 2026-04-26 at $8
+- **CGC 7.5**: 1 sale, newest 2025-07-20 at $20
+- **Factory Sealed**: 11 sales, newest 2026-12-18 at $32
+- **SGC 9**: 1 sale, newest 2023-03-16 at $17
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Ultra Rare Darkrai Gx #139
 `darkrai-gx-burning-shadows-139` · checked 2026-12-24 · https://alt.xyz/itm/a4db3687-78d9-4c2c-b338-d87400866d1a/sold, https://alt.xyz/itm/a3f3b61f-9ad9-4535-bdd1-bc08b7deb999/sold
