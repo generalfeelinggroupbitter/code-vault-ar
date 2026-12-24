@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559283 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559403 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115454,17 +115454,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-05 at $55
 
 ## 2017 Pokémon Shining Legends Cracked Ice Holographic '19 Let's Play, Pikachu! Deck Pikachu #28
-`pikachu-shining-legends-cracked-ice-28` · checked 2026-12-24 · https://alt.xyz/itm/7e96f150-3dc2-4a66-aa35-b30cb3c91c83/sold
+`pikachu-shining-legends-cracked-ice-28` · checked 2026-12-24 · https://alt.xyz/itm/7e96f150-3dc2-4a66-aa35-b30cb3c91c83/sold, https://alt.xyz/itm/e71e84a7-8800-4957-a595-318423199111/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-08 at $970
-- **PSA 9**: 16 sales, newest 2026-12-17 at $250
-- **PSA 8**: 5 sales, newest 2026-12-22 at $190
-- **PSA 7**: 1 sale, newest 2026-10-18 at $50
-- **PSA 6**: 1 sale, newest 2026-10-20 at $76
-- **CGC 10**: 5 sales, newest 2026-11-08 at $192
-- **CGC 9**: 2 sales, newest 2026-12-06 at $150
-- **CGC 8.5**: 2 sales, newest 2026-12-05 at $80
-- **CGC 7.5**: 1 sale, newest 2026-10-28 at $123
+- **PSA 10**: 12 sales, newest 2026-12-08 at $970
+- **PSA 9**: 14 sales, newest 2026-12-17 at $250
+- **PSA 8**: 15 sales, newest 2026-12-22 at $190
+- **PSA 7**: 6 sales, newest 2026-10-18 at $50
+- **PSA 6**: 4 sales, newest 2026-10-20 at $76
+- **PSA 5**: 2 sales, newest 2025-11-05 at $30
+- **CGC 10**: 15 sales, newest 2026-11-08 at $192
+- **CGC 9**: 12 sales, newest 2026-12-06 at $150
+- **CGC 8.5**: 8 sales, newest 2026-12-13 at $22
+- **CGC 8**: 4 sales, newest 2026-09-16 at $9
+- **BGS 9**: 1 sale, newest 2024-10-17 at $7
+- **CGC 4.5**: 2 sales, newest 2026-08-02 at $6
+- **CGC 5**: 1 sale, newest 2025-06-01 at $6
+- **CGC 6**: 2 sales, newest 2026-08-02 at $7
+- **CGC 7.5**: 3 sales, newest 2026-10-28 at $123
+- **CGC Authentic**: 2 sales, newest 2026-10-27 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $1,260
+- **PSA 8.5**: 1 sale, newest 2026-06-12 at $60
+- **PSA Authentic**: 1 sale, newest 2026-11-29 at $982
 
 ## 2017 Pokémon Shining Legends Japanese Feraligatr #21
 `feraligatr-japanese-shining-legends-21` · checked 2026-12-24 · https://alt.xyz/itm/f91539d7-bd34-464a-bc9f-b4f87b230532/sold
@@ -117077,14 +117087,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-27 at $2,760
 
 ## 2017 Pokémon Sun and Moon Promo Eevee Mega Campaign Japanese Poncho Wearing Eevee #140SMP
-`poncho-wearing-eevee-japanese-mega-campaign-promo-140` · checked 2026-12-24 · https://alt.xyz/itm/29481f26-6b0f-4476-af6f-8fa98397937a/sold
+`poncho-wearing-eevee-japanese-mega-campaign-promo-140` · checked 2026-12-24 · https://alt.xyz/itm/29481f26-6b0f-4476-af6f-8fa98397937a/sold, https://alt.xyz/itm/3e835ce8-64c4-407b-8672-2fe46d69436e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-18 at $2,400
-- **PSA 9**: 8 sales, newest 2026-12-20 at $930
-- **PSA 8**: 2 sales, newest 2026-12-09 at $899
-- **PSA 5**: 1 sale, newest 2026-11-19 at $355
-- **CGC 10**: 1 sale, newest 2026-10-11 at $1,230
+- **PSA 9**: 16 sales, newest 2026-12-20 at $930
+- **PSA 8**: 13 sales, newest 2026-12-09 at $899
+- **PSA 7**: 2 sales, newest 2025-02-10 at $233
+- **PSA 6**: 4 sales, newest 2025-11-03 at $350
+- **PSA 5**: 5 sales, newest 2026-11-19 at $355
+- **PSA 4**: 2 sales, newest 2026-08-16 at $430
+- **PSA 2**: 2 sales, newest 2026-08-21 at $400
+- **CGC 10**: 4 sales, newest 2026-10-11 at $1,230
 - **CGC 9.5**: 1 sale, newest 2026-11-05 at $921
+- **CGC 8.5**: 3 sales, newest 2026-08-16 at $810
+- **BGS 10**: 1 sale, newest 2023-02-19 at $485
+- **BGS 9.5**: 3 sales, newest 2025-07-04 at $850
+- **BGS 9**: 3 sales, newest 2024-04-14 at $190
+- **BGS 8**: 1 sale, newest 2025-10-20 at $518
+- **CGC 5.5**: 1 sale, newest 2025-01-26 at $200
+- **CGC 7.5**: 1 sale, newest 2026-03-08 at $456
+- **CGC Pristine 10**: 5 sales, newest 2026-09-11 at $2,000
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Alolan Vulpix and Vulpix Special Box Poncho Wearing Pikachu #037SMP
 `poncho-wearing-pikachu-japanese-promo-37` · checked 2026-12-24 · https://alt.xyz/itm/08171e48-5eeb-4620-bd74-f0f5af54fba2/sold, https://alt.xyz/itm/bd061e68-2815-4776-bf75-1f67ad2e71de/sold

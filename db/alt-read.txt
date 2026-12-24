@@ -13620,3 +13620,5 @@ mimikyu-guardians-rising-holo-58 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales 
 karen-star-promo-xy177a | ONEREAD-DONE | 2026-12-24 | replaced 34 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 26 grades
 easters-pikachu-japanese-pikachus-easter-promo-55 | ONEREAD-DONE | 2026-12-24 | replaced 35 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 29 grades
 sylveon-gx-japanese-strength-expansion-pack-64 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades
+poncho-wearing-eevee-japanese-mega-campaign-promo-140 | ONEREAD-DONE | 2026-12-24 | replaced 29 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 29 grades
+pikachu-shining-legends-cracked-ice-28 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 27 grades
