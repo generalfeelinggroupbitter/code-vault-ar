@@ -14036,3 +14036,4 @@ kecleon-japanese-center-clear-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sal
 pokemon-breeder-shining-legends-73 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 24 grades
 solgaleo-gx-japanese-battle-boost-125 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 14 grades
 xerneas-japanese-best-reverse-holo-96 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 8 grades
+mandibuzz-break-star-promo-xy182 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 16 grades

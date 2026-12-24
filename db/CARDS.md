@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579102 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579130 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -121257,10 +121257,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $75
 
 ## 2017 Pokémon XY Black Star Promo Arcanine Break Evolution Box Mandibuzz Break #XY182
-`mandibuzz-break-star-promo-xy182` · checked 2026-12-24 · https://alt.xyz/itm/c1117add-f8ec-4c3c-8493-fd1a9898bc89/sold
+`mandibuzz-break-star-promo-xy182` · checked 2026-12-25 · https://alt.xyz/itm/c1117add-f8ec-4c3c-8493-fd1a9898bc89/sold, https://alt.xyz/itm/73c6461d-5f40-4b7d-9302-203e3c0a88aa/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-19 at $51
-- **CGC 9**: 1 sale, newest 2026-10-05 at $95
+- **PSA 10**: 3 sales, newest 2026-03-03 at $220
+- **PSA 9**: 5 sales, newest 2026-10-19 at $51
+- **PSA 8**: 5 sales, newest 2025-10-15 at $16
+- **PSA 7**: 4 sales, newest 2026-05-02 at $16
+- **PSA 6**: 2 sales, newest 2026-05-27 at $13
+- **PSA 5**: 4 sales, newest 2026-07-25 at $7
+- **CGC 10**: 1 sale, newest 2025-11-23 at $19
+- **CGC 9**: 4 sales, newest 2026-12-13 at $16
+- **CGC 8**: 1 sale, newest 2026-10-10 at $18
+- **CGC 7**: 1 sale, newest 2024-08-04 at $10
 
 ## 2017 Pokémon XY Black Star Promo Arcanine Break Evolution Box-Jumbo Arcanine Break #XY180
 `arcanine-break-star-promo-xy180` · checked 2026-12-25 · https://alt.xyz/itm/64edf603-3e07-48de-b621-106e82bd5452/sold, https://alt.xyz/itm/1496d277-58f9-4933-aab9-8089ef9f0fe5/sold
