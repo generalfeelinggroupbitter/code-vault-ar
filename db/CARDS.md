@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552984 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553094 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103974,9 +103974,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-05-03 at $62
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Meowth #44
-`meowth-japanese-cruel-traitor-1st-edition-44` · checked 2026-12-24 · https://alt.xyz/itm/0da500c6-e8af-430e-b2cd-346de77fb397/sold
+`meowth-japanese-cruel-traitor-1st-edition-44` · checked 2026-12-24 · https://alt.xyz/itm/0da500c6-e8af-430e-b2cd-346de77fb397/sold, https://alt.xyz/itm/66da3fbb-6853-482c-bf95-7dc529bdc4c2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $100
+- **PSA 10**: 15 sales, newest 2026-11-15 at $100
+- **PSA 9**: 2 sales, newest 2026-11-15 at $23
+- **CGC 10**: 5 sales, newest 2026-05-10 at $24
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
+- **CGC Pristine 10**: 2 sales, newest 2025-12-18 at $41
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Persian #45
 `persian-japanese-cruel-traitor-1st-edition-45` · checked 2026-12-24 · https://alt.xyz/itm/6d161e31-ecc2-43e3-9ecd-f5f57db5bac9/sold
@@ -105857,9 +105861,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Authentic**: 4 sales, newest 2025-09-28 at $1,040
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Charmander #9
-`charmander-japanese-20th-anniversary-collection-1st-edition-9` · checked 2026-12-24 · https://alt.xyz/itm/41ab0bca-94b7-4777-a1f4-bfaf0d202426/sold
+`charmander-japanese-20th-anniversary-collection-1st-edition-9` · checked 2026-12-24 · https://alt.xyz/itm/41ab0bca-94b7-4777-a1f4-bfaf0d202426/sold, https://alt.xyz/itm/1cc468c5-7eaf-430b-bdcb-656b488d3b5c/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-19 at $61
+- **PSA 10**: 16 sales, newest 2026-12-19 at $61
+- **PSA 9**: 16 sales, newest 2026-12-19 at $25
+- **PSA 8**: 1 sale, newest 2024-09-15 at $10
+- **PSA 5**: 1 sale, newest 2024-10-19 at $4
+- **CGC 10**: 16 sales, newest 2026-12-06 at $20
+- **CGC 9.5**: 5 sales, newest 2026-10-11 at $10
+- **CGC 9**: 9 sales, newest 2026-09-27 at $7
+- **CGC 8.5**: 5 sales, newest 2026-10-03 at $11
+- **BGS 10**: 5 sales, newest 2025-01-17 at $48
+- **BGS 9.5**: 8 sales, newest 2026-04-18 at $43
+- **BGS 9**: 1 sale, newest 2023-12-31 at $7
+- **BGS Black Label 10**: 1 sale, newest 2024-01-05 at $232
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $26
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Dragonite Ex #70
 `dragonite-ex-japanese-20th-anniversary-collection-1st-edition-70` · checked 2026-12-24 · https://alt.xyz/itm/352fab0d-f6ee-4d73-a185-c42d4dbf3647/sold
