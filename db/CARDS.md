@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578650 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578743 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114934,9 +114934,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-19 at $60
 
 ## 2017 Best Pokémon the of XY Xerneas Break #97
-`xerneas-break-best-97` · checked 2026-12-24 · https://alt.xyz/itm/596595f5-5ea7-4fc5-836d-6df128d58777/sold
+`xerneas-break-best-97` · checked 2026-12-25 · https://alt.xyz/itm/596595f5-5ea7-4fc5-836d-6df128d58777/sold, https://alt.xyz/itm/a69815e5-1208-418e-96eb-d384bbd19711/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-21 at $57
+- **PSA 10**: 16 sales, newest 2026-11-21 at $57
+- **PSA 9**: 1 sale, newest 2026-06-25 at $39
+- **PSA 7**: 1 sale, newest 2025-02-23 at $20
+- **CGC 10**: 3 sales, newest 2026-12-06 at $24
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $14
+- **CGC 9**: 2 sales, newest 2026-10-25 at $16
+- **CGC 8**: 2 sales, newest 2026-11-04 at $15
+- **CGC Pristine 10**: 8 sales, newest 2026-12-13 at $49
 
 ## 2017 Best Pokémon the of XY Yveltal Ex #187
 `yveltal-ex-best-187` · checked 2026-12-24 · https://alt.xyz/itm/81d72cfa-198f-4615-b949-ca7a0730f6d8/sold, https://alt.xyz/itm/d1606bfb-6305-4981-af0c-3e58ce54036e/sold
@@ -120030,9 +120037,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-12-19 at $49
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Mewtwo Gx #40
-`mewtwo-gx-japanese-shining-legends-40` · checked 2026-12-24 · https://alt.xyz/itm/5d8849ff-2afc-4aa9-938d-d0eadba12ac5/sold
+`mewtwo-gx-japanese-shining-legends-40` · checked 2026-12-25 · https://alt.xyz/itm/5d8849ff-2afc-4aa9-938d-d0eadba12ac5/sold, https://alt.xyz/itm/1e5ddb04-b696-425b-9f76-e5dc165608b1/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-28 at $85
+- **PSA 10**: 16 sales, newest 2026-11-28 at $85
+- **PSA 9**: 14 sales, newest 2026-09-16 at $21
+- **PSA 8**: 1 sale, newest 2024-02-26 at $6
+- **CGC 10**: 16 sales, newest 2026-09-03 at $45
+- **CGC 9.5**: 2 sales, newest 2026-09-27 at $13
+- **CGC 9**: 2 sales, newest 2026-02-01 at $14
+- **CGC 8**: 3 sales, newest 2026-11-08 at $12
+- **BGS 9.5**: 2 sales, newest 2026-07-11 at $60
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $110
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Mewtwo Gx #82
 `mewtwo-gx-japanese-shining-legends-82` · checked 2026-12-24 · https://alt.xyz/itm/ff724783-8500-4d2a-af83-1e515a5a8ab2/sold, https://alt.xyz/itm/e7558fc8-b352-47d7-9e0d-8ebb1ad75a71/sold
