@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 557586 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 557722 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116241,16 +116241,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-25 at $1,000
 
 ## 2017 Pokémon Sun and Moon Cosmos Mini Pack Blister Holo Dragonite #96
-`dragonite-cosmos-mini-pack-blister-cosmos-holo-96` · checked 2026-12-24 · https://alt.xyz/itm/a5c81d3c-a5f2-41f3-9013-b7b25c796569/sold
+`dragonite-cosmos-mini-pack-blister-cosmos-holo-96` · checked 2026-12-24 · https://alt.xyz/itm/a5c81d3c-a5f2-41f3-9013-b7b25c796569/sold, https://alt.xyz/itm/7c968df5-1d34-4629-bf43-7cff7ebaa5c4/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $5,299
-- **PSA 9**: 15 sales, newest 2026-12-22 at $295
-- **PSA 8**: 6 sales, newest 2026-12-17 at $61
-- **PSA 7**: 1 sale, newest 2026-11-24 at $80
-- **PSA 6**: 2 sales, newest 2026-11-03 at $52
-- **CGC 10**: 16 sales, newest 2026-12-13 at $105
-- **CGC 9.5**: 2 sales, newest 2026-11-24 at $99
-- **CGC 9**: 1 sale, newest 2026-11-09 at $55
+- **PSA 10**: 16 sales, newest 2026-11-29 at $5,299
+- **PSA 9**: 11 sales, newest 2026-12-22 at $295
+- **PSA 8**: 16 sales, newest 2026-12-17 at $61
+- **PSA 7**: 16 sales, newest 2026-12-19 at $37
+- **PSA 6**: 15 sales, newest 2026-12-10 at $45
+- **CGC 10**: 14 sales, newest 2026-12-13 at $120
+- **CGC 9.5**: 12 sales, newest 2026-11-24 at $99
+- **CGC 9**: 14 sales, newest 2026-12-12 at $39
+- **CGC 8.5**: 11 sales, newest 2026-11-27 at $18
+- **CGC 8**: 12 sales, newest 2026-11-22 at $14
+- **CGC 7**: 3 sales, newest 2026-11-12 at $15
+- **CGC 7.5**: 1 sale, newest 2026-11-12 at $49
+- **CGC Authentic**: 1 sale, newest 2026-03-25 at $75
+- **CGC Pristine 10**: 1 sale, newest 2026-09-30 at $2,300
+- **SGC 9**: 1 sale, newest 2023-11-12 at $5
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Alolan Golem Gx #113
 `alolan-golem-gx-crimson-invasion-113` · checked 2026-12-24 · https://alt.xyz/itm/023215c0-4e99-40eb-b6e7-3a56961e063f/sold
@@ -116575,16 +116582,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-12 at $6
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Reverse Holo Rayquaza #106
-`rayquaza-guardians-rising-reverse-holo-106` · checked 2026-12-24 · https://alt.xyz/itm/34af78a1-fa27-4534-bf23-f26de0bd4cb6/sold
+`rayquaza-guardians-rising-reverse-holo-106` · checked 2026-12-24 · https://alt.xyz/itm/34af78a1-fa27-4534-bf23-f26de0bd4cb6/sold, https://alt.xyz/itm/4afe69f7-55df-4ae7-a36f-6c3d43300050/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $8,000
-- **PSA 9**: 6 sales, newest 2026-11-10 at $350
-- **PSA 8**: 3 sales, newest 2026-11-16 at $160
-- **PSA 7**: 1 sale, newest 2026-10-09 at $155
-- **PSA 6**: 1 sale, newest 2026-10-06 at $65
-- **CGC 9.5**: 1 sale, newest 2026-12-22 at $90
+- **PSA 10**: 10 sales, newest 2026-09-28 at $8,000
+- **PSA 9**: 16 sales, newest 2026-11-10 at $350
+- **PSA 8**: 8 sales, newest 2026-11-16 at $160
+- **PSA 7**: 5 sales, newest 2026-12-20 at $39
+- **PSA 6**: 3 sales, newest 2026-10-06 at $65
+- **PSA 5**: 1 sale, newest 2026-05-05 at $40
+- **CGC 10**: 1 sale, newest 2026-07-07 at $255
 - **CGC 9**: 1 sale, newest 2026-10-22 at $123
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $24
+- **CGC 8**: 1 sale, newest 2026-05-08 at $34
+- **BGS 9**: 1 sale, newest 2026-07-12 at $77
 - **BGS 8.5**: 1 sale, newest 2026-12-13 at $88
+- **CGC 7.5**: 2 sales, newest 2026-05-05 at $35
+- **CGC Authentic**: 1 sale, newest 2025-11-16 at $12
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Alolan Ninetales Gx #150
 `alolan-ninetales-gx-guardians-rising-150` · checked 2026-12-24 · https://alt.xyz/itm/3894dced-5bd8-4bb3-a145-73575c6396d2/sold
