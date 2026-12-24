@@ -13744,3 +13744,4 @@ sylveon-gx-guardians-rising-evolution-celebration-92 | ONEREAD-DONE | 2026-12-25
 golisopod-gx-burning-shadows-148 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 17 grades
 ashs-pikachu-star-promo-sm111 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 28 grades
 entei-gx-shining-legends-74 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 29 grades
+primarina-gx-42 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 31 grades

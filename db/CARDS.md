@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567395 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567495 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117777,10 +117777,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-07 at $3,000
 
 ## 2017 Pokémon Sun and Moon Primarina Gx #42
-`primarina-gx-42` · checked 2026-12-24 · https://alt.xyz/itm/c9e7cba4-b12c-48c7-ad54-6fced389c6df/sold
+`primarina-gx-42` · checked 2026-12-25 · https://alt.xyz/itm/c9e7cba4-b12c-48c7-ad54-6fced389c6df/sold, https://alt.xyz/itm/feb3d8b0-6684-459f-805e-56bf3b243bca/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $208
+- **PSA 10**: 15 sales, newest 2026-11-08 at $208
+- **PSA 9**: 16 sales, newest 2026-10-28 at $30
+- **PSA 8**: 16 sales, newest 2026-12-11 at $10
+- **PSA 7**: 8 sales, newest 2026-08-29 at $11
+- **PSA 6**: 13 sales, newest 2025-03-26 at $6
+- **PSA 5**: 1 sale, newest 2022-09-07 at $13
+- **CGC 10**: 12 sales, newest 2026-11-29 at $16
+- **CGC 9.5**: 3 sales, newest 2026-06-18 at $27
+- **CGC 9**: 4 sales, newest 2026-07-05 at $14
+- **CGC 8.5**: 5 sales, newest 2026-09-15 at $11
+- **CGC 8**: 1 sale, newest 2025-09-14 at $11
 - **BGS 10**: 1 sale, newest 2026-10-14 at $700
+- **BGS 9.5**: 1 sale, newest 2023-03-12 at $13
+- **BGS 9**: 2 sales, newest 2025-07-16 at $10
+- **BGS 8.5**: 1 sale, newest 2024-06-23 at $10
+- **CGC 6.5**: 2 sales, newest 2025-05-11 at $7
+- **CGC Authentic**: 3 sales, newest 2025-07-13 at $10
+- **CGC Pristine 10**: 2 sales, newest 2025-10-30 at $56
 
 ## 2017 Pokémon Sun and Moon Promo Card Festa Japanese Pikachu #061
 `pikachu-japanese-card-festa-promo-61` · checked 2026-12-24 · https://alt.xyz/itm/7b5f3b77-d2e0-48e6-9658-8ddf4c095df7/sold, https://alt.xyz/itm/8753b18c-12dd-4c81-885a-7fb1bbccd9ac/sold
