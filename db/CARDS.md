@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567179 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567244 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116751,10 +116751,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-23 at $51
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Golisopod Gx #148
-`golisopod-gx-burning-shadows-148` · checked 2026-12-24 · https://alt.xyz/itm/aae6008e-a36a-4f95-8fb2-7250ce7993bb/sold
+`golisopod-gx-burning-shadows-148` · checked 2026-12-25 · https://alt.xyz/itm/aae6008e-a36a-4f95-8fb2-7250ce7993bb/sold, https://alt.xyz/itm/323830e2-bd9b-4e5d-b77c-82b54b8f8914/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $700
-- **PSA 9**: 1 sale, newest 2026-09-25 at $80
+- **PSA 10**: 15 sales, newest 2026-10-13 at $700
+- **PSA 9**: 16 sales, newest 2026-11-12 at $16
+- **PSA 8**: 15 sales, newest 2026-10-12 at $16
+- **PSA 7**: 4 sales, newest 2026-05-24 at $10
+- **PSA 6**: 1 sale, newest 2025-10-03 at $26
+- **PSA 5**: 2 sales, newest 2025-11-10 at $10
+- **CGC 9.5**: 1 sale, newest 2025-01-08 at $10
+- **CGC 9**: 5 sales, newest 2026-08-06 at $25
+- **CGC 8.5**: 3 sales, newest 2024-09-20 at $12
+- **CGC 7**: 1 sale, newest 2025-09-12 at $10
+- **BGS 9**: 2 sales, newest 2025-07-23 at $25
+- **CGC 7.5**: 2 sales, newest 2026-04-06 at $10
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Lycanroc Gx #155
 `lycanroc-gx-burning-shadows-155` · checked 2026-12-24 · https://alt.xyz/itm/8e30e7c7-3399-4e93-a875-e934e2ec3ab2/sold, https://alt.xyz/itm/6e3c59f3-5b84-497c-bd48-b8934e9a0ef2/sold
