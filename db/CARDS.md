@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568000 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567994 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119712,11 +119712,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $380
 
 ## 2017 Pokémon XY Black Star Promos Mega Camerupt Ex Premium Collection M Camerupt Ex #XY198
-`m-camerupt-ex-star-promo-xy198` · checked 2026-12-24 · https://alt.xyz/itm/6b9b3e6d-936b-41f1-a1c0-4a6285f94b68/sold
+`m-camerupt-ex-star-promo-xy198` · checked 2026-12-25 · https://alt.xyz/itm/6b9b3e6d-936b-41f1-a1c0-4a6285f94b68/sold, https://alt.xyz/itm/c4897384-986a-4b99-81cc-2639d4c3bfca/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-15 at $360
-- **PSA 9**: 4 sales, newest 2026-10-25 at $55
-- **CGC 10**: 1 sale, newest 2026-10-20 at $79
+- **PSA 9**: 1 sale, newest 2026-12-23 at $52
+- **PSA 8**: 4 sales, newest 2026-05-20 at $21
+- **PSA 5**: 1 sale, newest 2026-03-04 at $32
+- **PSA 4**: 1 sale, newest 2023-01-30 at $35
 
 ## 2017 Pokémon XY Black Star Promos Premium Trainer's XY Collection Karen #XY177A
 `karen-star-promo-xy177a` · checked 2026-12-24 · https://alt.xyz/itm/5d925c14-5ea0-4a70-ba59-0b2566843168/sold, https://alt.xyz/itm/008544e4-aac0-40f1-88d1-5932a6fd2e52/sold
