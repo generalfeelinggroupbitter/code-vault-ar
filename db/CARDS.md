@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566722 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566748 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115340,9 +115340,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-22 at $69
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Shining Legends Mewtwo Gx #80
-`mewtwo-gx-japanese-strength-expansion-pack-shining-legends-80` · checked 2026-12-24 · https://alt.xyz/itm/35285e2a-b6d7-4bc7-9204-6a53c592011c/sold
+`mewtwo-gx-japanese-strength-expansion-pack-shining-legends-80` · checked 2026-12-25 · https://alt.xyz/itm/35285e2a-b6d7-4bc7-9204-6a53c592011c/sold, https://alt.xyz/itm/d7ad811e-0b6e-4ac9-b929-8e60759a4b2d/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $750
+- **PSA 10**: 16 sales, newest 2026-10-25 at $750
+- **PSA 9**: 5 sales, newest 2023-11-10 at $195
+- **PSA 8**: 2 sales, newest 2025-09-21 at $156
+- **PSA 4**: 1 sale, newest 2025-10-19 at $36
+- **CGC 10**: 1 sale, newest 2025-03-23 at $209
+- **BGS 10**: 1 sale, newest 2024-12-16 at $550
+- **CGC 6.5**: 1 sale, newest 2025-03-16 at $91
+- **CGC Pristine 10**: 2 sales, newest 2026-11-21 at $431
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Shining Legends S.E.P. Shining Legends Mewtwo Gx #75
 `mewtwo-gx-japanese-strength-expansion-pack-shining-legends-75` · checked 2026-12-24 · https://alt.xyz/itm/4638a44a-454d-4b1f-8f74-7a0ef93cff52/sold
