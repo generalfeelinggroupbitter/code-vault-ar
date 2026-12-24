@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553365 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553472 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106200,10 +106200,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 4 sales, newest 2026-06-13 at $1,483
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Poliwrath #25
-`poliwrath-japanese-20th-anniversary-collection-1st-edition-25` · checked 2026-12-24 · https://alt.xyz/itm/1f5c335a-13b3-4754-8be6-978b2d68a721/sold
+`poliwrath-japanese-20th-anniversary-collection-1st-edition-25` · checked 2026-12-24 · https://alt.xyz/itm/1f5c335a-13b3-4754-8be6-978b2d68a721/sold, https://alt.xyz/itm/18dcfe3d-2427-46c7-9db2-944fbc706919/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $71
-- **CGC 10**: 1 sale, newest 2026-12-16 at $100
+- **PSA 9**: 16 sales, newest 2026-12-18 at $31
+- **PSA 8**: 5 sales, newest 2026-11-03 at $21
+- **PSA 7**: 1 sale, newest 2026-12-10 at $19
+- **PSA 6**: 1 sale, newest 2026-09-06 at $10
+- **PSA 5**: 2 sales, newest 2026-04-08 at $25
+- **CGC 10**: 15 sales, newest 2026-12-20 at $40
+- **CGC 9.5**: 2 sales, newest 2024-09-27 at $24
+- **CGC 9**: 9 sales, newest 2026-11-29 at $14
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $25
+- **CGC 8**: 1 sale, newest 2024-04-28 at $8
+- **BGS 10**: 10 sales, newest 2026-08-29 at $90
+- **BGS 9.5**: 16 sales, newest 2026-11-08 at $45
+- **BGS 9**: 4 sales, newest 2023-12-09 at $11
+- **BGS Black Label 10**: 1 sale, newest 2024-01-05 at $242
+- **CGC 6**: 1 sale, newest 2024-06-16 at $7
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $7
+- **CGC Authentic**: 2 sales, newest 2026-10-15 at $19
+- **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $47
+- **SGC 9**: 2 sales, newest 2026-12-07 at $12
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Super Rare M Venusaur Ex #89
 `m-venusaur-ex-japanese-20th-anniversary-collection-1st-edition-89` · checked 2026-12-23 · https://alt.xyz/itm/56bd6681-df24-4ba2-895e-4df0fb761303/sold, https://alt.xyz/itm/0a89100a-c695-4998-bc43-b1c48cbef398/sold
