@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569946 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570024 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117531,10 +117531,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $17
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Primarina Gx #149
-`primarina-gx-guardians-rising-149` · checked 2026-12-24 · https://alt.xyz/itm/3d758176-fb02-43c7-8ba7-16380619b9ac/sold
+`primarina-gx-guardians-rising-149` · checked 2026-12-25 · https://alt.xyz/itm/3d758176-fb02-43c7-8ba7-16380619b9ac/sold, https://alt.xyz/itm/6d8316d9-921b-4de5-bb14-74837b9b94f5/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $276
-- **PSA 9**: 1 sale, newest 2026-10-15 at $104
+- **PSA 10**: 15 sales, newest 2026-11-15 at $305
+- **PSA 9**: 15 sales, newest 2026-12-11 at $35
+- **PSA 8**: 14 sales, newest 2026-12-22 at $40
+- **PSA 7**: 1 sale, newest 2026-07-14 at $25
+- **PSA 6**: 2 sales, newest 2026-06-07 at $26
+- **PSA 5**: 1 sale, newest 2026-01-02 at $27
+- **CGC 10**: 1 sale, newest 2023-10-28 at $40
+- **CGC 9**: 3 sales, newest 2025-03-24 at $36
+- **CGC 8**: 1 sale, newest 2026-08-16 at $25
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-06-05 at $204
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Promo 2 Pack Blister Cosmos Holo Machamp #65
 `machamp-guardians-rising-promo-cosmos-holo-65` · checked 2026-12-24 · https://alt.xyz/itm/675dd42e-5eae-4632-a5d5-93f9c131872f/sold
@@ -119593,10 +119602,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-02 at $492
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Foil Greninja #027
-`greninja-japanese-best-of-reverse-holo-27` · checked 2026-12-24 · https://alt.xyz/itm/21213c5e-c0ea-4ff3-b19c-5ad81ba467b9/sold
+`greninja-japanese-best-of-reverse-holo-27` · checked 2026-12-25 · https://alt.xyz/itm/21213c5e-c0ea-4ff3-b19c-5ad81ba467b9/sold, https://alt.xyz/itm/0619079d-63a1-49f4-a109-8cfe0a97355c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $323
-- **PSA 9**: 1 sale, newest 2026-12-11 at $72
+- **PSA 10**: 14 sales, newest 2026-11-30 at $323
+- **PSA 9**: 15 sales, newest 2026-12-11 at $72
+- **PSA 8**: 2 sales, newest 2026-03-08 at $48
+- **BGS 10**: 2 sales, newest 2024-08-11 at $82
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Foil Jirachi #80
 `jirachi-japanese-best-of-reverse-holo-80` · checked 2026-12-25 · https://alt.xyz/itm/459b3b4a-8245-4892-b6ad-ec58e580c7f7/sold, https://alt.xyz/itm/f1f18766-6f0f-4b29-bbdc-fd0ff1d6f43f/sold
