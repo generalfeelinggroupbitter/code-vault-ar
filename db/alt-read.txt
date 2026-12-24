@@ -13863,3 +13863,5 @@ dragapult-japanese-center-clear-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 s
 toxapex-gx-guardians-rising-holo-136 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
 alolan-vulpix-high-class-pack-gx-battle-boost-22 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades
 bulbasaur-shining-legends-reverse-holo-1 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 15 grades
+m-rayquaza-ex-best-105 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 17 grades
+lunala-gx-66 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 30 grades

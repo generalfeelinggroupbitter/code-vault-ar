@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572422 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572538 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114804,11 +114804,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $245
 
 ## 2017 Best Pokémon the of XY M Rayquaza Ex #105
-`m-rayquaza-ex-best-105` · checked 2026-12-24 · https://alt.xyz/itm/e26a5d06-e7d5-4045-a506-faff751455ae/sold
+`m-rayquaza-ex-best-105` · checked 2026-12-25 · https://alt.xyz/itm/e26a5d06-e7d5-4045-a506-faff751455ae/sold, https://alt.xyz/itm/17e4900e-41ba-4673-a1ea-527fb81b28cc/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-05 at $159
-- **PSA 9**: 1 sale, newest 2026-11-08 at $74
+- **PSA 10**: 16 sales, newest 2026-12-23 at $160
+- **PSA 9**: 8 sales, newest 2026-11-08 at $74
+- **PSA 6**: 1 sale, newest 2025-08-19 at $38
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $73
+- **BGS 8.5**: 1 sale, newest 2026-08-17 at $29
+- **BGS Black Label 10**: 1 sale, newest 2025-11-16 at $1,325
+- **CGC Pristine 10**: 3 sales, newest 2026-09-21 at $178
 
 ## 2017 Best Pokémon the of XY M Sharpedo Ex #178
 `m-sharpedo-ex-best-178` · checked 2026-12-25 · https://alt.xyz/itm/5eabbcc8-ae71-47c1-933c-d20a6598e687/sold, https://alt.xyz/itm/1a7397e9-0686-42a9-8927-928923be312f/sold
@@ -118257,9 +118261,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-01-25 at $12
 
 ## 2017 Pokémon Sun and Moon Lunala Gx #66
-`lunala-gx-66` · checked 2026-12-24 · https://alt.xyz/itm/dbf8775c-f598-4660-aafb-0d43f292aa8f/sold
+`lunala-gx-66` · checked 2026-12-25 · https://alt.xyz/itm/dbf8775c-f598-4660-aafb-0d43f292aa8f/sold, https://alt.xyz/itm/86d6414e-79a1-4200-9df6-fe2078cc647e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $117
+- **PSA 10**: 16 sales, newest 2026-12-13 at $117
+- **PSA 9**: 16 sales, newest 2026-12-06 at $36
+- **PSA 8**: 10 sales, newest 2026-03-12 at $15
+- **PSA 7**: 8 sales, newest 2025-12-30 at $25
+- **PSA 6**: 14 sales, newest 2026-11-15 at $20
+- **PSA 1**: 1 sale, newest 2026-05-10 at $32
+- **CGC 10**: 8 sales, newest 2026-08-11 at $25
+- **CGC 9**: 7 sales, newest 2026-11-08 at $12
+- **CGC 8.5**: 3 sales, newest 2026-09-12 at $20
+- **CGC 8**: 5 sales, newest 2026-12-16 at $11
+- **CGC 7**: 2 sales, newest 2026-08-23 at $9
+- **BGS 9.5**: 4 sales, newest 2026-05-24 at $60
+- **BGS 9**: 1 sale, newest 2026-03-24 at $12
+- **BGS 8.5**: 1 sale, newest 2025-03-08 at $13
+- **CGC 4**: 1 sale, newest 2025-07-29 at $2
+- **CGC 7.5**: 4 sales, newest 2026-03-31 at $5
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $106
+- **PSA Authentic**: 2 sales, newest 2026-07-07 at $15
 
 ## 2017 Pokémon Sun and Moon Midsummer's Pika Pika Alola Festival Booster Pack Purchase Marshadow Gx #116SMP
 `marshadow-gx-midsummers-pika-pika-alola-festival-booster-pack-purchase-116` · checked 2026-12-25 · https://alt.xyz/itm/da61d6d8-0608-41b4-87ae-041b28b7863e/sold, https://alt.xyz/itm/d5b5a899-a05d-49e9-a444-920be4ec4cd1/sold
