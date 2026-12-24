@@ -13608,3 +13608,5 @@ poncho-wearing-eevee-japanese-promo-144 | ONEREAD-DONE | 2026-12-24 | replaced 3
 magearna-star-mythical-collection-promo-holo-xy186 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 28 grades
 mimikyu-star-promo-cosmos-holo-sm29 | ONEREAD-DONE | 2026-12-24 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 22 grades
 gengar-crimson-invasion-reverse-holo-38 | ONEREAD-DONE | 2026-12-24 | replaced 25 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 25 grades
+pikachu-japanese-champions-league-68 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 23 grades
+poncho-wearing-eevee-japanese-mega-campaign-promo-139 | ONEREAD-DONE | 2026-12-24 | replaced 25 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 24 grades
