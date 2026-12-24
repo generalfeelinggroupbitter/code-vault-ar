@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570113 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570184 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118573,10 +118573,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-21 at $224
 
 ## 2017 Pokémon Sun and Moon Shining Legends Entei Gx #10
-`entei-gx-shining-legends-10` · checked 2026-12-24 · https://alt.xyz/itm/ff9809e0-43df-4729-961f-19ab4ea666eb/sold
+`entei-gx-shining-legends-10` · checked 2026-12-25 · https://alt.xyz/itm/ff9809e0-43df-4729-961f-19ab4ea666eb/sold, https://alt.xyz/itm/bedded28-ab98-4146-b4e2-93ca994ae7a5/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-29 at $157
-- **CGC 10**: 3 sales, newest 2026-10-25 at $65
+- **PSA 10**: 16 sales, newest 2026-12-19 at $392
+- **PSA 9**: 16 sales, newest 2026-12-20 at $31
+- **PSA 8**: 1 sale, newest 2026-11-21 at $16
+- **PSA 7**: 1 sale, newest 2026-05-17 at $7
+- **PSA 5**: 2 sales, newest 2025-12-04 at $11
+- **CGC 10**: 5 sales, newest 2026-12-01 at $31
+- **CGC 9**: 4 sales, newest 2026-08-02 at $8
+- **CGC 8.5**: 1 sale, newest 2025-12-20 at $10
+- **CGC 8**: 1 sale, newest 2024-06-09 at $8
+- **CGC 5.5**: 1 sale, newest 2026-09-14 at $10
+- **CGC 7.5**: 1 sale, newest 2026-10-19 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-03-23 at $68
 
 ## 2017 Pokémon Sun and Moon Shining Legends Entei Gx #71
 `entei-gx-shining-legends-71` · checked 2026-12-25 · https://alt.xyz/itm/0b0afd11-b04f-4a59-8bd3-481f827e7610/sold, https://alt.xyz/itm/34b72d2b-4133-4e89-b8d5-9cd247028226/sold
@@ -120262,9 +120272,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-19 at $65
 
 ## 2017 Ultra Pokémon Sun and Moon Sun Japanese Gardenia #70
-`gardenia-japanese-ultra-70` · checked 2026-12-24 · https://alt.xyz/itm/6feba1ce-0aa1-45a9-b5ee-003f5890df7b/sold
+`gardenia-japanese-ultra-70` · checked 2026-12-25 · https://alt.xyz/itm/6feba1ce-0aa1-45a9-b5ee-003f5890df7b/sold, https://alt.xyz/itm/27e14e73-8d57-4bda-ad89-c22a3fb2ec7a/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $59
+- **PSA 10**: 15 sales, newest 2026-11-15 at $320
+- **PSA 9**: 11 sales, newest 2026-12-08 at $45
+- **PSA 8**: 2 sales, newest 2025-10-29 at $48
+- **CGC 10**: 4 sales, newest 2024-11-17 at $94
+- **CGC 9**: 1 sale, newest 2024-07-09 at $100
+- **BGS 10**: 1 sale, newest 2026-01-22 at $400
+- **BGS 9.5**: 3 sales, newest 2026-03-05 at $96
+- **BGS 9**: 1 sale, newest 2024-03-23 at $147
+- **CGC 7.5**: 2 sales, newest 2025-10-30 at $123
+- **CGC Pristine 10**: 1 sale, newest 2024-07-28 at $275
 
 ## 2017 Ultra Pokémon Sun and Moon Sun Japanese Leafeon Gx #73
 `leafeon-gx-japanese-ultra-73` · checked 2026-12-24 · https://alt.xyz/itm/b3bf9876-7591-44a8-a1ce-ff2097a764fd/sold
