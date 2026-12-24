@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576940 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577066 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117824,9 +117824,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $89
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Silvally Gx #90
-`silvally-gx-crimson-invasion-90` · checked 2026-12-24 · https://alt.xyz/itm/da854c37-053d-4f1a-a6b2-3a6ac2e71af1/sold
+`silvally-gx-crimson-invasion-90` · checked 2026-12-25 · https://alt.xyz/itm/da854c37-053d-4f1a-a6b2-3a6ac2e71af1/sold, https://alt.xyz/itm/7da9bb65-fd47-45e1-b320-e6375b2436c8/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $135
+- **PSA 10**: 16 sales, newest 2026-12-20 at $135
+- **PSA 9**: 15 sales, newest 2026-11-22 at $21
+- **PSA 8**: 11 sales, newest 2026-12-06 at $13
+- **PSA 7**: 1 sale, newest 2023-04-22 at $25
+- **PSA 4**: 1 sale, newest 2023-04-13 at $11
+- **CGC 10**: 1 sale, newest 2025-12-07 at $20
+- **CGC 9.5**: 1 sale, newest 2024-11-10 at $7
+- **CGC 9**: 3 sales, newest 2026-08-22 at $15
+- **CGC 8.5**: 2 sales, newest 2026-09-16 at $20
+- **CGC 8**: 1 sale, newest 2026-05-10 at $7
+- **CGC 7**: 1 sale, newest 2024-07-19 at $1
+- **BGS 9.5**: 1 sale, newest 2023-02-05 at $15
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $10
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Toys R US Cosmos Holo Jangmo-O #75
 `jangmo-o-crimson-invasion-cosmos-holo-75` · checked 2026-12-25 · https://alt.xyz/itm/2e3bc9cc-03ae-461f-9c22-7799286dd9fc/sold, https://alt.xyz/itm/87021b20-21df-43b3-b045-5ebaba10c670/sold
@@ -120126,11 +120138,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-11-28 at $24
 
 ## 2017 Pokémon Sun and Moon Shining Legends Zoroark Gx #53
-`zoroark-gx-shining-legends-53` · checked 2026-12-24 · https://alt.xyz/itm/892f56b5-4998-4584-92d7-501197a4b6dc/sold
+`zoroark-gx-shining-legends-53` · checked 2026-12-25 · https://alt.xyz/itm/892f56b5-4998-4584-92d7-501197a4b6dc/sold, https://alt.xyz/itm/13f4e49f-4a55-4589-82ff-da33e720c5a1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $95
+- **PSA 10**: 16 sales, newest 2026-11-22 at $95
+- **PSA 9**: 15 sales, newest 2026-11-07 at $25
+- **PSA 8**: 13 sales, newest 2026-12-03 at $25
+- **PSA 7**: 5 sales, newest 2026-07-28 at $11
+- **PSA 6**: 2 sales, newest 2024-05-01 at $8
+- **PSA 5**: 1 sale, newest 2026-09-16 at $9
+- **PSA 4**: 2 sales, newest 2025-05-06 at $7
 - **PSA 1**: 1 sale, newest 2026-12-06 at $80
+- **CGC 10**: 7 sales, newest 2026-10-25 at $19
+- **CGC 9.5**: 1 sale, newest 2024-10-02 at $22
+- **CGC 9**: 6 sales, newest 2026-10-20 at $23
+- **CGC 8.5**: 5 sales, newest 2026-10-02 at $20
 - **BGS 9.5**: 1 sale, newest 2026-10-29 at $136
+- **BGS 8.5**: 1 sale, newest 2025-06-05 at $8
+- **CGC Authentic**: 2 sales, newest 2026-09-04 at $25
+- **CGC Pristine 10**: 3 sales, newest 2026-11-09 at $95
+- **SGC 8.5**: 1 sale, newest 2024-01-07 at $8
 
 ## 2017 Pokémon Sun and Moon Solgaleo Gx #143
 `solgaleo-gx-143` · checked 2026-12-25 · https://alt.xyz/itm/0fa34121-1deb-41b3-bfbb-093e41719ded/sold, https://alt.xyz/itm/e30656e5-d536-43ff-9cd0-1fd7a39147d5/sold
