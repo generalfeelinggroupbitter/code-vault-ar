@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571053 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571125 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115416,12 +115416,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-29 at $88
 
 ## 2017 Pokémon Japanese Sun & Moon Awakened Heroes Gengar #22
-`gengar-japanese-awakened-heroes-22` · checked 2026-12-24 · https://alt.xyz/itm/6a74327f-27b6-4a6f-8c72-3d6338adea37/sold
+`gengar-japanese-awakened-heroes-22` · checked 2026-12-25 · https://alt.xyz/itm/6a74327f-27b6-4a6f-8c72-3d6338adea37/sold, https://alt.xyz/itm/8ebceaad-ec40-4ec3-90fc-5e4ea31aa916/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $245
-- **PSA 9**: 3 sales, newest 2026-12-08 at $56
-- **PSA 8**: 1 sale, newest 2026-11-21 at $65
-- **CGC 10**: 2 sales, newest 2026-10-18 at $150
+- **PSA 9**: 16 sales, newest 2026-12-08 at $56
+- **PSA 8**: 4 sales, newest 2026-12-20 at $36
+- **PSA 7**: 2 sales, newest 2026-07-26 at $54
+- **CGC 10**: 8 sales, newest 2026-10-18 at $150
+- **CGC 9.5**: 2 sales, newest 2024-10-02 at $22
+- **CGC 9**: 4 sales, newest 2026-08-19 at $60
+- **CGC 8**: 3 sales, newest 2026-06-07 at $31
+- **CGC 5**: 1 sale, newest 2026-09-13 at $10
+- **CGC Pristine 10**: 11 sales, newest 2026-11-11 at $113
 
 ## 2017 Pokémon Japanese Sun & Moon Darkness That Consumes Light Guzma #56
 `guzma-japanese-darkness-that-consumes-light-56` · checked 2026-12-24 · https://alt.xyz/itm/3958bcf4-12fd-4f43-854f-e32577955d06/sold
@@ -120334,10 +120340,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $63
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Bewear #018
-`bewear-japanese-ash-vs-team-rocket-deck-kit-18` · checked 2026-12-24 · https://alt.xyz/itm/4f9d48df-a5de-448b-91da-96f344c5b67c/sold
+`bewear-japanese-ash-vs-team-rocket-deck-kit-18` · checked 2026-12-25 · https://alt.xyz/itm/4f9d48df-a5de-448b-91da-96f344c5b67c/sold, https://alt.xyz/itm/e721c585-476d-4965-a272-33bf42633121/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $330
-- **PSA 9**: 1 sale, newest 2026-11-09 at $194
+- **PSA 10**: 16 sales, newest 2026-11-08 at $330
+- **PSA 9**: 6 sales, newest 2026-11-09 at $194
+- **CGC 10**: 3 sales, newest 2025-09-28 at $35
+- **CGC 9**: 1 sale, newest 2026-08-23 at $67
+- **CGC 7.5**: 1 sale, newest 2024-09-29 at $7
+- **CGC Pristine 10**: 5 sales, newest 2025-11-04 at $153
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Meowth #013
 `meowth-japanese-ash-vs-team-rocket-deck-kit-13` · checked 2026-12-24 · https://alt.xyz/itm/68f21205-e61c-4984-a5a7-8c56b246a841/sold
