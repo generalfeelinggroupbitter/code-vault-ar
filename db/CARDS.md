@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567244 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567341 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116030,14 +116030,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 6 sales, newest 2025-12-08 at $325
 
 ## 2017 Pokémon Sun and Moon Black Star Promo I Choose You! Purchase Campaign Ash's Pikachu #SM111
-`ashs-pikachu-star-promo-sm111` · checked 2026-12-24 · https://alt.xyz/itm/44c74084-2995-4495-b84f-06b29e7dfbeb/sold
+`ashs-pikachu-star-promo-sm111` · checked 2026-12-25 · https://alt.xyz/itm/44c74084-2995-4495-b84f-06b29e7dfbeb/sold, https://alt.xyz/itm/fede8e25-3d8f-4de6-9d7a-d1bd97029e75/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-21 at $143
-- **PSA 8**: 8 sales, newest 2026-11-15 at $60
-- **PSA 1**: 1 sale, newest 2026-10-18 at $90
-- **CGC 10**: 1 sale, newest 2026-11-11 at $700
-- **CGC 9**: 4 sales, newest 2026-12-05 at $80
-- **CGC 8.5**: 1 sale, newest 2026-10-29 at $55
+- **PSA 10**: 14 sales, newest 2026-09-22 at $1,750
+- **PSA 9**: 15 sales, newest 2026-11-21 at $143
+- **PSA 8**: 16 sales, newest 2026-11-15 at $60
+- **PSA 7**: 15 sales, newest 2026-10-16 at $45
+- **PSA 6**: 6 sales, newest 2026-12-19 at $25
+- **PSA 5**: 1 sale, newest 2022-03-29 at $17
+- **PSA 2**: 1 sale, newest 2023-04-27 at $10
+- **PSA 1**: 2 sales, newest 2026-10-18 at $90
+- **CGC 10**: 4 sales, newest 2026-11-11 at $700
+- **CGC 9**: 15 sales, newest 2026-12-05 at $80
+- **CGC 8.5**: 16 sales, newest 2026-10-29 at $55
+- **CGC 8**: 1 sale, newest 2025-08-02 at $22
+- **CGC 5**: 1 sale, newest 2025-06-08 at $12
+- **CGC 6.5**: 1 sale, newest 2026-07-12 at $36
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $42
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $23
+- **PSA 8.5**: 1 sale, newest 2022-05-28 at $21
+- **PSA Authentic**: 3 sales, newest 2026-02-14 at $375
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Mimikyu Sidekick Collection Holo Mimikyu #SM99
 `mimikyu-star-promo-holo-sm99` · checked 2026-12-24 · https://alt.xyz/itm/6a6c86d8-c827-45d4-9cb6-082ffc7249e9/sold, https://alt.xyz/itm/598ee40b-f714-45f0-b4d8-6b0bc178dd45/sold
