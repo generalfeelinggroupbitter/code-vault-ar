@@ -13731,3 +13731,4 @@ umbreon-gx-80 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + 
 zoroark-gx-shining-legends-77 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 31 grades
 giratina-japanese-ultra-30 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
 zoroark-gx-star-promo-sm84 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 25 grades
+zygarde-ex-mega-powers-collection-promo-54 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 34 grades

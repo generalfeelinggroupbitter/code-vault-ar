@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566512 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566608 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115494,16 +115494,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 7 sales, newest 2026-12-17 at $50
 
 ## 2017 Pokémon Mega Powers Collection Promo Zygarde Ex #54a
-`zygarde-ex-mega-powers-collection-promo-54` · checked 2026-12-24 · https://alt.xyz/itm/cf9da946-7aeb-4b2c-bfa9-4dfdb598c21f/sold
+`zygarde-ex-mega-powers-collection-promo-54` · checked 2026-12-25 · https://alt.xyz/itm/cf9da946-7aeb-4b2c-bfa9-4dfdb598c21f/sold, https://alt.xyz/itm/0d230de8-de0a-4fe5-b325-5751ba4eedf3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-03 at $400
-- **PSA 9**: 16 sales, newest 2026-12-11 at $56
-- **PSA 8**: 1 sale, newest 2026-10-08 at $55
-- **PSA 1**: 3 sales, newest 2026-12-01 at $90
-- **CGC 9.5**: 1 sale, newest 2026-10-18 at $75
-- **CGC 9**: 1 sale, newest 2026-11-09 at $61
+- **PSA 10**: 14 sales, newest 2026-12-24 at $450
+- **PSA 9**: 16 sales, newest 2026-12-23 at $58
+- **PSA 8**: 15 sales, newest 2026-12-11 at $36
+- **PSA 7**: 9 sales, newest 2026-11-25 at $45
+- **PSA 6**: 12 sales, newest 2026-12-07 at $16
+- **PSA 5**: 3 sales, newest 2026-11-16 at $30
+- **PSA 4**: 1 sale, newest 2025-10-04 at $61
+- **PSA 2**: 1 sale, newest 2025-07-20 at $24
+- **PSA 1**: 5 sales, newest 2026-12-01 at $90
+- **CGC 10**: 13 sales, newest 2026-09-21 at $199
+- **CGC 9.5**: 4 sales, newest 2026-12-20 at $10
+- **CGC 9**: 14 sales, newest 2026-11-11 at $41
+- **CGC 8.5**: 16 sales, newest 2026-11-11 at $24
+- **CGC 8**: 3 sales, newest 2026-03-20 at $40
 - **BGS 9**: 1 sale, newest 2026-11-28 at $60
+- **CGC 7.5**: 2 sales, newest 2025-09-21 at $22
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $18
+- **CGC Pristine 10**: 1 sale, newest 2025-12-13 at $599
 - **PSA 8.5**: 1 sale, newest 2026-10-24 at $132
+- **SGC 10**: 1 sale, newest 2024-01-27 at $55
+- **SGC 9**: 1 sale, newest 2024-08-14 at $11
 
 ## 2017 Pokémon Phantom Forces Premium Trainer's XY Collection Aegislash Ex #65a
 `aegislash-ex-phantom-forces-65` · checked 2026-12-24 · https://alt.xyz/itm/54dfd042-1560-4a80-91db-a7653e5a139f/sold, https://alt.xyz/itm/d587a3e7-0707-439b-8100-74a98d19cad9/sold
