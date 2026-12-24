@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559227 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559283 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115593,10 +115593,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-11-25 at $9
 
 ## 2017 Pokémon Sun & Moon Strength Expansion Pack Japanese Hyper Rare Sylveon Gx #64
-`sylveon-gx-japanese-strength-expansion-pack-64` · checked 2026-12-24 · https://alt.xyz/itm/33942a51-349f-40c2-8f52-0ec91fb6d9c0/sold
+`sylveon-gx-japanese-strength-expansion-pack-64` · checked 2026-12-24 · https://alt.xyz/itm/33942a51-349f-40c2-8f52-0ec91fb6d9c0/sold, https://alt.xyz/itm/af27b5c3-ff11-4dd0-8d7b-036ade45bcdb/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $3,600
-- **PSA 8**: 1 sale, newest 2026-12-20 at $195
+- **PSA 10**: 3 sales, newest 2026-10-25 at $3,600
+- **PSA 9**: 3 sales, newest 2026-03-07 at $760
+- **PSA 8**: 1 sale, newest 2024-07-28 at $384
+- **CGC 10**: 1 sale, newest 2025-08-07 at $709
+- **CGC 8**: 1 sale, newest 2025-12-19 at $680
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Ash's Pikachu Gx #005
 `ashs-pikachu-gx-japanese-ash-vs-team-rocket-deck-kit-5` · checked 2026-12-24 · https://alt.xyz/itm/28bf424a-ea20-4e5b-9c3c-57cbd375ee22/sold
@@ -116998,15 +117001,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-18 at $350
 
 ## 2017 Pokémon Sun and Moon Pikachu's Easter Promo Japanese Sparkling Spring Festival Purchase Easter's Pikachu #055
-`easters-pikachu-japanese-pikachus-easter-promo-55` · checked 2026-12-24 · https://alt.xyz/itm/34fcde5e-ee7d-434e-bf28-04e234623117/sold
+`easters-pikachu-japanese-pikachus-easter-promo-55` · checked 2026-12-24 · https://alt.xyz/itm/34fcde5e-ee7d-434e-bf28-04e234623117/sold, https://alt.xyz/itm/0fe38298-c87c-48aa-89cd-6891621d05ab/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $2,500
-- **PSA 9**: 9 sales, newest 2026-12-20 at $760
-- **PSA 8**: 4 sales, newest 2026-11-26 at $515
-- **PSA 6**: 1 sale, newest 2026-12-13 at $516
-- **PSA 1**: 2 sales, newest 2026-11-13 at $750
-- **CGC 10**: 2 sales, newest 2026-12-14 at $1,020
-- **CGC 9.5**: 1 sale, newest 2026-11-05 at $883
+- **PSA 9**: 15 sales, newest 2026-12-20 at $760
+- **PSA 8**: 15 sales, newest 2026-11-26 at $515
+- **PSA 7**: 8 sales, newest 2026-04-03 at $500
+- **PSA 6**: 2 sales, newest 2026-12-13 at $516
+- **PSA 5**: 1 sale, newest 2025-08-30 at $223
+- **PSA 4**: 1 sale, newest 2026-02-14 at $370
+- **PSA 1**: 5 sales, newest 2026-11-13 at $750
+- **CGC 10**: 6 sales, newest 2026-12-14 at $1,020
+- **CGC 9.5**: 2 sales, newest 2026-11-05 at $883
+- **CGC 9**: 6 sales, newest 2026-04-26 at $725
+- **CGC 8.5**: 1 sale, newest 2025-11-11 at $660
+- **BGS 9**: 2 sales, newest 2025-09-28 at $417
+- **CGC 6.5**: 1 sale, newest 2026-05-04 at $897
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $372
+- **CGC Pristine 10**: 2 sales, newest 2026-03-07 at $3,000
 
 ## 2017 Pokémon Sun and Moon Primarina Gx #42
 `primarina-gx-42` · checked 2026-12-24 · https://alt.xyz/itm/c9e7cba4-b12c-48c7-ad54-6fced389c6df/sold

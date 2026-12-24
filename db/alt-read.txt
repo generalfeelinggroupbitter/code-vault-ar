@@ -13618,3 +13618,5 @@ poncho-wearing-eevee-japanese-mega-campaign-143 | ONEREAD-DONE | 2026-12-24 | re
 lugia-japanese-best-of-reverse-holo-102 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
 mimikyu-guardians-rising-holo-58 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 2 grades
 karen-star-promo-xy177a | ONEREAD-DONE | 2026-12-24 | replaced 34 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 26 grades
+easters-pikachu-japanese-pikachus-easter-promo-55 | ONEREAD-DONE | 2026-12-24 | replaced 35 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 29 grades
+sylveon-gx-japanese-strength-expansion-pack-64 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades
