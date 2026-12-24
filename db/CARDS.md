@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573580 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573607 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115603,10 +115603,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-08-30 at $89
 
 ## 2017 Pokémon Japanese the Best of XY Miltank-Reverse Foil #101
-`miltank-reverse-foil-japanese-best-of-reverse-holo-101` · checked 2026-12-24 · https://alt.xyz/itm/916fcab3-998f-4e1b-b39c-f6ef27e78fde/sold
+`miltank-reverse-foil-japanese-best-of-reverse-holo-101` · checked 2026-12-25 · https://alt.xyz/itm/916fcab3-998f-4e1b-b39c-f6ef27e78fde/sold, https://alt.xyz/itm/d84b910c-822d-4c52-9b06-900b0aa9266d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-21 at $263
-- **PSA 9**: 1 sale, newest 2026-10-30 at $125
+- **PSA 10**: 12 sales, newest 2026-10-21 at $263
+- **PSA 9**: 9 sales, newest 2026-12-20 at $31
+- **PSA 8**: 1 sale, newest 2025-01-23 at $44
 
 ## 2017 Pokémon Japanese the Best of XY Pikachu #29
 `pikachu-japanese-best-of-29` · checked 2026-12-24 · https://alt.xyz/itm/1ba34f73-bebd-4a27-bf76-3fc3597e065e/sold
@@ -119427,9 +119428,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-10-03 at $66
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Venusaur #3
-`venusaur-japanese-shining-legends-3` · checked 2026-12-24 · https://alt.xyz/itm/d8b243c5-138e-44f0-a450-f09599dbe6cc/sold
+`venusaur-japanese-shining-legends-3` · checked 2026-12-25 · https://alt.xyz/itm/d8b243c5-138e-44f0-a450-f09599dbe6cc/sold, https://alt.xyz/itm/63d5ce14-a405-4e85-8bbc-d45154382056/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $105
+- **PSA 10**: 4 sales, newest 2026-12-19 at $105
+- **PSA 9**: 2 sales, newest 2026-12-23 at $27
+- **BGS 9.5**: 4 sales, newest 2026-11-23 at $13
 
 ## 2017 Pokémon Sun and Moon Shining Legends Mewtwo Gx #72
 `mewtwo-gx-shining-legends-72` · checked 2026-12-25 · https://alt.xyz/itm/09d89c8b-7c2d-4bea-8ffe-26e259de74cc/sold, https://alt.xyz/itm/65b5ab63-69f2-425e-bc9a-ca5f109c384c/sold
