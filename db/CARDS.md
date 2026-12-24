@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571362 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571483 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116826,9 +116826,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-30 at $51
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Necrozma Gx #63
-`necrozma-gx-burning-shadows-63` · checked 2026-12-24 · https://alt.xyz/itm/6dab08c0-cbba-4cf7-a9f7-cead86eb1618/sold
+`necrozma-gx-burning-shadows-63` · checked 2026-12-25 · https://alt.xyz/itm/6dab08c0-cbba-4cf7-a9f7-cead86eb1618/sold, https://alt.xyz/itm/53659ef3-d02a-4580-9da0-d52b9c180324/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $350
+- **PSA 10**: 15 sales, newest 2026-11-11 at $350
+- **PSA 9**: 16 sales, newest 2026-11-13 at $13
+- **PSA 8**: 16 sales, newest 2026-12-13 at $18
+- **PSA 7**: 8 sales, newest 2026-08-04 at $14
+- **PSA 6**: 6 sales, newest 2026-08-27 at $18
+- **PSA 4**: 1 sale, newest 2023-11-13 at $6
+- **CGC 10**: 3 sales, newest 2026-12-02 at $30
+- **CGC 9**: 4 sales, newest 2026-10-08 at $20
+- **CGC 8.5**: 3 sales, newest 2026-07-26 at $13
+- **CGC 8**: 2 sales, newest 2026-11-22 at $7
+- **BGS 9**: 2 sales, newest 2022-10-24 at $11
+- **CGC 7.5**: 3 sales, newest 2026-06-08 at $7
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-12-13 at $115
+- **PSA 8.5**: 1 sale, newest 2021-08-25 at $14
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Noivern Gx #141
 `noivern-gx-burning-shadows-141` · checked 2026-12-25 · https://alt.xyz/itm/3b2664e2-177b-44e4-bbb4-4441d6682048/sold, https://alt.xyz/itm/12abbd94-390f-49bd-b570-c419964a0104/sold
@@ -117861,9 +117875,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-06 at $71
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Wishiwashi Gx #133
-`wishiwashi-gx-guardians-rising-133` · checked 2026-12-24 · https://alt.xyz/itm/aa4d078c-6b58-477e-84f9-18890cc07573/sold
+`wishiwashi-gx-guardians-rising-133` · checked 2026-12-25 · https://alt.xyz/itm/aa4d078c-6b58-477e-84f9-18890cc07573/sold, https://alt.xyz/itm/18b66f38-f5f7-482b-b299-e34fe45b6f26/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-12 at $349
+- **PSA 10**: 15 sales, newest 2026-11-12 at $349
+- **PSA 9**: 13 sales, newest 2026-11-29 at $31
+- **PSA 8**: 7 sales, newest 2026-11-26 at $19
+- **PSA 5**: 1 sale, newest 2025-01-10 at $3
+- **CGC 9**: 3 sales, newest 2026-08-30 at $7
+- **CGC 8.5**: 1 sale, newest 2025-10-11 at $9
+- **CGC 8**: 1 sale, newest 2026-01-22 at $11
+- **CGC Pristine 10**: 1 sale, newest 2025-12-14 at $52
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Wishiwashi Gx #151
 `wishiwashi-gx-guardians-rising-151` · checked 2026-12-24 · https://alt.xyz/itm/7c8e6676-95bc-4444-a919-9075a856a981/sold
