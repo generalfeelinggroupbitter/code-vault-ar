@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575186 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575209 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114701,10 +114701,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-09-08 at $285
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Golbat #038
-`golbat-japanese-best-reverse-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/49194868-d233-4f65-94cd-7d7aec95aa84/sold
+`golbat-japanese-best-reverse-holo-38` · checked 2026-12-25 · https://alt.xyz/itm/49194868-d233-4f65-94cd-7d7aec95aa84/sold, https://alt.xyz/itm/4230ff60-2e01-4987-9bac-3f18a4e1a18b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-27 at $200
-- **PSA 9**: 1 sale, newest 2026-10-04 at $59
+- **PSA 10**: 16 sales, newest 2026-10-27 at $200
+- **PSA 9**: 2 sales, newest 2026-10-04 at $59
+- **PSA 8**: 1 sale, newest 2023-04-28 at $13
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $8
+- **CGC 8**: 1 sale, newest 2025-07-27 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-01-18 at $38
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Hoopa #057
 `hoopa-japanese-best-reverse-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/758ec8ce-a99f-4d1d-9cc4-cb5b8323bc09/sold
@@ -115577,9 +115581,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-30 at $276
 
 ## 2017 Pokémon Japanese Sun & Moon Solgaleo Gx & Lunala Gx Legendary Starter Set Latios #002
-`latios-japanese-solgaleo-gx-lunala-gx-legendary-starter-set-2` · checked 2026-12-24 · https://alt.xyz/itm/9e4b0ed4-f813-4d1b-93de-0bd9f4ebd07c/sold
+`latios-japanese-solgaleo-gx-lunala-gx-legendary-starter-set-2` · checked 2026-12-25 · https://alt.xyz/itm/9e4b0ed4-f813-4d1b-93de-0bd9f4ebd07c/sold, https://alt.xyz/itm/4419a9c5-947c-4f04-be67-1fe62049edbc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $76
+- **PSA 10**: 3 sales, newest 2026-12-08 at $76
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Facing A New Trial Darkrai Gx #63
 `darkrai-gx-japanese-strength-expansion-pack-facing-a-new-trial-63` · checked 2026-12-25 · https://alt.xyz/itm/129895eb-387f-4062-81c4-09afb432d0a1/sold, https://alt.xyz/itm/bfc02bad-f0ba-4508-bb65-0119240690ef/sold

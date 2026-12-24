@@ -13931,3 +13931,5 @@ mimikyu-high-class-pack-gx-battle-boost-43 | ONEREAD-DONE | 2026-12-25 | replace
 wobbuffet-japanese-best-reverse-holo-47 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 5 grades
 ho-oh-gx-japanese-12 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 15 grades
 pikachu-japanese-darkness-that-consumes-light-13 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
+latios-japanese-solgaleo-gx-lunala-gx-legendary-starter-set-2 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
+golbat-japanese-best-reverse-holo-38 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 7 grades
