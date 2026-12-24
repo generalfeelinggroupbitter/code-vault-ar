@@ -13701,3 +13701,5 @@ m-lucario-ex-japanese-best-of-176 | ONEREAD-DONE | 2026-12-25 | replaced 10 sale
 turtonator-gx-guardians-rising-131 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 19 grades
 zygarde-star-promo-holo-sm15 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 16 grades
 ashs-pikachu-japanese-75 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
+raichu-burning-shadows-holo-41 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 19 grades
+entei-gx-shining-legends-71 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 30 grades

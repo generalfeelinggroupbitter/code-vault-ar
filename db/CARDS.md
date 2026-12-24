@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564768 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564922 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116425,10 +116425,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-09-13 at $6
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Raichu #41
-`raichu-burning-shadows-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/87bbd812-e968-4ef8-b64d-84cf0a5e12a1/sold
+`raichu-burning-shadows-holo-41` · checked 2026-12-25 · https://alt.xyz/itm/87bbd812-e968-4ef8-b64d-84cf0a5e12a1/sold, https://alt.xyz/itm/98a3825f-920b-4b55-a992-19a9b180cb54/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $1,000
-- **PSA 9**: 1 sale, newest 2026-10-05 at $60
+- **PSA 10**: 16 sales, newest 2026-12-01 at $1,000
+- **PSA 9**: 16 sales, newest 2026-11-17 at $50
+- **PSA 8**: 15 sales, newest 2026-07-08 at $14
+- **PSA 7**: 2 sales, newest 2026-08-04 at $28
+- **PSA 6**: 1 sale, newest 2021-11-19 at $14
+- **PSA 5**: 1 sale, newest 2024-12-09 at $3
+- **CGC 10**: 2 sales, newest 2026-01-12 at $16
+- **CGC 9.5**: 3 sales, newest 2026-12-09 at $38
+- **CGC 9**: 6 sales, newest 2026-11-08 at $8
+- **CGC 8.5**: 6 sales, newest 2026-10-25 at $7
+- **CGC 8**: 2 sales, newest 2025-08-17 at $6
+- **BGS 9**: 2 sales, newest 2026-08-27 at $18
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Machamp Gx #64
 `machamp-gx-64` · checked 2026-12-24 · https://alt.xyz/itm/023fc902-3b70-4437-b4a2-14567d734512/sold
@@ -117981,11 +117991,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-10-25 at $65
 
 ## 2017 Pokémon Sun and Moon Shining Legends Entei Gx #71
-`entei-gx-shining-legends-71` · checked 2026-12-24 · https://alt.xyz/itm/0b0afd11-b04f-4a59-8bd3-481f827e7610/sold
+`entei-gx-shining-legends-71` · checked 2026-12-25 · https://alt.xyz/itm/0b0afd11-b04f-4a59-8bd3-481f827e7610/sold, https://alt.xyz/itm/34b72d2b-4133-4e89-b8d5-9cd247028226/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $576
-- **PSA 9**: 8 sales, newest 2026-12-19 at $62
-- **CGC 9.5**: 1 sale, newest 2026-10-19 at $70
+- **PSA 10**: 13 sales, newest 2026-12-18 at $576
+- **PSA 9**: 11 sales, newest 2026-12-19 at $62
+- **PSA 8**: 16 sales, newest 2026-12-11 at $36
+- **PSA 7**: 7 sales, newest 2026-09-06 at $24
+- **PSA 6**: 3 sales, newest 2022-12-26 at $20
+- **PSA 5**: 4 sales, newest 2026-03-16 at $16
+- **PSA 4**: 1 sale, newest 2022-01-18 at $8
+- **PSA 2**: 1 sale, newest 2025-06-28 at $6
+- **CGC 10**: 3 sales, newest 2026-07-28 at $55
+- **CGC 9.5**: 4 sales, newest 2026-10-19 at $70
+- **CGC 9**: 15 sales, newest 2026-10-30 at $30
+- **CGC 8.5**: 12 sales, newest 2026-11-14 at $25
+- **CGC 8**: 6 sales, newest 2026-12-21 at $10
+- **CGC 7**: 1 sale, newest 2026-08-09 at $19
+- **BGS 9.5**: 1 sale, newest 2025-10-09 at $28
+- **BGS 9**: 1 sale, newest 2021-07-03 at $35
+- **BGS 8.5**: 2 sales, newest 2026-12-06 at $19
+- **CGC 5**: 1 sale, newest 2026-11-13 at $7
+- **CGC 7.5**: 3 sales, newest 2026-06-21 at $10
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $10
+- **SGC 7**: 1 sale, newest 2025-02-06 at $6
+- **SGC 9.5**: 1 sale, newest 2024-01-07 at $13
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Hoopa #55
 `hoopa-shining-legends-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/e6f5c316-ce10-4284-a594-81b6b19f88b6/sold
