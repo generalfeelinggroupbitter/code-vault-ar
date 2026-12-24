@@ -14101,3 +14101,5 @@ jirachi-celestial-storm-holo-97 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales 
 arceus-forbidden-light-holo-96 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 27 grades
 eevee-japanese-munch-a-retrospective-promo-287 | ONEREAD-DONE | 2026-12-25 | replaced 72 sales (last 12 months + Alt's span per grade) with 199 from Alt; pop 37 grades
 celebi-lost-thunder-holo-19 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 27 grades
+latias-latios-gx-japanese-tag-bolt-105 | ONEREAD-DONE | 2026-12-25 | replaced 45 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 35 grades
+giratina-lost-thunder-holo-97 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades

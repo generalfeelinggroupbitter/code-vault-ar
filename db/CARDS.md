@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581481 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581600 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123998,13 +123998,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-04 at $99
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Giratina #97
-`giratina-lost-thunder-holo-97` · checked 2026-12-24 · https://alt.xyz/itm/a1296590-5e41-4ff8-9275-7a2d86012c83/sold
+`giratina-lost-thunder-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/a1296590-5e41-4ff8-9275-7a2d86012c83/sold, https://alt.xyz/itm/ffa7c986-bd09-4f5f-8957-760a63dbabcf/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $6,300
-- **PSA 9**: 2 sales, newest 2026-12-06 at $790
-- **PSA 8**: 2 sales, newest 2026-12-06 at $350
-- **PSA 7**: 1 sale, newest 2026-10-11 at $56
-- **CGC 9.5**: 1 sale, newest 2026-12-06 at $399
+- **PSA 10**: 7 sales, newest 2026-12-06 at $6,300
+- **PSA 9**: 7 sales, newest 2026-12-06 at $790
+- **PSA 8**: 10 sales, newest 2026-12-06 at $350
+- **PSA 7**: 2 sales, newest 2026-12-23 at $65
+- **PSA 6**: 1 sale, newest 2026-06-23 at $40
+- **CGC 10**: 2 sales, newest 2025-10-26 at $150
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $399
+- **CGC 8.5**: 5 sales, newest 2026-12-18 at $11
+- **CGC 8**: 2 sales, newest 2025-11-13 at $14
+- **CGC 7**: 1 sale, newest 2026-09-27 at $5
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Suicune #59
 `suicune-lost-thunder-holo-59` · checked 2026-12-24 · https://alt.xyz/itm/b0cf4b77-90c8-496c-8663-1ce68f300904/sold
@@ -125004,17 +125009,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-11-19 at $52
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Latias/Latios Gx #105
-`latias-latios-gx-japanese-tag-bolt-105` · checked 2026-12-24 · https://alt.xyz/itm/3df9c903-c3c0-4d8e-ab61-a4a31f1d8f98/sold
+`latias-latios-gx-japanese-tag-bolt-105` · checked 2026-12-25 · https://alt.xyz/itm/3df9c903-c3c0-4d8e-ab61-a4a31f1d8f98/sold, https://alt.xyz/itm/77caddae-7830-4ef6-957b-fd157cd6d006/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $4,685
-- **PSA 9**: 16 sales, newest 2026-12-20 at $1,290
-- **PSA 8**: 3 sales, newest 2026-12-02 at $1,700
-- **PSA 7**: 1 sale, newest 2026-10-29 at $1,375
-- **CGC 10**: 1 sale, newest 2026-12-20 at $1,830
-- **CGC 9**: 1 sale, newest 2026-12-13 at $1,200
-- **BGS 9.5**: 2 sales, newest 2026-11-29 at $2,325
-- **BGS 9**: 3 sales, newest 2026-12-20 at $2,000
+- **PSA 10**: 15 sales, newest 2026-12-20 at $4,685
+- **PSA 9**: 13 sales, newest 2026-12-06 at $1,890
+- **PSA 8**: 13 sales, newest 2026-12-02 at $1,700
+- **PSA 7**: 6 sales, newest 2026-10-29 at $1,375
+- **PSA 6**: 1 sale, newest 2024-06-23 at $250
+- **PSA 5**: 3 sales, newest 2026-04-30 at $1,025
+- **PSA 3**: 1 sale, newest 2024-09-19 at $69
+- **PSA 2**: 1 sale, newest 2025-12-30 at $800
+- **PSA 1**: 1 sale, newest 2026-12-23 at $1,000
+- **CGC 10**: 13 sales, newest 2026-06-14 at $2,850
+- **CGC 9.5**: 2 sales, newest 2025-09-21 at $1,200
+- **CGC 9**: 5 sales, newest 2026-12-13 at $1,200
+- **BGS 10**: 14 sales, newest 2026-03-22 at $4,741
+- **BGS 9.5**: 14 sales, newest 2026-11-29 at $2,675
+- **BGS 9**: 7 sales, newest 2026-12-20 at $2,000
+- **BGS 8.5**: 2 sales, newest 2026-07-01 at $1,575
+- **BGS 8**: 4 sales, newest 2024-10-12 at $400
 - **BGS 6**: 2 sales, newest 2026-12-14 at $1,000
+- **BGS Black Label 10**: 8 sales, newest 2026-08-09 at $58,560
+- **CGC 5.5**: 1 sale, newest 2024-08-04 at $372
+- **CGC Pristine 10**: 6 sales, newest 2026-11-19 at $5,320
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Magikarp #27
 `magikarp-japanese-tag-bolt-27` · checked 2026-12-24 · https://alt.xyz/itm/b7145925-fc46-4d71-b0bf-ec76644902c2/sold

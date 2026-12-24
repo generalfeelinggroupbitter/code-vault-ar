@@ -3768,3 +3768,6 @@ latios-celestial-storm-holo-108 | CGC 9 | $2 | 2023-12-10 | Alt-reported eBay (a
 arceus-forbidden-light-holo-96 | PSA 10 | $26 | 2023-01-15 | Alt-reported eBay (auction) | grade median $160 | OPEN
 eevee-japanese-munch-a-retrospective-promo-287 | CGC 8.5 | $203 | 2024-10-01 | Alt-reported eBay (auction) | grade median $1,020 | OPEN
 eevee-japanese-munch-a-retrospective-promo-287 | CGC 8.5 | $195 | 2024-05-13 | Alt-reported eBay (best offer) | grade median $1,020 | OPEN
+latias-latios-gx-japanese-tag-bolt-105 | BGS 9 | $161 | 2021-12-14 | Alt-reported eBay (auction) | grade median $900 | OPEN
+giratina-lost-thunder-holo-97 | PSA 9 | $13 | 2024-05-19 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $66 | OPEN
+giratina-lost-thunder-holo-97 | PSA 9 | $15 | 2023-06-18 | Alt-reported eBay (auction) | grade median $66 | OPEN
