@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567010 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567068 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116566,10 +116566,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-11 at $350
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Noivern Gx #141
-`noivern-gx-burning-shadows-141` · checked 2026-12-24 · https://alt.xyz/itm/3b2664e2-177b-44e4-bbb4-4441d6682048/sold
+`noivern-gx-burning-shadows-141` · checked 2026-12-25 · https://alt.xyz/itm/3b2664e2-177b-44e4-bbb4-4441d6682048/sold, https://alt.xyz/itm/12abbd94-390f-49bd-b570-c419964a0104/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $675
-- **PSA 9**: 1 sale, newest 2026-11-27 at $60
+- **PSA 10**: 16 sales, newest 2026-12-10 at $675
+- **PSA 9**: 15 sales, newest 2026-11-27 at $60
+- **PSA 8**: 16 sales, newest 2026-09-29 at $35
+- **PSA 7**: 2 sales, newest 2025-11-07 at $15
+- **PSA 6**: 2 sales, newest 2026-05-02 at $9
+- **PSA 5**: 1 sale, newest 2026-10-20 at $22
+- **CGC 8.5**: 3 sales, newest 2026-11-15 at $15
+- **BGS 9**: 1 sale, newest 2026-08-13 at $12
+- **BGS 8.5**: 2 sales, newest 2022-10-24 at $10
+- **CGC 7.5**: 1 sale, newest 2025-02-16 at $7
+- **CGC Authentic**: 1 sale, newest 2026-06-04 at $160
+- **CGC Pristine 10**: 1 sale, newest 2026-04-02 at $185
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Reverse Foil Pikachu #40
 `pikachu-burning-shadows-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/b1c46e7c-69d5-45f5-89af-afb7a4bfd335/sold, https://alt.xyz/itm/c53c5d23-b7e0-44ab-8357-3da6491853ba/sold
