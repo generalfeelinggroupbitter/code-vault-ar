@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579639 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579647 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114664,9 +114664,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-08-21 at $89
 
 ## 2017 Best Pokémon the of XY Bronzong Break #83
-`bronzong-break-best-83` · checked 2026-12-24 · https://alt.xyz/itm/2694b654-0b16-4bc2-b090-7e9bba7a8eb2/sold
+`bronzong-break-best-83` · checked 2026-12-25 · https://alt.xyz/itm/2694b654-0b16-4bc2-b090-7e9bba7a8eb2/sold, https://alt.xyz/itm/f4f64582-a3b7-421f-9815-c064d4e644c3/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-17 at $66
+- **PSA 10**: 7 sales, newest 2026-10-17 at $66
+- **PSA 9**: 2 sales, newest 2026-09-16 at $20
+- **CGC 9**: 1 sale, newest 2026-05-10 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $43
 
 ## 2017 Best Pokémon the of XY Camerupt Ex #12
 `camerupt-ex-best-12` · checked 2026-12-24 · https://alt.xyz/itm/36d3883f-aab0-43fe-98b7-8d2985ad83d7/sold
