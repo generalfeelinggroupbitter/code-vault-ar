@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554601 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554712 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103047,9 +103047,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $8
 
 ## 2016 Breakpoint English Trevenant Break #66
-`trevenant-break-breakpoint-66` · checked 2026-12-24 · https://alt.xyz/itm/ee78b0f9-7073-4384-ab20-5e383545701b/sold
+`trevenant-break-breakpoint-66` · checked 2026-12-24 · https://alt.xyz/itm/ee78b0f9-7073-4384-ab20-5e383545701b/sold, https://alt.xyz/itm/f8e57ebd-4936-4360-8d29-a7baf25e01d5/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-04 at $83
+- **PSA 10**: 16 sales, newest 2026-12-23 at $850
+- **PSA 9**: 15 sales, newest 2026-11-04 at $83
+- **PSA 8**: 8 sales, newest 2026-07-19 at $33
+- **PSA 7**: 4 sales, newest 2026-10-22 at $15
+- **PSA 6**: 2 sales, newest 2026-05-25 at $15
+- **PSA 5**: 1 sale, newest 2026-07-08 at $18
+- **CGC 10**: 1 sale, newest 2024-10-08 at $32
+- **CGC 9.5**: 1 sale, newest 2026-06-14 at $12
+- **CGC 9**: 1 sale, newest 2026-01-29 at $8
+- **CGC 8.5**: 5 sales, newest 2026-09-14 at $17
+- **CGC 8**: 1 sale, newest 2025-07-13 at $6
+- **CGC 7**: 1 sale, newest 2026-01-04 at $8
+- **CGC 5**: 1 sale, newest 2025-03-30 at $8
+- **CGC 6.5**: 2 sales, newest 2026-09-22 at $16
+- **CGC 7.5**: 2 sales, newest 2026-06-01 at $18
+- **CGC Authentic**: 1 sale, newest 2025-03-02 at $8
 
 ## 2016 Collection Moon - Sm1m Japanese Hyper Rare Holo Umbreon Gx #69
 `umbreon-gx-japanese-collection-sm1m-holo-69` · checked 2026-12-23 · https://alt.xyz/itm/3a11ca24-60d2-4d1a-b4c2-737a260999c9/sold, https://alt.xyz/itm/0cfdb151-f213-41a5-a57d-8bcd35325d33/sold
@@ -107973,9 +107988,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-05-17 at $560
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese Genesect #028
-`genesect-japanese-break-mythical-legendary-dream-shine-collection-28` · checked 2026-12-24 · https://alt.xyz/itm/de53f4bf-1ec9-4014-8911-5723e447ae93/sold
+`genesect-japanese-break-mythical-legendary-dream-shine-collection-28` · checked 2026-12-24 · https://alt.xyz/itm/de53f4bf-1ec9-4014-8911-5723e447ae93/sold, https://alt.xyz/itm/0c7bc6f7-deaa-47bd-ae5f-3d9b55f237cf/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $85
+- **PSA 10**: 16 sales, newest 2026-11-24 at $85
+- **PSA 9**: 9 sales, newest 2026-12-23 at $16
+- **PSA 8**: 1 sale, newest 2026-10-01 at $10
+- **CGC 10**: 10 sales, newest 2026-08-30 at $13
+- **CGC 9**: 2 sales, newest 2026-09-26 at $7
+- **CGC 8.5**: 3 sales, newest 2026-09-16 at $12
+- **CGC Pristine 10**: 12 sales, newest 2026-09-20 at $19
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese Latios Ex #033
 `latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33` · checked 2026-12-23 · https://alt.xyz/itm/812b6faa-a4bc-461c-9213-76d3392ccade/sold, https://alt.xyz/itm/ad4f069a-dd25-49c8-a11b-a165f69b6717/sold

@@ -13538,3 +13538,5 @@ wally-japanese-pokekyun-collection-1st-edition-32 | ONEREAD-DONE | 2026-12-24 | 
 gardevoir-ex-japanese-cruel-traitor-1st-edition-38 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
 white-kyurem-japanese-awakening-psychic-king-1st-edition-19 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
 gastly-japanese-20th-anniversary-collection-45 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
+genesect-japanese-break-mythical-legendary-dream-shine-collection-28 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 12 grades
+trevenant-break-breakpoint-66 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 25 grades
