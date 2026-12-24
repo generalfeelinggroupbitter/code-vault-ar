@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555572 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555686 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105369,9 +105369,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-01 at $7
 
 ## 2016 Pokémon Starter Pack Japanese Venusaur Ex #1
-`venusaur-ex-japanese-starter-pack-1` · checked 2026-12-24 · https://alt.xyz/itm/c3d654bf-5f40-4f9d-9fb3-41332d43cdcb/sold
+`venusaur-ex-japanese-starter-pack-1` · checked 2026-12-24 · https://alt.xyz/itm/c3d654bf-5f40-4f9d-9fb3-41332d43cdcb/sold, https://alt.xyz/itm/5f42e900-6938-43ef-9ddd-c5d63cbe827f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $56
+- **PSA 10**: 15 sales, newest 2026-12-20 at $53
+- **PSA 9**: 6 sales, newest 2025-12-17 at $20
+- **PSA 8**: 1 sale, newest 2023-02-06 at $14
+- **CGC 10**: 7 sales, newest 2026-12-23 at $27
+- **BGS 10**: 4 sales, newest 2026-08-02 at $200
+- **CGC Pristine 10**: 6 sales, newest 2026-10-25 at $23
 
 ## 2016 Pokémon Starter Pack Japanese Zapdos #20
 `zapdos-japanese-starter-pack-20` · checked 2026-12-23 · https://alt.xyz/itm/223a18b3-e7e6-4faf-8eee-0154aeb96f43/sold, https://alt.xyz/itm/3d1adf1f-c79a-42d2-ac78-37ecdfec6af4/sold
@@ -110328,10 +110333,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2025-12-03 at $6
 
 ## 2016 Pokémon XY Evolutions Reverse Foil Dewgong #29
-`dewgong-evolutions-reverse-holo-29` · checked 2026-12-24 · https://alt.xyz/itm/45b7b407-8514-4403-bec9-3aed7f3995a4/sold
+`dewgong-evolutions-reverse-holo-29` · checked 2026-12-24 · https://alt.xyz/itm/45b7b407-8514-4403-bec9-3aed7f3995a4/sold, https://alt.xyz/itm/74e0b0db-a8d3-41a0-95a0-4defb63e12a5/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-15 at $50
-- **CGC 10**: 1 sale, newest 2026-10-10 at $59
+- **PSA 10**: 15 sales, newest 2026-10-30 at $600
+- **PSA 9**: 16 sales, newest 2026-12-15 at $50
+- **PSA 8**: 15 sales, newest 2026-09-20 at $32
+- **PSA 7**: 8 sales, newest 2026-09-06 at $25
+- **PSA 6**: 1 sale, newest 2026-09-22 at $4
+- **PSA 5**: 2 sales, newest 2023-05-02 at $5
+- **CGC 10**: 8 sales, newest 2026-12-14 at $33
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $25
+- **CGC 9**: 7 sales, newest 2026-12-20 at $9
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $2
+- **CGC 8**: 1 sale, newest 2024-08-04 at $8
+- **CGC 7**: 2 sales, newest 2026-10-06 at $15
+- **PSA 8.5**: 1 sale, newest 2026-03-15 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Foil Mew #53
 `mew-evolutions-reverse-holo-53` · checked 2026-12-23 · https://alt.xyz/itm/fa5e291e-3b7d-436a-bc74-f2a238728e2b/sold, https://alt.xyz/itm/eff453f9-3292-4a38-8ae7-39f87a85c56c/sold

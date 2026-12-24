@@ -13564,3 +13564,5 @@ diglett-japanese-20th-anniversary-collection-53 | ONEREAD-DONE | 2026-12-24 | re
 inkay-poliwag-hanafuda-mario-pikachu | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 4 grades
 blastoise-spirit-link-evolutions-reverse-holo-73 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 24 grades
 hoppip-japanese-cruel-traitor-1st-edition-3 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 1 grades
+venusaur-ex-japanese-starter-pack-1 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 15 grades
+dewgong-evolutions-reverse-holo-29 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 22 grades
