@@ -13712,3 +13712,5 @@ jigglypuff-crimson-invasion-reverse-holo-71 | ONEREAD-DONE | 2026-12-25 | replac
 cynthia-japanese-ultra-70 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 24 grades
 vulpix-vulpixs-crystal-season-special-box-146 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
 espeon-gx-61 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 38 grades
+ashs-pikachu-japanese-72 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 17 grades
+gyarados-gx-crimson-invasion-18 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 29 grades

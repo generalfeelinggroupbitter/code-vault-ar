@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565351 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565446 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116812,12 +116812,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-07-02 at $35
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Gyarados Gx #18
-`gyarados-gx-crimson-invasion-18` · checked 2026-12-24 · https://alt.xyz/itm/0d252f87-1a91-4d81-87d4-53d1b378bfd3/sold
+`gyarados-gx-crimson-invasion-18` · checked 2026-12-25 · https://alt.xyz/itm/0d252f87-1a91-4d81-87d4-53d1b378bfd3/sold, https://alt.xyz/itm/6af58a45-d091-486d-a311-943b6150ad5c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-08 at $645
+- **PSA 10**: 13 sales, newest 2026-12-08 at $645
 - **PSA 9**: 15 sales, newest 2026-12-20 at $100
-- **PSA 8**: 2 sales, newest 2026-12-09 at $60
-- **CGC 10**: 1 sale, newest 2026-11-28 at $72
+- **PSA 8**: 15 sales, newest 2026-12-09 at $60
+- **PSA 7**: 5 sales, newest 2026-04-05 at $24
+- **PSA 6**: 2 sales, newest 2025-08-03 at $11
+- **PSA 5**: 3 sales, newest 2026-07-11 at $31
+- **CGC 10**: 6 sales, newest 2026-11-28 at $72
+- **CGC 9.5**: 5 sales, newest 2026-06-24 at $25
+- **CGC 9**: 13 sales, newest 2026-10-04 at $24
+- **CGC 8.5**: 7 sales, newest 2026-08-11 at $15
+- **CGC 8**: 6 sales, newest 2026-09-26 at $21
+- **CGC 7**: 2 sales, newest 2026-11-11 at $9
+- **BGS 9.5**: 2 sales, newest 2022-06-05 at $19
+- **BGS 9**: 3 sales, newest 2023-10-23 at $15
+- **BGS 8.5**: 1 sale, newest 2026-08-30 at $18
+- **BGS 8**: 2 sales, newest 2023-01-19 at $14
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $12
+- **CGC Authentic**: 4 sales, newest 2026-05-31 at $10
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Holo Gengar #38
 `gengar-crimson-invasion-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/32136868-1eb8-4da0-af35-47dd257f265b/sold, https://alt.xyz/itm/09b23c3a-a34f-4c33-9c3b-30e0158b1c6b/sold
@@ -117449,10 +117463,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-04 at $80
 
 ## 2017 Pokémon Sun and Moon Japanese Get Campaign Ash's Pikachu #072SMP
-`ashs-pikachu-japanese-72` · checked 2026-12-24 · https://alt.xyz/itm/314f1e4d-c10e-4ea3-b11d-16eae802cce0/sold
+`ashs-pikachu-japanese-72` · checked 2026-12-25 · https://alt.xyz/itm/314f1e4d-c10e-4ea3-b11d-16eae802cce0/sold, https://alt.xyz/itm/4b63feed-e7fe-43bd-902e-45bcab5d2d53/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-29 at $985
-- **PSA 9**: 3 sales, newest 2026-12-17 at $197
+- **PSA 10**: 15 sales, newest 2026-11-29 at $985
+- **PSA 9**: 15 sales, newest 2026-12-17 at $197
+- **PSA 8**: 1 sale, newest 2024-08-11 at $43
+- **PSA 7**: 2 sales, newest 2024-07-10 at $25
+- **PSA 6**: 2 sales, newest 2026-09-17 at $98
+- **PSA 5**: 1 sale, newest 2025-07-11 at $50
 
 ## 2017 Pokémon Sun and Moon Japanese Lillie and Cosmog Special Box Lillie #080SMP
 `lillie-japanese-80` · checked 2026-12-24 · https://alt.xyz/itm/2b873415-b08a-4ee4-bfc9-3a49616818c9/sold, https://alt.xyz/itm/f5c4162b-cbbc-4f88-ab31-215428727fd5/sold
