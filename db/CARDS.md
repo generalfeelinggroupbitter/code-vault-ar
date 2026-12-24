@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573503 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573580 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117708,10 +117708,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-30 at $8
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Drampa Gx #160
-`drampa-gx-guardians-rising-160` · checked 2026-12-24 · https://alt.xyz/itm/498627bb-d267-4da8-b8a7-b02461d27eee/sold
+`drampa-gx-guardians-rising-160` · checked 2026-12-25 · https://alt.xyz/itm/498627bb-d267-4da8-b8a7-b02461d27eee/sold, https://alt.xyz/itm/1bce401d-b7c3-4150-aa53-def26045d9ee/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $270
-- **CGC 7.5**: 1 sale, newest 2026-11-15 at $71
+- **PSA 10**: 16 sales, newest 2026-12-04 at $270
+- **PSA 9**: 15 sales, newest 2026-06-21 at $29
+- **PSA 8**: 6 sales, newest 2025-08-19 at $16
+- **PSA 7**: 1 sale, newest 2026-08-09 at $16
+- **PSA 6**: 1 sale, newest 2026-06-15 at $13
+- **CGC 8.5**: 2 sales, newest 2026-03-17 at $11
+- **CGC 8**: 1 sale, newest 2024-08-04 at $8
+- **BGS 8.5**: 1 sale, newest 2021-03-12 at $20
+- **CGC 7.5**: 3 sales, newest 2026-11-15 at $71
+- **CGC Pristine 10**: 2 sales, newest 2026-10-13 at $300
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Holo Mimikyu #58
 `mimikyu-guardians-rising-holo-58` · checked 2026-12-24 · https://alt.xyz/itm/3c4e78c8-1369-4a5e-a8fe-9ecd6d3350e3/sold, https://alt.xyz/itm/fb47e5e5-1a30-482d-814f-faa7e3686c01/sold, https://alt.xyz/itm/d8771261-898a-4aa0-a35e-6a26d5929a82/sold
@@ -120806,9 +120814,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-10 at $63
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Glaceon Gx #73
-`glaceon-gx-japanese-ultra-73` · checked 2026-12-24 · https://alt.xyz/itm/b5222261-855f-4691-bd21-75eca78d6132/sold
+`glaceon-gx-japanese-ultra-73` · checked 2026-12-25 · https://alt.xyz/itm/b5222261-855f-4691-bd21-75eca78d6132/sold, https://alt.xyz/itm/b783a9de-9c3e-4545-8f4c-59aab56ce634/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $198
+- **PSA 10**: 16 sales, newest 2026-11-29 at $265
+- **PSA 9**: 6 sales, newest 2026-06-04 at $25
+- **PSA 8**: 2 sales, newest 2025-06-24 at $26
+- **CGC 10**: 2 sales, newest 2026-05-13 at $110
+- **CGC 9**: 1 sale, newest 2025-05-28 at $21
+- **CGC Pristine 10**: 8 sales, newest 2026-10-21 at $270
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Lucario R #37
 `lucario-r-japanese-ultra-37` · checked 2026-12-24 · https://alt.xyz/itm/09f4cee5-ab18-45c2-b827-2d76b6c5d517/sold

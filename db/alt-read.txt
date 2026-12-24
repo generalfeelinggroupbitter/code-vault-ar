@@ -13889,3 +13889,5 @@ raichu-reverse-japanese-best-of-reverse-holo-30 | ONEREAD-DONE | 2026-12-25 | re
 giratina-ex-japanese-best-of-98 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades
 greninja-break-best-of-28 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 14 grades
 raikou-japanese-best-of-reverse-holo-33 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades
+glaceon-gx-japanese-ultra-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 11 grades
+drampa-gx-guardians-rising-160 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 24 grades
