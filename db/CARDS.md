@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568340 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568367 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119335,9 +119335,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-11 at $72
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Foil Jirachi #80
-`jirachi-japanese-best-of-reverse-holo-80` · checked 2026-12-24 · https://alt.xyz/itm/459b3b4a-8245-4892-b6ad-ec58e580c7f7/sold
+`jirachi-japanese-best-of-reverse-holo-80` · checked 2026-12-25 · https://alt.xyz/itm/459b3b4a-8245-4892-b6ad-ec58e580c7f7/sold, https://alt.xyz/itm/f1f18766-6f0f-4b29-bbdc-fd0ff1d6f43f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $600
+- **PSA 10**: 16 sales, newest 2026-11-10 at $600
+- **PSA 9**: 11 sales, newest 2026-08-21 at $128
+- **PSA 8**: 2 sales, newest 2026-02-09 at $66
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Crobat #039
 `crobat-japanese-best-of-reverse-holo-39` · checked 2026-12-24 · https://alt.xyz/itm/22b5b4e4-ac6b-4418-9d18-475f600c1a00/sold
