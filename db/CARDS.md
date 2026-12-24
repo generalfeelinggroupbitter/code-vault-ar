@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573333 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573399 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115546,9 +115546,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-01 at $430
 
 ## 2017 Pokémon Japanese Sun & Moon Ultra Sun Dialga Gx #69
-`dialga-gx-japanese-ultra-69` · checked 2026-12-24 · https://alt.xyz/itm/c43c0720-2bc5-4b10-8f10-7c0cceeff3c3/sold
+`dialga-gx-japanese-ultra-69` · checked 2026-12-25 · https://alt.xyz/itm/c43c0720-2bc5-4b10-8f10-7c0cceeff3c3/sold, https://alt.xyz/itm/5cd8a7cd-4ba8-49c9-b510-80e5578da0d9/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-22 at $174
+- **PSA 10**: 16 sales, newest 2026-12-22 at $174
+- **PSA 9**: 3 sales, newest 2026-04-18 at $35
+- **PSA 8**: 2 sales, newest 2023-12-23 at $11
+- **CGC 10**: 2 sales, newest 2025-11-26 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $200
 
 ## 2017 Pokémon Japanese Sun & Moon Ultra Sun Dialga Gx #75
 `dialga-gx-japanese-ultra-75` · checked 2026-12-24 · https://alt.xyz/itm/f3cb96c5-ac3f-42ea-bc27-a7e472a52d55/sold
@@ -117880,9 +117884,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-01-12 at $430
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Tapu Koko Gx #153
-`tapu-koko-gx-guardians-rising-153` · checked 2026-12-24 · https://alt.xyz/itm/d69c904d-ee7b-4f7a-acfc-592268e82ea0/sold
+`tapu-koko-gx-guardians-rising-153` · checked 2026-12-25 · https://alt.xyz/itm/d69c904d-ee7b-4f7a-acfc-592268e82ea0/sold, https://alt.xyz/itm/876abfc8-e764-40b2-a4fb-ae23d4ba5e19/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $280
+- **PSA 10**: 14 sales, newest 2026-11-29 at $280
+- **PSA 9**: 16 sales, newest 2026-06-07 at $48
+- **PSA 8**: 2 sales, newest 2024-02-05 at $8
+- **PSA 7**: 1 sale, newest 2021-09-27 at $17
+- **PSA 4**: 1 sale, newest 2026-02-15 at $12
+- **CGC 10**: 1 sale, newest 2026-03-13 at $19
+- **CGC 9**: 3 sales, newest 2026-11-04 at $31
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $18
+- **CGC 8**: 3 sales, newest 2026-12-21 at $16
+- **CGC 7**: 1 sale, newest 2026-04-12 at $8
+- **BGS 9**: 1 sale, newest 2022-08-13 at $18
+- **BGS 8.5**: 1 sale, newest 2021-06-12 at $39
+- **BGS 7.5**: 1 sale, newest 2025-06-08 at $13
+- **CGC 6.5**: 1 sale, newest 2024-05-03 at $1
+- **CGC 7.5**: 1 sale, newest 2026-03-17 at $8
+- **CGC Authentic**: 1 sale, newest 2025-11-09 at $7
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Turtonator Gx #148
 `turtonator-gx-guardians-rising-148` · checked 2026-12-25 · https://alt.xyz/itm/9febe3f0-4652-451a-998e-720036e3bad0/sold, https://alt.xyz/itm/871785c7-de34-4de0-bb6c-a9cfc648897b/sold
