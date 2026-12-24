@@ -13534,3 +13534,5 @@ koffing-japanese-20th-anniversary-collection-48 | ONEREAD-DONE | 2026-12-24 | re
 oshawott-steam-siege-reverse-holo-30 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 14 grades
 xerneas-break-japanese-fever-burst-fighter-1st-edition-42 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 12 grades
 beautifly-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
+wally-japanese-pokekyun-collection-1st-edition-32 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
+gardevoir-ex-japanese-cruel-traitor-1st-edition-38 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
