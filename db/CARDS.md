@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567341 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567395 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118700,11 +118700,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-28 at $13
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Entei Gx #74
-`entei-gx-shining-legends-74` · checked 2026-12-24 · https://alt.xyz/itm/3e16bd05-220e-46a6-bbc8-988951131732/sold
+`entei-gx-shining-legends-74` · checked 2026-12-25 · https://alt.xyz/itm/3e16bd05-220e-46a6-bbc8-988951131732/sold, https://alt.xyz/itm/b68bd72a-02cf-4ce0-aec5-6a7ffe86a430/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $432
-- **PSA 9**: 10 sales, newest 2026-11-08 at $50
-- **CGC 10**: 1 sale, newest 2026-10-22 at $140
+- **PSA 10**: 15 sales, newest 2026-11-30 at $510
+- **PSA 9**: 15 sales, newest 2026-11-08 at $50
+- **PSA 8**: 16 sales, newest 2026-12-06 at $30
+- **PSA 7**: 2 sales, newest 2026-10-18 at $28
+- **PSA 6**: 4 sales, newest 2026-11-17 at $27
+- **CGC 10**: 2 sales, newest 2026-10-22 at $140
+- **CGC 9**: 6 sales, newest 2026-09-17 at $80
+- **CGC 8.5**: 7 sales, newest 2026-08-02 at $35
+- **CGC 8**: 2 sales, newest 2026-10-11 at $25
+- **BGS 9.5**: 2 sales, newest 2021-06-21 at $143
+- **BGS 9**: 4 sales, newest 2025-12-21 at $40
+- **BGS 8.5**: 1 sale, newest 2022-09-04 at $22
+- **BGS 8**: 1 sale, newest 2022-01-11 at $35
+- **BGS 7.5**: 1 sale, newest 2022-08-06 at $21
+- **CGC 5.5**: 1 sale, newest 2026-06-20 at $28
+- **CGC Authentic**: 1 sale, newest 2026-02-24 at $115
+- **CGC Pristine 10**: 1 sale, newest 2026-10-13 at $355
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Mewtwo Gx #76
 `mewtwo-gx-shining-legends-76` · checked 2026-12-25 · https://alt.xyz/itm/d02d4c5e-376b-4b1a-a5a6-2133373bc6e9/sold, https://alt.xyz/itm/5f9af720-8687-40de-b516-efeb2124e9ca/sold
