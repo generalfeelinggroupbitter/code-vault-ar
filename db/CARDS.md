@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570031 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570113 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114589,9 +114589,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $58
 
 ## 2017 Best of XY Japanese Reverse Holo White Kyurem #23
-`white-kyurem-japanese-best-of-reverse-holo-23` · checked 2026-12-24 · https://alt.xyz/itm/1ed0ca7d-98ad-4029-a3be-3181e9e6bb4d/sold
+`white-kyurem-japanese-best-of-reverse-holo-23` · checked 2026-12-25 · https://alt.xyz/itm/1ed0ca7d-98ad-4029-a3be-3181e9e6bb4d/sold, https://alt.xyz/itm/658a2c43-57c8-4e6f-adc2-8dd661da6f64/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-07 at $417
+- **PSA 10**: 16 sales, newest 2026-10-07 at $417
+- **PSA 9**: 8 sales, newest 2026-11-09 at $26
+- **PSA 8**: 1 sale, newest 2023-04-28 at $18
+- **CGC 10**: 1 sale, newest 2026-05-10 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-06-21 at $115
 
 ## 2017 Best of XY Japanese Shaymin Ex #188
 `shaymin-ex-japanese-best-of-188` · checked 2026-12-24 · https://alt.xyz/itm/5d812999-1db9-42fb-9be8-63779f8cbf57/sold, https://alt.xyz/itm/805ff790-88a4-48e9-89e0-0f5395e77fca/sold
@@ -118477,9 +118481,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-03 at $100
 
 ## 2017 Pokémon Sun and Moon Secret Rare Tauros Gx #156
-`tauros-gx-156` · checked 2026-12-24 · https://alt.xyz/itm/cecc8ec2-71d7-455f-a463-89ee968a7310/sold
+`tauros-gx-156` · checked 2026-12-25 · https://alt.xyz/itm/cecc8ec2-71d7-455f-a463-89ee968a7310/sold, https://alt.xyz/itm/567889a2-41d7-45f2-9077-8e9d4fe8f08e/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-20 at $222
+- **PSA 10**: 16 sales, newest 2026-12-13 at $410
+- **PSA 9**: 16 sales, newest 2026-11-15 at $27
+- **PSA 8**: 14 sales, newest 2026-12-06 at $30
+- **PSA 7**: 1 sale, newest 2026-11-18 at $15
+- **PSA 5**: 1 sale, newest 2026-05-14 at $11
+- **CGC 10**: 4 sales, newest 2026-07-29 at $14
+- **CGC 9.5**: 1 sale, newest 2025-01-06 at $12
+- **CGC 9**: 5 sales, newest 2026-06-14 at $65
+- **CGC 8.5**: 4 sales, newest 2026-06-22 at $19
+- **CGC 8**: 1 sale, newest 2026-03-17 at $11
+- **CGC 7**: 2 sales, newest 2026-05-03 at $8
+- **BGS 9**: 1 sale, newest 2023-06-30 at $35
+- **BGS 8.5**: 4 sales, newest 2024-11-25 at $6
 
 ## 2017 Pokémon Sun and Moon Secret Umbreon Gx #154
 `umbreon-gx-154` · checked 2026-12-24 · https://alt.xyz/itm/507157d4-074a-465d-b81c-03af2ae341ec/sold, https://alt.xyz/itm/6045a4e1-9cb0-43ef-af01-d2f15ee87588/sold

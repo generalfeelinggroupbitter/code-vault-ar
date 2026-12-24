@@ -13802,3 +13802,5 @@ primarina-gx-guardians-rising-149 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales
 greninja-japanese-best-of-reverse-holo-27 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 5 grades
 kiawe-to-have-seen-battle-rainbow-56 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 8 grades
 vaporeon-japanese-best-of-reverse-holo-16 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 1 from Alt
+white-kyurem-japanese-best-of-reverse-holo-23 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 7 grades
+tauros-gx-156 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
