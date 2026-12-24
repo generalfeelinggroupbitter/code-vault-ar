@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569946 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114608,10 +114608,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-01-24 at $1,200
 
 ## 2017 Best of XY Japanese Zygarde Ex #177
-`zygarde-ex-japanese-best-of-177` · checked 2026-12-24 · https://alt.xyz/itm/d1346449-31a3-41e1-a62c-f2f3693c7784/sold
+`zygarde-ex-japanese-best-of-177` · checked 2026-12-25 · https://alt.xyz/itm/d1346449-31a3-41e1-a62c-f2f3693c7784/sold, https://alt.xyz/itm/391bc548-d8e5-4bd3-aaf1-0a861fa0fd89/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-15 at $285
-- **PSA 9**: 1 sale, newest 2026-11-28 at $110
+- **PSA 10**: 16 sales, newest 2026-11-15 at $285
+- **PSA 9**: 15 sales, newest 2026-11-28 at $110
+- **PSA 8**: 1 sale, newest 2025-09-16 at $69
+- **PSA 6**: 1 sale, newest 2026-07-20 at $70
+- **PSA 1**: 1 sale, newest 2025-11-21 at $120
+- **CGC 10**: 1 sale, newest 2025-06-27 at $75
+- **CGC 9**: 1 sale, newest 2025-05-25 at $41
+- **BGS 9**: 1 sale, newest 2023-06-11 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $349
 
 ## 2017 Best Pokémon the of XY Aegislash Ex #179
 `aegislash-ex-best-179` · checked 2026-12-24 · https://alt.xyz/itm/d3871923-9048-4f2d-86a5-931eb56ccf33/sold
@@ -115760,11 +115767,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-12-10 at $60
 
 ## 2017 Pokémon Sm Black Star Promo Crimson Invasion Prerelease-Staff Alolan Raichu #SM72
-`alolan-raichu-star-promo-staff-prerelease-sm72` · checked 2026-12-24 · https://alt.xyz/itm/5556735c-85b8-4403-9c5e-9db22f6963a2/sold
+`alolan-raichu-star-promo-staff-prerelease-sm72` · checked 2026-12-25 · https://alt.xyz/itm/5556735c-85b8-4403-9c5e-9db22f6963a2/sold, https://alt.xyz/itm/a00d120e-a2b1-4d80-b8cb-b4ee8edd8d73/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-08 at $425
-- **PSA 8**: 1 sale, newest 2026-10-18 at $396
-- **CGC 8.5**: 1 sale, newest 2026-10-18 at $204
+- **PSA 10**: 2 sales, newest 2026-08-21 at $5,000
+- **PSA 9**: 7 sales, newest 2026-12-08 at $425
+- **PSA 8**: 10 sales, newest 2026-10-18 at $396
+- **PSA 7**: 3 sales, newest 2026-07-11 at $370
+- **PSA 5**: 1 sale, newest 2025-12-26 at $55
+- **PSA 4**: 1 sale, newest 2022-08-30 at $60
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $204
+- **BGS 9**: 1 sale, newest 2023-05-07 at $41
 
 ## 2017 Pokémon Sm Black Star Promo Guardians Rising Prerelease Staff Alolan Sandslash #SM18
 `alolan-sandslash-star-promo-staff-prerelease-sm18` · checked 2026-12-24 · https://alt.xyz/itm/22637f38-6867-4eed-adfd-fc7655e067c3/sold
