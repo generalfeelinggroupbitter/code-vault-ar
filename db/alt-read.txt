@@ -13748,3 +13748,4 @@ primarina-gx-42 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months +
 tapu-fini-gx-burning-shadows-133 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 19 grades
 m-manectric-ex-mega-powers-collection-promo-24 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 26 grades
 metagross-gx-guardians-rising-139 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 25 grades
+gumshoos-gx-145 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 25 grades

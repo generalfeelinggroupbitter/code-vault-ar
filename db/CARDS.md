@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567708 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567770 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117564,9 +117564,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-09 at $72
 
 ## 2017 Pokémon Sun and Moon Gumshoos Gx #145
-`gumshoos-gx-145` · checked 2026-12-24 · https://alt.xyz/itm/7809705d-6e12-4271-bb43-33e25e1abf65/sold
+`gumshoos-gx-145` · checked 2026-12-25 · https://alt.xyz/itm/7809705d-6e12-4271-bb43-33e25e1abf65/sold, https://alt.xyz/itm/175f5805-4d47-47da-9867-a048496d60a6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $156
+- **PSA 10**: 16 sales, newest 2026-11-22 at $156
+- **PSA 9**: 15 sales, newest 2026-07-06 at $34
+- **PSA 8**: 11 sales, newest 2026-03-01 at $10
+- **PSA 7**: 2 sales, newest 2022-02-22 at $9
+- **CGC 10**: 2 sales, newest 2024-09-26 at $23
+- **CGC 9**: 4 sales, newest 2026-09-11 at $42
+- **CGC 8**: 1 sale, newest 2026-11-13 at $15
+- **CGC 7**: 1 sale, newest 2024-10-09 at $7
+- **BGS 9.5**: 1 sale, newest 2025-12-11 at $20
+- **CGC 5**: 2 sales, newest 2026-02-20 at $15
+- **CGC 6**: 2 sales, newest 2026-10-31 at $8
+- **CGC Authentic**: 7 sales, newest 2026-08-09 at $7
 
 ## 2017 Pokémon Sun and Moon Gx Battle Boost Japanese Solgaleo Gx #125
 `solgaleo-gx-japanese-battle-boost-125` · checked 2026-12-24 · https://alt.xyz/itm/177207d2-a4b2-4046-98c7-34e88894a38e/sold
