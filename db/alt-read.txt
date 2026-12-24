@@ -13998,3 +13998,5 @@ darkrai-japanese-to-have-seen-battle-rainbow-holo-34 | ONEREAD-DONE | 2026-12-25
 darkrai-ex-japanese-best-of-72 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 15 grades
 reverse-valley-japanese-best-reverse-holo-161 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 9 grades
 buzzwole-gx-star-promo-sm69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
+skyla-japanese-best-reverse-holo-148 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 7 grades
+shining-genesect-japanese-legends-holo-10 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 20 grades

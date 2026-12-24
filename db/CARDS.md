@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577843 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577928 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114798,9 +114798,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-02-15 at $18
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Skyla #148
-`skyla-japanese-best-reverse-holo-148` · checked 2026-12-24 · https://alt.xyz/itm/9febe4e4-72f3-4542-bf0d-0063d042df7a/sold
+`skyla-japanese-best-reverse-holo-148` · checked 2026-12-25 · https://alt.xyz/itm/9febe4e4-72f3-4542-bf0d-0063d042df7a/sold, https://alt.xyz/itm/2a2fc352-6da2-4bb1-a791-9c2d861b8981/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-15 at $110
+- **PSA 10**: 12 sales, newest 2026-04-25 at $250
+- **PSA 9**: 15 sales, newest 2026-12-11 at $24
+- **PSA 8**: 4 sales, newest 2026-11-15 at $130
+- **PSA 7**: 1 sale, newest 2023-04-28 at $34
+- **CGC 8**: 1 sale, newest 2026-02-05 at $35
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Trubbish #049
 `trubbish-japanese-best-reverse-holo-49` · checked 2026-12-25 · https://alt.xyz/itm/64e38b60-f5ec-4a02-8998-337ce21d7f0b/sold, https://alt.xyz/itm/6c4a10a5-3ca9-42c1-a2ab-53ebf51a4127/sold
@@ -116025,10 +116029,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-08-23 at $20
 
 ## 2017 Pokémon Shining Legends Japanese Holo Shining Genesect #10
-`shining-genesect-japanese-legends-holo-10` · checked 2026-12-24 · https://alt.xyz/itm/d49ec4f3-890e-4faa-95a0-4d030ef21ae1/sold
+`shining-genesect-japanese-legends-holo-10` · checked 2026-12-25 · https://alt.xyz/itm/d49ec4f3-890e-4faa-95a0-4d030ef21ae1/sold, https://alt.xyz/itm/98dcb0c5-6128-46e3-a793-f274e5c96f6a/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $56
-- **CGC 10**: 2 sales, newest 2026-10-29 at $55
+- **PSA 10**: 16 sales, newest 2026-12-21 at $80
+- **PSA 9**: 15 sales, newest 2026-10-13 at $40
+- **PSA 8**: 2 sales, newest 2024-01-21 at $15
+- **PSA 6**: 1 sale, newest 2025-12-09 at $10
+- **CGC 10**: 6 sales, newest 2026-10-29 at $55
+- **CGC 9**: 2 sales, newest 2026-05-31 at $14
+- **BGS 10**: 3 sales, newest 2025-11-18 at $152
+- **BGS 9.5**: 1 sale, newest 2026-12-13 at $31
+- **CGC Pristine 10**: 16 sales, newest 2026-08-02 at $62
 
 ## 2017 Pokémon Shining Legends Japanese Jynx #39
 `jynx-japanese-shining-legends-39` · checked 2026-12-25 · https://alt.xyz/itm/795c1b7e-0a67-4077-8506-d56014d73759/sold, https://alt.xyz/itm/e6e88940-e802-4d96-b28e-5228ba87ac40/sold
