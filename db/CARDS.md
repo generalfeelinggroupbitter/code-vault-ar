@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554044 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554070 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103952,9 +103952,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $170
 
 ## 2016 Pokémon Cp 4 Premium Champion Pack Shaymin Ex #98
-`shaymin-ex-cp-4-premium-champion-pack-98` · checked 2026-12-24 · https://alt.xyz/itm/a77280e3-8327-410d-a115-51febb18c130/sold
+`shaymin-ex-cp-4-premium-champion-pack-98` · checked 2026-12-24 · https://alt.xyz/itm/a77280e3-8327-410d-a115-51febb18c130/sold, https://alt.xyz/itm/ff0071fb-96ee-464a-9d14-c1ac8e3b786b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $67
+- **PSA 10**: 16 sales, newest 2026-11-08 at $67
+- **PSA 9**: 4 sales, newest 2026-08-24 at $50
+- **PSA 8**: 1 sale, newest 2026-03-10 at $17
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Azumarill #37
 `azumarill-japanese-cruel-traitor-1st-edition-37` · checked 2026-12-23 · https://alt.xyz/itm/3ebc6449-08ac-4c59-addc-65fb7fbddb0f/sold, https://alt.xyz/itm/3e52af14-20a8-46ef-92b3-b7eef59de3c4/sold
@@ -105230,9 +105232,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $203
 
 ## 2016 Pokémon Starter Pack Japanese Ponyta #12
-`ponyta-japanese-starter-pack-12` · checked 2026-12-24 · https://alt.xyz/itm/1ce28f65-5718-492a-8a33-a185ff3fa30e/sold
+`ponyta-japanese-starter-pack-12` · checked 2026-12-24 · https://alt.xyz/itm/1ce28f65-5718-492a-8a33-a185ff3fa30e/sold, https://alt.xyz/itm/899e00f4-cd00-4f0e-ba79-2fb657626928/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $75
+- **PSA 10**: 9 sales, newest 2026-11-22 at $42
+- **CGC 10**: 1 sale, newest 2025-08-17 at $8
 
 ## 2016 Pokémon Starter Pack Japanese Snorlax #47
 `snorlax-japanese-starter-pack-47` · checked 2026-12-23 · https://alt.xyz/itm/260bd252-b045-47b2-92a4-eeba6935957c/sold, https://alt.xyz/itm/4e85e28c-0440-44ef-97cd-42458792a25e/sold
