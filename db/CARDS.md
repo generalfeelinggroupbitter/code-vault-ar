@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570250 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570326 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115005,9 +115005,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-07 at $190
 
 ## 2017 Pokémon All Star Playing Cards Eight of Diamonds Charizard
-`charizard-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/70db438a-0278-4e6a-884a-388d92ef72c5/sold
+`charizard-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/70db438a-0278-4e6a-884a-388d92ef72c5/sold, https://alt.xyz/itm/74939d1d-0cab-436a-81c0-18fd9febe780/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $400
+- **PSA 10**: 15 sales, newest 2026-11-09 at $400
+- **PSA 9**: 2 sales, newest 2026-05-17 at $47
+- **PSA 8**: 1 sale, newest 2026-09-27 at $17
 
 ## 2017 Pokémon All Star Playing Cards Five of Hearts Tepig
 `tepig-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/efd75703-f522-40d0-88aa-afeaad981c63/sold
@@ -118461,9 +118463,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-08-17 at $67
 
 ## 2017 Pokémon Sun and Moon Secret Rare Gumshoos Gx #157
-`gumshoos-gx-157` · checked 2026-12-24 · https://alt.xyz/itm/c1e50576-8339-4960-a44a-dc67b6801458/sold
+`gumshoos-gx-157` · checked 2026-12-25 · https://alt.xyz/itm/c1e50576-8339-4960-a44a-dc67b6801458/sold, https://alt.xyz/itm/1da9f660-095c-4870-9ca7-7d124684abe0/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $156
+- **PSA 10**: 16 sales, newest 2026-12-17 at $400
+- **PSA 9**: 14 sales, newest 2026-09-18 at $22
+- **PSA 8**: 14 sales, newest 2026-12-07 at $31
+- **PSA 7**: 2 sales, newest 2025-04-26 at $8
+- **PSA 6**: 1 sale, newest 2025-07-04 at $7
+- **PSA 5**: 1 sale, newest 2022-04-19 at $15
+- **CGC 10**: 4 sales, newest 2026-06-14 at $33
+- **CGC 9.5**: 1 sale, newest 2026-11-10 at $12
+- **CGC 9**: 2 sales, newest 2025-09-23 at $8
+- **CGC 8.5**: 1 sale, newest 2026-02-08 at $22
+- **CGC 8**: 2 sales, newest 2026-03-01 at $9
+- **BGS 9.5**: 3 sales, newest 2026-11-16 at $20
+- **BGS 9**: 1 sale, newest 2021-11-22 at $19
+- **BGS 8.5**: 1 sale, newest 2022-04-17 at $25
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $7
+- **PSA 8.5**: 1 sale, newest 2026-04-18 at $19
 
 ## 2017 Pokémon Sun and Moon Secret Rare Lapras Gx #151
 `lapras-gx-151` · checked 2026-12-25 · https://alt.xyz/itm/15b06557-6ee1-46c9-a63a-17f552129265/sold, https://alt.xyz/itm/59fc4655-46b0-44a1-8967-a8a647ce0eda/sold
