@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571125 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571229 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119621,11 +119621,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-09 at $215
 
 ## 2017 Pokémon Sund and Moon Shining Legends Japanese Holo Shining Celebi #4
-`shining-celebi-japanese-sund-legends-holo-4` · checked 2026-12-24 · https://alt.xyz/itm/cbb33413-fbe7-4c7b-ae7e-26b46faa65d0/sold
+`shining-celebi-japanese-sund-legends-holo-4` · checked 2026-12-25 · https://alt.xyz/itm/cbb33413-fbe7-4c7b-ae7e-26b46faa65d0/sold, https://alt.xyz/itm/9a78efb9-f7a3-4c7b-8713-b7633d1eeafd/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $217
-- **PSA 9**: 3 sales, newest 2026-11-18 at $57
-- **CGC 10**: 1 sale, newest 2026-10-03 at $58
+- **PSA 9**: 15 sales, newest 2026-11-18 at $57
+- **PSA 8**: 2 sales, newest 2025-10-31 at $25
+- **PSA 6**: 1 sale, newest 2024-11-24 at $15
+- **PSA 1**: 1 sale, newest 2026-09-15 at $90
+- **CGC 10**: 14 sales, newest 2026-10-03 at $58
+- **CGC 9**: 3 sales, newest 2026-05-03 at $60
+- **CGC 8.5**: 2 sales, newest 2026-05-30 at $50
+- **CGC 8**: 1 sale, newest 2026-01-16 at $16
+- **BGS 10**: 1 sale, newest 2021-11-28 at $92
+- **BGS 9.5**: 3 sales, newest 2026-07-05 at $174
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $220
 
 ## 2017 Pokémon TCG XY Flashfire Promos Blacksmith #88A
 `blacksmith-flashfire-promo-88` · checked 2026-12-24 · https://alt.xyz/itm/692bb5cf-21e0-4621-9dae-df73b58a47c8/sold, https://alt.xyz/itm/10257330-09a0-4e5e-a7d6-a4edeee2a842/sold
@@ -120324,9 +120333,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $80
 
 ## 2017 Sun & Moon English Ultra Rare Holo Tauros #144
-`tauros-holo-144` · checked 2026-12-24 · https://alt.xyz/itm/1e19f9a9-e345-4e33-a735-4eabfdae8ec5/sold
+`tauros-holo-144` · checked 2026-12-25 · https://alt.xyz/itm/1e19f9a9-e345-4e33-a735-4eabfdae8ec5/sold, https://alt.xyz/itm/1f83ec05-3c3f-453e-b6bd-0213634ba764/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $287
+- **PSA 10**: 16 sales, newest 2026-12-17 at $287
+- **PSA 9**: 15 sales, newest 2026-10-11 at $30
+- **PSA 8**: 15 sales, newest 2026-10-29 at $13
+- **PSA 7**: 3 sales, newest 2025-07-16 at $8
+- **PSA 6**: 3 sales, newest 2025-05-05 at $20
+- **PSA 5**: 1 sale, newest 2026-04-09 at $12
+- **CGC 10**: 3 sales, newest 2026-04-24 at $40
+- **CGC 9**: 2 sales, newest 2026-05-10 at $11
+- **CGC 8.5**: 1 sale, newest 2025-04-27 at $17
+- **CGC 8**: 2 sales, newest 2026-09-06 at $8
+- **BGS 9.5**: 1 sale, newest 2022-08-07 at $22
+- **BGS 9**: 2 sales, newest 2023-04-27 at $14
+- **BGS 8.5**: 1 sale, newest 2024-10-13 at $6
+- **BGS 4**: 1 sale, newest 2023-04-02 at $10
+- **CGC 6**: 1 sale, newest 2025-03-19 at $8
+- **CGC Authentic**: 2 sales, newest 2026-03-22 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-05-11 at $37
 
 ## 2017 Sun & Moon Promos Japanese To Have Seen the Battle Rainbow Box Buy Campaign Lucario #69
 `lucario-japanese-promo-69` · checked 2026-12-24 · https://alt.xyz/itm/d5b0836a-48f1-465e-9fea-2e1b26e01384/sold

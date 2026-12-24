@@ -13828,3 +13828,5 @@ m-sharpedo-ex-best-178 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 m
 regirock-ex-japanese-best-of-175 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 16 grades
 gengar-japanese-awakened-heroes-22 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 19 grades
 bewear-japanese-ash-vs-team-rocket-deck-kit-18 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
+shining-celebi-japanese-sund-legends-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 21 grades
+tauros-holo-144 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 25 grades
