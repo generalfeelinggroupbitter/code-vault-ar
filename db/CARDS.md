@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552569 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552701 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105846,9 +105846,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-21 at $50
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Haunter #046
-`haunter-japanese-20th-anniversary-collection-1st-edition-46` · checked 2026-12-24 · https://alt.xyz/itm/f682207b-4d9f-46f4-8c32-10be3303f1aa/sold
+`haunter-japanese-20th-anniversary-collection-1st-edition-46` · checked 2026-12-24 · https://alt.xyz/itm/f682207b-4d9f-46f4-8c32-10be3303f1aa/sold, https://alt.xyz/itm/f4a460f8-1c67-4471-8a46-35a4a9bb6c57/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $113
+- **PSA 10**: 16 sales, newest 2026-10-20 at $113
+- **PSA 9**: 8 sales, newest 2026-12-19 at $20
+- **CGC 10**: 16 sales, newest 2026-12-17 at $28
+- **CGC 9.5**: 1 sale, newest 2026-05-10 at $8
+- **CGC 9**: 10 sales, newest 2026-09-27 at $10
+- **CGC 8.5**: 2 sales, newest 2026-11-04 at $21
+- **CGC 8**: 1 sale, newest 2026-05-31 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-11-14 at $65
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Clefairy #61
 `clefairy-japanese-20th-anniversary-collection-1st-edition-holo-61` · checked 2026-12-23 · https://alt.xyz/itm/99653b5b-e158-4f30-95a6-108c862e1e09/sold, https://alt.xyz/itm/6c95c042-67b2-4064-a77a-c797ec5b8964/sold
@@ -106029,9 +106036,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-12-09 at $40
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Magikarp #31
-`magikarp-japanese-20th-anniversary-collection-1st-edition-31` · checked 2026-12-24 · https://alt.xyz/itm/d52f9334-a018-4f7a-81d4-afcb28d9e628/sold
+`magikarp-japanese-20th-anniversary-collection-1st-edition-31` · checked 2026-12-24 · https://alt.xyz/itm/d52f9334-a018-4f7a-81d4-afcb28d9e628/sold, https://alt.xyz/itm/beaa4ff9-3abc-4b4a-8655-56328244c045/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $67
+- **PSA 10**: 16 sales, newest 2026-12-21 at $31
+- **PSA 9**: 16 sales, newest 2026-11-28 at $30
+- **PSA 8**: 3 sales, newest 2026-12-19 at $13
+- **PSA 7**: 1 sale, newest 2026-06-04 at $20
+- **CGC 10**: 16 sales, newest 2026-12-03 at $40
+- **CGC 9**: 6 sales, newest 2026-07-26 at $17
+- **CGC 8.5**: 3 sales, newest 2026-10-06 at $13
+- **BGS 10**: 1 sale, newest 2026-04-13 at $177
+- **BGS Black Label 10**: 1 sale, newest 2024-03-18 at $267
+- **CGC 7.5**: 2 sales, newest 2025-12-07 at $8
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $21
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Mega Blastoise Ex #22
 `mega-blastoise-ex-japanese-20th-anniversary-collection-1st-edition-22` · checked 2026-12-23 · https://alt.xyz/itm/c4770811-8b2c-406e-a2a8-a491c7be548f/sold, https://alt.xyz/itm/ab1b9b0f-6a8c-4013-9980-2c98b5cdcb03/sold

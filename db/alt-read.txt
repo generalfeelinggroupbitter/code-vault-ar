@@ -13484,3 +13484,5 @@ blastoise-ex-kamex-mega-battle-special-pack-234 | ONEREAD-DONE | 2026-12-24 | re
 zygarde-japanese-break-mythical-legendary-dream-shine-collection-21 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 11 grades
 slurpuff-japanese-pokekyun-collection-1st-edition-24 | ONEREAD-DONE | 2026-12-24 | replaced 8 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 14 grades
 charmeleon-japanese-20th-anniversary-collection-10 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 20 grades
+magikarp-japanese-20th-anniversary-collection-1st-edition-31 | ONEREAD-DONE | 2026-12-24 | replaced 16 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 21 grades
+haunter-japanese-20th-anniversary-collection-1st-edition-46 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 12 grades
