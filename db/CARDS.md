@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579174 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579204 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115010,9 +115010,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-09-27 at $17
 
 ## 2017 Black Star Promos - Sun & Moon English Primarina-Gx Premium Collection Primarina Gx #SM39
-`primarina-gx-star-promo-sm39` · checked 2026-12-24 · https://alt.xyz/itm/cf8b6d58-ace6-45cd-ab3c-e1a52205be5b/sold
+`primarina-gx-star-promo-sm39` · checked 2026-12-25 · https://alt.xyz/itm/cf8b6d58-ace6-45cd-ab3c-e1a52205be5b/sold, https://alt.xyz/itm/8ed63b54-101a-4ed4-b07f-92ee0d0ae6b9/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-26 at $90
+- **PSA 10**: 7 sales, newest 2026-07-12 at $600
+- **PSA 9**: 13 sales, newest 2026-11-26 at $90
+- **PSA 8**: 3 sales, newest 2026-10-30 at $32
+- **PSA 7**: 1 sale, newest 2026-04-11 at $25
+- **CGC 8**: 2 sales, newest 2025-03-14 at $16
+- **CGC 4.5**: 1 sale, newest 2025-10-05 at $8
+- **CGC 6.5**: 2 sales, newest 2025-11-02 at $7
+- **CGC 7.5**: 1 sale, newest 2025-11-16 at $8
+- **CGC Authentic**: 2 sales, newest 2026-02-22 at $8
 
 ## 2017 Black Star Promos - Sun & Moon English Ultra Beasts Gx Premium Collection Buzzwole Gx #SM69
 `buzzwole-gx-star-promo-sm69` · checked 2026-12-25 · https://alt.xyz/itm/3b1a4d70-8033-4935-99b4-82a1b42f290a/sold, https://alt.xyz/itm/34a075b8-3afe-40d2-b8a1-86bffe3c8111/sold

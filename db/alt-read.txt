@@ -14038,3 +14038,4 @@ solgaleo-gx-japanese-battle-boost-125 | ONEREAD-DONE | 2026-12-25 | replaced 5 s
 xerneas-japanese-best-reverse-holo-96 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 8 grades
 mandibuzz-break-star-promo-xy182 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 16 grades
 lucario-ex-japanese-best-of-62 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 10 grades
+primarina-gx-star-promo-sm39 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
