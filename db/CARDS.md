@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564442 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564512 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114695,10 +114695,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-04 at $290
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Rayquaza Spirit Link #136
-`rayquaza-spirit-link-japanese-best-reverse-holo-136` · checked 2026-12-24 · https://alt.xyz/itm/d2057ad3-f748-4358-ac3f-2d6bb5ce11ce/sold
+`rayquaza-spirit-link-japanese-best-reverse-holo-136` · checked 2026-12-25 · https://alt.xyz/itm/d2057ad3-f748-4358-ac3f-2d6bb5ce11ce/sold, https://alt.xyz/itm/e5c9923a-f40e-476d-af31-98da1ae57086/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $676
-- **PSA 9**: 1 sale, newest 2026-10-12 at $505
+- **PSA 10**: 16 sales, newest 2026-12-20 at $676
+- **PSA 9**: 15 sales, newest 2026-10-12 at $505
+- **PSA 8**: 4 sales, newest 2026-08-16 at $175
+- **CGC 9.5**: 1 sale, newest 2023-09-07 at $80
+- **CGC 8**: 1 sale, newest 2026-08-10 at $150
+- **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $600
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Reverse Valley #161
 `reverse-valley-japanese-best-reverse-holo-161` · checked 2026-12-24 · https://alt.xyz/itm/c0661841-9452-494c-85a3-fe7dc5dcd166/sold
@@ -117709,11 +117713,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-09-15 at $1,579
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Get Campaign Ash's Pikachu #074
-`ashs-pikachu-japanese-promo-74` · checked 2026-12-24 · https://alt.xyz/itm/9540397f-e307-41c3-a347-b696aaba30b0/sold
+`ashs-pikachu-japanese-promo-74` · checked 2026-12-25 · https://alt.xyz/itm/9540397f-e307-41c3-a347-b696aaba30b0/sold, https://alt.xyz/itm/3759f691-a0f0-40a0-a607-f7694e05efc6/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-16 at $640
-- **PSA 9**: 3 sales, newest 2026-12-17 at $177
-- **BGS 10**: 1 sale, newest 2026-11-01 at $600
+- **PSA 10**: 16 sales, newest 2026-12-16 at $640
+- **PSA 9**: 11 sales, newest 2026-12-17 at $177
+- **PSA 8**: 10 sales, newest 2026-09-18 at $131
+- **PSA 7**: 2 sales, newest 2026-09-20 at $60
+- **PSA 6**: 6 sales, newest 2026-09-12 at $61
+- **PSA 5**: 1 sale, newest 2025-11-14 at $45
+- **CGC 10**: 2 sales, newest 2026-05-13 at $264
+- **BGS 10**: 4 sales, newest 2026-11-01 at $600
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Mega Campaign Poncho Wearing Eevee #141
 `poncho-wearing-eevee-japanese-promo-141` · checked 2026-12-24 · https://alt.xyz/itm/d4a49559-df86-4cb6-a049-e32172a19213/sold, https://alt.xyz/itm/03599cab-963e-4504-827b-06705f52ad6d/sold
