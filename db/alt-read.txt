@@ -13971,3 +13971,6 @@ zoroark-break-best-75 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 mo
 lunala-gx-japanese-battle-boost-124 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
 guzzlord-gx-crimson-invasion-63 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 25 grades
 alolan-golem-holo-japanese-moonlight-holo-17 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 2 grades
+bewear-gx-february-april-2017-card-gym-pack-35 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+slowbro-japanese-islands-await-you-sm2k-24 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+zubat-japanese-best-of-reverse-holo-37 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
