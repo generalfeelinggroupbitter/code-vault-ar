@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554712 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554792 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103725,9 +103725,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $405
 
 ## 2016 Pokémon Black Star Promo Mewtwo Ex #XY183
-`mewtwo-ex-star-promo-xy183` · checked 2026-12-24 · https://alt.xyz/itm/58c39119-c532-4e9d-a540-c2b302d43787/sold
+`mewtwo-ex-star-promo-xy183` · checked 2026-12-24 · https://alt.xyz/itm/58c39119-c532-4e9d-a540-c2b302d43787/sold, https://alt.xyz/itm/75ddf528-a59c-44a0-991d-152cc14cf2f1/sold
 
-- **CGC 9**: 2 sales, newest 2026-10-25 at $80
+- **CGC 10**: 1 sale, newest 2025-09-22 at $280
+- **CGC 9**: 9 sales, newest 2026-10-25 at $80
+- **CGC 8.5**: 4 sales, newest 2026-09-21 at $24
+- **CGC 8**: 4 sales, newest 2026-10-15 at $60
+- **CGC 7**: 4 sales, newest 2026-06-21 at $25
+- **BGS 9**: 1 sale, newest 2023-12-17 at $20
+- **CGC 4**: 2 sales, newest 2025-12-14 at $13
+- **CGC 5**: 3 sales, newest 2026-09-22 at $35
+- **CGC 6.5**: 3 sales, newest 2026-12-13 at $12
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $13
+- **CGC Authentic**: 4 sales, newest 2026-07-29 at $12
 
 ## 2016 Pokémon Black Star Promo Mythical Pokémon Collection Darkrai #XY114
 `darkrai-star-promo-xy114` · checked 2026-12-23 · https://alt.xyz/itm/c5c28c39-df6a-4e57-afbc-b75c0de9e074/sold, https://alt.xyz/itm/313dec41-6ae7-4ff3-8373-92be3ed35e18/sold
@@ -104315,9 +104325,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $826
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Vulpix #014
-`vulpix-japanese-expansion-pack-20th-anniversary-1st-edition-14` · checked 2026-12-24 · https://alt.xyz/itm/f52390f7-0895-4b8e-bdd4-914c7bb58a65/sold
+`vulpix-japanese-expansion-pack-20th-anniversary-1st-edition-14` · checked 2026-12-24 · https://alt.xyz/itm/f52390f7-0895-4b8e-bdd4-914c7bb58a65/sold, https://alt.xyz/itm/073664ba-09bc-4ca4-859e-628a30b2edcb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $83
+- **PSA 10**: 15 sales, newest 2026-12-12 at $31
+- **PSA 9**: 7 sales, newest 2026-11-15 at $21
+- **PSA 8**: 1 sale, newest 2026-08-16 at $14
+- **PSA 6**: 1 sale, newest 2025-06-01 at $12
+- **CGC 10**: 8 sales, newest 2026-10-04 at $12
+- **CGC 9.5**: 2 sales, newest 2026-05-10 at $7
+- **CGC 9**: 3 sales, newest 2026-09-27 at $10
+- **CGC Pristine 10**: 9 sales, newest 2026-12-06 at $24
 
 ## 2016 Pokémon Fates Collide M Audino Ex #85
 `m-audino-ex-fates-collide-85` · checked 2026-12-23 · https://alt.xyz/itm/41c37dc8-595c-43b6-9ee2-6907763ccefb/sold, https://alt.xyz/itm/08111721-a2d6-4b82-a8e2-89e39fe78bda/sold
