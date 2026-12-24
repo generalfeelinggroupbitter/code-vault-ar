@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 563782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 563892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117094,11 +117094,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-11-16 at $12
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Alolan Ninetales Gx #150
-`alolan-ninetales-gx-guardians-rising-150` · checked 2026-12-24 · https://alt.xyz/itm/3894dced-5bd8-4bb3-a145-73575c6396d2/sold
+`alolan-ninetales-gx-guardians-rising-150` · checked 2026-12-25 · https://alt.xyz/itm/3894dced-5bd8-4bb3-a145-73575c6396d2/sold, https://alt.xyz/itm/471fe8a5-377b-47f7-981c-62fec2c12a07/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-16 at $610
-- **PSA 9**: 4 sales, newest 2026-10-15 at $100
-- **PSA 6**: 1 sale, newest 2026-10-24 at $60
+- **PSA 10**: 15 sales, newest 2026-12-16 at $610
+- **PSA 9**: 15 sales, newest 2026-10-15 at $105
+- **PSA 8**: 15 sales, newest 2026-08-08 at $60
+- **PSA 7**: 4 sales, newest 2026-04-17 at $24
+- **PSA 6**: 2 sales, newest 2026-10-24 at $60
+- **PSA 5**: 2 sales, newest 2026-02-08 at $22
+- **CGC 10**: 1 sale, newest 2024-08-07 at $100
+- **CGC 9**: 3 sales, newest 2025-12-30 at $65
+- **CGC 8.5**: 2 sales, newest 2025-11-25 at $25
+- **CGC 8**: 1 sale, newest 2025-04-20 at $18
+- **BGS 10**: 2 sales, newest 2022-04-17 at $85
+- **BGS 9**: 1 sale, newest 2026-08-06 at $70
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $27
+- **CGC 7.5**: 1 sale, newest 2026-12-14 at $35
+- **SGC 10**: 1 sale, newest 2026-01-04 at $65
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Decidueye Gx #146
 `decidueye-gx-guardians-rising-146` · checked 2026-12-24 · https://alt.xyz/itm/da94c49c-1e12-4016-a768-fff0973d94ec/sold
@@ -119060,11 +119072,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-09-06 at $62
 
 ## 2017 Pokémon XY Black Star Promos Volcanion Mythical Collection Holo Jirachi #XY195
-`jirachi-star-promo-holo-xy195` · checked 2026-12-24 · https://alt.xyz/itm/620cc6d8-c3ed-44a0-9b3d-2710614f37d3/sold
+`jirachi-star-promo-holo-xy195` · checked 2026-12-25 · https://alt.xyz/itm/620cc6d8-c3ed-44a0-9b3d-2710614f37d3/sold, https://alt.xyz/itm/1f9eeb03-4132-4c2f-9c8b-50efcc2edeb5/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-02 at $1,175
-- **PSA 8**: 4 sales, newest 2026-11-20 at $182
-- **CGC 9**: 1 sale, newest 2026-10-27 at $650
+- **PSA 10**: 2 sales, newest 2026-08-30 at $4,600
+- **PSA 9**: 16 sales, newest 2026-10-02 at $1,175
+- **PSA 8**: 16 sales, newest 2026-11-20 at $182
+- **PSA 7**: 7 sales, newest 2026-12-17 at $31
+- **PSA 6**: 2 sales, newest 2025-06-24 at $10
+- **PSA 5**: 3 sales, newest 2026-01-14 at $14
+- **PSA 4**: 1 sale, newest 2026-04-19 at $10
+- **CGC 9**: 2 sales, newest 2026-10-27 at $650
+- **CGC 8.5**: 2 sales, newest 2026-03-19 at $23
+- **CGC 8**: 1 sale, newest 2026-12-13 at $43
+- **CGC 7**: 1 sale, newest 2026-08-09 at $11
+- **CGC 6.5**: 1 sale, newest 2026-09-14 at $25
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $25
+- **CGC Authentic**: 8 sales, newest 2026-09-23 at $12
 
 ## 2017 Pokémon XY Breakpoint Premium Trainer XY Collection Promo Delinquent #98B
 `delinquent-breakpoint-premium-trainer-collection-promo-98` · checked 2026-12-24 · https://alt.xyz/itm/2fbf1c0c-169d-4400-879d-70728fc56693/sold

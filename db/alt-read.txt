@@ -13684,3 +13684,5 @@ espeon-gx-152 | ONEREAD-DONE | 2026-12-24 | replaced 38 sales (last 12 months + 
 mew-best-of-reverse-holo-44 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 17 grades
 alolan-vulpix-japanese-vulpixs-crystal-season-special-box-147 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
 m-lucario-ex-mega-powers-collection-promo-55 | ONEREAD-DONE | 2026-12-25 | replaced 93 sales (last 12 months + Alt's span per grade) with 205 from Alt; pop 37 grades
+jirachi-star-promo-holo-xy195 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 19 grades
+alolan-ninetales-gx-guardians-rising-150 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 27 grades
