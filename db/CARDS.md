@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577928 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577991 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114908,9 +114908,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-18 at $78
 
 ## 2017 Best Pokémon the of XY Shaymin Ex #106
-`shaymin-ex-best-106` · checked 2026-12-24 · https://alt.xyz/itm/c5cda032-65c5-48f3-9094-b700a87ee3b3/sold
+`shaymin-ex-best-106` · checked 2026-12-25 · https://alt.xyz/itm/c5cda032-65c5-48f3-9094-b700a87ee3b3/sold, https://alt.xyz/itm/748ddce9-ab9a-4744-afe9-73493ee41b18/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $105
+- **PSA 10**: 16 sales, newest 2026-12-24 at $145
+- **PSA 9**: 2 sales, newest 2026-06-29 at $40
+- **PSA 8**: 2 sales, newest 2024-06-05 at $47
+- **BGS 9.5**: 1 sale, newest 2024-01-26 at $10
 
 ## 2017 Best Pokémon the of XY Trevenant Break #55
 `trevenant-break-best-55` · checked 2026-12-24 · https://alt.xyz/itm/d3a6ed94-9c64-47b1-b926-bb1e3675875e/sold
@@ -121377,9 +121380,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $31,200
 
 ## 2017 Shining Legends - Sm3+ Japanese Shining Volcanion #28
-`shining-volcanion-japanese-legends-sm3-28` · checked 2026-12-24 · https://alt.xyz/itm/25e275f2-94ae-45a6-b026-9cf3804554e4/sold
+`shining-volcanion-japanese-legends-sm3-28` · checked 2026-12-25 · https://alt.xyz/itm/25e275f2-94ae-45a6-b026-9cf3804554e4/sold, https://alt.xyz/itm/5786677a-be49-4a2e-8c9c-2ce5438e64ef/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-21 at $56
+- **PSA 10**: 16 sales, newest 2026-12-21 at $78
+- **PSA 9**: 16 sales, newest 2026-12-06 at $18
+- **PSA 8**: 1 sale, newest 2022-04-03 at $12
+- **PSA 7**: 1 sale, newest 2024-03-03 at $9
+- **CGC 10**: 7 sales, newest 2026-11-08 at $19
+- **CGC 9**: 3 sales, newest 2025-05-11 at $3
+- **CGC 8.5**: 1 sale, newest 2024-12-01 at $7
+- **CGC 8**: 1 sale, newest 2026-07-12 at $16
+- **BGS 10**: 1 sale, newest 2022-09-18 at $67
+- **BGS 9.5**: 1 sale, newest 2025-10-10 at $57
+- **CGC Authentic**: 2 sales, newest 2026-03-30 at $8
+- **CGC Pristine 10**: 4 sales, newest 2025-12-14 at $34
 
 ## 2017 Sun & Moon English Lurantis Gx #138
 `lurantis-gx-138` · checked 2026-12-25 · https://alt.xyz/itm/84d89528-9f05-402b-872b-2f1b076cd745/sold, https://alt.xyz/itm/044bfd4a-7c16-4b8d-a45b-4e7ade0f30d1/sold

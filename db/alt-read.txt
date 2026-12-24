@@ -14000,3 +14000,5 @@ reverse-valley-japanese-best-reverse-holo-161 | ONEREAD-DONE | 2026-12-25 | repl
 buzzwole-gx-star-promo-sm69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
 skyla-japanese-best-reverse-holo-148 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 7 grades
 shining-genesect-japanese-legends-holo-10 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 20 grades
+shining-volcanion-japanese-legends-sm3-28 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 19 grades
+shaymin-ex-best-106 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 9 grades
