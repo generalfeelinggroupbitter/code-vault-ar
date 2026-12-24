@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579130 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579174 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120865,9 +120865,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2026-07-12 at $4,200
 
 ## 2017 Pokémon the Best of XY Japanese Lucario Ex #62
-`lucario-ex-japanese-best-of-62` · checked 2026-12-24 · https://alt.xyz/itm/3dc13368-3621-443f-90b7-7ef798a76d51/sold
+`lucario-ex-japanese-best-of-62` · checked 2026-12-25 · https://alt.xyz/itm/3dc13368-3621-443f-90b7-7ef798a76d51/sold, https://alt.xyz/itm/22046461-ed3c-4b6b-9443-a076fb725861/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $56
+- **PSA 10**: 16 sales, newest 2026-12-24 at $90
+- **PSA 9**: 8 sales, newest 2026-05-29 at $50
+- **PSA 8**: 1 sale, newest 2026-02-11 at $10
+- **CGC 10**: 7 sales, newest 2026-12-13 at $13
+- **CGC 9**: 1 sale, newest 2026-09-09 at $21
+- **CGC 8.5**: 1 sale, newest 2026-02-04 at $20
+- **BGS 9.5**: 1 sale, newest 2024-01-26 at $7
+- **CGC Pristine 10**: 15 sales, newest 2026-12-14 at $50
 
 ## 2017 Pokémon the Best of XY Japanese M Gardevoir Ex #92
 `m-gardevoir-ex-japanese-best-of-92` · checked 2026-12-25 · https://alt.xyz/itm/403986d4-67fb-4236-b231-381fa5d4d6d6/sold, https://alt.xyz/itm/711649b2-b596-434a-a0db-a9ee5b49d6c6/sold
