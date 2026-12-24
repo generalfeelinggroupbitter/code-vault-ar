@@ -13965,3 +13965,5 @@ m-gardevoir-ex-japanese-best-of-92 | ONEREAD-DONE | 2026-12-25 | replaced 9 sale
 m-alakazam-ex-japanese-best-of-41 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
 stufful-burning-shadows-cosmos-holo-110 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 21 grades
 sylveon-gx-high-class-pack-battle-boost-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades
+sceptile-spirit-link-japanese-best-reverse-holo-130 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 7 grades
+pikachu-japanese-shining-legends-29 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 9 grades
