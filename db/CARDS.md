@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577731 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577816 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120341,9 +120341,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2023-12-07 at $196
 
 ## 2017 Pokémon Sun and Moon To Have Seen the Battle Rainbow Japanese Holo Darkrai #34
-`darkrai-japanese-to-have-seen-battle-rainbow-holo-34` · checked 2026-12-24 · https://alt.xyz/itm/1d9abf6e-08a9-4cce-9c4b-431ef4ad2cc7/sold
+`darkrai-japanese-to-have-seen-battle-rainbow-holo-34` · checked 2026-12-25 · https://alt.xyz/itm/1d9abf6e-08a9-4cce-9c4b-431ef4ad2cc7/sold, https://alt.xyz/itm/f8f35de4-dda8-48a9-96dc-4f518a906a19/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-30 at $60
+- **PSA 10**: 16 sales, newest 2026-11-30 at $60
+- **PSA 9**: 5 sales, newest 2026-12-22 at $14
+- **CGC 10**: 10 sales, newest 2026-10-30 at $13
+- **CGC 9.5**: 2 sales, newest 2026-06-07 at $10
+- **CGC 9**: 2 sales, newest 2026-09-25 at $15
+- **CGC 8.5**: 1 sale, newest 2025-12-14 at $6
+- **BGS 10**: 1 sale, newest 2026-09-06 at $34
+- **CGC 7.5**: 1 sale, newest 2026-05-26 at $3
+- **CGC Pristine 10**: 13 sales, newest 2026-10-01 at $50
 
 ## 2017 Pokémon Sun and Moon To Have Seen the Battle Rainbow Japanese Hyper Rare Ho-Oh Gx #59
 `ho-oh-gx-japanese-to-have-seen-battle-rainbow-59` · checked 2026-12-25 · https://alt.xyz/itm/6b73e952-9f0f-4674-b09a-d36d13dc2a89/sold, https://alt.xyz/itm/b26e84e3-e15d-437b-8c9f-f55ed7951391/sold
@@ -120582,9 +120590,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-12-22 at $43
 
 ## 2017 Pokémon the Best of XY Japanese Darkrai Ex #72
-`darkrai-ex-japanese-best-of-72` · checked 2026-12-24 · https://alt.xyz/itm/80f07510-bdf0-40b2-bf83-c96bbef28ad8/sold
+`darkrai-ex-japanese-best-of-72` · checked 2026-12-25 · https://alt.xyz/itm/80f07510-bdf0-40b2-bf83-c96bbef28ad8/sold, https://alt.xyz/itm/a0638821-614b-48bc-9367-1cb3a361130f/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-02 at $86
+- **PSA 10**: 15 sales, newest 2026-12-02 at $103
+- **PSA 9**: 16 sales, newest 2026-12-17 at $29
+- **PSA 8**: 2 sales, newest 2026-08-13 at $20
+- **PSA 7**: 2 sales, newest 2025-06-23 at $20
+- **CGC 10**: 6 sales, newest 2026-05-07 at $50
+- **CGC 9**: 3 sales, newest 2026-12-06 at $12
+- **BGS 9**: 1 sale, newest 2024-02-08 at $11
+- **CGC Pristine 10**: 4 sales, newest 2026-12-13 at $67
 
 ## 2017 Pokémon the Best of XY Japanese Delinquent #184
 `delinquent-japanese-best-of-184` · checked 2026-12-24 · https://alt.xyz/itm/cac9b656-5aab-4f1d-9e22-ae34110813d4/sold, https://alt.xyz/itm/57ec1180-cfbb-4731-9ad7-9ef7f9788359/sold
