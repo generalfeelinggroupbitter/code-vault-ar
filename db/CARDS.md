@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565801 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118655,10 +118655,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-30 at $60
 
 ## 2017 Pokémon Sun and Moon To Have Seen the Battle Rainbow Japanese Hyper Rare Ho-Oh Gx #59
-`ho-oh-gx-japanese-to-have-seen-battle-rainbow-59` · checked 2026-12-24 · https://alt.xyz/itm/6b73e952-9f0f-4674-b09a-d36d13dc2a89/sold
+`ho-oh-gx-japanese-to-have-seen-battle-rainbow-59` · checked 2026-12-25 · https://alt.xyz/itm/6b73e952-9f0f-4674-b09a-d36d13dc2a89/sold, https://alt.xyz/itm/b26e84e3-e15d-437b-8c9f-f55ed7951391/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $420
-- **PSA 9**: 1 sale, newest 2026-10-08 at $125
+- **PSA 10**: 16 sales, newest 2026-12-13 at $420
+- **PSA 9**: 8 sales, newest 2026-10-08 at $125
+- **PSA 8**: 2 sales, newest 2025-10-17 at $31
+- **CGC 9**: 1 sale, newest 2025-07-11 at $32
+- **BGS 9.5**: 1 sale, newest 2025-08-17 at $56
+- **CGC 4**: 1 sale, newest 2024-09-13 at $4
 
 ## 2017 Pokémon Sun and Moon Trainer Kit Alolan Raichu Half Deck Holo Alolan Raichu #30
 `alolan-raichu-trainer-kit-half-deck-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/651d9325-aaad-47a0-9917-5c298c6dc0f4/sold
