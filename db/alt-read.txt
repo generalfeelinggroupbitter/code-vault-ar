@@ -13953,3 +13953,5 @@ tauros-gx-100 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + A
 porygon-burning-shadows-105 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
 gyarados-japanese-darkness-consumes-light-9 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 14 grades
 eevee-japanese-ultra-46 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 10 grades
+glaceon-gx-japanese-ultra-sm5m-67 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
+mewtwo-gx-high-class-pack-battle-boost-holo-36 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 18 grades

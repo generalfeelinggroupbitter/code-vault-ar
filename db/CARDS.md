@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575985 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576102 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115463,9 +115463,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-28 at $95
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Holo Mewtwo Gx #36
-`mewtwo-gx-high-class-pack-battle-boost-holo-36` · checked 2026-12-24 · https://alt.xyz/itm/6a36aa07-59aa-426b-b4a9-aa30b9f1be94/sold
+`mewtwo-gx-high-class-pack-battle-boost-holo-36` · checked 2026-12-25 · https://alt.xyz/itm/6a36aa07-59aa-426b-b4a9-aa30b9f1be94/sold, https://alt.xyz/itm/2e519106-ea6b-41b5-bf26-75e507db8129/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $105
+- **PSA 10**: 15 sales, newest 2026-12-09 at $105
+- **PSA 9**: 8 sales, newest 2026-07-22 at $22
+- **PSA 6**: 3 sales, newest 2026-06-30 at $10
+- **PSA 5**: 1 sale, newest 2026-09-02 at $14
+- **CGC 10**: 16 sales, newest 2026-12-02 at $38
+- **CGC 9.5**: 2 sales, newest 2026-02-25 at $16
+- **CGC 9**: 10 sales, newest 2026-12-04 at $13
+- **CGC 8.5**: 1 sale, newest 2025-02-18 at $2
+- **CGC 8**: 3 sales, newest 2026-04-19 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-18 at $48
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Lana #118
 `lana-high-class-pack-gx-battle-boost-118` · checked 2026-12-24 · https://alt.xyz/itm/1d2c3569-c632-4da1-8950-d9722b2c2a90/sold, https://alt.xyz/itm/17523d65-ec5e-4132-bbc6-6af008503c02/sold
@@ -121198,9 +121207,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-08-31 at $68
 
 ## 2017 Ultra Moon - Sm5m Japanese Glaceon Gx #67
-`glaceon-gx-japanese-ultra-sm5m-67` · checked 2026-12-24 · https://alt.xyz/itm/3d32f7d8-ed15-412c-8ff0-dd1804abc1ff/sold
+`glaceon-gx-japanese-ultra-sm5m-67` · checked 2026-12-25 · https://alt.xyz/itm/3d32f7d8-ed15-412c-8ff0-dd1804abc1ff/sold, https://alt.xyz/itm/3f899c23-3e7a-4bed-985b-fd655dfba643/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $174
+- **PSA 10**: 16 sales, newest 2026-11-02 at $174
+- **PSA 9**: 15 sales, newest 2026-10-20 at $31
+- **PSA 8**: 3 sales, newest 2025-02-23 at $49
+- **CGC 10**: 3 sales, newest 2026-08-28 at $40
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $28
+- **CGC 9**: 1 sale, newest 2023-10-22 at $16
+- **BGS 9.5**: 1 sale, newest 2024-07-29 at $12
+- **BGS 9**: 1 sale, newest 2026-08-30 at $26
+- **CGC Pristine 10**: 8 sales, newest 2026-05-10 at $62
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Eevee #46
 `eevee-japanese-ultra-46` · checked 2026-12-25 · https://alt.xyz/itm/8e36e648-48c7-478c-b24d-ae31cf45ef68/sold, https://alt.xyz/itm/1c1e27cd-7484-4be6-b0f0-94c7c4b7fe52/sold
