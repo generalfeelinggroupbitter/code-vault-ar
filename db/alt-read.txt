@@ -13800,3 +13800,5 @@ zygarde-ex-japanese-best-of-177 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (
 alolan-raichu-star-promo-staff-prerelease-sm72 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 19 grades
 primarina-gx-guardians-rising-149 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 23 grades
 greninja-japanese-best-of-reverse-holo-27 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 5 grades
+kiawe-to-have-seen-battle-rainbow-56 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 8 grades
+vaporeon-japanese-best-of-reverse-holo-16 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 1 from Alt

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570024 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570031 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119677,10 +119677,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-11-24 at $100
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Starlight Holo Vaporeon #016
-`vaporeon-japanese-best-of-reverse-holo-16` · checked 2026-12-24 · https://alt.xyz/itm/275cec6b-60d2-47d2-ae25-989dd85eea82/sold
+`vaporeon-japanese-best-of-reverse-holo-16` · checked 2026-12-25 · https://alt.xyz/itm/275cec6b-60d2-47d2-ae25-989dd85eea82/sold, https://alt.xyz/itm/910eee54-2fa1-499b-afb4-86399c943387/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $180
-- **PSA 9**: 4 sales, newest 2026-12-11 at $56
+- **BGS 9.5**: 1 sale, newest 2024-01-26 at $47
 
 ## 2017 Pokémon the Best of XY Japanese Shauna #185
 `shauna-japanese-best-of-185` · checked 2026-12-24 · https://alt.xyz/itm/91d5de46-812a-4e8c-9b23-6705895632a8/sold, https://alt.xyz/itm/3ec0379b-9a09-4cdd-a3a2-5da8b25d1912/sold
@@ -119760,9 +119759,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2024-04-14 at $9,000
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Kiawe #56
-`kiawe-to-have-seen-battle-rainbow-56` · checked 2026-12-24 · https://alt.xyz/itm/3a2f3e1d-8041-4b1d-9320-b78b841b607a/sold
+`kiawe-to-have-seen-battle-rainbow-56` · checked 2026-12-25 · https://alt.xyz/itm/3a2f3e1d-8041-4b1d-9320-b78b841b607a/sold, https://alt.xyz/itm/1f20f36a-158b-46e8-87e5-c279de88b5e2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-27 at $135
+- **PSA 10**: 11 sales, newest 2026-11-27 at $135
+- **PSA 9**: 6 sales, newest 2024-02-04 at $22
+- **CGC 10**: 2 sales, newest 2026-04-27 at $46
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Meowth #41
 `meowth-to-have-seen-battle-rainbow-41` · checked 2026-12-24 · https://alt.xyz/itm/448b1c04-11e7-47e8-bfd4-f016fb4649f0/sold
