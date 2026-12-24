@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566351 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566394 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118075,11 +118075,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-04-28 at $52
 
 ## 2017 Pokémon Sun and Moon Shining Legends '19 Yellow A Alternate Art Hidden Fates Great Ball Collection Zoroark Gx #77A
-`zoroark-gx-shining-legends-77` · checked 2026-12-24 · https://alt.xyz/itm/7b00a21a-cb2e-40e5-9e91-ae487fba934a/sold, https://alt.xyz/itm/00066844-3370-440b-bb05-59e9b25e5a5e/sold
+`zoroark-gx-shining-legends-77` · checked 2026-12-25 · https://alt.xyz/itm/7b00a21a-cb2e-40e5-9e91-ae487fba934a/sold, https://alt.xyz/itm/00066844-3370-440b-bb05-59e9b25e5a5e/sold, https://alt.xyz/itm/77fb8baf-41d4-497b-858e-fc879bf3bdcf/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $240
-- **PSA 9**: 4 sales, newest 2026-11-28 at $120
-- **CGC 10**: 1 sale, newest 2026-12-16 at $65
+- **PSA 10**: 13 sales, newest 2026-12-12 at $295
+- **PSA 9**: 12 sales, newest 2026-11-28 at $120
+- **PSA 8**: 15 sales, newest 2026-10-21 at $42
+- **PSA 7**: 6 sales, newest 2026-07-29 at $20
+- **PSA 6**: 1 sale, newest 2025-05-25 at $4
+- **PSA 1**: 1 sale, newest 2025-08-27 at $20
+- **CGC 9**: 2 sales, newest 2026-07-26 at $20
+- **CGC 8.5**: 2 sales, newest 2025-09-21 at $11
+- **CGC 8**: 2 sales, newest 2026-12-13 at $18
+- **CGC 7**: 4 sales, newest 2026-03-19 at $11
+- **BGS 9.5**: 1 sale, newest 2022-01-17 at $25
+- **BGS 9**: 2 sales, newest 2026-02-08 at $22
+- **BGS 8.5**: 1 sale, newest 2025-01-23 at $8
+- **BGS 7**: 1 sale, newest 2026-07-19 at $29
+- **CGC 7.5**: 1 sale, newest 2025-09-04 at $12
 
 ## 2017 Pokémon Sun and Moon Shining Legends '21 Kanto 5 Tin Exclusive Cosmos Holo Pikachu #28
 `pikachu-shining-legends-21-kanto-5-tin-exclusive-cosmos-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/372fb614-225a-4209-96a2-68dd2bdc34ad/sold, https://alt.xyz/itm/77f47707-07bf-4d3e-b3ac-54aa25f8f5db/sold
