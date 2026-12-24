@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554287 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554325 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103570,9 +103570,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-15 at $55
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Aerodactyl #56
-`aerodactyl-japanese-awakening-psychic-king-1st-edition-56` · checked 2026-12-24 · https://alt.xyz/itm/ef5af55e-ed52-4648-900a-c9dc6ad4fde0/sold
+`aerodactyl-japanese-awakening-psychic-king-1st-edition-56` · checked 2026-12-24 · https://alt.xyz/itm/ef5af55e-ed52-4648-900a-c9dc6ad4fde0/sold, https://alt.xyz/itm/cfcf3aa7-30a9-4635-b596-5440ebb3ce0a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $54
+- **PSA 10**: 16 sales, newest 2026-11-21 at $64
+- **PSA 9**: 3 sales, newest 2026-11-21 at $39
+- **CGC 10**: 1 sale, newest 2026-03-15 at $8
+- **CGC 8**: 1 sale, newest 2025-10-12 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-01-03 at $32
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Alakazam Ex #080
 `alakazam-ex-japanese-awakening-psychic-king-1st-edition-80` · checked 2026-12-23 · https://alt.xyz/itm/c99b3d1f-b1df-4f61-aed9-fb02e3bf997b/sold, https://alt.xyz/itm/e0f3f9fd-41c5-4b3b-8b56-7515a131fe59/sold
@@ -106852,10 +106856,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 2 sales, newest 2026-12-18 at $209
 
 ## 2016 Pokémon XY Black Star Promo Fates Collide Zygarde #XY129
-`zygarde-star-promo-xy129` · checked 2026-12-24 · https://alt.xyz/itm/8d3f6e73-1cf2-4562-b647-64738ed4880f/sold
+`zygarde-star-promo-xy129` · checked 2026-12-24 · https://alt.xyz/itm/8d3f6e73-1cf2-4562-b647-64738ed4880f/sold, https://alt.xyz/itm/f722d39e-7b11-4167-8795-c8abc706107c/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-09 at $90
-- **PSA 8**: 1 sale, newest 2026-10-11 at $100
+- **PSA 9**: 6 sales, newest 2026-12-09 at $90
+- **PSA 8**: 2 sales, newest 2026-10-11 at $100
+- **PSA 7**: 7 sales, newest 2026-12-19 at $40
+- **PSA 5**: 1 sale, newest 2026-01-19 at $6
+- **Factory Sealed**: 5 sales, newest 2026-12-19 at $30
 
 ## 2016 Pokémon XY Black Star Promo Holo Collector Chest M Gengar Ex #XY166
 `m-gengar-ex-star-promo-holo-xy166` · checked 2026-12-23 · https://alt.xyz/itm/279c9cfe-771f-4e68-9b52-22e5346fb64f/sold, https://alt.xyz/itm/1677e4b0-9c9c-4107-a9a3-8d4b96dbc196/sold

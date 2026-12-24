@@ -13528,3 +13528,5 @@ dedenne-japanese-pok-kyun-collection-cp3-1st-edition-holo-12 | ONEREAD-DONE | 20
 articuno-japanese-premium-champion-pack-23 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 8 grades
 raichu-generations-reverse-holo-27 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 18 grades
 manaphy-japanese-break-mythical-legendary-dream-shine-collection-11 | ONEREAD-DONE | 2026-12-24 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 16 grades
+zygarde-star-promo-xy129 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 4 grades
+aerodactyl-japanese-awakening-psychic-king-1st-edition-56 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 7 grades
