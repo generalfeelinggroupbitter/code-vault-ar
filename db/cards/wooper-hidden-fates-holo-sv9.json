@@ -1,0 +1,82 @@
+{
+ "id": "wooper-hidden-fates-holo-sv9",
+ "name": "2019 Hidden Fates English Holo Wooper #SV9",
+ "game": "pokemon",
+ "match": [
+  "WOOPER",
+  "HIDDEN FATES",
+  "SV9"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 136,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 230,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 188,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 194,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 134,
+   "v": "Alt-reported Heritage (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d75252db-732d-4f0a-9781-77ec8d28740c/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

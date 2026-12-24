@@ -1,0 +1,49 @@
+{
+ "id": "gardevoir-sylveon-gx-japanese-strength-expansion-pack-night-unison-67",
+ "name": "2019 Pokémon Japanese Sun & Moon Strength Expansion Pack Night Unison Gardevoir/Sylveon Gx #67",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR SYLVEON GX",
+  "STRENGTH EXPANSION PACK NIGHT UNISON",
+  "67"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-22",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 198,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 198,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 219,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/61de6494-75be-4ed3-a5d7-f84f023e7c62/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

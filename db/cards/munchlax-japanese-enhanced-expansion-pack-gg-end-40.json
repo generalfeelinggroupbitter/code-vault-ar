@@ -1,0 +1,43 @@
+{
+ "id": "munchlax-japanese-enhanced-expansion-pack-gg-end-40",
+ "name": "2019 Pokémon Enhanced Expansion Pack Gg End Japanese Munchlax #40",
+ "game": "pokemon",
+ "match": [
+  "MUNCHLAX",
+  "ENHANCED EXPANSION PACK GG END",
+  "40"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 168,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6472f741-37ca-4a56-a7ab-7196b5655bd7/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

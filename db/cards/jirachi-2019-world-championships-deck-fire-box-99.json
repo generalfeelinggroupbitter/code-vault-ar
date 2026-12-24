@@ -1,0 +1,39 @@
+{
+ "id": "jirachi-2019-world-championships-deck-fire-box-99",
+ "name": "2019 Pokémon 2019 World Championships Deck: Fire Box Jirachi #99",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI",
+  "2019 WORLD CHAMPIONSHIPS DECK FIRE BOX",
+  "99"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/652d2552-a415-448b-bbd3-6e7f5c2775c6/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

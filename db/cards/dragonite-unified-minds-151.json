@@ -1,0 +1,52 @@
+{
+ "id": "dragonite-unified-minds-151",
+ "name": "2019 Pokémon Sun & Moon Unified Minds Unm-Csms-'21 Kanto 5-Tin Dragonite #151",
+ "game": "pokemon",
+ "match": [
+  "DRAGONITE",
+  "UNIFIED MINDS",
+  "151"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "CGC 10",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 10000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "CGC 10",
+   "usd": 265,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 159,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/65650cc4-94bc-4611-be59-6084497cb8fc/sold",
+  "https://alt.xyz/itm/527d88f7-4e14-4a37-bebc-725a08609f7a/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

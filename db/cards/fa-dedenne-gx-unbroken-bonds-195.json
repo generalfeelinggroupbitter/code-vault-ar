@@ -1,0 +1,45 @@
+{
+ "id": "fa-dedenne-gx-unbroken-bonds-195",
+ "name": "2019 Pokémon Sun & Moon Unbroken Bonds Unb-'20 Yaaa-Trnr's.Tlkt-Ger. Fa/Dedenne Gx #195A",
+ "game": "pokemon",
+ "match": [
+  "FA DEDENNE GX",
+  "UNBROKEN BONDS",
+  "195A"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 162,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 174,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1f5b1a70-6810-42bb-85b7-559cd065ced3/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

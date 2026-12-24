@@ -1,0 +1,57 @@
+{
+ "id": "armored-mewtwo-fall-collector-chest-star-promo-sm228",
+ "name": "2019 Star Pokémon TCG Sun & Moon Black Promos Armored Mewtwo/(Fall Collector Chest) #SM228",
+ "game": "pokemon",
+ "match": [
+  "ARMORED MEWTWO FALL COLLECTOR CHEST",
+  "STAR",
+  "SM228"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "BGS 9.5",
+   "usd": 2763,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "BGS 9",
+   "usd": 700,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "BGS 9.5",
+   "usd": 2500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "BGS 9.5",
+   "usd": 1875,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "BGS 9",
+   "usd": 365,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1812aab9-9454-4bc2-b296-39e8eb96be2c/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

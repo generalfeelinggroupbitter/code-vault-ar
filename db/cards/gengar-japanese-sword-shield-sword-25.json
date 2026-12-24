@@ -1,0 +1,43 @@
+{
+ "id": "gengar-japanese-sword-shield-sword-25",
+ "name": "2019 Pokémon Sword & Shield Sword Japanese Sword Gengar #25",
+ "game": "pokemon",
+ "match": [
+  "GENGAR",
+  "SWORD SHIELD SWORD",
+  "25"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 144,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 145,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a240c124-2d92-4e9d-867d-6be7d99b436d/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,96 @@
+{
+ "id": "pikachu-gx-japanese-promo-393",
+ "name": "2019 Pokémon Sun and Moon Promo Japanese Beams Exclusive Pikachu Gx #393SMP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU GX",
+  "393SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 9",
+   "usd": 163,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 702,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 748,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 695,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 576,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 675,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 570,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 728,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "BGS 10",
+   "usd": 630,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 480,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 9",
+   "usd": 216,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 541,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/45f36570-e203-456c-8fa4-5cf347662012/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

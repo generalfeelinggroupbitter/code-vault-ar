@@ -1,0 +1,39 @@
+{
+ "id": "kangaskhan-sword-shield-star-darkness-ablaze-promo-prerelease-swsh038",
+ "name": "2019 Pokémon Sword and Shield Black Star Promo Darkness Ablaze Prerelease Kangaskhan #SWSH038",
+ "game": "pokemon",
+ "match": [
+  "KANGASKHAN",
+  "SWORD SHIELD STAR DARKNESS ABLAZE",
+  "SWSH038"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 492,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/75505747-5e68-4dd0-bdea-9c7d7c32fbea/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

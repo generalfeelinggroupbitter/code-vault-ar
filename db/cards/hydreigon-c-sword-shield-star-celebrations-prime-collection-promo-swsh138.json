@@ -1,0 +1,45 @@
+{
+ "id": "hydreigon-c-sword-shield-star-celebrations-prime-collection-promo-swsh138",
+ "name": "2019 Pokémon Sword and Shield Black Star Promo Celebrations Prime Collection 25th Anniversary Jumbo Hydreigon C #SWSH138",
+ "game": "pokemon",
+ "match": [
+  "HYDREIGON C",
+  "SWORD SHIELD STAR CELEBRATIONS PRIME COLLECTION",
+  "SWSH138"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/34487b3f-d618-4119-953c-1b4c16fc416f/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "blastoise-gx-japanese-full-metal-wall-57",
+ "name": "2019 Pokémon Full Metal Wall Japanese Blastoise Gx #57",
+ "game": "pokemon",
+ "match": [
+  "BLASTOISE GX",
+  "FULL METAL WALL",
+  "57"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8cbbe4a7-fb5e-4ca5-8f6a-1fb37ac956df/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

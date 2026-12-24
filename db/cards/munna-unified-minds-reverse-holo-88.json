@@ -1,0 +1,39 @@
+{
+ "id": "munna-unified-minds-reverse-holo-88",
+ "name": "2019 Pokémon Sun and Moon Unified Minds Reverse Holo Munna #88",
+ "game": "pokemon",
+ "match": [
+  "MUNNA",
+  "UNIFIED MINDS",
+  "88"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 8",
+   "usd": 238,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 10",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a5327655-df41-4ed3-9713-0808d6496626/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

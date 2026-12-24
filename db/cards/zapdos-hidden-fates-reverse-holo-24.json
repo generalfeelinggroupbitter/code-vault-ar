@@ -1,0 +1,39 @@
+{
+ "id": "zapdos-hidden-fates-reverse-holo-24",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Zapdos #24",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "HIDDEN FATES",
+  "24"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 625,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/39af257b-1f5c-4a90-8277-70c6d3f9a40e/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

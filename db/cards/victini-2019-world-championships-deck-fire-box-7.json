@@ -1,0 +1,45 @@
+{
+ "id": "victini-2019-world-championships-deck-fire-box-7",
+ "name": "2019 Pokémon 2019 World Championships Deck: Fire Box Victini #7",
+ "game": "pokemon",
+ "match": [
+  "VICTINI",
+  "2019 WORLD CHAMPIONSHIPS DECK FIRE BOX",
+  "7"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 5525,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 750,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0ecbc6aa-4fa0-491b-bd06-6916a2f4cb62/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

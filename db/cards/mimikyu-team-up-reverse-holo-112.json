@@ -1,0 +1,39 @@
+{
+ "id": "mimikyu-team-up-reverse-holo-112",
+ "name": "2019 Pokémon Sun and Moon Team Up Reverse Holo Mimikyu #112",
+ "game": "pokemon",
+ "match": [
+  "MIMIKYU",
+  "TEAM UP",
+  "112"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 9",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 3700,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/516a6180-e003-404a-b36e-97d531452be1/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

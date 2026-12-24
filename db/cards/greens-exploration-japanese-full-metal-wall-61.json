@@ -1,0 +1,43 @@
+{
+ "id": "greens-exploration-japanese-full-metal-wall-61",
+ "name": "2019 Pokémon Sun and Moon Full Metal Wall Japanese Green's Exploration #61",
+ "game": "pokemon",
+ "match": [
+  "GREENS EXPLORATION",
+  "FULL METAL WALL",
+  "61"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 285,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 304,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 382,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e4d086b8-34bf-4a70-b7c6-1f094c234956/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

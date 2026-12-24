@@ -1,0 +1,39 @@
+{
+ "id": "electrode-gx-hidden-fates-sv57",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Electrode Gx #SV57",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE GX",
+  "HIDDEN FATES",
+  "SV57"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "BGS 10",
+   "usd": 138,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0b4bb4ee-fdad-496b-8ba0-046b0999effd/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

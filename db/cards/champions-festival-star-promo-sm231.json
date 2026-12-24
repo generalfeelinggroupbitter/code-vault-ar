@@ -1,0 +1,59 @@
+{
+ "id": "champions-festival-star-promo-sm231",
+ "name": "2019 Pokémon Sm Black Star Promo World 19-Top Thrity-Two Champions Festival #SM231",
+ "game": "pokemon",
+ "match": [
+  "CHAMPIONS FESTIVAL",
+  "STAR",
+  "SM231"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 9",
+   "usd": 1525,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "PSA 8",
+   "usd": 372,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "PSA 9",
+   "usd": 2999,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 2760,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "BGS 7.5",
+   "usd": 164,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ec43f675-e100-4c6c-8da1-ee605b0cb502/sold",
+  "https://alt.xyz/itm/92668ada-1b4b-4c5c-8190-d2aebd6c4cb1/sold",
+  "https://alt.xyz/itm/19095e22-55b9-4f4e-b0c0-b6350c640e5e/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

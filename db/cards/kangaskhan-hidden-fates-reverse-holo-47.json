@@ -1,0 +1,39 @@
+{
+ "id": "kangaskhan-hidden-fates-reverse-holo-47",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Kangaskhan #47",
+ "game": "pokemon",
+ "match": [
+  "KANGASKHAN",
+  "HIDDEN FATES",
+  "47"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 492,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/96d2b4dc-2ea9-4546-882d-4249857c8729/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

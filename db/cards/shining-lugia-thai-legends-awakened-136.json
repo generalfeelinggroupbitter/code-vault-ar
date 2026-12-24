@@ -1,0 +1,39 @@
+{
+ "id": "shining-lugia-thai-legends-awakened-136",
+ "name": "2019 Pokémon Thai Sun & Moon Legends Awakened Set A Shining Lugia #136",
+ "game": "pokemon",
+ "match": [
+  "SHINING LUGIA",
+  "THAI LEGENDS AWAKENED",
+  "136"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/19486684-a42b-421a-b30b-cb50c4276923/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

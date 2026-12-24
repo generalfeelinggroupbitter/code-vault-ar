@@ -1,0 +1,37 @@
+{
+ "id": "cynthia-japanese-sword-shield-promo-155",
+ "name": "2019 Pokémon XY Sword and Shield Japanese Promo Extra Battle Day Cynthia #155SP",
+ "game": "pokemon",
+ "match": [
+  "CYNTHIA",
+  "SWORD SHIELD",
+  "155SP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 166,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1e672e9c-ddfa-4458-b439-a936ab158633/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

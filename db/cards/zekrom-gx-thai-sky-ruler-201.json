@@ -1,0 +1,39 @@
+{
+ "id": "zekrom-gx-thai-sky-ruler-201",
+ "name": "2019 Pokémon Thai Sun & Moon Sky Ruler Set A Zekrom Gx #201",
+ "game": "pokemon",
+ "match": [
+  "ZEKROM GX",
+  "THAI SKY RULER",
+  "201"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c702156a-038a-41d7-ba43-8c77efe0c36c/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "entei-star-promo-prerelease-sm219",
+ "name": "2019 Pokémon Sun and Moon Black Star Promo Cosmic Eclipse Prerelease Entei #SM219",
+ "game": "pokemon",
+ "match": [
+  "ENTEI",
+  "STAR",
+  "SM219"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 163,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bc5c311a-b416-44cb-b968-e46ed046e0f7/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

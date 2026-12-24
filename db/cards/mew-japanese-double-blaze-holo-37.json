@@ -1,0 +1,39 @@
+{
+ "id": "mew-japanese-double-blaze-holo-37",
+ "name": "2019 Pokémon Sun and Moon Double Blaze Japanese Holo Mew #37",
+ "game": "pokemon",
+ "match": [
+  "MEW",
+  "DOUBLE BLAZE",
+  "37"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 158,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/46c5bae9-107b-454a-aa48-bcddf0c02d0e/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

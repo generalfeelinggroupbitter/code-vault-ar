@@ -1,0 +1,39 @@
+{
+ "id": "jirachi-gx-world-championships-decks-perfection-79",
+ "name": "2019 Pokémon World Championships Decks Perfection Jirachi Gx #79",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI GX",
+  "WORLD CHAMPIONSHIPS DECKS PERFECTION",
+  "79"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 1125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7eafdfc4-53dc-4364-a1e8-28c6ca1bd2da/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

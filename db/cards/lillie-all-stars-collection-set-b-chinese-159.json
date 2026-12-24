@@ -1,0 +1,57 @@
+{
+ "id": "lillie-all-stars-collection-set-b-chinese-159",
+ "name": "2019 Pokémon Sun and Moon All Stars Collection Set B Chinese Lillie #159",
+ "game": "pokemon",
+ "match": [
+  "LILLIE",
+  "ALL STARS COLLECTION SET B CHINESE",
+  "159"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 246,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 159,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 480,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 286,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/56a0dfe3-e57b-496e-b134-b3ad6bc4c684/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

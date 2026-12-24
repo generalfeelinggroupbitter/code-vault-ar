@@ -1,0 +1,39 @@
+{
+ "id": "greninja-zoroark-gx-night-unison-58",
+ "name": "2019 Pokémon Sun and Moon Night Unison Greninja/Zoroark Gx #58",
+ "game": "pokemon",
+ "match": [
+  "GRENINJA ZOROARK GX",
+  "NIGHT UNISON",
+  "58"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 214,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 136,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/11922a93-ecf5-4b8a-8890-e4c9098e63bc/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

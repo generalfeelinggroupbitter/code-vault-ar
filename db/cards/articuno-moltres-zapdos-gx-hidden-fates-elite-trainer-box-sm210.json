@@ -1,0 +1,39 @@
+{
+ "id": "articuno-moltres-zapdos-gx-hidden-fates-elite-trainer-box-sm210",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Elite Trainer Box Articuno/Moltres/Zapdos Gx #SM210",
+ "game": "pokemon",
+ "match": [
+  "ARTICUNO MOLTRES ZAPDOS GX",
+  "HIDDEN FATES ELITE TRAINER BOX",
+  "SM210"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 216,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/08661a51-d056-41cb-83fc-4837889afe98/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

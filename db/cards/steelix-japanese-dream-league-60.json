@@ -1,0 +1,38 @@
+{
+ "id": "steelix-japanese-dream-league-60",
+ "name": "2019 Pokémon Sun and Moon Dream League Japanese Character Rare Steelix #060",
+ "game": "pokemon",
+ "match": [
+  "STEELIX",
+  "DREAM LEAGUE",
+  "60"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "BBlack Label 10",
+   "usd": 910,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "BBlack Label 10",
+   "usd": 1271,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bacbdf64-4d73-4a30-9ed2-9c5cf12e9eda/sold",
+  "https://alt.xyz/itm/ad466c9a-6a6d-40b7-b8b6-a5a61c998330/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

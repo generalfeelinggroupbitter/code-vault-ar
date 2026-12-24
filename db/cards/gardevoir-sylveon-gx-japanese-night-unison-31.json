@@ -1,0 +1,37 @@
+{
+ "id": "gardevoir-sylveon-gx-japanese-night-unison-31",
+ "name": "2019 Pokémon Sun and Moon Night Unison Japanese Double Rare Gardevoir/Sylveon Gx #031",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR SYLVEON GX",
+  "NIGHT UNISON",
+  "31"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/59ae6cfd-e9a2-48fa-8a19-69ef2214f07f/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

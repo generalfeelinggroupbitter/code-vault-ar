@@ -1,0 +1,37 @@
+{
+ "id": "alolan-raichu-gx-raichu-japanese-gg-end-64",
+ "name": "2019 Pokémon Sun and Moon Gg End Japanese Alolan Raichu Gx/Raichu #64",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN RAICHU GX RAICHU",
+  "GG END",
+  "64"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 197,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 280,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9a674672-ab79-4bb5-bca9-12dbeb8a1115/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

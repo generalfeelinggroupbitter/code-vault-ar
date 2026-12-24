@@ -1,0 +1,39 @@
+{
+ "id": "melmetal-gx-star-promo-sm178",
+ "name": "2019 Pokémon Sm Black Star Promo Melmetal-Gx Box Melmetal Gx #SM178",
+ "game": "pokemon",
+ "match": [
+  "MELMETAL GX",
+  "STAR",
+  "SM178"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 435,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/69969a3d-f698-4993-a4eb-953a693a4802/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

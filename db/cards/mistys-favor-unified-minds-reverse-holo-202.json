@@ -1,0 +1,39 @@
+{
+ "id": "mistys-favor-unified-minds-reverse-holo-202",
+ "name": "2019 Pokémon Sun and Moon Unified Minds Reverse Holo Misty's Favor #202",
+ "game": "pokemon",
+ "match": [
+  "MISTYS FAVOR",
+  "UNIFIED MINDS",
+  "202"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 1050,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 2640,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/09f1b929-0ae7-4809-9bf1-c13d0480a86b/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

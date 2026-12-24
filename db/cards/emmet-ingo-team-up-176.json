@@ -1,0 +1,39 @@
+{
+ "id": "emmet-ingo-team-up-176",
+ "name": "2019 Pokémon Sun and Moon Team Up Emmet/Ingo #176",
+ "game": "pokemon",
+ "match": [
+  "EMMET INGO",
+  "TEAM UP",
+  "176"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 145,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 146,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/30631ab8-e05b-4f6c-9499-9f0d5d903ef8/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "jigglypuff-gx-mega-lopunny-alter-genesis-114",
+ "name": "2019 Pokémon Sun and Moon Alter Genesis Jigglypuff Gx/Mega Lopunny #114",
+ "game": "pokemon",
+ "match": [
+  "JIGGLYPUFF GX MEGA LOPUNNY",
+  "ALTER GENESIS",
+  "114"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0609296e-6d86-4182-8437-8168868ee6bd/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

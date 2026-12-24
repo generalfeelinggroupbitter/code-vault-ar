@@ -1,0 +1,39 @@
+{
+ "id": "oricorio-gx-cosmic-eclipse-217",
+ "name": "2019 Pokémon Sun and Moon Cosmic Eclipse Oricorio Gx #217",
+ "game": "pokemon",
+ "match": [
+  "ORICORIO GX",
+  "COSMIC ECLIPSE",
+  "217"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 249,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f1bec906-1f4c-4880-a940-dff3b02879f6/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

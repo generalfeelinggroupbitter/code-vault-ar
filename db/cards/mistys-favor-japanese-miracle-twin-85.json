@@ -1,0 +1,37 @@
+{
+ "id": "mistys-favor-japanese-miracle-twin-85",
+ "name": "2019 Pokémon Sun and Moon Miracle Twin Japanese Misty's Favor #85",
+ "game": "pokemon",
+ "match": [
+  "MISTYS FAVOR",
+  "MIRACLE TWIN",
+  "85"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/469d006b-014f-44b5-99b0-f2f1c225f057/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

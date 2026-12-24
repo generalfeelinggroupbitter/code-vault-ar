@@ -1,0 +1,39 @@
+{
+ "id": "celesteela-gx-unbroken-bonds-208",
+ "name": "2019 Pokémon Sun and Moon Unbroken Bonds Celesteela Gx #208",
+ "game": "pokemon",
+ "match": [
+  "CELESTEELA GX",
+  "UNBROKEN BONDS",
+  "208"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 157,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/88cfda14-c455-4a4c-96dc-5a631373c85e/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

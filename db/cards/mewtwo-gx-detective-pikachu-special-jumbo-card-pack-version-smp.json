@@ -1,0 +1,38 @@
+{
+ "id": "mewtwo-gx-detective-pikachu-special-jumbo-card-pack-version-smp",
+ "name": "2019 Pokémon Sun and Moon Detective Pikachu Special Jumbo Card Pack Mewtwo-Gx Version Mewtwo Gx #SMP",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO GX",
+  "DETECTIVE PIKACHU SPECIAL JUMBO CARD PACK VERSION"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 202,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-09",
+   "g": "PSA 10",
+   "usd": 411,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ae0630b8-15dc-41a5-af86-e4cdbd1abf49/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

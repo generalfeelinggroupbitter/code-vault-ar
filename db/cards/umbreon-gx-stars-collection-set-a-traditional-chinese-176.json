@@ -1,0 +1,45 @@
+{
+ "id": "umbreon-gx-stars-collection-set-a-traditional-chinese-176",
+ "name": "2019 Pokémon Stars Collection Set A Traditional Chinese Umbreon Gx #176",
+ "game": "pokemon",
+ "match": [
+  "UMBREON GX",
+  "STARS COLLECTION SET A TRADITIONAL CHINESE",
+  "176"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ed4d28e0-4176-4ded-86a5-0871461a8f4c/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "cinccino-sword-shield-star-promo-staff-prerelease-swsh009",
+ "name": "2019 Pokémon Sword and Shield Black Star Promos Prerelease Staff Cinccino #SWSH009",
+ "game": "pokemon",
+ "match": [
+  "CINCCINO",
+  "SWORD SHIELD STAR",
+  "SWSH009"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "CGC 7",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c82dfd58-5175-4181-b9ce-e1f5d2d594fb/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

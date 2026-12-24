@@ -1,0 +1,39 @@
+{
+ "id": "mr-mime-gx-team-up-67",
+ "name": "2019 Pokémon Sun and Moon Team Up Mr. Mime Gx #67",
+ "game": "pokemon",
+ "match": [
+  "MR MIME GX",
+  "TEAM UP",
+  "67"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 174,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/89481f57-3d2a-4b93-bce9-fcf13e92124f/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

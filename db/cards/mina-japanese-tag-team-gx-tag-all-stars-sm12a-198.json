@@ -1,0 +1,37 @@
+{
+ "id": "mina-japanese-tag-team-gx-tag-all-stars-sm12a-198",
+ "name": "2019 Tag Team Gx: Tag All Stars - Sm12a Japanese Mina #198",
+ "game": "pokemon",
+ "match": [
+  "MINA",
+  "TAG TEAM GX TAG ALL STARS SM12A",
+  "198"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 144,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3bec9cae-a8bb-44cb-8191-03d5bba74dff/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "articuno-moltres-zapdos-gx-star-hidden-fates-promo",
+ "name": "2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Elite Trainer Box Articuno/Moltres/Zapdos Gx",
+ "game": "pokemon",
+ "match": [
+  "ARTICUNO MOLTRES ZAPDOS GX",
+  "STAR HIDDEN FATES"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "BGS 9",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "BBlack Label 10",
+   "usd": 27132,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "BGS 10",
+   "usd": 760,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "BGS 9.5",
+   "usd": 210,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "BGS 9.5",
+   "usd": 231,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e7fea0e1-6c44-433a-9225-1d0c126d20e4/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

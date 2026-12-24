@@ -1,0 +1,39 @@
+{
+ "id": "porygon-unbroken-bonds-reverse-holo-154",
+ "name": "2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Porygon #154",
+ "game": "pokemon",
+ "match": [
+  "PORYGON",
+  "UNBROKEN BONDS",
+  "154"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cd7a425d-343a-44f9-9d64-a99f386fdff3/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

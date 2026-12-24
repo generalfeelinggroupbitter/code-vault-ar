@@ -1,0 +1,37 @@
+{
+ "id": "charizard-reshiram-gx-japanese-double-blaze-7",
+ "name": "2019 Pokémon Sun and Moon Double Blaze Japanese Charizard/Reshiram Gx #7",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD RESHIRAM GX",
+  "DOUBLE BLAZE",
+  "7"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 239,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/41ef45fc-7339-411e-9548-cc74e66c3959/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "meowth-japanese-double-blaze-67",
+ "name": "2019 Pokémon Sun and Moon Double Blaze Japanese Meowth #67",
+ "game": "pokemon",
+ "match": [
+  "MEOWTH",
+  "DOUBLE BLAZE",
+  "67"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 290,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e5bd0844-3e50-41ba-8e5e-b04d44d19617/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

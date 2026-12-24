@@ -1,0 +1,42 @@
+{
+ "id": "mew-japanese-playing-cards-old-maid",
+ "name": "2019 Pokémon Playing Cards Old Maid Japanese Mew",
+ "game": "pokemon",
+ "match": [
+  "MEW",
+  "PLAYING CARDS OLD MAID"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "BBlack Label 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "BBlack Label 10",
+   "usd": 750,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "BBlack Label 10",
+   "usd": 261,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c5d8c8ad-5667-48b2-ac05-3c929ae444f6/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

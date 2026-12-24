@@ -1,0 +1,43 @@
+{
+ "id": "munchlax-japanese-tag-team-gx-all-stars-114",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Munchlax #114",
+ "game": "pokemon",
+ "match": [
+  "MUNCHLAX",
+  "TAG TEAM GX ALL STARS",
+  "114"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 397,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 356,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 295,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/96d1352d-0cb3-414c-9a0f-28df63dcc586/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

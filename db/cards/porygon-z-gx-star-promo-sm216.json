@@ -1,0 +1,39 @@
+{
+ "id": "porygon-z-gx-star-promo-sm216",
+ "name": "2019 Pokémon Sm Black Star Promo Porygon-Z-Gx Box Porygon Z Gx #SM216",
+ "game": "pokemon",
+ "match": [
+  "PORYGON Z GX",
+  "STAR",
+  "SM216"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0bc4aceb-77cd-4ec1-a5bc-5b4d7a791f78/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}

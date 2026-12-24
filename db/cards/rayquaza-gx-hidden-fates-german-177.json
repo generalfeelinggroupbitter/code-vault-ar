@@ -1,0 +1,39 @@
+{
+ "id": "rayquaza-gx-hidden-fates-german-177",
+ "name": "2019 Hidden Fates - German Hidden Fates Ultra-Premium Collection Alt. Art Rayquaza Gx #177a",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA GX",
+  "HIDDEN FATES GERMAN",
+  "177a"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 9",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 467,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/524f9d33-9c6c-4f14-babf-ce0aacdd09c0/sold"
+ ],
+ "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-24"
+}
