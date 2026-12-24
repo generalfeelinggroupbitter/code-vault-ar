@@ -13512,3 +13512,5 @@ delphox-break-japanese-awakening-psychic-king-xy10-1st-edition-12 | ONEREAD-DONE
 m-venusaur-ex-japanese-20th-anniversary-collection-2 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 14 grades
 venusaur-ex-japanese-233 | ONEREAD-DONE | 2026-12-24 | replaced 9 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 14 grades
 machamp-evolutions-promo-prerelease-59 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 7 grades
+steelix-ex-japanese-fever-burst-fighter-1st-edition-32 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
+shaymin-japanese-break-mythical-legendary-dream-shine-collection-3 | ONEREAD-DONE | 2026-12-24 | replaced 12 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 14 grades

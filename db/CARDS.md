@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553686 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553766 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104293,9 +104293,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $74
 
 ## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Steelix Ex #32
-`steelix-ex-japanese-fever-burst-fighter-1st-edition-32` · checked 2026-12-24 · https://alt.xyz/itm/31b71f74-beaa-4e74-ab02-b48004922f72/sold
+`steelix-ex-japanese-fever-burst-fighter-1st-edition-32` · checked 2026-12-24 · https://alt.xyz/itm/31b71f74-beaa-4e74-ab02-b48004922f72/sold, https://alt.xyz/itm/1c148384-8868-4585-b2cc-83b9441cb530/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $76
+- **PSA 10**: 16 sales, newest 2026-11-29 at $70
+- **PSA 9**: 1 sale, newest 2025-10-11 at $33
+- **PSA 8**: 1 sale, newest 2026-09-20 at $17
+- **CGC 10**: 3 sales, newest 2026-09-06 at $14
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $10
+- **CGC 9**: 4 sales, newest 2026-09-15 at $27
+- **CGC 8.5**: 1 sale, newest 2026-09-14 at $18
+- **CGC Pristine 10**: 3 sales, newest 2026-03-08 at $22
 
 ## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Volcanion Ex #59
 `volcanion-ex-japanese-fever-burst-fighter-1st-edition-59` · checked 2026-12-23 · https://alt.xyz/itm/6b3b6aa0-3b27-4728-9f54-1811837d34c3/sold, https://alt.xyz/itm/bb52de37-de3b-4b76-9b12-8b2e60fb204e/sold
@@ -114064,9 +114071,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $285
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Shaymin #003
-`shaymin-japanese-break-mythical-legendary-dream-shine-collection-3` · checked 2026-12-24 · https://alt.xyz/itm/0309a08f-76ed-4645-a912-9cd5258c4e3e/sold
+`shaymin-japanese-break-mythical-legendary-dream-shine-collection-3` · checked 2026-12-24 · https://alt.xyz/itm/0309a08f-76ed-4645-a912-9cd5258c4e3e/sold, https://alt.xyz/itm/46c127b2-c646-476e-b3ce-dee2fd5c412e/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-22 at $87
+- **PSA 10**: 16 sales, newest 2026-12-22 at $87
+- **PSA 9**: 13 sales, newest 2026-11-01 at $13
+- **PSA 8**: 4 sales, newest 2024-03-05 at $5
+- **CGC 10**: 8 sales, newest 2026-11-12 at $35
+- **CGC 9**: 6 sales, newest 2026-09-14 at $21
+- **CGC 8**: 1 sale, newest 2026-09-27 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-10-20 at $65
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Suicune #010
 `suicune-japanese-break-mythical-legendary-dream-shine-collection-10` · checked 2026-12-23 · https://alt.xyz/itm/8d00a1d0-3b69-4213-8223-5060134da531/sold, https://alt.xyz/itm/5ce6a00c-0f43-4132-96e1-e037fe8f6909/sold
