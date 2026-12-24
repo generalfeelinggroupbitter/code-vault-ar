@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573891 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574090 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117303,10 +117303,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2023-11-12 at $5
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Alolan Golem Gx #113
-`alolan-golem-gx-crimson-invasion-113` · checked 2026-12-24 · https://alt.xyz/itm/023215c0-4e99-40eb-b6e7-3a56961e063f/sold
+`alolan-golem-gx-crimson-invasion-113` · checked 2026-12-25 · https://alt.xyz/itm/023215c0-4e99-40eb-b6e7-3a56961e063f/sold, https://alt.xyz/itm/c6a29aff-3169-4134-a557-340a93e2028e/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $245
-- **PSA 9**: 1 sale, newest 2026-10-23 at $50
+- **PSA 10**: 16 sales, newest 2026-12-19 at $245
+- **PSA 9**: 16 sales, newest 2026-11-18 at $33
+- **PSA 8**: 16 sales, newest 2026-10-26 at $40
+- **PSA 7**: 1 sale, newest 2026-10-10 at $6
+- **PSA 6**: 2 sales, newest 2025-08-17 at $4
+- **CGC 9**: 1 sale, newest 2025-02-02 at $12
+- **CGC 8.5**: 2 sales, newest 2026-07-13 at $9
+- **CGC 8**: 1 sale, newest 2026-07-05 at $17
+- **BGS 9.5**: 1 sale, newest 2022-06-20 at $21
+- **BGS 8.5**: 1 sale, newest 2024-10-13 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-09-28 at $158
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Alolan Golem Gx #34
 `alolan-golem-gx-crimson-invasion-34` · checked 2026-12-24 · https://alt.xyz/itm/3f10ef4d-7f3b-4023-9d49-c59ceb7296c0/sold
@@ -119303,12 +119312,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-11-05 at $166
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shining Volcanion #27
-`shining-volcanion-legends-holo-27` · checked 2026-12-24 · https://alt.xyz/itm/04066604-c622-4113-b2e7-592df0c945ad/sold
+`shining-volcanion-legends-holo-27` · checked 2026-12-25 · https://alt.xyz/itm/04066604-c622-4113-b2e7-592df0c945ad/sold, https://alt.xyz/itm/07258dd0-0ded-4cd3-b735-68d35e2156cc/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $120
-- **PSA 9**: 1 sale, newest 2026-12-08 at $70
-- **PSA 8**: 1 sale, newest 2026-11-11 at $100
-- **CGC 10**: 1 sale, newest 2026-09-26 at $100
+- **PSA 9**: 14 sales, newest 2026-12-16 at $21
+- **PSA 8**: 15 sales, newest 2026-12-17 at $36
+- **PSA 7**: 16 sales, newest 2026-06-21 at $11
+- **PSA 6**: 2 sales, newest 2024-11-02 at $8
+- **PSA 5**: 5 sales, newest 2025-02-16 at $9
+- **PSA 3**: 1 sale, newest 2023-04-07 at $5
+- **CGC 10**: 16 sales, newest 2026-10-16 at $35
+- **CGC 9.5**: 3 sales, newest 2026-11-01 at $27
+- **CGC 9**: 16 sales, newest 2026-11-15 at $8
+- **CGC 8.5**: 15 sales, newest 2026-12-13 at $10
+- **CGC 8**: 5 sales, newest 2026-11-15 at $14
+- **CGC 7**: 1 sale, newest 2025-06-01 at $8
+- **BGS 10**: 5 sales, newest 2026-04-05 at $118
+- **BGS 9.5**: 16 sales, newest 2025-06-14 at $18
+- **BGS 9**: 7 sales, newest 2025-11-03 at $14
+- **BGS 8.5**: 2 sales, newest 2022-08-06 at $26
+- **BGS 8**: 1 sale, newest 2022-08-06 at $23
+- **BGS 6**: 1 sale, newest 2022-11-21 at $24
+- **BGS 7.5**: 1 sale, newest 2022-08-22 at $16
+- **CGC 6**: 2 sales, newest 2026-08-11 at $14
+- **CGC 7.5**: 1 sale, newest 2026-03-01 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-10-12 at $349
+- **PSA 8.5**: 1 sale, newest 2022-03-14 at $22
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Yveltal #54
 `yveltal-shining-legends-holo-54` · checked 2026-12-25 · https://alt.xyz/itm/686fc6de-7a5c-4e32-865e-191ecf866305/sold, https://alt.xyz/itm/2a2b1662-d73c-43f2-97d4-7bb56fe91572/sold
