@@ -13556,3 +13556,5 @@ roselia-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | repla
 flabebe-japanese-pok-kyun-collection-cp3-1st-edition-holo-21 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 14 grades
 chimchar-japanese-cruel-traitor-1st-edition-11 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 3 grades
 nidorino-japanese-20th-anniversary-collection-42 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 7 grades
+fearow-star-promo-xy57 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 21 grades
+electabuzz-evolutions-reverse-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 28 grades
