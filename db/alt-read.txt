@@ -13506,3 +13506,5 @@ dragonite-ex-japanese-20th-anniversary-collection-1st-edition-70 | ONEREAD-DONE 
 poliwhirl-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-24 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades
 wigglytuff-japanese-awakening-psychic-king-1st-edition-53 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 8 grades
 poliwrath-japanese-20th-anniversary-collection-1st-edition-25 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 21 grades
+gyarados-japanese-starter-pack-16 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 4 grades
+diancie-japanese-break-collection-1st-edition-27 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 19 grades

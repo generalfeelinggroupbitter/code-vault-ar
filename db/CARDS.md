@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553472 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553547 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104767,9 +104767,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-12-11 at $368
 
 ## 2016 Pokémon Japanese XY Starter Pack Gyarados #16
-`gyarados-japanese-starter-pack-16` · checked 2026-12-24 · https://alt.xyz/itm/0196cbf6-be5f-4fdc-8ace-d82571e10a18/sold
+`gyarados-japanese-starter-pack-16` · checked 2026-12-24 · https://alt.xyz/itm/0196cbf6-be5f-4fdc-8ace-d82571e10a18/sold, https://alt.xyz/itm/b3ab1b2d-d713-4a1a-88ac-1b8ed61fa632/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $106
+- **PSA 10**: 10 sales, newest 2026-12-05 at $106
+- **PSA 9**: 2 sales, newest 2026-08-27 at $36
+- **PSA 8**: 1 sale, newest 2026-10-15 at $11
 
 ## 2016 Pokémon Japanese XY Starter Pack M Venusaur Ex #2
 `m-venusaur-ex-japanese-starter-pack-2` · checked 2026-12-23 · https://alt.xyz/itm/60c42ee0-9c12-4f10-a15d-fa438b0e6686/sold, https://alt.xyz/itm/04c578b6-2477-4008-a4e5-d9f4a038ef6c/sold
@@ -107735,9 +107737,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-03-30 at $312
 
 ## 2016 Pokémon XY Break Collection Japanese 1st Edition Diancie #27
-`diancie-japanese-break-collection-1st-edition-27` · checked 2026-12-24 · https://alt.xyz/itm/05c23f12-b8f4-41a0-830a-f77d6dc48934/sold
+`diancie-japanese-break-collection-1st-edition-27` · checked 2026-12-24 · https://alt.xyz/itm/05c23f12-b8f4-41a0-830a-f77d6dc48934/sold, https://alt.xyz/itm/349a743f-bf61-4b81-a3b4-8eb82524d69d/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $72
+- **PSA 10**: 15 sales, newest 2026-12-13 at $71
+- **PSA 9**: 13 sales, newest 2026-11-15 at $30
+- **PSA 8**: 5 sales, newest 2026-07-05 at $17
+- **CGC 10**: 16 sales, newest 2026-11-01 at $21
+- **CGC 9.5**: 1 sale, newest 2025-06-15 at $11
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $13
+- **BGS 10**: 3 sales, newest 2025-10-19 at $50
+- **CGC Pristine 10**: 16 sales, newest 2026-10-19 at $75
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Darkrai #23
 `darkrai-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-23` · checked 2026-12-23 · https://alt.xyz/itm/c87f3458-c144-4267-ae55-275a0b31ab3d/sold, https://alt.xyz/itm/fc4d029b-7ba2-4a00-b26f-95618f076dcd/sold
