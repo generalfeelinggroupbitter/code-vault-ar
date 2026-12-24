@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 557850 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 558003 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116167,12 +116167,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-01-01 at $126
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Darkrai Gx #158
-`darkrai-gx-burning-shadows-158` · checked 2026-12-24 · https://alt.xyz/itm/0b33fa90-171c-4e56-8552-59ea0a652ce4/sold
+`darkrai-gx-burning-shadows-158` · checked 2026-12-24 · https://alt.xyz/itm/0b33fa90-171c-4e56-8552-59ea0a652ce4/sold, https://alt.xyz/itm/b18c3155-e40c-4746-b8da-6234df7261a6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-26 at $4,846
-- **PSA 9**: 5 sales, newest 2026-11-27 at $300
-- **PSA 8**: 1 sale, newest 2026-10-02 at $66
-- **PSA 7**: 1 sale, newest 2026-11-26 at $120
+- **PSA 10**: 16 sales, newest 2026-11-26 at $4,846
+- **PSA 9**: 16 sales, newest 2026-11-27 at $300
+- **PSA 8**: 16 sales, newest 2026-10-02 at $66
+- **PSA 7**: 13 sales, newest 2026-11-26 at $120
+- **PSA 6**: 7 sales, newest 2026-12-08 at $39
+- **PSA 5**: 3 sales, newest 2026-10-24 at $40
+- **PSA 4**: 1 sale, newest 2023-08-29 at $15
+- **CGC 9**: 1 sale, newest 2026-01-02 at $37
+- **CGC 8.5**: 4 sales, newest 2026-08-16 at $36
+- **CGC 8**: 6 sales, newest 2026-12-01 at $43
+- **BGS 9**: 1 sale, newest 2026-05-29 at $100
+- **BGS 8.5**: 1 sale, newest 2025-04-14 at $18
+- **BGS 7.5**: 1 sale, newest 2026-07-02 at $41
+- **CGC 7.5**: 2 sales, newest 2026-02-09 at $23
+- **CGC Authentic**: 2 sales, newest 2026-07-26 at $43
+- **PSA 8.5**: 1 sale, newest 2022-09-18 at $45
+- **SGC 7**: 1 sale, newest 2024-09-29 at $11
+- **SGC 9**: 1 sale, newest 2025-07-07 at $50
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Fairy Energy #169
 `fairy-energy-burning-shadows-169` · checked 2026-12-24 · https://alt.xyz/itm/f55cbb59-acbb-42d3-848f-e92d41c1b3a6/sold
@@ -116299,18 +116313,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-28 at $72
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Holo Gengar #38
-`gengar-crimson-invasion-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/32136868-1eb8-4da0-af35-47dd257f265b/sold
+`gengar-crimson-invasion-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/32136868-1eb8-4da0-af35-47dd257f265b/sold, https://alt.xyz/itm/09b23c3a-a34f-4c33-9c3b-30e0158b1c6b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-22 at $4,000
-- **PSA 9**: 11 sales, newest 2026-12-20 at $280
-- **PSA 8**: 12 sales, newest 2026-12-20 at $100
-- **PSA 7**: 10 sales, newest 2026-12-15 at $69
-- **PSA 6**: 1 sale, newest 2026-12-09 at $60
-- **CGC 10**: 3 sales, newest 2026-12-20 at $384
-- **CGC 9**: 1 sale, newest 2026-10-25 at $135
-- **CGC 8.5**: 2 sales, newest 2026-10-08 at $55
-- **BGS 9**: 1 sale, newest 2026-12-15 at $79
-- **BGS 8**: 1 sale, newest 2026-10-31 at $75
+- **PSA 10**: 14 sales, newest 2026-11-22 at $4,050
+- **PSA 9**: 15 sales, newest 2026-12-20 at $300
+- **PSA 8**: 15 sales, newest 2026-12-08 at $100
+- **PSA 7**: 15 sales, newest 2026-12-15 at $69
+- **PSA 6**: 5 sales, newest 2026-12-09 at $60
+- **PSA 4**: 1 sale, newest 2026-05-01 at $15
+- **PSA 1**: 1 sale, newest 2026-09-19 at $75
+- **CGC 10**: 7 sales, newest 2026-12-13 at $360
+- **CGC 9**: 13 sales, newest 2026-10-25 at $135
+- **CGC 8.5**: 9 sales, newest 2026-12-13 at $23
+- **CGC 8**: 3 sales, newest 2026-10-12 at $45
+- **BGS 9**: 5 sales, newest 2026-12-15 at $79
+- **BGS 8.5**: 3 sales, newest 2026-09-17 at $92
+- **BGS 8**: 2 sales, newest 2026-10-31 at $75
+- **CGC 6.5**: 1 sale, newest 2026-08-16 at $41
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $23
+- **CGC Authentic**: 6 sales, newest 2026-08-11 at $21
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Kartana Gx #106
 `kartana-gx-crimson-invasion-106` · checked 2026-12-24 · https://alt.xyz/itm/f0f3ee0f-77b7-457c-aa67-789fd44e035d/sold
