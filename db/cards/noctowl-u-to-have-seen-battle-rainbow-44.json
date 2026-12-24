@@ -16,6 +16,42 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 36,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 35,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 35,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 9",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 9",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 9",
+   "usd": 9,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-18",
    "g": "PSA 10",
    "usd": 51,
@@ -26,14 +62,39 @@
    "g": "PSA 10",
    "usd": 83,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "CGC 9",
+   "usd": 8,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/e59e314f-e824-49f9-97f5-19e46d901a86/sold"
+  "https://alt.xyz/itm/e59e314f-e824-49f9-97f5-19e46d901a86/sold",
+  "https://alt.xyz/itm/871caca6-1c1a-4981-afe3-cf4c43028ab3/sold"
  ],
  "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   5
+  ],
+  [
+   "PSA 9",
+   3
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ]
+ ]
 }

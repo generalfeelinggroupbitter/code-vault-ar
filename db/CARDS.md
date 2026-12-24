@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579573 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579580 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -121219,9 +121219,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-06-22 at $6
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Noctowl U #44
-`noctowl-u-to-have-seen-battle-rainbow-44` · checked 2026-12-24 · https://alt.xyz/itm/e59e314f-e824-49f9-97f5-19e46d901a86/sold
+`noctowl-u-to-have-seen-battle-rainbow-44` · checked 2026-12-25 · https://alt.xyz/itm/e59e314f-e824-49f9-97f5-19e46d901a86/sold, https://alt.xyz/itm/871caca6-1c1a-4981-afe3-cf4c43028ab3/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $51
+- **PSA 10**: 5 sales, newest 2026-11-20 at $36
+- **PSA 9**: 3 sales, newest 2026-11-20 at $11
+- **CGC 9**: 1 sale, newest 2026-01-18 at $8
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Plumeria #57
 `plumeria-to-have-seen-battle-rainbow-57` · checked 2026-12-25 · https://alt.xyz/itm/40450a6e-056d-4095-920b-a05611240991/sold, https://alt.xyz/itm/f46f0348-b753-48d7-8cd2-e0a770572ec6/sold
