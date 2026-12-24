@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568923 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568984 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115417,10 +115417,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-08 at $208
 
 ## 2017 Pokémon Japanese the Best of XY Entei-Reverse Foil #11
-`entei-reverse-foil-japanese-best-of-reverse-holo-11` · checked 2026-12-24 · https://alt.xyz/itm/110b5699-6fd8-458d-9334-58afac25befa/sold
+`entei-reverse-foil-japanese-best-of-reverse-holo-11` · checked 2026-12-25 · https://alt.xyz/itm/110b5699-6fd8-458d-9334-58afac25befa/sold, https://alt.xyz/itm/f7de6fcb-fb68-4e76-b222-028febdfb06b/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-13 at $460
-- **PSA 9**: 3 sales, newest 2026-12-11 at $108
+- **PSA 10**: 16 sales, newest 2026-11-13 at $460
+- **PSA 9**: 16 sales, newest 2026-12-11 at $108
+- **PSA 8**: 1 sale, newest 2025-06-22 at $25
 
 ## 2017 Pokémon Japanese the Best of XY Lampent-Reverse Foil #52
 `lampent-reverse-foil-japanese-best-of-reverse-holo-52` · checked 2026-12-24 · https://alt.xyz/itm/bb9ff2bf-0220-4935-b5f1-983b8455f023/sold
@@ -119471,10 +119472,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-09 at $185
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Starlight Foil Eevee #100
-`eevee-japanese-best-of-reverse-holo-100` · checked 2026-12-24 · https://alt.xyz/itm/188a2eb8-8fc1-43eb-b2fa-f8a3154ccdea/sold
+`eevee-japanese-best-of-reverse-holo-100` · checked 2026-12-25 · https://alt.xyz/itm/188a2eb8-8fc1-43eb-b2fa-f8a3154ccdea/sold, https://alt.xyz/itm/e28308e3-2fd6-4102-bd94-4be7c93b85c4/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-11 at $500
-- **PSA 9**: 3 sales, newest 2026-12-18 at $68
+- **PSA 10**: 16 sales, newest 2026-11-11 at $500
+- **PSA 9**: 16 sales, newest 2026-12-18 at $68
+- **PSA 8**: 3 sales, newest 2026-04-04 at $17
+- **PSA 7**: 1 sale, newest 2024-11-16 at $9
+- **PSA 6**: 1 sale, newest 2025-07-31 at $30
+- **CGC 10**: 1 sale, newest 2025-12-11 at $62
+- **BGS 9.5**: 2 sales, newest 2026-04-10 at $170
+- **CGC Pristine 10**: 2 sales, newest 2026-03-23 at $235
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Starlight Foil Greninja #026
 `greninja-japanese-best-of-reverse-holo-26` · checked 2026-12-25 · https://alt.xyz/itm/365abbf0-788f-415a-a426-f8234d6d46df/sold, https://alt.xyz/itm/1866284d-f967-40cb-9077-229c195cb3a8/sold

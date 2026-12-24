@@ -13774,3 +13774,5 @@ shining-rayquaza-legends-strength-expansion-pack-57 | ONEREAD-DONE | 2026-12-25 
 lapras-gx-139 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 29 grades
 gyarados-gx-japanese-ultradimensional-beasts-56 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
 xurkitree-gx-star-promo-sm68 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
+entei-reverse-foil-japanese-best-of-reverse-holo-11 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 6 grades
+eevee-japanese-best-of-reverse-holo-100 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 12 grades
