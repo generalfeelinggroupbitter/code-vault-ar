@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579415 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120938,9 +120938,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-14 at $103
 
 ## 2017 Pokémon the Best of XY Japanese M Manectric Ex #035
-`m-manectric-ex-japanese-best-of-35` · checked 2026-12-24 · https://alt.xyz/itm/9a03c327-9146-40d8-9edd-e8b2a91e0235/sold
+`m-manectric-ex-japanese-best-of-35` · checked 2026-12-25 · https://alt.xyz/itm/9a03c327-9146-40d8-9edd-e8b2a91e0235/sold, https://alt.xyz/itm/bbb8faaa-2fbe-4c82-9db1-d8eb31fb55b1/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-25 at $52
+- **PSA 10**: 16 sales, newest 2026-12-24 at $80
+- **PSA 9**: 10 sales, newest 2026-12-04 at $25
+- **PSA 8**: 1 sale, newest 2025-05-06 at $23
+- **PSA 7**: 1 sale, newest 2026-09-11 at $17
+- **CGC 9.5**: 1 sale, newest 2025-10-26 at $13
+- **CGC Pristine 10**: 5 sales, newest 2026-12-04 at $50
 
 ## 2017 Pokémon the Best of XY Japanese M Sharpedo Ex #071
 `m-sharpedo-ex-japanese-best-of-71` · checked 2026-12-24 · https://alt.xyz/itm/11e96137-8dfd-4b0c-a23f-bd3e2cc13152/sold
