@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579647 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579661 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120538,9 +120538,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-19 at $30
 
 ## 2017 Pokémon Sun and Moon Sparkling Silvally Get Campaign Silvally Gx #122SMP
-`silvally-gx-sparkling-get-campaign-122` · checked 2026-12-24 · https://alt.xyz/itm/f4c1016a-8f9f-4c5c-94ba-8b28cc151ed3/sold
+`silvally-gx-sparkling-get-campaign-122` · checked 2026-12-25 · https://alt.xyz/itm/f4c1016a-8f9f-4c5c-94ba-8b28cc151ed3/sold, https://alt.xyz/itm/ec4e628f-8fd4-47a2-8dc0-8a6fdb538b5d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $78
+- **PSA 10**: 9 sales, newest 2026-11-22 at $78
+- **PSA 9**: 2 sales, newest 2022-03-12 at $17
+- **CGC 10**: 1 sale, newest 2026-10-04 at $28
+- **CGC 6**: 2 sales, newest 2026-08-09 at $8
+- **CGC 7.5**: 2 sales, newest 2026-10-22 at $10
 
 ## 2017 Pokémon Sun and Moon Strength Expansion Pack Japanese Eevee #41
 `eevee-japanese-strength-expansion-pack-41` · checked 2026-12-25 · https://alt.xyz/itm/814e9b16-4e37-45d2-87c7-f9867901c2c8/sold, https://alt.xyz/itm/e18cac3a-a3d0-412d-b452-6a467810a201/sold
