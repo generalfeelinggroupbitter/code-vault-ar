@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556626 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556750 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117774,13 +117774,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-20 at $153
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Japanese Hyper Rare Charizard Gx #58
-`charizard-gx-japanese-to-have-seen-battle-rainbow-58` · checked 2026-12-24 · https://alt.xyz/itm/109c273c-d436-4837-88ff-38d611b35124/sold
+`charizard-gx-japanese-to-have-seen-battle-rainbow-58` · checked 2026-12-24 · https://alt.xyz/itm/109c273c-d436-4837-88ff-38d611b35124/sold, https://alt.xyz/itm/2275a0d3-edc7-42db-aadb-b3ca3bcb89e7/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $4,327
-- **PSA 9**: 1 sale, newest 2026-10-07 at $1,302
-- **PSA 8**: 1 sale, newest 2026-11-29 at $480
-- **BGS 10**: 1 sale, newest 2026-11-22 at $4,824
-- **BGS 9**: 1 sale, newest 2026-09-30 at $526
+- **PSA 10**: 16 sales, newest 2026-12-20 at $4,327
+- **PSA 9**: 13 sales, newest 2026-10-07 at $1,302
+- **PSA 8**: 5 sales, newest 2026-11-29 at $480
+- **PSA 7**: 1 sale, newest 2025-11-22 at $419
+- **PSA 5**: 3 sales, newest 2024-07-25 at $410
+- **PSA 3**: 1 sale, newest 2025-01-03 at $233
+- **PSA 1**: 1 sale, newest 2026-08-13 at $495
+- **CGC 10**: 2 sales, newest 2026-09-23 at $1,535
+- **CGC 9.5**: 1 sale, newest 2025-09-07 at $807
+- **BGS 10**: 5 sales, newest 2026-11-22 at $4,824
+- **BGS 9.5**: 3 sales, newest 2026-08-08 at $1,725
+- **BGS 9**: 4 sales, newest 2026-09-30 at $526
+- **BGS 8.5**: 1 sale, newest 2023-04-25 at $850
+- **BGS Black Label 10**: 1 sale, newest 2024-04-14 at $9,000
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Kiawe #56
 `kiawe-to-have-seen-battle-rainbow-56` · checked 2026-12-24 · https://alt.xyz/itm/3a2f3e1d-8041-4b1d-9320-b78b841b607a/sold
@@ -117803,23 +117812,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-09 at $110
 
 ## 2017 Pokémon Trainer XY Collection Promo Shaymin Ex #77a
-`shaymin-ex-trainer-collection-promo-77` · checked 2026-12-24 · https://alt.xyz/itm/c9f24bda-0922-411f-a690-e0cae12234bb/sold
+`shaymin-ex-trainer-collection-promo-77` · checked 2026-12-24 · https://alt.xyz/itm/c9f24bda-0922-411f-a690-e0cae12234bb/sold, https://alt.xyz/itm/34968216-43db-42a3-a6b7-8bee418a3ebb/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-03 at $14,875
-- **PSA 9**: 14 sales, newest 2026-12-19 at $780
-- **PSA 8**: 16 sales, newest 2026-12-20 at $305
-- **PSA 7**: 14 sales, newest 2026-12-22 at $325
-- **PSA 6**: 10 sales, newest 2026-12-21 at $225
+- **PSA 10**: 16 sales, newest 2026-11-03 at $14,875
+- **PSA 9**: 13 sales, newest 2026-12-19 at $780
+- **PSA 8**: 15 sales, newest 2026-12-20 at $465
+- **PSA 7**: 16 sales, newest 2026-12-22 at $325
+- **PSA 6**: 16 sales, newest 2026-12-21 at $225
 - **PSA 5**: 1 sale, newest 2026-12-14 at $218
 - **PSA 4**: 2 sales, newest 2026-12-16 at $114
-- **CGC 10**: 2 sales, newest 2026-12-20 at $927
-- **CGC 9**: 1 sale, newest 2026-11-15 at $510
-- **CGC 8.5**: 2 sales, newest 2026-11-12 at $400
-- **CGC 8**: 2 sales, newest 2026-12-21 at $275
+- **PSA 3**: 2 sales, newest 2026-04-03 at $200
+- **CGC 10**: 4 sales, newest 2026-10-29 at $2,347
+- **CGC 9.5**: 3 sales, newest 2026-08-25 at $1,030
+- **CGC 9**: 12 sales, newest 2026-11-15 at $510
+- **CGC 8.5**: 16 sales, newest 2026-11-12 at $400
+- **CGC 8**: 6 sales, newest 2026-12-21 at $275
 - **CGC 7**: 1 sale, newest 2026-12-13 at $300
-- **BGS 8.5**: 1 sale, newest 2026-11-19 at $288
+- **BGS 9.5**: 1 sale, newest 2026-01-11 at $1,332
+- **BGS 9**: 2 sales, newest 2026-06-19 at $703
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $288
+- **BGS 7**: 1 sale, newest 2024-06-14 at $22
 - **CGC 3.5**: 1 sale, newest 2026-11-08 at $208
-- **CGC 5**: 1 sale, newest 2026-11-10 at $177
+- **CGC 5**: 2 sales, newest 2026-11-10 at $177
+- **CGC 6.5**: 3 sales, newest 2026-04-13 at $135
+- **CGC 7.5**: 2 sales, newest 2025-03-09 at $47
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $228
+- **PSA 8.5**: 4 sales, newest 2026-01-17 at $366
+- **PSA Authentic**: 4 sales, newest 2025-11-26 at $159
+- **SGC 9**: 1 sale, newest 2024-05-05 at $35
+- **SGC 9.5**: 3 sales, newest 2025-01-24 at $130
 
 ## 2017 Pokémon Ultradimensional Beasts Japanese Gyarados Gx #51
 `gyarados-gx-japanese-ultradimensional-beasts-51` · checked 2026-12-24 · https://alt.xyz/itm/aa82e121-4192-40ac-8e6e-022c14ee7c33/sold
