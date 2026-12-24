@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552435 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552569 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106144,9 +106144,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-11-15 at $28
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Charmeleon #10
-`charmeleon-japanese-20th-anniversary-collection-10` · checked 2026-12-24 · https://alt.xyz/itm/171058f0-4c34-4981-a759-36576ef5fe6d/sold
+`charmeleon-japanese-20th-anniversary-collection-10` · checked 2026-12-24 · https://alt.xyz/itm/171058f0-4c34-4981-a759-36576ef5fe6d/sold, https://alt.xyz/itm/2457006d-2fc4-42ad-b7f4-5e3d6810f9ad/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-25 at $114
+- **PSA 10**: 16 sales, newest 2026-12-19 at $39
+- **PSA 9**: 14 sales, newest 2026-11-22 at $13
+- **PSA 8**: 1 sale, newest 2022-06-17 at $25
+- **PSA 7**: 1 sale, newest 2026-06-11 at $10
+- **PSA 6**: 1 sale, newest 2024-04-30 at $27
+- **CGC 10**: 16 sales, newest 2026-12-13 at $14
+- **CGC 9.5**: 2 sales, newest 2026-10-09 at $22
+- **CGC 9**: 6 sales, newest 2026-09-27 at $13
+- **CGC 8.5**: 4 sales, newest 2026-08-23 at $12
+- **CGC 8**: 1 sale, newest 2026-06-18 at $99
+- **BGS 10**: 3 sales, newest 2025-08-04 at $40
+- **BGS 9.5**: 1 sale, newest 2022-01-30 at $30
+- **CGC 7.5**: 3 sales, newest 2026-11-23 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-15 at $40
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Diglett #53
 `diglett-japanese-20th-anniversary-collection-53` · checked 2026-12-24 · https://alt.xyz/itm/3085387f-156f-4524-bd27-b8a53b2df6d4/sold
@@ -112558,9 +112571,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-13 at $69
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Slurpuff #24
-`slurpuff-japanese-pokekyun-collection-1st-edition-24` · checked 2026-12-24 · https://alt.xyz/itm/91f3d3f3-b541-43ac-a2c9-2f31dc608061/sold
+`slurpuff-japanese-pokekyun-collection-1st-edition-24` · checked 2026-12-24 · https://alt.xyz/itm/91f3d3f3-b541-43ac-a2c9-2f31dc608061/sold, https://alt.xyz/itm/d7c6a825-7c9b-4f04-9663-ea5b3124b7d1/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-09 at $101
+- **PSA 10**: 13 sales, newest 2026-12-13 at $77
+- **PSA 9**: 16 sales, newest 2026-09-11 at $33
+- **PSA 8**: 1 sale, newest 2023-07-23 at $12
+- **CGC 10**: 16 sales, newest 2026-11-11 at $47
+- **CGC 9**: 1 sale, newest 2024-11-01 at $14
+- **BGS 9.5**: 1 sale, newest 2024-07-24 at $25
+- **CGC Pristine 10**: 15 sales, newest 2026-10-18 at $50
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #025
 `sylveon-ex-japanese-pokekyun-collection-1st-edition-25` · checked 2026-12-23 · https://alt.xyz/itm/b44a2218-f5a4-42ef-944e-c4a430a685e1/sold, https://alt.xyz/itm/1a76e88e-aa70-4944-8010-a34dcf2ebf18/sold
