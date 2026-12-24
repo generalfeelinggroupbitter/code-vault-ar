@@ -22,9 +22,81 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-11-10",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-07",
    "g": "PSA 10",
    "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-23",
+   "g": "PSA 8",
+   "usd": 45,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "BGS 9.5",
+   "usd": 68,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-07-05",
+   "g": "PSA 8",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-06-01",
+   "g": "PSA 10",
+   "usd": 74,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-05-20",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-23",
+   "g": "PSA 10",
+   "usd": 59,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-08-11",
+   "g": "PSA 10",
+   "usd": 47,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-08-09",
+   "g": "PSA 8",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-09-07",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-08-04",
+   "g": "PSA 9",
+   "usd": 36,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-02-27",
+   "g": "PSA 10",
+   "usd": 153,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -32,8 +104,51 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/8e486bd6-fa9a-41e0-a95b-2c3e1919b278/sold"
+  "https://alt.xyz/itm/8e486bd6-fa9a-41e0-a95b-2c3e1919b278/sold",
+  "https://alt.xyz/itm/1fa2ae23-3077-4088-9886-51d96c191319/sold"
  ],
  "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   38
+  ],
+  [
+   "PSA 9",
+   18
+  ],
+  [
+   "PSA 8",
+   10
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "BGS 9.5",
+   3
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 8.5",
+   1
+  ]
+ ]
 }

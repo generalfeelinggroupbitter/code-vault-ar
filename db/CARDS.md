@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568792 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568876 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117851,11 +117851,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $121
 
 ## 2017 Pokémon Sun and Moon Lapras Gx #139
-`lapras-gx-139` · checked 2026-12-24 · https://alt.xyz/itm/e7f808e2-c0e1-4840-8ca5-a05208c8bc4a/sold
+`lapras-gx-139` · checked 2026-12-25 · https://alt.xyz/itm/e7f808e2-c0e1-4840-8ca5-a05208c8bc4a/sold, https://alt.xyz/itm/e635fead-c488-4186-a946-34a93c1b1fde/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $239
-- **PSA 9**: 1 sale, newest 2026-10-13 at $55
-- **CGC 10**: 2 sales, newest 2026-12-02 at $55
+- **PSA 10**: 15 sales, newest 2026-11-29 at $239
+- **PSA 9**: 16 sales, newest 2026-12-20 at $33
+- **PSA 8**: 16 sales, newest 2026-12-19 at $30
+- **PSA 7**: 7 sales, newest 2026-09-16 at $15
+- **PSA 6**: 3 sales, newest 2026-04-09 at $9
+- **CGC 10**: 4 sales, newest 2026-12-02 at $55
+- **CGC 9.5**: 2 sales, newest 2025-01-07 at $15
+- **CGC 9**: 10 sales, newest 2026-10-25 at $13
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $8
+- **CGC 8**: 3 sales, newest 2026-08-02 at $19
+- **BGS 7**: 1 sale, newest 2025-06-09 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-07-05 at $98
 
 ## 2017 Pokémon Sun and Moon Lapras Gx #35
 `lapras-gx-35` · checked 2026-12-25 · https://alt.xyz/itm/666b6e72-b48b-44ea-a9ff-ea8278969771/sold, https://alt.xyz/itm/79d750d9-d42a-4af4-9228-e0a509d86a4a/sold
@@ -119990,9 +119999,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-28 at $200
 
 ## 2017 Sun and Moon Shining Legends Strength Expansion Pack Shining Rayquaza #57
-`shining-rayquaza-legends-strength-expansion-pack-57` · checked 2026-12-24 · https://alt.xyz/itm/8e486bd6-fa9a-41e0-a95b-2c3e1919b278/sold
+`shining-rayquaza-legends-strength-expansion-pack-57` · checked 2026-12-25 · https://alt.xyz/itm/8e486bd6-fa9a-41e0-a95b-2c3e1919b278/sold, https://alt.xyz/itm/1fa2ae23-3077-4088-9886-51d96c191319/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $525
+- **PSA 10**: 8 sales, newest 2026-11-16 at $525
+- **PSA 9**: 1 sale, newest 2023-08-04 at $36
+- **PSA 8**: 4 sales, newest 2026-11-10 at $70
+- **BGS 9.5**: 1 sale, newest 2025-08-31 at $68
 
 ## 2017 Ultra Moon - Sm5m Japanese Glaceon Gx #67
 `glaceon-gx-japanese-ultra-sm5m-67` · checked 2026-12-24 · https://alt.xyz/itm/3d32f7d8-ed15-412c-8ff0-dd1804abc1ff/sold

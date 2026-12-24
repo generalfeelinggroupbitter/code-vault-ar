@@ -13770,3 +13770,5 @@ pikachu-japanese-108 | ONEREAD-DONE | 2026-12-25 | replaced 36 sales (last 12 mo
 darkrai-gx-japanese-strength-expansion-pack-facing-a-new-trial-63 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 10 grades
 palkia-shining-legends-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades
 metagross-gx-guardians-rising-157 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 24 grades
+shining-rayquaza-legends-strength-expansion-pack-57 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 10 grades
+lapras-gx-139 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 29 grades
