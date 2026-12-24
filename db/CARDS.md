@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581287 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581481 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123974,16 +123974,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-28 at $75
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Celebi #19
-`celebi-lost-thunder-holo-19` · checked 2026-12-24 · https://alt.xyz/itm/fb334361-b658-4ef2-bfc6-434fabdc5b4b/sold
+`celebi-lost-thunder-holo-19` · checked 2026-12-25 · https://alt.xyz/itm/fb334361-b658-4ef2-bfc6-434fabdc5b4b/sold, https://alt.xyz/itm/5b2ad913-d213-43ed-acd7-2f2d3ccc2c40/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $6,500
-- **PSA 9**: 9 sales, newest 2026-12-09 at $364
-- **PSA 8**: 9 sales, newest 2026-12-19 at $88
-- **PSA 7**: 2 sales, newest 2026-11-03 at $59
-- **CGC 10**: 3 sales, newest 2026-12-20 at $328
-- **CGC 9**: 3 sales, newest 2026-12-21 at $68
-- **CGC 8.5**: 1 sale, newest 2026-10-15 at $340
-- **CGC 8**: 1 sale, newest 2026-10-18 at $126
+- **PSA 10**: 16 sales, newest 2026-10-26 at $6,500
+- **PSA 9**: 14 sales, newest 2026-12-09 at $364
+- **PSA 8**: 16 sales, newest 2026-12-23 at $75
+- **PSA 7**: 8 sales, newest 2026-12-23 at $40
+- **PSA 6**: 3 sales, newest 2024-07-04 at $15
+- **PSA 5**: 1 sale, newest 2025-10-03 at $25
+- **CGC 10**: 9 sales, newest 2026-12-20 at $328
+- **CGC 9.5**: 1 sale, newest 2025-11-23 at $43
+- **CGC 9**: 15 sales, newest 2026-12-21 at $68
+- **CGC 8.5**: 4 sales, newest 2026-12-13 at $26
+- **CGC 8**: 7 sales, newest 2026-12-13 at $31
+- **BGS 8.5**: 1 sale, newest 2023-12-17 at $12
+- **PSA 8.5**: 1 sale, newest 2025-12-28 at $21
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Gardevoir #141
 `gardevoir-lost-thunder-holo-141` · checked 2026-12-24 · https://alt.xyz/itm/754925fb-4a4c-4954-8bac-1feca069dbed/sold
@@ -124536,22 +124541,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-26 at $109
 
 ## 2018 Pokémon Sun and Moon Promo Munch A Retrospective Japanese Eevee #287
-`eevee-japanese-munch-a-retrospective-promo-287` · checked 2026-12-24 · https://alt.xyz/itm/10432267-8412-4e93-a9d1-71bcee99afa2/sold
+`eevee-japanese-munch-a-retrospective-promo-287` · checked 2026-12-25 · https://alt.xyz/itm/10432267-8412-4e93-a9d1-71bcee99afa2/sold, https://alt.xyz/itm/3e5ad62d-fccc-4e66-8ca1-30e3d472c94c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $4,531
-- **PSA 9**: 16 sales, newest 2026-12-22 at $1,350
-- **PSA 8**: 15 sales, newest 2026-12-09 at $1,400
-- **PSA 7**: 4 sales, newest 2026-12-06 at $945
-- **PSA 6**: 4 sales, newest 2026-12-12 at $860
-- **PSA 5**: 2 sales, newest 2026-12-21 at $750
-- **PSA 4**: 1 sale, newest 2026-10-04 at $740
-- **PSA 3**: 1 sale, newest 2026-12-05 at $800
-- **CGC 10**: 5 sales, newest 2026-11-30 at $2,200
-- **CGC 9**: 3 sales, newest 2026-12-17 at $953
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $969
-- **CGC 8**: 2 sales, newest 2026-12-22 at $553
-- **BGS 8.5**: 1 sale, newest 2026-10-11 at $1,200
-- **CGC 6.5**: 1 sale, newest 2026-12-17 at $738
+- **PSA 10**: 15 sales, newest 2026-12-17 at $4,560
+- **PSA 9**: 14 sales, newest 2026-12-21 at $1,212
+- **PSA 8**: 16 sales, newest 2026-12-09 at $1,400
+- **PSA 7**: 16 sales, newest 2026-12-06 at $945
+- **PSA 6**: 16 sales, newest 2026-12-23 at $808
+- **PSA 5**: 15 sales, newest 2026-12-21 at $750
+- **PSA 4**: 5 sales, newest 2026-10-04 at $740
+- **PSA 3**: 2 sales, newest 2026-12-05 at $800
+- **PSA 2**: 2 sales, newest 2025-04-06 at $330
+- **PSA 1**: 1 sale, newest 2026-08-30 at $810
+- **CGC 10**: 14 sales, newest 2026-11-30 at $2,200
+- **CGC 9.5**: 7 sales, newest 2026-08-30 at $1,710
+- **CGC 9**: 14 sales, newest 2026-12-17 at $953
+- **CGC 8.5**: 7 sales, newest 2026-12-13 at $969
+- **CGC 8**: 6 sales, newest 2026-12-22 at $553
+- **CGC 7**: 3 sales, newest 2026-07-06 at $1,299
+- **BGS 10**: 2 sales, newest 2026-03-23 at $7,601
+- **BGS 9.5**: 11 sales, newest 2026-07-12 at $1,675
+- **BGS 9**: 16 sales, newest 2026-06-09 at $1,550
+- **BGS 8.5**: 2 sales, newest 2026-10-11 at $1,200
+- **BGS 7.5**: 1 sale, newest 2023-12-18 at $185
+- **CGC 6**: 1 sale, newest 2024-07-29 at $123
+- **CGC 6.5**: 2 sales, newest 2026-12-17 at $738
+- **CGC 7.5**: 2 sales, newest 2025-11-30 at $500
+- **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $3,120
+- **Factory Sealed**: 1 sale, newest 2026-04-17 at $2,780
+- **PSA 8.5**: 1 sale, newest 2026-08-17 at $1,200
+- **PSA Authentic**: 2 sales, newest 2025-05-31 at $350
+- **SGC 8**: 1 sale, newest 2024-11-08 at $225
+- **SGC 9**: 1 sale, newest 2022-02-22 at $155
+- **SGC 9.5**: 1 sale, newest 2025-10-19 at $745
 
 ## 2018 Pokémon Sun and Moon Promo Munch A Retrospective Japanese Mimikyu #289
 `mimikyu-japanese-munch-a-retrospective-promo-289` · checked 2026-12-25 · https://alt.xyz/itm/139ab4b2-0266-4f62-94d3-34eb9ce2501e/sold, https://alt.xyz/itm/7d24d020-d8a9-460b-9247-a80dc53a5f63/sold
