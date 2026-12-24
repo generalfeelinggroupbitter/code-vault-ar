@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569763 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569877 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115462,12 +115462,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-18 at $71
 
 ## 2017 Pokémon Japanese the Best of XY Mew #44
-`mew-japanese-best-of-44` · checked 2026-12-24 · https://alt.xyz/itm/8a286a77-5559-452e-b505-d6e24942a4bc/sold
+`mew-japanese-best-of-44` · checked 2026-12-25 · https://alt.xyz/itm/8a286a77-5559-452e-b505-d6e24942a4bc/sold, https://alt.xyz/itm/c2757a16-dabb-4a02-b9a1-bf58407735c5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $175
-- **PSA 9**: 2 sales, newest 2026-12-20 at $59
-- **CGC 10**: 1 sale, newest 2026-12-07 at $66
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $432
+- **PSA 10**: 15 sales, newest 2026-12-22 at $175
+- **PSA 9**: 16 sales, newest 2026-12-20 at $59
+- **PSA 8**: 2 sales, newest 2026-08-23 at $39
+- **PSA 7**: 1 sale, newest 2026-11-01 at $20
+- **PSA 6**: 1 sale, newest 2024-02-19 at $15
+- **CGC 10**: 14 sales, newest 2026-12-13 at $41
+- **CGC 9**: 1 sale, newest 2025-10-26 at $12
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $432
+- **CGC 8**: 2 sales, newest 2026-12-22 at $30
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $12
+- **CGC Pristine 10**: 7 sales, newest 2026-08-30 at $89
 
 ## 2017 Pokémon Japanese the Best of XY Miltank-Reverse Foil #101
 `miltank-reverse-foil-japanese-best-of-reverse-holo-101` · checked 2026-12-24 · https://alt.xyz/itm/916fcab3-998f-4e1b-b39c-f6ef27e78fde/sold
@@ -117994,11 +118001,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-18 at $107
 
 ## 2017 Pokémon Sun and Moon Lunala Gx #141
-`lunala-gx-141` · checked 2026-12-24 · https://alt.xyz/itm/6debd823-c6ca-4665-acf4-a6e0419d4aee/sold
+`lunala-gx-141` · checked 2026-12-25 · https://alt.xyz/itm/6debd823-c6ca-4665-acf4-a6e0419d4aee/sold, https://alt.xyz/itm/dac376f4-3415-4f2c-8c78-ae43ee65c147/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-01 at $277
-- **PSA 9**: 1 sale, newest 2026-10-30 at $57
-- **CGC 10**: 1 sale, newest 2026-10-08 at $70
+- **PSA 10**: 13 sales, newest 2026-12-01 at $277
+- **PSA 9**: 16 sales, newest 2026-11-03 at $35
+- **PSA 8**: 16 sales, newest 2026-08-21 at $23
+- **PSA 7**: 4 sales, newest 2026-06-25 at $24
+- **PSA 6**: 2 sales, newest 2026-08-13 at $14
+- **PSA 5**: 1 sale, newest 2026-01-23 at $6
+- **CGC 10**: 4 sales, newest 2026-10-08 at $70
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $14
+- **CGC 9**: 9 sales, newest 2026-11-11 at $20
+- **CGC 8.5**: 4 sales, newest 2026-12-07 at $45
+- **BGS 9**: 1 sale, newest 2023-05-21 at $18
+- **CGC 5.5**: 2 sales, newest 2026-01-28 at $14
+- **CGC Authentic**: 4 sales, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 1 sale, newest 2024-08-01 at $60
 
 ## 2017 Pokémon Sun and Moon Lunala Gx #153
 `lunala-gx-153` · checked 2026-12-25 · https://alt.xyz/itm/24ca2f43-ef6a-426a-ae90-ccbd9b49842e/sold, https://alt.xyz/itm/3e6d6c15-bf69-410d-8fd2-667cbd486d05/sold

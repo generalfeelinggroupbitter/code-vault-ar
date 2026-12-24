@@ -13792,3 +13792,5 @@ solgaleo-gx-155 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months 
 toxapex-gx-guardians-rising-154 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 23 grades
 solgaleo-gx-143 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 28 grades
 entei-gx-japanese-shining-legends-holo-78 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
+mew-japanese-best-of-44 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 15 grades
+lunala-gx-141 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 29 grades
