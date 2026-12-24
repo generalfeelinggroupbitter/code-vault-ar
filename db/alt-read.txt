@@ -13725,3 +13725,4 @@ giratina-japanese-best-of-reverse-holo-48 | ONEREAD-DONE | 2026-12-25 | replaced
 ho-oh-gx-japanese-to-have-seen-battle-rainbow-59 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 15 grades
 marshadow-gx-burning-shadows-156 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
 mewtwo-gx-shining-legends-76 | ONEREAD-DONE | 2026-12-25 | replaced 41 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 35 grades
+shining-rayquaza-japanese-legends-holo-57 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 23 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565969 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566049 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118374,14 +118374,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2025-07-05 at $300
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Rayquaza #057
-`shining-rayquaza-japanese-legends-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/2519948d-66ee-4247-9c17-d96b211def18/sold
+`shining-rayquaza-japanese-legends-holo-57` · checked 2026-12-25 · https://alt.xyz/itm/2519948d-66ee-4247-9c17-d96b211def18/sold, https://alt.xyz/itm/f05bcbd0-69dc-4246-a193-fab6abcdcc71/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $507
-- **PSA 9**: 9 sales, newest 2026-12-10 at $114
-- **PSA 8**: 1 sale, newest 2026-10-17 at $133
-- **PSA 6**: 1 sale, newest 2026-10-25 at $61
-- **CGC 10**: 6 sales, newest 2026-12-04 at $222
-- **CGC 9**: 1 sale, newest 2026-12-20 at $101
+- **PSA 10**: 14 sales, newest 2026-12-23 at $506
+- **PSA 9**: 14 sales, newest 2026-12-10 at $114
+- **PSA 8**: 12 sales, newest 2026-10-17 at $133
+- **PSA 7**: 1 sale, newest 2021-10-17 at $22
+- **PSA 6**: 4 sales, newest 2026-10-25 at $61
+- **PSA 5**: 1 sale, newest 2025-02-20 at $17
+- **CGC 10**: 16 sales, newest 2026-12-04 at $222
+- **CGC 9.5**: 2 sales, newest 2025-05-18 at $37
+- **CGC 9**: 8 sales, newest 2026-05-03 at $258
+- **CGC 8.5**: 2 sales, newest 2026-08-16 at $113
+- **CGC 8**: 1 sale, newest 2026-07-19 at $98
+- **BGS 10**: 10 sales, newest 2026-04-16 at $1,397
+- **BGS 9.5**: 4 sales, newest 2023-07-22 at $100
+- **BGS 9**: 4 sales, newest 2023-10-01 at $17
+- **BGS Black Label 10**: 3 sales, newest 2024-03-03 at $913
+- **CGC 7.5**: 1 sale, newest 2025-02-23 at $15
+- **CGC Pristine 10**: 15 sales, newest 2026-11-30 at $406
+- **SGC 10**: 1 sale, newest 2025-06-25 at $90
+- **SGC 9.5**: 1 sale, newest 2024-12-19 at $49
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Mewtwo Gx #40
 `mewtwo-gx-japanese-shining-legends-40` · checked 2026-12-24 · https://alt.xyz/itm/5d8849ff-2afc-4aa9-938d-d0eadba12ac5/sold
