@@ -13923,3 +13923,5 @@ hau-japanese-20 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months +
 crobat-japanese-best-of-reverse-holo-39 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 4 grades
 lugia-ex-best-of-103 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 14 grades
 silvally-gx-crimson-invasion-119 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
+oddish-japanese-best-of-reverse-holo-1 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 8 grades
+slowpoke-japanese-enhanced-22 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades

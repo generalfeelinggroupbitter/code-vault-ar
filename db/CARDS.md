@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574968 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574997 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117708,9 +117708,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-04-20 at $30
 
 ## 2017 Pokémon Sun and Moon Enhanced Japanese Facing A New Trial Slowpoke #022
-`slowpoke-japanese-enhanced-22` · checked 2026-12-24 · https://alt.xyz/itm/1ef800ec-72f8-4eec-ba0f-271a9f03bdf6/sold
+`slowpoke-japanese-enhanced-22` · checked 2026-12-25 · https://alt.xyz/itm/1ef800ec-72f8-4eec-ba0f-271a9f03bdf6/sold, https://alt.xyz/itm/26d59c04-df3a-48c9-8c8c-621691773c7e/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-19 at $90
+- **PSA 10**: 16 sales, newest 2026-12-19 at $46
+- **PSA 9**: 2 sales, newest 2024-05-19 at $10
+- **BGS 9.5**: 1 sale, newest 2026-11-29 at $16
 
 ## 2017 Pokémon Sun and Moon Espeon Gx #140
 `espeon-gx-140` · checked 2026-12-24 · https://alt.xyz/itm/89af298f-bf47-44c0-8eb4-f896dc7e8444/sold, https://alt.xyz/itm/0a8d2f31-6f4a-48a9-8ecd-097414bf6d2a/sold
@@ -120422,9 +120424,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2024-11-01 at $513
 
 ## 2017 Pokémon the Best of XY Japanese Starlight Reverse Holo Oddish #001
-`oddish-japanese-best-of-reverse-holo-1` · checked 2026-12-24 · https://alt.xyz/itm/bf959b40-030e-4867-98e4-5e7d36fb4db2/sold
+`oddish-japanese-best-of-reverse-holo-1` · checked 2026-12-25 · https://alt.xyz/itm/bf959b40-030e-4867-98e4-5e7d36fb4db2/sold, https://alt.xyz/itm/61f381b9-2064-4c1c-9726-4d2030f00982/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $200
+- **PSA 10**: 15 sales, newest 2026-12-06 at $200
+- **PSA 9**: 5 sales, newest 2025-11-04 at $55
+- **CGC 10**: 2 sales, newest 2026-01-18 at $20
 
 ## 2017 Pokémon the Best of XY Japanese Team Flare Grunt #186
 `team-flare-grunt-japanese-best-of-186` · checked 2026-12-24 · https://alt.xyz/itm/c97eec5e-07e8-4be0-a4e9-fa82d91e8511/sold
