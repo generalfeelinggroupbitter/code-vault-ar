@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575691 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575736 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115130,9 +115130,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-04 at $76
 
 ## 2017 Pokémon All Star Playing Cards Three of Spades Mudkip
-`mudkip-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/73b054b6-0dd2-4ca6-8a67-55ee06e3fb31/sold
+`mudkip-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/73b054b6-0dd2-4ca6-8a67-55ee06e3fb31/sold, https://alt.xyz/itm/a6681d70-95f5-48f5-98d7-e010733656f0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $185
+- **PSA 10**: 10 sales, newest 2026-12-12 at $185
+- **PSA 8**: 1 sale, newest 2026-04-19 at $21
 
 ## 2017 Pokémon Awakened Heroes Holo Alolan Marowak #6
 `alolan-marowak-awakened-heroes-holo-6` · checked 2026-12-25 · https://alt.xyz/itm/f7c99fce-2742-4b2c-8f0e-4daae3cdfe66/sold, https://alt.xyz/itm/00bb2aa0-ea6f-4fd6-9260-fc8893ebc172/sold
@@ -117776,10 +117777,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-29 at $60
 
 ## 2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Darkrai Gx #40
-`darkrai-gx-japanese-enhanced-facing-a-new-trial-40` · checked 2026-12-24 · https://alt.xyz/itm/398a75d2-fa9a-4eb6-a85d-8bcd6c9aa9e2/sold
+`darkrai-gx-japanese-enhanced-facing-a-new-trial-40` · checked 2026-12-25 · https://alt.xyz/itm/398a75d2-fa9a-4eb6-a85d-8bcd6c9aa9e2/sold, https://alt.xyz/itm/3cc0d16e-7fd8-4f45-9f7b-2b0f60de22bd/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-31 at $125
-- **CGC 10**: 1 sale, newest 2026-11-21 at $87
+- **PSA 10**: 15 sales, newest 2026-10-31 at $125
+- **PSA 9**: 8 sales, newest 2025-12-30 at $24
+- **PSA 8**: 1 sale, newest 2026-08-18 at $23
+- **CGC 10**: 5 sales, newest 2026-11-21 at $87
+- **CGC 9.5**: 1 sale, newest 2025-09-28 at $16
+- **CGC 9**: 1 sale, newest 2026-09-06 at $8
+- **CGC 8.5**: 3 sales, newest 2026-09-20 at $11
+- **BGS 10**: 1 sale, newest 2025-12-19 at $41
+- **CGC Pristine 10**: 6 sales, newest 2026-11-21 at $96
 
 ## 2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Sableye #039
 `sableye-japanese-enhanced-facing-a-new-trial-39` · checked 2026-12-24 · https://alt.xyz/itm/0c8e26c2-3522-44b7-8818-a4e90b6269ed/sold
