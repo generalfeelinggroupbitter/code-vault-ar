@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 561645 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 561782 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115392,18 +115392,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $610
 
 ## 2017 Pokémon Mega Powers Collection Promo Jolteon Ex #28A
-`jolteon-ex-mega-powers-collection-promo-28` · checked 2026-12-24 · https://alt.xyz/itm/b985fbc1-c90d-4920-9aed-2f9d67d0f4d5/sold
+`jolteon-ex-mega-powers-collection-promo-28` · checked 2026-12-24 · https://alt.xyz/itm/b985fbc1-c90d-4920-9aed-2f9d67d0f4d5/sold, https://alt.xyz/itm/bc5d5116-20f1-400b-b5f7-f1ea0e484248/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $490
-- **PSA 9**: 16 sales, newest 2026-12-21 at $75
-- **PSA 8**: 7 sales, newest 2026-10-27 at $55
-- **PSA 7**: 2 sales, newest 2026-10-08 at $60
-- **PSA 1**: 1 sale, newest 2026-11-17 at $100
-- **CGC 10**: 8 sales, newest 2026-12-06 at $156
-- **CGC 9.5**: 1 sale, newest 2026-10-09 at $90
-- **CGC 9**: 3 sales, newest 2026-11-22 at $58
-- **CGC 8.5**: 1 sale, newest 2026-11-06 at $51
-- **CGC 7.5**: 1 sale, newest 2026-10-23 at $100
+- **PSA 10**: 14 sales, newest 2026-12-20 at $490
+- **PSA 9**: 14 sales, newest 2026-12-21 at $99
+- **PSA 8**: 16 sales, newest 2026-10-27 at $55
+- **PSA 7**: 16 sales, newest 2026-10-08 at $60
+- **PSA 6**: 5 sales, newest 2026-12-18 at $14
+- **PSA 5**: 6 sales, newest 2026-10-08 at $35
+- **PSA 4**: 2 sales, newest 2026-05-18 at $15
+- **PSA 3**: 2 sales, newest 2026-11-23 at $30
+- **PSA 2**: 1 sale, newest 2025-05-21 at $15
+- **PSA 1**: 2 sales, newest 2026-11-17 at $100
+- **CGC 10**: 15 sales, newest 2026-12-06 at $156
+- **CGC 9.5**: 2 sales, newest 2026-10-09 at $90
+- **CGC 9**: 15 sales, newest 2026-11-22 at $58
+- **CGC 8.5**: 13 sales, newest 2026-11-22 at $28
+- **CGC 8**: 12 sales, newest 2026-10-30 at $32
+- **CGC 7**: 1 sale, newest 2026-11-22 at $19
+- **BGS 9**: 3 sales, newest 2024-08-19 at $20
+- **CGC 5**: 1 sale, newest 2026-12-13 at $6
+- **CGC 5.5**: 1 sale, newest 2026-03-15 at $19
+- **CGC 6**: 1 sale, newest 2026-04-05 at $16
+- **CGC 6.5**: 2 sales, newest 2026-08-02 at $18
+- **CGC 7.5**: 5 sales, newest 2026-11-01 at $29
+- **CGC Authentic**: 2 sales, newest 2026-06-21 at $20
+- **CGC Pristine 10**: 8 sales, newest 2026-11-12 at $608
+- **SGC 8**: 1 sale, newest 2025-09-10 at $24
 
 ## 2017 Pokémon Mega Powers Collection Promo M Lucario Ex #55a
 `m-lucario-ex-mega-powers-collection-promo-55` · checked 2026-12-24 · https://alt.xyz/itm/b6a6c84d-cb5e-42f6-b5ae-3ab9b755f074/sold
@@ -118193,10 +118208,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-02 at $86
 
 ## 2017 Pokémon the Best of XY Japanese Delinquent #184
-`delinquent-japanese-best-of-184` · checked 2026-12-24 · https://alt.xyz/itm/cac9b656-5aab-4f1d-9e22-ae34110813d4/sold
+`delinquent-japanese-best-of-184` · checked 2026-12-24 · https://alt.xyz/itm/cac9b656-5aab-4f1d-9e22-ae34110813d4/sold, https://alt.xyz/itm/57ec1180-cfbb-4731-9ad7-9ef7f9788359/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $1,846
-- **PSA 9**: 1 sale, newest 2026-11-28 at $455
+- **PSA 10**: 15 sales, newest 2026-10-29 at $1,846
+- **PSA 9**: 16 sales, newest 2026-11-28 at $455
+- **PSA 8**: 2 sales, newest 2026-01-28 at $405
+- **CGC 10**: 1 sale, newest 2024-03-21 at $1,400
+- **CGC Authentic**: 1 sale, newest 2025-03-02 at $204
 
 ## 2017 Pokémon the Best of XY Japanese Entei #11
 `entei-japanese-best-of-11` · checked 2026-12-24 · https://alt.xyz/itm/f5dbbe51-4a1b-4597-8331-f781e15a2268/sold
