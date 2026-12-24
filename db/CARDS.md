@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579608 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579639 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115042,10 +115042,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-18 at $16
 
 ## 2017 Black Star Promos - XY English Holo Magearna Mythical Collection Manaphy #XY190
-`manaphy-star-promo-holo-xy190` · checked 2026-12-24 · https://alt.xyz/itm/faaade0e-9fb7-4baa-a33a-503b402d90f0/sold
+`manaphy-star-promo-holo-xy190` · checked 2026-12-25 · https://alt.xyz/itm/faaade0e-9fb7-4baa-a33a-503b402d90f0/sold, https://alt.xyz/itm/e6448275-9707-4823-ae56-50e47322d2dc/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-14 at $80
+- **PSA 9**: 6 sales, newest 2025-11-23 at $11
+- **PSA 8**: 11 sales, newest 2026-10-14 at $80
+- **PSA 7**: 2 sales, newest 2026-06-30 at $13
+- **CGC 10**: 1 sale, newest 2026-03-26 at $126
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $15
 - **CGC 9**: 2 sales, newest 2026-10-20 at $60
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $13
+- **CGC 8**: 1 sale, newest 2024-08-25 at $7
+- **CGC Authentic**: 9 sales, newest 2026-05-31 at $10
 
 ## 2017 Black Star Promos - XY English Holo Magearna Mythical Collection Meloetta #XY193
 `meloetta-star-promo-holo-xy193` · checked 2026-12-25 · https://alt.xyz/itm/d8122d6b-70a5-4bdf-9abc-bbd1da7ed3a0/sold, https://alt.xyz/itm/738d6451-8b34-4eee-9c90-38873b18fbc7/sold
