@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579749 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579804 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119434,9 +119434,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-17 at $468
 
 ## 2017 Pokémon Sun and Moon Promo Pokémon Card Friendly Shop Purchase Campaign Pikachu #227SMP
-`pikachu-promo-227` · checked 2026-12-24 · https://alt.xyz/itm/bbcc3f65-6ea7-4dca-95d5-b52e0d3366c2/sold
+`pikachu-promo-227` · checked 2026-12-25 · https://alt.xyz/itm/bbcc3f65-6ea7-4dca-95d5-b52e0d3366c2/sold, https://alt.xyz/itm/d5afeac7-42aa-44b4-8809-7f3b0e3eb10b/sold
 
-- **PSA 8**: 2 sales, newest 2026-09-29 at $70
+- **PSA 10**: 16 sales, newest 2026-12-21 at $259
+- **PSA 9**: 14 sales, newest 2026-12-18 at $75
+- **PSA 8**: 4 sales, newest 2026-12-20 at $77
+- **PSA 7**: 5 sales, newest 2024-01-15 at $15
+- **PSA 6**: 1 sale, newest 2022-04-10 at $18
+- **PSA 4**: 1 sale, newest 2023-05-07 at $8
+- **CGC 10**: 4 sales, newest 2026-02-03 at $75
+- **CGC 9**: 4 sales, newest 2026-11-30 at $135
+- **CGC 8.5**: 1 sale, newest 2026-03-02 at $56
+- **CGC 8**: 2 sales, newest 2026-01-21 at $40
+- **CGC 6.5**: 1 sale, newest 2026-09-27 at $43
+- **CGC Pristine 10**: 4 sales, newest 2026-04-01 at $320
 
 ## 2017 Pokémon Sun and Moon Promos Japanese Eevee Mega Campaign Poncho Wearing Eevee #138
 `poncho-wearing-eevee-japanese-promo-138` · checked 2026-12-24 · https://alt.xyz/itm/c5377c00-2572-4737-b518-ca9bc43ebd5a/sold, https://alt.xyz/itm/876bb089-9c60-47dc-878d-0fad1a25e37b/sold
