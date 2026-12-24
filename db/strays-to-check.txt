@@ -3614,3 +3614,7 @@ umbreon-gx-142 | CGC 7.5 | $6 | 2023-10-09 | Alt-reported eBay (auction) | grade
 umbreon-gx-142 | PSA 6 | $1 | 2023-06-17 | Alt-reported eBay (auction) | grade median $34 | OPEN
 reshiram-shining-legends-holo-14 | PSA 10 | $12 | 2025-01-07 | Alt-reported eBay (best offer) | grade median $86 | OPEN
 dragonair-reverse-holo-95 | PSA 10 | $11 | 2023-04-03 | Alt-reported eBay (auction) | grade median $50 | OPEN
+vulpix-vulpixs-crystal-season-special-box-146 | PSA 9 | $38 | 2024-10-27 | Alt-reported eBay (auction) | grade median $159 | OPEN
+espeon-gx-61 | PSA 9 | $8 | 2026-09-18 | Alt-reported eBay (auction) | grade median $38 | OPEN
+espeon-gx-61 | CGC 8 | $1 | 2026-01-16 | Alt-reported eBay (auction) | grade median $10 | OPEN
+espeon-gx-61 | CGC 7.5 | $6 | 2025-07-19 | Alt-reported eBay (auction) | grade median $29 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565188 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565351 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117048,11 +117048,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-18 at $37
 
 ## 2017 Pokémon Sun and Moon Espeon Gx #61
-`espeon-gx-61` · checked 2026-12-24 · https://alt.xyz/itm/86fd9588-26f3-4245-882a-6a52350e74e7/sold
+`espeon-gx-61` · checked 2026-12-25 · https://alt.xyz/itm/86fd9588-26f3-4245-882a-6a52350e74e7/sold, https://alt.xyz/itm/42d737b9-0c30-42d5-abf8-e303458738a6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $350
-- **PSA 9**: 5 sales, newest 2026-12-11 at $70
-- **CGC 10**: 2 sales, newest 2026-11-07 at $108
+- **PSA 10**: 14 sales, newest 2026-12-16 at $350
+- **PSA 9**: 16 sales, newest 2026-12-19 at $47
+- **PSA 8**: 12 sales, newest 2026-12-02 at $40
+- **PSA 7**: 16 sales, newest 2026-12-11 at $40
+- **PSA 6**: 15 sales, newest 2026-09-16 at $22
+- **PSA 5**: 9 sales, newest 2026-05-03 at $13
+- **CGC 10**: 9 sales, newest 2026-11-07 at $108
+- **CGC 9.5**: 4 sales, newest 2026-11-04 at $30
+- **CGC 9**: 16 sales, newest 2026-12-13 at $13
+- **CGC 8.5**: 16 sales, newest 2026-11-18 at $25
+- **CGC 8**: 7 sales, newest 2026-08-02 at $7
+- **CGC 7**: 3 sales, newest 2026-10-04 at $23
+- **BGS 9.5**: 2 sales, newest 2023-12-16 at $30
+- **BGS 9**: 4 sales, newest 2026-09-01 at $15
+- **BGS 8.5**: 2 sales, newest 2026-03-15 at $14
+- **CGC 6.5**: 1 sale, newest 2026-02-07 at $10
+- **CGC 7.5**: 3 sales, newest 2026-09-23 at $29
+- **CGC Authentic**: 3 sales, newest 2025-04-27 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-01-08 at $150
+- **SGC 10**: 1 sale, newest 2026-08-03 at $41
 
 ## 2017 Pokémon Sun and Moon Facing A New Trial Booster Box Purchase Campaign Japanese Olivia #053SMP
 `olivia-japanese-facing-a-new-trial-booster-box-purchase-campaign-53` · checked 2026-12-24 · https://alt.xyz/itm/a02f0461-093f-4189-b40b-39f9d771e8da/sold
@@ -118688,12 +118705,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-07 at $600
 
 ## 2017 Pokémon Sun and Moon Vulpix's Crystal Season Special Box Vulpix #146SMP
-`vulpix-vulpixs-crystal-season-special-box-146` · checked 2026-12-24 · https://alt.xyz/itm/bf6f2dbb-2ba9-4800-aad8-b20911233098/sold
+`vulpix-vulpixs-crystal-season-special-box-146` · checked 2026-12-25 · https://alt.xyz/itm/bf6f2dbb-2ba9-4800-aad8-b20911233098/sold, https://alt.xyz/itm/d12812e0-d072-41c2-ab90-e0a0ca549138/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-02 at $694
-- **PSA 9**: 2 sales, newest 2026-12-01 at $380
-- **PSA 8**: 1 sale, newest 2026-11-20 at $270
+- **PSA 10**: 15 sales, newest 2026-11-02 at $694
+- **PSA 9**: 16 sales, newest 2026-12-01 at $380
+- **PSA 8**: 2 sales, newest 2026-11-20 at $270
+- **CGC 10**: 2 sales, newest 2025-10-31 at $250
+- **CGC 9**: 2 sales, newest 2026-04-03 at $260
+- **BGS 10**: 1 sale, newest 2026-09-12 at $750
 - **BGS 9.5**: 1 sale, newest 2026-10-15 at $312
+- **BGS 9**: 1 sale, newest 2023-06-10 at $70
 
 ## 2017 Pokémon Sun and Moon World Championships Participation Card Champions Festival #017
 `champions-festival-world-championships-participation-card-17` · checked 2026-12-24 · https://alt.xyz/itm/9829a976-3273-45bc-9b76-971d6cc4a765/sold

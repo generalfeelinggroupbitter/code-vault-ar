@@ -13710,3 +13710,5 @@ dragonair-reverse-holo-95 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 1
 psyduck-28 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
 jigglypuff-crimson-invasion-reverse-holo-71 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 10 grades
 cynthia-japanese-ultra-70 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 24 grades
+vulpix-vulpixs-crystal-season-special-box-146 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
+espeon-gx-61 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 38 grades
