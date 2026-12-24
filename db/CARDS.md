@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564512 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564674 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117761,13 +117761,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-04-13 at $90
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Shining Legends Booster Box Shining Ho-Oh #083
-`shining-ho-oh-japanese-promo-83` · checked 2026-12-24 · https://alt.xyz/itm/255997d9-1ab5-4c3d-9cdc-0cb7dc60f052/sold
+`shining-ho-oh-japanese-promo-83` · checked 2026-12-25 · https://alt.xyz/itm/255997d9-1ab5-4c3d-9cdc-0cb7dc60f052/sold, https://alt.xyz/itm/ce54a53f-45f6-4f44-91d8-ffea60b3f95e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $261
-- **PSA 9**: 3 sales, newest 2026-11-15 at $120
-- **PSA 8**: 1 sale, newest 2026-10-22 at $75
-- **PSA 7**: 1 sale, newest 2026-10-13 at $70
-- **CGC 9**: 1 sale, newest 2026-12-06 at $111
+- **PSA 9**: 15 sales, newest 2026-11-15 at $120
+- **PSA 8**: 6 sales, newest 2026-11-15 at $38
+- **PSA 7**: 4 sales, newest 2026-11-15 at $33
+- **PSA 6**: 2 sales, newest 2025-10-26 at $63
+- **CGC 10**: 7 sales, newest 2026-09-04 at $108
+- **CGC 9**: 3 sales, newest 2026-12-06 at $111
+- **BGS 10**: 1 sale, newest 2025-12-07 at $187
+- **BGS 9.5**: 7 sales, newest 2025-12-27 at $79
+- **BGS Black Label 10**: 3 sales, newest 2026-06-08 at $2,494
+- **CGC Pristine 10**: 2 sales, newest 2026-05-17 at $468
 
 ## 2017 Pokémon Sun and Moon Promo Pokémon Card Friendly Shop Purchase Campaign Pikachu #227SMP
 `pikachu-promo-227` · checked 2026-12-24 · https://alt.xyz/itm/bbcc3f65-6ea7-4dca-95d5-b52e0d3366c2/sold
@@ -118512,20 +118518,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-01 at $180
 
 ## 2017 Pokémon Sun and Moon Umbreon Gx #142
-`umbreon-gx-142` · checked 2026-12-24 · https://alt.xyz/itm/3d2927c0-72da-4633-857f-d9c94eb1cfb2/sold
+`umbreon-gx-142` · checked 2026-12-25 · https://alt.xyz/itm/3d2927c0-72da-4633-857f-d9c94eb1cfb2/sold, https://alt.xyz/itm/86386cea-8b82-4b55-8439-706588ea3df7/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $550
-- **PSA 9**: 16 sales, newest 2026-12-19 at $107
-- **PSA 8**: 15 sales, newest 2026-12-16 at $118
-- **PSA 5**: 1 sale, newest 2026-11-05 at $50
-- **PSA 1**: 1 sale, newest 2026-12-16 at $80
-- **CGC 10**: 3 sales, newest 2026-11-15 at $180
-- **CGC 9**: 2 sales, newest 2026-11-11 at $80
-- **CGC 8**: 1 sale, newest 2026-12-10 at $88
-- **CGC 7**: 1 sale, newest 2026-10-17 at $50
-- **BGS 9.5**: 1 sale, newest 2026-10-29 at $255
+- **PSA 10**: 15 sales, newest 2026-12-21 at $550
+- **PSA 9**: 16 sales, newest 2026-12-23 at $120
+- **PSA 8**: 13 sales, newest 2026-12-16 at $118
+- **PSA 7**: 15 sales, newest 2026-08-06 at $60
+- **PSA 6**: 11 sales, newest 2026-12-17 at $36
+- **PSA 5**: 3 sales, newest 2026-11-05 at $50
+- **PSA 4**: 1 sale, newest 2025-02-04 at $20
+- **PSA 3**: 2 sales, newest 2026-12-17 at $28
+- **PSA 2**: 1 sale, newest 2026-12-13 at $15
+- **PSA 1**: 5 sales, newest 2026-12-16 at $80
+- **CGC 10**: 15 sales, newest 2026-11-15 at $180
+- **CGC 9.5**: 3 sales, newest 2026-03-11 at $80
+- **CGC 9**: 16 sales, newest 2026-11-11 at $80
+- **CGC 8.5**: 13 sales, newest 2026-06-08 at $55
+- **CGC 8**: 6 sales, newest 2026-12-10 at $88
+- **CGC 7**: 2 sales, newest 2026-12-15 at $39
+- **BGS 9.5**: 5 sales, newest 2026-10-29 at $255
+- **BGS 9**: 6 sales, newest 2026-03-02 at $55
 - **BGS 8.5**: 1 sale, newest 2026-10-07 at $65
 - **BGS 8**: 1 sale, newest 2026-09-26 at $51
+- **BGS 7.5**: 1 sale, newest 2023-05-28 at $18
+- **CGC 4.5**: 1 sale, newest 2025-11-16 at $13
+- **CGC 6**: 3 sales, newest 2025-12-15 at $27
+- **CGC 6.5**: 1 sale, newest 2024-03-06 at $10
+- **CGC 7.5**: 5 sales, newest 2026-05-04 at $35
+- **CGC Authentic**: 5 sales, newest 2026-12-19 at $39
+- **CGC Pristine 10**: 2 sales, newest 2026-03-06 at $600
+- **SGC 10**: 1 sale, newest 2025-07-21 at $175
+- **SGC 8**: 2 sales, newest 2025-02-09 at $16
+- **SGC 8.5**: 2 sales, newest 2026-05-19 at $39
+- **SGC 9**: 4 sales, newest 2025-04-10 at $46
 
 ## 2017 Pokémon Sun and Moon Umbreon Gx #80
 `umbreon-gx-80` · checked 2026-12-24 · https://alt.xyz/itm/97fd6495-2ed4-4114-baed-51c5e99810c7/sold
