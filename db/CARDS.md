@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576881 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576940 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114672,9 +114672,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-21 at $91
 
 ## 2017 Best Pokémon the of XY Gardevoir Ex #91
-`gardevoir-ex-best-91` · checked 2026-12-24 · https://alt.xyz/itm/bcb87810-637d-4d6b-bc2c-8bf3505c5d7f/sold
+`gardevoir-ex-best-91` · checked 2026-12-25 · https://alt.xyz/itm/bcb87810-637d-4d6b-bc2c-8bf3505c5d7f/sold, https://alt.xyz/itm/3bd673f6-f8ad-4b29-ab61-5a12bf0eeb89/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-21 at $63
+- **PSA 10**: 16 sales, newest 2026-12-21 at $63
+- **PSA 9**: 2 sales, newest 2026-11-15 at $19
+- **PSA 8**: 1 sale, newest 2024-06-03 at $12
+- **CGC 10**: 12 sales, newest 2026-11-01 at $18
+- **CGC 9**: 1 sale, newest 2026-09-25 at $19
+- **BGS 10**: 2 sales, newest 2025-11-30 at $50
+- **CGC Pristine 10**: 9 sales, newest 2026-10-03 at $70
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Alakazam Spirit Link #132
 `alakazam-spirit-link-japanese-best-reverse-holo-132` · checked 2026-12-25 · https://alt.xyz/itm/94d75457-bc06-4993-81d0-aa72665b9eac/sold, https://alt.xyz/itm/8848792c-2639-4bca-975b-8175c9fd93d7/sold
@@ -119836,9 +119842,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2024-11-30 at $711
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Palkia #25
-`palkia-japanese-shining-legends-25` · checked 2026-12-24 · https://alt.xyz/itm/49c04be9-cda4-471c-8755-cbc7fd0174a6/sold
+`palkia-japanese-shining-legends-25` · checked 2026-12-25 · https://alt.xyz/itm/49c04be9-cda4-471c-8755-cbc7fd0174a6/sold, https://alt.xyz/itm/69055b53-ce63-4fc4-bd1b-271fce3f8a69/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-27 at $91
+- **PSA 10**: 10 sales, newest 2026-11-27 at $91
+- **PSA 9**: 2 sales, newest 2026-10-14 at $40
+- **CGC 10**: 5 sales, newest 2026-10-24 at $8
+- **CGC 9**: 1 sale, newest 2024-04-28 at $12
+- **BGS 9**: 2 sales, newest 2026-02-18 at $22
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-09-06 at $14
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Pikachu #29
 `pikachu-japanese-shining-legends-29` · checked 2026-12-25 · https://alt.xyz/itm/d29161d5-ae5c-43be-b8cc-1ad3b0e3362c/sold, https://alt.xyz/itm/e9d22b8a-f8cc-4a3b-87f0-af97e0bf78aa/sold
