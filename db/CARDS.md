@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566748 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566830 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117650,11 +117650,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-02 at $55
 
 ## 2017 Pokémon Sun and Moon Lapras Gx #35
-`lapras-gx-35` · checked 2026-12-24 · https://alt.xyz/itm/666b6e72-b48b-44ea-a9ff-ea8278969771/sold
+`lapras-gx-35` · checked 2026-12-25 · https://alt.xyz/itm/666b6e72-b48b-44ea-a9ff-ea8278969771/sold, https://alt.xyz/itm/79d750d9-d42a-4af4-9228-e0a509d86a4a/sold
 
 - **PSA 10**: 13 sales, newest 2026-12-22 at $750
-- **PSA 9**: 1 sale, newest 2026-12-22 at $50
-- **CGC 10**: 1 sale, newest 2026-10-28 at $60
+- **PSA 9**: 16 sales, newest 2026-12-22 at $50
+- **PSA 8**: 16 sales, newest 2026-12-23 at $20
+- **PSA 7**: 5 sales, newest 2025-01-22 at $10
+- **PSA 6**: 12 sales, newest 2026-12-05 at $13
+- **PSA 5**: 2 sales, newest 2022-12-25 at $10
+- **PSA 1**: 2 sales, newest 2026-11-24 at $30
+- **CGC 10**: 5 sales, newest 2026-10-28 at $60
+- **CGC 9.5**: 1 sale, newest 2026-12-03 at $20
+- **CGC 9**: 8 sales, newest 2026-12-13 at $10
+- **CGC 8.5**: 7 sales, newest 2026-10-25 at $7
+- **CGC 8**: 4 sales, newest 2026-10-25 at $7
+- **BGS 9**: 1 sale, newest 2025-12-13 at $12
+- **CGC 6.5**: 1 sale, newest 2026-02-15 at $10
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-11-14 at $38
 
 ## 2017 Pokémon Sun and Moon Legends of Johto Gx Collection Shining Legend Yellow A Alternate Art Entei Gx #10a
 `entei-gx-legends-of-johto-collection-shining-legend-10` · checked 2026-12-24 · https://alt.xyz/itm/35932a76-584e-41ad-9b88-c0362fb0a8a6/sold
