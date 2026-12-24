@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554881 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555001 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103297,10 +103297,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-13 at $12
 
 ## 2016 Generations English Vaporeon Ex #24
-`vaporeon-ex-generations-24` · checked 2026-12-24 · https://alt.xyz/itm/78787800-4219-40fd-8745-71194c0a41ac/sold
+`vaporeon-ex-generations-24` · checked 2026-12-24 · https://alt.xyz/itm/78787800-4219-40fd-8745-71194c0a41ac/sold, https://alt.xyz/itm/c7c929a4-e48f-4424-97c1-58689ebe5928/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-03 at $65
-- **PSA 8**: 2 sales, newest 2026-11-15 at $75
+- **PSA 10**: 16 sales, newest 2026-09-25 at $925
+- **PSA 9**: 13 sales, newest 2026-10-03 at $65
+- **PSA 8**: 16 sales, newest 2026-12-06 at $73
+- **PSA 7**: 16 sales, newest 2026-12-05 at $16
+- **PSA 6**: 11 sales, newest 2026-12-03 at $25
+- **PSA 5**: 2 sales, newest 2026-12-13 at $10
+- **PSA 4**: 3 sales, newest 2026-05-18 at $25
+- **PSA 1**: 3 sales, newest 2026-09-29 at $45
+- **CGC 10**: 2 sales, newest 2026-11-16 at $81
+- **CGC 9**: 7 sales, newest 2026-11-11 at $22
+- **CGC 8.5**: 12 sales, newest 2026-11-16 at $37
+- **CGC 8**: 5 sales, newest 2026-09-26 at $16
+- **BGS 9**: 4 sales, newest 2026-09-03 at $31
+- **BGS 8.5**: 1 sale, newest 2026-02-20 at $22
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $13
 
 ## 2016 Jumbo Promo Cards English Charizard Ex Box - Fire Blast Charizard Ex #11
 `charizard-ex-jumbo-cards-promo-11` · checked 2026-12-23 · https://alt.xyz/itm/171ab7c5-5ec7-476b-995d-d656783d2ab8/sold, https://alt.xyz/itm/6d86e58e-c2ce-4891-b96f-331d7b71559d/sold
@@ -110668,9 +110681,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-26 at $24
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Machop #57
-`machop-evolutions-reverse-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/79050ba9-4cda-42df-9718-78b31febf875/sold
+`machop-evolutions-reverse-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/79050ba9-4cda-42df-9718-78b31febf875/sold, https://alt.xyz/itm/074cc58d-4ccd-47a2-b373-a11370f24e8e/sold
 
+- **PSA 10**: 1 sale, newest 2024-06-21 at $34
 - **CGC 10**: 2 sales, newest 2026-11-05 at $51
+- **CGC 9**: 4 sales, newest 2026-01-27 at $10
+- **CGC 8.5**: 3 sales, newest 2026-08-09 at $8
+- **CGC 8**: 1 sale, newest 2024-11-01 at $10
+- **CGC 7**: 1 sale, newest 2026-04-06 at $9
+- **CGC 7.5**: 1 sale, newest 2024-10-03 at $2
+- **CGC Authentic**: 1 sale, newest 2025-04-06 at $6
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Magikarp #33
 `magikarp-evolutions-reverse-holo-33` · checked 2026-12-23 · https://alt.xyz/itm/b53cf878-3478-47c7-a4cd-f743df8cded9/sold, https://alt.xyz/itm/328079db-9d32-4635-9519-227bb2f40b23/sold

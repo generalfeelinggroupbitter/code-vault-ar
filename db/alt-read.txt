@@ -13544,3 +13544,5 @@ vulpix-japanese-expansion-pack-20th-anniversary-1st-edition-14 | ONEREAD-DONE | 
 mewtwo-ex-star-promo-xy183 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
 nidoran-evolutions-reverse-holo-43 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 21 grades
 sceptile-ex-japanese-break-premium-champion-pack-6 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 9 grades
+machop-evolutions-reverse-holo-57 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 17 grades
+vaporeon-ex-generations-24 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 33 grades
