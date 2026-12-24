@@ -13616,3 +13616,5 @@ poncho-wearing-eevee-japanese-promo-138 | ONEREAD-DONE | 2026-12-24 | replaced 2
 pikachu-shining-legends-21-kanto-5-tin-exclusive-cosmos-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 22 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 13 grades
 poncho-wearing-eevee-japanese-mega-campaign-143 | ONEREAD-DONE | 2026-12-24 | replaced 34 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 30 grades
 lugia-japanese-best-of-reverse-holo-102 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
+mimikyu-guardians-rising-holo-58 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 2 grades
+karen-star-promo-xy177a | ONEREAD-DONE | 2026-12-24 | replaced 34 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 26 grades

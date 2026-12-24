@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559139 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559227 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116617,12 +116617,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $71
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Holo Mimikyu #58
-`mimikyu-guardians-rising-holo-58` · checked 2026-12-24 · https://alt.xyz/itm/3c4e78c8-1369-4a5e-a8fe-9ecd6d3350e3/sold, https://alt.xyz/itm/fb47e5e5-1a30-482d-814f-faa7e3686c01/sold
+`mimikyu-guardians-rising-holo-58` · checked 2026-12-24 · https://alt.xyz/itm/3c4e78c8-1369-4a5e-a8fe-9ecd6d3350e3/sold, https://alt.xyz/itm/fb47e5e5-1a30-482d-814f-faa7e3686c01/sold, https://alt.xyz/itm/d8771261-898a-4aa0-a35e-6a26d5929a82/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $3,850
-- **PSA 9**: 2 sales, newest 2026-12-03 at $200
-- **PSA 8**: 2 sales, newest 2026-10-18 at $50
-- **PSA 6**: 1 sale, newest 2026-10-23 at $150
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $11
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Incineroar Gx #147
 `incineroar-gx-guardians-rising-147` · checked 2026-12-24 · https://alt.xyz/itm/1839a5c1-2ac2-440d-b1a2-8b622a045b5f/sold
@@ -118363,17 +118360,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-20 at $79
 
 ## 2017 Pokémon XY Black Star Promos Premium Trainer's XY Collection Karen #XY177A
-`karen-star-promo-xy177a` · checked 2026-12-24 · https://alt.xyz/itm/5d925c14-5ea0-4a70-ba59-0b2566843168/sold
+`karen-star-promo-xy177a` · checked 2026-12-24 · https://alt.xyz/itm/5d925c14-5ea0-4a70-ba59-0b2566843168/sold, https://alt.xyz/itm/008544e4-aac0-40f1-88d1-5932a6fd2e52/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $3,022
-- **PSA 9**: 6 sales, newest 2026-12-19 at $157
-- **PSA 8**: 10 sales, newest 2026-12-17 at $76
-- **PSA 7**: 8 sales, newest 2026-12-20 at $80
-- **PSA 6**: 2 sales, newest 2026-10-14 at $54
-- **CGC 9**: 1 sale, newest 2026-11-16 at $96
-- **CGC 8.5**: 1 sale, newest 2026-11-05 at $75
-- **CGC 8**: 1 sale, newest 2026-12-06 at $54
-- **CGC 7.5**: 1 sale, newest 2026-11-08 at $52
+- **PSA 10**: 15 sales, newest 2026-12-17 at $3,022
+- **PSA 9**: 16 sales, newest 2026-12-19 at $157
+- **PSA 8**: 14 sales, newest 2026-12-17 at $76
+- **PSA 7**: 16 sales, newest 2026-12-20 at $80
+- **PSA 6**: 12 sales, newest 2026-10-14 at $54
+- **PSA 5**: 1 sale, newest 2024-11-01 at $20
+- **PSA 4**: 2 sales, newest 2026-09-23 at $46
+- **CGC 10**: 5 sales, newest 2026-05-14 at $385
+- **CGC 9.5**: 1 sale, newest 2025-09-07 at $125
+- **CGC 9**: 6 sales, newest 2026-11-16 at $96
+- **CGC 8.5**: 14 sales, newest 2026-11-05 at $75
+- **CGC 8**: 8 sales, newest 2026-12-06 at $54
+- **CGC 7**: 2 sales, newest 2026-03-24 at $71
+- **BGS 9**: 1 sale, newest 2023-07-24 at $70
+- **CGC 6**: 1 sale, newest 2026-06-07 at $41
+- **CGC 7.5**: 5 sales, newest 2026-11-08 at $52
+- **PSA 7.5**: 1 sale, newest 2026-02-03 at $65
+- **SGC 9**: 5 sales, newest 2025-08-04 at $50
+- **SGC 9.5**: 2 sales, newest 2026-09-06 at $62
 
 ## 2017 Pokémon XY Black Star Promos Volcanion Mythical Collection Holo Jirachi #XY195
 `jirachi-star-promo-holo-xy195` · checked 2026-12-24 · https://alt.xyz/itm/620cc6d8-c3ed-44a0-9b3d-2710614f37d3/sold
