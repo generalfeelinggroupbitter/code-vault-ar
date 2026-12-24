@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559777 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559925 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115989,16 +115989,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-28 at $75
 
 ## 2017 Pokémon Sun and Moon Black Star Promos I Choose You! Purchase Campaign Ash's Pikachu #SM109
-`ashs-pikachu-star-promo-sm109` · checked 2026-12-24 · https://alt.xyz/itm/577ebeb8-4164-4045-8f08-6f6499253c1f/sold
+`ashs-pikachu-star-promo-sm109` · checked 2026-12-24 · https://alt.xyz/itm/577ebeb8-4164-4045-8f08-6f6499253c1f/sold, https://alt.xyz/itm/9f99c106-e8be-4e9a-93ba-6e2049f02122/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $2,125
-- **PSA 9**: 4 sales, newest 2026-11-29 at $265
-- **PSA 8**: 9 sales, newest 2026-12-18 at $135
-- **PSA 7**: 3 sales, newest 2026-11-27 at $69
-- **CGC 10**: 1 sale, newest 2026-12-09 at $600
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,125
+- **PSA 9**: 16 sales, newest 2026-11-29 at $265
+- **PSA 8**: 14 sales, newest 2026-12-18 at $135
+- **PSA 7**: 15 sales, newest 2026-12-06 at $45
+- **PSA 6**: 5 sales, newest 2026-08-02 at $70
+- **PSA 5**: 1 sale, newest 2023-10-30 at $33
+- **CGC 10**: 4 sales, newest 2026-12-09 at $600
 - **CGC 9.5**: 1 sale, newest 2026-10-22 at $269
-- **CGC 9**: 1 sale, newest 2026-10-31 at $119
-- **CGC 8.5**: 1 sale, newest 2026-12-22 at $100
+- **CGC 9**: 10 sales, newest 2026-10-31 at $119
+- **CGC 8.5**: 11 sales, newest 2026-06-16 at $99
+- **CGC 8**: 1 sale, newest 2024-06-01 at $9
+- **CGC 7**: 2 sales, newest 2026-04-26 at $49
+- **BGS 8.5**: 1 sale, newest 2024-02-03 at $25
+- **CGC 4.5**: 1 sale, newest 2026-04-12 at $38
+- **CGC 7.5**: 8 sales, newest 2026-08-16 at $77
+- **CGC Authentic**: 4 sales, newest 2026-11-24 at $26
+- **PSA Authentic**: 10 sales, newest 2026-05-31 at $233
+- **SGC 10**: 1 sale, newest 2023-01-09 at $150
+- **SGC 8**: 1 sale, newest 2024-07-08 at $17
 
 ## 2017 Pokémon Sun and Moon Black Star Promos Mysterious Powers Tins Ho-Oh Gx #SM57
 `ho-oh-gx-star-promo-sm57` · checked 2026-12-24 · https://alt.xyz/itm/013b1a69-4d88-4eff-b31a-8d071bd75076/sold
@@ -117147,13 +117158,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-04-18 at $1,075
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Alolan Vulpix and Vulpix Special Box Poncho Wearing Pikachu #038
-`poncho-wearing-pikachu-japanese-promo-38` · checked 2026-12-24 · https://alt.xyz/itm/f33e9c1c-369b-4cd7-928f-2233b903a036/sold
+`poncho-wearing-pikachu-japanese-promo-38` · checked 2026-12-24 · https://alt.xyz/itm/f33e9c1c-369b-4cd7-928f-2233b903a036/sold, https://alt.xyz/itm/988f3877-575b-4941-81f4-363391578f87/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-19 at $2,500
-- **PSA 9**: 11 sales, newest 2026-12-19 at $760
-- **PSA 8**: 1 sale, newest 2026-09-25 at $889
-- **CGC 10**: 1 sale, newest 2026-10-04 at $1,830
-- **CGC 9.5**: 1 sale, newest 2026-10-25 at $900
+- **PSA 10**: 16 sales, newest 2026-12-19 at $2,500
+- **PSA 9**: 14 sales, newest 2026-12-19 at $760
+- **PSA 8**: 9 sales, newest 2026-09-25 at $889
+- **PSA 7**: 3 sales, newest 2024-01-21 at $170
+- **PSA 6**: 1 sale, newest 2024-02-15 at $88
+- **CGC 10**: 9 sales, newest 2026-10-04 at $1,830
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $900
+- **CGC 9**: 1 sale, newest 2025-03-20 at $275
+- **CGC 8**: 1 sale, newest 2026-03-22 at $504
+- **BGS 10**: 3 sales, newest 2026-09-20 at $2,880
+- **BGS 9.5**: 10 sales, newest 2026-08-23 at $1,922
+- **BGS 9**: 1 sale, newest 2025-03-04 at $360
+- **BGS 8.5**: 1 sale, newest 2023-06-06 at $177
+- **CGC 5**: 1 sale, newest 2025-04-30 at $240
+- **CGC Pristine 10**: 1 sale, newest 2024-04-22 at $575
+- **PSA 8.5**: 1 sale, newest 2025-04-27 at $300
+- **PSA Authentic**: 2 sales, newest 2023-12-19 at $228
+- **TAG 6**: 2 sales, newest 2026-11-19 at $491
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Eevee Mega Campaign Poncho Wearing Eevee #137SMP
 `poncho-wearing-eevee-japanese-promo-137` · checked 2026-12-24 · https://alt.xyz/itm/7adb8b3b-cabb-48c4-952a-1c79bacb3e3d/sold, https://alt.xyz/itm/9c7ddf36-ee04-406f-ac50-46384ece6bd3/sold
