@@ -13606,3 +13606,5 @@ mewtwo-gx-japanese-shining-legends-82 | ONEREAD-DONE | 2026-12-24 | replaced 3 s
 mimikyu-star-promo-holo-sm99 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 18 grades
 poncho-wearing-eevee-japanese-promo-144 | ONEREAD-DONE | 2026-12-24 | replaced 37 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 27 grades
 magearna-star-mythical-collection-promo-holo-xy186 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 28 grades
+mimikyu-star-promo-cosmos-holo-sm29 | ONEREAD-DONE | 2026-12-24 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 22 grades
+gengar-crimson-invasion-reverse-holo-38 | ONEREAD-DONE | 2026-12-24 | replaced 25 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 25 grades

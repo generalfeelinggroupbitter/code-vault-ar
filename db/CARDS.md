@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 558591 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 558689 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114818,14 +114818,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $85
 
 ## 2017 Black Star Promos - Sun & Moon English Cosmos Holo Mimikyu Pin Collection Mimikyu #SM29
-`mimikyu-star-promo-cosmos-holo-sm29` · checked 2026-12-24 · https://alt.xyz/itm/14daa257-1f7c-4d3a-b47e-b57422ec366a/sold
+`mimikyu-star-promo-cosmos-holo-sm29` · checked 2026-12-24 · https://alt.xyz/itm/14daa257-1f7c-4d3a-b47e-b57422ec366a/sold, https://alt.xyz/itm/4b08abb6-a9a5-4981-8ac4-8e105093b768/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-28 at $4,750
-- **PSA 9**: 1 sale, newest 2026-09-26 at $150
-- **PSA 8**: 3 sales, newest 2026-12-15 at $288
-- **PSA 7**: 1 sale, newest 2026-12-15 at $164
-- **PSA 6**: 1 sale, newest 2026-12-19 at $75
-- **CGC 8.5**: 2 sales, newest 2026-12-13 at $225
+- **PSA 9**: 16 sales, newest 2026-09-26 at $150
+- **PSA 8**: 15 sales, newest 2026-12-15 at $288
+- **PSA 7**: 8 sales, newest 2026-12-15 at $164
+- **PSA 6**: 2 sales, newest 2026-12-19 at $75
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $225
+- **CGC 8**: 3 sales, newest 2026-10-18 at $38
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $17
 
 ## 2017 Black Star Promos - Sun & Moon English Primarina-Gx Premium Collection Primarina Gx #SM39
 `primarina-gx-star-promo-sm39` · checked 2026-12-24 · https://alt.xyz/itm/cf8b6d58-ace6-45cd-ab3c-e1a52205be5b/sold
@@ -116390,17 +116392,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-28 at $60
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Gengar #38
-`gengar-crimson-invasion-reverse-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/5a48ece2-a80f-45f5-87e3-8309749cd559/sold
+`gengar-crimson-invasion-reverse-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/5a48ece2-a80f-45f5-87e3-8309749cd559/sold, https://alt.xyz/itm/0ba6ea27-6b79-422d-9f7d-683d08e349c3/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $4,708
-- **PSA 9**: 11 sales, newest 2026-12-22 at $355
-- **PSA 8**: 5 sales, newest 2026-12-10 at $104
-- **PSA 7**: 2 sales, newest 2026-11-03 at $72
-- **CGC 10**: 1 sale, newest 2026-10-03 at $2,500
-- **CGC 9.5**: 1 sale, newest 2026-10-08 at $143
-- **CGC 9**: 1 sale, newest 2026-09-27 at $100
-- **CGC 8**: 1 sale, newest 2026-11-01 at $126
-- **BGS 8.5**: 1 sale, newest 2026-11-13 at $189
+- **PSA 10**: 14 sales, newest 2026-11-05 at $4,708
+- **PSA 9**: 14 sales, newest 2026-12-22 at $355
+- **PSA 8**: 15 sales, newest 2026-12-10 at $104
+- **PSA 7**: 6 sales, newest 2026-11-03 at $72
+- **PSA 6**: 1 sale, newest 2025-06-04 at $9
+- **CGC 10**: 2 sales, newest 2026-10-03 at $2,500
+- **CGC 9.5**: 4 sales, newest 2026-10-08 at $143
+- **CGC 9**: 6 sales, newest 2026-09-27 at $100
+- **CGC 8.5**: 8 sales, newest 2026-12-02 at $42
+- **CGC 8**: 2 sales, newest 2026-11-01 at $126
+- **CGC 7**: 1 sale, newest 2025-08-24 at $24
+- **BGS 9.5**: 1 sale, newest 2022-06-20 at $31
+- **BGS 9**: 2 sales, newest 2026-06-27 at $130
+- **BGS 8.5**: 2 sales, newest 2026-11-13 at $189
+- **CGC 6.5**: 1 sale, newest 2026-10-08 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-09-09 at $3,000
+- **PSA Authentic**: 1 sale, newest 2024-11-07 at $135
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Jigglypuff #71
 `jigglypuff-crimson-invasion-reverse-holo-71` · checked 2026-12-24 · https://alt.xyz/itm/58298d87-0b5a-4549-bc62-8495f2467527/sold
