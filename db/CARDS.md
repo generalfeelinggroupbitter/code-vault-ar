@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 563472 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 563633 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117723,13 +117723,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-11 at $99
 
 ## 2017 Pokémon Sun and Moon Secret Rare Espeon Gx #152
-`espeon-gx-152` · checked 2026-12-24 · https://alt.xyz/itm/817a692e-1f7c-4148-8185-ad79d1f11f92/sold
+`espeon-gx-152` · checked 2026-12-24 · https://alt.xyz/itm/817a692e-1f7c-4148-8185-ad79d1f11f92/sold, https://alt.xyz/itm/bba266bd-f099-427d-a5c7-a4a7797bae0a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $732
-- **PSA 9**: 16 sales, newest 2026-12-19 at $110
-- **PSA 8**: 3 sales, newest 2026-11-24 at $69
-- **CGC 9**: 1 sale, newest 2026-11-17 at $57
-- **CGC 8.5**: 2 sales, newest 2026-12-07 at $103
+- **PSA 10**: 15 sales, newest 2026-12-17 at $732
+- **PSA 9**: 13 sales, newest 2026-12-19 at $110
+- **PSA 8**: 15 sales, newest 2026-11-24 at $69
+- **PSA 7**: 12 sales, newest 2026-10-21 at $47
+- **PSA 6**: 10 sales, newest 2026-04-10 at $85
+- **PSA 4**: 2 sales, newest 2025-03-16 at $11
+- **PSA 2**: 2 sales, newest 2023-02-06 at $16
+- **PSA 1**: 1 sale, newest 2026-04-21 at $90
+- **CGC 10**: 9 sales, newest 2025-12-20 at $110
+- **CGC 9.5**: 8 sales, newest 2026-07-15 at $47
+- **CGC 9**: 15 sales, newest 2026-11-22 at $43
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $103
+- **CGC 8**: 14 sales, newest 2026-09-06 at $55
+- **CGC 7**: 7 sales, newest 2026-08-11 at $66
+- **BGS 9**: 4 sales, newest 2023-06-11 at $37
+- **BGS 8.5**: 3 sales, newest 2025-03-05 at $46
+- **BGS 8**: 1 sale, newest 2025-12-19 at $23
+- **BGS 7.5**: 1 sale, newest 2022-04-21 at $25
+- **CGC 6.5**: 1 sale, newest 2025-03-18 at $19
+- **CGC 7.5**: 5 sales, newest 2025-07-29 at $29
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $12
+- **PSA 8.5**: 1 sale, newest 2025-01-29 at $28
+- **SGC 10**: 2 sales, newest 2026-08-22 at $215
+- **SGC 8.5**: 2 sales, newest 2026-10-30 at $49
+- **SGC 9**: 3 sales, newest 2024-07-03 at $20
+- **SGC 9.5**: 1 sale, newest 2023-08-17 at $67
 
 ## 2017 Pokémon Sun and Moon Secret Rare Gumshoos Gx #157
 `gumshoos-gx-157` · checked 2026-12-24 · https://alt.xyz/itm/c1e50576-8339-4960-a44a-dc67b6801458/sold
@@ -118661,12 +118682,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-08 at $100
 
 ## 2017 Pokémon the Best of XY Reverse Holo Mew #44
-`mew-best-of-reverse-holo-44` · checked 2026-12-24 · https://alt.xyz/itm/5c17fce2-d515-4fbb-b0b8-1d3027a182df/sold
+`mew-best-of-reverse-holo-44` · checked 2026-12-24 · https://alt.xyz/itm/5c17fce2-d515-4fbb-b0b8-1d3027a182df/sold, https://alt.xyz/itm/39a47d12-e01c-4ff5-9662-6775210cf723/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-20 at $630
-- **PSA 9**: 1 sale, newest 2026-12-06 at $250
+- **PSA 10**: 16 sales, newest 2026-12-17 at $787
+- **PSA 9**: 16 sales, newest 2026-12-06 at $250
+- **PSA 8**: 7 sales, newest 2025-10-02 at $100
+- **PSA 7**: 2 sales, newest 2026-06-20 at $199
 - **PSA 6**: 1 sale, newest 2026-10-04 at $226
-- **CGC 9**: 1 sale, newest 2026-11-30 at $703
+- **PSA 4**: 1 sale, newest 2025-12-09 at $50
+- **CGC 10**: 1 sale, newest 2026-02-15 at $203
+- **CGC 9**: 4 sales, newest 2026-11-30 at $703
+- **CGC 8**: 1 sale, newest 2023-09-29 at $28
+- **BGS 9.5**: 1 sale, newest 2026-04-01 at $540
+- **CGC 7.5**: 1 sale, newest 2026-07-21 at $475
+- **CGC Authentic**: 1 sale, newest 2026-03-20 at $862
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Charizard Gx #11
 `charizard-gx-to-have-seen-battle-rainbow-11` · checked 2026-12-24 · https://alt.xyz/itm/a8e4eb0f-f3f4-44e3-b3ed-f1f8a692ab12/sold
