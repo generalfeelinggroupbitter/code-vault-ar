@@ -14067,3 +14067,5 @@ chansey-high-class-pack-gx-battle-boost-80 | ONEREAD-DONE | 2026-12-25 | replace
 raichu-high-class-pack-gx-battle-boost-29 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
 camerupt-ex-best-12 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades
 sableye-japanese-enhanced-facing-a-new-trial-39 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 2 grades
+yveltal-japanese-best-reverse-holo-77 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades
+chimchar-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 2 grades

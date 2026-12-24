@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579862 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579901 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114860,9 +114860,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-11 at $8
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Yveltal #077
-`yveltal-japanese-best-reverse-holo-77` · checked 2026-12-24 · https://alt.xyz/itm/a9a6d609-f3e3-4a35-ae94-03c8adf62e40/sold
+`yveltal-japanese-best-reverse-holo-77` · checked 2026-12-25 · https://alt.xyz/itm/a9a6d609-f3e3-4a35-ae94-03c8adf62e40/sold, https://alt.xyz/itm/336d06c1-7cc6-422d-b011-454023647046/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $60
+- **PSA 10**: 16 sales, newest 2026-12-17 at $60
+- **PSA 9**: 14 sales, newest 2026-10-26 at $40
+- **PSA 8**: 1 sale, newest 2026-10-02 at $10
+- **PSA 7**: 1 sale, newest 2023-12-03 at $2
+- **PSA 6**: 1 sale, newest 2026-12-20 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $47
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Yveltal #078
 `yveltal-japanese-best-reverse-holo-78` · checked 2026-12-25 · https://alt.xyz/itm/921977e0-003d-4e59-bcaa-726cea960d83/sold, https://alt.xyz/itm/bcf5fbe2-2c30-45a8-92d7-a65a7300606a/sold
@@ -115240,9 +115245,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $60
 
 ## 2017 Pokémon All Star Playing Cards Four of Spades Chimchar
-`chimchar-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/a6484a66-b4d7-4d91-965c-e48697f31dc7/sold
+`chimchar-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/a6484a66-b4d7-4d91-965c-e48697f31dc7/sold, https://alt.xyz/itm/8c8bd0d0-ed09-429d-9b0c-2b9c28b95118/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $70
+- **PSA 10**: 7 sales, newest 2026-10-23 at $70
+- **PSA 8**: 2 sales, newest 2026-05-17 at $6
 
 ## 2017 Pokémon All Star Playing Cards Joker Arceus
 `arceus-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/36d33aa6-2fd8-443c-9b25-9196bcd4e2ce/sold, https://alt.xyz/itm/cbaac227-5fa4-4970-ad5d-871fd533a9a8/sold
