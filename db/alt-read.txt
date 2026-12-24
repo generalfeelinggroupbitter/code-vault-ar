@@ -13840,3 +13840,5 @@ darkrai-japanese-ultra-holo-31 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (
 gardevoir-spirit-link-japanese-best-reverse-holo-128 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 9 grades
 m-lucario-ex-japanese-best-of-63 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 13 grades
 espeon-ex-japanese-best-of-45 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
+flareon-japanese-best-of-reverse-holo-10 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 13 grades
+crobat-break-star-promo-xy181 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 17 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571633 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571689 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114896,11 +114896,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-27 at $130
 
 ## 2017 Black Star Promos - XY English Arcanine Break Evolution Box Crobat Break #XY181
-`crobat-break-star-promo-xy181` · checked 2026-12-24 · https://alt.xyz/itm/a11eb488-00d4-40f3-aaa6-f408ed022964/sold
+`crobat-break-star-promo-xy181` · checked 2026-12-25 · https://alt.xyz/itm/a11eb488-00d4-40f3-aaa6-f408ed022964/sold, https://alt.xyz/itm/88d5719b-de19-4421-b831-376e041831fb/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-19 at $332
-- **PSA 8**: 1 sale, newest 2026-11-02 at $63
-- **CGC 9**: 1 sale, newest 2026-10-05 at $98
+- **PSA 9**: 4 sales, newest 2026-12-19 at $332
+- **PSA 8**: 6 sales, newest 2026-11-02 at $63
+- **PSA 7**: 3 sales, newest 2026-12-24 at $40
+- **PSA 6**: 4 sales, newest 2026-08-02 at $17
+- **CGC 9**: 5 sales, newest 2026-12-13 at $22
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $16
 
 ## 2017 Black Star Promos - XY English Holo Magearna Mythical Collection Manaphy #XY190
 `manaphy-star-promo-holo-xy190` · checked 2026-12-24 · https://alt.xyz/itm/faaade0e-9fb7-4baa-a33a-503b402d90f0/sold
@@ -115108,11 +115111,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-20 at $94
 
 ## 2017 Pokémon Best of XY Japanese Reverse Foil Flareon #010
-`flareon-japanese-best-of-reverse-holo-10` · checked 2026-12-24 · https://alt.xyz/itm/68c83766-a308-4416-92f6-f94af4ae660d/sold
+`flareon-japanese-best-of-reverse-holo-10` · checked 2026-12-25 · https://alt.xyz/itm/68c83766-a308-4416-92f6-f94af4ae660d/sold, https://alt.xyz/itm/abc5aa0f-45d1-4769-a8a2-b1fbbb28feaf/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $172
-- **PSA 7**: 1 sale, newest 2026-11-24 at $199
-- **CGC 10**: 1 sale, newest 2026-12-15 at $255
+- **PSA 9**: 16 sales, newest 2026-11-22 at $22
+- **PSA 8**: 5 sales, newest 2026-12-04 at $19
+- **PSA 7**: 2 sales, newest 2026-11-24 at $199
+- **CGC 10**: 8 sales, newest 2026-12-15 at $255
+- **CGC 9**: 2 sales, newest 2025-10-12 at $7
+- **CGC Pristine 10**: 5 sales, newest 2026-12-15 at $50
 
 ## 2017 Pokémon Black Star Promo Shining Legends Pin Collection Holo Pikachu #SM76
 `pikachu-star-shining-legends-pin-collection-promo-holo-sm76` · checked 2026-12-24 · https://alt.xyz/itm/2056a879-5324-4dd8-ac48-06aa13831474/sold, https://alt.xyz/itm/c08e4e65-fdfd-4e5d-b253-7070b903add6/sold
