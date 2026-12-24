@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555115 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555186 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103375,9 +103375,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-22 at $66
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese June Roselia
-`roselia-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/a839b847-032b-4b99-a373-199c2b559ecc/sold
+`roselia-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/a839b847-032b-4b99-a373-199c2b559ecc/sold, https://alt.xyz/itm/7922c478-0fc9-4ac0-a8f7-802c16cf764d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $51
+- **PSA 10**: 16 sales, newest 2026-12-22 at $32
+- **PSA 9**: 6 sales, newest 2026-05-31 at $70
+- **PSA 8**: 1 sale, newest 2026-01-11 at $29
+- **PSA 5**: 1 sale, newest 2026-10-18 at $34
+- **CGC 10**: 4 sales, newest 2026-10-13 at $43
+- **CGC 9**: 2 sales, newest 2025-10-01 at $20
+- **CGC 8**: 1 sale, newest 2025-08-24 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $36
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese October Deerling
 `deerling-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/56375c25-99d1-4c3d-8b9a-a4eb410e7e7e/sold, https://alt.xyz/itm/3f0dd384-3b7e-4bf1-bb61-c0f0b1fb7161/sold
@@ -103419,9 +103426,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-09-28 at $210
 
 ## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Flabébé #21
-`flabebe-japanese-pok-kyun-collection-cp3-1st-edition-holo-21` · checked 2026-12-24 · https://alt.xyz/itm/b23b96b0-90ad-481d-9e91-214988badcc4/sold
+`flabebe-japanese-pok-kyun-collection-cp3-1st-edition-holo-21` · checked 2026-12-24 · https://alt.xyz/itm/b23b96b0-90ad-481d-9e91-214988badcc4/sold, https://alt.xyz/itm/05f8bd60-f15c-4d91-957d-e1f8bbb78c4d/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $66
+- **PSA 10**: 16 sales, newest 2026-12-14 at $65
+- **PSA 9**: 7 sales, newest 2026-10-28 at $70
+- **PSA 8**: 4 sales, newest 2026-02-13 at $15
+- **CGC 10**: 7 sales, newest 2026-05-17 at $19
+- **CGC 9.5**: 2 sales, newest 2026-05-17 at $14
+- **CGC 9**: 3 sales, newest 2026-09-26 at $9
+- **BGS 9.5**: 1 sale, newest 2022-06-20 at $15
+- **CGC Pristine 10**: 3 sales, newest 2026-04-26 at $24
 
 ## 2016 Pok^Kyun Collection - Cp3 Japanese 1st Edition Holo Snorunt #8
 `snorunt-japanese-pok-kyun-collection-cp3-1st-edition-holo-8` · checked 2026-12-23 · https://alt.xyz/itm/dc400017-1d55-4eeb-adb4-9ebebf93871f/sold, https://alt.xyz/itm/af669204-412f-4c17-9157-3ae1252670d3/sold

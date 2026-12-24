@@ -13552,3 +13552,5 @@ white-kyurem-jp-break-dream-shine-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-2
 yveltal-japanese-break-mythical-legendary-dream-shine-collection-25 | MACHINE-FAIL | 2026-12-24 | no exact match in Alt search; Alt showed: 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Yveltal #025
 riolu-japanese-card-game-break-zygarde-ex-perfect-battle-deck-4 | MACHINE-FAIL | 2026-12-24 | no exact match in Alt search; Alt showed: nothing
 wobbuffet-japanese-break-premium-champion-pack-54 | MACHINE-FAIL | 2026-12-24 | no exact match in Alt search; Alt showed: nothing
+roselia-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 10 grades
+flabebe-japanese-pok-kyun-collection-cp3-1st-edition-holo-21 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 14 grades
