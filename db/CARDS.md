@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 560417 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 560468 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114591,10 +114591,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-07 at $417
 
 ## 2017 Best of XY Japanese Shaymin Ex #188
-`shaymin-ex-japanese-best-of-188` · checked 2026-12-24 · https://alt.xyz/itm/5d812999-1db9-42fb-9be8-63779f8cbf57/sold
+`shaymin-ex-japanese-best-of-188` · checked 2026-12-24 · https://alt.xyz/itm/5d812999-1db9-42fb-9be8-63779f8cbf57/sold, https://alt.xyz/itm/805ff790-88a4-48e9-89e0-0f5395e77fca/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-29 at $1,850
+- **PSA 10**: 12 sales, newest 2026-11-29 at $1,850
+- **PSA 9**: 14 sales, newest 2026-08-12 at $725
+- **PSA 8**: 6 sales, newest 2026-09-07 at $562
+- **PSA 7**: 1 sale, newest 2022-12-04 at $56
+- **PSA 5**: 1 sale, newest 2026-09-06 at $374
+- **CGC 10**: 3 sales, newest 2026-06-30 at $600
 - **CGC 9**: 1 sale, newest 2026-10-18 at $360
+- **CGC 8.5**: 2 sales, newest 2026-03-01 at $288
+- **CGC Pristine 10**: 4 sales, newest 2026-03-25 at $1,400
+- **PSA Authentic**: 1 sale, newest 2025-01-24 at $1,200
 
 ## 2017 Best of XY Japanese Zygarde Ex #177
 `zygarde-ex-japanese-best-of-177` · checked 2026-12-24 · https://alt.xyz/itm/d1346449-31a3-41e1-a62c-f2f3693c7784/sold
@@ -116243,11 +116251,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-01 at $52
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Reverse Holo Darkrai #87
-`darkrai-burning-shadows-reverse-holo-87` · checked 2026-12-24 · https://alt.xyz/itm/14c54e3d-3b15-4f59-9755-aaf43281df91/sold, https://alt.xyz/itm/878d9de0-2ae2-417d-83c9-dee40015bca2/sold
+`darkrai-burning-shadows-reverse-holo-87` · checked 2026-12-24 · https://alt.xyz/itm/14c54e3d-3b15-4f59-9755-aaf43281df91/sold, https://alt.xyz/itm/878d9de0-2ae2-417d-83c9-dee40015bca2/sold, https://alt.xyz/itm/36b74421-9b25-49c3-b5d7-3165d71753fb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $2,520
-- **PSA 9**: 1 sale, newest 2026-11-11 at $200
-- **CGC 10**: 1 sale, newest 2026-12-13 at $132
+- **PSA 10**: 9 sales, newest 2026-08-21 at $499
+- **PSA 9**: 8 sales, newest 2026-11-11 at $200
+- **PSA 8**: 3 sales, newest 2026-06-22 at $19
+- **CGC 10**: 3 sales, newest 2026-12-13 at $132
+- **CGC 9.5**: 1 sale, newest 2024-09-15 at $6
+- **CGC 9**: 1 sale, newest 2026-12-13 at $10
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $8
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Reverse Holo Gyarados #33
 `gyarados-burning-shadows-reverse-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/5deaaaa3-a24e-4b30-b247-75168f82c6f6/sold
