@@ -13996,3 +13996,5 @@ glaceon-gx-japanese-11 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 m
 jynx-japanese-shining-legends-39 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
 darkrai-japanese-to-have-seen-battle-rainbow-holo-34 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 11 grades
 darkrai-ex-japanese-best-of-72 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 15 grades
+reverse-valley-japanese-best-reverse-holo-161 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 9 grades
+buzzwole-gx-star-promo-sm69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577816 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577843 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114779,9 +114779,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $600
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Reverse Valley #161
-`reverse-valley-japanese-best-reverse-holo-161` · checked 2026-12-24 · https://alt.xyz/itm/c0661841-9452-494c-85a3-fe7dc5dcd166/sold
+`reverse-valley-japanese-best-reverse-holo-161` · checked 2026-12-25 · https://alt.xyz/itm/c0661841-9452-494c-85a3-fe7dc5dcd166/sold, https://alt.xyz/itm/5af0f57a-6973-4f45-b0b9-ca0b7effebb0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-06 at $110
+- **PSA 10**: 13 sales, newest 2026-11-06 at $130
+- **PSA 9**: 10 sales, newest 2026-12-20 at $11
+- **PSA 8**: 1 sale, newest 2024-03-03 at $8
+- **PSA 6**: 2 sales, newest 2026-08-27 at $20
+- **CGC 10**: 1 sale, newest 2024-12-20 at $14
+- **BGS 9.5**: 1 sale, newest 2026-06-21 at $46
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Sceptile Spirit Link #130
 `sceptile-spirit-link-japanese-best-reverse-holo-130` · checked 2026-12-25 · https://alt.xyz/itm/67511421-5a2b-407f-ba05-0431be26308f/sold, https://alt.xyz/itm/b8014c96-31aa-47e0-a581-4c9d6be20065/sold
@@ -114958,10 +114963,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-26 at $90
 
 ## 2017 Black Star Promos - Sun & Moon English Ultra Beasts Gx Premium Collection Buzzwole Gx #SM69
-`buzzwole-gx-star-promo-sm69` · checked 2026-12-24 · https://alt.xyz/itm/3b1a4d70-8033-4935-99b4-82a1b42f290a/sold
+`buzzwole-gx-star-promo-sm69` · checked 2026-12-25 · https://alt.xyz/itm/3b1a4d70-8033-4935-99b4-82a1b42f290a/sold, https://alt.xyz/itm/34a075b8-3afe-40d2-b8a1-86bffe3c8111/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-16 at $88
-- **PSA 9**: 1 sale, newest 2026-11-27 at $130
+- **PSA 8**: 2 sales, newest 2026-12-23 at $32
+- **PSA 5**: 1 sale, newest 2023-01-30 at $35
 
 ## 2017 Black Star Promos - XY English Arcanine Break Evolution Box Crobat Break #XY181
 `crobat-break-star-promo-xy181` · checked 2026-12-25 · https://alt.xyz/itm/a11eb488-00d4-40f3-aaa6-f408ed022964/sold, https://alt.xyz/itm/88d5719b-de19-4421-b831-376e041831fb/sold
