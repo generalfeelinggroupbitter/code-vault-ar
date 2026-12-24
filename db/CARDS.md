@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569662 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569763 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115678,10 +115678,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-21 at $84
 
 ## 2017 Pokémon Shining Legends Japanese Holo Entei Gx #78
-`entei-gx-japanese-shining-legends-holo-78` · checked 2026-12-24 · https://alt.xyz/itm/3632ea0a-2d1c-4ebf-a9dc-ed88181424da/sold
+`entei-gx-japanese-shining-legends-holo-78` · checked 2026-12-25 · https://alt.xyz/itm/3632ea0a-2d1c-4ebf-a9dc-ed88181424da/sold, https://alt.xyz/itm/e1a4956b-ddea-4114-96b3-34d2e50048ba/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-20 at $432
-- **PSA 9**: 2 sales, newest 2026-11-18 at $115
+- **PSA 10**: 16 sales, newest 2026-09-05 at $360
+- **PSA 9**: 6 sales, newest 2026-11-18 at $115
+- **CGC 10**: 2 sales, newest 2026-01-07 at $100
+- **CGC 9**: 2 sales, newest 2025-07-11 at $24
+- **BGS Black Label 10**: 1 sale, newest 2026-09-13 at $1,830
 
 ## 2017 Pokémon Shining Legends Japanese Holo Latios #42
 `latios-japanese-shining-legends-holo-42` · checked 2026-12-24 · https://alt.xyz/itm/f5d37584-33ce-4f45-a943-b92c1568833c/sold
@@ -119159,9 +119162,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-29 at $136
 
 ## 2017 Pokémon Sun and Moon Solgaleo Gx #143
-`solgaleo-gx-143` · checked 2026-12-24 · https://alt.xyz/itm/0fa34121-1deb-41b3-bfbb-093e41719ded/sold
+`solgaleo-gx-143` · checked 2026-12-25 · https://alt.xyz/itm/0fa34121-1deb-41b3-bfbb-093e41719ded/sold, https://alt.xyz/itm/e30656e5-d536-43ff-9cd0-1fd7a39147d5/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-09 at $196
+- **PSA 10**: 16 sales, newest 2026-12-09 at $196
+- **PSA 9**: 15 sales, newest 2026-10-17 at $46
+- **PSA 8**: 15 sales, newest 2026-11-28 at $30
+- **PSA 7**: 7 sales, newest 2026-11-28 at $23
+- **PSA 6**: 1 sale, newest 2026-04-07 at $13
+- **PSA 5**: 2 sales, newest 2026-12-22 at $16
+- **CGC 10**: 5 sales, newest 2026-07-12 at $30
+- **CGC 9.5**: 1 sale, newest 2025-10-20 at $17
+- **CGC 9**: 7 sales, newest 2026-11-26 at $20
+- **CGC 8.5**: 6 sales, newest 2026-12-14 at $22
+- **CGC 8**: 1 sale, newest 2026-10-25 at $7
+- **BGS 9.5**: 1 sale, newest 2022-08-06 at $27
+- **CGC Authentic**: 7 sales, newest 2026-08-23 at $8
+- **CGC Pristine 10**: 1 sale, newest 2024-08-01 at $80
 
 ## 2017 Pokémon Sun and Moon Solgaleo Gx #155
 `solgaleo-gx-155` · checked 2026-12-25 · https://alt.xyz/itm/270205b5-dda8-42f4-a1fc-cdc5d7fb4005/sold, https://alt.xyz/itm/355d7741-fe54-4cb1-a021-fe2c47e58dcc/sold
