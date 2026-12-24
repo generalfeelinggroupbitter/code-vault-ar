@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573144 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573219 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117830,9 +117830,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-20 at $234
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Lycanroc Gx #156
-`lycanroc-gx-guardians-rising-156` · checked 2026-12-24 · https://alt.xyz/itm/0f21e9f1-5b98-4c46-8841-b17b92345f5f/sold
+`lycanroc-gx-guardians-rising-156` · checked 2026-12-25 · https://alt.xyz/itm/0f21e9f1-5b98-4c46-8841-b17b92345f5f/sold, https://alt.xyz/itm/8ae3290d-0318-46b1-a6d7-69aaf47d0b4e/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-22 at $299
+- **PSA 10**: 16 sales, newest 2026-12-02 at $275
+- **PSA 9**: 16 sales, newest 2026-10-15 at $50
+- **PSA 8**: 11 sales, newest 2026-07-12 at $24
+- **PSA 7**: 2 sales, newest 2026-06-07 at $34
+- **PSA 6**: 3 sales, newest 2025-12-21 at $4
+- **PSA 5**: 1 sale, newest 2022-11-24 at $5
+- **CGC 10**: 1 sale, newest 2025-03-30 at $110
+- **CGC 8.5**: 1 sale, newest 2026-03-03 at $17
+- **CGC 8**: 1 sale, newest 2026-07-09 at $15
+- **BGS 8**: 2 sales, newest 2025-07-06 at $16
+- **CGC 6**: 1 sale, newest 2025-02-19 at $7
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Sylveon Gx #158
 `sylveon-gx-guardians-rising-158` · checked 2026-12-24 · https://alt.xyz/itm/ee35043a-70fa-4971-a14b-6355065ffdf2/sold, https://alt.xyz/itm/d0552597-1e34-4aac-8a1e-ef1d8a29f545/sold
@@ -119654,9 +119664,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 2 sales, newest 2025-07-06 at $12
 
 ## 2017 Pokémon Sun and Moon Solgaleo Gx #89
-`solgaleo-gx-89` · checked 2026-12-24 · https://alt.xyz/itm/851307e0-f66e-4f01-9ff3-6ce2288ec6aa/sold
+`solgaleo-gx-89` · checked 2026-12-25 · https://alt.xyz/itm/851307e0-f66e-4f01-9ff3-6ce2288ec6aa/sold, https://alt.xyz/itm/e2260921-f066-4b98-99ed-234a1e203299/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $299
+- **PSA 10**: 5 sales, newest 2026-12-23 at $99
+- **PSA 9**: 1 sale, newest 2026-12-17 at $27
+- **CGC 10**: 10 sales, newest 2026-12-13 at $16
+- **CGC 9.5**: 1 sale, newest 2026-11-29 at $8
+- **CGC 9**: 1 sale, newest 2026-12-13 at $6
+- **CGC Pristine 10**: 12 sales, newest 2026-12-19 at $30
 
 ## 2017 Pokémon Sun and Moon Sparkling Silvally Get Campaign Silvally Gx #122SMP
 `silvally-gx-sparkling-get-campaign-122` · checked 2026-12-24 · https://alt.xyz/itm/f4c1016a-8f9f-4c5c-94ba-8b28cc151ed3/sold

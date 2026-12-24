@@ -13877,3 +13877,5 @@ rayquaza-high-class-pack-gx-battle-boost-84 | ONEREAD-DONE | 2026-12-25 | replac
 lampent-reverse-foil-japanese-best-of-reverse-holo-52 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 4 grades
 machamp-gx-64 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 27 grades
 m-manectric-ex-japanese-best-of-174 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 14 grades
+lycanroc-gx-guardians-rising-156 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 22 grades
+solgaleo-gx-89 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
