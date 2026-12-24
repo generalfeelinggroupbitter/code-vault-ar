@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 557722 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 557850 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116364,11 +116364,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-12-20 at $105
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Pikachu #30
-`pikachu-crimson-invasion-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/41938d35-f2dc-476a-a5c4-2a3e99e384fa/sold
+`pikachu-crimson-invasion-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/41938d35-f2dc-476a-a5c4-2a3e99e384fa/sold, https://alt.xyz/itm/218ad76f-44a2-40ae-b52c-a9bca2c424ff/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $5,000
-- **PSA 9**: 3 sales, newest 2026-12-03 at $199
-- **PSA 8**: 5 sales, newest 2026-12-20 at $62
+- **PSA 10**: 15 sales, newest 2026-11-24 at $5,000
+- **PSA 9**: 16 sales, newest 2026-12-03 at $199
+- **PSA 8**: 16 sales, newest 2026-12-20 at $62
+- **PSA 7**: 7 sales, newest 2026-12-01 at $30
+- **PSA 6**: 3 sales, newest 2026-10-17 at $34
+- **CGC 10**: 3 sales, newest 2025-03-02 at $37
+- **CGC 9**: 5 sales, newest 2026-12-03 at $21
+- **CGC 8.5**: 2 sales, newest 2026-06-19 at $28
+- **CGC 8**: 1 sale, newest 2026-07-25 at $25
+- **BGS 8.5**: 1 sale, newest 2023-10-27 at $6
+- **CGC 7.5**: 3 sales, newest 2026-11-10 at $11
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Secret Guzzlord Gx #116
 `guzzlord-gx-crimson-invasion-116` · checked 2026-12-24 · https://alt.xyz/itm/ae4458c7-bdd2-457e-b4a7-c97a6ce18fc4/sold
@@ -117030,17 +117038,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-01 at $600
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Mega Campaign Poncho Wearing Eevee #141
-`poncho-wearing-eevee-japanese-promo-141` · checked 2026-12-24 · https://alt.xyz/itm/d4a49559-df86-4cb6-a049-e32172a19213/sold
+`poncho-wearing-eevee-japanese-promo-141` · checked 2026-12-24 · https://alt.xyz/itm/d4a49559-df86-4cb6-a049-e32172a19213/sold, https://alt.xyz/itm/03599cab-963e-4504-827b-06705f52ad6d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $5,600
+- **PSA 10**: 14 sales, newest 2026-12-17 at $5,600
 - **PSA 9**: 16 sales, newest 2026-12-19 at $1,350
-- **PSA 8**: 6 sales, newest 2026-11-24 at $663
-- **PSA 7**: 1 sale, newest 2026-12-11 at $585
-- **PSA 6**: 1 sale, newest 2026-11-08 at $720
-- **PSA 5**: 1 sale, newest 2026-12-17 at $530
-- **PSA 2**: 1 sale, newest 2026-10-05 at $795
-- **CGC 10**: 4 sales, newest 2026-12-13 at $1,037
-- **CGC 9**: 1 sale, newest 2026-11-22 at $1,735
+- **PSA 8**: 15 sales, newest 2026-11-24 at $663
+- **PSA 7**: 4 sales, newest 2026-12-11 at $585
+- **PSA 6**: 6 sales, newest 2026-11-08 at $720
+- **PSA 5**: 4 sales, newest 2026-12-17 at $530
+- **PSA 4**: 2 sales, newest 2025-12-15 at $300
+- **PSA 2**: 2 sales, newest 2026-10-05 at $795
+- **PSA 1**: 2 sales, newest 2026-08-08 at $760
+- **CGC 10**: 11 sales, newest 2026-12-13 at $1,037
+- **CGC 9.5**: 2 sales, newest 2026-03-15 at $990
+- **CGC 9**: 5 sales, newest 2026-11-22 at $1,735
+- **CGC 8.5**: 4 sales, newest 2026-08-16 at $990
+- **CGC 8**: 3 sales, newest 2026-05-05 at $1,200
+- **CGC 7**: 1 sale, newest 2023-11-24 at $172
+- **BGS 10**: 1 sale, newest 2026-03-23 at $6,500
+- **BGS 9.5**: 11 sales, newest 2026-05-06 at $1,446
+- **BGS 9**: 2 sales, newest 2023-08-27 at $372
+- **BGS Authentic**: 2 sales, newest 2025-08-28 at $1,394
+- **CGC 4.5**: 1 sale, newest 2025-03-03 at $185
+- **CGC Pristine 10**: 5 sales, newest 2026-08-30 at $5,040
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Pokémon Card Friendly Shop Pikachu #179SMP
 `pikachu-japanese-promo-179` · checked 2026-12-24 · https://alt.xyz/itm/d880fd1f-28e8-4801-8a3c-e6c577c4427f/sold

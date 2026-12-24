@@ -13594,3 +13594,5 @@ latios-star-shining-legends-collector-chest-promo-sm88 | ONEREAD-DONE | 2026-12-
 charizard-gx-burning-shadows-150 | ONEREAD-DONE | 2026-12-24 | replaced 82 sales (last 12 months + Alt's span per grade) with 316 from Alt; pop 49 grades
 rayquaza-guardians-rising-reverse-holo-106 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 22 grades
 dragonite-cosmos-mini-pack-blister-cosmos-holo-96 | ONEREAD-DONE | 2026-12-24 | replaced 47 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 22 grades
+pikachu-crimson-invasion-reverse-holo-30 | ONEREAD-DONE | 2026-12-24 | replaced 10 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 21 grades
+poncho-wearing-eevee-japanese-promo-141 | ONEREAD-DONE | 2026-12-24 | replaced 47 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 34 grades
