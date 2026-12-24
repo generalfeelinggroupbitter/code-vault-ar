@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571689 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571742 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115106,9 +115106,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-16 at $80
 
 ## 2017 Pokémon Best of XY Japanese Mewtwo Ex #43
-`mewtwo-ex-japanese-best-of-43` · checked 2026-12-24 · https://alt.xyz/itm/3a3e64ee-5f2c-41c4-a930-0d43a18f951f/sold
+`mewtwo-ex-japanese-best-of-43` · checked 2026-12-25 · https://alt.xyz/itm/3a3e64ee-5f2c-41c4-a930-0d43a18f951f/sold, https://alt.xyz/itm/c953254a-c405-4422-aa50-96bb63919d44/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $94
+- **PSA 10**: 16 sales, newest 2026-12-20 at $94
+- **PSA 9**: 5 sales, newest 2026-09-21 at $75
+- **PSA 8**: 1 sale, newest 2023-04-04 at $14
+- **PSA 5**: 1 sale, newest 2024-01-03 at $13
+- **CGC 8.5**: 1 sale, newest 2026-05-23 at $21
+- **CGC Pristine 10**: 5 sales, newest 2026-12-14 at $118
 
 ## 2017 Pokémon Best of XY Japanese Reverse Foil Flareon #010
 `flareon-japanese-best-of-reverse-holo-10` · checked 2026-12-25 · https://alt.xyz/itm/68c83766-a308-4416-92f6-f94af4ae660d/sold, https://alt.xyz/itm/abc5aa0f-45d1-4769-a8a2-b1fbbb28feaf/sold
@@ -120469,9 +120474,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2025-11-04 at $455
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Wobbuffet #008
-`wobbuffet-japanese-ash-vs-team-rocket-deck-kit-8` · checked 2026-12-24 · https://alt.xyz/itm/7d8e97f3-2976-4e2e-8642-4b2c5226c710/sold
+`wobbuffet-japanese-ash-vs-team-rocket-deck-kit-8` · checked 2026-12-25 · https://alt.xyz/itm/7d8e97f3-2976-4e2e-8642-4b2c5226c710/sold, https://alt.xyz/itm/13409e69-0fef-4406-b8fd-cbe27f8fe802/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-28 at $200
+- **PSA 10**: 16 sales, newest 2026-11-28 at $200
+- **PSA 9**: 10 sales, newest 2026-07-19 at $62
+- **PSA 8**: 1 sale, newest 2023-10-15 at $16
+- **PSA 7**: 1 sale, newest 2025-05-20 at $18
+- **CGC 10**: 4 sales, newest 2026-04-01 at $71
+- **BGS 7**: 1 sale, newest 2025-11-14 at $41
+- **CGC Pristine 10**: 6 sales, newest 2026-06-21 at $168
 
 ## 2017 Sun and Moon Shining Legends Strength Expansion Pack Shining Rayquaza #57
 `shining-rayquaza-legends-strength-expansion-pack-57` · checked 2026-12-25 · https://alt.xyz/itm/8e486bd6-fa9a-41e0-a95b-2c3e1919b278/sold, https://alt.xyz/itm/1fa2ae23-3077-4088-9886-51d96c191319/sold
