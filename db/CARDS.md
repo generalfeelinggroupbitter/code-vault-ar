@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556474 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556626 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117936,17 +117936,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 3 sales, newest 2025-05-06 at $220
 
 ## 2017 Pokémon XY Black Star Promo Premium Trainer XY Collection Jirachi #XY67a
-`jirachi-star-promo-xy67a` · checked 2026-12-24 · https://alt.xyz/itm/a2a41b91-c8e5-4711-8497-c8379e33d046/sold
+`jirachi-star-promo-xy67a` · checked 2026-12-24 · https://alt.xyz/itm/a2a41b91-c8e5-4711-8497-c8379e33d046/sold, https://alt.xyz/itm/e50832a5-f83e-4547-9de5-5cf2cbb2b23a/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $10,022
-- **PSA 9**: 11 sales, newest 2026-11-23 at $800
-- **PSA 8**: 16 sales, newest 2026-12-20 at $276
-- **PSA 7**: 6 sales, newest 2026-12-13 at $238
-- **PSA 6**: 4 sales, newest 2026-12-22 at $191
+- **PSA 10**: 15 sales, newest 2026-12-03 at $10,022
+- **PSA 9**: 15 sales, newest 2026-11-23 at $800
+- **PSA 8**: 12 sales, newest 2026-12-20 at $355
+- **PSA 7**: 16 sales, newest 2026-12-23 at $233
+- **PSA 6**: 16 sales, newest 2026-12-22 at $191
 - **PSA 5**: 1 sale, newest 2026-10-02 at $185
-- **CGC 9**: 2 sales, newest 2026-12-03 at $312
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $256
-- **CGC 8**: 1 sale, newest 2026-10-21 at $230
+- **PSA 4**: 2 sales, newest 2026-08-14 at $200
+- **PSA 2**: 2 sales, newest 2026-04-05 at $125
+- **PSA 1**: 1 sale, newest 2026-02-19 at $630
+- **CGC 10**: 1 sale, newest 2025-05-20 at $400
+- **CGC 9.5**: 2 sales, newest 2025-05-02 at $125
+- **CGC 9**: 13 sales, newest 2026-12-03 at $312
+- **CGC 8.5**: 13 sales, newest 2026-11-16 at $256
+- **CGC 8**: 3 sales, newest 2026-10-21 at $230
+- **CGC 7**: 2 sales, newest 2026-09-22 at $299
+- **BGS 9**: 4 sales, newest 2026-07-19 at $775
+- **BGS 8.5**: 2 sales, newest 2026-07-04 at $200
+- **CGC 6.5**: 1 sale, newest 2026-06-13 at $170
+- **CGC 7.5**: 2 sales, newest 2026-07-03 at $240
+- **PSA 8.5**: 2 sales, newest 2026-07-01 at $409
+- **SGC 10**: 1 sale, newest 2024-06-16 at $149
+- **SGC 8**: 1 sale, newest 2025-02-04 at $69
+- **SGC 9.5**: 1 sale, newest 2023-12-08 at $30
+- **TAG 7**: 1 sale, newest 2026-05-21 at $127
 
 ## 2017 Pokémon XY Black Star Promo Premium Trainer's XY Collection Alternate Art M Sharpedo Ex #XY200a
 `m-sharpedo-ex-star-promo-xy200a` · checked 2026-12-24 · https://alt.xyz/itm/34284230-3449-4440-b478-c01f733eed8c/sold
@@ -117968,14 +117983,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-14 at $64
 
 ## 2017 Pokémon XY Black Star Promo Volcanion Mythical Collection Darkrai #XY194
-`darkrai-star-volcanion-mythical-collection-promo-xy194` · checked 2026-12-24 · https://alt.xyz/itm/ab5c947d-274a-4691-a4af-77a9ebd61fa5/sold
+`darkrai-star-volcanion-mythical-collection-promo-xy194` · checked 2026-12-24 · https://alt.xyz/itm/ab5c947d-274a-4691-a4af-77a9ebd61fa5/sold, https://alt.xyz/itm/c68cb456-3d6b-4240-b13f-5f4a3c677c64/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $18,150
-- **PSA 9**: 6 sales, newest 2026-12-16 at $790
-- **PSA 8**: 6 sales, newest 2026-12-13 at $133
-- **PSA 7**: 2 sales, newest 2026-10-09 at $70
-- **PSA 5**: 1 sale, newest 2026-12-12 at $75
-- **CGC 8.5**: 1 sale, newest 2026-10-27 at $53
+- **PSA 10**: 9 sales, newest 2026-12-03 at $18,150
+- **PSA 9**: 16 sales, newest 2026-12-16 at $790
+- **PSA 8**: 16 sales, newest 2026-12-13 at $133
+- **PSA 7**: 8 sales, newest 2026-10-09 at $70
+- **PSA 6**: 1 sale, newest 2026-11-06 at $41
+- **PSA 5**: 2 sales, newest 2026-12-12 at $75
+- **CGC 10**: 3 sales, newest 2025-06-22 at $42
+- **CGC 9**: 2 sales, newest 2026-08-02 at $53
+- **CGC 8.5**: 4 sales, newest 2026-10-27 at $53
+- **CGC 8**: 6 sales, newest 2026-08-30 at $11
+- **CGC 7**: 2 sales, newest 2026-05-24 at $12
+- **CGC 6**: 2 sales, newest 2026-12-13 at $18
+- **CGC 6.5**: 4 sales, newest 2026-11-01 at $17
+- **CGC 7.5**: 2 sales, newest 2026-08-09 at $25
+- **CGC Authentic**: 9 sales, newest 2026-07-26 at $13
 
 ## 2017 Pokémon XY Black Star Promo Volcanion Mythical Collection Volcanion #XY185
 `volcanion-star-promo-xy185` · checked 2026-12-24 · https://alt.xyz/itm/e73bc13e-d2ea-43d8-89c2-7ad057521812/sold
