@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574402 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574454 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115142,10 +115142,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-05 at $123
 
 ## 2017 Pokémon Best of XY Japanese Jolteon Ex #32
-`jolteon-ex-japanese-best-of-32` · checked 2026-12-24 · https://alt.xyz/itm/0b46c898-ea8c-4ff3-a3a0-485e9aaad035/sold
+`jolteon-ex-japanese-best-of-32` · checked 2026-12-25 · https://alt.xyz/itm/0b46c898-ea8c-4ff3-a3a0-485e9aaad035/sold, https://alt.xyz/itm/c113c4d6-fa43-47b2-93c5-aa877cb1ec30/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-21 at $129
-- **PSA 9**: 1 sale, newest 2026-10-15 at $55
+- **PSA 10**: 16 sales, newest 2026-11-17 at $118
+- **PSA 9**: 14 sales, newest 2026-12-06 at $35
+- **PSA 8**: 2 sales, newest 2025-02-14 at $10
+- **PSA 7**: 2 sales, newest 2026-07-19 at $29
+- **CGC 10**: 1 sale, newest 2026-10-06 at $26
+- **CGC 9.5**: 2 sales, newest 2025-11-26 at $19
+- **CGC 9**: 1 sale, newest 2026-08-14 at $60
+- **BGS 10**: 1 sale, newest 2025-02-11 at $59
+- **BGS 9.5**: 1 sale, newest 2025-08-01 at $58
+- **CGC Authentic**: 1 sale, newest 2025-10-12 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-12-16 at $82
 
 ## 2017 Pokémon Best of XY Japanese M Manectric Ex #174
 `m-manectric-ex-japanese-best-of-174` · checked 2026-12-25 · https://alt.xyz/itm/8220c1ea-31ca-4beb-9438-ae0da33f4830/sold, https://alt.xyz/itm/a6bb4020-3634-4926-9ff6-c8573071cc08/sold
@@ -115648,9 +115657,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-01-23 at $44
 
 ## 2017 Pokémon Japanese the Best of XY Pikachu #29
-`pikachu-japanese-best-of-29` · checked 2026-12-24 · https://alt.xyz/itm/1ba34f73-bebd-4a27-bf76-3fc3597e065e/sold
+`pikachu-japanese-best-of-29` · checked 2026-12-25 · https://alt.xyz/itm/1ba34f73-bebd-4a27-bf76-3fc3597e065e/sold, https://alt.xyz/itm/dc5ad025-b617-4209-94ec-83f00ab44865/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-20 at $104
+- **PSA 10**: 11 sales, newest 2026-12-20 at $127
+- **PSA 9**: 15 sales, newest 2026-12-22 at $39
+- **PSA 8**: 1 sale, newest 2026-09-17 at $40
+- **PSA 7**: 1 sale, newest 2026-01-29 at $25
+- **PSA 6**: 4 sales, newest 2026-06-21 at $30
 
 ## 2017 Pokémon Japanese the Best of XY Raichu-Reverse #30
 `raichu-reverse-japanese-best-of-reverse-holo-30` · checked 2026-12-25 · https://alt.xyz/itm/137fc999-612a-4ae0-97f3-7ef4db50615f/sold, https://alt.xyz/itm/e4ac831b-166d-48ad-99e4-ebe9bd1d5a66/sold
