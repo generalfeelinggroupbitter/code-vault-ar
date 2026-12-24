@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572026 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572092 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114704,11 +114704,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-08-11 at $154
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Lucario Spirit Link #135
-`lucario-spirit-link-japanese-best-reverse-holo-135` · checked 2026-12-24 · https://alt.xyz/itm/87be4cc1-6c1a-4256-90b7-2e35dfa6c581/sold
+`lucario-spirit-link-japanese-best-reverse-holo-135` · checked 2026-12-25 · https://alt.xyz/itm/87be4cc1-6c1a-4256-90b7-2e35dfa6c581/sold, https://alt.xyz/itm/bc430e0a-b461-48df-b004-240dbc4269b7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-05 at $250
-- **PSA 9**: 2 sales, newest 2026-12-11 at $63
+- **PSA 10**: 16 sales, newest 2026-12-05 at $250
+- **PSA 9**: 9 sales, newest 2026-12-11 at $63
 - **PSA 6**: 1 sale, newest 2026-12-11 at $57
+- **CGC 8**: 1 sale, newest 2026-08-05 at $133
+- **CGC Pristine 10**: 3 sales, newest 2026-06-19 at $325
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Mewtwo Spirit Link #133
 `mewtwo-spirit-link-japanese-best-reverse-holo-133` · checked 2026-12-25 · https://alt.xyz/itm/044a345a-e24c-4cac-a3d5-04f03048fc74/sold, https://alt.xyz/itm/9fd66e12-e14d-481d-8031-e197d5b8a4af/sold
@@ -117840,10 +117842,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 7 sales, newest 2025-11-03 at $160
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Tapu Lele Gx #155
-`tapu-lele-gx-guardians-rising-155` · checked 2026-12-24 · https://alt.xyz/itm/6b466bd8-0875-4c43-8a56-da4ef6118d4f/sold
+`tapu-lele-gx-guardians-rising-155` · checked 2026-12-25 · https://alt.xyz/itm/6b466bd8-0875-4c43-8a56-da4ef6118d4f/sold, https://alt.xyz/itm/4c476f9d-8e6c-4926-a27d-8e5f9a152686/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $252
-- **PSA 9**: 2 sales, newest 2026-11-20 at $90
+- **PSA 10**: 16 sales, newest 2026-11-15 at $320
+- **PSA 9**: 16 sales, newest 2026-11-20 at $90
+- **PSA 8**: 8 sales, newest 2025-11-21 at $30
+- **PSA 7**: 3 sales, newest 2025-05-06 at $10
+- **PSA 6**: 1 sale, newest 2025-06-14 at $10
+- **CGC 10**: 1 sale, newest 2025-11-13 at $60
+- **CGC 8.5**: 1 sale, newest 2024-05-13 at $15
+- **CGC 8**: 1 sale, newest 2026-04-12 at $15
+- **CGC 7**: 1 sale, newest 2026-01-20 at $14
+- **BGS 7**: 1 sale, newest 2025-09-28 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-11-23 at $300
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Tapu Lele Gx #60
 `tapu-lele-gx-guardians-rising-60` · checked 2026-12-24 · https://alt.xyz/itm/47bdc9e4-a1b7-4329-b5c5-574c56bd14a3/sold
