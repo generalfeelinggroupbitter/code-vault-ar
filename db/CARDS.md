@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569307 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569356 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115800,10 +115800,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-04 at $62
 
 ## 2017 Pokémon Sun & Moon Crimson Invasion 2nd Place-Pokémon League Reverse Foil Regigigas #84
-`regigigas-crimson-invasion-reverse-holo-84` · checked 2026-12-24 · https://alt.xyz/itm/a180553f-f3d5-42fe-a627-bacd4bd6d00f/sold, https://alt.xyz/itm/a546958c-0a88-444e-a282-93feeccb8aaa/sold
+`regigigas-crimson-invasion-reverse-holo-84` · checked 2026-12-25 · https://alt.xyz/itm/a180553f-f3d5-42fe-a627-bacd4bd6d00f/sold, https://alt.xyz/itm/a546958c-0a88-444e-a282-93feeccb8aaa/sold, https://alt.xyz/itm/4125ea20-6a18-4683-9eee-e7bf796afaf3/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $490
-- **PSA 9**: 2 sales, newest 2026-11-18 at $140
+- **PSA 10**: 3 sales, newest 2026-10-04 at $66
+- **PSA 9**: 8 sales, newest 2026-11-18 at $140
 
 ## 2017 Pokémon Sun & Moon Sequin-General Mills Mini Packs Eevee #101
 `eevee-101` · checked 2026-12-24 · https://alt.xyz/itm/a9439e36-3ab9-49b8-bb07-77639b2c6517/sold, https://alt.xyz/itm/f361c960-775b-4b1c-bd64-5c2bb5262248/sold, https://alt.xyz/itm/a27abeff-466d-4fa1-b499-f7bbbbd2a395/sold, https://alt.xyz/itm/1c35f8a4-2f8e-4ebb-bf5e-eda948d3fb51/sold
@@ -118762,9 +118762,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-26 at $100
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Yveltal #54
-`yveltal-shining-legends-holo-54` · checked 2026-12-24 · https://alt.xyz/itm/686fc6de-7a5c-4e32-865e-191ecf866305/sold
+`yveltal-shining-legends-holo-54` · checked 2026-12-25 · https://alt.xyz/itm/686fc6de-7a5c-4e32-865e-191ecf866305/sold, https://alt.xyz/itm/2a2b1662-d73c-43f2-97d4-7bb56fe91572/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-07 at $480
+- **PSA 10**: 16 sales, newest 2026-12-07 at $480
+- **PSA 9**: 16 sales, newest 2026-11-15 at $25
+- **PSA 8**: 4 sales, newest 2026-07-12 at $2
+- **PSA 6**: 2 sales, newest 2025-10-25 at $3
+- **CGC 10**: 1 sale, newest 2026-09-14 at $28
+- **CGC 9**: 3 sales, newest 2026-10-23 at $9
+- **CGC 8**: 2 sales, newest 2026-11-08 at $4
+- **BGS 9**: 1 sale, newest 2023-05-01 at $6
+- **PSA 8.5**: 1 sale, newest 2021-09-10 at $27
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Zekrom #35
 `zekrom-shining-legends-holo-35` · checked 2026-12-24 · https://alt.xyz/itm/8c6d8d31-4542-4fd9-8081-9f6a8c4c9dd3/sold

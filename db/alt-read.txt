@@ -13782,3 +13782,5 @@ gardevoir-gx-burning-shadows-93 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (
 charmander-burning-shadows-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
 togedemaru-japanese-ash-vs-team-rocket-deck-kit-6 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
 alolan-ninetales-gx-guardians-rising-132 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 27 grades
+regigigas-crimson-invasion-reverse-holo-84 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades
+yveltal-shining-legends-holo-54 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 16 grades
