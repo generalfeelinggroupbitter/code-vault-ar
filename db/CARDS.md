@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555472 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555572 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104091,9 +104091,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-29 at $131
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Hoppip #3
-`hoppip-japanese-cruel-traitor-1st-edition-3` · checked 2026-12-24 · https://alt.xyz/itm/17efad86-2142-417a-b98d-5d0722077bd0/sold
+`hoppip-japanese-cruel-traitor-1st-edition-3` · checked 2026-12-24 · https://alt.xyz/itm/17efad86-2142-417a-b98d-5d0722077bd0/sold, https://alt.xyz/itm/fd39218c-9c04-4b86-a823-382a19b0f86c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $55
+- **PSA 10**: 8 sales, newest 2026-11-23 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-11-28 at $45
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Hydreigon Break #43
 `hydreigon-break-japanese-cruel-traitor-1st-edition-43` · checked 2026-12-23 · https://alt.xyz/itm/0916f748-505c-497e-a69a-4afe50d6da63/sold, https://alt.xyz/itm/2a473b64-f007-466d-8ebe-0d8301287840/sold
@@ -110403,9 +110404,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-10-19 at $9
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Blastoise Spirit Link #73
-`blastoise-spirit-link-evolutions-reverse-holo-73` · checked 2026-12-24 · https://alt.xyz/itm/3a39fbf7-3ffa-4dd0-9157-bed8b8915452/sold
+`blastoise-spirit-link-evolutions-reverse-holo-73` · checked 2026-12-24 · https://alt.xyz/itm/3a39fbf7-3ffa-4dd0-9157-bed8b8915452/sold, https://alt.xyz/itm/3f36329f-a703-44f8-a81a-7977fec88521/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-01 at $62
+- **PSA 10**: 11 sales, newest 2026-09-06 at $230
+- **PSA 9**: 13 sales, newest 2026-11-01 at $62
+- **PSA 8**: 16 sales, newest 2026-12-23 at $20
+- **PSA 7**: 13 sales, newest 2026-12-03 at $9
+- **PSA 6**: 2 sales, newest 2023-08-02 at $11
+- **PSA 5**: 2 sales, newest 2026-04-29 at $11
+- **CGC 10**: 1 sale, newest 2025-06-07 at $219
+- **CGC 9.5**: 2 sales, newest 2026-12-03 at $125
+- **CGC 9**: 8 sales, newest 2026-10-25 at $8
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $12
+- **CGC 8**: 4 sales, newest 2026-10-25 at $8
+- **CGC 7**: 1 sale, newest 2026-07-12 at $7
+- **BGS 9**: 1 sale, newest 2025-07-01 at $20
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $12
+- **CGC Authentic**: 15 sales, newest 2026-11-02 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $264
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Chansey #70
 `chansey-evolutions-reverse-holo-70` · checked 2026-12-23 · https://alt.xyz/itm/a12bba8e-69c5-4b90-8277-eda8971b6196/sold, https://alt.xyz/itm/ae557043-54f0-4760-a813-f260726a5751/sold

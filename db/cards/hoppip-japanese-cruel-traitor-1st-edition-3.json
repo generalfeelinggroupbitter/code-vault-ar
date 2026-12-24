@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-28",
+   "g": "CGC Pristine 10",
+   "usd": 45,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-23",
    "g": "PSA 10",
    "usd": 55,
@@ -26,9 +32,39 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-10-04",
    "g": "PSA 10",
    "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 33,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 10",
+   "usd": 42,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 38,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -36,8 +72,15 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/17efad86-2142-417a-b98d-5d0722077bd0/sold"
+  "https://alt.xyz/itm/17efad86-2142-417a-b98d-5d0722077bd0/sold",
+  "https://alt.xyz/itm/fd39218c-9c04-4b86-a823-382a19b0f86c/sold"
  ],
  "note": "Era sweep 2016 part 2 ($50-117): new cards from Alt sold listings (90 days), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-24",
+ "pop": [
+  [
+   "PSA 10",
+   11
+  ]
+ ]
 }
