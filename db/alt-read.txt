@@ -13703,3 +13703,5 @@ zygarde-star-promo-holo-sm15 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (las
 ashs-pikachu-japanese-75 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
 raichu-burning-shadows-holo-41 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 19 grades
 entei-gx-shining-legends-71 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 30 grades
+bewear-gx-star-promo-sm34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 5 grades
+mewtwo-gx-shining-legends-72 | ONEREAD-DONE | 2026-12-25 | replaced 42 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 32 grades
