@@ -14020,3 +14020,5 @@ sharpedo-ex-best-70 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 mont
 tapu-koko-ex-japanese-promo-109 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 10 grades
 mewtwo-gx-japanese-shining-legends-40 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 19 grades
 xerneas-break-best-97 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades
+sceptile-ex-best-6 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 9 grades
+magearna-japanese-best-88 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 4 grades

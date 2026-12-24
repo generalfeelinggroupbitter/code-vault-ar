@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578743 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578784 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114904,9 +114904,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $57
 
 ## 2017 Best Pokémon the of XY Sceptile Ex #6
-`sceptile-ex-best-6` · checked 2026-12-24 · https://alt.xyz/itm/f03c8be4-951f-4cc1-99bb-dc2c1bca79fa/sold
+`sceptile-ex-best-6` · checked 2026-12-25 · https://alt.xyz/itm/f03c8be4-951f-4cc1-99bb-dc2c1bca79fa/sold, https://alt.xyz/itm/c2a4895c-fffc-43d5-91a3-06aa6cefa98b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $110
+- **PSA 10**: 15 sales, newest 2026-12-05 at $110
+- **PSA 9**: 2 sales, newest 2026-11-29 at $23
+- **CGC 10**: 2 sales, newest 2026-11-01 at $18
+- **CGC 9.5**: 2 sales, newest 2026-08-11 at $11
+- **CGC 9**: 2 sales, newest 2026-11-29 at $9
+- **CGC Pristine 10**: 8 sales, newest 2026-12-13 at $31
 
 ## 2017 Best Pokémon the of XY Sharpedo Ex #70
 `sharpedo-ex-best-70` · checked 2026-12-25 · https://alt.xyz/itm/634de96f-cf0a-4f10-a204-9a853c21e5fa/sold, https://alt.xyz/itm/71fc1c75-86eb-44b5-bc51-6c4b949338a6/sold
@@ -114968,9 +114973,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-17 at $79
 
 ## 2017 Best the of XY Japanese Magearna #88
-`magearna-japanese-best-88` · checked 2026-12-24 · https://alt.xyz/itm/641181b1-666a-4a38-86cc-987acfd5e668/sold
+`magearna-japanese-best-88` · checked 2026-12-25 · https://alt.xyz/itm/641181b1-666a-4a38-86cc-987acfd5e668/sold, https://alt.xyz/itm/7f15d07f-3e3c-4dcb-9682-c0e2058adb81/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $85
+- **PSA 10**: 11 sales, newest 2026-11-23 at $85
+- **PSA 9**: 2 sales, newest 2026-07-11 at $35
+- **PSA 8**: 1 sale, newest 2026-04-03 at $35
+- **BGS 10**: 1 sale, newest 2025-10-26 at $53
 
 ## 2017 Black Star Promos - Sun & Moon English Cosmos Holo Mimikyu Pin Collection Mimikyu #SM29
 `mimikyu-star-promo-cosmos-holo-sm29` · checked 2026-12-24 · https://alt.xyz/itm/14daa257-1f7c-4d3a-b47e-b57422ec366a/sold, https://alt.xyz/itm/4b08abb6-a9a5-4981-8ac4-8e105093b768/sold
