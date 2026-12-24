@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556841 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556881 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115027,13 +115027,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-08-08 at $20
 
 ## 2017 Pokémon Black Star Promos General Mills Sun and Moon Pikachu #SM86
-`pikachu-star-promo-sm86` · checked 2026-12-24 · https://alt.xyz/itm/dec03e04-9e8f-4334-a806-70156a4a9940/sold, https://alt.xyz/itm/8c15ef24-3621-4e1c-8e9c-be3033d049b3/sold
+`pikachu-star-promo-sm86` · checked 2026-12-24 · https://alt.xyz/itm/dec03e04-9e8f-4334-a806-70156a4a9940/sold, https://alt.xyz/itm/8c15ef24-3621-4e1c-8e9c-be3033d049b3/sold, https://alt.xyz/itm/5ddfb602-ba28-4e09-baee-2e52d00b7ca8/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-21 at $11,000
-- **PSA 9**: 4 sales, newest 2026-10-06 at $700
-- **PSA 8**: 4 sales, newest 2026-12-10 at $400
-- **CGC 9**: 1 sale, newest 2026-12-08 at $130
-- **CGC 8.5**: 1 sale, newest 2026-10-29 at $76
+- **PSA 10**: 3 sales, newest 2026-12-21 at $11,000
+- **PSA 9**: 14 sales, newest 2026-10-06 at $700
+- **PSA 8**: 12 sales, newest 2026-12-10 at $400
+- **PSA 7**: 1 sale, newest 2024-03-25 at $16
+- **PSA 6**: 2 sales, newest 2025-12-23 at $23
+- **PSA 1**: 1 sale, newest 2026-08-17 at $193
+- **CGC 8.5**: 3 sales, newest 2026-10-29 at $76
+- **BGS 8.5**: 1 sale, newest 2025-11-13 at $47
+- **BGS Authentic**: 1 sale, newest 2026-06-07 at $671
+- **CGC 5.5**: 2 sales, newest 2026-06-16 at $27
 
 ## 2017 Pokémon Black Star Promos Sun and Moon Shining Legends Super Premium Collection Ho-Oh Gx #SM80
 `ho-oh-gx-star-promo-sm80` · checked 2026-12-24 · https://alt.xyz/itm/7c22b5af-3d53-4287-8579-6ab582d6106b/sold
@@ -116505,9 +116510,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-07 at $100
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Reverse Holo Clefable #89
-`clefable-guardians-rising-reverse-holo-89` · checked 2026-12-24 · https://alt.xyz/itm/7f50ab8c-3906-461a-93dd-760c6d5fc304/sold
+`clefable-guardians-rising-reverse-holo-89` · checked 2026-12-24 · https://alt.xyz/itm/7f50ab8c-3906-461a-93dd-760c6d5fc304/sold, https://alt.xyz/itm/da8a7855-3019-4b6d-a892-d7923955208d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $1,260
+- **PSA 10**: 6 sales, newest 2026-11-08 at $1,260
+- **PSA 9**: 1 sale, newest 2025-02-22 at $13
+- **PSA 7**: 4 sales, newest 2026-06-23 at $20
+- **CGC 9**: 1 sale, newest 2026-01-29 at $10
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $6
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Reverse Holo Rayquaza #106
 `rayquaza-guardians-rising-reverse-holo-106` · checked 2026-12-24 · https://alt.xyz/itm/34af78a1-fa27-4534-bf23-f26de0bd4cb6/sold
