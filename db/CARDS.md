@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553280 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553353 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103178,9 +103178,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $630
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Poliwhirl #24
-`poliwhirl-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-24` · checked 2026-12-24 · https://alt.xyz/itm/c8c36741-13bb-4f09-8721-c1188cc588d4/sold
+`poliwhirl-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-24` · checked 2026-12-24 · https://alt.xyz/itm/c8c36741-13bb-4f09-8721-c1188cc588d4/sold, https://alt.xyz/itm/85fac488-30e0-4e17-b7d7-bafa6e16a61d/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $67
+- **PSA 10**: 16 sales, newest 2026-11-23 at $41
+- **PSA 9**: 2 sales, newest 2024-04-21 at $10
+- **PSA 7**: 1 sale, newest 2026-06-28 at $13
+- **CGC 10**: 5 sales, newest 2026-11-03 at $12
+- **CGC 8**: 1 sale, newest 2026-08-09 at $7
+- **CGC Pristine 10**: 9 sales, newest 2026-12-06 at $25
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Starmie Break #30
 `starmie-break-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-30` · checked 2026-12-23 · https://alt.xyz/itm/b6345140-209a-4900-a893-da56259771b3/sold, https://alt.xyz/itm/8979f01b-b33e-4a93-9589-f87436948857/sold
@@ -105902,11 +105907,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $26
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Dragonite Ex #70
-`dragonite-ex-japanese-20th-anniversary-collection-1st-edition-70` · checked 2026-12-24 · https://alt.xyz/itm/352fab0d-f6ee-4d73-a185-c42d4dbf3647/sold
+`dragonite-ex-japanese-20th-anniversary-collection-1st-edition-70` · checked 2026-12-24 · https://alt.xyz/itm/352fab0d-f6ee-4d73-a185-c42d4dbf3647/sold, https://alt.xyz/itm/6c9b7bc8-bb7d-4c69-8352-6c83b966a42e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-28 at $107
-- **PSA 9**: 1 sale, newest 2026-10-01 at $80
-- **CGC 10**: 2 sales, newest 2026-12-21 at $50
+- **PSA 10**: 14 sales, newest 2026-11-28 at $107
+- **PSA 9**: 15 sales, newest 2026-10-01 at $80
+- **PSA 8**: 1 sale, newest 2022-04-03 at $18
+- **CGC 10**: 7 sales, newest 2026-11-30 at $100
+- **CGC 9**: 1 sale, newest 2025-03-30 at $12
+- **BGS 10**: 2 sales, newest 2025-08-10 at $40
+- **BGS 9.5**: 2 sales, newest 2025-07-02 at $21
+- **CGC Pristine 10**: 5 sales, newest 2026-11-22 at $54
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Haunter #046
 `haunter-japanese-20th-anniversary-collection-1st-edition-46` · checked 2026-12-24 · https://alt.xyz/itm/f682207b-4d9f-46f4-8c32-10be3303f1aa/sold, https://alt.xyz/itm/f4a460f8-1c67-4471-8a46-35a4a9bb6c57/sold
