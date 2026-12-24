@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579580 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579591 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116404,9 +116404,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-15 at $65
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Salandit #009
-`salandit-japanese-ash-vs-team-rocket-deck-kit-9` · checked 2026-12-24 · https://alt.xyz/itm/ebe38d06-6c44-42ca-bcba-97f22167984e/sold
+`salandit-japanese-ash-vs-team-rocket-deck-kit-9` · checked 2026-12-25 · https://alt.xyz/itm/ebe38d06-6c44-42ca-bcba-97f22167984e/sold, https://alt.xyz/itm/8117a3ba-52de-46a0-ab2c-e4fabeb7da3c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $56
+- **PSA 10**: 11 sales, newest 2026-11-04 at $56
+- **PSA 9**: 2 sales, newest 2026-10-25 at $26
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Stufful #017
 `stufful-japanese-ash-vs-team-rocket-deck-kit-17` · checked 2026-12-24 · https://alt.xyz/itm/812a2200-5331-4ccf-9588-2b93e505e2a2/sold

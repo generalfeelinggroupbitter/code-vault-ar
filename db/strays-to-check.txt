@@ -3733,3 +3733,6 @@ mandibuzz-break-star-promo-xy182 | PSA 9 | $6 | 2023-06-16 | Alt-reported eBay (
 alolan-meowth-star-promo-sm43 | PSA 8 | $3 | 2023-06-28 | Alt-reported eBay (auction) | grade median $14 | OPEN
 alolan-meowth-star-promo-sm43 | PSA 8 | $3 | 2021-10-29 | Alt-reported eBay (auction) | grade median $14 | OPEN
 professor-kukui-148 | PSA 9 | $3 | 2025-09-23 | Alt-reported eBay (auction) | grade median $20 | OPEN
+salandit-japanese-ash-vs-team-rocket-deck-kit-9 | PSA 10 | $11 | 2024-05-26 | Alt-reported eBay (auction) | grade median $80 | OPEN
+salandit-japanese-ash-vs-team-rocket-deck-kit-9 | PSA 10 | $19 | 2024-02-25 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $80 | OPEN
+salandit-japanese-ash-vs-team-rocket-deck-kit-9 | PSA 10 | $11 | 2023-06-11 | Alt-reported eBay (auction) | grade median $80 | OPEN
