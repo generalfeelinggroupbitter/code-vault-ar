@@ -13879,3 +13879,5 @@ machamp-gx-64 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + A
 m-manectric-ex-japanese-best-of-174 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 14 grades
 lycanroc-gx-guardians-rising-156 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 22 grades
 solgaleo-gx-89 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
+leafeon-gx-japanese-ultra-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 15 grades
+ho-oh-gx-japanese-to-have-seen-battle-rainbow-53 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades

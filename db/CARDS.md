@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573219 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573262 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120198,9 +120198,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-22 at $100
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Japanese Ho-Oh Gx #53
-`ho-oh-gx-japanese-to-have-seen-battle-rainbow-53` · checked 2026-12-24 · https://alt.xyz/itm/7c521f6a-1067-4021-96d5-e071c0911994/sold
+`ho-oh-gx-japanese-to-have-seen-battle-rainbow-53` · checked 2026-12-25 · https://alt.xyz/itm/7c521f6a-1067-4021-96d5-e071c0911994/sold, https://alt.xyz/itm/e020c393-3be4-4ed7-a4fb-651378b85e6d/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $153
+- **PSA 10**: 16 sales, newest 2026-12-20 at $153
+- **PSA 9**: 5 sales, newest 2024-07-18 at $17
+- **PSA 6**: 1 sale, newest 2026-03-12 at $35
+- **PSA 5**: 1 sale, newest 2024-06-07 at $12
+- **CGC 9**: 1 sale, newest 2025-07-11 at $16
+- **BGS 9.5**: 2 sales, newest 2026-04-12 at $46
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $106
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Japanese Hyper Rare Charizard Gx #58
 `charizard-gx-japanese-to-have-seen-battle-rainbow-58` · checked 2026-12-24 · https://alt.xyz/itm/109c273c-d436-4837-88ff-38d611b35124/sold, https://alt.xyz/itm/2275a0d3-edc7-42db-aadb-b3ca3bcb89e7/sold
@@ -120790,10 +120796,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-07-28 at $275
 
 ## 2017 Ultra Pokémon Sun and Moon Sun Japanese Leafeon Gx #73
-`leafeon-gx-japanese-ultra-73` · checked 2026-12-24 · https://alt.xyz/itm/b3bf9876-7591-44a8-a1ce-ff2097a764fd/sold
+`leafeon-gx-japanese-ultra-73` · checked 2026-12-25 · https://alt.xyz/itm/b3bf9876-7591-44a8-a1ce-ff2097a764fd/sold, https://alt.xyz/itm/2eb33874-cd97-4903-aa38-cc6a6dfec7f8/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $299
-- **PSA 9**: 2 sales, newest 2026-11-30 at $95
+- **PSA 10**: 13 sales, newest 2026-11-08 at $299
+- **PSA 9**: 6 sales, newest 2026-11-30 at $95
+- **PSA 8**: 1 sale, newest 2025-10-26 at $27
+- **BGS 10**: 2 sales, newest 2025-11-30 at $280
+- **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $154
 
 ## 2017 Ultra Pokémon Sun and Moon Sun Japanese Magmar #15
 `magmar-japanese-ultra-15` · checked 2026-12-24 · https://alt.xyz/itm/860d9b9d-5473-4ac5-92b8-d35f12824293/sold
