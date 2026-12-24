@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572691 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572813 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117055,11 +117055,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-07-07 at $50
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Fairy Energy #169
-`fairy-energy-burning-shadows-169` · checked 2026-12-24 · https://alt.xyz/itm/f55cbb59-acbb-42d3-848f-e92d41c1b3a6/sold
+`fairy-energy-burning-shadows-169` · checked 2026-12-25 · https://alt.xyz/itm/f55cbb59-acbb-42d3-848f-e92d41c1b3a6/sold, https://alt.xyz/itm/380af60b-89ba-4976-9287-9cd6989c5916/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-18 at $300
-- **PSA 7**: 1 sale, newest 2026-12-17 at $70
-- **PSA 6**: 1 sale, newest 2026-10-23 at $51
+- **PSA 10**: 16 sales, newest 2026-08-14 at $547
+- **PSA 9**: 12 sales, newest 2026-12-18 at $300
+- **PSA 8**: 16 sales, newest 2026-07-02 at $68
+- **PSA 7**: 8 sales, newest 2026-12-17 at $70
+- **PSA 6**: 3 sales, newest 2026-10-23 at $51
+- **PSA 5**: 2 sales, newest 2026-03-19 at $52
+- **CGC 10**: 1 sale, newest 2025-05-15 at $240
+- **CGC 9**: 3 sales, newest 2024-10-06 at $39
+- **CGC 8.5**: 2 sales, newest 2024-09-28 at $37
+- **CGC 8**: 2 sales, newest 2026-05-24 at $82
+- **BGS 8.5**: 1 sale, newest 2025-12-06 at $85
+- **BGS 8**: 1 sale, newest 2025-10-31 at $60
+- **SGC 9**: 1 sale, newest 2022-06-04 at $60
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Golisopod Gx #148
 `golisopod-gx-burning-shadows-148` · checked 2026-12-25 · https://alt.xyz/itm/aae6008e-a36a-4f95-8fb2-7250ce7993bb/sold, https://alt.xyz/itm/323830e2-bd9b-4e5d-b77c-82b54b8f8914/sold
@@ -118948,12 +118958,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-29 at $982
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Raikou #32
-`raikou-shining-legends-holo-32` · checked 2026-12-24 · https://alt.xyz/itm/0e15494d-9025-406e-84e8-fc15691de513/sold
+`raikou-shining-legends-holo-32` · checked 2026-12-25 · https://alt.xyz/itm/0e15494d-9025-406e-84e8-fc15691de513/sold, https://alt.xyz/itm/8cd78b10-274b-49ea-adfd-2d6c3b944baa/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $256
-- **PSA 9**: 1 sale, newest 2026-11-08 at $65
-- **PSA 8**: 1 sale, newest 2026-11-18 at $83
-- **CGC 10**: 1 sale, newest 2026-09-26 at $75
+- **PSA 10**: 16 sales, newest 2026-12-20 at $256
+- **PSA 9**: 16 sales, newest 2026-11-08 at $65
+- **PSA 8**: 14 sales, newest 2026-11-18 at $83
+- **PSA 7**: 4 sales, newest 2026-12-02 at $13
+- **PSA 6**: 1 sale, newest 2026-08-02 at $12
+- **PSA 4**: 1 sale, newest 2025-10-04 at $3
+- **CGC 10**: 4 sales, newest 2026-09-26 at $75
+- **CGC 9**: 3 sales, newest 2025-10-15 at $17
+- **CGC 8.5**: 4 sales, newest 2026-10-22 at $20
+- **CGC 7.5**: 2 sales, newest 2026-06-07 at $8
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $6
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Reshiram #14
 `reshiram-shining-legends-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/a3a72f96-1806-4018-9f22-e7343a8df495/sold, https://alt.xyz/itm/985a976f-dde1-40bd-8091-7ac3f3702831/sold
