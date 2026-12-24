@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570326 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570420 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117272,10 +117272,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-10 at $11
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Secret Guzzlord Gx #116
-`guzzlord-gx-crimson-invasion-116` · checked 2026-12-24 · https://alt.xyz/itm/ae4458c7-bdd2-457e-b4a7-c97a6ce18fc4/sold
+`guzzlord-gx-crimson-invasion-116` · checked 2026-12-25 · https://alt.xyz/itm/ae4458c7-bdd2-457e-b4a7-c97a6ce18fc4/sold, https://alt.xyz/itm/956b647c-23aa-4c59-9ec5-d4935b3f8e22/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $305
-- **PSA 9**: 1 sale, newest 2026-11-06 at $60
+- **PSA 10**: 16 sales, newest 2026-11-01 at $305
+- **PSA 9**: 16 sales, newest 2026-11-06 at $60
+- **PSA 8**: 16 sales, newest 2026-11-18 at $24
+- **PSA 7**: 1 sale, newest 2025-12-21 at $8
+- **PSA 6**: 1 sale, newest 2026-07-08 at $22
+- **PSA 5**: 1 sale, newest 2026-09-12 at $7
+- **CGC 10**: 2 sales, newest 2026-07-06 at $32
+- **CGC 9.5**: 1 sale, newest 2023-10-26 at $16
+- **CGC 9**: 3 sales, newest 2026-07-07 at $13
+- **CGC 8.5**: 5 sales, newest 2025-07-19 at $24
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Secret Rare Gyarados Gx #112
 `gyarados-gx-crimson-invasion-112` · checked 2026-12-24 · https://alt.xyz/itm/f3b08218-2bb2-4604-888b-b8dc7d6ae4de/sold, https://alt.xyz/itm/74d503df-a767-49d7-8d01-1182b7f3091c/sold
@@ -117460,9 +117468,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-28 at $65
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Drampa Gx #142
-`drampa-gx-guardians-rising-142` · checked 2026-12-24 · https://alt.xyz/itm/fd9a176d-380d-47a6-9628-f79c1b0fc848/sold
+`drampa-gx-guardians-rising-142` · checked 2026-12-25 · https://alt.xyz/itm/fd9a176d-380d-47a6-9628-f79c1b0fc848/sold, https://alt.xyz/itm/2a37225e-4324-49a7-8bf9-564ff4ed2630/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $375
+- **PSA 10**: 16 sales, newest 2026-12-17 at $375
+- **PSA 9**: 16 sales, newest 2026-08-19 at $25
+- **PSA 8**: 2 sales, newest 2025-01-08 at $14
+- **PSA 7**: 1 sale, newest 2022-06-05 at $18
+- **PSA 6**: 1 sale, newest 2022-03-06 at $4
+- **CGC 10**: 1 sale, newest 2026-02-25 at $15
+- **CGC 9**: 2 sales, newest 2024-09-04 at $8
+- **CGC 8**: 1 sale, newest 2026-08-30 at $8
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Drampa Gx #160
 `drampa-gx-guardians-rising-160` · checked 2026-12-24 · https://alt.xyz/itm/498627bb-d267-4da8-b8a7-b02461d27eee/sold
