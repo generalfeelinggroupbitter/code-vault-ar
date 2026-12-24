@@ -13496,3 +13496,5 @@ meowth-japanese-starter-pack-42 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (
 blastoise-spirit-link-japanese-20th-anniversary-collection-1st-edition-80 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 14 grades
 charmander-japanese-20th-anniversary-collection-1st-edition-9 | ONEREAD-DONE | 2026-12-24 | replaced 12 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 23 grades
 meowth-japanese-cruel-traitor-1st-edition-44 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
+floette-japanese-pokekyun-collection-1st-edition-22 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 16 grades
+pidgeot-pidgeotto-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 9 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553094 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553188 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103301,9 +103301,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-19 at $95
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese August Pidgeot/Pidgeotto
-`pidgeot-pidgeotto-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/98cb175a-247f-47ee-a6a1-e8c068580413/sold
+`pidgeot-pidgeotto-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/98cb175a-247f-47ee-a6a1-e8c068580413/sold, https://alt.xyz/itm/d86403a8-25a7-4ff6-a815-0f7eebdc1c23/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $108
+- **PSA 10**: 16 sales, newest 2026-12-22 at $74
+- **PSA 9**: 5 sales, newest 2026-08-16 at $26
+- **PSA 8**: 1 sale, newest 2026-05-01 at $55
+- **PSA 6**: 1 sale, newest 2025-12-28 at $18
+- **CGC 10**: 1 sale, newest 2026-08-30 at $34
+- **CGC 8.5**: 1 sale, newest 2025-08-24 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-09-20 at $44
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese January Tropius
 `tropius-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/af3b07a3-ba9e-4c7b-aea3-d1387dbba7d9/sold
@@ -112601,10 +112607,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-07-19 at $60
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Floette #22
-`floette-japanese-pokekyun-collection-1st-edition-22` · checked 2026-12-24 · https://alt.xyz/itm/12b6eb78-151d-40bd-8dda-6155635be1c4/sold
+`floette-japanese-pokekyun-collection-1st-edition-22` · checked 2026-12-24 · https://alt.xyz/itm/12b6eb78-151d-40bd-8dda-6155635be1c4/sold, https://alt.xyz/itm/aaea4de4-a4de-43a7-a4fa-aa085ffb92c0/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $109
-- **PSA 9**: 1 sale, newest 2026-10-18 at $51
+- **PSA 10**: 16 sales, newest 2026-12-16 at $74
+- **PSA 9**: 16 sales, newest 2026-12-12 at $20
+- **PSA 8**: 3 sales, newest 2026-04-29 at $29
+- **PSA 6**: 3 sales, newest 2024-02-29 at $13
+- **CGC 10**: 11 sales, newest 2026-10-18 at $30
+- **CGC 9**: 2 sales, newest 2026-12-06 at $11
+- **BGS Black Label 10**: 1 sale, newest 2025-10-19 at $678
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $55
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Jirachi #15
 `jirachi-japanese-pokekyun-collection-1st-edition-15` · checked 2026-12-23 · https://alt.xyz/itm/f49d6979-f04c-4b89-99b7-0abccdd46591/sold, https://alt.xyz/itm/73fd9fe2-5187-423d-807f-36a50ac978c5/sold
