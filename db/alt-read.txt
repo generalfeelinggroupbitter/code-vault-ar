@@ -13560,3 +13560,5 @@ fearow-star-promo-xy57 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 m
 electabuzz-evolutions-reverse-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 28 grades
 tropius-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 8 grades
 meloetta-jp-break-dream-shine-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-24 | replaced 7 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 14 grades
+diglett-japanese-20th-anniversary-collection-53 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 8 grades
+inkay-poliwag-hanafuda-mario-pikachu | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 4 grades

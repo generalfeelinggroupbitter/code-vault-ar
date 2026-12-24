@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555423 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555472 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104652,10 +104652,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-06-08 at $810
 
 ## 2016 Pokémon Hanafuda Mario Pikachu May Inkay/Poliwag
-`inkay-poliwag-hanafuda-mario-pikachu` · checked 2026-12-24 · https://alt.xyz/itm/bf4be4d7-bc81-456d-a8cc-ef635b1e328c/sold
+`inkay-poliwag-hanafuda-mario-pikachu` · checked 2026-12-24 · https://alt.xyz/itm/bf4be4d7-bc81-456d-a8cc-ef635b1e328c/sold, https://alt.xyz/itm/f11bcddc-84ae-4d86-b4f1-a23f22a52292/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $63
-- **PSA 9**: 1 sale, newest 2026-10-10 at $65
+- **PSA 10**: 16 sales, newest 2026-12-22 at $90
+- **PSA 9**: 11 sales, newest 2026-10-10 at $65
+- **PSA 6**: 1 sale, newest 2026-01-04 at $18
 
 ## 2016 Pokémon Hanafuda Mario Pikachu November Luigi Pikachu/Slowpoke
 `luigi-pikachu-slowpoke-hanafuda-mario` · checked 2026-12-23 · https://alt.xyz/itm/67a8bb72-bf4a-40ae-9b02-e6264899cf82/sold, https://alt.xyz/itm/79b230e5-cf1e-4f85-ab86-982e06f8dfac/sold
@@ -106420,9 +106421,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-15 at $40
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Diglett #53
-`diglett-japanese-20th-anniversary-collection-53` · checked 2026-12-24 · https://alt.xyz/itm/3085387f-156f-4524-bd27-b8a53b2df6d4/sold
+`diglett-japanese-20th-anniversary-collection-53` · checked 2026-12-24 · https://alt.xyz/itm/3085387f-156f-4524-bd27-b8a53b2df6d4/sold, https://alt.xyz/itm/e38f56d6-a409-4cc7-974c-87166170513c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $52
+- **PSA 10**: 9 sales, newest 2026-11-24 at $52
+- **PSA 9**: 1 sale, newest 2026-12-10 at $11
+- **CGC 10**: 2 sales, newest 2026-09-20 at $12
+- **CGC 9**: 1 sale, newest 2026-09-27 at $10
+- **BGS 9.5**: 1 sale, newest 2026-05-31 at $9
+- **CGC Pristine 10**: 12 sales, newest 2026-11-15 at $16
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Dragonite Ex #098
 `dragonite-ex-japanese-20th-anniversary-collection-98` · checked 2026-12-23 · https://alt.xyz/itm/51135669-eb51-40ba-aa5b-38259e3ece4c/sold, https://alt.xyz/itm/b06dae91-d447-4d4c-af8d-f1e48490af1b/sold
