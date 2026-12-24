@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578124 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578218 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115400,10 +115400,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-17 at $100
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Poliwag #011
-`poliwag-japanese-collection-enhanced-expansion-11` · checked 2026-12-24 · https://alt.xyz/itm/2e0b28f0-234b-48ae-987a-d2a2d7873e71/sold
+`poliwag-japanese-collection-enhanced-expansion-11` · checked 2026-12-25 · https://alt.xyz/itm/2e0b28f0-234b-48ae-987a-d2a2d7873e71/sold, https://alt.xyz/itm/70e236f7-37ab-43de-9698-53c985354925/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $123
+- **PSA 10**: 11 sales, newest 2026-12-11 at $123
+- **PSA 9**: 4 sales, newest 2026-08-02 at $3
+- **PSA 8**: 1 sale, newest 2026-05-09 at $10
 - **CGC 10**: 1 sale, newest 2026-10-23 at $68
+- **CGC 9**: 2 sales, newest 2026-01-11 at $10
+- **CGC 8.5**: 1 sale, newest 2026-06-04 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-11-17 at $88
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Rowlet #001
 `rowlet-japanese-collection-enhanced-expansion-1` · checked 2026-12-24 · https://alt.xyz/itm/5d733123-7783-48bd-afe1-24eae66542de/sold
@@ -118272,9 +118277,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-05 at $204
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Promo 2 Pack Blister Cosmos Holo Machamp #65
-`machamp-guardians-rising-promo-cosmos-holo-65` · checked 2026-12-24 · https://alt.xyz/itm/675dd42e-5eae-4632-a5d5-93f9c131872f/sold
+`machamp-guardians-rising-promo-cosmos-holo-65` · checked 2026-12-25 · https://alt.xyz/itm/675dd42e-5eae-4632-a5d5-93f9c131872f/sold, https://alt.xyz/itm/78d8c118-aa3b-4cec-a9d2-83c264a037a6/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-07 at $100
+- **PSA 10**: 5 sales, newest 2026-07-22 at $284
+- **PSA 9**: 9 sales, newest 2026-10-07 at $123
+- **PSA 8**: 16 sales, newest 2026-12-22 at $16
+- **PSA 7**: 1 sale, newest 2025-10-08 at $11
+- **PSA 6**: 1 sale, newest 2026-06-01 at $25
+- **CGC 10**: 16 sales, newest 2026-12-11 at $20
+- **CGC 9.5**: 2 sales, newest 2026-07-25 at $12
+- **CGC 9**: 7 sales, newest 2026-06-18 at $11
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $11
+- **CGC 8**: 2 sales, newest 2026-05-23 at $5
+- **CGC Pristine 10**: 14 sales, newest 2026-10-29 at $220
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Reverse Holo Clefable #89
 `clefable-guardians-rising-reverse-holo-89` · checked 2026-12-24 · https://alt.xyz/itm/7f50ab8c-3906-461a-93dd-760c6d5fc304/sold, https://alt.xyz/itm/da8a7855-3019-4b6d-a892-d7923955208d/sold
