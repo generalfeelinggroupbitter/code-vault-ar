@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568543 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568611 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115459,10 +115459,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-22 at $100
 
 ## 2017 Pokémon Korean Sun & Moon Strength Expansion Pack Shining Legends Mewtwo Gx #82
-`mewtwo-gx-korean-strength-expansion-pack-shining-legends-82` · checked 2026-12-24 · https://alt.xyz/itm/a1406767-89ed-4dba-abb7-0e1f771d819e/sold
+`mewtwo-gx-korean-strength-expansion-pack-shining-legends-82` · checked 2026-12-25 · https://alt.xyz/itm/a1406767-89ed-4dba-abb7-0e1f771d819e/sold, https://alt.xyz/itm/59b3a744-27e6-41b4-9a65-55344d9dfe89/sold
 
+- **PSA 10**: 2 sales, newest 2026-05-07 at $2,600
+- **PSA 9**: 3 sales, newest 2025-01-30 at $244
+- **PSA 8**: 1 sale, newest 2025-12-08 at $400
 - **PSA 7**: 2 sales, newest 2026-10-29 at $430
 - **PSA 1**: 1 sale, newest 2026-11-20 at $270
+- **BGS 9.5**: 1 sale, newest 2026-04-30 at $1,196
 
 ## 2017 Pokémon Korean Sun & Moon Strength Expansion Pack Shining Legends Shining Lugia #58
 `shining-lugia-korean-strength-expansion-pack-legends-58` · checked 2026-12-25 · https://alt.xyz/itm/cb119a81-38ce-46dc-9da0-da18e48f8113/sold, https://alt.xyz/itm/d7908652-a9f1-4fac-8dda-b7bb3867ab2f/sold
@@ -117009,10 +117013,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-06 at $108
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Guzzlord Gx #105
-`guzzlord-gx-crimson-invasion-105` · checked 2026-12-24 · https://alt.xyz/itm/4c85cae0-cdc8-47ad-a703-94cb9b69dd23/sold
+`guzzlord-gx-crimson-invasion-105` · checked 2026-12-25 · https://alt.xyz/itm/4c85cae0-cdc8-47ad-a703-94cb9b69dd23/sold, https://alt.xyz/itm/ece5435e-c761-426f-beb5-9eb7bb68b77a/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-25 at $250
-- **PSA 9**: 1 sale, newest 2026-10-31 at $55
+- **PSA 10**: 16 sales, newest 2026-11-25 at $250
+- **PSA 9**: 16 sales, newest 2026-10-31 at $55
+- **PSA 8**: 15 sales, newest 2026-12-12 at $45
+- **PSA 7**: 2 sales, newest 2024-05-10 at $11
+- **PSA 4**: 1 sale, newest 2026-07-07 at $8
+- **CGC 10**: 5 sales, newest 2026-09-08 at $28
+- **CGC 9.5**: 1 sale, newest 2026-12-09 at $15
+- **CGC 9**: 4 sales, newest 2026-09-18 at $30
+- **CGC 8.5**: 3 sales, newest 2026-11-28 at $10
+- **CGC 8**: 2 sales, newest 2026-11-17 at $8
+- **BGS 9.5**: 1 sale, newest 2022-06-20 at $16
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Guzzlord Gx #63
 `guzzlord-gx-crimson-invasion-63` · checked 2026-12-24 · https://alt.xyz/itm/db7cd121-c135-45fc-9be5-5e00e8af1379/sold, https://alt.xyz/itm/a268f800-2fa7-4a08-9d50-0c7d75b15eb4/sold
