@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576196 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576290 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115156,9 +115156,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-24 at $45
 
 ## 2017 Pokémon Best of XY Japanese Alakazam Ex #40
-`alakazam-ex-japanese-best-of-40` · checked 2026-12-24 · https://alt.xyz/itm/96057ed8-ab94-4d11-8ad8-fcbc45dd0fc3/sold
+`alakazam-ex-japanese-best-of-40` · checked 2026-12-25 · https://alt.xyz/itm/96057ed8-ab94-4d11-8ad8-fcbc45dd0fc3/sold, https://alt.xyz/itm/b27ca516-b6b3-4b09-ab13-c3beee4c29fe/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-23 at $108
+- **PSA 10**: 16 sales, newest 2026-11-23 at $108
+- **PSA 9**: 16 sales, newest 2026-12-21 at $22
+- **PSA 8**: 3 sales, newest 2026-06-22 at $7
+- **PSA 7**: 1 sale, newest 2023-01-18 at $14
+- **PSA 6**: 1 sale, newest 2021-10-28 at $10
+- **CGC 10**: 4 sales, newest 2026-09-27 at $18
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $25
+- **CGC 9**: 3 sales, newest 2026-03-29 at $13
+- **BGS 9**: 1 sale, newest 2024-01-14 at $10
+- **CGC 7.5**: 2 sales, newest 2026-09-14 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-12-14 at $44
 
 ## 2017 Pokémon Best of XY Japanese Espeon Ex #45
 `espeon-ex-japanese-best-of-45` · checked 2026-12-25 · https://alt.xyz/itm/133716a0-7a49-4c1f-8680-b0cbe1cfb4e0/sold, https://alt.xyz/itm/80136e54-c5c9-42fa-b990-6e4687d5fa4d/sold
@@ -118016,9 +118026,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2025-07-19 at $1
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Lycanroc Gx #74
-`lycanroc-gx-guardians-rising-74` · checked 2026-12-24 · https://alt.xyz/itm/4c30feac-c374-4f3f-9772-2b39c6049718/sold
+`lycanroc-gx-guardians-rising-74` · checked 2026-12-25 · https://alt.xyz/itm/4c30feac-c374-4f3f-9772-2b39c6049718/sold, https://alt.xyz/itm/c5653942-359e-45c3-8f63-44cdc20f8152/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $170
+- **PSA 10**: 16 sales, newest 2026-12-20 at $170
+- **PSA 9**: 16 sales, newest 2026-09-17 at $15
+- **PSA 8**: 5 sales, newest 2026-09-30 at $16
+- **PSA 6**: 1 sale, newest 2026-04-25 at $6
+- **CGC 10**: 1 sale, newest 2025-07-15 at $31
+- **CGC 9**: 4 sales, newest 2026-07-06 at $5
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $7
+- **CGC 8**: 2 sales, newest 2026-10-04 at $9
+- **BGS 9**: 1 sale, newest 2026-11-02 at $8
+- **BGS 8**: 1 sale, newest 2021-03-16 at $25
+- **CGC 7.5**: 2 sales, newest 2026-08-19 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-23 at $5
+- **CGC Pristine 10**: 1 sale, newest 2026-02-17 at $163
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Metagross Gx #139
 `metagross-gx-guardians-rising-139` · checked 2026-12-25 · https://alt.xyz/itm/c898b4cd-1e23-41f6-9238-db4fb425b752/sold, https://alt.xyz/itm/1917562d-61a1-4a88-9838-24f9d556b2c0/sold
