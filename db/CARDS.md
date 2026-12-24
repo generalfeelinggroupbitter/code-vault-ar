@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570184 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570250 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115451,9 +115451,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-22 at $240
 
 ## 2017 Pokémon Japanese the Best of XY Articuno-Reverse Foil #17
-`articuno-reverse-foil-japanese-best-of-reverse-holo-17` · checked 2026-12-24 · https://alt.xyz/itm/b5c6ccd6-d01d-4fdc-a68d-965ac9999ce9/sold
+`articuno-reverse-foil-japanese-best-of-reverse-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/b5c6ccd6-d01d-4fdc-a68d-965ac9999ce9/sold, https://alt.xyz/itm/4135762b-18e1-433d-bae7-329af57911d4/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-08 at $208
+- **PSA 10**: 16 sales, newest 2026-12-08 at $208
+- **PSA 9**: 11 sales, newest 2026-12-11 at $39
 
 ## 2017 Pokémon Japanese the Best of XY Entei-Reverse Foil #11
 `entei-reverse-foil-japanese-best-of-reverse-holo-11` · checked 2026-12-25 · https://alt.xyz/itm/110b5699-6fd8-458d-9334-58afac25befa/sold, https://alt.xyz/itm/f7de6fcb-fb68-4e76-b222-028febdfb06b/sold
@@ -117639,10 +117640,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-29 at $280
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Turtonator Gx #148
-`turtonator-gx-guardians-rising-148` · checked 2026-12-24 · https://alt.xyz/itm/9febe3f0-4652-451a-998e-720036e3bad0/sold
+`turtonator-gx-guardians-rising-148` · checked 2026-12-25 · https://alt.xyz/itm/9febe3f0-4652-451a-998e-720036e3bad0/sold, https://alt.xyz/itm/871785c7-de34-4de0-bb6c-a9cfc648897b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $186
-- **PSA 9**: 1 sale, newest 2026-12-04 at $85
+- **PSA 10**: 16 sales, newest 2026-12-14 at $400
+- **PSA 9**: 16 sales, newest 2026-12-04 at $85
+- **PSA 8**: 5 sales, newest 2026-10-15 at $35
+- **PSA 7**: 1 sale, newest 2026-10-01 at $25
+- **PSA 5**: 1 sale, newest 2024-07-25 at $7
+- **CGC 10**: 1 sale, newest 2024-08-19 at $70
+- **CGC 9**: 1 sale, newest 2025-09-07 at $8
+- **CGC 8.5**: 5 sales, newest 2026-04-16 at $14
+- **CGC 8**: 2 sales, newest 2026-10-27 at $15
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Sylveon Gx #140
 `sylveon-gx-guardians-rising-140` · checked 2026-12-25 · https://alt.xyz/itm/a4f3e313-2b18-49b8-99bd-a62903ce6281/sold, https://alt.xyz/itm/12fbb7ed-7288-4292-8729-d7a9d00c78e1/sold
