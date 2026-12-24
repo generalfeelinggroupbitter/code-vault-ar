@@ -1,0 +1,38 @@
+{
+ "id": "dragonair-reverse-holo-95",
+ "name": "2017 Pokémon Sun and Moon Reverse Holo Dragonair #95",
+ "game": "pokemon",
+ "match": [
+  "DRAGONAIR",
+  "95"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 598,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/63e42115-3725-460c-9aec-cfd25f941e8a/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

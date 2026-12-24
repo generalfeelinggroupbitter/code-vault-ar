@@ -1,0 +1,37 @@
+{
+ "id": "jirachi-japanese-best-of-reverse-holo-80",
+ "name": "2017 Pokémon the Best of XY Japanese Reverse Foil Jirachi #80",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI",
+  "BEST OF",
+  "80"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 443,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/459b3b4a-8245-4892-b6ad-ec58e580c7f7/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

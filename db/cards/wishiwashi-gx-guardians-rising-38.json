@@ -1,0 +1,45 @@
+{
+ "id": "wishiwashi-gx-guardians-rising-38",
+ "name": "2017 Pokémon Sun and Moon Guardians Rising Wishiwashi Gx #38",
+ "game": "pokemon",
+ "match": [
+  "WISHIWASHI GX",
+  "GUARDIANS RISING",
+  "38"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 139,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0f21596d-7712-4943-8725-93f790b9f007/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

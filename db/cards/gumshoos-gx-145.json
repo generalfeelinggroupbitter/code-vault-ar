@@ -1,0 +1,38 @@
+{
+ "id": "gumshoos-gx-145",
+ "name": "2017 Pokémon Sun and Moon Gumshoos Gx #145",
+ "game": "pokemon",
+ "match": [
+  "GUMSHOOS GX",
+  "145"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 156,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 666,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7809705d-6e12-4271-bb43-33e25e1abf65/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "ashs-pikachu-japanese-75",
+ "name": "2017 Pokémon Sun and Moon Ash's Pikachu Japanese Get Campaign Ash's Pikachu #075SMP",
+ "game": "pokemon",
+ "match": [
+  "ASHS PIKACHU",
+  "75SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-22",
+   "g": "PSA 10",
+   "usd": 720,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 670,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 727,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1003,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 765,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 749,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 918,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 710,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 665,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a5332005-d499-445b-98b8-cba3c982ee52/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

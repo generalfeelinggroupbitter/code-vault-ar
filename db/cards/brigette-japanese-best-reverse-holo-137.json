@@ -1,0 +1,43 @@
+{
+ "id": "brigette-japanese-best-reverse-holo-137",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Brigette #137",
+ "game": "pokemon",
+ "match": [
+  "BRIGETTE",
+  "BEST",
+  "137"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2cf54c38-0234-4eb6-8003-1d640fe0773b/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

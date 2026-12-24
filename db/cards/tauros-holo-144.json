@@ -1,0 +1,63 @@
+{
+ "id": "tauros-holo-144",
+ "name": "2017 Sun & Moon English Ultra Rare Holo Tauros #144",
+ "game": "pokemon",
+ "match": [
+  "TAUROS",
+  "144"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 287,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 192,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 355,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 229,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 185,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1e19f9a9-e345-4e33-a735-4eabfdae8ec5/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

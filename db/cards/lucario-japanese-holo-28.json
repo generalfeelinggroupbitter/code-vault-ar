@@ -1,0 +1,44 @@
+{
+ "id": "lucario-japanese-holo-28",
+ "name": "2017 Pokémon Sun and Moon Japanese To Have Seen the Battle Rainbow Holo Lucario #28",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO",
+  "28"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cba543b2-c0f2-4644-a05e-e7f8e37d2994/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

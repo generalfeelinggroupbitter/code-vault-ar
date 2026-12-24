@@ -1,0 +1,78 @@
+{
+ "id": "jirachi-japanese-89",
+ "name": "2017 Pokémon Sun and Moon Japanese Pokémon Center Tohoku Booster Pack Purchase Jirachi #089SMP",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI",
+  "89SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 739,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 276,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 935,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 940,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 155,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 217,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 350,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/36f070db-fe78-4a7c-8ee8-b4fb56f827a0/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

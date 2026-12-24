@@ -1,0 +1,39 @@
+{
+ "id": "alolan-muk-gx-burning-shadows-157",
+ "name": "2017 Pokémon Sun and Moon Burning Shadows Alolan Muk Gx #157",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN MUK GX",
+  "BURNING SHADOWS",
+  "157"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 898,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 1532,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/27f5c60f-04fd-449c-8ddc-65b59b3cbe86/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

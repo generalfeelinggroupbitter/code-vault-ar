@@ -1,0 +1,54 @@
+{
+ "id": "team-rocket-japanese-promo-278",
+ "name": "2017 Pokémon XY Promo Japanese 20th Anniversary Team Rocket Special Case Team Rocket #278XYP",
+ "game": "pokemon",
+ "match": [
+  "TEAM ROCKET",
+  "278XYP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 9",
+   "usd": 10100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 25200,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 9150,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 25811,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 10800,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6563e3c5-f9f9-45f0-974a-bf7485f85d01/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "buzzwole-gx-star-promo-sm69",
+ "name": "2017 Black Star Promos - Sun & Moon English Ultra Beasts Gx Premium Collection Buzzwole Gx #SM69",
+ "game": "pokemon",
+ "match": [
+  "BUZZWOLE GX",
+  "STAR",
+  "SM69"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 88,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 9",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3b1a4d70-8033-4935-99b4-82a1b42f290a/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

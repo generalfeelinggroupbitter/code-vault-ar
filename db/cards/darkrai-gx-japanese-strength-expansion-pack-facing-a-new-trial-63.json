@@ -1,0 +1,37 @@
+{
+ "id": "darkrai-gx-japanese-strength-expansion-pack-facing-a-new-trial-63",
+ "name": "2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Facing A New Trial Darkrai Gx #63",
+ "game": "pokemon",
+ "match": [
+  "DARKRAI GX",
+  "STRENGTH EXPANSION PACK FACING A NEW TRIAL",
+  "63"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 475,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/129895eb-387f-4062-81c4-09afb432d0a1/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

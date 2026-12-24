@@ -1,0 +1,39 @@
+{
+ "id": "tapu-fini-gx-burning-shadows-133",
+ "name": "2017 Pokémon Sun and Moon Burning Shadows Tapu Fini Gx #133",
+ "game": "pokemon",
+ "match": [
+  "TAPU FINI GX",
+  "BURNING SHADOWS",
+  "133"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 590,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 693,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/21a63b1b-8c7b-47db-b915-1c534e54c036/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

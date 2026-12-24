@@ -1,0 +1,67 @@
+{
+ "id": "gardenia-japanese-ultra-70",
+ "name": "2017 Ultra Pokémon Sun and Moon Sun Japanese Gardenia #70",
+ "game": "pokemon",
+ "match": [
+  "GARDENIA",
+  "ULTRA",
+  "70"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 59,
+   "v": "Alt-reported Pristine Auction (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 320,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 320,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 408,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 316,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6feba1ce-0aa1-45a9-b5ee-003f5890df7b/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

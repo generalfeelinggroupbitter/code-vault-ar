@@ -1,0 +1,49 @@
+{
+ "id": "articuno-reverse-foil-japanese-best-of-reverse-holo-17",
+ "name": "2017 Pokémon Japanese the Best of XY Articuno-Reverse Foil #17",
+ "game": "pokemon",
+ "match": [
+  "ARTICUNO REVERSE FOIL",
+  "BEST OF",
+  "17"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 208,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 302,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 302,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b5c6ccd6-d01d-4fdc-a68d-965ac9999ce9/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

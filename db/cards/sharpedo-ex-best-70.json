@@ -1,0 +1,45 @@
+{
+ "id": "sharpedo-ex-best-70",
+ "name": "2017 Best Pokémon the of XY Sharpedo Ex #70",
+ "game": "pokemon",
+ "match": [
+  "SHARPEDO EX",
+  "BEST",
+  "70"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 78,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 111,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/634de96f-cf0a-4f10-a204-9a853c21e5fa/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

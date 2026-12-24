@@ -1,0 +1,43 @@
+{
+ "id": "olivia-japanese-facing-a-new-trial-booster-box-purchase-campaign-53",
+ "name": "2017 Pokémon Sun and Moon Facing A New Trial Booster Box Purchase Campaign Japanese Olivia #053SMP",
+ "game": "pokemon",
+ "match": [
+  "OLIVIA",
+  "FACING A NEW TRIAL BOOSTER BOX PURCHASE CAMPAIGN",
+  "53SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "BGS 9.5",
+   "usd": 55,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a02f0461-093f-4189-b40b-39f9d771e8da/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

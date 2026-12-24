@@ -1,0 +1,45 @@
+{
+ "id": "mewtwo-gx-korean-strength-expansion-pack-shining-legends-82",
+ "name": "2017 Pokémon Korean Sun & Moon Strength Expansion Pack Shining Legends Mewtwo Gx #82",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO GX",
+  "KOREAN STRENGTH EXPANSION PACK SHINING LEGENDS",
+  "82"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 1",
+   "usd": 270,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 7",
+   "usd": 430,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 7",
+   "usd": 553,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a1406767-89ed-4dba-abb7-0e1f771d819e/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

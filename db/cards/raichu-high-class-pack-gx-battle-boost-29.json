@@ -1,0 +1,45 @@
+{
+ "id": "raichu-high-class-pack-gx-battle-boost-29",
+ "name": "2017 Pokémon High Class Pack Gx Battle Boost Raichu #29",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "HIGH CLASS PACK GX BATTLE BOOST",
+  "29"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d0dfa8ae-7a8a-4583-9e1c-d8950dec1930/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

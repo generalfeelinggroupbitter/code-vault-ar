@@ -1,0 +1,58 @@
+{
+ "id": "regigigas-crimson-invasion-reverse-holo-84",
+ "name": "2017 Pokémon Sun & Moon Crimson Invasion 2nd Place-Pokémon League Reverse Foil Regigigas #84",
+ "game": "pokemon",
+ "match": [
+  "REGIGIGAS",
+  "CRIMSON INVASION",
+  "84"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 490,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 64,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a180553f-f3d5-42fe-a627-bacd4bd6d00f/sold",
+  "https://alt.xyz/itm/a546958c-0a88-444e-a282-93feeccb8aaa/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

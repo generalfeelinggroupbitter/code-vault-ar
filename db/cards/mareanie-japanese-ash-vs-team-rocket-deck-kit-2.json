@@ -1,0 +1,55 @@
+{
+ "id": "mareanie-japanese-ash-vs-team-rocket-deck-kit-2",
+ "name": "2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Mareanie #002",
+ "game": "pokemon",
+ "match": [
+  "MAREANIE",
+  "ASH VS TEAM ROCKET DECK KIT",
+  "2"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ee5289c8-8f31-4d91-b180-2406b19dc43c/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

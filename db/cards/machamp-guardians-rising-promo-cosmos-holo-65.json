@@ -1,0 +1,40 @@
+{
+ "id": "machamp-guardians-rising-promo-cosmos-holo-65",
+ "name": "2017 Pokémon Sun and Moon Guardians Rising Promo 2 Pack Blister Cosmos Holo Machamp #65",
+ "game": "pokemon",
+ "match": [
+  "MACHAMP",
+  "GUARDIANS RISING",
+  "65"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 123,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/675dd42e-5eae-4632-a5d5-93f9c131872f/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

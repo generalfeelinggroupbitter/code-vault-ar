@@ -1,0 +1,37 @@
+{
+ "id": "sableye-japanese-enhanced-facing-a-new-trial-39",
+ "name": "2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Sableye #039",
+ "game": "pokemon",
+ "match": [
+  "SABLEYE",
+  "ENHANCED FACING A NEW TRIAL",
+  "39"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0c8e26c2-3522-44b7-8818-a4e90b6269ed/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

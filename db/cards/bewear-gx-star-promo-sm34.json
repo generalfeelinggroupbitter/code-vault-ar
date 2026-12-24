@@ -1,0 +1,40 @@
+{
+ "id": "bewear-gx-star-promo-sm34",
+ "name": "2017 Pokémon Sm Black Star Promo Bewear Gx Box Bewear Gx #SM34",
+ "game": "pokemon",
+ "match": [
+  "BEWEAR GX",
+  "STAR",
+  "SM34"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d9befc1e-3c14-414d-80c3-66b4d709d509/sold",
+  "https://alt.xyz/itm/9e4759dc-9ee3-4392-8334-6e16380ba487/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

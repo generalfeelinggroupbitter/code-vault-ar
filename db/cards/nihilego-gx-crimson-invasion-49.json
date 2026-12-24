@@ -1,0 +1,45 @@
+{
+ "id": "nihilego-gx-crimson-invasion-49",
+ "name": "2017 Pokémon Sun and Moon Crimson Invasion Nihilego Gx #49",
+ "game": "pokemon",
+ "match": [
+  "NIHILEGO GX",
+  "CRIMSON INVASION",
+  "49"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 252,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/22f9b785-70b9-429b-80f1-1846f8be4973/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

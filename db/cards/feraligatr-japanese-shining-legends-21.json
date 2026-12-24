@@ -1,0 +1,37 @@
+{
+ "id": "feraligatr-japanese-shining-legends-21",
+ "name": "2017 Pokémon Shining Legends Japanese Feraligatr #21",
+ "game": "pokemon",
+ "match": [
+  "FERALIGATR",
+  "SHINING LEGENDS",
+  "21"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 84,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f91539d7-bd34-464a-bc9f-b4f87b230532/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

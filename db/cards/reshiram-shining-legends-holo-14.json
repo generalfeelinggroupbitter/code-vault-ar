@@ -1,0 +1,40 @@
+{
+ "id": "reshiram-shining-legends-holo-14",
+ "name": "2017 Pokémon Sun and Moon Shining Legends Holo Reshiram #14",
+ "game": "pokemon",
+ "match": [
+  "RESHIRAM",
+  "SHINING LEGENDS",
+  "14"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 385,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a3a72f96-1806-4018-9f22-e7343a8df495/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

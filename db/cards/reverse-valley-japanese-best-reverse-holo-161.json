@@ -1,0 +1,37 @@
+{
+ "id": "reverse-valley-japanese-best-reverse-holo-161",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Reverse Valley #161",
+ "game": "pokemon",
+ "match": [
+  "REVERSE VALLEY",
+  "BEST",
+  "161"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c0661841-9452-494c-85a3-fe7dc5dcd166/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

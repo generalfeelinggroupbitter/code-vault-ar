@@ -1,0 +1,37 @@
+{
+ "id": "guzma-japanese-darkness-that-consumes-light-56",
+ "name": "2017 Pokémon Japanese Sun & Moon Darkness That Consumes Light Guzma #56",
+ "game": "pokemon",
+ "match": [
+  "GUZMA",
+  "DARKNESS THAT CONSUMES LIGHT",
+  "56"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3958bcf4-12fd-4f43-854f-e32577955d06/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

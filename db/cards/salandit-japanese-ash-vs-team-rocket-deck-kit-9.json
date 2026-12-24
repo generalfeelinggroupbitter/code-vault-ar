@@ -1,0 +1,37 @@
+{
+ "id": "salandit-japanese-ash-vs-team-rocket-deck-kit-9",
+ "name": "2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Salandit #009",
+ "game": "pokemon",
+ "match": [
+  "SALANDIT",
+  "ASH VS TEAM ROCKET DECK KIT",
+  "9"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 82,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ebe38d06-6c44-42ca-bcba-97f22167984e/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

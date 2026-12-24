@@ -1,0 +1,37 @@
+{
+ "id": "alolan-raichu-gx-japanese-card-gym-promo-161",
+ "name": "2017 Pokémon Sun and Moon Promo Card Gym Japanese Alolan Raichu Gx #161SMP",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN RAICHU GX",
+  "CARD GYM",
+  "161SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 64,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9874011e-18b4-438f-80cc-264913c7bf8a/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

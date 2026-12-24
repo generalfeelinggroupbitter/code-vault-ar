@@ -1,0 +1,38 @@
+{
+ "id": "ditto-mimikyu-pikachu-center-online-monthly-postcard",
+ "name": "2017 Pokémon Center Online Monthly Postcard October Ditto/Mimikyu/Pikachu",
+ "game": "pokemon",
+ "match": [
+  "DITTO MIMIKYU PIKACHU",
+  "CENTER ONLINE MONTHLY POSTCARD"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 425,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 205,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/76566e3a-c5ad-45fd-8740-3609532f69ca/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

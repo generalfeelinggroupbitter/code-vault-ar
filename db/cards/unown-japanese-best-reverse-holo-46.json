@@ -1,0 +1,37 @@
+{
+ "id": "unown-japanese-best-reverse-holo-46",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Unown #046",
+ "game": "pokemon",
+ "match": [
+  "UNOWN",
+  "BEST",
+  "46"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e0a32092-5e8d-4856-9b0a-1c9ede443e52/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

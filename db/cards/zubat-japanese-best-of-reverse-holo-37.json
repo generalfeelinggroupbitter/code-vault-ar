@@ -1,0 +1,37 @@
+{
+ "id": "zubat-japanese-best-of-reverse-holo-37",
+ "name": "2017 Pokémon the Best of XY Japanese Reverse Holo Zubat #037",
+ "game": "pokemon",
+ "match": [
+  "ZUBAT",
+  "BEST OF",
+  "37"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 185,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/538ecae7-7fc2-4ca4-8e07-f2465022e632/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "miltank-reverse-foil-japanese-best-of-reverse-holo-101",
+ "name": "2017 Pokémon Japanese the Best of XY Miltank-Reverse Foil #101",
+ "game": "pokemon",
+ "match": [
+  "MILTANK REVERSE FOIL",
+  "BEST OF",
+  "101"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 263,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/916fcab3-998f-4e1b-b39c-f6ef27e78fde/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

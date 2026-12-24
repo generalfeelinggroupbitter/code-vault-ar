@@ -1,0 +1,43 @@
+{
+ "id": "eevee-japanese-strength-expansion-pack-41",
+ "name": "2017 Pokémon Sun and Moon Strength Expansion Pack Japanese Eevee #41",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "STRENGTH EXPANSION PACK",
+  "41"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/814e9b16-4e37-45d2-87c7-f9867901c2c8/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

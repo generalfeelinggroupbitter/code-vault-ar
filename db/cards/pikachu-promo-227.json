@@ -1,0 +1,38 @@
+{
+ "id": "pikachu-promo-227",
+ "name": "2017 Pokémon Sun and Moon Promo Pokémon Card Friendly Shop Purchase Campaign Pikachu #227SMP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "227SMP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-29",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 8",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bbcc3f65-6ea7-4dca-95d5-b52e0d3366c2/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

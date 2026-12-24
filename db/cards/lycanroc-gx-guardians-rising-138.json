@@ -1,0 +1,39 @@
+{
+ "id": "lycanroc-gx-guardians-rising-138",
+ "name": "2017 Guardians Rising English Lycanroc Gx #138",
+ "game": "pokemon",
+ "match": [
+  "LYCANROC GX",
+  "GUARDIANS RISING",
+  "138"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 455,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8995ccdc-8960-4c95-b377-a499e8eeeb51/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

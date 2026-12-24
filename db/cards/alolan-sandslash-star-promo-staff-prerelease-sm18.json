@@ -1,0 +1,45 @@
+{
+ "id": "alolan-sandslash-star-promo-staff-prerelease-sm18",
+ "name": "2017 Pokémon Sm Black Star Promo Guardians Rising Prerelease Staff Alolan Sandslash #SM18",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN SANDSLASH",
+  "STAR",
+  "SM18"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "CGC 8.5",
+   "usd": 220,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC 8.5",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 8.5",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/22637f38-6867-4eed-adfd-fc7655e067c3/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

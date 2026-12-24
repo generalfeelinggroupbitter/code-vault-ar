@@ -1,0 +1,39 @@
+{
+ "id": "charizard-gx-star-promo-sm60",
+ "name": "2017 Pokémon Sun and Moon Black Star Promo Premium Collection Jumbo Charizard Gx #SM60",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD GX",
+  "STAR",
+  "SM60"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 8",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 5",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/73be860c-8599-4bdf-8de7-72a631d69c80/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

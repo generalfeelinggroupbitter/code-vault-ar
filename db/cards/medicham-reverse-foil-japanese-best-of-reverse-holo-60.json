@@ -1,0 +1,43 @@
+{
+ "id": "medicham-reverse-foil-japanese-best-of-reverse-holo-60",
+ "name": "2017 Pokémon Japanese the Best of XY Medicham-Reverse Foil #60",
+ "game": "pokemon",
+ "match": [
+  "MEDICHAM REVERSE FOIL",
+  "BEST OF",
+  "60"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 126,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/781bc6a7-a5d9-4cc6-848d-21cd558fbff6/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

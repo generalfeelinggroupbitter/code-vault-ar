@@ -1,0 +1,37 @@
+{
+ "id": "glaceon-gx-japanese-ultra-sm5m-67",
+ "name": "2017 Ultra Moon - Sm5m Japanese Glaceon Gx #67",
+ "game": "pokemon",
+ "match": [
+  "GLACEON GX",
+  "ULTRA SM5M",
+  "67"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 174,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3d32f7d8-ed15-412c-8ff0-dd1804abc1ff/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "meloetta-star-promo-holo-xy193",
+ "name": "2017 Black Star Promos - XY English Holo Magearna Mythical Collection Meloetta #XY193",
+ "game": "pokemon",
+ "match": [
+  "MELOETTA",
+  "STAR",
+  "XY193"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 325,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d8122d6b-70a5-4bdf-9abc-bbd1da7ed3a0/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

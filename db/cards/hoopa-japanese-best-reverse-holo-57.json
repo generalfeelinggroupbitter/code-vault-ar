@@ -1,0 +1,37 @@
+{
+ "id": "hoopa-japanese-best-reverse-holo-57",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Hoopa #057",
+ "game": "pokemon",
+ "match": [
+  "HOOPA",
+  "BEST",
+  "57"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 168,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/758ec8ce-a99f-4d1d-9cc4-cb5b8323bc09/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

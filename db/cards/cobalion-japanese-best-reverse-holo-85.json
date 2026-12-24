@@ -1,0 +1,37 @@
+{
+ "id": "cobalion-japanese-best-reverse-holo-85",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Cobalion #085",
+ "game": "pokemon",
+ "match": [
+  "COBALION",
+  "BEST",
+  "85"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 195,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8b2732ca-f02e-4973-b54b-108a8d9e27ac/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

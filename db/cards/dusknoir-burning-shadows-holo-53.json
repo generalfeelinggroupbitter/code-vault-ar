@@ -1,0 +1,40 @@
+{
+ "id": "dusknoir-burning-shadows-holo-53",
+ "name": "2017 Pokémon Sun and Moon Burning Shadows Holo Dusknoir #53",
+ "game": "pokemon",
+ "match": [
+  "DUSKNOIR",
+  "BURNING SHADOWS",
+  "53"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 750,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 750,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/22d97de9-c92f-4eae-9884-0bba16dd36dc/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "necrozma-gx-burning-shadows-63",
+ "name": "2017 Pokémon Sun and Moon Burning Shadows Necrozma Gx #63",
+ "game": "pokemon",
+ "match": [
+  "NECROZMA GX",
+  "BURNING SHADOWS",
+  "63"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 240,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6dab08c0-cbba-4cf7-a9f7-cead86eb1618/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

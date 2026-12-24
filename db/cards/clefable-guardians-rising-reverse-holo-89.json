@@ -1,0 +1,39 @@
+{
+ "id": "clefable-guardians-rising-reverse-holo-89",
+ "name": "2017 Pokémon Sun and Moon Guardians Rising Reverse Holo Clefable #89",
+ "game": "pokemon",
+ "match": [
+  "CLEFABLE",
+  "GUARDIANS RISING",
+  "89"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 1260,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 10800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7f50ab8c-3906-461a-93dd-760c6d5fc304/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

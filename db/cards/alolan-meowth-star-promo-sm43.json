@@ -1,0 +1,45 @@
+{
+ "id": "alolan-meowth-star-promo-sm43",
+ "name": "2017 Pokémon Sun and Moon Black Star Promo Burning Shadows Three Pack Blisters Alolan Meowth #SM43",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN MEOWTH",
+  "STAR",
+  "SM43"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 9",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 7",
+   "usd": 74,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b00d6f4b-3b98-4e84-8886-b82457a4aad5/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

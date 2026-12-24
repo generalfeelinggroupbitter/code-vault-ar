@@ -1,0 +1,38 @@
+{
+ "id": "mudkip-all-star-playing-cards",
+ "name": "2017 Pokémon All Star Playing Cards Three of Spades Mudkip",
+ "game": "pokemon",
+ "match": [
+  "MUDKIP",
+  "ALL STAR PLAYING CARDS"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 185,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 123,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/73b054b6-0dd2-4ca6-8a67-55ee06e3fb31/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

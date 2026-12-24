@@ -1,0 +1,39 @@
+{
+ "id": "alolan-golem-holo-japanese-moonlight-holo-17",
+ "name": "2017 Pokémon Japanese Sun & Moon Alolan Moonlight Alolan Moonlight Alolan Golem Holo #17",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN GOLEM HOLO",
+  "MOONLIGHT",
+  "17"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 151,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/41349b7d-46b2-49c0-a5f9-dfe2cc3f0de0/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "turtonator-gx-guardians-rising-131",
+ "name": "2017 Pokémon Sun and Moon Guardians Rising Turtonator Gx #131",
+ "game": "pokemon",
+ "match": [
+  "TURTONATOR GX",
+  "GUARDIANS RISING",
+  "131"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 1025,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 264,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1706a474-5db7-4d59-98d1-bdf29ab11b1a/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

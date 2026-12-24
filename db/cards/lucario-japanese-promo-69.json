@@ -1,0 +1,36 @@
+{
+ "id": "lucario-japanese-promo-69",
+ "name": "2017 Sun & Moon Promos Japanese To Have Seen the Battle Rainbow Box Buy Campaign Lucario #69",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO",
+  "69"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 194,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d5b0836a-48f1-465e-9fea-2e1b26e01384/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "skyla-japanese-best-reverse-holo-148",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Skyla #148",
+ "game": "pokemon",
+ "match": [
+  "SKYLA",
+  "BEST",
+  "148"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9febe4e4-72f3-4542-bf0d-0063d042df7a/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

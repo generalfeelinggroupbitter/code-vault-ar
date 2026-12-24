@@ -1,0 +1,37 @@
+{
+ "id": "lucario-r-japanese-ultra-37",
+ "name": "2017 Ultra Pokémon Sun and Moon Moon Japanese Lucario R #37",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO R",
+  "ULTRA",
+  "37"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/09f4cee5-ab18-45c2-b827-2d76b6c5d517/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

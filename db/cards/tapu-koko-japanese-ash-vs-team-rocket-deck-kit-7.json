@@ -1,0 +1,37 @@
+{
+ "id": "tapu-koko-japanese-ash-vs-team-rocket-deck-kit-7",
+ "name": "2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Tapu Koko #007",
+ "game": "pokemon",
+ "match": [
+  "TAPU KOKO",
+  "ASH VS TEAM ROCKET DECK KIT",
+  "7"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/da195260-ef5a-45d6-b9db-53b73224c8d2/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

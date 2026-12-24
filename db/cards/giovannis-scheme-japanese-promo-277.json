@@ -1,0 +1,42 @@
+{
+ "id": "giovannis-scheme-japanese-promo-277",
+ "name": "2017 Pokémon XY Promo Japanese 20th Anniversary Team Rocket Special Case Giovanni's Scheme #277",
+ "game": "pokemon",
+ "match": [
+  "GIOVANNIS SCHEME",
+  "277"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 24150,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 25010,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 27500,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6c337461-1b1f-44ca-836d-be821e6e66f0/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

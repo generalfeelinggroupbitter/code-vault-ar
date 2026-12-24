@@ -1,0 +1,39 @@
+{
+ "id": "salazzle-gx-burning-shadows-151",
+ "name": "2017 Pokémon Sun and Moon Burning Shadows Salazzle Gx #151",
+ "game": "pokemon",
+ "match": [
+  "SALAZZLE GX",
+  "BURNING SHADOWS",
+  "151"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 630,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 1551,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3ecd4c5f-0668-4f22-be51-e133b2749421/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

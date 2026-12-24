@@ -1,0 +1,37 @@
+{
+ "id": "lunala-japanese-ultra-32",
+ "name": "2017 Ultra Pokémon Sun and Moon Moon Japanese Lunala #32",
+ "game": "pokemon",
+ "match": [
+  "LUNALA",
+  "ULTRA",
+  "32"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/050f886a-50ca-43cf-bb5d-791e1851b25e/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

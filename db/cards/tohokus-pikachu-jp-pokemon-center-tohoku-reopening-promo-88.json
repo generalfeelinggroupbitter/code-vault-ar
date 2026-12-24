@@ -1,0 +1,37 @@
+{
+ "id": "tohokus-pikachu-jp-pokemon-center-tohoku-reopening-promo-88",
+ "name": "2017 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Tohoku's Pikachu Stamp [Pokémon Center Tohoku]/(Reopening Event Purchase Campaign) #088SMP",
+ "game": "pokemon",
+ "match": [
+  "TOHOKUS PIKACHU STAMP POKEMON CENTER TOHOKU REOPENING EVENT PURCHASE CAMPAIGN",
+  "CARD GAME P",
+  "88SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "BGS 8.5",
+   "usd": 279,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "BGS 8.5",
+   "usd": 366,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a37c5c0e-8911-4789-8f92-d32443df9c8d/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

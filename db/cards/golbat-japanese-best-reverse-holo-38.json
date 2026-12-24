@@ -1,0 +1,37 @@
+{
+ "id": "golbat-japanese-best-reverse-holo-38",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Golbat #038",
+ "game": "pokemon",
+ "match": [
+  "GOLBAT",
+  "BEST",
+  "38"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 59,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/49194868-d233-4f65-94cd-7d7aec95aa84/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

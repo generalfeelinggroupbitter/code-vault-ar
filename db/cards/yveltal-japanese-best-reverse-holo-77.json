@@ -1,0 +1,37 @@
+{
+ "id": "yveltal-japanese-best-reverse-holo-77",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Yveltal #077",
+ "game": "pokemon",
+ "match": [
+  "YVELTAL",
+  "BEST",
+  "77"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a9a6d609-f3e3-4a35-ae94-03c8adf62e40/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

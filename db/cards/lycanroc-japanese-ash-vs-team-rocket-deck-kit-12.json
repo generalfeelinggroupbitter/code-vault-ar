@@ -1,0 +1,37 @@
+{
+ "id": "lycanroc-japanese-ash-vs-team-rocket-deck-kit-12",
+ "name": "2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Lycanroc #012",
+ "game": "pokemon",
+ "match": [
+  "LYCANROC",
+  "ASH VS TEAM ROCKET DECK KIT",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/060d161d-2b71-44b7-a2c2-988260b1ff62/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

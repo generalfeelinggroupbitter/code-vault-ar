@@ -1,0 +1,39 @@
+{
+ "id": "rowlet-kodomo-newspaper-subscription-promo-49",
+ "name": "2017 Pokémon Sun and Moon Kodomo Newspaper Subscription Promos Rowlet #049SMP",
+ "game": "pokemon",
+ "match": [
+  "ROWLET",
+  "KODOMO NEWSPAPER SUBSCRIPTION",
+  "49SMP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 121,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/716826a4-0620-43c4-9843-85ea2b39a574/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

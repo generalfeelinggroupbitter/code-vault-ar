@@ -1,0 +1,37 @@
+{
+ "id": "team-flare-grunt-japanese-best-of-186",
+ "name": "2017 Pokémon the Best of XY Japanese Team Flare Grunt #186",
+ "game": "pokemon",
+ "match": [
+  "TEAM FLARE GRUNT",
+  "BEST OF",
+  "186"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 137,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c97eec5e-07e8-4be0-a4e9-fa82d91e8511/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

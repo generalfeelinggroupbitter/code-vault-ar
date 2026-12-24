@@ -1,0 +1,39 @@
+{
+ "id": "mandibuzz-break-star-promo-xy182",
+ "name": "2017 Pokémon XY Black Star Promo Arcanine Break Evolution Box Mandibuzz Break #XY182",
+ "game": "pokemon",
+ "match": [
+  "MANDIBUZZ BREAK",
+  "STAR",
+  "XY182"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 9",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC 9",
+   "usd": 95,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c1117add-f8ec-4c3c-8493-fd1a9898bc89/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

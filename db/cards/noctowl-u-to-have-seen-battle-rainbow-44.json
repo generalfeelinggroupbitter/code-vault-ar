@@ -1,0 +1,39 @@
+{
+ "id": "noctowl-u-to-have-seen-battle-rainbow-44",
+ "name": "2017 Pokémon To Have Seen the Battle Rainbow Noctowl U #44",
+ "game": "pokemon",
+ "match": [
+  "NOCTOWL U",
+  "TO HAVE SEEN BATTLE RAINBOW",
+  "44"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 83,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e59e314f-e824-49f9-97f5-19e46d901a86/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

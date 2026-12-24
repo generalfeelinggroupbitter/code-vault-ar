@@ -1,0 +1,37 @@
+{
+ "id": "alolan-sandshrew-japanese-enhanced-facing-a-new-trial-11",
+ "name": "2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Alolan Sandshrew #011",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN SANDSHREW",
+  "ENHANCED FACING A NEW TRIAL",
+  "11"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6874bf26-0586-438a-9e2c-a409619c2177/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

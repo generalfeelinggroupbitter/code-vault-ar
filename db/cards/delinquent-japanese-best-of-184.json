@@ -1,0 +1,37 @@
+{
+ "id": "delinquent-japanese-best-of-184",
+ "name": "2017 Pokémon the Best of XY Japanese Delinquent #184",
+ "game": "pokemon",
+ "match": [
+  "DELINQUENT",
+  "BEST OF",
+  "184"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 455,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 1846,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cac9b656-5aab-4f1d-9e22-ae34110813d4/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

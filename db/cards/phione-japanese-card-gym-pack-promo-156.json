@@ -1,0 +1,37 @@
+{
+ "id": "phione-japanese-card-gym-pack-promo-156",
+ "name": "2017 Pokémon Sun and Moon Promo Card Gym Pack Japanese Phione #156SMP",
+ "game": "pokemon",
+ "match": [
+  "PHIONE",
+  "CARD GYM PACK",
+  "156SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 114,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 64,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/581a9641-2fbd-40c2-b5d5-3f551336fced/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

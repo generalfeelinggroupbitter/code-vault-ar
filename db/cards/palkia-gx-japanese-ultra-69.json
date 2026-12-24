@@ -1,0 +1,37 @@
+{
+ "id": "palkia-gx-japanese-ultra-69",
+ "name": "2017 Ultra Pokémon Sun and Moon Moon Japanese Palkia Gx #69",
+ "game": "pokemon",
+ "match": [
+  "PALKIA GX",
+  "ULTRA",
+  "69"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 186,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/00467526-3241-4429-acd2-4f4d88738a06/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

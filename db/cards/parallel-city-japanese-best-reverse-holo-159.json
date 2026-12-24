@@ -1,0 +1,37 @@
+{
+ "id": "parallel-city-japanese-best-reverse-holo-159",
+ "name": "2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Parallel City #159",
+ "game": "pokemon",
+ "match": [
+  "PARALLEL CITY",
+  "BEST",
+  "159"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 290,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 270,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b1eba023-e656-46da-b890-6f0218bc79f6/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

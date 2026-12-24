@@ -1,0 +1,45 @@
+{
+ "id": "sylveon-gx-high-class-pack-battle-boost-73",
+ "name": "2017 Pokémon High Class Pack Gx Battle Boost Sylveon Gx #73",
+ "game": "pokemon",
+ "match": [
+  "SYLVEON GX",
+  "HIGH CLASS PACK BATTLE BOOST",
+  "73"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/47fb39ab-e607-47e4-9441-4da63c82eb62/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

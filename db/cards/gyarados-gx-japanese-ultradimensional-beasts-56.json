@@ -1,0 +1,43 @@
+{
+ "id": "gyarados-gx-japanese-ultradimensional-beasts-56",
+ "name": "2017 Pokémon Sun and Moon Ultradimensional Beasts Japanese Hyper Rare Gyarados Gx #56",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS GX",
+  "ULTRADIMENSIONAL BEASTS",
+  "56"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 260,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 511,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4b532a80-4d47-4db5-b046-ec4d6776b1a7/sold"
+ ],
+ "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}
