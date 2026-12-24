@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579044 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579082 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118726,10 +118726,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 7 sales, newest 2026-08-09 at $7
 
 ## 2017 Pokémon Sun and Moon Gx Battle Boost Japanese Solgaleo Gx #125
-`solgaleo-gx-japanese-battle-boost-125` · checked 2026-12-24 · https://alt.xyz/itm/177207d2-a4b2-4046-98c7-34e88894a38e/sold
+`solgaleo-gx-japanese-battle-boost-125` · checked 2026-12-25 · https://alt.xyz/itm/177207d2-a4b2-4046-98c7-34e88894a38e/sold, https://alt.xyz/itm/ffee2012-b304-4f6d-8378-529473200e6b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $97
-- **CGC 10**: 2 sales, newest 2026-11-28 at $72
+- **PSA 10**: 14 sales, newest 2026-12-06 at $97
+- **PSA 9**: 15 sales, newest 2026-11-16 at $22
+- **PSA 8**: 3 sales, newest 2026-11-16 at $21
+- **CGC 10**: 7 sales, newest 2026-11-28 at $72
+- **CGC 9**: 1 sale, newest 2025-03-23 at $16
+- **BGS 9.5**: 1 sale, newest 2026-06-10 at $50
+- **BGS 9**: 2 sales, newest 2026-03-15 at $20
 
 ## 2017 Pokémon Sun and Moon High Class Pack Gx Battle Boost Japanese Lillie #119
 `lillie-japanese-high-class-pack-gx-battle-boost-119` · checked 2026-12-24 · https://alt.xyz/itm/d3eeac87-998d-47f8-8b4c-4f6e19b078d7/sold, https://alt.xyz/itm/0749013d-0424-45c9-afe8-969d0556fc6c/sold
