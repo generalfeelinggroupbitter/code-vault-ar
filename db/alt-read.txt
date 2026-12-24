@@ -13846,3 +13846,5 @@ wobbuffet-japanese-ash-vs-team-rocket-deck-kit-8 | ONEREAD-DONE | 2026-12-25 | r
 mewtwo-ex-japanese-best-of-43 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
 rowlet-japanese-ash-vs-team-rocket-deck-kit-1 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades
 raichu-gx-star-shining-legends-special-collection-promo-sm90 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 6 grades
+shaymin-shining-legends-holo-7 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 17 grades
+meowth-japanese-ash-vs-team-rocket-deck-kit-13 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 12 grades

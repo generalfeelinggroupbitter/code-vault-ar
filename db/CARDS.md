@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571851 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118891,9 +118891,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-26 at $6
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shaymin #7
-`shaymin-shining-legends-holo-7` · checked 2026-12-24 · https://alt.xyz/itm/2b7b1c0b-94b9-4695-9ffa-436af034cb6e/sold
+`shaymin-shining-legends-holo-7` · checked 2026-12-25 · https://alt.xyz/itm/2b7b1c0b-94b9-4695-9ffa-436af034cb6e/sold, https://alt.xyz/itm/7969a4d0-27cc-4945-8a17-4afb38767531/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $325
+- **PSA 10**: 15 sales, newest 2026-11-16 at $325
+- **PSA 9**: 16 sales, newest 2026-12-16 at $20
+- **PSA 8**: 8 sales, newest 2026-10-24 at $17
+- **PSA 7**: 3 sales, newest 2026-07-22 at $16
+- **PSA 6**: 1 sale, newest 2024-07-07 at $4
+- **CGC 10**: 5 sales, newest 2026-12-06 at $12
+- **CGC 9**: 4 sales, newest 2026-11-23 at $9
+- **CGC 8**: 1 sale, newest 2026-09-06 at $7
+- **CGC 7.5**: 1 sale, newest 2026-03-01 at $2
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shining Arceus #57
 `shining-arceus-legends-holo-57` · checked 2026-12-25 · https://alt.xyz/itm/d3d3a13e-9cc6-4ca5-982d-85767f8f8c1d/sold, https://alt.xyz/itm/837555ca-b737-46e6-bd30-7f209df3281c/sold
@@ -120453,10 +120461,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2025-11-04 at $153
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Meowth #013
-`meowth-japanese-ash-vs-team-rocket-deck-kit-13` · checked 2026-12-24 · https://alt.xyz/itm/68f21205-e61c-4984-a5a7-8c56b246a841/sold
+`meowth-japanese-ash-vs-team-rocket-deck-kit-13` · checked 2026-12-25 · https://alt.xyz/itm/68f21205-e61c-4984-a5a7-8c56b246a841/sold, https://alt.xyz/itm/1a8c3a1d-f4bc-4449-a2d4-74a0a5f17bc7/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-02 at $166
-- **CGC 10**: 2 sales, newest 2026-12-11 at $67
+- **PSA 10**: 16 sales, newest 2026-12-02 at $173
+- **PSA 9**: 3 sales, newest 2026-08-13 at $140
+- **PSA 7**: 1 sale, newest 2026-01-14 at $30
+- **CGC 10**: 5 sales, newest 2026-12-11 at $67
+- **CGC 9**: 1 sale, newest 2024-09-29 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-02-28 at $150
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Rowlet #001
 `rowlet-japanese-ash-vs-team-rocket-deck-kit-1` · checked 2026-12-25 · https://alt.xyz/itm/b4c234c7-f317-4a82-aa59-22a4af5523f6/sold, https://alt.xyz/itm/847a2ea2-fd37-454d-a328-6816863745ba/sold
