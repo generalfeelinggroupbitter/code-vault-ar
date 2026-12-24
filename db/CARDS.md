@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574515 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574631 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115967,9 +115967,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2023-05-07 at $41
 
 ## 2017 Pokémon Sm Black Star Promo Guardians Rising Prerelease Staff Alolan Sandslash #SM18
-`alolan-sandslash-star-promo-staff-prerelease-sm18` · checked 2026-12-24 · https://alt.xyz/itm/22637f38-6867-4eed-adfd-fc7655e067c3/sold
+`alolan-sandslash-star-promo-staff-prerelease-sm18` · checked 2026-12-25 · https://alt.xyz/itm/22637f38-6867-4eed-adfd-fc7655e067c3/sold, https://alt.xyz/itm/58837bc0-1411-4ca9-848c-e0f46dce7ee1/sold
 
-- **CGC 8.5**: 3 sales, newest 2026-12-12 at $220
+- **PSA 10**: 2 sales, newest 2026-03-22 at $1,500
+- **PSA 9**: 6 sales, newest 2026-03-19 at $75
+- **PSA 8**: 5 sales, newest 2026-07-02 at $400
+- **PSA 7**: 2 sales, newest 2023-10-05 at $21
+- **PSA 6**: 2 sales, newest 2026-05-16 at $44
+- **PSA 3**: 1 sale, newest 2022-11-09 at $18
+- **CGC 9**: 2 sales, newest 2026-09-22 at $315
+- **CGC 8.5**: 4 sales, newest 2026-12-12 at $220
+- **CGC 7**: 1 sale, newest 2025-08-17 at $17
+- **CGC 6.5**: 2 sales, newest 2026-09-12 at $61
+- **CGC 7.5**: 2 sales, newest 2026-07-19 at $128
+- **PSA Authentic**: 1 sale, newest 2025-02-02 at $113
 
 ## 2017 Pokémon Sm Black Star Promo Shining Legends Collector Chest Latias #SM87
 `latias-star-promo-sm87` · checked 2026-12-24 · https://alt.xyz/itm/758d7c0a-db28-4eb4-ad34-46ad852d1e32/sold, https://alt.xyz/itm/2dd58a82-b6bf-4edb-a81f-305432602787/sold
@@ -120796,14 +120807,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 8 sales, newest 2026-09-23 at $12
 
 ## 2017 Pokémon XY Breakpoint Premium Trainer XY Collection Promo Delinquent #98B
-`delinquent-breakpoint-premium-trainer-collection-promo-98` · checked 2026-12-24 · https://alt.xyz/itm/2fbf1c0c-169d-4400-879d-70728fc56693/sold
+`delinquent-breakpoint-premium-trainer-collection-promo-98` · checked 2026-12-25 · https://alt.xyz/itm/2fbf1c0c-169d-4400-879d-70728fc56693/sold, https://alt.xyz/itm/01bccfa5-1b96-49e9-81d2-007576cfeaa4/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-13 at $230
-- **PSA 8**: 3 sales, newest 2026-12-10 at $78
-- **PSA 7**: 4 sales, newest 2026-11-28 at $70
-- **PSA 6**: 1 sale, newest 2026-12-17 at $55
+- **PSA 10**: 13 sales, newest 2026-05-19 at $2,052
+- **PSA 9**: 16 sales, newest 2026-12-13 at $230
+- **PSA 8**: 13 sales, newest 2026-12-10 at $78
+- **PSA 7**: 15 sales, newest 2026-12-18 at $40
+- **PSA 6**: 10 sales, newest 2026-12-21 at $42
+- **PSA 5**: 2 sales, newest 2025-05-05 at $27
+- **PSA 2**: 1 sale, newest 2024-10-01 at $17
 - **CGC 10**: 1 sale, newest 2026-10-13 at $175
-- **CGC 8.5**: 1 sale, newest 2026-12-21 at $55
+- **CGC 9.5**: 2 sales, newest 2025-07-26 at $160
+- **CGC 9**: 3 sales, newest 2026-04-21 at $65
+- **CGC 8.5**: 12 sales, newest 2026-12-21 at $55
+- **CGC 8**: 4 sales, newest 2026-08-16 at $62
+- **CGC 7**: 2 sales, newest 2026-11-16 at $34
+- **BGS 9**: 1 sale, newest 2026-06-16 at $117
+- **BGS 8.5**: 1 sale, newest 2025-07-27 at $38
+- **BGS 8**: 1 sale, newest 2025-10-15 at $51
+- **CGC 7.5**: 2 sales, newest 2024-04-27 at $35
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $43
+- **PSA 8.5**: 1 sale, newest 2024-12-25 at $50
 
 ## 2017 Pokémon XY Japanese the Best of XY Karen #183
 `karen-japanese-183` · checked 2026-12-24 · https://alt.xyz/itm/df2bbae2-7e9e-4809-b7f0-0b76c7b2636a/sold, https://alt.xyz/itm/3651bcd5-2b9a-4fe5-b844-f16340cae93f/sold
