@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574880 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574968 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117623,9 +117623,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-12 at $100
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Silvally Gx #119
-`silvally-gx-crimson-invasion-119` · checked 2026-12-24 · https://alt.xyz/itm/62e96bbe-761f-4edf-96bd-ae9e942ed393/sold
+`silvally-gx-crimson-invasion-119` · checked 2026-12-25 · https://alt.xyz/itm/62e96bbe-761f-4edf-96bd-ae9e942ed393/sold, https://alt.xyz/itm/b6165ab5-20fe-4033-8a87-2b63241f12b4/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $162
+- **PSA 10**: 16 sales, newest 2026-12-03 at $157
+- **PSA 9**: 15 sales, newest 2026-10-26 at $31
+- **PSA 8**: 15 sales, newest 2026-11-18 at $16
+- **PSA 7**: 1 sale, newest 2026-01-25 at $11
+- **CGC 10**: 1 sale, newest 2025-09-28 at $28
+- **CGC 9.5**: 1 sale, newest 2025-01-16 at $6
+- **CGC 9**: 2 sales, newest 2025-11-11 at $16
+- **CGC 8.5**: 1 sale, newest 2026-11-05 at $19
+- **CGC 8**: 1 sale, newest 2026-03-02 at $24
+- **BGS 9**: 2 sales, newest 2026-02-09 at $27
+- **BGS 7.5**: 1 sale, newest 2023-04-23 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $89
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Silvally Gx #90
 `silvally-gx-crimson-invasion-90` · checked 2026-12-24 · https://alt.xyz/itm/da854c37-053d-4f1a-a6b2-3a6ac2e71af1/sold
@@ -120426,10 +120437,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-27 at $50
 
 ## 2017 Pokémon the Best of XY Lugia Ex #103
-`lugia-ex-best-of-103` · checked 2026-12-24 · https://alt.xyz/itm/db409a14-c0e9-45b6-907b-7133f0d31985/sold
+`lugia-ex-best-of-103` · checked 2026-12-25 · https://alt.xyz/itm/db409a14-c0e9-45b6-907b-7133f0d31985/sold, https://alt.xyz/itm/3f0076d4-0eef-4dac-9727-11556df94b4a/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-08 at $180
-- **CGC 10**: 2 sales, newest 2026-11-08 at $100
+- **PSA 10**: 15 sales, newest 2026-12-08 at $180
+- **PSA 9**: 16 sales, newest 2026-12-04 at $23
+- **PSA 8**: 2 sales, newest 2026-04-21 at $60
+- **CGC 10**: 5 sales, newest 2026-12-13 at $38
+- **CGC 8.5**: 1 sale, newest 2025-10-23 at $9
+- **BGS 10**: 2 sales, newest 2025-10-15 at $80
+- **BGS 9.5**: 2 sales, newest 2024-11-18 at $17
+- **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $144
 
 ## 2017 Pokémon the Best of XY Reverse Holo Mew #44
 `mew-best-of-reverse-holo-44` · checked 2026-12-24 · https://alt.xyz/itm/5c17fce2-d515-4fbb-b0b8-1d3027a182df/sold, https://alt.xyz/itm/39a47d12-e01c-4ff5-9662-6775210cf723/sold

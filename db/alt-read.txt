@@ -13921,3 +13921,5 @@ metagross-gx-guardians-hidden-fates-157 | ONEREAD-DONE | 2026-12-25 | replaced 2
 jirachi-japanese-best-of-80 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 11 grades
 hau-japanese-20 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 11 grades
 crobat-japanese-best-of-reverse-holo-39 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 4 grades
+lugia-ex-best-of-103 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 14 grades
+silvally-gx-crimson-invasion-119 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
