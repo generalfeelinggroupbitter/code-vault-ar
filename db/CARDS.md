@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555965 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556100 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116787,14 +116787,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-14 at $700
 
 ## 2017 Pokémon Sun and Moon Promo Card Festa Japanese Pikachu #061
-`pikachu-japanese-card-festa-promo-61` · checked 2026-12-24 · https://alt.xyz/itm/7b5f3b77-d2e0-48e6-9658-8ddf4c095df7/sold
+`pikachu-japanese-card-festa-promo-61` · checked 2026-12-24 · https://alt.xyz/itm/7b5f3b77-d2e0-48e6-9658-8ddf4c095df7/sold, https://alt.xyz/itm/8753b18c-12dd-4c81-885a-7fb1bbccd9ac/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $2,650
-- **PSA 9**: 12 sales, newest 2026-12-19 at $1,224
-- **PSA 8**: 2 sales, newest 2026-12-13 at $1,001
-- **PSA 5**: 1 sale, newest 2026-11-03 at $657
-- **PSA 4**: 3 sales, newest 2026-12-20 at $479
-- **BBlack Label 10**: 1 sale, newest 2026-10-04 at $30,600
+- **PSA 9**: 16 sales, newest 2026-12-19 at $1,224
+- **PSA 8**: 10 sales, newest 2026-12-13 at $1,001
+- **PSA 7**: 7 sales, newest 2026-03-25 at $720
+- **PSA 6**: 12 sales, newest 2026-07-16 at $802
+- **PSA 5**: 5 sales, newest 2026-11-03 at $657
+- **PSA 4**: 8 sales, newest 2026-12-20 at $903
+- **PSA 3**: 1 sale, newest 2023-11-18 at $200
+- **PSA 1**: 1 sale, newest 2026-08-26 at $1,362
+- **CGC 10**: 2 sales, newest 2026-04-12 at $1,450
+- **CGC 9**: 1 sale, newest 2025-11-15 at $1,000
+- **BGS 10**: 7 sales, newest 2026-09-23 at $2,951
+- **BGS 9.5**: 7 sales, newest 2024-08-18 at $288
+- **BGS 9**: 4 sales, newest 2026-06-19 at $1,018
+- **BGS 8.5**: 4 sales, newest 2025-12-05 at $700
+- **BGS 7**: 1 sale, newest 2025-09-28 at $469
+- **BGS Black Label 10**: 3 sales, newest 2026-10-04 at $30,600
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $840
+- **CGC Pristine 10**: 1 sale, newest 2024-10-30 at $787
 
 ## 2017 Pokémon Sun and Moon Promo Card Gym Japanese Alolan Raichu Gx #161SMP
 `alolan-raichu-gx-japanese-card-gym-promo-161` · checked 2026-12-24 · https://alt.xyz/itm/9874011e-18b4-438f-80cc-264913c7bf8a/sold
@@ -117856,23 +117869,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2023-07-23 at $31
 
 ## 2017 Pokémon XY Black Star Promo Premium Trainer XY Collection Holo Yveltal Ex #XY150a
-`yveltal-ex-star-promo-holo-xy150a` · checked 2026-12-24 · https://alt.xyz/itm/998f2d31-50b9-4a46-ab43-a2efca8ffde1/sold
+`yveltal-ex-star-promo-holo-xy150a` · checked 2026-12-24 · https://alt.xyz/itm/998f2d31-50b9-4a46-ab43-a2efca8ffde1/sold, https://alt.xyz/itm/612007de-4561-46e4-ba58-8d5aedc144d3/sold
 
 - **PSA 10**: 10 sales, newest 2026-12-07 at $8,600
-- **PSA 9**: 12 sales, newest 2026-12-13 at $690
-- **PSA 8**: 16 sales, newest 2026-12-21 at $350
-- **PSA 7**: 14 sales, newest 2026-12-09 at $260
-- **PSA 6**: 6 sales, newest 2026-12-21 at $223
-- **PSA 5**: 2 sales, newest 2026-11-17 at $185
+- **PSA 9**: 14 sales, newest 2026-12-13 at $690
+- **PSA 8**: 13 sales, newest 2026-12-23 at $371
+- **PSA 7**: 13 sales, newest 2026-12-09 at $273
+- **PSA 6**: 12 sales, newest 2026-12-21 at $223
+- **PSA 5**: 7 sales, newest 2026-11-17 at $185
 - **PSA 4**: 1 sale, newest 2026-12-16 at $153
-- **PSA 1**: 1 sale, newest 2026-10-15 at $250
-- **CGC 9.5**: 1 sale, newest 2026-10-10 at $597
-- **CGC 9**: 3 sales, newest 2026-11-16 at $300
-- **CGC 8.5**: 2 sales, newest 2026-11-10 at $315
-- **CGC 8**: 3 sales, newest 2026-12-22 at $400
-- **BGS 8.5**: 3 sales, newest 2026-11-22 at $240
-- **CGC 7.5**: 1 sale, newest 2026-11-01 at $280
-- **PSA 8.5**: 1 sale, newest 2026-11-15 at $675
+- **PSA 3**: 2 sales, newest 2026-03-13 at $120
+- **PSA 1**: 5 sales, newest 2026-10-15 at $250
+- **CGC 10**: 1 sale, newest 2025-12-14 at $2,250
+- **CGC 9.5**: 3 sales, newest 2026-10-10 at $597
+- **CGC 9**: 14 sales, newest 2026-11-16 at $300
+- **CGC 8.5**: 12 sales, newest 2026-11-10 at $315
+- **CGC 8**: 5 sales, newest 2026-12-22 at $400
+- **CGC 7**: 1 sale, newest 2026-09-20 at $174
+- **BGS 9**: 2 sales, newest 2025-08-01 at $350
+- **BGS 8.5**: 5 sales, newest 2026-11-22 at $240
+- **BGS 8**: 1 sale, newest 2026-07-12 at $204
+- **CGC 5.5**: 1 sale, newest 2025-06-05 at $65
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $156
+- **CGC 7.5**: 5 sales, newest 2026-11-01 at $280
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $250
+- **PSA 8.5**: 4 sales, newest 2026-11-15 at $675
+- **SGC 8**: 1 sale, newest 2025-12-18 at $200
+- **SGC 9**: 3 sales, newest 2025-05-06 at $220
 
 ## 2017 Pokémon XY Black Star Promo Premium Trainer XY Collection Jirachi #XY67a
 `jirachi-star-promo-xy67a` · checked 2026-12-24 · https://alt.xyz/itm/a2a41b91-c8e5-4711-8497-c8379e33d046/sold

@@ -13570,3 +13570,5 @@ raichu-japanese-premium-champion-pack-37 | ONEREAD-DONE | 2026-12-24 | replaced 
 pikachu-star-promo-holo-sm98 | ONEREAD-DONE | 2026-12-24 | replaced 68 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 26 grades
 mew-star-promo-holo-xy192 | ONEREAD-DONE | 2026-12-24 | replaced 65 sales (last 12 months + Alt's span per grade) with 188 from Alt; pop 33 grades
 umbreon-gx-star-promo-holo-sm36 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 30 grades
+yveltal-ex-star-promo-holo-xy150a | ONEREAD-DONE | 2026-12-24 | replaced 76 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 31 grades
+pikachu-japanese-card-festa-promo-61 | ONEREAD-DONE | 2026-12-24 | replaced 35 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 35 grades
