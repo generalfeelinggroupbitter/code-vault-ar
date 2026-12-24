@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562587 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562689 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117549,10 +117549,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-08-30 at $5,040
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Pokémon Card Friendly Shop Pikachu #179SMP
-`pikachu-japanese-promo-179` · checked 2026-12-24 · https://alt.xyz/itm/d880fd1f-28e8-4801-8a3c-e6c577c4427f/sold
+`pikachu-japanese-promo-179` · checked 2026-12-24 · https://alt.xyz/itm/d880fd1f-28e8-4801-8a3c-e6c577c4427f/sold, https://alt.xyz/itm/7a1f0eea-458a-4482-81e2-6b14fdb9c528/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-01 at $455
-- **PSA 9**: 5 sales, newest 2026-12-20 at $71
+- **PSA 10**: 15 sales, newest 2026-12-01 at $1,400
+- **PSA 9**: 16 sales, newest 2026-12-20 at $71
+- **PSA 8**: 9 sales, newest 2026-04-13 at $40
+- **CGC 7**: 1 sale, newest 2026-11-01 at $47
+- **BGS 9.5**: 2 sales, newest 2025-10-12 at $146
+- **BGS 9**: 1 sale, newest 2026-04-12 at $101
+- **CGC Pristine 10**: 1 sale, newest 2024-04-13 at $90
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Shining Legends Booster Box Shining Ho-Oh #083
 `shining-ho-oh-japanese-promo-83` · checked 2026-12-24 · https://alt.xyz/itm/255997d9-1ab5-4c3d-9cdc-0cb7dc60f052/sold
@@ -117755,13 +117760,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-13 at $145
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Pikachu #28
-`pikachu-shining-legends-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/03de48c3-6fbb-4322-bf6b-1a8c703d7f0b/sold, https://alt.xyz/itm/37859d28-9c25-4632-9bf4-be392d2016c1/sold, https://alt.xyz/itm/898316f2-60f8-4396-a564-17d722377940/sold
+`pikachu-shining-legends-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/03de48c3-6fbb-4322-bf6b-1a8c703d7f0b/sold, https://alt.xyz/itm/37859d28-9c25-4632-9bf4-be392d2016c1/sold, https://alt.xyz/itm/898316f2-60f8-4396-a564-17d722377940/sold, https://alt.xyz/itm/e71e84a7-8800-4957-a595-318423199111/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $670
-- **PSA 9**: 7 sales, newest 2026-12-20 at $300
-- **PSA 8**: 4 sales, newest 2026-12-12 at $86
-- **PSA 7**: 2 sales, newest 2026-10-28 at $60
-- **CGC 10**: 4 sales, newest 2026-12-13 at $129
+- **PSA 10**: 12 sales, newest 2026-12-08 at $970
+- **PSA 9**: 14 sales, newest 2026-12-17 at $250
+- **PSA 8**: 15 sales, newest 2026-12-22 at $190
+- **PSA 7**: 6 sales, newest 2026-10-18 at $50
+- **PSA 6**: 4 sales, newest 2026-10-20 at $76
+- **PSA 5**: 2 sales, newest 2025-11-05 at $30
+- **CGC 10**: 15 sales, newest 2026-11-08 at $192
+- **CGC 9**: 12 sales, newest 2026-12-06 at $150
+- **CGC 8.5**: 8 sales, newest 2026-12-13 at $22
+- **CGC 8**: 4 sales, newest 2026-09-16 at $9
+- **BGS 9**: 1 sale, newest 2024-10-17 at $7
+- **CGC 4.5**: 2 sales, newest 2026-08-02 at $6
+- **CGC 5**: 1 sale, newest 2025-06-01 at $6
+- **CGC 6**: 2 sales, newest 2026-08-02 at $7
+- **CGC 7.5**: 3 sales, newest 2026-10-28 at $123
+- **CGC Authentic**: 2 sales, newest 2026-10-27 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $1,260
+- **PSA 8.5**: 1 sale, newest 2026-06-12 at $60
+- **PSA Authentic**: 1 sale, newest 2026-11-29 at $982
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Raikou #32
 `raikou-shining-legends-holo-32` · checked 2026-12-24 · https://alt.xyz/itm/0e15494d-9025-406e-84e8-fc15691de513/sold
