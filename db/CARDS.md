@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562880 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562962 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115773,10 +115773,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-10-02 at $5
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Guardians Rising Prerelease Staff Drampa #SM21
-`drampa-star-guardians-rising-promo-staff-prerelease-sm21` · checked 2026-12-24 · https://alt.xyz/itm/b3bd2295-cfef-4ed2-9756-4604866accaa/sold
+`drampa-star-guardians-rising-promo-staff-prerelease-sm21` · checked 2026-12-24 · https://alt.xyz/itm/b3bd2295-cfef-4ed2-9756-4604866accaa/sold, https://alt.xyz/itm/5121f2f7-988a-4b22-97fd-c3ba935b4e2b/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-07 at $1,350
-- **CGC 8.5**: 1 sale, newest 2026-10-27 at $75
+- **PSA 9**: 2 sales, newest 2025-11-17 at $115
+- **PSA 8**: 4 sales, newest 2024-08-31 at $40
+- **PSA 7**: 2 sales, newest 2025-03-30 at $14
+- **CGC 9**: 1 sale, newest 2026-07-12 at $24
+- **CGC 8.5**: 4 sales, newest 2026-10-27 at $75
+- **CGC 8**: 3 sales, newest 2026-07-12 at $43
+- **CGC 7**: 1 sale, newest 2026-05-08 at $50
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Holo Premium Collection Umbreon Gx #SM36
 `umbreon-gx-star-promo-holo-sm36` · checked 2026-12-24 · https://alt.xyz/itm/e0d1e7e4-ea58-4a7b-b442-d4b0bf22f88f/sold, https://alt.xyz/itm/f03dd465-5adf-460e-ac36-35d276b476b6/sold
@@ -117039,15 +117045,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-22 at $299
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Sylveon Gx #158
-`sylveon-gx-guardians-rising-158` · checked 2026-12-24 · https://alt.xyz/itm/ee35043a-70fa-4971-a14b-6355065ffdf2/sold
+`sylveon-gx-guardians-rising-158` · checked 2026-12-24 · https://alt.xyz/itm/ee35043a-70fa-4971-a14b-6355065ffdf2/sold, https://alt.xyz/itm/d0552597-1e34-4aac-8a1e-ef1d8a29f545/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-19 at $900
+- **PSA 10**: 16 sales, newest 2026-12-23 at $850
 - **PSA 9**: 14 sales, newest 2026-12-17 at $238
-- **PSA 8**: 1 sale, newest 2026-10-13 at $150
-- **PSA 7**: 1 sale, newest 2026-11-18 at $104
+- **PSA 8**: 16 sales, newest 2026-10-13 at $150
+- **PSA 7**: 10 sales, newest 2026-11-18 at $104
 - **PSA 6**: 1 sale, newest 2026-09-28 at $86
-- **PSA 5**: 1 sale, newest 2026-11-09 at $75
-- **CGC 10**: 2 sales, newest 2026-12-15 at $320
+- **PSA 5**: 3 sales, newest 2026-11-09 at $75
+- **PSA 4**: 2 sales, newest 2023-08-11 at $14
+- **PSA 1**: 1 sale, newest 2026-04-16 at $48
+- **CGC 10**: 5 sales, newest 2026-12-15 at $320
+- **CGC 9.5**: 1 sale, newest 2024-07-26 at $105
+- **CGC 9**: 8 sales, newest 2026-01-20 at $130
+- **CGC 8.5**: 5 sales, newest 2026-08-18 at $96
+- **CGC 8**: 3 sales, newest 2025-11-07 at $113
+- **BGS 9.5**: 2 sales, newest 2025-01-13 at $145
+- **BGS 9**: 4 sales, newest 2026-08-23 at $150
+- **BGS 8**: 2 sales, newest 2026-02-19 at $106
+- **BGS 7**: 1 sale, newest 2023-02-23 at $30
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $98
+- **CGC Pristine 10**: 3 sales, newest 2026-01-12 at $430
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Tapu Koko Gx #153
 `tapu-koko-gx-guardians-rising-153` · checked 2026-12-24 · https://alt.xyz/itm/d69c904d-ee7b-4f7a-acfc-592268e82ea0/sold
