@@ -13648,3 +13648,5 @@ marshadow-gx-burning-shadows-137 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales 
 ashs-pikachu-star-promo-sm112 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 29 grades
 shining-rayquaza-legends-holo-56 | ONEREAD-DONE | 2026-12-24 | replaced 83 sales (last 12 months + Alt's span per grade) with 256 from Alt; pop 40 grades
 lycanroc-gx-burning-shadows-155 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
+shining-mew-legends-holo-40 | ONEREAD-DONE | 2026-12-24 | replaced 89 sales (last 12 months + Alt's span per grade) with 243 from Alt; pop 41 grades
+latios-shining-legends-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 10 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 21 grades
