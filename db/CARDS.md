@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575568 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575643 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115429,9 +115429,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-19 at $65
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Darkrai Gx #64
-`darkrai-gx-high-class-pack-battle-boost-64` · checked 2026-12-24 · https://alt.xyz/itm/97dbd473-1b92-4b5c-a435-dcb0ee018e13/sold
+`darkrai-gx-high-class-pack-battle-boost-64` · checked 2026-12-25 · https://alt.xyz/itm/97dbd473-1b92-4b5c-a435-dcb0ee018e13/sold, https://alt.xyz/itm/5dd77b32-7294-4104-9323-7658725d7aaa/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $190
+- **PSA 10**: 16 sales, newest 2026-12-08 at $190
+- **PSA 9**: 6 sales, newest 2026-11-16 at $50
+- **PSA 8**: 1 sale, newest 2022-03-21 at $14
+- **CGC 10**: 11 sales, newest 2026-07-06 at $45
+- **CGC 9**: 3 sales, newest 2026-10-16 at $35
+- **CGC Pristine 10**: 9 sales, newest 2026-12-05 at $46
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Ho-Oh Gx #13
 `ho-oh-gx-high-class-pack-battle-boost-13` · checked 2026-12-24 · https://alt.xyz/itm/3e05f4aa-8b97-41ea-8121-58a1932259b2/sold
@@ -121219,9 +121224,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-28 at $64
 
 ## 2017 Ultra Sun - Sm5s Japanese Dialga Gx #45
-`dialga-gx-japanese-ultra-sm5s-45` · checked 2026-12-24 · https://alt.xyz/itm/36ca7a41-969b-4a42-bd7a-4754fd7f7ad7/sold
+`dialga-gx-japanese-ultra-sm5s-45` · checked 2026-12-25 · https://alt.xyz/itm/36ca7a41-969b-4a42-bd7a-4754fd7f7ad7/sold, https://alt.xyz/itm/50723787-d24e-4b23-8cc2-773018022f0f/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $57
+- **PSA 10**: 16 sales, newest 2026-12-20 at $57
+- **PSA 9**: 5 sales, newest 2026-10-12 at $30
+- **CGC 10**: 4 sales, newest 2026-09-14 at $20
+- **CGC 9**: 3 sales, newest 2026-04-26 at $7
+- **CGC 8**: 2 sales, newest 2026-08-17 at $10
+- **CGC Pristine 10**: 6 sales, newest 2026-11-01 at $45
 
 ## 2017 Ultra Sun - Sm5s Japanese Mars #72
 `mars-japanese-ultra-sm5s-72` · checked 2026-12-24 · https://alt.xyz/itm/385bdd21-dddd-4108-9845-ac84d8020410/sold

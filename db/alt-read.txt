@@ -13941,3 +13941,5 @@ cosmog-japanese-lillie-special-box-81 | ONEREAD-DONE | 2026-12-25 | replaced 16 
 cobalion-japanese-best-reverse-holo-85 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 5 grades
 decidueye-gx-12 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 25 grades
 palkia-gx-japanese-ultra-75 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 13 grades
+darkrai-gx-high-class-pack-battle-boost-64 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 16 grades
+dialga-gx-japanese-ultra-sm5s-45 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades
