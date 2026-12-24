@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572538 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572691 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117599,9 +117599,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-05 at $172
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Alolan Ninetales Gx #22
-`alolan-ninetales-gx-guardians-rising-22` · checked 2026-12-24 · https://alt.xyz/itm/01ba7a0e-b0ea-4879-a489-7f1c0389e29a/sold
+`alolan-ninetales-gx-guardians-rising-22` · checked 2026-12-25 · https://alt.xyz/itm/01ba7a0e-b0ea-4879-a489-7f1c0389e29a/sold, https://alt.xyz/itm/e2c85318-6074-4ed4-be48-58128e8b1b9d/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-06 at $198
+- **PSA 10**: 15 sales, newest 2026-12-06 at $198
+- **PSA 9**: 15 sales, newest 2026-10-28 at $28
+- **PSA 8**: 10 sales, newest 2026-12-03 at $20
+- **PSA 7**: 3 sales, newest 2026-01-29 at $15
+- **PSA 6**: 2 sales, newest 2026-09-07 at $13
+- **CGC 10**: 4 sales, newest 2026-05-27 at $48
+- **CGC 9.5**: 1 sale, newest 2026-01-22 at $12
+- **CGC 9**: 8 sales, newest 2026-12-06 at $17
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $12
+- **CGC 8**: 5 sales, newest 2026-11-14 at $10
+- **BGS 9.5**: 1 sale, newest 2026-05-17 at $75
+- **BGS 9**: 2 sales, newest 2026-09-27 at $25
+- **BGS 8**: 1 sale, newest 2023-06-06 at $7
+- **CGC Authentic**: 2 sales, newest 2026-10-30 at $7
+- **CGC Pristine 10**: 2 sales, newest 2025-12-31 at $75
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Beldum-Reverse Foil #83
 `beldum-reverse-foil-guardians-rising-reverse-holo-83` · checked 2026-12-24 · https://alt.xyz/itm/412e0781-0706-4f58-bc5d-8cca22b0dd33/sold, https://alt.xyz/itm/6dd8e068-2633-4f51-833e-bdeaeb88cf66/sold
@@ -119350,10 +119364,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-07 at $501
 
 ## 2017 Pokémon Sun and Moon Shining Legends Raichu Gx #29
-`raichu-gx-shining-legends-29` · checked 2026-12-24 · https://alt.xyz/itm/a23771d7-ce88-44bd-9260-59e3ee18b857/sold
+`raichu-gx-shining-legends-29` · checked 2026-12-25 · https://alt.xyz/itm/a23771d7-ce88-44bd-9260-59e3ee18b857/sold, https://alt.xyz/itm/dc90585d-393f-4424-9892-049b18fa30f0/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-17 at $200
-- **PSA 9**: 2 sales, newest 2026-10-29 at $69
+- **PSA 10**: 13 sales, newest 2026-12-17 at $200
+- **PSA 9**: 16 sales, newest 2026-11-03 at $49
+- **PSA 8**: 15 sales, newest 2026-10-29 at $29
+- **PSA 7**: 3 sales, newest 2026-06-08 at $19
+- **PSA 6**: 3 sales, newest 2026-05-20 at $12
+- **PSA 4**: 1 sale, newest 2026-06-18 at $15
+- **CGC 10**: 10 sales, newest 2026-10-18 at $33
+- **CGC 9.5**: 6 sales, newest 2026-12-13 at $13
+- **CGC 9**: 16 sales, newest 2026-12-18 at $20
+- **CGC 8.5**: 11 sales, newest 2026-11-23 at $13
+- **CGC 8**: 3 sales, newest 2026-08-16 at $13
+- **BGS 9.5**: 2 sales, newest 2026-11-01 at $19
+- **BGS 9**: 2 sales, newest 2025-05-16 at $9
+- **BGS 8.5**: 1 sale, newest 2022-06-20 at $14
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $7
 
 ## 2017 Pokémon Sun and Moon Shining Legends Reverse Foil Pikachu #28
 `pikachu-shining-legends-reverse-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/017341ef-d2dc-4488-9167-24ba5e629b1c/sold, https://alt.xyz/itm/6eac56f5-935f-4021-9acd-c2e9158579c7/sold
