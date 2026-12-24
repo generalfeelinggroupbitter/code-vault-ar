@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576831 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117959,10 +117959,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-08-03 at $41
 
 ## 2017 Pokémon Sun and Moon Facing A New Trial Booster Box Purchase Campaign Japanese Olivia #053SMP
-`olivia-japanese-facing-a-new-trial-booster-box-purchase-campaign-53` · checked 2026-12-24 · https://alt.xyz/itm/a02f0461-093f-4189-b40b-39f9d771e8da/sold
+`olivia-japanese-facing-a-new-trial-booster-box-purchase-campaign-53` · checked 2026-12-25 · https://alt.xyz/itm/a02f0461-093f-4189-b40b-39f9d771e8da/sold, https://alt.xyz/itm/168b7952-639e-4c32-947f-72188b79abbf/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $150
-- **BGS 9.5**: 1 sale, newest 2026-11-12 at $55
+- **PSA 10**: 16 sales, newest 2026-12-10 at $150
+- **PSA 9**: 14 sales, newest 2026-07-07 at $23
+- **PSA 8**: 5 sales, newest 2026-12-20 at $28
+- **CGC 10**: 3 sales, newest 2026-04-26 at $74
+- **CGC 9**: 1 sale, newest 2023-05-14 at $152
+- **BGS 9.5**: 3 sales, newest 2026-11-12 at $55
+- **BGS 8.5**: 1 sale, newest 2025-02-16 at $89
+- **BGS Black Label 10**: 3 sales, newest 2026-04-12 at $2,000
+- **CGC Pristine 10**: 1 sale, newest 2025-05-22 at $200
 
 ## 2017 Pokémon Sun and Moon February-April 2017 Pokémon Card Gym Pack Bewear Gx #035SMP
 `bewear-gx-february-april-2017-card-gym-pack-35` · checked 2026-12-24 · https://alt.xyz/itm/edf64e94-1d13-408f-9a0b-e8766f932a2e/sold
@@ -120557,10 +120564,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-14 at $73
 
 ## 2017 Pokémon the Best of XY Japanese Mewtwo Ex #42
-`mewtwo-ex-japanese-best-of-42` · checked 2026-12-24 · https://alt.xyz/itm/4edf8194-418c-4f3a-a5bd-2d2ae4750507/sold
+`mewtwo-ex-japanese-best-of-42` · checked 2026-12-25 · https://alt.xyz/itm/4edf8194-418c-4f3a-a5bd-2d2ae4750507/sold, https://alt.xyz/itm/45a24087-3fad-4439-ac37-134b01f7d3b0/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-11 at $118
-- **CGC 10**: 1 sale, newest 2026-10-14 at $76
+- **PSA 10**: 16 sales, newest 2026-12-11 at $118
+- **PSA 9**: 16 sales, newest 2026-09-27 at $38
+- **PSA 8**: 2 sales, newest 2026-10-25 at $26
+- **PSA 7**: 2 sales, newest 2026-05-18 at $29
+- **PSA 6**: 1 sale, newest 2023-10-01 at $6
+- **CGC 10**: 16 sales, newest 2026-10-25 at $41
+- **CGC 9.5**: 6 sales, newest 2026-08-30 at $23
+- **CGC 9**: 8 sales, newest 2026-09-06 at $13
+- **CGC 8.5**: 8 sales, newest 2026-09-06 at $10
+- **CGC 8**: 2 sales, newest 2026-04-05 at $14
+- **BGS 9**: 1 sale, newest 2024-06-23 at $9
+- **CGC 6.5**: 1 sale, newest 2024-10-06 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-06 at $100
 
 ## 2017 Pokémon the Best of XY Japanese N #180
 `n-japanese-best-of-180` · checked 2026-12-24 · https://alt.xyz/itm/e7f008af-0f67-419f-997b-59f9c1462d24/sold, https://alt.xyz/itm/30b08422-a5d5-4623-bce3-315925e60e59/sold
