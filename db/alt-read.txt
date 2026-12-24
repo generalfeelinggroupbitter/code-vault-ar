@@ -14060,3 +14060,6 @@ lycanroc-japanese-ash-vs-team-rocket-deck-kit-12 | ONEREAD-DONE | 2026-12-25 | r
 hydreigon-ex-japanese-best-of-99 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
 rockruff-japanese-ash-vs-team-rocket-deck-kit-11 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 8 grades
 pikachu-promo-227 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
+rowlet-kodomo-newspaper-subscription-promo-49 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+slowking-japanese-enhanced-facing-a-new-trial-23 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+m-sharpedo-ex-japanese-best-of-71 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
