@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581261 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581287 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123124,11 +123124,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-02 at $60
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Holo Jirachi #97
-`jirachi-celestial-storm-holo-97` · checked 2026-12-24 · https://alt.xyz/itm/b21cbeed-9b2a-4397-8c68-79461ed4b49b/sold
+`jirachi-celestial-storm-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/b21cbeed-9b2a-4397-8c68-79461ed4b49b/sold, https://alt.xyz/itm/aded76c9-fb8c-4bf7-8796-957cc6c9168f/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-22 at $3,240
-- **PSA 9**: 16 sales, newest 2026-12-21 at $350
-- **PSA 8**: 7 sales, newest 2026-12-22 at $85
+- **SGC 8**: 1 sale, newest 2026-09-07 at $12
+- **SGC 9**: 1 sale, newest 2022-09-04 at $13
+- **SGC 9.5**: 1 sale, newest 2023-12-16 at $19
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Holo Tyranitar #87
 `tyranitar-celestial-storm-holo-87` · checked 2026-12-24 · https://alt.xyz/itm/dbc7daa2-111d-43a9-83d0-61112caf41e8/sold
@@ -123609,16 +123609,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-10-18 at $178
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Holo Arceus #96
-`arceus-forbidden-light-holo-96` · checked 2026-12-24 · https://alt.xyz/itm/9ec1afbd-5f54-4722-b7d5-1eb128aea317/sold
+`arceus-forbidden-light-holo-96` · checked 2026-12-25 · https://alt.xyz/itm/9ec1afbd-5f54-4722-b7d5-1eb128aea317/sold, https://alt.xyz/itm/f3768175-8fe1-4dd8-9485-932bea17ef78/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $7,000
-- **PSA 9**: 6 sales, newest 2026-11-10 at $610
-- **PSA 8**: 4 sales, newest 2026-12-22 at $135
-- **PSA 7**: 2 sales, newest 2026-12-18 at $52
-- **CGC 10**: 2 sales, newest 2026-11-17 at $610
-- **CGC 9.5**: 1 sale, newest 2026-10-02 at $475
-- **CGC 9**: 1 sale, newest 2026-10-09 at $150
-- **BGS 9**: 1 sale, newest 2026-11-11 at $480
+- **PSA 10**: 13 sales, newest 2026-10-05 at $7,000
+- **PSA 9**: 11 sales, newest 2026-11-10 at $610
+- **PSA 8**: 15 sales, newest 2026-12-22 at $135
+- **PSA 7**: 8 sales, newest 2026-12-23 at $67
+- **PSA 6**: 2 sales, newest 2024-03-28 at $10
+- **PSA 1**: 1 sale, newest 2026-12-17 at $40
+- **CGC 10**: 5 sales, newest 2026-11-17 at $610
+- **CGC 9.5**: 3 sales, newest 2026-10-02 at $475
+- **CGC 9**: 3 sales, newest 2026-10-09 at $150
+- **CGC 8.5**: 4 sales, newest 2026-12-21 at $35
+- **CGC 8**: 2 sales, newest 2026-10-27 at $40
+- **BGS 9**: 3 sales, newest 2026-11-11 at $480
+- **CGC 6.5**: 1 sale, newest 2026-08-09 at $8
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $9
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Cubone #41
 `cubone-japanese-forbidden-light-41` · checked 2026-12-24 · https://alt.xyz/itm/b7ba48b7-3229-4029-95df-10a7e07c1f96/sold
