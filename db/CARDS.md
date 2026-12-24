@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571229 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571281 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115410,10 +115410,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-07 at $105
 
 ## 2017 Pokémon Japanese Sun & Moon Alolan Moonlight Mimikyu #20
-`mimikyu-japanese-alolan-moonlight-20` · checked 2026-12-24 · https://alt.xyz/itm/cccd962b-e7bd-409c-8450-1a5dff5ab073/sold, https://alt.xyz/itm/a8b22943-a2c2-4052-bea0-88651d806f1b/sold
+`mimikyu-japanese-alolan-moonlight-20` · checked 2026-12-25 · https://alt.xyz/itm/cccd962b-e7bd-409c-8450-1a5dff5ab073/sold, https://alt.xyz/itm/a8b22943-a2c2-4052-bea0-88651d806f1b/sold, https://alt.xyz/itm/9ea3ace4-ace0-4b33-98d1-0eb315e67d2a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $206
-- **CGC 10**: 2 sales, newest 2026-11-29 at $88
+- **PSA 10**: 16 sales, newest 2026-12-23 at $250
+- **PSA 9**: 15 sales, newest 2026-12-23 at $33
+- **PSA 8**: 3 sales, newest 2026-10-18 at $18
+- **PSA 7**: 1 sale, newest 2024-01-07 at $10
+- **PSA 4**: 1 sale, newest 2026-11-15 at $11
 
 ## 2017 Pokémon Japanese Sun & Moon Awakened Heroes Gengar #22
 `gengar-japanese-awakened-heroes-22` · checked 2026-12-25 · https://alt.xyz/itm/6a74327f-27b6-4a6f-8c72-3d6338adea37/sold, https://alt.xyz/itm/8ebceaad-ec40-4ec3-90fc-5e4ea31aa916/sold
@@ -119808,10 +119811,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2023-12-27 at $31
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Jolteon #031
-`jolteon-japanese-best-of-reverse-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/5df9d98e-3ef8-410c-8206-52d1f1cf3cc9/sold
+`jolteon-japanese-best-of-reverse-holo-31` · checked 2026-12-25 · https://alt.xyz/itm/5df9d98e-3ef8-410c-8206-52d1f1cf3cc9/sold, https://alt.xyz/itm/1730a3e2-8b5a-485e-a3da-06a9ec5e73fb/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-24 at $125
+- **PSA 10**: 16 sales, newest 2026-11-24 at $125
+- **PSA 9**: 16 sales, newest 2026-11-05 at $45
+- **PSA 8**: 7 sales, newest 2026-12-21 at $16
+- **PSA 7**: 1 sale, newest 2023-11-08 at $26
 - **CGC 10**: 2 sales, newest 2026-12-14 at $210
+- **CGC 9**: 1 sale, newest 2026-05-11 at $10
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Lugia #102
 `lugia-japanese-best-of-reverse-holo-102` · checked 2026-12-24 · https://alt.xyz/itm/7693262a-ae78-4095-ad2e-abe9a0213032/sold, https://alt.xyz/itm/66be2b6b-e0b3-4957-846c-40927e1a2f23/sold

@@ -13830,3 +13830,5 @@ gengar-japanese-awakened-heroes-22 | ONEREAD-DONE | 2026-12-25 | replaced 22 sal
 bewear-japanese-ash-vs-team-rocket-deck-kit-18 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
 shining-celebi-japanese-sund-legends-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 21 grades
 tauros-holo-144 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 25 grades
+jolteon-japanese-best-of-reverse-holo-31 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 7 grades
+mimikyu-japanese-alolan-moonlight-20 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 5 grades
