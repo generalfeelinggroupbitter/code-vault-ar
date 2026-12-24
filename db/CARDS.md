@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572355 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572422 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115329,10 +115329,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-15 at $183
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Alolan Vulpix #22
-`alolan-vulpix-high-class-pack-gx-battle-boost-22` · checked 2026-12-24 · https://alt.xyz/itm/fdba5c38-d169-4175-a3d9-0032fb512537/sold
+`alolan-vulpix-high-class-pack-gx-battle-boost-22` · checked 2026-12-25 · https://alt.xyz/itm/fdba5c38-d169-4175-a3d9-0032fb512537/sold, https://alt.xyz/itm/b497cbe9-e8ca-4101-989b-46cb66f707c8/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-18 at $243
-- **PSA 9**: 2 sales, newest 2026-10-27 at $66
+- **PSA 10**: 16 sales, newest 2026-12-18 at $243
+- **PSA 9**: 14 sales, newest 2026-12-13 at $39
+- **PSA 8**: 1 sale, newest 2025-10-09 at $20
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Chansey #80
 `chansey-high-class-pack-gx-battle-boost-80` · checked 2026-12-24 · https://alt.xyz/itm/ccf30c0d-9a6c-4bdf-a3c8-f21054c27428/sold
@@ -119350,10 +119351,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-19 at $390
 
 ## 2017 Pokémon Sun and Moon Shining Legends Reverse Holo Bulbasaur #1
-`bulbasaur-shining-legends-reverse-holo-1` · checked 2026-12-24 · https://alt.xyz/itm/9809e022-2d98-40de-afaa-062e901a4204/sold
+`bulbasaur-shining-legends-reverse-holo-1` · checked 2026-12-25 · https://alt.xyz/itm/9809e022-2d98-40de-afaa-062e901a4204/sold, https://alt.xyz/itm/c37890da-6dc0-430e-bd21-b4003320101b/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $300
-- **PSA 9**: 1 sale, newest 2026-10-16 at $50
+- **PSA 10**: 16 sales, newest 2026-11-30 at $300
+- **PSA 9**: 16 sales, newest 2026-10-16 at $50
+- **PSA 8**: 4 sales, newest 2026-05-10 at $19
+- **PSA 7**: 2 sales, newest 2025-08-24 at $10
+- **CGC 10**: 2 sales, newest 2026-12-13 at $29
+- **CGC 9**: 3 sales, newest 2026-11-16 at $15
+- **CGC 8.5**: 1 sale, newest 2026-06-07 at $11
+- **CGC 8**: 1 sale, newest 2026-05-07 at $15
+- **BGS 9.5**: 1 sale, newest 2022-09-14 at $10
+- **BGS 7.5**: 1 sale, newest 2025-08-22 at $3
+- **CGC 7.5**: 1 sale, newest 2024-08-28 at $2
 
 ## 2017 Pokémon Sun and Moon Shining Legends Reverse Holo Latios #41
 `latios-shining-legends-reverse-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/14369adb-f0b7-44ea-9f03-fd6de08eb32a/sold, https://alt.xyz/itm/31755b22-3ae9-4897-afd1-e7a24e821846/sold

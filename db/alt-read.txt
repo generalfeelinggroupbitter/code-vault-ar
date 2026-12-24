@@ -13861,3 +13861,5 @@ ashs-friendship-japanese-ash-vs-team-rocket-deck-kit-25 | ONEREAD-DONE | 2026-12
 shining-genesect-legends-holo-9 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 32 grades
 dragapult-japanese-center-clear-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 3 grades
 toxapex-gx-guardians-rising-holo-136 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
+alolan-vulpix-high-class-pack-gx-battle-boost-22 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades
+bulbasaur-shining-legends-reverse-holo-1 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 15 grades
