@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566645 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566665 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116480,9 +116480,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2025-12-26 at $13
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Dusknoir #53
-`dusknoir-burning-shadows-holo-53` · checked 2026-12-24 · https://alt.xyz/itm/22d97de9-c92f-4eae-9884-0bba16dd36dc/sold
+`dusknoir-burning-shadows-holo-53` · checked 2026-12-25 · https://alt.xyz/itm/22d97de9-c92f-4eae-9884-0bba16dd36dc/sold, https://alt.xyz/itm/1d219aae-3f48-4315-9f6b-99c3210815fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $750
+- **PSA 10**: 6 sales, newest 2026-12-12 at $750
+- **PSA 9**: 9 sales, newest 2026-12-08 at $28
+- **PSA 8**: 5 sales, newest 2025-11-27 at $1
+- **PSA 7**: 2 sales, newest 2026-07-18 at $10
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Gyarados #33
 `gyarados-burning-shadows-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/560b94a2-dcec-446a-ac23-407361f48b26/sold, https://alt.xyz/itm/6285eeb9-05ac-46aa-9fa2-2538bc2b9fa0/sold
