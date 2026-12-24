@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555186 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555242 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104060,9 +104060,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-07-19 at $96
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Chimchar #11
-`chimchar-japanese-cruel-traitor-1st-edition-11` · checked 2026-12-24 · https://alt.xyz/itm/b6472523-cb26-4389-895c-fd209ddacce0/sold
+`chimchar-japanese-cruel-traitor-1st-edition-11` · checked 2026-12-24 · https://alt.xyz/itm/b6472523-cb26-4389-895c-fd209ddacce0/sold, https://alt.xyz/itm/5b22c919-f953-4a1a-a640-b8eb3246d390/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $53
+- **PSA 10**: 16 sales, newest 2026-11-25 at $53
+- **PSA 9**: 2 sales, newest 2026-09-04 at $19
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Gardevoir Ex #38
 `gardevoir-ex-japanese-cruel-traitor-1st-edition-38` · checked 2026-12-24 · https://alt.xyz/itm/ac1d8c5e-e90e-4a44-b98e-60636150aa6e/sold, https://alt.xyz/itm/a78bf639-1846-4fb1-835c-fd17f8d6b7e8/sold
@@ -106569,9 +106570,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-06-08 at $175
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Nidorino #42
-`nidorino-japanese-20th-anniversary-collection-42` · checked 2026-12-24 · https://alt.xyz/itm/4e2cb7c1-0bae-4953-a6d6-852673d4f265/sold
+`nidorino-japanese-20th-anniversary-collection-42` · checked 2026-12-24 · https://alt.xyz/itm/4e2cb7c1-0bae-4953-a6d6-852673d4f265/sold, https://alt.xyz/itm/2abfbc88-1f66-42b9-bdf4-6532c99c1ac1/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $54
+- **PSA 10**: 12 sales, newest 2026-12-10 at $54
+- **PSA 9**: 16 sales, newest 2026-11-10 at $40
+- **CGC 10**: 5 sales, newest 2026-12-09 at $20
+- **CGC 9**: 2 sales, newest 2026-10-26 at $60
+- **CGC Pristine 10**: 8 sales, newest 2026-12-06 at $18
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Onix #59
 `onix-japanese-20th-anniversary-collection-59` · checked 2026-12-23 · https://alt.xyz/itm/e6b90680-8876-4d61-95b5-32915d9f41d0/sold, https://alt.xyz/itm/200fb80e-2384-4070-96d9-206093a3bf69/sold
