@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565149 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565188 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116888,10 +116888,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-11-07 at $135
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Jigglypuff #71
-`jigglypuff-crimson-invasion-reverse-holo-71` · checked 2026-12-24 · https://alt.xyz/itm/58298d87-0b5a-4549-bc62-8495f2467527/sold
+`jigglypuff-crimson-invasion-reverse-holo-71` · checked 2026-12-25 · https://alt.xyz/itm/58298d87-0b5a-4549-bc62-8495f2467527/sold, https://alt.xyz/itm/82f565fe-8970-4321-bd70-49a80bc63b31/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $1,000
+- **PSA 10**: 3 sales, newest 2026-12-13 at $1,000
+- **PSA 9**: 8 sales, newest 2026-11-08 at $41
 - **PSA 8**: 1 sale, newest 2026-12-22 at $80
+- **PSA 7**: 1 sale, newest 2026-07-07 at $11
+- **CGC 8.5**: 2 sales, newest 2026-09-11 at $13
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Magikarp #17
 `magikarp-crimson-invasion-reverse-holo-17` · checked 2026-12-24 · https://alt.xyz/itm/2a0a6a57-9112-4b76-b614-92948ce0da6b/sold
@@ -118582,9 +118585,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-20 at $163
 
 ## 2017 Pokémon Sun and Moon Ultra Moon Japanese Super Rare Cynthia #70
-`cynthia-japanese-ultra-70` · checked 2026-12-24 · https://alt.xyz/itm/94d2a2f7-19c1-4cd5-bb36-cd6e13e1c3b5/sold
+`cynthia-japanese-ultra-70` · checked 2026-12-25 · https://alt.xyz/itm/94d2a2f7-19c1-4cd5-bb36-cd6e13e1c3b5/sold, https://alt.xyz/itm/696125f0-5604-4900-b399-73fc5dc79c56/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $588
+- **PSA 10**: 16 sales, newest 2026-12-20 at $588
+- **PSA 9**: 10 sales, newest 2026-09-03 at $325
+- **PSA 8**: 2 sales, newest 2026-08-07 at $123
+- **PSA 7**: 2 sales, newest 2024-01-14 at $219
+- **PSA 6**: 1 sale, newest 2023-07-18 at $485
+- **BGS 10**: 1 sale, newest 2026-07-22 at $970
+- **BGS 9.5**: 2 sales, newest 2025-03-08 at $724
+- **BGS 8.5**: 1 sale, newest 2026-08-09 at $174
+- **CGC 4**: 1 sale, newest 2026-02-01 at $74
+- **CGC Authentic**: 1 sale, newest 2025-05-25 at $252
 
 ## 2017 Pokémon Sun and Moon Ultra Sun Japanese Holo Darkrai #31
 `darkrai-japanese-ultra-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/dca09dfd-1358-4d4a-ba2a-48e499eea21b/sold
