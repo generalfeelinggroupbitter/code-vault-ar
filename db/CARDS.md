@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568451 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568504 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114898,10 +114898,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-12 at $400
 
 ## 2017 Crimson Invasion English Buzzwole Gx #115
-`buzzwole-gx-crimson-invasion-115` · checked 2026-12-24 · https://alt.xyz/itm/9ac24027-b86d-458d-96e1-19291147362d/sold
+`buzzwole-gx-crimson-invasion-115` · checked 2026-12-25 · https://alt.xyz/itm/9ac24027-b86d-458d-96e1-19291147362d/sold, https://alt.xyz/itm/8f614478-1a89-4e55-84e7-fdfcbb6e3b04/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $336
-- **PSA 9**: 1 sale, newest 2026-12-22 at $60
+- **PSA 10**: 15 sales, newest 2026-11-04 at $415
+- **PSA 9**: 16 sales, newest 2026-12-22 at $60
+- **PSA 8**: 14 sales, newest 2026-11-29 at $16
+- **PSA 7**: 3 sales, newest 2026-08-10 at $12
+- **PSA 4**: 2 sales, newest 2025-03-15 at $6
+- **PSA 2**: 1 sale, newest 2026-11-21 at $20
+- **CGC 9**: 2 sales, newest 2026-02-22 at $12
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $18
+- **BGS 9**: 1 sale, newest 2025-08-10 at $21
+- **BGS 7**: 1 sale, newest 2023-04-23 at $13
+- **CGC 7.5**: 1 sale, newest 2025-03-07 at $11
 
 ## 2017 Guardians Rising English Alolan Ninetales Gx #132
 `alolan-ninetales-gx-guardians-rising-132` · checked 2026-12-24 · https://alt.xyz/itm/1eee2786-0ab2-4e8b-83c5-ca1a23a42cb3/sold
