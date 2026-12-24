@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578466 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578517 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115535,9 +115535,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-12-05 at $46
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Ho-Oh Gx #13
-`ho-oh-gx-high-class-pack-battle-boost-13` · checked 2026-12-24 · https://alt.xyz/itm/3e05f4aa-8b97-41ea-8121-58a1932259b2/sold
+`ho-oh-gx-high-class-pack-battle-boost-13` · checked 2026-12-25 · https://alt.xyz/itm/3e05f4aa-8b97-41ea-8121-58a1932259b2/sold, https://alt.xyz/itm/5351c281-ab92-41dd-98a7-5eafe70c57d9/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-28 at $95
+- **PSA 10**: 16 sales, newest 2026-11-28 at $95
+- **PSA 9**: 5 sales, newest 2026-09-08 at $80
+- **PSA 8**: 1 sale, newest 2025-05-02 at $12
+- **PSA 7**: 1 sale, newest 2026-03-15 at $17
+- **PSA 6**: 1 sale, newest 2026-03-29 at $4
+- **CGC 10**: 9 sales, newest 2026-11-10 at $20
+- **CGC 9**: 1 sale, newest 2026-01-28 at $16
+- **CGC 6**: 1 sale, newest 2025-06-22 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-07-28 at $31
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Holo Mewtwo Gx #36
 `mewtwo-gx-high-class-pack-battle-boost-holo-36` · checked 2026-12-25 · https://alt.xyz/itm/6a36aa07-59aa-426b-b4a9-aa30b9f1be94/sold, https://alt.xyz/itm/2e519106-ea6b-41b5-bf26-75e507db8129/sold
@@ -116027,9 +116035,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-29 at $982
 
 ## 2017 Pokémon Shining Legends Japanese Feraligatr #21
-`feraligatr-japanese-shining-legends-21` · checked 2026-12-24 · https://alt.xyz/itm/f91539d7-bd34-464a-bc9f-b4f87b230532/sold
+`feraligatr-japanese-shining-legends-21` · checked 2026-12-25 · https://alt.xyz/itm/f91539d7-bd34-464a-bc9f-b4f87b230532/sold, https://alt.xyz/itm/68e025e2-b8ad-4b43-990a-19148f159812/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-21 at $84
+- **PSA 9**: 2 sales, newest 2026-10-22 at $50
+- **CGC 10**: 1 sale, newest 2026-03-15 at $8
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $10
+- **CGC 9**: 1 sale, newest 2025-04-28 at $10
+- **BGS 10**: 2 sales, newest 2023-05-17 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-09-11 at $24
 
 ## 2017 Pokémon Shining Legends Japanese Holo Entei Gx #78
 `entei-gx-japanese-shining-legends-holo-78` · checked 2026-12-25 · https://alt.xyz/itm/3632ea0a-2d1c-4ebf-a9dc-ed88181424da/sold, https://alt.xyz/itm/e1a4956b-ddea-4114-96b3-34d2e50048ba/sold
