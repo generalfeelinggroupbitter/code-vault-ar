@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566665 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566722 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118054,10 +118054,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-20 at $156
 
 ## 2017 Pokémon Sun and Moon Secret Rare Lapras Gx #151
-`lapras-gx-151` · checked 2026-12-24 · https://alt.xyz/itm/15b06557-6ee1-46c9-a63a-17f552129265/sold
+`lapras-gx-151` · checked 2026-12-25 · https://alt.xyz/itm/15b06557-6ee1-46c9-a63a-17f552129265/sold, https://alt.xyz/itm/59fc4655-46b0-44a1-8967-a8a647ce0eda/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $465
-- **PSA 9**: 3 sales, newest 2026-10-17 at $53
+- **PSA 10**: 16 sales, newest 2026-12-13 at $550
+- **PSA 9**: 12 sales, newest 2026-11-22 at $49
+- **PSA 8**: 15 sales, newest 2026-11-28 at $50
+- **PSA 7**: 6 sales, newest 2026-08-07 at $12
+- **PSA 6**: 3 sales, newest 2025-07-22 at $9
+- **PSA 1**: 1 sale, newest 2026-09-03 at $35
+- **CGC 10**: 4 sales, newest 2026-07-29 at $61
+- **CGC 9.5**: 2 sales, newest 2026-10-18 at $26
+- **CGC 9**: 3 sales, newest 2026-12-13 at $19
+- **CGC 8.5**: 4 sales, newest 2026-02-25 at $25
+- **CGC 8**: 2 sales, newest 2026-05-31 at $23
+- **BGS 9**: 2 sales, newest 2025-12-14 at $25
+- **BGS 8.5**: 1 sale, newest 2022-03-06 at $40
 
 ## 2017 Pokémon Sun and Moon Secret Rare Lurantis Gx #150
 `lurantis-gx-150` · checked 2026-12-24 · https://alt.xyz/itm/afe54e70-9cb4-4bd0-adc6-981c35d6a437/sold
