@@ -14041,3 +14041,4 @@ lucario-ex-japanese-best-of-62 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (l
 primarina-gx-star-promo-sm39 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
 alolan-meowth-star-promo-sm43 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 16 grades
 ashs-pikachu-center-i-choose-you-purchase-promo | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 26 grades
+guzma-japanese-darkness-that-consumes-light-56 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 7 grades

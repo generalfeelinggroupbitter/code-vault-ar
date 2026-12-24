@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579403 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579415 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115796,9 +115796,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-11 at $113
 
 ## 2017 Pokémon Japanese Sun & Moon Darkness That Consumes Light Guzma #56
-`guzma-japanese-darkness-that-consumes-light-56` · checked 2026-12-24 · https://alt.xyz/itm/3958bcf4-12fd-4f43-854f-e32577955d06/sold
+`guzma-japanese-darkness-that-consumes-light-56` · checked 2026-12-25 · https://alt.xyz/itm/3958bcf4-12fd-4f43-854f-e32577955d06/sold, https://alt.xyz/itm/26ad6721-c448-47f4-ab32-17fba4244bd2/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $54
+- **PSA 10**: 10 sales, newest 2026-10-11 at $54
+- **PSA 9**: 3 sales, newest 2026-05-10 at $19
+- **PSA Authentic**: 1 sale, newest 2024-04-18 at $950
 
 ## 2017 Pokémon Japanese Sun & Moon Promo Center Tohoku Pack Holo Jirachi #89
 `tohoku-pack-holo-jirachi-promo-center-89` · checked 2026-12-07 · -
