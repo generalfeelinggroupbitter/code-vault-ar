@@ -13881,3 +13881,5 @@ lycanroc-gx-guardians-rising-156 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales 
 solgaleo-gx-89 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
 leafeon-gx-japanese-ultra-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 15 grades
 ho-oh-gx-japanese-to-have-seen-battle-rainbow-53 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades
+parallel-city-japanese-best-reverse-holo-159 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 5 grades
+alolan-exeggutor-gx-crimson-invasion-118 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 24 grades

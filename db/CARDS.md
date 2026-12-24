@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573262 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573333 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114723,9 +114723,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2024-06-09 at $150
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Parallel City #159
-`parallel-city-japanese-best-reverse-holo-159` · checked 2026-12-24 · https://alt.xyz/itm/b1eba023-e656-46da-b890-6f0218bc79f6/sold
+`parallel-city-japanese-best-reverse-holo-159` · checked 2026-12-25 · https://alt.xyz/itm/b1eba023-e656-46da-b890-6f0218bc79f6/sold, https://alt.xyz/itm/3d9a5270-5d4c-46f2-8e05-080a2aa1d98c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-04 at $290
+- **PSA 10**: 12 sales, newest 2026-10-04 at $290
+- **PSA 9**: 4 sales, newest 2025-04-21 at $45
+- **CGC 8.5**: 1 sale, newest 2023-09-26 at $9
+- **CGC Pristine 10**: 2 sales, newest 2025-11-09 at $46
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Rayquaza Spirit Link #136
 `rayquaza-spirit-link-japanese-best-reverse-holo-136` · checked 2026-12-25 · https://alt.xyz/itm/d2057ad3-f748-4358-ac3f-2d6bb5ce11ce/sold, https://alt.xyz/itm/e5c9923a-f40e-476d-af31-98da1ae57086/sold
@@ -117389,10 +117392,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-11 at $252
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Rainbow Rare Alolan Exeggutor Gx #118
-`alolan-exeggutor-gx-crimson-invasion-118` · checked 2026-12-24 · https://alt.xyz/itm/f0c19003-61e4-4ef3-afe9-11b274051b14/sold
+`alolan-exeggutor-gx-crimson-invasion-118` · checked 2026-12-25 · https://alt.xyz/itm/f0c19003-61e4-4ef3-afe9-11b274051b14/sold, https://alt.xyz/itm/dd48ebeb-1722-45f4-be2c-5205a1c5ab60/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $203
-- **PSA 9**: 1 sale, newest 2026-11-28 at $60
+- **PSA 10**: 16 sales, newest 2026-12-06 at $265
+- **PSA 9**: 16 sales, newest 2026-11-28 at $60
+- **PSA 8**: 15 sales, newest 2026-11-18 at $17
+- **PSA 7**: 1 sale, newest 2026-11-28 at $35
+- **PSA 6**: 2 sales, newest 2026-06-23 at $14
+- **CGC 10**: 1 sale, newest 2024-11-26 at $40
+- **CGC 9**: 3 sales, newest 2026-01-17 at $16
+- **CGC 8.5**: 2 sales, newest 2025-05-22 at $17
+- **CGC 8**: 1 sale, newest 2025-08-05 at $10
+- **BGS 9**: 1 sale, newest 2025-11-10 at $23
+- **BGS 8**: 1 sale, newest 2025-09-14 at $5
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Gengar #38
 `gengar-crimson-invasion-reverse-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/5a48ece2-a80f-45f5-87e3-8309749cd559/sold, https://alt.xyz/itm/0ba6ea27-6b79-422d-9f7d-683d08e349c3/sold
