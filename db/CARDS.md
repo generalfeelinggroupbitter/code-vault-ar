@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576586 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576640 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114921,9 +114921,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $1,284
 
 ## 2017 Best Pokémon the of XY Zoroark Break #75
-`zoroark-break-best-75` · checked 2026-12-24 · https://alt.xyz/itm/135c65fe-2602-40ba-9338-01a03e734f04/sold
+`zoroark-break-best-75` · checked 2026-12-25 · https://alt.xyz/itm/135c65fe-2602-40ba-9338-01a03e734f04/sold, https://alt.xyz/itm/0c9636e2-1007-4909-82b1-0fb164a2d3fa/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-28 at $125
+- **PSA 10**: 16 sales, newest 2026-11-28 at $125
+- **PSA 9**: 7 sales, newest 2026-07-21 at $20
+- **PSA 6**: 1 sale, newest 2026-10-06 at $17
+- **CGC 9**: 1 sale, newest 2026-12-13 at $12
+- **CGC Pristine 10**: 4 sales, newest 2026-10-17 at $79
 
 ## 2017 Best the of XY Japanese Magearna #88
 `magearna-japanese-best-88` · checked 2026-12-24 · https://alt.xyz/itm/641181b1-666a-4a38-86cc-987acfd5e668/sold
@@ -115111,9 +115115,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-12-13 at $7
 
 ## 2017 Gx Battle Boost Japanese Lunala Gx #124
-`lunala-gx-japanese-battle-boost-124` · checked 2026-12-24 · https://alt.xyz/itm/a6b6a994-4529-4b2e-9f14-7a5c863a614d/sold
+`lunala-gx-japanese-battle-boost-124` · checked 2026-12-25 · https://alt.xyz/itm/a6b6a994-4529-4b2e-9f14-7a5c863a614d/sold, https://alt.xyz/itm/8cb08107-1cf5-4005-84fb-9c5ade819fa0/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-28 at $54
+- **PSA 10**: 15 sales, newest 2026-11-28 at $140
+- **PSA 9**: 11 sales, newest 2026-09-20 at $16
+- **PSA 8**: 1 sale, newest 2023-04-30 at $13
+- **CGC 10**: 3 sales, newest 2025-04-27 at $24
+- **CGC 9**: 1 sale, newest 2026-06-10 at $35
+- **CGC 8.5**: 2 sales, newest 2025-03-23 at $18
+- **CGC 7.5**: 1 sale, newest 2025-10-26 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $38
 
 ## 2017 Islands Await You - Sm2k - Japanese Slowbro #024
 `slowbro-japanese-islands-await-you-sm2k-24` · checked 2026-12-24 · https://alt.xyz/itm/5eb069c8-ca7f-47ed-b414-3fb14273ac1d/sold
