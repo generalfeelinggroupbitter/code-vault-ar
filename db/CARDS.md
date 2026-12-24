@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568504 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568543 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115387,9 +115387,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-21 at $431
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Shining Legends S.E.P. Shining Legends Mewtwo Gx #75
-`mewtwo-gx-japanese-strength-expansion-pack-shining-legends-75` · checked 2026-12-24 · https://alt.xyz/itm/4638a44a-454d-4b1f-8f74-7a0ef93cff52/sold
+`mewtwo-gx-japanese-strength-expansion-pack-shining-legends-75` · checked 2026-12-25 · https://alt.xyz/itm/4638a44a-454d-4b1f-8f74-7a0ef93cff52/sold, https://alt.xyz/itm/bb14ccee-bf4c-448d-8817-5b6c1adac3e8/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $500
+- **PSA 10**: 16 sales, newest 2026-12-17 at $500
+- **PSA 9**: 16 sales, newest 2026-05-03 at $190
+- **PSA 8**: 1 sale, newest 2023-10-26 at $22
+- **PSA 7**: 2 sales, newest 2026-03-21 at $16
+- **CGC 10**: 3 sales, newest 2026-09-13 at $120
+- **CGC 5.5**: 1 sale, newest 2026-07-21 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-11-01 at $430
 
 ## 2017 Pokémon Japanese Sun & Moon Ultra Sun Dialga Gx #69
 `dialga-gx-japanese-ultra-69` · checked 2026-12-24 · https://alt.xyz/itm/c43c0720-2bc5-4b10-8f10-7c0cceeff3c3/sold
