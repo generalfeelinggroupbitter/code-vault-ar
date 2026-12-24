@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562367 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562490 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115699,16 +115699,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $80
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Team Rocket's Mimikyu Gx #010
-`team-rockets-mimikyu-gx-japanese-ash-vs-rocket-deck-kit-10` · checked 2026-12-24 · https://alt.xyz/itm/81c7188d-725d-46ec-84b7-a9a0590bb1df/sold
+`team-rockets-mimikyu-gx-japanese-ash-vs-rocket-deck-kit-10` · checked 2026-12-24 · https://alt.xyz/itm/81c7188d-725d-46ec-84b7-a9a0590bb1df/sold, https://alt.xyz/itm/c0f0a4ee-932c-4559-bf30-c6d402d54cae/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,200
-- **PSA 9**: 9 sales, newest 2026-12-16 at $405
-- **PSA 8**: 2 sales, newest 2026-11-25 at $475
-- **PSA 7**: 2 sales, newest 2026-12-07 at $250
-- **PSA 1**: 1 sale, newest 2026-12-20 at $211
-- **CGC 10**: 1 sale, newest 2026-12-06 at $480
-- **CGC 9**: 1 sale, newest 2026-11-23 at $426
-- **CGC 7.5**: 2 sales, newest 2026-12-14 at $275
+- **PSA 10**: 16 sales, newest 2026-12-22 at $1,300
+- **PSA 9**: 13 sales, newest 2026-12-16 at $405
+- **PSA 8**: 10 sales, newest 2026-11-25 at $475
+- **PSA 7**: 6 sales, newest 2026-12-07 at $250
+- **PSA 1**: 2 sales, newest 2026-12-20 at $211
+- **CGC 10**: 9 sales, newest 2026-12-06 at $480
+- **CGC 9.5**: 1 sale, newest 2023-12-03 at $72
+- **CGC 9**: 4 sales, newest 2026-11-23 at $426
+- **BGS 9.5**: 1 sale, newest 2025-04-27 at $186
+- **BGS 9**: 1 sale, newest 2023-12-28 at $107
+- **CGC 6.5**: 1 sale, newest 2025-06-01 at $41
+- **CGC 7.5**: 3 sales, newest 2026-12-14 at $275
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $192
+- **CGC Pristine 10**: 14 sales, newest 2026-12-21 at $1,033
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Togedemaru #006
 `togedemaru-japanese-ash-vs-team-rocket-deck-kit-6` · checked 2026-12-24 · https://alt.xyz/itm/0e05a2cc-40ff-4a28-ba46-6c78ccb91ba2/sold
@@ -116182,9 +116188,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-31 at $30
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Alolan Muk Gx #157
-`alolan-muk-gx-burning-shadows-157` · checked 2026-12-24 · https://alt.xyz/itm/27f5c60f-04fd-449c-8ddc-65b59b3cbe86/sold
+`alolan-muk-gx-burning-shadows-157` · checked 2026-12-24 · https://alt.xyz/itm/27f5c60f-04fd-449c-8ddc-65b59b3cbe86/sold, https://alt.xyz/itm/957d603e-f86c-475b-9872-50de84e855a3/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $898
+- **PSA 10**: 15 sales, newest 2026-11-29 at $898
+- **PSA 9**: 15 sales, newest 2026-11-01 at $43
+- **PSA 8**: 16 sales, newest 2026-07-25 at $33
+- **PSA 7**: 15 sales, newest 2026-11-14 at $16
+- **PSA 6**: 3 sales, newest 2026-12-01 at $18
+- **CGC 9**: 3 sales, newest 2025-06-22 at $16
+- **CGC 8.5**: 6 sales, newest 2026-08-09 at $12
+- **CGC 8**: 2 sales, newest 2026-11-26 at $13
+- **BGS 9**: 1 sale, newest 2025-06-01 at $25
+- **BGS 8**: 1 sale, newest 2021-03-22 at $51
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Charizard Gx #20
 `charizard-gx-burning-shadows-20` · checked 2026-12-24 · https://alt.xyz/itm/fe4e4526-4412-4bbc-a721-db7ce9aa9341/sold

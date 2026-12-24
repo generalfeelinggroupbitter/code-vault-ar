@@ -13662,3 +13662,5 @@ espeon-gx-140 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + 
 ashs-pikachu-gx-japanese-ash-vs-team-rocket-deck-kit-5 | ONEREAD-DONE | 2026-12-24 | replaced 30 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 34 grades
 salazzle-gx-burning-shadows-151 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
 gyarados-burning-shadows-reverse-holo-33 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 19 grades
+alolan-muk-gx-burning-shadows-157 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 21 grades
+team-rockets-mimikyu-gx-japanese-ash-vs-rocket-deck-kit-10 | ONEREAD-DONE | 2026-12-24 | replaced 34 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 24 grades
