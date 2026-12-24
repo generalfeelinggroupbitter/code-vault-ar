@@ -13674,3 +13674,5 @@ gyarados-gx-crimson-invasion-101 | ONEREAD-DONE | 2026-12-24 | replaced 35 sales
 beldum-reverse-foil-guardians-rising-reverse-holo-83 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 2 grades
 sylveon-gx-guardians-rising-158 | ONEREAD-DONE | 2026-12-24 | replaced 32 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 30 grades
 drampa-star-guardians-rising-promo-staff-prerelease-sm21 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 13 grades
+psyduck-reverse-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
+gyarados-burning-shadows-holo-33 | ONEREAD-DONE | 2026-12-24 | replaced 7 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 26 grades

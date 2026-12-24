@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562962 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 563060 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116293,11 +116293,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $750
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Gyarados #33
-`gyarados-burning-shadows-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/560b94a2-dcec-446a-ac23-407361f48b26/sold
+`gyarados-burning-shadows-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/560b94a2-dcec-446a-ac23-407361f48b26/sold, https://alt.xyz/itm/6285eeb9-05ac-46aa-9fa2-2538bc2b9fa0/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $1,300
-- **PSA 9**: 4 sales, newest 2026-11-07 at $130
-- **CGC 10**: 2 sales, newest 2026-11-02 at $175
+- **PSA 10**: 12 sales, newest 2026-12-03 at $1,300
+- **PSA 9**: 16 sales, newest 2026-11-07 at $130
+- **PSA 8**: 15 sales, newest 2026-07-22 at $14
+- **PSA 7**: 4 sales, newest 2026-09-06 at $16
+- **PSA 6**: 2 sales, newest 2025-01-13 at $7
+- **PSA 5**: 1 sale, newest 2022-01-30 at $14
+- **CGC 10**: 7 sales, newest 2026-11-02 at $175
+- **CGC 9.5**: 3 sales, newest 2026-11-08 at $17
+- **CGC 9**: 6 sales, newest 2026-09-13 at $18
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $30
+- **CGC 8**: 1 sale, newest 2026-03-25 at $7
+- **BGS 9**: 3 sales, newest 2022-10-06 at $23
+- **CGC 4**: 1 sale, newest 2025-11-30 at $7
+- **CGC Authentic**: 3 sales, newest 2026-09-13 at $6
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Raichu #41
 `raichu-burning-shadows-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/87bbd812-e968-4ef8-b64d-84cf0a5e12a1/sold
@@ -117652,11 +117663,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $598
 
 ## 2017 Pokémon Sun and Moon Reverse Holo Psyduck #28
-`psyduck-reverse-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/2388e30e-ef72-4f10-8ed8-e575fbc27da0/sold
+`psyduck-reverse-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/2388e30e-ef72-4f10-8ed8-e575fbc27da0/sold, https://alt.xyz/itm/c18e4e05-7a0c-44fe-ad10-f5ba274fe51e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $1,350
-- **PSA 9**: 2 sales, newest 2026-12-22 at $400
-- **PSA 8**: 2 sales, newest 2026-11-29 at $85
+- **PSA 10**: 8 sales, newest 2026-11-29 at $1,350
+- **PSA 9**: 9 sales, newest 2026-12-22 at $400
+- **PSA 8**: 4 sales, newest 2026-11-29 at $85
+- **PSA 7**: 2 sales, newest 2026-09-18 at $100
+- **CGC 9**: 2 sales, newest 2025-06-22 at $26
+- **CGC 8.5**: 2 sales, newest 2026-07-06 at $20
+- **CGC 8**: 2 sales, newest 2026-08-03 at $16
+- **CGC Authentic**: 2 sales, newest 2026-12-11 at $99
 
 ## 2017 Pokémon Sun and Moon Secret Rare Espeon Gx #152
 `espeon-gx-152` · checked 2026-12-24 · https://alt.xyz/itm/817a692e-1f7c-4148-8185-ad79d1f11f92/sold
