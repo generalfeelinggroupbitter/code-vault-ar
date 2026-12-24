@@ -14043,3 +14043,4 @@ alolan-meowth-star-promo-sm43 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (la
 ashs-pikachu-center-i-choose-you-purchase-promo | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 26 grades
 guzma-japanese-darkness-that-consumes-light-56 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 7 grades
 m-manectric-ex-japanese-best-of-35 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades
+ivysaur-japanese-strength-expansion-pack-shining-legends-2 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 2 grades

@@ -115822,9 +115822,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2025-06-23 at $125
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Shining Legends Ivysaur #2
-`ivysaur-japanese-strength-expansion-pack-shining-legends-2` · checked 2026-12-24 · https://alt.xyz/itm/daee75c4-d1ef-4454-a0db-afab54fa9e03/sold
+`ivysaur-japanese-strength-expansion-pack-shining-legends-2` · checked 2026-12-25 · https://alt.xyz/itm/daee75c4-d1ef-4454-a0db-afab54fa9e03/sold, https://alt.xyz/itm/df5c7af2-efc5-4903-8bc3-5e9773529966/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-22 at $69
+- **PSA 10**: 2 sales, newest 2026-12-22 at $89
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Shining Legends Mewtwo Gx #80
 `mewtwo-gx-japanese-strength-expansion-pack-shining-legends-80` · checked 2026-12-25 · https://alt.xyz/itm/35285e2a-b6d7-4bc7-9204-6a53c592011c/sold, https://alt.xyz/itm/d7ad811e-0b6e-4ac9-b929-8e60759a4b2d/sold
