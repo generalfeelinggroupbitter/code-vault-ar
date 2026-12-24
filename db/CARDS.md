@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566608 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566645 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118757,10 +118757,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2024-09-13 at $4
 
 ## 2017 Pokémon Sun and Moon Trainer Kit Alolan Raichu Half Deck Holo Alolan Raichu #30
-`alolan-raichu-trainer-kit-half-deck-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/651d9325-aaad-47a0-9917-5c298c6dc0f4/sold
+`alolan-raichu-trainer-kit-half-deck-holo-30` · checked 2026-12-25 · https://alt.xyz/itm/651d9325-aaad-47a0-9917-5c298c6dc0f4/sold, https://alt.xyz/itm/63408a0f-99aa-481a-8e42-5a8dfb92d4f3/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $750
-- **PSA 8**: 2 sales, newest 2026-12-04 at $93
+- **PSA 10**: 11 sales, newest 2026-12-13 at $750
+- **PSA 9**: 11 sales, newest 2026-10-05 at $35
+- **PSA 8**: 11 sales, newest 2026-12-04 at $93
+- **PSA 7**: 2 sales, newest 2026-02-21 at $9
+- **CGC 9.5**: 2 sales, newest 2025-11-02 at $8
+- **CGC 9**: 2 sales, newest 2026-11-08 at $25
+- **CGC 7**: 1 sale, newest 2024-08-06 at $5
 
 ## 2017 Pokémon Sun and Moon Ultra Moon Japanese Giratina #30
 `giratina-japanese-ultra-30` · checked 2026-12-25 · https://alt.xyz/itm/21f8cd8a-8c2f-4249-a0fc-50dfa2daaa53/sold, https://alt.xyz/itm/2a8a7277-c8a4-428b-ae5a-a360e6b28863/sold
