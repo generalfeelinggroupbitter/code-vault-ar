@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578845 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578883 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114869,9 +114869,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-15 at $14
 
 ## 2017 Best Pokémon the of XY M Camerupt Ex #13
-`m-camerupt-ex-best-13` · checked 2026-12-24 · https://alt.xyz/itm/53d98c0f-db6c-45fe-b764-8de5103eacc9/sold
+`m-camerupt-ex-best-13` · checked 2026-12-25 · https://alt.xyz/itm/53d98c0f-db6c-45fe-b764-8de5103eacc9/sold, https://alt.xyz/itm/1487e12c-ac76-4507-b33c-a9889b9e5007/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $50
+- **PSA 10**: 16 sales, newest 2026-12-24 at $79
+- **PSA 9**: 1 sale, newest 2025-04-27 at $13
+- **CGC 10**: 2 sales, newest 2026-12-01 at $35
+- **CGC Pristine 10**: 6 sales, newest 2026-05-11 at $54
 
 ## 2017 Best Pokémon the of XY M Camerupt Ex #172
 `m-camerupt-ex-best-172` · checked 2026-12-25 · https://alt.xyz/itm/082c3433-f892-4695-872d-8017ed2e5183/sold, https://alt.xyz/itm/ae8b8df9-553b-41a0-b6d7-82b50f194b25/sold
@@ -115440,9 +115443,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-08 at $425
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Absol #038
-`absol-japanese-collection-enhanced-expansion-38` · checked 2026-12-24 · https://alt.xyz/itm/1c8f834d-e253-4443-93f5-a8baa65000c6/sold
+`absol-japanese-collection-enhanced-expansion-38` · checked 2026-12-25 · https://alt.xyz/itm/1c8f834d-e253-4443-93f5-a8baa65000c6/sold, https://alt.xyz/itm/8cd47375-48ce-4ebd-8e38-632a6d36b104/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $100
+- **PSA 10**: 14 sales, newest 2026-12-17 at $100
+- **PSA 9**: 3 sales, newest 2024-12-01 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-12-07 at $47
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Poliwag #011
 `poliwag-japanese-collection-enhanced-expansion-11` · checked 2026-12-25 · https://alt.xyz/itm/2e0b28f0-234b-48ae-987a-d2a2d7873e71/sold, https://alt.xyz/itm/70e236f7-37ab-43de-9698-53c985354925/sold
