@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577991 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578023 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115776,9 +115776,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-25 at $11
 
 ## 2017 Pokémon Japanese the Best of XY Medicham-Reverse Foil #60
-`medicham-reverse-foil-japanese-best-of-reverse-holo-60` · checked 2026-12-24 · https://alt.xyz/itm/781bc6a7-a5d9-4cc6-848d-21cd558fbff6/sold
+`medicham-reverse-foil-japanese-best-of-reverse-holo-60` · checked 2026-12-25 · https://alt.xyz/itm/781bc6a7-a5d9-4cc6-848d-21cd558fbff6/sold, https://alt.xyz/itm/74338eb5-fc78-4636-b363-3c236484f021/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $71
+- **PSA 10**: 15 sales, newest 2026-12-24 at $125
+- **PSA 9**: 1 sale, newest 2026-06-10 at $35
+- **PSA 8**: 1 sale, newest 2026-11-15 at $18
+- **PSA 7**: 1 sale, newest 2026-09-17 at $14
+- **PSA 5**: 1 sale, newest 2026-08-25 at $25
 
 ## 2017 Pokémon Japanese the Best of XY Mew #44
 `mew-japanese-best-of-44` · checked 2026-12-25 · https://alt.xyz/itm/8a286a77-5559-452e-b505-d6e24942a4bc/sold, https://alt.xyz/itm/c2757a16-dabb-4a02-b9a1-bf58407735c5/sold
@@ -121556,9 +121560,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-10-21 at $270
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Lucario R #37
-`lucario-r-japanese-ultra-37` · checked 2026-12-24 · https://alt.xyz/itm/09f4cee5-ab18-45c2-b827-2d76b6c5d517/sold
+`lucario-r-japanese-ultra-37` · checked 2026-12-25 · https://alt.xyz/itm/09f4cee5-ab18-45c2-b827-2d76b6c5d517/sold, https://alt.xyz/itm/9de1b184-adca-4c32-8862-579cfaa26804/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $125
+- **PSA 10**: 4 sales, newest 2026-10-12 at $125
+- **PSA 9**: 2 sales, newest 2026-05-28 at $14
+- **CGC 10**: 4 sales, newest 2026-12-23 at $23
+- **CGC 9**: 2 sales, newest 2026-11-05 at $14
+- **CGC 8**: 2 sales, newest 2026-08-28 at $128
+- **CGC Pristine 10**: 4 sales, newest 2026-11-22 at $16
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Lunala #32
 `lunala-japanese-ultra-32` · checked 2026-12-24 · https://alt.xyz/itm/050f886a-50ca-43cf-bb5d-791e1851b25e/sold
