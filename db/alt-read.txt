@@ -13927,3 +13927,5 @@ oddish-japanese-best-of-reverse-holo-1 | ONEREAD-DONE | 2026-12-25 | replaced 3 
 slowpoke-japanese-enhanced-22 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
 magikarp-crimson-invasion-reverse-holo-17 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
 meowth-to-have-seen-battle-rainbow-41 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 8 grades
+mimikyu-high-class-pack-gx-battle-boost-43 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 8 grades
+wobbuffet-japanese-best-reverse-holo-47 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 5 grades

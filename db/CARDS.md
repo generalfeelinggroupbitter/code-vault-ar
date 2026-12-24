@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575059 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575108 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114786,9 +114786,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-21 at $55
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Wobbuffet #047
-`wobbuffet-japanese-best-reverse-holo-47` · checked 2026-12-24 · https://alt.xyz/itm/19169d6a-588a-46e1-89ba-31cb5ff818a5/sold
+`wobbuffet-japanese-best-reverse-holo-47` · checked 2026-12-25 · https://alt.xyz/itm/19169d6a-588a-46e1-89ba-31cb5ff818a5/sold, https://alt.xyz/itm/b55c1ed2-cfbd-4786-b1bb-b9e91de81acc/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $200
+- **PSA 10**: 16 sales, newest 2026-10-18 at $200
+- **PSA 9**: 4 sales, newest 2026-07-16 at $29
+- **CGC Pristine 10**: 1 sale, newest 2026-12-19 at $21
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Xerneas #096
 `xerneas-japanese-best-reverse-holo-96` · checked 2026-12-24 · https://alt.xyz/itm/a661e43e-bc07-43e6-9e06-eca784289e03/sold
@@ -115425,10 +115427,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-10-11 at $140
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Mimikyu #43
-`mimikyu-high-class-pack-gx-battle-boost-43` · checked 2026-12-24 · https://alt.xyz/itm/a6ec057e-de0b-4412-9556-842a68124d8f/sold
+`mimikyu-high-class-pack-gx-battle-boost-43` · checked 2026-12-25 · https://alt.xyz/itm/a6ec057e-de0b-4412-9556-842a68124d8f/sold, https://alt.xyz/itm/54a60f16-82e4-4402-8f57-3fcb56dcc3f8/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $109
-- **CGC 10**: 1 sale, newest 2026-10-23 at $200
+- **PSA 10**: 15 sales, newest 2026-11-19 at $109
+- **PSA 9**: 10 sales, newest 2026-11-02 at $21
+- **PSA 8**: 1 sale, newest 2026-09-30 at $27
+- **CGC 10**: 4 sales, newest 2026-10-23 at $200
+- **CGC 8.5**: 2 sales, newest 2025-11-09 at $12
+- **CGC Pristine 10**: 7 sales, newest 2026-11-22 at $168
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Pikachu #28
 `pikachu-high-class-pack-gx-battle-boost-28` · checked 2026-12-25 · https://alt.xyz/itm/1d13a643-2eba-4faf-b0c0-c61b704e61bc/sold, https://alt.xyz/itm/4f855e67-f211-4987-a875-ccad0db2328c/sold
