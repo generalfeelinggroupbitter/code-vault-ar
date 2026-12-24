@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574631 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574679 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115829,9 +115829,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-07 at $5
 
 ## 2017 Pokémon Playing Cards Lillie, Gladion & Lusamine Lillie & Cosmog Jack of Diamonds
-`jack-of-diamonds-playing-cards-lillie-gladion-lusamine` · checked 2026-12-24 · https://alt.xyz/itm/b9b52495-e26d-4b0a-b092-45f504eb3206/sold
+`jack-of-diamonds-playing-cards-lillie-gladion-lusamine` · checked 2026-12-25 · https://alt.xyz/itm/b9b52495-e26d-4b0a-b092-45f504eb3206/sold, https://alt.xyz/itm/9b9f26e3-13d2-49bc-9ef2-ccbb68e13249/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $120
+- **PSA 10**: 11 sales, newest 2026-11-09 at $120
+- **PSA 9**: 5 sales, newest 2026-05-03 at $23
 
 ## 2017 Pokémon Promo Movie Insert Movie Purchase Campaign I Choose You!
 `i-choose-you-movie-insert-promo` · checked 2026-12-24 · https://alt.xyz/itm/faee1368-f6a1-46e8-b002-c6be91c0d661/sold
@@ -117844,10 +117845,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-30 at $90
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Kommo-O Gx #141
-`kommo-o-gx-guardians-rising-141` · checked 2026-12-24 · https://alt.xyz/itm/590afa3b-238d-4978-9bb6-3ff62334a602/sold
+`kommo-o-gx-guardians-rising-141` · checked 2026-12-25 · https://alt.xyz/itm/590afa3b-238d-4978-9bb6-3ff62334a602/sold, https://alt.xyz/itm/c143bd7b-3bc9-465d-87f9-e52f9b4f0232/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-17 at $200
-- **PSA 9**: 3 sales, newest 2026-11-13 at $80
+- **PSA 10**: 15 sales, newest 2026-11-17 at $200
+- **PSA 9**: 16 sales, newest 2026-11-13 at $80
+- **PSA 8**: 2 sales, newest 2025-08-14 at $8
+- **PSA 7**: 1 sale, newest 2025-05-28 at $15
+- **CGC 10**: 1 sale, newest 2026-12-15 at $26
+- **CGC 9.5**: 5 sales, newest 2026-11-22 at $13
+- **CGC 9**: 1 sale, newest 2024-12-08 at $10
+- **CGC 5.5**: 1 sale, newest 2025-07-19 at $1
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Lycanroc Gx #74
 `lycanroc-gx-guardians-rising-74` · checked 2026-12-24 · https://alt.xyz/itm/4c30feac-c374-4f3f-9772-2b39c6049718/sold
