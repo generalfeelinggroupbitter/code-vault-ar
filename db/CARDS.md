@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 580846 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581019 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124315,17 +124315,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-18 at $1,465
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Munch A Retrospective Exhibit Collaboration X Tokyo Metropolitan Art Museum Psyduck #286
-`psyduck-japanese-promo-286` · checked 2026-12-24 · https://alt.xyz/itm/d60cf0c0-29e3-4247-92ed-db7d9a724106/sold
+`psyduck-japanese-promo-286` · checked 2026-12-25 · https://alt.xyz/itm/d60cf0c0-29e3-4247-92ed-db7d9a724106/sold, https://alt.xyz/itm/98e4ccaa-7fb4-4a06-9ea7-d136ea2859a3/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-06 at $3,812
-- **CGC 9.5**: 1 sale, newest 2026-11-24 at $1,785
-- **CGC 9**: 2 sales, newest 2026-10-23 at $2,025
-- **CGC 8.5**: 1 sale, newest 2026-09-26 at $1,800
-- **CGC 8**: 1 sale, newest 2026-10-15 at $1,500
+- **CGC 10**: 15 sales, newest 2026-11-06 at $3,812
+- **CGC 9.5**: 9 sales, newest 2026-11-24 at $1,785
+- **CGC 9**: 15 sales, newest 2026-10-23 at $2,025
+- **CGC 8.5**: 12 sales, newest 2026-09-26 at $1,800
+- **CGC 8**: 6 sales, newest 2026-10-15 at $1,500
+- **CGC 7**: 1 sale, newest 2026-06-28 at $1,534
 - **BGS 10**: 1 sale, newest 2026-10-01 at $13,301
-- **BGS 9.5**: 4 sales, newest 2026-12-09 at $2,650
-- **BGS 9**: 2 sales, newest 2026-10-28 at $2,375
-- **BGS 8.5**: 2 sales, newest 2026-11-12 at $1,426
+- **BGS 9.5**: 5 sales, newest 2026-12-23 at $3,400
+- **BGS 9**: 4 sales, newest 2026-10-28 at $2,375
+- **BGS 8.5**: 4 sales, newest 2026-11-12 at $1,426
+- **BGS Authentic**: 1 sale, newest 2026-08-24 at $30
+- **CGC 4.5**: 1 sale, newest 2024-04-28 at $126
+- **CGC 6.5**: 3 sales, newest 2025-06-22 at $408
+- **CGC 7.5**: 1 sale, newest 2025-07-04 at $550
+- **CGC Authentic**: 2 sales, newest 2025-07-06 at $600
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Munch A Retrospective Pikachu #288
 `pikachu-japanese-promo-288` · checked 2026-12-25 · https://alt.xyz/itm/4b7a4bad-afa4-4bfb-9f00-f791df2fa7e3/sold, https://alt.xyz/itm/3d310d25-ce71-445a-86b8-0e21085f5555/sold, https://alt.xyz/itm/df7ab9d9-93ba-4739-a12b-efecae4f56a3/sold
@@ -125460,16 +125466,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $55
 
 ## 2018 Pokémon World Championships Champions Festival #SM148
-`champions-festival-world-championships-sm148` · checked 2026-12-24 · https://alt.xyz/itm/749a0a60-a87b-497b-bbd6-5badf5091775/sold
+`champions-festival-world-championships-sm148` · checked 2026-12-25 · https://alt.xyz/itm/749a0a60-a87b-497b-bbd6-5badf5091775/sold, https://alt.xyz/itm/eb368a74-ae42-4b84-9ee5-18d7b7bf23c1/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-21 at $193
-- **PSA 8**: 1 sale, newest 2026-12-14 at $200
-- **PSA 7**: 1 sale, newest 2026-10-07 at $180
-- **CGC 10**: 3 sales, newest 2026-11-01 at $156
-- **CGC 9.5**: 1 sale, newest 2026-12-13 at $99
-- **CGC 9**: 2 sales, newest 2026-12-20 at $15,860
-- **CGC 8.5**: 3 sales, newest 2026-12-11 at $123
-- **CGC 8**: 4 sales, newest 2026-12-08 at $120
+- **PSA 10**: 5 sales, newest 2026-06-17 at $1,611
+- **PSA 9**: 16 sales, newest 2026-12-21 at $193
+- **PSA 8**: 15 sales, newest 2026-12-14 at $200
+- **PSA 7**: 8 sales, newest 2026-10-07 at $180
+- **PSA 4**: 1 sale, newest 2024-06-16 at $48
+- **PSA 3**: 1 sale, newest 2023-06-11 at $126
+- **CGC 10**: 14 sales, newest 2026-11-01 at $156
+- **CGC 9.5**: 16 sales, newest 2026-12-13 at $99
+- **CGC 9**: 15 sales, newest 2026-09-27 at $120
+- **CGC 8.5**: 14 sales, newest 2026-12-11 at $123
+- **CGC 8**: 13 sales, newest 2026-12-08 at $120
+- **BGS 8.5**: 3 sales, newest 2024-03-10 at $146
+- **CGC 6**: 1 sale, newest 2024-10-06 at $52
+- **CGC Pristine 10**: 2 sales, newest 2026-09-08 at $1,005
+- **PSA 8.5**: 1 sale, newest 2021-05-24 at $157
+- **SGC 9**: 1 sale, newest 2024-03-06 at $81
 
 ## 2018 Sky-Splitting Charisma - Sm7 Japanese Rayquaza Gx #101
 `rayquaza-gx-japanese-sky-splitting-charisma-sm7-101` · checked 2026-12-24 · https://alt.xyz/itm/76364d8d-fd31-4dc3-a9d2-204aae12e075/sold

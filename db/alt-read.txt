@@ -14089,3 +14089,5 @@ firefighter-pikachu-japanese-promo-209 | ONEREAD-DONE | 2026-12-25 | replaced 29
 champions-festival-star-promo-sm148 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
 rayquaza-gx-promo-177 | ONEREAD-DONE | 2026-12-25 | replaced 70 sales (last 12 months + Alt's span per grade) with 260 from Alt; pop 40 grades
 pikachu-zekrom-gx-japanese-tag-bolt-101 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 25 grades
+champions-festival-world-championships-sm148 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 21 grades
+psyduck-japanese-promo-286 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 23 grades
