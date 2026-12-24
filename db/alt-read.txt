@@ -13490,3 +13490,5 @@ mistys-determination-japanese-20th-anniversary-collection-85 | ONEREAD-DONE | 20
 pidgeot-spirit-link-japanese-20th-anniversary-collection-81 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 10 grades
 magmar-japanese-20th-anniversary-collection-20 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
 zapdos-r-holo-expansion-base-pack-20th-anniversary-korean-holo-42 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 12 grades
+meowstic-japanese-pokekyun-collection-1st-edition-17 | ONEREAD-DONE | 2026-12-24 | replaced 10 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 21 grades
+alakazam-ex-japanese-awakening-psychic-king-1st-edition-23 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
