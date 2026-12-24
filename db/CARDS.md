@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574679 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574832 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114549,10 +114549,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-05 at $66
 
 ## 2017 Best of XY Japanese Jirachi #80
-`jirachi-japanese-best-of-80` · checked 2026-12-24 · https://alt.xyz/itm/cc07babb-ad86-4b96-a46b-61ee419176ee/sold
+`jirachi-japanese-best-of-80` · checked 2026-12-25 · https://alt.xyz/itm/cc07babb-ad86-4b96-a46b-61ee419176ee/sold, https://alt.xyz/itm/ee2a3066-b963-46ee-8b7f-df5438d69bb8/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-15 at $121
-- **PSA 9**: 1 sale, newest 2026-09-29 at $66
+- **PSA 10**: 16 sales, newest 2026-12-15 at $121
+- **PSA 9**: 11 sales, newest 2026-11-27 at $33
+- **PSA 8**: 3 sales, newest 2026-11-22 at $19
+- **PSA 6**: 1 sale, newest 2026-07-12 at $80
+- **CGC 10**: 13 sales, newest 2026-12-13 at $16
+- **CGC 9.5**: 4 sales, newest 2026-04-26 at $8
+- **CGC 9**: 6 sales, newest 2026-10-18 at $12
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $10
+- **CGC Pristine 10**: 14 sales, newest 2026-09-13 at $18
 
 ## 2017 Best of XY Japanese M Alakazam Ex #41
 `m-alakazam-ex-japanese-best-of-41` · checked 2026-12-24 · https://alt.xyz/itm/e22b5d47-3fe1-4c8d-9dff-233aec4beab0/sold
@@ -117755,12 +117762,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-01 at $180
 
 ## 2017 Pokémon Sun and Moon Guardians Hidden Fates '19 Yellow A Alternate Art Hidden Fates Ultra Ball Collection Metagross Gx #157A
-`metagross-gx-guardians-hidden-fates-157` · checked 2026-12-24 · https://alt.xyz/itm/034a208b-b89e-440f-8c79-4ee62b8c9a92/sold
+`metagross-gx-guardians-hidden-fates-157` · checked 2026-12-25 · https://alt.xyz/itm/034a208b-b89e-440f-8c79-4ee62b8c9a92/sold, https://alt.xyz/itm/d8e9e51f-bd04-455b-8aa9-cba07e7f4198/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $180
-- **PSA 9**: 8 sales, newest 2026-12-16 at $55
-- **CGC 10**: 2 sales, newest 2026-12-08 at $75
+- **PSA 10**: 16 sales, newest 2026-12-20 at $205
+- **PSA 9**: 14 sales, newest 2026-12-18 at $50
+- **PSA 8**: 15 sales, newest 2026-11-08 at $32
+- **PSA 6**: 2 sales, newest 2025-02-15 at $18
+- **CGC 10**: 16 sales, newest 2026-12-13 at $37
+- **CGC 9.5**: 4 sales, newest 2025-11-30 at $16
+- **CGC 9**: 15 sales, newest 2026-12-13 at $14
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $23
+- **CGC 8**: 3 sales, newest 2026-07-12 at $22
 - **BGS 10**: 1 sale, newest 2026-11-05 at $172
+- **BGS 9.5**: 9 sales, newest 2025-06-08 at $62
+- **BGS 9**: 2 sales, newest 2022-11-20 at $20
+- **BGS 8.5**: 2 sales, newest 2024-12-19 at $15
+- **CGC 7.5**: 1 sale, newest 2026-09-16 at $11
+- **CGC Pristine 10**: 12 sales, newest 2026-09-24 at $200
+- **SGC 10**: 2 sales, newest 2024-07-01 at $30
+- **SGC 9**: 1 sale, newest 2023-02-15 at $24
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Alolan Ninetales Gx #22
 `alolan-ninetales-gx-guardians-rising-22` · checked 2026-12-25 · https://alt.xyz/itm/01ba7a0e-b0ea-4879-a489-7f1c0389e29a/sold, https://alt.xyz/itm/e2c85318-6074-4ed4-be48-58128e8b1b9d/sold
