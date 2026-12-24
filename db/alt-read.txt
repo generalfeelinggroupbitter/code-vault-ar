@@ -14079,3 +14079,5 @@ necrozma-gx-burning-shadows-153 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (
 alolan-raichu-gx-japanese-card-gym-promo-161 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 9 grades
 tepig-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 2 grades
 unown-japanese-best-reverse-holo-46 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 10 grades
+charmander-burning-shadows-reverse-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 16 grades
+mimikyu-japanese-munch-a-retrospective-promo-289 | ONEREAD-DONE | 2026-12-25 | replaced 36 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 37 grades
