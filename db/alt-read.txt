@@ -13935,3 +13935,5 @@ latios-japanese-solgaleo-gx-lunala-gx-legendary-starter-set-2 | ONEREAD-DONE | 2
 golbat-japanese-best-reverse-holo-38 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 7 grades
 zorua-japanese-best-reverse-holo-73 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 8 grades
 alolan-raichu-star-promo-holo-sm65 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 19 grades
+tapu-koko-gx-guardians-rising-135 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
+salazzle-gx-burning-shadows-25 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 28 grades

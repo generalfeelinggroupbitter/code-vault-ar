@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575266 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575384 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115398,9 +115398,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 7 sales, newest 2025-11-03 at $160
 
 ## 2017 Pokémon Guardians Rising Tapu Koko Gx #135
-`tapu-koko-gx-guardians-rising-135` · checked 2026-12-24 · https://alt.xyz/itm/3b9b40d7-95cc-4151-bf8d-a416d87840f7/sold
+`tapu-koko-gx-guardians-rising-135` · checked 2026-12-25 · https://alt.xyz/itm/3b9b40d7-95cc-4151-bf8d-a416d87840f7/sold, https://alt.xyz/itm/0febde77-6ebc-432e-8c65-940661582bec/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $183
+- **PSA 10**: 16 sales, newest 2026-11-15 at $183
+- **PSA 9**: 16 sales, newest 2026-08-27 at $28
+- **PSA 8**: 9 sales, newest 2026-10-21 at $20
+- **PSA 7**: 2 sales, newest 2025-04-09 at $12
+- **PSA 5**: 2 sales, newest 2026-05-19 at $6
+- **CGC 10**: 2 sales, newest 2025-01-26 at $20
+- **CGC 9**: 2 sales, newest 2025-11-08 at $9
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $10
+- **BGS 9.5**: 1 sale, newest 2021-05-16 at $40
+- **CGC 6.5**: 1 sale, newest 2026-04-05 at $8
+- **CGC 7.5**: 1 sale, newest 2023-11-20 at $1
+- **CGC Authentic**: 2 sales, newest 2026-08-06 at $5
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Alolan Vulpix #22
 `alolan-vulpix-high-class-pack-gx-battle-boost-22` · checked 2026-12-25 · https://alt.xyz/itm/fdba5c38-d169-4175-a3d9-0032fb512537/sold, https://alt.xyz/itm/b497cbe9-e8ca-4101-989b-46cb66f707c8/sold
@@ -117144,9 +117155,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-12-09 at $80
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Salazzle Gx #25
-`salazzle-gx-burning-shadows-25` · checked 2026-12-24 · https://alt.xyz/itm/5e83eecb-4dcc-4998-b703-20a0b3e87c33/sold
+`salazzle-gx-burning-shadows-25` · checked 2026-12-25 · https://alt.xyz/itm/5e83eecb-4dcc-4998-b703-20a0b3e87c33/sold, https://alt.xyz/itm/2ae7b35a-c997-447e-a8ab-3a7ed4cc7bc1/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-09 at $150
+- **PSA 10**: 16 sales, newest 2026-12-09 at $150
+- **PSA 9**: 16 sales, newest 2026-11-08 at $8
+- **PSA 8**: 15 sales, newest 2026-04-06 at $9
+- **PSA 7**: 5 sales, newest 2023-10-09 at $12
+- **CGC 10**: 2 sales, newest 2026-02-08 at $6
+- **CGC 9**: 5 sales, newest 2026-06-07 at $13
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $8
+- **CGC 8**: 1 sale, newest 2025-07-15 at $5
+- **CGC 7**: 1 sale, newest 2025-06-08 at $8
+- **CGC 6**: 3 sales, newest 2025-08-20 at $5
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $6
+- **CGC 7.5**: 1 sale, newest 2024-09-16 at $6
+- **PSA 8.5**: 1 sale, newest 2022-08-24 at $20
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Charizard Gx #150
 `charizard-gx-burning-shadows-150` · checked 2026-12-24 · https://alt.xyz/itm/6c6b802f-215c-45eb-a1b2-b08854dea3cd/sold, https://alt.xyz/itm/45fd2d2a-65a3-4520-9335-b4a56bba7787/sold
