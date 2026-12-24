@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572813 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572868 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115403,9 +115403,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-20 at $62
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Victini #14
-`victini-high-class-pack-gx-battle-boost-14` · checked 2026-12-24 · https://alt.xyz/itm/4578e233-0774-43b3-a635-2cbeff48ee4b/sold
+`victini-high-class-pack-gx-battle-boost-14` · checked 2026-12-25 · https://alt.xyz/itm/4578e233-0774-43b3-a635-2cbeff48ee4b/sold, https://alt.xyz/itm/4bc283a2-8158-4724-828c-cd2afde3b59b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $300
+- **PSA 10**: 4 sales, newest 2026-10-17 at $300
+- **PSA 9**: 1 sale, newest 2026-10-18 at $14
+- **PSA 8**: 1 sale, newest 2026-06-22 at $19
 
 ## 2017 Pokémon Japanese Best of XY Rayquaza Ex #104
 `rayquaza-ex-japanese-104` · checked 2026-12-25 · https://alt.xyz/itm/e9c729dc-b9bb-4b53-b9bf-3904f72db34c/sold, https://alt.xyz/itm/215188f4-4503-47da-bdf9-df6695b85d9b/sold
@@ -116728,10 +116730,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-02 at $20
 
 ## 2017 Pokémon Sun and Moon Burning Shadows General Mills Yellow A Alternate Art Sequin Holo Charmander #18a
-`charmander-burning-shadows-general-mills-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/75673c89-da27-462b-b6d8-c6a5a7a83219/sold
+`charmander-burning-shadows-general-mills-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/75673c89-da27-462b-b6d8-c6a5a7a83219/sold, https://alt.xyz/itm/90815a72-61eb-460f-8568-a98bce38be8c/sold
 
-- **PSA 9**: 7 sales, newest 2026-11-27 at $190
+- **PSA 10**: 14 sales, newest 2026-06-21 at $2,640
+- **PSA 9**: 13 sales, newest 2026-11-27 at $190
+- **PSA 8**: 16 sales, newest 2026-12-22 at $14
+- **PSA 7**: 4 sales, newest 2026-08-02 at $10
+- **PSA 6**: 4 sales, newest 2026-09-03 at $22
+- **PSA 5**: 1 sale, newest 2026-08-13 at $11
 - **CGC 9.5**: 1 sale, newest 2026-10-17 at $300
+- **CGC 9**: 3 sales, newest 2026-07-26 at $16
+- **CGC 8.5**: 1 sale, newest 2025-12-20 at $9
+- **CGC 8**: 2 sales, newest 2026-12-10 at $17
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Ho Oh Gx #21
 `ho-oh-gx-burning-shadows-21` · checked 2026-12-25 · https://alt.xyz/itm/a809e49b-ae22-46a6-91e5-a2570d35d617/sold, https://alt.xyz/itm/747d3d83-f016-44d6-b10d-8c336885f9aa/sold
