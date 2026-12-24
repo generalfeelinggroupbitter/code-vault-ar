@@ -14035,3 +14035,4 @@ delinquent-japanese-best-of-reverse-holo-145 | ONEREAD-DONE | 2026-12-25 | repla
 kecleon-japanese-center-clear-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
 pokemon-breeder-shining-legends-73 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 24 grades
 solgaleo-gx-japanese-battle-boost-125 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 14 grades
+xerneas-japanese-best-reverse-holo-96 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 8 grades

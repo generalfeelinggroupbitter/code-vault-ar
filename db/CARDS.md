@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579082 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579102 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114845,10 +114845,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-19 at $21
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Xerneas #096
-`xerneas-japanese-best-reverse-holo-96` · checked 2026-12-24 · https://alt.xyz/itm/a661e43e-bc07-43e6-9e06-eca784289e03/sold
+`xerneas-japanese-best-reverse-holo-96` · checked 2026-12-25 · https://alt.xyz/itm/a661e43e-bc07-43e6-9e06-eca784289e03/sold, https://alt.xyz/itm/660e3057-68e0-4134-bff9-e43acdb1e03c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $96
-- **PSA 9**: 1 sale, newest 2026-10-13 at $66
+- **PSA 10**: 16 sales, newest 2026-11-25 at $96
+- **PSA 9**: 4 sales, newest 2026-10-13 at $66
+- **PSA 8**: 1 sale, newest 2023-11-12 at $8
+- **CGC 7.5**: 1 sale, newest 2026-03-11 at $8
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Yveltal #077
 `yveltal-japanese-best-reverse-holo-77` · checked 2026-12-24 · https://alt.xyz/itm/a9a6d609-f3e3-4a35-ae94-03c8adf62e40/sold
