@@ -13707,3 +13707,4 @@ bewear-gx-star-promo-sm34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 1
 mewtwo-gx-shining-legends-72 | ONEREAD-DONE | 2026-12-25 | replaced 42 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 32 grades
 reshiram-shining-legends-holo-14 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 23 grades
 dragonair-reverse-holo-95 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 15 grades
+psyduck-28 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades

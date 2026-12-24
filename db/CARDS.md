@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565114 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565149 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117848,10 +117848,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-09 at $65
 
 ## 2017 Pokémon Sun and Moon Psyduck #28
-`psyduck-28` · checked 2026-12-24 · https://alt.xyz/itm/367d9cf1-b0c2-4e9f-8415-70851857561e/sold, https://alt.xyz/itm/dda63f38-2d90-4046-bae3-45780931aceb/sold
+`psyduck-28` · checked 2026-12-25 · https://alt.xyz/itm/367d9cf1-b0c2-4e9f-8415-70851857561e/sold, https://alt.xyz/itm/dda63f38-2d90-4046-bae3-45780931aceb/sold, https://alt.xyz/itm/9e922f75-ea44-4e48-9dda-2003e7aae92d/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-16 at $1,000
-- **PSA 6**: 1 sale, newest 2026-10-16 at $173
+- **PSA 10**: 8 sales, newest 2026-11-11 at $270
+- **PSA 9**: 9 sales, newest 2026-11-16 at $26
+- **PSA 8**: 4 sales, newest 2026-10-10 at $20
+- **PSA 7**: 2 sales, newest 2026-10-10 at $31
+- **CGC 10**: 3 sales, newest 2026-09-11 at $51
+- **CGC 9**: 3 sales, newest 2026-12-13 at $7
+- **CGC 8.5**: 3 sales, newest 2026-12-17 at $9
+- **CGC 8**: 2 sales, newest 2026-12-13 at $6
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $12
+- **CGC Authentic**: 1 sale, newest 2026-11-12 at $35
+- **CGC Pristine 10**: 2 sales, newest 2026-12-22 at $84
 
 ## 2017 Pokémon Sun and Moon Reverse Holo Dragonair #95
 `dragonair-reverse-holo-95` · checked 2026-12-25 · https://alt.xyz/itm/63e42115-3725-460c-9aec-cfd25f941e8a/sold, https://alt.xyz/itm/333220f1-352f-4ba3-bb26-ff41ee0a93e1/sold
