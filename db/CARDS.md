@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573794 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573891 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115038,10 +115038,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-15 at $113
 
 ## 2017 Guardians Rising English Tapu Lele Gx #137
-`tapu-lele-gx-guardians-rising-137` · checked 2026-12-24 · https://alt.xyz/itm/f586db45-4fdf-47ce-965c-d8109ca99a36/sold
+`tapu-lele-gx-guardians-rising-137` · checked 2026-12-25 · https://alt.xyz/itm/f586db45-4fdf-47ce-965c-d8109ca99a36/sold, https://alt.xyz/itm/98396170-d186-4c5a-9ec7-b7436478db1a/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-01 at $196
+- **PSA 10**: 13 sales, newest 2026-12-01 at $196
+- **PSA 9**: 14 sales, newest 2026-10-11 at $45
+- **PSA 8**: 4 sales, newest 2026-03-14 at $11
+- **PSA 7**: 1 sale, newest 2026-06-14 at $10
 - **PSA 1**: 1 sale, newest 2026-10-29 at $51
+- **CGC 9**: 4 sales, newest 2026-06-07 at $10
+- **CGC 8.5**: 3 sales, newest 2026-11-18 at $9
+- **CGC 8**: 1 sale, newest 2026-08-16 at $11
+- **BGS 8.5**: 1 sale, newest 2026-04-26 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-10-19 at $100
 
 ## 2017 Guardians Rising English Ultra Rare Holo Toxapex Gx #136
 `toxapex-gx-guardians-rising-holo-136` · checked 2026-12-25 · https://alt.xyz/itm/1270b7e6-87e5-4f98-a99f-54dac490e968/sold, https://alt.xyz/itm/e59600c3-fa3c-4af8-8e18-975bafe3b348/sold
@@ -120727,9 +120735,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-21 at $56
 
 ## 2017 Sun & Moon English Lurantis Gx #138
-`lurantis-gx-138` · checked 2026-12-24 · https://alt.xyz/itm/84d89528-9f05-402b-872b-2f1b076cd745/sold
+`lurantis-gx-138` · checked 2026-12-25 · https://alt.xyz/itm/84d89528-9f05-402b-872b-2f1b076cd745/sold, https://alt.xyz/itm/044bfd4a-7c16-4b8d-a45b-4e7ade0f30d1/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-22 at $199
+- **PSA 10**: 16 sales, newest 2026-10-22 at $199
+- **PSA 9**: 16 sales, newest 2026-11-09 at $20
+- **PSA 8**: 15 sales, newest 2026-11-04 at $11
+- **CGC 10**: 3 sales, newest 2026-12-02 at $21
+- **CGC 9**: 6 sales, newest 2026-03-23 at $12
+- **CGC 8.5**: 1 sale, newest 2024-06-30 at $5
+- **BGS 8**: 1 sale, newest 2023-09-15 at $6
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $11
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-03-01 at $31
 
 ## 2017 Sun & Moon English Professor Kukui #148
 `professor-kukui-148` · checked 2026-12-24 · https://alt.xyz/itm/9206b257-244c-4aef-bb6b-a307285ffdf5/sold
