@@ -13893,3 +13893,5 @@ glaceon-gx-japanese-ultra-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (las
 drampa-gx-guardians-rising-160 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 24 grades
 miltank-reverse-foil-japanese-best-of-reverse-holo-101 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 3 grades
 venusaur-japanese-shining-legends-3 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 3 grades
+alakazam-spirit-link-japanese-best-reverse-holo-132 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 8 grades
+decidueye-gx-guardians-rising-146 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 24 grades

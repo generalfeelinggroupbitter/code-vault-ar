@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573607 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573672 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114661,10 +114661,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-21 at $63
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Alakazam Spirit Link #132
-`alakazam-spirit-link-japanese-best-reverse-holo-132` · checked 2026-12-24 · https://alt.xyz/itm/94d75457-bc06-4993-81d0-aa72665b9eac/sold
+`alakazam-spirit-link-japanese-best-reverse-holo-132` · checked 2026-12-25 · https://alt.xyz/itm/94d75457-bc06-4993-81d0-aa72665b9eac/sold, https://alt.xyz/itm/8848792c-2639-4bca-975b-8175c9fd93d7/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $118
-- **PSA 9**: 1 sale, newest 2026-12-05 at $100
+- **PSA 10**: 16 sales, newest 2026-11-22 at $118
+- **PSA 9**: 6 sales, newest 2026-12-05 at $100
+- **PSA 7**: 1 sale, newest 2026-07-02 at $14
+- **CGC 7.5**: 2 sales, newest 2026-07-23 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-12-19 at $65
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Brigette #137
 `brigette-japanese-best-reverse-holo-137` · checked 2026-12-24 · https://alt.xyz/itm/2cf54c38-0234-4eb6-8003-1d640fe0773b/sold
@@ -117856,9 +117859,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-01-04 at $65
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Decidueye Gx #146
-`decidueye-gx-guardians-rising-146` · checked 2026-12-24 · https://alt.xyz/itm/da94c49c-1e12-4016-a768-fff0973d94ec/sold
+`decidueye-gx-guardians-rising-146` · checked 2026-12-25 · https://alt.xyz/itm/da94c49c-1e12-4016-a768-fff0973d94ec/sold, https://alt.xyz/itm/ae0c958b-47f1-4542-9d4d-31cbb27dddab/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $234
+- **PSA 10**: 14 sales, newest 2026-11-27 at $249
+- **PSA 9**: 16 sales, newest 2026-10-06 at $41
+- **PSA 8**: 7 sales, newest 2026-01-05 at $25
+- **PSA 7**: 3 sales, newest 2024-05-14 at $7
+- **PSA 6**: 1 sale, newest 2026-11-27 at $16
+- **CGC 10**: 1 sale, newest 2025-08-28 at $41
+- **CGC 9.5**: 1 sale, newest 2025-12-30 at $30
+- **CGC 9**: 1 sale, newest 2026-02-10 at $11
+- **CGC 8.5**: 2 sales, newest 2026-03-17 at $18
+- **CGC 8**: 1 sale, newest 2026-03-12 at $21
+- **BGS 9.5**: 1 sale, newest 2021-04-15 at $100
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $6
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Secret Rare Lycanroc Gx #156
 `lycanroc-gx-guardians-rising-156` · checked 2026-12-25 · https://alt.xyz/itm/0f21e9f1-5b98-4c46-8841-b17b92345f5f/sold, https://alt.xyz/itm/8ae3290d-0318-46b1-a6d7-69aaf47d0b4e/sold
