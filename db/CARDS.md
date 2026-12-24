@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577232 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577279 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118717,10 +118717,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $50
 
 ## 2017 Pokémon Sun and Moon Kodomo Newspaper Subscription Promos Litten #050SMP
-`litten-kodomo-newspaper-subscription-promo-50` · checked 2026-12-24 · https://alt.xyz/itm/2736b21c-818e-4dfd-b84f-77c29d7b6965/sold
+`litten-kodomo-newspaper-subscription-promo-50` · checked 2026-12-25 · https://alt.xyz/itm/2736b21c-818e-4dfd-b84f-77c29d7b6965/sold, https://alt.xyz/itm/5f051a58-9110-4b19-9b28-bf1dd2412423/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-27 at $138
+- **PSA 10**: 10 sales, newest 2026-10-27 at $138
 - **PSA 9**: 1 sale, newest 2026-11-07 at $62
+- **CGC 10**: 3 sales, newest 2026-09-10 at $110
+- **CGC 9**: 1 sale, newest 2026-03-01 at $12
 
 ## 2017 Pokémon Sun and Moon Kodomo Newspaper Subscription Promos Rowlet #049SMP
 `rowlet-kodomo-newspaper-subscription-promo-49` · checked 2026-12-24 · https://alt.xyz/itm/716826a4-0620-43c4-9843-85ea2b39a574/sold
@@ -121510,10 +121512,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-01 at $45
 
 ## 2017 Ultra Sun - Sm5s Japanese Mars #72
-`mars-japanese-ultra-sm5s-72` · checked 2026-12-24 · https://alt.xyz/itm/385bdd21-dddd-4108-9845-ac84d8020410/sold
+`mars-japanese-ultra-sm5s-72` · checked 2026-12-25 · https://alt.xyz/itm/385bdd21-dddd-4108-9845-ac84d8020410/sold, https://alt.xyz/itm/8d374d11-4ba8-4e8d-b7e8-1bf4f6836fc1/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $118
-- **PSA 9**: 1 sale, newest 2026-10-02 at $71
+- **PSA 10**: 16 sales, newest 2026-12-20 at $118
+- **PSA 9**: 13 sales, newest 2026-10-02 at $71
+- **PSA 8**: 1 sale, newest 2023-07-10 at $74
+- **CGC 10**: 3 sales, newest 2025-04-18 at $120
+- **CGC 8**: 1 sale, newest 2024-10-04 at $15
+- **BGS 10**: 2 sales, newest 2023-08-30 at $600
+- **BGS 9.5**: 4 sales, newest 2024-01-12 at $118
+- **CGC Authentic**: 1 sale, newest 2025-04-20 at $55
 
 ## 2018 Bandai Carddass Pokémon Quest Collection Stickers Japanese Vulpix #37
 `vulpix-japanese-bandai-carddass-quest-collection-stickers-37` · checked 2026-12-24 · https://alt.xyz/itm/0278b0d0-2f99-496d-bf32-287f058c07c9/sold

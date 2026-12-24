@@ -13986,3 +13986,5 @@ glaceon-ex-japanese-best-of-20 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (l
 raichu-japanese-darkness-that-consumes-light-14 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 13 grades
 kommo-o-gx-guardians-rising-100 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 27 grades
 wishiwashi-gx-guardians-rising-38 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 20 grades
+litten-kodomo-newspaper-subscription-promo-50 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+mars-japanese-ultra-sm5s-72 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 20 grades
