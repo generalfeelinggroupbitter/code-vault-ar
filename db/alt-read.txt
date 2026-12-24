@@ -14063,3 +14063,5 @@ pikachu-promo-227 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months
 rowlet-kodomo-newspaper-subscription-promo-49 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
 slowking-japanese-enhanced-facing-a-new-trial-23 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
 m-sharpedo-ex-japanese-best-of-71 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+chansey-high-class-pack-gx-battle-boost-80 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 6 grades
+raichu-high-class-pack-gx-battle-boost-29 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades

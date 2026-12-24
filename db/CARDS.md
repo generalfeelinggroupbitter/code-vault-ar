@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579804 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115612,9 +115612,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-10-09 at $20
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Chansey #80
-`chansey-high-class-pack-gx-battle-boost-80` · checked 2026-12-24 · https://alt.xyz/itm/ccf30c0d-9a6c-4bdf-a3c8-f21054c27428/sold
+`chansey-high-class-pack-gx-battle-boost-80` · checked 2026-12-25 · https://alt.xyz/itm/ccf30c0d-9a6c-4bdf-a3c8-f21054c27428/sold, https://alt.xyz/itm/0b27688b-1232-4441-87f1-82880c05ecb3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-19 at $65
+- **PSA 10**: 9 sales, newest 2026-12-19 at $74
+- **PSA 9**: 1 sale, newest 2026-10-31 at $20
+- **CGC 10**: 1 sale, newest 2025-10-29 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $20
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Darkrai Gx #64
 `darkrai-gx-high-class-pack-battle-boost-64` · checked 2026-12-25 · https://alt.xyz/itm/97dbd473-1b92-4b5c-a435-dcb0ee018e13/sold, https://alt.xyz/itm/5dd77b32-7294-4104-9323-7658725d7aaa/sold
@@ -115694,9 +115697,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $125
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Raichu #29
-`raichu-high-class-pack-gx-battle-boost-29` · checked 2026-12-24 · https://alt.xyz/itm/d0dfa8ae-7a8a-4583-9e1c-d8950dec1930/sold
+`raichu-high-class-pack-gx-battle-boost-29` · checked 2026-12-25 · https://alt.xyz/itm/d0dfa8ae-7a8a-4583-9e1c-d8950dec1930/sold, https://alt.xyz/itm/2c3b1dbf-73e0-45c9-8d7e-42028a1e2ce6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $61
+- **PSA 10**: 14 sales, newest 2026-12-10 at $72
+- **PSA 9**: 1 sale, newest 2025-12-13 at $12
+- **BGS 8.5**: 1 sale, newest 2025-05-29 at $9
+- **BGS 8**: 1 sale, newest 2025-05-19 at $9
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Rayquaza #84
 `rayquaza-high-class-pack-gx-battle-boost-84` · checked 2026-12-25 · https://alt.xyz/itm/a63df80d-e004-43f5-a579-73dec6531abf/sold, https://alt.xyz/itm/c0983244-8b44-4b06-b150-b7fe47a01e93/sold
