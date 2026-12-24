@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567770 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567802 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119300,10 +119300,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-18 at $68
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Starlight Foil Greninja #026
-`greninja-japanese-best-of-reverse-holo-26` · checked 2026-12-24 · https://alt.xyz/itm/365abbf0-788f-415a-a426-f8234d6d46df/sold
+`greninja-japanese-best-of-reverse-holo-26` · checked 2026-12-25 · https://alt.xyz/itm/365abbf0-788f-415a-a426-f8234d6d46df/sold, https://alt.xyz/itm/1866284d-f967-40cb-9077-229c195cb3a8/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-22 at $445
-- **PSA 9**: 2 sales, newest 2026-10-08 at $110
+- **PSA 10**: 16 sales, newest 2026-12-22 at $445
+- **PSA 9**: 16 sales, newest 2026-10-08 at $110
+- **PSA 8**: 2 sales, newest 2025-09-21 at $30
+- **CGC 10**: 2 sales, newest 2026-05-22 at $85
+- **CGC Pristine 10**: 1 sale, newest 2024-11-24 at $100
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Starlight Holo Vaporeon #016
 `vaporeon-japanese-best-of-reverse-holo-16` · checked 2026-12-24 · https://alt.xyz/itm/275cec6b-60d2-47d2-ae25-989dd85eea82/sold
