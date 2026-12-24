@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559621 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559777 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116047,11 +116047,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-27 at $55
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Gardevoir Gx #159
-`gardevoir-gx-burning-shadows-159` · checked 2026-12-24 · https://alt.xyz/itm/bc76ec3f-c980-4b31-aadd-ced2cfd46f89/sold
+`gardevoir-gx-burning-shadows-159` · checked 2026-12-24 · https://alt.xyz/itm/bc76ec3f-c980-4b31-aadd-ced2cfd46f89/sold, https://alt.xyz/itm/cdca48f6-fea0-427e-9d08-cb0db8fcdfb9/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $2,500
-- **PSA 9**: 2 sales, newest 2026-11-29 at $54
-- **PSA 8**: 4 sales, newest 2026-12-02 at $76
+- **PSA 10**: 16 sales, newest 2026-12-09 at $2,500
+- **PSA 9**: 15 sales, newest 2026-11-29 at $54
+- **PSA 8**: 16 sales, newest 2026-12-02 at $76
+- **PSA 7**: 12 sales, newest 2026-10-19 at $45
+- **PSA 6**: 2 sales, newest 2026-05-17 at $41
+- **CGC 9.5**: 1 sale, newest 2026-06-07 at $70
+- **CGC 9**: 5 sales, newest 2026-11-01 at $38
+- **CGC 8.5**: 4 sales, newest 2026-11-04 at $34
+- **CGC 8**: 2 sales, newest 2026-07-25 at $47
+- **CGC 7**: 2 sales, newest 2026-02-25 at $21
+- **BGS 9**: 2 sales, newest 2025-10-14 at $48
+- **BGS 8**: 1 sale, newest 2025-09-28 at $28
+- **CGC 7.5**: 1 sale, newest 2026-02-26 at $21
+- **CGC Authentic**: 1 sale, newest 2026-08-01 at $35
+- **SGC 9**: 1 sale, newest 2023-06-12 at $20
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Gardevoir Gx #93
 `gardevoir-gx-burning-shadows-93` · checked 2026-12-24 · https://alt.xyz/itm/b21a6580-9cb7-4f9e-9fe6-a4fbbbddf094/sold
@@ -116072,12 +116084,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-11 at $90
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Ho-Oh Gx #131
-`ho-oh-gx-burning-shadows-131` · checked 2026-12-24 · https://alt.xyz/itm/2553358c-7747-4d28-8c25-9f0cae0d1fb4/sold
+`ho-oh-gx-burning-shadows-131` · checked 2026-12-24 · https://alt.xyz/itm/2553358c-7747-4d28-8c25-9f0cae0d1fb4/sold, https://alt.xyz/itm/5121c133-fcc7-45db-8230-46950a8b8417/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-11 at $1,276
-- **PSA 9**: 3 sales, newest 2026-11-16 at $60
-- **PSA 8**: 1 sale, newest 2026-11-05 at $53
-- **PSA 6**: 1 sale, newest 2026-11-27 at $50
+- **PSA 10**: 15 sales, newest 2026-11-11 at $1,276
+- **PSA 9**: 15 sales, newest 2026-11-24 at $41
+- **PSA 8**: 13 sales, newest 2026-11-05 at $53
+- **PSA 7**: 14 sales, newest 2026-12-23 at $28
+- **PSA 6**: 7 sales, newest 2026-11-30 at $15
+- **CGC 10**: 3 sales, newest 2026-07-31 at $130
+- **CGC 9**: 7 sales, newest 2026-02-20 at $47
+- **CGC 8.5**: 7 sales, newest 2026-10-22 at $25
+- **CGC 8**: 5 sales, newest 2026-01-21 at $15
+- **BGS 9.5**: 2 sales, newest 2025-12-17 at $70
+- **BGS 9**: 2 sales, newest 2025-02-25 at $20
+- **CGC 7.5**: 2 sales, newest 2026-02-24 at $8
+- **PSA 8.5**: 2 sales, newest 2026-03-08 at $38
+- **SGC 7**: 1 sale, newest 2026-08-09 at $10
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Cracked Ice Luminous Frost Deck Alolan Ninetales #28
 `alolan-ninetales-burning-shadows-cracked-ice-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/70d8f660-e296-472b-9b4d-0bda22be764f/sold

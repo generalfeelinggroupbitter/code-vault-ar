@@ -13626,3 +13626,5 @@ hex-maniac-japanese-best-of-181 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (
 poncho-wearing-pikachu-japanese-promo-37 | ONEREAD-DONE | 2026-12-24 | replaced 33 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 24 grades
 hex-maniac-ancient-origins-premium-trainers-collection-promo-75 | ONEREAD-DONE | 2026-12-24 | replaced 45 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 27 grades
 raikou-shining-legends-lets-play-pikachu-theme-deck-promo-cracked-ice-holo-32 | ONEREAD-DONE | 2026-12-24 | replaced 22 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 14 grades
+gardevoir-gx-burning-shadows-159 | ONEREAD-DONE | 2026-12-24 | replaced 9 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 25 grades
+ho-oh-gx-burning-shadows-131 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 28 grades
