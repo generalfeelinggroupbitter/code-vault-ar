@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568009 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568126 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115640,11 +115640,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-12 at $125
 
 ## 2017 Pokémon Shining Legends Mewtwo Gx #39
-`mewtwo-gx-shining-legends-39` · checked 2026-12-24 · https://alt.xyz/itm/202393fe-25e3-4ed0-b74b-e5cd55849b26/sold
+`mewtwo-gx-shining-legends-39` · checked 2026-12-25 · https://alt.xyz/itm/202393fe-25e3-4ed0-b74b-e5cd55849b26/sold, https://alt.xyz/itm/34f54106-69e9-4057-85b0-a75090ed99f1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $396
-- **PSA 9**: 9 sales, newest 2026-11-05 at $65
-- **CGC 10**: 3 sales, newest 2026-12-02 at $57
+- **PSA 10**: 14 sales, newest 2026-12-18 at $380
+- **PSA 9**: 16 sales, newest 2026-12-12 at $49
+- **PSA 8**: 15 sales, newest 2026-12-10 at $35
+- **PSA 7**: 15 sales, newest 2026-11-05 at $41
+- **PSA 6**: 5 sales, newest 2024-07-17 at $10
+- **PSA 5**: 3 sales, newest 2026-10-03 at $15
+- **PSA 2**: 1 sale, newest 2026-12-12 at $17
+- **PSA 1**: 1 sale, newest 2026-06-05 at $93
+- **CGC 10**: 15 sales, newest 2026-12-02 at $57
+- **CGC 9.5**: 1 sale, newest 2025-07-20 at $23
+- **CGC 9**: 16 sales, newest 2026-11-18 at $25
+- **CGC 8.5**: 15 sales, newest 2026-11-29 at $15
+- **CGC 8**: 4 sales, newest 2026-10-05 at $25
+- **BGS 9.5**: 1 sale, newest 2022-10-30 at $17
+- **BGS 9**: 2 sales, newest 2025-04-09 at $23
+- **BGS 8**: 1 sale, newest 2026-09-27 at $16
+- **CGC 5**: 1 sale, newest 2025-03-10 at $9
+- **CGC 6**: 2 sales, newest 2026-04-29 at $17
+- **CGC 7.5**: 4 sales, newest 2026-07-26 at $8
+- **CGC Authentic**: 1 sale, newest 2026-07-10 at $10
+- **CGC Pristine 10**: 6 sales, newest 2026-11-16 at $270
+- **PSA Authentic**: 1 sale, newest 2022-02-14 at $22
+- **SGC 10**: 3 sales, newest 2025-03-06 at $40
+- **SGC 9**: 2 sales, newest 2025-05-02 at $11
 
 ## 2017 Pokémon Sm Black Star Promo Bewear Gx Box Bewear Gx #SM34
 `bewear-gx-star-promo-sm34` · checked 2026-12-25 · https://alt.xyz/itm/d9befc1e-3c14-414d-80c3-66b4d709d509/sold, https://alt.xyz/itm/9e4759dc-9ee3-4392-8334-6e16380ba487/sold, https://alt.xyz/itm/279739f0-bd11-4581-9b47-1b2a2e49aa81/sold
