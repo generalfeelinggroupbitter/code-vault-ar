@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 560206 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 560417 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115854,19 +115854,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-03-17 at $9
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Premium Collection Charizard Gx #SM60
-`charizard-gx-star-premium-collection-promo-sm60` · checked 2026-12-24 · https://alt.xyz/itm/1228de52-7e5c-40c5-a405-ed28fdde12d8/sold
+`charizard-gx-star-premium-collection-promo-sm60` · checked 2026-12-24 · https://alt.xyz/itm/1228de52-7e5c-40c5-a405-ed28fdde12d8/sold, https://alt.xyz/itm/121403e1-a430-419b-acdf-c155aadb717b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $1,600
-- **PSA 9**: 16 sales, newest 2026-12-13 at $168
-- **PSA 8**: 12 sales, newest 2026-12-15 at $62
-- **PSA 7**: 11 sales, newest 2026-12-16 at $75
-- **PSA 1**: 5 sales, newest 2026-12-19 at $53
-- **CGC 9**: 2 sales, newest 2026-12-18 at $130
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $85
-- **CGC 8**: 5 sales, newest 2026-12-17 at $52
-- **BGS 9**: 1 sale, newest 2026-09-30 at $164
-- **CGC 6**: 1 sale, newest 2026-11-20 at $101
-- **PSA 8.5**: 2 sales, newest 2026-12-15 at $60
+- **PSA 10**: 15 sales, newest 2026-12-17 at $1,600
+- **PSA 9**: 14 sales, newest 2026-12-13 at $168
+- **PSA 8**: 10 sales, newest 2026-12-23 at $59
+- **PSA 7**: 15 sales, newest 2026-12-16 at $75
+- **PSA 6**: 16 sales, newest 2026-12-20 at $44
+- **PSA 5**: 16 sales, newest 2026-12-20 at $35
+- **PSA 4**: 10 sales, newest 2026-12-12 at $25
+- **PSA 3**: 9 sales, newest 2026-09-16 at $35
+- **PSA 2**: 2 sales, newest 2026-08-13 at $53
+- **PSA 1**: 15 sales, newest 2026-12-19 at $69
+- **CGC 10**: 1 sale, newest 2025-05-27 at $365
+- **CGC 9**: 12 sales, newest 2026-12-18 at $130
+- **CGC 8.5**: 15 sales, newest 2026-11-16 at $85
+- **CGC 8**: 16 sales, newest 2026-12-17 at $52
+- **CGC 7**: 8 sales, newest 2026-02-14 at $43
+- **BGS 9.5**: 1 sale, newest 2025-06-01 at $288
+- **BGS 9**: 7 sales, newest 2026-09-30 at $164
+- **BGS 8.5**: 6 sales, newest 2024-02-11 at $31
+- **BGS 8**: 3 sales, newest 2024-10-22 at $20
+- **BGS 5**: 1 sale, newest 2024-07-22 at $14
+- **BGS 6.5**: 1 sale, newest 2024-01-03 at $9
+- **BGS 7**: 1 sale, newest 2022-08-21 at $31
+- **BGS 7.5**: 1 sale, newest 2022-05-22 at $30
+- **CGC 2.5**: 1 sale, newest 2025-01-16 at $20
+- **CGC 3**: 1 sale, newest 2025-05-11 at $24
+- **CGC 4.5**: 3 sales, newest 2026-03-01 at $29
+- **CGC 5**: 4 sales, newest 2025-12-10 at $26
+- **CGC 5.5**: 7 sales, newest 2026-08-30 at $13
+- **CGC 6**: 3 sales, newest 2026-11-20 at $101
+- **CGC 6.5**: 7 sales, newest 2026-05-05 at $31
+- **CGC 7.5**: 9 sales, newest 2026-05-19 at $47
+- **CGC Authentic**: 3 sales, newest 2026-11-24 at $39
+- **PSA 8.5**: 7 sales, newest 2026-12-15 at $60
+- **PSA Authentic**: 2 sales, newest 2026-12-12 at $495
+- **SGC 3**: 1 sale, newest 2025-03-14 at $15
+- **SGC 5**: 1 sale, newest 2023-09-20 at $13
+- **SGC 6**: 1 sale, newest 2024-02-15 at $14
+- **SGC 7**: 1 sale, newest 2025-04-12 at $24
+- **SGC 8.5**: 2 sales, newest 2024-01-03 at $49
+- **SGC 9**: 1 sale, newest 2025-09-18 at $59
+- **SGC 9.5**: 2 sales, newest 2026-01-18 at $100
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Premium Collection Jumbo Charizard Gx #SM60
 `charizard-gx-star-promo-sm60` · checked 2026-12-24 · https://alt.xyz/itm/73be860c-8599-4bdf-8de7-72a631d69c80/sold
@@ -118159,10 +118189,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-11 at $56
 
 ## 2017 Pokémon the Best of XY Japanese Shauna #185
-`shauna-japanese-best-of-185` · checked 2026-12-24 · https://alt.xyz/itm/91d5de46-812a-4e8c-9b23-6705895632a8/sold
+`shauna-japanese-best-of-185` · checked 2026-12-24 · https://alt.xyz/itm/91d5de46-812a-4e8c-9b23-6705895632a8/sold, https://alt.xyz/itm/3ec0379b-9a09-4cdd-a3a2-5da8b25d1912/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $2,580
-- **PSA 9**: 2 sales, newest 2026-11-18 at $416
+- **PSA 10**: 16 sales, newest 2026-11-15 at $2,580
+- **PSA 9**: 13 sales, newest 2026-11-18 at $416
+- **PSA 8**: 2 sales, newest 2026-01-08 at $473
+- **PSA 5**: 1 sale, newest 2022-06-26 at $173
+- **PSA 3**: 1 sale, newest 2025-10-23 at $210
+- **CGC 10**: 1 sale, newest 2024-08-24 at $1,300
+- **BGS 10**: 3 sales, newest 2024-12-23 at $2,799
+- **BGS 9**: 1 sale, newest 2024-11-01 at $513
 
 ## 2017 Pokémon the Best of XY Japanese Starlight Reverse Holo Oddish #001
 `oddish-japanese-best-of-reverse-holo-1` · checked 2026-12-24 · https://alt.xyz/itm/bf959b40-030e-4867-98e4-5e7d36fb4db2/sold

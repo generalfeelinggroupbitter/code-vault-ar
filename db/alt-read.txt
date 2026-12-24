@@ -13632,3 +13632,5 @@ poncho-wearing-pikachu-japanese-promo-38 | ONEREAD-DONE | 2026-12-24 | replaced 
 ashs-pikachu-star-promo-sm109 | ONEREAD-DONE | 2026-12-24 | replaced 24 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 34 grades
 shining-celebi-star-promo-holo-sm79 | ONEREAD-DONE | 2026-12-24 | replaced 52 sales (last 12 months + Alt's span per grade) with 208 from Alt; pop 33 grades
 ashs-pikachu-star-i-choose-you-promo-sm110 | ONEREAD-DONE | 2026-12-24 | replaced 19 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 26 grades
+shauna-japanese-best-of-185 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 19 grades
+charizard-gx-star-premium-collection-promo-sm60 | ONEREAD-DONE | 2026-12-24 | replaced 73 sales (last 12 months + Alt's span per grade) with 251 from Alt; pop 43 grades
