@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570984 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571053 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114571,11 +114571,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-09-22 at $750
 
 ## 2017 Best of XY Japanese Regirock Ex #175
-`regirock-ex-japanese-best-of-175` · checked 2026-12-24 · https://alt.xyz/itm/7901110d-00be-4fcb-b601-cf9c92c23f56/sold
+`regirock-ex-japanese-best-of-175` · checked 2026-12-25 · https://alt.xyz/itm/7901110d-00be-4fcb-b601-cf9c92c23f56/sold, https://alt.xyz/itm/b33fc32d-ead8-4b4b-8959-6e617cb3507f/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $200
-- **PSA 9**: 1 sale, newest 2026-10-17 at $135
-- **CGC 10**: 1 sale, newest 2026-12-18 at $135
+- **PSA 10**: 16 sales, newest 2026-11-29 at $200
+- **PSA 9**: 7 sales, newest 2026-10-17 at $135
+- **PSA 8**: 1 sale, newest 2026-12-20 at $32
+- **PSA 5**: 1 sale, newest 2021-10-28 at $11
+- **CGC 10**: 8 sales, newest 2026-12-18 at $135
+- **CGC 9.5**: 1 sale, newest 2023-11-26 at $49
+- **CGC 9**: 1 sale, newest 2026-06-15 at $102
+- **BGS 8.5**: 1 sale, newest 2024-01-14 at $39
+- **BGS 6.5**: 1 sale, newest 2026-03-15 at $25
+- **CGC Pristine 10**: 10 sales, newest 2026-07-22 at $210
 
 ## 2017 Best of XY Japanese Reverse Holo Delinquent #145
 `delinquent-japanese-best-of-reverse-holo-145` · checked 2026-12-24 · https://alt.xyz/itm/e784b0ec-d1f5-4bad-9e0c-a379819dad6e/sold
@@ -114798,11 +114805,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $73
 
 ## 2017 Best Pokémon the of XY M Sharpedo Ex #178
-`m-sharpedo-ex-best-178` · checked 2026-12-24 · https://alt.xyz/itm/5eabbcc8-ae71-47c1-933c-d20a6598e687/sold
+`m-sharpedo-ex-best-178` · checked 2026-12-25 · https://alt.xyz/itm/5eabbcc8-ae71-47c1-933c-d20a6598e687/sold, https://alt.xyz/itm/1a7397e9-0686-42a9-8927-928923be312f/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $303
-- **PSA 9**: 4 sales, newest 2026-11-29 at $70
-- **BGS 9.5**: 1 sale, newest 2026-10-02 at $55
+- **PSA 10**: 16 sales, newest 2026-10-11 at $360
+- **PSA 9**: 13 sales, newest 2026-11-29 at $70
+- **PSA 8**: 4 sales, newest 2025-10-03 at $76
+- **CGC 10**: 2 sales, newest 2026-07-04 at $150
+- **CGC 8**: 1 sale, newest 2025-10-05 at $70
+- **BGS 9.5**: 2 sales, newest 2026-10-02 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-04-05 at $265
 
 ## 2017 Best Pokémon the of XY Manectric Ex #34
 `manectric-ex-best-34` · checked 2026-12-24 · https://alt.xyz/itm/e81769e9-b112-40ea-a8ac-11188eed9bbf/sold
