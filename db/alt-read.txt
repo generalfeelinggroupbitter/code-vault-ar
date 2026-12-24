@@ -14004,3 +14004,5 @@ shining-volcanion-japanese-legends-sm3-28 | ONEREAD-DONE | 2026-12-25 | replaced
 shaymin-ex-best-106 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 9 grades
 medicham-reverse-foil-japanese-best-of-reverse-holo-60 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 5 grades
 lucario-r-japanese-ultra-37 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades
+sylveon-gx-japanese-collection-enhanced-expansion-40 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 12 grades
+alolan-golem-gx-crimson-invasion-34 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades

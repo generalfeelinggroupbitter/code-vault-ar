@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578023 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578124 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115411,10 +115411,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $72
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Sylveon Gx #040
-`sylveon-gx-japanese-collection-enhanced-expansion-40` · checked 2026-12-24 · https://alt.xyz/itm/3cbe24fb-446e-4fcf-8535-bce4a815ca37/sold
+`sylveon-gx-japanese-collection-enhanced-expansion-40` · checked 2026-12-25 · https://alt.xyz/itm/3cbe24fb-446e-4fcf-8535-bce4a815ca37/sold, https://alt.xyz/itm/e65feb78-46bb-48ba-9887-c1e224926a0f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-27 at $125
-- **PSA 9**: 1 sale, newest 2026-10-28 at $51
+- **PSA 10**: 16 sales, newest 2026-10-27 at $125
+- **PSA 9**: 16 sales, newest 2026-10-28 at $51
+- **PSA 8**: 1 sale, newest 2024-02-15 at $9
+- **CGC 10**: 14 sales, newest 2026-10-25 at $44
+- **CGC 9**: 2 sales, newest 2026-04-07 at $15
+- **CGC 8.5**: 1 sale, newest 2025-12-24 at $12
+- **CGC Pristine 10**: 6 sales, newest 2026-04-30 at $47
 
 ## 2017 Pokémon Darkness Consumes Light Japanese Gyarados #009
 `gyarados-japanese-darkness-consumes-light-9` · checked 2026-12-25 · https://alt.xyz/itm/b76660fe-87ca-433f-8aec-d9d2da038cce/sold, https://alt.xyz/itm/5b75b644-c4ce-4423-a04d-ee8eb2e636b1/sold
@@ -117597,9 +117602,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-28 at $158
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Alolan Golem Gx #34
-`alolan-golem-gx-crimson-invasion-34` · checked 2026-12-24 · https://alt.xyz/itm/3f10ef4d-7f3b-4023-9d49-c59ceb7296c0/sold
+`alolan-golem-gx-crimson-invasion-34` · checked 2026-12-25 · https://alt.xyz/itm/3f10ef4d-7f3b-4023-9d49-c59ceb7296c0/sold, https://alt.xyz/itm/84c6e820-6407-4021-8e4f-f993813f7b88/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $108
+- **PSA 10**: 16 sales, newest 2026-12-06 at $108
+- **PSA 9**: 15 sales, newest 2026-11-14 at $21
+- **PSA 8**: 10 sales, newest 2026-11-18 at $18
+- **PSA 7**: 1 sale, newest 2026-07-14 at $10
+- **PSA 5**: 1 sale, newest 2023-02-19 at $5
+- **CGC 10**: 1 sale, newest 2024-05-27 at $11
+- **CGC 9**: 4 sales, newest 2026-11-08 at $11
+- **BGS 9**: 1 sale, newest 2022-02-19 at $35
+- **BGS 6.5**: 1 sale, newest 2026-06-24 at $2
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Guzzlord Gx #105
 `guzzlord-gx-crimson-invasion-105` · checked 2026-12-25 · https://alt.xyz/itm/4c85cae0-cdc8-47ad-a703-94cb9b69dd23/sold, https://alt.xyz/itm/ece5435e-c761-426f-beb5-9eb7bb68b77a/sold
