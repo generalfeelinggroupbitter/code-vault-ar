@@ -13844,3 +13844,5 @@ flareon-japanese-best-of-reverse-holo-10 | ONEREAD-DONE | 2026-12-25 | replaced 
 crobat-break-star-promo-xy181 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 17 grades
 wobbuffet-japanese-ash-vs-team-rocket-deck-kit-8 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 13 grades
 mewtwo-ex-japanese-best-of-43 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
+rowlet-japanese-ash-vs-team-rocket-deck-kit-1 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades
+raichu-gx-star-shining-legends-special-collection-promo-sm90 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 6 grades

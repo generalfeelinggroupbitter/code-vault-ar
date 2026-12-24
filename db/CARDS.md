@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571742 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116414,11 +116414,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-09-14 at $723
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Special Collection Raichu Gx #SM90
-`raichu-gx-star-shining-legends-special-collection-promo-sm90` · checked 2026-12-24 · https://alt.xyz/itm/ff5a0794-ce12-4b12-8d75-a187f92b33e5/sold
+`raichu-gx-star-shining-legends-special-collection-promo-sm90` · checked 2026-12-25 · https://alt.xyz/itm/ff5a0794-ce12-4b12-8d75-a187f92b33e5/sold, https://alt.xyz/itm/82d1497a-4648-4d4e-8c8c-b6ae25ae2aa1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $145
-- **PSA 9**: 2 sales, newest 2026-12-12 at $75
-- **CGC 10**: 5 sales, newest 2026-12-10 at $79
+- **PSA 10**: 6 sales, newest 2025-07-20 at $288
+- **PSA 9**: 16 sales, newest 2026-12-23 at $56
+- **PSA 8**: 11 sales, newest 2026-12-14 at $35
+- **PSA 7**: 1 sale, newest 2026-03-03 at $45
+- **PSA 6**: 1 sale, newest 2026-07-10 at $40
+- **TAG 8.5**: 1 sale, newest 2025-12-11 at $13
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Super Premium Collection Holo Shining Lugia #SM82
 `shining-lugia-star-legends-super-premium-collection-promo-holo-sm82` · checked 2026-12-24 · https://alt.xyz/itm/c4cee7e6-f2a9-450b-a76b-824a4aa9f203/sold, https://alt.xyz/itm/f311db9c-a991-41a6-84be-57fe43a4730b/sold
@@ -120456,9 +120459,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-11 at $67
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Rowlet #001
-`rowlet-japanese-ash-vs-team-rocket-deck-kit-1` · checked 2026-12-24 · https://alt.xyz/itm/b4c234c7-f317-4a82-aa59-22a4af5523f6/sold
+`rowlet-japanese-ash-vs-team-rocket-deck-kit-1` · checked 2026-12-25 · https://alt.xyz/itm/b4c234c7-f317-4a82-aa59-22a4af5523f6/sold, https://alt.xyz/itm/847a2ea2-fd37-454d-a328-6816863745ba/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-11 at $260
+- **PSA 10**: 16 sales, newest 2026-12-23 at $249
+- **PSA 9**: 5 sales, newest 2026-08-30 at $105
+- **PSA 8**: 3 sales, newest 2026-06-18 at $80
+- **PSA 6**: 1 sale, newest 2025-12-07 at $15
+- **CGC 10**: 3 sales, newest 2026-07-28 at $190
+- **CGC 9**: 2 sales, newest 2025-12-15 at $64
+- **CGC 8.5**: 1 sale, newest 2025-12-07 at $19
+- **CGC Pristine 10**: 5 sales, newest 2026-05-03 at $174
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Team Rocket's Harassment #026
 `team-rockets-harassment-japanese-ash-vs-rocket-deck-kit-26` · checked 2026-12-25 · https://alt.xyz/itm/54b3d0d9-a229-4f21-aba7-3f31c4d80b36/sold, https://alt.xyz/itm/b625cd28-29e7-4b9f-9ce6-628265ec90eb/sold
