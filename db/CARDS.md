@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575108 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575186 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115348,10 +115348,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-13 at $108
 
 ## 2017 Pokémon Darkness That Consumes Light Japanese Pikachu #13
-`pikachu-japanese-darkness-that-consumes-light-13` · checked 2026-12-24 · https://alt.xyz/itm/6452290a-0485-4c07-8292-c7269f7b17b4/sold
+`pikachu-japanese-darkness-that-consumes-light-13` · checked 2026-12-25 · https://alt.xyz/itm/6452290a-0485-4c07-8292-c7269f7b17b4/sold, https://alt.xyz/itm/22e3036b-50d3-4102-9498-707f3531f0b4/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $74
-- **PSA 9**: 2 sales, newest 2026-09-30 at $56
+- **PSA 9**: 7 sales, newest 2026-09-30 at $61
+- **PSA 8**: 2 sales, newest 2026-09-20 at $44
+- **PSA 7**: 1 sale, newest 2026-06-22 at $18
+- **CGC 10**: 3 sales, newest 2026-08-05 at $26
+- **CGC 9**: 2 sales, newest 2026-09-27 at $17
+- **CGC 8.5**: 1 sale, newest 2026-04-23 at $14
+- **CGC 8**: 5 sales, newest 2026-10-25 at $7
+- **BGS 9.5**: 2 sales, newest 2025-09-28 at $34
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $7
+- **CGC Authentic**: 1 sale, newest 2025-08-17 at $282
+- **CGC Pristine 10**: 7 sales, newest 2026-10-20 at $153
 
 ## 2017 Pokémon Darkness That Consumes Light Japanese Raichu #14
 `raichu-japanese-darkness-that-consumes-light-14` · checked 2026-12-24 · https://alt.xyz/itm/8c5f7d68-d3f0-4365-9953-71a36039f084/sold
@@ -118450,9 +118460,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2023-09-20 at $19
 
 ## 2017 Pokémon Sun and Moon Japanese To Have Seen the Battle Rainbow Ho-Oh Gx #12
-`ho-oh-gx-japanese-12` · checked 2026-12-24 · https://alt.xyz/itm/51447c9f-1aae-4a4b-97f3-ff4aff1d9f79/sold
+`ho-oh-gx-japanese-12` · checked 2026-12-25 · https://alt.xyz/itm/51447c9f-1aae-4a4b-97f3-ff4aff1d9f79/sold, https://alt.xyz/itm/f6384728-c282-43cc-b652-2d9ab6e27369/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-14 at $50
+- **PSA 10**: 16 sales, newest 2026-12-14 at $50
+- **PSA 9**: 4 sales, newest 2026-08-24 at $21
+- **PSA 8**: 1 sale, newest 2026-11-16 at $25
+- **CGC 10**: 10 sales, newest 2026-10-16 at $26
+- **CGC 9**: 1 sale, newest 2026-10-26 at $7
+- **BGS 10**: 1 sale, newest 2026-06-16 at $106
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $20
+- **CGC 7.5**: 1 sale, newest 2025-04-06 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-10-25 at $28
 
 ## 2017 Pokémon Sun and Moon Japanese To Have Seen the Battle Rainbow Holo Lucario #28
 `lucario-japanese-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/cba543b2-c0f2-4644-a05e-e7f8e37d2994/sold
