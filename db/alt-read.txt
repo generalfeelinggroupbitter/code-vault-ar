@@ -13897,3 +13897,5 @@ alakazam-spirit-link-japanese-best-reverse-holo-132 | ONEREAD-DONE | 2026-12-25 
 decidueye-gx-guardians-rising-146 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 24 grades
 nihilego-gx-crimson-invasion-49 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 26 grades
 dialga-gx-japanese-ultra-75 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 14 grades
+alolan-marowak-awakened-heroes-holo-6 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
+zygarde-star-promo-staff-prerelease-sm48 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
