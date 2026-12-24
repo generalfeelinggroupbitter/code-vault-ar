@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569201 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569307 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114913,11 +114913,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-03-07 at $11
 
 ## 2017 Guardians Rising English Alolan Ninetales Gx #132
-`alolan-ninetales-gx-guardians-rising-132` · checked 2026-12-24 · https://alt.xyz/itm/1eee2786-0ab2-4e8b-83c5-ca1a23a42cb3/sold
+`alolan-ninetales-gx-guardians-rising-132` · checked 2026-12-25 · https://alt.xyz/itm/1eee2786-0ab2-4e8b-83c5-ca1a23a42cb3/sold, https://alt.xyz/itm/63686636-d90a-4e36-a46f-913d497c1a86/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-15 at $500
-- **PSA 9**: 5 sales, newest 2026-12-06 at $100
-- **CGC 10**: 3 sales, newest 2026-12-18 at $165
+- **PSA 10**: 15 sales, newest 2026-12-15 at $500
+- **PSA 9**: 14 sales, newest 2026-12-06 at $100
+- **PSA 8**: 14 sales, newest 2026-06-05 at $30
+- **PSA 7**: 6 sales, newest 2026-05-30 at $22
+- **PSA 6**: 1 sale, newest 2026-08-16 at $17
+- **PSA 5**: 1 sale, newest 2026-10-19 at $20
+- **PSA 4**: 2 sales, newest 2023-05-22 at $9
+- **PSA 3**: 1 sale, newest 2026-03-07 at $10
+- **CGC 10**: 7 sales, newest 2026-12-18 at $165
+- **CGC 9.5**: 1 sale, newest 2024-09-30 at $16
+- **CGC 9**: 3 sales, newest 2025-09-21 at $23
+- **CGC 8.5**: 3 sales, newest 2026-05-19 at $12
+- **CGC 8**: 3 sales, newest 2026-12-06 at $20
+- **BGS 9.5**: 1 sale, newest 2025-12-16 at $105
+- **BGS 9**: 1 sale, newest 2025-12-20 at $20
+- **BGS 8**: 1 sale, newest 2023-08-27 at $12
+- **CGC 7.5**: 1 sale, newest 2026-01-20 at $11
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $26
+- **SGC 10**: 2 sales, newest 2025-10-14 at $100
 
 ## 2017 Guardians Rising English Kommo-O Gx #159
 `kommo-o-gx-guardians-rising-159` · checked 2026-12-25 · https://alt.xyz/itm/153e6c31-0f06-464a-abb0-d784c20269e1/sold, https://alt.xyz/itm/0a1d5fb9-e0d7-44ad-9ad4-af6a6d45a9fb/sold
@@ -115890,10 +115906,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-21 at $1,033
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Togedemaru #006
-`togedemaru-japanese-ash-vs-team-rocket-deck-kit-6` · checked 2026-12-24 · https://alt.xyz/itm/0e05a2cc-40ff-4a28-ba46-6c78ccb91ba2/sold
+`togedemaru-japanese-ash-vs-team-rocket-deck-kit-6` · checked 2026-12-25 · https://alt.xyz/itm/0e05a2cc-40ff-4a28-ba46-6c78ccb91ba2/sold, https://alt.xyz/itm/0ea598d4-9da6-4411-ab7c-144096217be8/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $300
-- **PSA 9**: 1 sale, newest 2026-10-18 at $150
+- **PSA 10**: 16 sales, newest 2026-12-20 at $300
+- **PSA 9**: 11 sales, newest 2026-10-18 at $150
+- **PSA 8**: 1 sale, newest 2023-08-27 at $40
+- **CGC 10**: 6 sales, newest 2026-07-29 at $291
+- **CGC 9.5**: 2 sales, newest 2026-07-19 at $112
+- **CGC 9**: 4 sales, newest 2026-05-13 at $125
+- **CGC 8.5**: 1 sale, newest 2026-05-30 at $130
+- **CGC Pristine 10**: 7 sales, newest 2026-07-20 at $400
 
 ## 2017 Pokémon Sun and Moon Ash's Pikachu Get Campaign Japanese Ash's Pikachu #076SMP
 `ashs-pikachu-japanese-get-campaign-76` · checked 2026-12-25 · https://alt.xyz/itm/e243da65-fb4d-4e70-8a9f-a089c475a77a/sold, https://alt.xyz/itm/ecfa7ccb-4438-4a13-9103-25c3cc2b28d7/sold
