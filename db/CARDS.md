@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577279 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577368 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120234,9 +120234,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-22 at $78
 
 ## 2017 Pokémon Sun and Moon Strength Expansion Pack Japanese Eevee #41
-`eevee-japanese-strength-expansion-pack-41` · checked 2026-12-24 · https://alt.xyz/itm/814e9b16-4e37-45d2-87c7-f9867901c2c8/sold
+`eevee-japanese-strength-expansion-pack-41` · checked 2026-12-25 · https://alt.xyz/itm/814e9b16-4e37-45d2-87c7-f9867901c2c8/sold, https://alt.xyz/itm/e18cac3a-a3d0-412d-b452-6a467810a201/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $52
+- **PSA 10**: 16 sales, newest 2026-11-22 at $52
+- **PSA 9**: 14 sales, newest 2026-11-22 at $13
+- **PSA 8**: 3 sales, newest 2026-08-09 at $15
+- **PSA 6**: 2 sales, newest 2026-05-17 at $20
+- **CGC 10**: 16 sales, newest 2026-12-13 at $18
+- **CGC 9.5**: 5 sales, newest 2026-05-14 at $11
+- **CGC 9**: 7 sales, newest 2026-09-12 at $14
+- **CGC 8.5**: 4 sales, newest 2026-09-09 at $7
+- **CGC 8**: 2 sales, newest 2026-09-09 at $7
+- **CGC 7**: 1 sale, newest 2026-06-22 at $9
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $3
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $35
+- **PSA Authentic**: 1 sale, newest 2026-05-02 at $512
 
 ## 2017 Pokémon Sun and Moon Tauros Gx #100
 `tauros-gx-100` · checked 2026-12-25 · https://alt.xyz/itm/f879ecb3-45c7-468a-893e-6f5549fe2790/sold, https://alt.xyz/itm/1e39d24b-7a38-4073-acfc-df362d0190c0/sold
@@ -120986,9 +120998,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-05 at $95
 
 ## 2017 Pokémon XY Black Star Promo Arcanine Break Evolution Box-Jumbo Arcanine Break #XY180
-`arcanine-break-star-promo-xy180` · checked 2026-12-24 · https://alt.xyz/itm/64edf603-3e07-48de-b621-106e82bd5452/sold
+`arcanine-break-star-promo-xy180` · checked 2026-12-25 · https://alt.xyz/itm/64edf603-3e07-48de-b621-106e82bd5452/sold, https://alt.xyz/itm/1496d277-58f9-4933-aab9-8089ef9f0fe5/sold
 
 - **PSA 8**: 3 sales, newest 2026-12-05 at $81
+- **PSA 6**: 2 sales, newest 2026-12-23 at $51
+- **PSA 5**: 1 sale, newest 2023-09-12 at $50
 
 ## 2017 Pokémon XY Black Star Promo Magearna Mythical Collection Holo Magearna #XY186
 `magearna-star-mythical-collection-promo-holo-xy186` · checked 2026-12-24 · https://alt.xyz/itm/063c2953-c9bb-4157-aba6-d15aab03065b/sold, https://alt.xyz/itm/c608573c-b866-4f58-8b32-1ad0f8fab1eb/sold

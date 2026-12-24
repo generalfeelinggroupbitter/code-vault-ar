@@ -13988,3 +13988,5 @@ kommo-o-gx-guardians-rising-100 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (
 wishiwashi-gx-guardians-rising-38 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 20 grades
 litten-kodomo-newspaper-subscription-promo-50 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
 mars-japanese-ultra-sm5s-72 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 20 grades
+eevee-japanese-strength-expansion-pack-41 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 18 grades
+arcanine-break-star-promo-xy180 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 7 grades
