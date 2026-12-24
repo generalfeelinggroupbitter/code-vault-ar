@@ -13480,3 +13480,5 @@ dialga-japanese-legendary-present-campaign-promo-holo-74 | ONEREAD-DONE | 2026-1
 kyogre-star-promo-sm129 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 15 grades
 crown-of-flowers-japanese-break-pokekyun-collection-1st-edition-31 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 14 grades
 nidoking-break-japanese-20th-anniversary-collection-44 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 13 grades
+blastoise-ex-kamex-mega-battle-special-pack-234 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 20 grades
+zygarde-japanese-break-mythical-legendary-dream-shine-collection-21 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 11 grades

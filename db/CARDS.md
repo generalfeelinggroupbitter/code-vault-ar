@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552323 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552435 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -112358,9 +112358,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-27 at $2,640
 
 ## 2016 Pokémon XY Kamex Mega Battle Special Pack Blastoise Ex #234XYP
-`blastoise-ex-kamex-mega-battle-special-pack-234` · checked 2026-12-24 · https://alt.xyz/itm/9720b9cd-0b3c-4db3-a3a5-93a0b6c84dee/sold
+`blastoise-ex-kamex-mega-battle-special-pack-234` · checked 2026-12-24 · https://alt.xyz/itm/9720b9cd-0b3c-4db3-a3a5-93a0b6c84dee/sold, https://alt.xyz/itm/cdec857c-f01b-49c0-a69a-d6c42f555262/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-15 at $97
+- **PSA 10**: 16 sales, newest 2026-12-21 at $85
+- **PSA 9**: 12 sales, newest 2026-10-28 at $31
+- **PSA 8**: 1 sale, newest 2026-02-11 at $11
+- **PSA 7**: 2 sales, newest 2026-03-18 at $11
+- **PSA 5**: 1 sale, newest 2021-07-29 at $26
+- **PSA 4**: 2 sales, newest 2022-09-18 at $9
+- **PSA 1**: 1 sale, newest 2026-03-18 at $54
+- **CGC 10**: 9 sales, newest 2026-07-12 at $25
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $12
+- **CGC 9**: 2 sales, newest 2026-09-17 at $25
+- **CGC 8.5**: 1 sale, newest 2025-10-06 at $11
+- **BGS 9.5**: 1 sale, newest 2022-08-27 at $39
+- **CGC 7.5**: 1 sale, newest 2026-05-24 at $13
+- **CGC Pristine 10**: 13 sales, newest 2026-10-30 at $80
 
 ## 2016 Pokémon XY Noctowl Break Battle Top 3 Prize Noctowl Break #216XYP
 `noctowl-break-battle-top-3-prize-216` · checked 2026-12-23 · https://alt.xyz/itm/7bb2c97d-2911-4d8d-9f9d-9cff670b098d/sold, https://alt.xyz/itm/c5841875-e8ed-470d-a8a9-290321815e81/sold
@@ -113908,9 +113921,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-18 at $70
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Zygarde #021
-`zygarde-japanese-break-mythical-legendary-dream-shine-collection-21` · checked 2026-12-24 · https://alt.xyz/itm/310fced8-3da5-4bc0-b34d-d0dfecb5edcc/sold
+`zygarde-japanese-break-mythical-legendary-dream-shine-collection-21` · checked 2026-12-24 · https://alt.xyz/itm/310fced8-3da5-4bc0-b34d-d0dfecb5edcc/sold, https://alt.xyz/itm/f1a054d7-0bfb-40c4-bd02-bc41038be021/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $61
+- **PSA 10**: 15 sales, newest 2026-11-01 at $71
+- **PSA 9**: 5 sales, newest 2026-12-06 at $12
+- **PSA 8**: 1 sale, newest 2022-07-04 at $11
+- **CGC 10**: 14 sales, newest 2026-09-20 at $25
+- **CGC 9**: 4 sales, newest 2026-10-24 at $15
+- **CGC 8.5**: 3 sales, newest 2026-10-02 at $9
+- **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $16
 
 ## 2016 XY Break Pokekyun Collection 1st Edition Japanese Crown of Flowers #31
 `crown-of-flowers-japanese-break-pokekyun-collection-1st-edition-31` · checked 2026-12-24 · https://alt.xyz/itm/c16a4af2-5362-414d-aabc-f73c9e43b123/sold, https://alt.xyz/itm/12ceb053-3d0a-4d17-b45a-0c70a9adc2ff/sold
