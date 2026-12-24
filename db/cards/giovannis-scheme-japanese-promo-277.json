@@ -29,14 +29,245 @@
    "g": "PSA 10",
    "usd": 27500,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 10",
+   "usd": 24400,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "PSA 10",
+   "usd": 23100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "PSA 10",
+   "usd": 25200,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 10",
+   "usd": 26100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 28800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "PSA 10",
+   "usd": 32100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-04",
+   "g": "PSA 10",
+   "usd": 22950,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 10",
+   "usd": 28000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 10",
+   "usd": 16400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "PSA 8",
+   "usd": 10600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 10",
+   "usd": 21100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-27",
+   "g": "PSA 10",
+   "usd": 24000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "BGS 9.5",
+   "usd": 14250,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2025-12-15",
+   "g": "PSA 10",
+   "usd": 30000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2025-11-22",
+   "g": "PSA 10",
+   "usd": 13989,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-08-02",
+   "g": "PSA 9",
+   "usd": 13745,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2024-11-08",
+   "g": "BGS 9",
+   "usd": 5500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-09-01",
+   "g": "PSA 9",
+   "usd": 11960,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-08-20",
+   "g": "PSA 9",
+   "usd": 5620,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-10-21",
+   "g": "PSA 9",
+   "usd": 3650,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2022-10-05",
+   "g": "PSA 9",
+   "usd": 3550,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2022-09-25",
+   "g": "PSA 9",
+   "usd": 3550,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-05-25",
+   "g": "BGS 10",
+   "usd": 7200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-02-20",
+   "g": "PSA 9",
+   "usd": 2850,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-01-21",
+   "g": "PSA 6",
+   "usd": 2650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-01-14",
+   "g": "BGS 10",
+   "usd": 4311,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2021-12-09",
+   "g": "BGS 10",
+   "usd": 5150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2021-05-23",
+   "g": "PSA 9",
+   "usd": 2728,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/6c337461-1b1f-44ca-836d-be821e6e66f0/sold"
+  "https://alt.xyz/itm/6c337461-1b1f-44ca-836d-be821e6e66f0/sold",
+  "https://alt.xyz/itm/3bdf65a5-4aec-43db-ae8e-6b541773ae77/sold"
  ],
  "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-24",
+ "pop": [
+  [
+   "PSA 10",
+   255
+  ],
+  [
+   "PSA 9",
+   55
+  ],
+  [
+   "PSA 8",
+   14
+  ],
+  [
+   "PSA 7",
+   10
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   6
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA Authentic",
+   3
+  ],
+  [
+   "BGS 10",
+   4
+  ],
+  [
+   "BGS 9.5",
+   19
+  ],
+  [
+   "BGS 9",
+   3
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS 6.5",
+   1
+  ],
+  [
+   "BGS Black Label 10",
+   1
+  ]
+ ]
 }

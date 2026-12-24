@@ -13574,3 +13574,5 @@ yveltal-ex-star-promo-holo-xy150a | ONEREAD-DONE | 2026-12-24 | replaced 76 sale
 pikachu-japanese-card-festa-promo-61 | ONEREAD-DONE | 2026-12-24 | replaced 35 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 35 grades
 champions-festival-star-world-championships-promo-staff-sm78 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 13 grades
 pikachu-star-shining-legends-collector-chest-promo-holo-sm86 | ONEREAD-DONE | 2026-12-24 | replaced 23 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 28 grades
+giovannis-scheme-japanese-promo-277 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 15 grades
+team-rocket-japanese-promo-278 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 18 grades

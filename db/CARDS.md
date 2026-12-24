@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556256 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556306 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118010,16 +118010,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-13 at $420
 
 ## 2017 Pokémon XY Promo Japanese 20th Anniversary Team Rocket Special Case Giovanni's Scheme #277
-`giovannis-scheme-japanese-promo-277` · checked 2026-12-24 · https://alt.xyz/itm/6c337461-1b1f-44ca-836d-be821e6e66f0/sold
+`giovannis-scheme-japanese-promo-277` · checked 2026-12-24 · https://alt.xyz/itm/6c337461-1b1f-44ca-836d-be821e6e66f0/sold, https://alt.xyz/itm/3bdf65a5-4aec-43db-ae8e-6b541773ae77/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-12 at $24,150
+- **PSA 10**: 16 sales, newest 2026-11-12 at $24,150
+- **PSA 9**: 8 sales, newest 2025-08-02 at $13,745
+- **PSA 8**: 1 sale, newest 2026-05-13 at $10,600
+- **PSA 6**: 1 sale, newest 2022-01-21 at $2,650
+- **BGS 10**: 3 sales, newest 2022-05-25 at $7,200
+- **BGS 9.5**: 1 sale, newest 2026-03-12 at $14,250
+- **BGS 9**: 1 sale, newest 2024-11-08 at $5,500
 
 ## 2017 Pokémon XY Promo Japanese 20th Anniversary Team Rocket Special Case Team Rocket #278XYP
-`team-rocket-japanese-promo-278` · checked 2026-12-24 · https://alt.xyz/itm/6563e3c5-f9f9-45f0-974a-bf7485f85d01/sold
+`team-rocket-japanese-promo-278` · checked 2026-12-24 · https://alt.xyz/itm/6563e3c5-f9f9-45f0-974a-bf7485f85d01/sold, https://alt.xyz/itm/84125a1a-71af-4d46-9d92-6566d3dd6ed2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $25,200
-- **PSA 9**: 2 sales, newest 2026-12-19 at $10,100
-- **PSA 8**: 1 sale, newest 2026-11-29 at $9,150
+- **PSA 10**: 12 sales, newest 2026-12-03 at $25,200
+- **PSA 9**: 8 sales, newest 2026-12-19 at $10,100
+- **PSA 8**: 3 sales, newest 2026-11-29 at $9,150
+- **PSA 6**: 1 sale, newest 2022-08-08 at $2,999
+- **BGS 9.5**: 2 sales, newest 2025-09-19 at $7,500
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $31,200
 
 ## 2017 Shining Legends - Sm3+ Japanese Shining Volcanion #28
 `shining-volcanion-japanese-legends-sm3-28` · checked 2026-12-24 · https://alt.xyz/itm/25e275f2-94ae-45a6-b026-9cf3804554e4/sold
