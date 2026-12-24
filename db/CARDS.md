@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569441 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569557 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114952,9 +114952,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2026-10-23 at $14
 
 ## 2017 Guardians Rising English Lycanroc Gx #138
-`lycanroc-gx-guardians-rising-138` · checked 2026-12-24 · https://alt.xyz/itm/8995ccdc-8960-4c95-b377-a499e8eeeb51/sold
+`lycanroc-gx-guardians-rising-138` · checked 2026-12-25 · https://alt.xyz/itm/8995ccdc-8960-4c95-b377-a499e8eeeb51/sold, https://alt.xyz/itm/662c944c-054c-4c0a-bb75-a9e468f81669/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $455
+- **PSA 10**: 16 sales, newest 2026-10-24 at $455
+- **PSA 9**: 16 sales, newest 2026-11-29 at $23
+- **PSA 8**: 5 sales, newest 2026-08-16 at $16
+- **PSA 7**: 1 sale, newest 2021-11-24 at $15
+- **PSA 5**: 1 sale, newest 2026-05-13 at $9
+- **CGC 10**: 2 sales, newest 2026-12-10 at $49
+- **CGC 9**: 1 sale, newest 2026-02-07 at $2
+- **CGC 8.5**: 3 sales, newest 2026-07-29 at $2
+- **CGC 8**: 1 sale, newest 2024-09-07 at $6
+- **CGC 7.5**: 1 sale, newest 2025-10-19 at $7
+- **SGC 8.5**: 2 sales, newest 2026-11-24 at $22
 
 ## 2017 Guardians Rising English Tapu Koko Gx #47
 `tapu-koko-gx-guardians-rising-47` · checked 2026-12-24 · https://alt.xyz/itm/9cebd344-10da-45b1-a75c-a4703451c8bd/sold
@@ -117981,10 +117991,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-08 at $70
 
 ## 2017 Pokémon Sun and Moon Lunala Gx #153
-`lunala-gx-153` · checked 2026-12-24 · https://alt.xyz/itm/24ca2f43-ef6a-426a-ae90-ccbd9b49842e/sold
+`lunala-gx-153` · checked 2026-12-25 · https://alt.xyz/itm/24ca2f43-ef6a-426a-ae90-ccbd9b49842e/sold, https://alt.xyz/itm/3e6d6c15-bf69-410d-8fd2-667cbd486d05/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $264
-- **PSA 9**: 2 sales, newest 2026-12-14 at $65
+- **PSA 10**: 14 sales, newest 2026-12-11 at $300
+- **PSA 9**: 13 sales, newest 2026-12-18 at $50
+- **PSA 8**: 16 sales, newest 2026-11-18 at $21
+- **PSA 7**: 8 sales, newest 2026-12-14 at $35
+- **PSA 6**: 4 sales, newest 2023-02-12 at $3
+- **PSA 5**: 2 sales, newest 2026-04-05 at $22
+- **CGC 10**: 1 sale, newest 2026-02-17 at $40
+- **CGC 9.5**: 2 sales, newest 2026-11-10 at $15
+- **CGC 9**: 7 sales, newest 2026-07-13 at $11
+- **CGC 8.5**: 2 sales, newest 2026-01-13 at $8
+- **CGC 7**: 1 sale, newest 2025-05-04 at $4
+- **BGS 9**: 2 sales, newest 2026-09-14 at $35
+- **BGS 8.5**: 2 sales, newest 2025-12-13 at $20
+- **CGC 3**: 1 sale, newest 2026-02-22 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-06-15 at $249
+- **SGC 9**: 1 sale, newest 2022-01-25 at $12
 
 ## 2017 Pokémon Sun and Moon Lunala Gx #66
 `lunala-gx-66` · checked 2026-12-24 · https://alt.xyz/itm/dbf8775c-f598-4660-aafb-0d43f292aa8f/sold
