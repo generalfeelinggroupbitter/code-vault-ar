@@ -3573,3 +3573,8 @@ machamp-gx-burning-shadows-154 | PSA 9 | $11 | 2026-05-09 | Alt-reported eBay (a
 machamp-gx-burning-shadows-154 | PSA 8 | $6 | 2026-03-01 | Alt-reported eBay (auction) | grade median $30 | OPEN
 pikachu-shining-legends-reverse-holo-28 | CGC 9 | $4 | 2024-12-10 | Alt-reported eBay (auction) | grade median $25 | OPEN
 pikachu-shining-legends-reverse-holo-28 | CGC 9 | $5 | 2024-08-27 | Alt-reported eBay (auction) | grade median $25 | OPEN
+shining-rayquaza-legends-holo-56 | CGC 9.5 | $31 | 2025-03-23 | Alt-reported eBay (auction) | grade median $150 | OPEN
+shining-rayquaza-legends-holo-56 | PSA 6 | $15 | 2024-08-22 | Alt-reported eBay (best offer) | grade median $74 | OPEN
+shining-rayquaza-legends-holo-56 | PSA 6 | $13 | 2024-07-20 | Alt-reported eBay (auction) | grade median $74 | OPEN
+shining-rayquaza-legends-holo-56 | BGS 10 | $153 | 2023-10-08 | Alt-reported eBay (auction) | grade median $1,250 | OPEN
+lycanroc-gx-burning-shadows-155 | PSA 8 | $2 | 2024-01-30 | Alt-reported eBay (auction) | grade median $18 | OPEN

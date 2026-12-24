@@ -13646,3 +13646,5 @@ lusamine-japanese-high-class-pack-gx-battle-boost-120 | ONEREAD-DONE | 2026-12-2
 raichu-burning-shadows-reverse-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
 marshadow-gx-burning-shadows-137 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 23 grades
 ashs-pikachu-star-promo-sm112 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 29 grades
+shining-rayquaza-legends-holo-56 | ONEREAD-DONE | 2026-12-24 | replaced 83 sales (last 12 months + Alt's span per grade) with 256 from Alt; pop 40 grades
+lycanroc-gx-burning-shadows-155 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
