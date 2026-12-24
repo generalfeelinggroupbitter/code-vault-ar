@@ -13776,3 +13776,5 @@ gyarados-gx-japanese-ultradimensional-beasts-56 | ONEREAD-DONE | 2026-12-25 | re
 xurkitree-gx-star-promo-sm68 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
 entei-reverse-foil-japanese-best-of-reverse-holo-11 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 6 grades
 eevee-japanese-best-of-reverse-holo-100 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 12 grades
+entei-gx-legends-of-johto-collection-shining-legend-10 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 17 grades
+incineroar-gx-guardians-rising-147 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 19 grades

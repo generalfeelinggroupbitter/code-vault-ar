@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568984 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569076 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117389,10 +117389,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-13 at $11
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Incineroar Gx #147
-`incineroar-gx-guardians-rising-147` · checked 2026-12-24 · https://alt.xyz/itm/1839a5c1-2ac2-440d-b1a2-8b622a045b5f/sold
+`incineroar-gx-guardians-rising-147` · checked 2026-12-25 · https://alt.xyz/itm/1839a5c1-2ac2-440d-b1a2-8b622a045b5f/sold, https://alt.xyz/itm/9d5c6854-404e-4f7a-b9d5-139a52b78f9e/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $348
-- **PSA 9**: 2 sales, newest 2026-11-11 at $130
+- **PSA 10**: 16 sales, newest 2026-11-22 at $405
+- **PSA 9**: 15 sales, newest 2026-11-11 at $130
+- **PSA 8**: 9 sales, newest 2026-08-16 at $46
+- **PSA 7**: 1 sale, newest 2025-11-30 at $30
+- **PSA 5**: 1 sale, newest 2026-02-18 at $15
+- **PSA 4**: 1 sale, newest 2023-07-16 at $12
+- **CGC 10**: 3 sales, newest 2026-09-27 at $38
+- **CGC 9.5**: 2 sales, newest 2024-12-08 at $17
+- **CGC 9**: 3 sales, newest 2026-12-13 at $25
+- **CGC 8.5**: 1 sale, newest 2025-09-20 at $28
+- **CGC 8**: 2 sales, newest 2026-07-09 at $16
+- **CGC 7.5**: 1 sale, newest 2026-01-20 at $14
+- **CGC Authentic**: 1 sale, newest 2026-03-05 at $305
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Kommo-O Gx #100
 `kommo-o-gx-guardians-rising-100` · checked 2026-12-24 · https://alt.xyz/itm/358e07c2-8c6e-4b5e-9aa5-a029dfe0f12f/sold
@@ -117891,10 +117902,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-11-14 at $38
 
 ## 2017 Pokémon Sun and Moon Legends of Johto Gx Collection Shining Legend Yellow A Alternate Art Entei Gx #10a
-`entei-gx-legends-of-johto-collection-shining-legend-10` · checked 2026-12-24 · https://alt.xyz/itm/35932a76-584e-41ad-9b88-c0362fb0a8a6/sold
+`entei-gx-legends-of-johto-collection-shining-legend-10` · checked 2026-12-25 · https://alt.xyz/itm/35932a76-584e-41ad-9b88-c0362fb0a8a6/sold, https://alt.xyz/itm/bedded28-ab98-4146-b4e2-93ca994ae7a5/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-19 at $392
-- **PSA 9**: 1 sale, newest 2026-10-15 at $55
+- **PSA 10**: 16 sales, newest 2026-12-19 at $392
+- **PSA 9**: 16 sales, newest 2026-12-20 at $31
+- **PSA 8**: 1 sale, newest 2026-11-21 at $16
+- **PSA 7**: 1 sale, newest 2026-05-17 at $7
+- **PSA 5**: 2 sales, newest 2025-12-04 at $11
+- **CGC 10**: 5 sales, newest 2026-12-01 at $31
+- **CGC 9**: 4 sales, newest 2026-08-02 at $8
+- **CGC 8.5**: 1 sale, newest 2025-12-20 at $10
+- **CGC 8**: 1 sale, newest 2024-06-09 at $8
+- **CGC 5.5**: 1 sale, newest 2026-09-14 at $10
+- **CGC 7.5**: 1 sale, newest 2026-10-19 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-03-23 at $68
 
 ## 2017 Pokémon Sun and Moon Lillie and Cosmog Special Box Japanese Cosmog #081SMP
 `cosmog-japanese-lillie-special-box-81` · checked 2026-12-24 · https://alt.xyz/itm/6794f697-b0dc-4932-b8f8-533db13a8c6b/sold
