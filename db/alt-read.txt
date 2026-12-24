@@ -13622,3 +13622,5 @@ easters-pikachu-japanese-pikachus-easter-promo-55 | ONEREAD-DONE | 2026-12-24 | 
 sylveon-gx-japanese-strength-expansion-pack-64 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades
 poncho-wearing-eevee-japanese-mega-campaign-promo-140 | ONEREAD-DONE | 2026-12-24 | replaced 29 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 29 grades
 pikachu-shining-legends-cracked-ice-28 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 27 grades
+hex-maniac-japanese-best-of-181 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 23 grades
+poncho-wearing-pikachu-japanese-promo-37 | ONEREAD-DONE | 2026-12-24 | replaced 33 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 24 grades

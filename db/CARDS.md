@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559403 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559484 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117109,13 +117109,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-11 at $2,000
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Alolan Vulpix and Vulpix Special Box Poncho Wearing Pikachu #037SMP
-`poncho-wearing-pikachu-japanese-promo-37` · checked 2026-12-24 · https://alt.xyz/itm/08171e48-5eeb-4620-bd74-f0f5af54fba2/sold, https://alt.xyz/itm/bd061e68-2815-4776-bf75-1f67ad2e71de/sold
+`poncho-wearing-pikachu-japanese-promo-37` · checked 2026-12-24 · https://alt.xyz/itm/08171e48-5eeb-4620-bd74-f0f5af54fba2/sold, https://alt.xyz/itm/bd061e68-2815-4776-bf75-1f67ad2e71de/sold, https://alt.xyz/itm/fa41a6b9-6f6b-4f63-8013-2d76260d21ad/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $2,640
-- **PSA 9**: 10 sales, newest 2026-12-19 at $989
-- **PSA 8**: 1 sale, newest 2026-12-21 at $800
-- **CGC 10**: 2 sales, newest 2026-10-04 at $1,441
-- **BGS 9.5**: 4 sales, newest 2026-12-17 at $1,700
+- **PSA 9**: 16 sales, newest 2026-12-19 at $989
+- **PSA 8**: 15 sales, newest 2026-12-21 at $800
+- **PSA 7**: 1 sale, newest 2026-09-11 at $820
+- **PSA 6**: 2 sales, newest 2025-08-16 at $600
+- **PSA 5**: 3 sales, newest 2026-08-25 at $500
+- **CGC 10**: 13 sales, newest 2026-10-04 at $1,441
+- **CGC 9**: 1 sale, newest 2024-10-27 at $245
+- **BGS 10**: 3 sales, newest 2026-06-09 at $2,000
+- **BGS 9.5**: 6 sales, newest 2026-09-27 at $1,825
+- **BGS 9**: 2 sales, newest 2024-04-21 at $216
+- **PSA Authentic**: 1 sale, newest 2023-04-18 at $1,075
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Alolan Vulpix and Vulpix Special Box Poncho Wearing Pikachu #038
 `poncho-wearing-pikachu-japanese-promo-38` · checked 2026-12-24 · https://alt.xyz/itm/f33e9c1c-369b-4cd7-928f-2233b903a036/sold
@@ -117935,10 +117942,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-18 at $102
 
 ## 2017 Pokémon the Best of XY Japanese Hex Maniac #181
-`hex-maniac-japanese-best-of-181` · checked 2026-12-24 · https://alt.xyz/itm/009e3b66-aad2-4177-a761-8494abb9f601/sold
+`hex-maniac-japanese-best-of-181` · checked 2026-12-24 · https://alt.xyz/itm/009e3b66-aad2-4177-a761-8494abb9f601/sold, https://alt.xyz/itm/fb863a2c-a0b4-433b-972a-7e409113a8b8/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $3,372
-- **BGS 10**: 1 sale, newest 2026-10-25 at $2,280
+- **PSA 10**: 16 sales, newest 2026-12-13 at $3,372
+- **PSA 9**: 9 sales, newest 2026-08-05 at $996
+- **PSA 8**: 2 sales, newest 2024-11-24 at $660
+- **BGS 10**: 4 sales, newest 2026-10-25 at $2,280
+- **BGS 9.5**: 3 sales, newest 2026-01-13 at $2,400
+- **BGS 8.5**: 2 sales, newest 2024-12-15 at $660
+- **BGS Black Label 10**: 1 sale, newest 2025-01-01 at $15,988
+- **CGC Authentic**: 1 sale, newest 2025-03-02 at $630
+- **SGC 10**: 1 sale, newest 2023-02-06 at $2,240
 
 ## 2017 Pokémon the Best of XY Japanese Hydreigon Ex #099
 `hydreigon-ex-japanese-best-of-99` · checked 2026-12-24 · https://alt.xyz/itm/fcb1ccd1-e5c7-496b-a07d-143dea0eae4d/sold
