@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572972 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573015 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115390,12 +115390,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-10 at $61
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Rayquaza #84
-`rayquaza-high-class-pack-gx-battle-boost-84` · checked 2026-12-24 · https://alt.xyz/itm/a63df80d-e004-43f5-a579-73dec6531abf/sold
+`rayquaza-high-class-pack-gx-battle-boost-84` · checked 2026-12-25 · https://alt.xyz/itm/a63df80d-e004-43f5-a579-73dec6531abf/sold, https://alt.xyz/itm/c0983244-8b44-4b06-b150-b7fe47a01e93/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $138
+- **PSA 10**: 16 sales, newest 2026-11-29 at $138
+- **PSA 9**: 15 sales, newest 2026-11-29 at $47
+- **PSA 8**: 1 sale, newest 2026-12-10 at $42
+- **PSA 7**: 1 sale, newest 2025-05-09 at $18
+- **PSA 6**: 2 sales, newest 2026-05-08 at $103
+- **CGC 10**: 4 sales, newest 2026-01-11 at $28
 - **CGC 8**: 1 sale, newest 2026-11-17 at $131
 - **CGC 7**: 1 sale, newest 2026-12-17 at $120
 - **CGC 6.5**: 1 sale, newest 2026-12-03 at $146
+- **CGC 7.5**: 2 sales, newest 2026-10-27 at $22
+- **CGC Authentic**: 3 sales, newest 2026-02-01 at $142
+- **PSA Authentic**: 1 sale, newest 2026-03-10 at $380
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Sylveon Gx #73
 `sylveon-gx-high-class-pack-battle-boost-73` · checked 2026-12-24 · https://alt.xyz/itm/47fb39ab-e607-47e4-9441-4da63c82eb62/sold
@@ -115555,9 +115563,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-06-22 at $25
 
 ## 2017 Pokémon Japanese the Best of XY Lampent-Reverse Foil #52
-`lampent-reverse-foil-japanese-best-of-reverse-holo-52` · checked 2026-12-24 · https://alt.xyz/itm/bb9ff2bf-0220-4935-b5f1-983b8455f023/sold
+`lampent-reverse-foil-japanese-best-of-reverse-holo-52` · checked 2026-12-25 · https://alt.xyz/itm/bb9ff2bf-0220-4935-b5f1-983b8455f023/sold, https://alt.xyz/itm/3d174be9-c649-452e-a6b7-c7f25a66de38/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $300
+- **PSA 10**: 5 sales, newest 2026-11-11 at $300
+- **PSA 9**: 2 sales, newest 2026-11-25 at $11
 
 ## 2017 Pokémon Japanese the Best of XY Medicham-Reverse Foil #60
 `medicham-reverse-foil-japanese-best-of-reverse-holo-60` · checked 2026-12-24 · https://alt.xyz/itm/781bc6a7-a5d9-4cc6-848d-21cd558fbff6/sold
