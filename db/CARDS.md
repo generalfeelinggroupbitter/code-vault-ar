@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581019 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581120 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122779,11 +122779,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-20 at $81
 
 ## 2018 Pokémon Mcdonald's Collection Holo Pikachu #4
-`pikachu-mcdonalds-collection-holo-4` · checked 2026-12-24 · https://alt.xyz/itm/377248f3-7ecc-485b-845f-b7da66669423/sold
+`pikachu-mcdonalds-collection-holo-4` · checked 2026-12-25 · https://alt.xyz/itm/377248f3-7ecc-485b-845f-b7da66669423/sold, https://alt.xyz/itm/6e85a911-af6e-4b15-a6f6-43b7894768a5/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-12 at $9,999
-- **PSA 8**: 3 sales, newest 2026-11-15 at $560
+- **PSA 10**: 4 sales, newest 2026-12-12 at $9,999
+- **PSA 9**: 11 sales, newest 2026-07-01 at $375
+- **PSA 8**: 6 sales, newest 2026-11-15 at $560
+- **PSA 7**: 2 sales, newest 2023-06-14 at $10
+- **PSA 6**: 6 sales, newest 2026-08-23 at $200
+- **PSA 5**: 9 sales, newest 2026-08-17 at $30
+- **PSA 4**: 4 sales, newest 2025-03-24 at $14
+- **PSA 3**: 3 sales, newest 2024-12-15 at $5
+- **PSA 1**: 1 sale, newest 2024-07-09 at $23
 - **CGC 8.5**: 3 sales, newest 2026-12-09 at $321
+- **CGC 8**: 1 sale, newest 2025-12-17 at $27
+- **CGC 7**: 4 sales, newest 2026-11-22 at $41
+- **CGC 4**: 1 sale, newest 2026-08-16 at $17
+- **CGC 4.5**: 2 sales, newest 2026-12-04 at $45
+- **CGC 6.5**: 1 sale, newest 2026-08-30 at $25
+- **CGC 7.5**: 4 sales, newest 2026-11-14 at $27
+- **CGC Authentic**: 1 sale, newest 2026-11-11 at $20
+- **PSA 8.5**: 1 sale, newest 2022-03-30 at $31
 
 ## 2018 Pokémon Sm Black Star Promo Celestial Storm Prerelease-Staff Celesteela #SM131
 `celesteela-star-promo-staff-prerelease-sm131` · checked 2026-12-24 · https://alt.xyz/itm/c59245a3-e2cf-41e4-8d25-cb8e003be2e8/sold
@@ -122852,13 +122867,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-10 at $150
 
 ## 2018 Pokémon Sm Black Star Promo Lost Thunder Prerelease-Staff Giratina #SM151
-`giratina-star-promo-staff-prerelease-sm151` · checked 2026-12-24 · https://alt.xyz/itm/13110b6e-7350-4d46-8d3f-8ceabda96508/sold
+`giratina-star-promo-staff-prerelease-sm151` · checked 2026-12-25 · https://alt.xyz/itm/13110b6e-7350-4d46-8d3f-8ceabda96508/sold, https://alt.xyz/itm/c04fd838-793c-4618-b4d5-5cff6f5d3a8e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $10,800
-- **PSA 9**: 1 sale, newest 2026-10-01 at $900
-- **PSA 8**: 2 sales, newest 2026-10-24 at $1,000
-- **PSA 7**: 1 sale, newest 2026-12-10 at $390
-- **CGC 9**: 1 sale, newest 2026-12-03 at $675
+- **PSA 10**: 3 sales, newest 2026-10-25 at $10,800
+- **PSA 9**: 15 sales, newest 2026-10-01 at $900
+- **PSA 8**: 16 sales, newest 2026-12-23 at $650
+- **PSA 7**: 6 sales, newest 2026-12-10 at $390
+- **PSA 6**: 2 sales, newest 2026-04-12 at $282
+- **CGC 9**: 2 sales, newest 2026-12-03 at $675
+- **CGC 8.5**: 4 sales, newest 2026-04-06 at $555
+- **BGS 7.5**: 2 sales, newest 2023-01-15 at $40
 
 ## 2018 Pokémon Sm Black Star Promo Lost Thunder Prerelease-Staff Tapu Lele #SM152
 `tapu-lele-star-promo-staff-prerelease-sm152` · checked 2026-12-24 · https://alt.xyz/itm/cca36388-ac0f-4878-a789-1aa9896a14a8/sold
