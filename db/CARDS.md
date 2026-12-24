@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555347 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555423 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103370,9 +103370,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-20 at $44
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese January Tropius
-`tropius-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/af3b07a3-ba9e-4c7b-aea3-d1387dbba7d9/sold
+`tropius-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/af3b07a3-ba9e-4c7b-aea3-d1387dbba7d9/sold, https://alt.xyz/itm/db5b960f-2897-4cf0-a81f-057e614bb8bc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-22 at $66
+- **PSA 10**: 16 sales, newest 2026-12-22 at $66
+- **PSA 9**: 3 sales, newest 2026-08-16 at $18
+- **PSA 8**: 2 sales, newest 2026-05-27 at $60
+- **PSA 7**: 1 sale, newest 2025-12-28 at $12
+- **CGC 8**: 1 sale, newest 2025-08-24 at $7
+- **CGC Pristine 10**: 5 sales, newest 2026-09-20 at $37
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese June Roselia
 `roselia-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/a839b847-032b-4b99-a373-199c2b559ecc/sold, https://alt.xyz/itm/7922c478-0fc9-4ac0-a8f7-802c16cf764d/sold
@@ -107962,9 +107967,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-06-02 at $350
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Meloetta #018
-`meloetta-jp-break-dream-shine-1st-edition-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/9a8a522f-f745-4eaa-9e0c-0af57133fb80/sold
+`meloetta-jp-break-dream-shine-1st-edition-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/9a8a522f-f745-4eaa-9e0c-0af57133fb80/sold, https://alt.xyz/itm/e772e647-75f2-4e9b-8680-7a853a9a83fb/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-30 at $65
+- **PSA 10**: 16 sales, newest 2026-11-30 at $65
+- **PSA 9**: 8 sales, newest 2026-11-08 at $20
+- **PSA 8**: 4 sales, newest 2026-08-13 at $16
+- **PSA 6**: 1 sale, newest 2024-08-02 at $10
+- **CGC 10**: 8 sales, newest 2026-12-14 at $25
+- **CGC 9**: 1 sale, newest 2026-06-11 at $10
+- **BGS 10**: 2 sales, newest 2025-04-08 at $51
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $2
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $70
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Holo Victini #006
 `victini-jp-break-dream-shine-1st-edition-holo-6` · checked 2026-12-23 · https://alt.xyz/itm/e9d4d32a-8b7c-44d2-9fb1-35dab302d2ad/sold, https://alt.xyz/itm/0ebd2f7d-0fbc-45dc-91dd-64964780d1de/sold

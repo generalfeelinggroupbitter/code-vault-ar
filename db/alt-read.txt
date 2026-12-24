@@ -13558,3 +13558,5 @@ chimchar-japanese-cruel-traitor-1st-edition-11 | ONEREAD-DONE | 2026-12-24 | rep
 nidorino-japanese-20th-anniversary-collection-42 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 7 grades
 fearow-star-promo-xy57 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 21 grades
 electabuzz-evolutions-reverse-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 28 grades
+tropius-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 8 grades
+meloetta-jp-break-dream-shine-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-24 | replaced 7 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 14 grades
