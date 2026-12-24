@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578576 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578650 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114909,9 +114909,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-05 at $110
 
 ## 2017 Best Pokémon the of XY Sharpedo Ex #70
-`sharpedo-ex-best-70` · checked 2026-12-24 · https://alt.xyz/itm/634de96f-cf0a-4f10-a204-9a853c21e5fa/sold
+`sharpedo-ex-best-70` · checked 2026-12-25 · https://alt.xyz/itm/634de96f-cf0a-4f10-a204-9a853c21e5fa/sold, https://alt.xyz/itm/71fc1c75-86eb-44b5-bc51-6c4b949338a6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $78
+- **PSA 10**: 16 sales, newest 2026-12-18 at $78
+- **PSA 9**: 5 sales, newest 2026-12-02 at $11
+- **PSA 8**: 1 sale, newest 2026-07-15 at $31
+- **CGC 10**: 4 sales, newest 2026-04-12 at $16
+- **CGC 9**: 1 sale, newest 2025-06-22 at $7
+- **CGC 8.5**: 1 sale, newest 2026-07-01 at $20
+- **CGC 8**: 2 sales, newest 2026-05-12 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-09-12 at $80
 
 ## 2017 Best Pokémon the of XY Shaymin Ex #106
 `shaymin-ex-best-106` · checked 2026-12-25 · https://alt.xyz/itm/c5cda032-65c5-48f3-9094-b700a87ee3b3/sold, https://alt.xyz/itm/748ddce9-ab9a-4744-afe9-73493ee41b18/sold
@@ -115685,9 +115692,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-03-10 at $475
 
 ## 2017 Pokémon Japanese Sm Promo Pokémon Card Gym Summer Festa 2017 Tapu Koko Ex #109
-`tapu-koko-ex-japanese-promo-109` · checked 2026-12-24 · https://alt.xyz/itm/d7f664fa-39b0-43ca-96a1-528ae1d8a927/sold
+`tapu-koko-ex-japanese-promo-109` · checked 2026-12-25 · https://alt.xyz/itm/d7f664fa-39b0-43ca-96a1-528ae1d8a927/sold, https://alt.xyz/itm/102a3292-5ead-43b7-b0d4-b28b30a62fdb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $111
+- **PSA 10**: 16 sales, newest 2026-11-15 at $111
+- **PSA 9**: 15 sales, newest 2026-05-25 at $44
+- **PSA 7**: 2 sales, newest 2025-12-12 at $26
+- **CGC 10**: 5 sales, newest 2026-09-29 at $44
+- **CGC 9**: 1 sale, newest 2026-08-23 at $12
+- **CGC 8**: 2 sales, newest 2025-12-21 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-03-22 at $19
 
 ## 2017 Pokémon Japanese Sun & Moon Alolan Moonlight Alolan Moonlight Alolan Golem Holo #17
 `alolan-golem-holo-japanese-moonlight-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/41349b7d-46b2-49c0-a5f9-dfe2cc3f0de0/sold, https://alt.xyz/itm/3c88ffb8-8501-45a6-860f-4a005a6d24b9/sold
