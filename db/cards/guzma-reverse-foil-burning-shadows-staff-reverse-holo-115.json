@@ -16,15 +16,15 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-04",
-   "g": "PSA 8",
-   "usd": 62,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+   "d": "2026-12-22",
+   "g": "Factory Sealed",
+   "usd": 240,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-04",
-   "g": "PSA 9",
-   "usd": 108,
+   "d": "2026-07-12",
+   "g": "CGC 8",
+   "usd": 13,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
@@ -32,8 +32,15 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/98296309-5161-4ccb-aaae-a34072e5c023/sold"
+  "https://alt.xyz/itm/98296309-5161-4ccb-aaae-a34072e5c023/sold",
+  "https://alt.xyz/itm/d7f92dc4-95c0-4dc5-b84c-f9ef7125b090/sold"
  ],
  "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "CGC 8",
+   1
+  ]
+ ]
 }

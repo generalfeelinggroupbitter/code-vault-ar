@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578784 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578786 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116042,10 +116042,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-05-03 at $23
 
 ## 2017 Pokémon Promo Movie Insert Movie Purchase Campaign I Choose You!
-`i-choose-you-movie-insert-promo` · checked 2026-12-24 · https://alt.xyz/itm/faee1368-f6a1-46e8-b002-c6be91c0d661/sold
+`i-choose-you-movie-insert-promo` · checked 2026-12-25 · https://alt.xyz/itm/faee1368-f6a1-46e8-b002-c6be91c0d661/sold, https://alt.xyz/itm/6617b9d4-81d6-4a4f-acb7-879cb66d065d/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-08 at $108
-- **CGC 8.5**: 2 sales, newest 2026-11-05 at $55
+- **CGC 9**: 2 sales, newest 2026-08-16 at $31
+- **CGC 8.5**: 3 sales, newest 2026-12-15 at $80
 
 ## 2017 Pokémon Shining Legends Cracked Ice Holographic '19 Let's Play, Pikachu! Deck Pikachu #28
 `pikachu-shining-legends-cracked-ice-28` · checked 2026-12-24 · https://alt.xyz/itm/7e96f150-3dc2-4a66-aa35-b30cb3c91c83/sold, https://alt.xyz/itm/e71e84a7-8800-4957-a595-318423199111/sold
@@ -116262,10 +116262,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-08-27 at $18
 
 ## 2017 Pokémon Sun & Moon Burning Shadows Regional Champions-Staff Guzma-Reverse Foil #115
-`guzma-reverse-foil-burning-shadows-staff-reverse-holo-115` · checked 2026-12-24 · https://alt.xyz/itm/98296309-5161-4ccb-aaae-a34072e5c023/sold
+`guzma-reverse-foil-burning-shadows-staff-reverse-holo-115` · checked 2026-12-25 · https://alt.xyz/itm/98296309-5161-4ccb-aaae-a34072e5c023/sold, https://alt.xyz/itm/d7f92dc4-95c0-4dc5-b84c-f9ef7125b090/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $108
-- **PSA 8**: 1 sale, newest 2026-10-04 at $62
+- **CGC 8**: 1 sale, newest 2026-07-12 at $13
+- **Factory Sealed**: 1 sale, newest 2026-12-22 at $240
 
 ## 2017 Pokémon Sun & Moon Crimson Invasion 2nd Place-Pokémon League Reverse Foil Regigigas #84
 `regigigas-crimson-invasion-reverse-holo-84` · checked 2026-12-25 · https://alt.xyz/itm/a180553f-f3d5-42fe-a627-bacd4bd6d00f/sold, https://alt.xyz/itm/a546958c-0a88-444e-a282-93feeccb8aaa/sold, https://alt.xyz/itm/4125ea20-6a18-4683-9eee-e7bf796afaf3/sold
