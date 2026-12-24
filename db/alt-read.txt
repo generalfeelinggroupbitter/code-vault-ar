@@ -13576,3 +13576,5 @@ champions-festival-star-world-championships-promo-staff-sm78 | ONEREAD-DONE | 20
 pikachu-star-shining-legends-collector-chest-promo-holo-sm86 | ONEREAD-DONE | 2026-12-24 | replaced 23 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 28 grades
 giovannis-scheme-japanese-promo-277 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 15 grades
 team-rocket-japanese-promo-278 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 18 grades
+latias-star-promo-sm87 | ONEREAD-DONE | 2026-12-24 | replaced 13 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 23 grades
+mewtwo-star-shining-legends-pin-collection-promo-holo-sm77 | ONEREAD-DONE | 2026-12-24 | replaced 42 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 35 grades

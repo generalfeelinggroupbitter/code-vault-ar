@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556306 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556474 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115505,13 +115505,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-12-12 at $220
 
 ## 2017 Pokémon Sm Black Star Promo Shining Legends Collector Chest Latias #SM87
-`latias-star-promo-sm87` · checked 2026-12-24 · https://alt.xyz/itm/758d7c0a-db28-4eb4-ad34-46ad852d1e32/sold
+`latias-star-promo-sm87` · checked 2026-12-24 · https://alt.xyz/itm/758d7c0a-db28-4eb4-ad34-46ad852d1e32/sold, https://alt.xyz/itm/2dd58a82-b6bf-4edb-a81f-305432602787/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $25,800
-- **PSA 9**: 4 sales, newest 2026-11-22 at $240
-- **PSA 8**: 3 sales, newest 2026-11-17 at $156
-- **PSA 7**: 4 sales, newest 2026-11-09 at $79
+- **PSA 10**: 8 sales, newest 2026-10-18 at $25,800
+- **PSA 9**: 16 sales, newest 2026-11-22 at $240
+- **PSA 8**: 16 sales, newest 2026-11-17 at $156
+- **PSA 7**: 12 sales, newest 2026-12-23 at $56
+- **PSA 6**: 4 sales, newest 2026-10-04 at $28
+- **PSA 5**: 4 sales, newest 2026-10-21 at $23
+- **PSA 4**: 1 sale, newest 2025-08-28 at $6
 - **CGC 10**: 1 sale, newest 2026-10-18 at $552
+- **CGC 9**: 1 sale, newest 2025-11-09 at $11
+- **CGC 8.5**: 6 sales, newest 2026-11-30 at $40
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $120
+- **PSA Authentic**: 1 sale, newest 2024-12-15 at $192
 
 ## 2017 Pokémon Sm Black Star Promo Ultra Beasts Gx Premium Collection Xurkitree Gx #SM68
 `xurkitree-gx-star-promo-sm68` · checked 2026-12-24 · https://alt.xyz/itm/56d73a09-8238-4cf5-be2e-1fe1f30aeddb/sold
@@ -115806,17 +115813,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-21 at $66
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Pin Collection Holo Mewtwo #SM77
-`mewtwo-star-shining-legends-pin-collection-promo-holo-sm77` · checked 2026-12-24 · https://alt.xyz/itm/02a70949-cbae-4b28-8cc5-b66c9fae12f0/sold
+`mewtwo-star-shining-legends-pin-collection-promo-holo-sm77` · checked 2026-12-24 · https://alt.xyz/itm/02a70949-cbae-4b28-8cc5-b66c9fae12f0/sold, https://alt.xyz/itm/cc41e77c-724b-43c5-aa42-5dea86e5ec9b/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-29 at $19,928
-- **PSA 9**: 13 sales, newest 2026-12-02 at $370
-- **PSA 8**: 16 sales, newest 2026-12-18 at $149
-- **PSA 7**: 3 sales, newest 2026-11-11 at $130
-- **PSA 6**: 2 sales, newest 2026-11-24 at $51
-- **CGC 9.5**: 1 sale, newest 2026-10-12 at $299
-- **CGC 9**: 1 sale, newest 2026-12-22 at $105
-- **CGC 8**: 1 sale, newest 2026-12-16 at $52
-- **PSA 8.5**: 2 sales, newest 2026-11-26 at $108
+- **PSA 10**: 16 sales, newest 2026-10-29 at $19,928
+- **PSA 9**: 15 sales, newest 2026-12-02 at $370
+- **PSA 8**: 12 sales, newest 2026-12-18 at $149
+- **PSA 7**: 16 sales, newest 2026-11-11 at $130
+- **PSA 6**: 16 sales, newest 2026-11-24 at $51
+- **PSA 5**: 14 sales, newest 2026-10-27 at $26
+- **PSA 4**: 10 sales, newest 2026-12-18 at $11
+- **CGC 10**: 2 sales, newest 2026-07-13 at $1,000
+- **CGC 9.5**: 4 sales, newest 2026-10-12 at $299
+- **CGC 9**: 4 sales, newest 2026-09-06 at $53
+- **CGC 8.5**: 11 sales, newest 2026-11-08 at $49
+- **CGC 8**: 4 sales, newest 2026-12-16 at $52
+- **CGC 7**: 5 sales, newest 2026-12-06 at $15
+- **BGS 8.5**: 1 sale, newest 2025-09-01 at $22
+- **BGS 7**: 2 sales, newest 2022-06-26 at $17
+- **CGC 4.5**: 1 sale, newest 2026-09-15 at $27
+- **CGC 6**: 2 sales, newest 2026-11-01 at $26
+- **CGC 7.5**: 8 sales, newest 2026-09-22 at $150
+- **CGC Authentic**: 3 sales, newest 2026-09-04 at $38
+- **PSA 8.5**: 4 sales, newest 2026-11-26 at $108
+- **PSA Authentic**: 2 sales, newest 2026-09-14 at $723
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Special Collection Raichu Gx #SM90
 `raichu-gx-star-shining-legends-special-collection-promo-sm90` · checked 2026-12-24 · https://alt.xyz/itm/ff5a0794-ce12-4b12-8d75-a187f92b33e5/sold
