@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564644 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564719 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114561,11 +114561,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-30 at $79
 
 ## 2017 Best of XY Japanese M Lucario Ex #176
-`m-lucario-ex-japanese-best-of-176` · checked 2026-12-24 · https://alt.xyz/itm/259da100-be81-4326-a6bb-7830d86c336e/sold
+`m-lucario-ex-japanese-best-of-176` · checked 2026-12-25 · https://alt.xyz/itm/259da100-be81-4326-a6bb-7830d86c336e/sold, https://alt.xyz/itm/fc889a7a-1b12-43cb-8b30-7f4a6ec33e1b/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $810
-- **PSA 9**: 3 sales, newest 2026-12-15 at $270
+- **PSA 10**: 16 sales, newest 2026-12-20 at $810
+- **PSA 9**: 16 sales, newest 2026-12-15 at $270
+- **PSA 8**: 2 sales, newest 2024-01-27 at $159
 - **CGC 10**: 1 sale, newest 2026-11-01 at $703
+- **CGC 9**: 1 sale, newest 2025-04-14 at $287
+- **CGC Pristine 10**: 1 sale, newest 2025-09-22 at $750
 
 ## 2017 Best of XY Japanese Regirock Ex #175
 `regirock-ex-japanese-best-of-175` · checked 2026-12-24 · https://alt.xyz/itm/7901110d-00be-4fcb-b601-cf9c92c23f56/sold
@@ -117277,9 +117280,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 10 sales, newest 2026-12-23 at $50
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Turtonator Gx #131
-`turtonator-gx-guardians-rising-131` · checked 2026-12-24 · https://alt.xyz/itm/1706a474-5db7-4d59-98d1-bdf29ab11b1a/sold
+`turtonator-gx-guardians-rising-131` · checked 2026-12-25 · https://alt.xyz/itm/1706a474-5db7-4d59-98d1-bdf29ab11b1a/sold, https://alt.xyz/itm/962e9987-6ae6-405a-944e-c16c34d48dbb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $1,025
+- **PSA 10**: 16 sales, newest 2026-12-23 at $488
+- **PSA 9**: 16 sales, newest 2026-11-04 at $40
+- **PSA 8**: 2 sales, newest 2025-11-07 at $15
+- **PSA 7**: 1 sale, newest 2026-06-14 at $11
+- **PSA 6**: 2 sales, newest 2026-10-20 at $13
+- **PSA 5**: 1 sale, newest 2022-05-17 at $14
+- **PSA 4**: 1 sale, newest 2022-06-05 at $14
+- **PSA 1**: 1 sale, newest 2026-06-23 at $35
+- **CGC 10**: 2 sales, newest 2025-11-16 at $16
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $12
+- **CGC 9**: 2 sales, newest 2026-12-20 at $20
+- **CGC 8.5**: 1 sale, newest 2025-11-26 at $26
+- **BGS 8.5**: 2 sales, newest 2026-09-06 at $12
+- **TAG 9**: 1 sale, newest 2025-12-04 at $10
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Vikavolt Gx #152
 `vikavolt-gx-guardians-rising-152` · checked 2026-12-24 · https://alt.xyz/itm/7a9eb71b-c47b-43c2-b2b2-6c6b29929988/sold

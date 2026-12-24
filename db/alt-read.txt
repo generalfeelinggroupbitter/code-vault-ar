@@ -13697,3 +13697,5 @@ rayquaza-spirit-link-japanese-best-reverse-holo-136 | ONEREAD-DONE | 2026-12-25 
 umbreon-gx-142 | ONEREAD-DONE | 2026-12-25 | replaced 59 sales (last 12 months + Alt's span per grade) with 177 from Alt; pop 37 grades
 shining-ho-oh-japanese-promo-83 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 19 grades
 shining-mew-japanese-legends-holo-41 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 5 grades
+m-lucario-ex-japanese-best-of-176 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 15 grades
+turtonator-gx-guardians-rising-131 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 19 grades
