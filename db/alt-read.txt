@@ -13885,3 +13885,5 @@ parallel-city-japanese-best-reverse-holo-159 | ONEREAD-DONE | 2026-12-25 | repla
 alolan-exeggutor-gx-crimson-invasion-118 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 24 grades
 tapu-koko-gx-guardians-rising-153 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 24 grades
 dialga-gx-japanese-ultra-69 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
+raichu-reverse-japanese-best-of-reverse-holo-30 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 6 grades
+giratina-ex-japanese-best-of-98 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades

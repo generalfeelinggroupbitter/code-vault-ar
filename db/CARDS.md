@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573399 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573458 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115610,10 +115610,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-20 at $104
 
 ## 2017 Pokémon Japanese the Best of XY Raichu-Reverse #30
-`raichu-reverse-japanese-best-of-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/137fc999-612a-4ae0-97f3-7ef4db50615f/sold
+`raichu-reverse-japanese-best-of-reverse-holo-30` · checked 2026-12-25 · https://alt.xyz/itm/137fc999-612a-4ae0-97f3-7ef4db50615f/sold, https://alt.xyz/itm/e4ac831b-166d-48ad-99e4-ebe9bd1d5a66/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $277
-- **PSA 8**: 1 sale, newest 2026-11-06 at $85
+- **PSA 10**: 12 sales, newest 2026-10-25 at $277
+- **PSA 9**: 16 sales, newest 2026-10-27 at $40
+- **PSA 8**: 3 sales, newest 2026-11-06 at $85
+- **PSA Authentic**: 1 sale, newest 2026-10-31 at $590
 
 ## 2017 Pokémon Japanese the Best of XY Teammates-Reverse Foil #147
 `teammates-reverse-foil-japanese-best-of-reverse-holo-147` · checked 2026-12-24 · https://alt.xyz/itm/9e179e49-44d8-4c28-ab10-190a7da1cd10/sold
@@ -119997,10 +119999,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2021-10-06 at $320
 
 ## 2017 Pokémon the Best of XY Japanese Giratina Ex #98
-`giratina-ex-japanese-best-of-98` · checked 2026-12-24 · https://alt.xyz/itm/c1a05b9b-3ae8-414f-860e-c25bcb0c6b7e/sold
+`giratina-ex-japanese-best-of-98` · checked 2026-12-25 · https://alt.xyz/itm/c1a05b9b-3ae8-414f-860e-c25bcb0c6b7e/sold, https://alt.xyz/itm/921a4ec5-d6ba-479b-83a6-f6700a6dda66/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $207
-- **PSA 9**: 1 sale, newest 2026-09-30 at $57
+- **PSA 10**: 15 sales, newest 2026-12-17 at $207
+- **PSA 9**: 11 sales, newest 2026-12-20 at $26
+- **PSA 8**: 3 sales, newest 2024-03-03 at $12
+- **CGC 10**: 1 sale, newest 2025-05-01 at $45
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $11
+- **CGC 9**: 1 sale, newest 2025-08-25 at $26
+- **BGS 9.5**: 1 sale, newest 2024-09-22 at $56
+- **CGC Pristine 10**: 1 sale, newest 2025-02-02 at $29
 
 ## 2017 Pokémon the Best of XY Japanese Glaceon Ex #20
 `glaceon-ex-japanese-best-of-20` · checked 2026-12-24 · https://alt.xyz/itm/56779cf3-6010-4064-b407-042e7774d9e2/sold
