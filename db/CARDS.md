@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562810 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562880 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116647,12 +116647,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-29 at $100
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Gyarados Gx #101
-`gyarados-gx-crimson-invasion-101` · checked 2026-12-24 · https://alt.xyz/itm/6610e6a1-6692-48e1-b0f7-c42a1f906dd5/sold
+`gyarados-gx-crimson-invasion-101` · checked 2026-12-24 · https://alt.xyz/itm/6610e6a1-6692-48e1-b0f7-c42a1f906dd5/sold, https://alt.xyz/itm/bb5925db-b405-474f-9ccf-c8d5c8842c64/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $564
-- **PSA 9**: 16 sales, newest 2026-12-20 at $57
-- **CGC 10**: 2 sales, newest 2026-12-20 at $94
-- **CGC 9**: 1 sale, newest 2026-10-23 at $65
+- **PSA 10**: 15 sales, newest 2026-12-06 at $564
+- **PSA 9**: 12 sales, newest 2026-12-20 at $85
+- **PSA 8**: 15 sales, newest 2026-10-26 at $38
+- **PSA 7**: 10 sales, newest 2026-11-01 at $26
+- **PSA 5**: 2 sales, newest 2024-04-25 at $9
+- **CGC 10**: 9 sales, newest 2026-09-29 at $170
+- **CGC 9.5**: 4 sales, newest 2026-06-29 at $51
+- **CGC 9**: 14 sales, newest 2026-12-09 at $31
+- **CGC 8.5**: 6 sales, newest 2026-06-18 at $35
+- **CGC 8**: 4 sales, newest 2026-07-08 at $20
+- **BGS 9**: 2 sales, newest 2024-11-01 at $25
+- **BGS 8**: 1 sale, newest 2026-06-08 at $34
+- **CGC 7.5**: 1 sale, newest 2026-07-19 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $800
+- **SGC 10**: 1 sale, newest 2024-08-07 at $26
+- **SGC 8**: 1 sale, newest 2025-02-22 at $5
+- **SGC 8.5**: 1 sale, newest 2023-09-08 at $14
+- **SGC 9**: 2 sales, newest 2025-05-02 at $11
+- **SGC 9.5**: 1 sale, newest 2025-07-02 at $35
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Gyarados Gx #18
 `gyarados-gx-crimson-invasion-18` · checked 2026-12-24 · https://alt.xyz/itm/0d252f87-1a91-4d81-87d4-53d1b378bfd3/sold
@@ -116907,9 +116922,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-06 at $198
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Beldum-Reverse Foil #83
-`beldum-reverse-foil-guardians-rising-reverse-holo-83` · checked 2026-12-24 · https://alt.xyz/itm/412e0781-0706-4f58-bc5d-8cca22b0dd33/sold
+`beldum-reverse-foil-guardians-rising-reverse-holo-83` · checked 2026-12-24 · https://alt.xyz/itm/412e0781-0706-4f58-bc5d-8cca22b0dd33/sold, https://alt.xyz/itm/6dd8e068-2633-4f51-833e-bdeaeb88cf66/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $1,320
+- **PSA 10**: 5 sales, newest 2026-12-06 at $1,320
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Drampa Gx #115
 `drampa-gx-guardians-rising-115` · checked 2026-12-24 · https://alt.xyz/itm/babf0a7a-3eb6-4774-9b39-22f59ff1f176/sold

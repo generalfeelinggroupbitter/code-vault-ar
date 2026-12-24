@@ -13670,3 +13670,5 @@ pikachu-shining-legends-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 33 sales 
 pikachu-japanese-promo-179 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 19 grades
 volcanion-star-promo-xy185 | ONEREAD-DONE | 2026-12-24 | replaced 30 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 24 grades
 lana-high-class-pack-gx-battle-boost-118 | ONEREAD-DONE | 2026-12-24 | replaced 10 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
+gyarados-gx-crimson-invasion-101 | ONEREAD-DONE | 2026-12-24 | replaced 35 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 26 grades
+beldum-reverse-foil-guardians-rising-reverse-holo-83 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 2 grades
