@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 557310 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 557586 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115834,14 +115834,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-07-12 at $50
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Collector Chest Latios #SM88
-`latios-star-shining-legends-collector-chest-promo-sm88` · checked 2026-12-24 · https://alt.xyz/itm/7022c5e1-2229-4e1e-96ff-680f9b93248e/sold
+`latios-star-shining-legends-collector-chest-promo-sm88` · checked 2026-12-24 · https://alt.xyz/itm/7022c5e1-2229-4e1e-96ff-680f9b93248e/sold, https://alt.xyz/itm/9925d064-271d-43e3-bc8e-4d672f2359ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $8,626
-- **PSA 9**: 2 sales, newest 2026-10-11 at $821
-- **PSA 8**: 3 sales, newest 2026-10-26 at $521
-- **PSA 7**: 1 sale, newest 2026-09-29 at $100
-- **PSA 5**: 1 sale, newest 2026-11-16 at $55
+- **PSA 10**: 4 sales, newest 2026-12-03 at $8,626
+- **PSA 9**: 16 sales, newest 2026-10-11 at $821
+- **PSA 8**: 15 sales, newest 2026-10-26 at $521
+- **PSA 7**: 6 sales, newest 2026-09-29 at $100
+- **PSA 6**: 2 sales, newest 2026-12-23 at $41
+- **PSA 5**: 2 sales, newest 2026-11-16 at $55
+- **PSA 4**: 2 sales, newest 2026-09-18 at $11
+- **CGC 9**: 1 sale, newest 2025-11-09 at $14
 - **CGC 8.5**: 1 sale, newest 2026-12-21 at $66
+- **CGC 6**: 1 sale, newest 2026-12-13 at $6
+- **CGC 6.5**: 2 sales, newest 2026-03-17 at $3
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Pin Collection Holo Mewtwo #SM77
 `mewtwo-star-shining-legends-pin-collection-promo-holo-sm77` · checked 2026-12-24 · https://alt.xyz/itm/02a70949-cbae-4b28-8cc5-b66c9fae12f0/sold, https://alt.xyz/itm/cc41e77c-724b-43c5-aa42-5dea86e5ec9b/sold
@@ -116113,24 +116118,53 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-09 at $150
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Charizard Gx #150
-`charizard-gx-burning-shadows-150` · checked 2026-12-24 · https://alt.xyz/itm/6c6b802f-215c-45eb-a1b2-b08854dea3cd/sold
+`charizard-gx-burning-shadows-150` · checked 2026-12-24 · https://alt.xyz/itm/6c6b802f-215c-45eb-a1b2-b08854dea3cd/sold, https://alt.xyz/itm/45fd2d2a-65a3-4520-9335-b4a56bba7787/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $5,520
-- **PSA 9**: 16 sales, newest 2026-12-18 at $740
-- **PSA 8**: 16 sales, newest 2026-12-22 at $413
-- **PSA 7**: 11 sales, newest 2026-12-22 at $466
-- **PSA 6**: 5 sales, newest 2026-12-22 at $225
-- **PSA 5**: 1 sale, newest 2026-11-22 at $300
-- **PSA 3**: 1 sale, newest 2026-11-28 at $250
-- **PSA 2**: 2 sales, newest 2026-12-19 at $285
-- **PSA 1**: 4 sales, newest 2026-11-08 at $250
-- **CGC 9.5**: 1 sale, newest 2026-10-05 at $1,469
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $250
-- **CGC 8**: 1 sale, newest 2026-11-05 at $265
-- **BGS 9.5**: 3 sales, newest 2026-12-06 at $1,800
-- **BGS 9**: 1 sale, newest 2026-10-16 at $588
-- **BGS 8.5**: 1 sale, newest 2026-11-25 at $500
-- **CGC 7.5**: 1 sale, newest 2026-10-20 at $422
+- **PSA 10**: 14 sales, newest 2026-12-16 at $5,375
+- **PSA 9**: 15 sales, newest 2026-12-18 at $740
+- **PSA 8**: 11 sales, newest 2026-12-22 at $413
+- **PSA 7**: 15 sales, newest 2026-12-22 at $466
+- **PSA 6**: 16 sales, newest 2026-12-23 at $300
+- **PSA 5**: 16 sales, newest 2026-11-22 at $300
+- **PSA 4**: 9 sales, newest 2026-08-16 at $233
+- **PSA 3**: 15 sales, newest 2026-11-28 at $250
+- **PSA 2**: 6 sales, newest 2026-12-19 at $285
+- **PSA 1**: 15 sales, newest 2026-11-08 at $250
+- **CGC 10**: 5 sales, newest 2026-09-21 at $1,651
+- **CGC 9.5**: 4 sales, newest 2026-10-05 at $1,469
+- **CGC 9**: 16 sales, newest 2026-07-24 at $600
+- **CGC 8.5**: 15 sales, newest 2026-11-08 at $250
+- **CGC 8**: 15 sales, newest 2026-11-05 at $265
+- **CGC 7**: 2 sales, newest 2024-05-11 at $220
+- **BGS 9.5**: 14 sales, newest 2026-12-06 at $1,800
+- **BGS 9**: 16 sales, newest 2026-10-16 at $588
+- **BGS 8.5**: 14 sales, newest 2026-11-25 at $500
+- **BGS 8**: 15 sales, newest 2026-06-15 at $375
+- **BGS 3**: 1 sale, newest 2025-08-30 at $120
+- **BGS 3.5**: 1 sale, newest 2023-04-26 at $250
+- **BGS 5.5**: 2 sales, newest 2022-06-03 at $200
+- **BGS 6**: 1 sale, newest 2024-05-13 at $153
+- **BGS 6.5**: 2 sales, newest 2025-11-27 at $187
+- **BGS 7**: 4 sales, newest 2026-06-03 at $250
+- **BGS 7.5**: 2 sales, newest 2026-06-21 at $345
+- **CGC 3**: 2 sales, newest 2026-08-23 at $123
+- **CGC 4.5**: 1 sale, newest 2025-11-09 at $91
+- **CGC 5.5**: 3 sales, newest 2026-03-11 at $275
+- **CGC 6**: 1 sale, newest 2026-03-26 at $250
+- **CGC 6.5**: 1 sale, newest 2026-03-26 at $299
+- **CGC 7.5**: 13 sales, newest 2026-10-20 at $422
+- **CGC Authentic**: 3 sales, newest 2026-04-17 at $250
+- **PSA 1.5**: 1 sale, newest 2026-04-05 at $299
+- **PSA 8.5**: 12 sales, newest 2026-05-11 at $650
+- **PSA Authentic**: 1 sale, newest 2022-09-04 at $360
+- **SGC 6**: 1 sale, newest 2023-12-03 at $158
+- **SGC 7**: 1 sale, newest 2023-05-11 at $220
+- **SGC 7.5**: 2 sales, newest 2022-03-28 at $245
+- **SGC 8**: 4 sales, newest 2025-05-07 at $295
+- **SGC 8.5**: 1 sale, newest 2022-10-12 at $299
+- **SGC 9**: 4 sales, newest 2025-11-03 at $600
+- **SGC 9.5**: 3 sales, newest 2023-08-10 at $119
+- **TAG**: 1 sale, newest 2026-01-01 at $126
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Darkrai Gx #158
 `darkrai-gx-burning-shadows-158` · checked 2026-12-24 · https://alt.xyz/itm/0b33fa90-171c-4e56-8552-59ea0a652ce4/sold
