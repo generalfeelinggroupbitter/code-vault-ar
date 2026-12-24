@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567994 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568009 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115442,9 +115442,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-20 at $270
 
 ## 2017 Pokémon Korean Sun & Moon Strength Expansion Pack Shining Legends Shining Lugia #58
-`shining-lugia-korean-strength-expansion-pack-legends-58` · checked 2026-12-24 · https://alt.xyz/itm/cb119a81-38ce-46dc-9da0-da18e48f8113/sold
+`shining-lugia-korean-strength-expansion-pack-legends-58` · checked 2026-12-25 · https://alt.xyz/itm/cb119a81-38ce-46dc-9da0-da18e48f8113/sold, https://alt.xyz/itm/d7908652-a9f1-4fac-8dda-b7bb3867ab2f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $610
+- **PSA 10**: 8 sales, newest 2026-11-25 at $610
+- **PSA 9**: 3 sales, newest 2026-02-25 at $76
+- **PSA 8**: 1 sale, newest 2026-02-14 at $13
+- **PSA 5**: 1 sale, newest 2025-10-04 at $18
+- **CGC 9**: 2 sales, newest 2025-07-09 at $15
+- **CGC 8.5**: 1 sale, newest 2024-05-12 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-09-21 at $200
 
 ## 2017 Pokémon Mega Powers Collection Promo Jolteon Ex #28A
 `jolteon-ex-mega-powers-collection-promo-28` · checked 2026-12-24 · https://alt.xyz/itm/b985fbc1-c90d-4920-9aed-2f9d67d0f4d5/sold, https://alt.xyz/itm/bc5d5116-20f1-400b-b5f7-f1ea0e484248/sold
