@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567068 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567179 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115179,11 +115179,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-20 at $98
 
 ## 2017 Pokémon Guardians Rising Evolution Celebration Yellow A Alternate Art Sylveon Gx #92a
-`sylveon-gx-guardians-rising-evolution-celebration-92` · checked 2026-12-24 · https://alt.xyz/itm/e1598593-3171-4658-b402-a7099b3137da/sold
+`sylveon-gx-guardians-rising-evolution-celebration-92` · checked 2026-12-25 · https://alt.xyz/itm/e1598593-3171-4658-b402-a7099b3137da/sold, https://alt.xyz/itm/aafadbed-5d4c-4eea-9e3b-8db360c6ce27/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-07 at $417
-- **PSA 9**: 10 sales, newest 2026-11-04 at $72
-- **CGC 10**: 10 sales, newest 2026-12-07 at $50
+- **PSA 10**: 15 sales, newest 2026-12-07 at $417
+- **PSA 9**: 14 sales, newest 2026-12-17 at $40
+- **PSA 8**: 15 sales, newest 2026-12-09 at $40
+- **PSA 7**: 8 sales, newest 2026-05-27 at $22
+- **PSA 6**: 16 sales, newest 2026-12-13 at $11
+- **PSA 5**: 14 sales, newest 2026-09-18 at $15
+- **PSA 4**: 3 sales, newest 2026-06-19 at $23
+- **PSA 2**: 1 sale, newest 2024-12-09 at $12
+- **CGC 10**: 15 sales, newest 2026-12-07 at $50
+- **CGC 9.5**: 3 sales, newest 2026-02-24 at $33
+- **CGC 9**: 10 sales, newest 2026-11-18 at $35
+- **CGC 8.5**: 10 sales, newest 2026-11-25 at $19
+- **CGC 8**: 4 sales, newest 2026-08-23 at $23
+- **CGC 6**: 1 sale, newest 2026-11-22 at $11
+- **CGC 6.5**: 2 sales, newest 2026-01-25 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-19 at $4
+- **CGC Pristine 10**: 1 sale, newest 2025-10-20 at $400
+- **PSA 8.5**: 1 sale, newest 2026-04-24 at $26
+- **PSA Authentic**: 7 sales, newest 2025-11-03 at $160
 
 ## 2017 Pokémon Guardians Rising Tapu Koko Gx #135
 `tapu-koko-gx-guardians-rising-135` · checked 2026-12-24 · https://alt.xyz/itm/3b9b40d7-95cc-4151-bf8d-a416d87840f7/sold
