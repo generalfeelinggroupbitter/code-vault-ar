@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569877 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115181,9 +115181,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-10 at $85
 
 ## 2017 Pokémon Center Online Monthly Postcard October Ditto/Mimikyu/Pikachu
-`ditto-mimikyu-pikachu-center-online-monthly-postcard` · checked 2026-12-24 · https://alt.xyz/itm/76566e3a-c5ad-45fd-8740-3609532f69ca/sold
+`ditto-mimikyu-pikachu-center-online-monthly-postcard` · checked 2026-12-25 · https://alt.xyz/itm/76566e3a-c5ad-45fd-8740-3609532f69ca/sold, https://alt.xyz/itm/d0328130-7f54-4da5-a86b-31722576d0be/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $425
+- **PSA 10**: 5 sales, newest 2026-11-08 at $425
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Absol #038
 `absol-japanese-collection-enhanced-expansion-38` · checked 2026-12-24 · https://alt.xyz/itm/1c8f834d-e253-4443-93f5-a8baa65000c6/sold
@@ -118044,9 +118044,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-13 at $117
 
 ## 2017 Pokémon Sun and Moon Midsummer's Pika Pika Alola Festival Booster Pack Purchase Marshadow Gx #116SMP
-`marshadow-gx-midsummers-pika-pika-alola-festival-booster-pack-purchase-116` · checked 2026-12-24 · https://alt.xyz/itm/da61d6d8-0608-41b4-87ae-041b28b7863e/sold
+`marshadow-gx-midsummers-pika-pika-alola-festival-booster-pack-purchase-116` · checked 2026-12-25 · https://alt.xyz/itm/da61d6d8-0608-41b4-87ae-041b28b7863e/sold, https://alt.xyz/itm/d5b5a899-a05d-49e9-a444-920be4ec4cd1/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-18 at $350
+- **PSA 10**: 9 sales, newest 2026-12-18 at $350
+- **PSA 9**: 5 sales, newest 2026-09-12 at $60
 
 ## 2017 Pokémon Sun and Moon Pikachu's Easter Promo Japanese Sparkling Spring Festival Purchase Easter's Pikachu #055
 `easters-pikachu-japanese-pikachus-easter-promo-55` · checked 2026-12-24 · https://alt.xyz/itm/34fcde5e-ee7d-434e-bf28-04e234623117/sold, https://alt.xyz/itm/0fe38298-c87c-48aa-89cd-6891621d05ab/sold
