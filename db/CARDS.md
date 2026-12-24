@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578517 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578576 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115109,9 +115109,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2026-11-24 at $22
 
 ## 2017 Guardians Rising English Tapu Koko Gx #47
-`tapu-koko-gx-guardians-rising-47` · checked 2026-12-24 · https://alt.xyz/itm/9cebd344-10da-45b1-a75c-a4703451c8bd/sold
+`tapu-koko-gx-guardians-rising-47` · checked 2026-12-25 · https://alt.xyz/itm/9cebd344-10da-45b1-a75c-a4703451c8bd/sold, https://alt.xyz/itm/3e2c3170-e415-4707-84d2-1fe96a9aeeb6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $113
+- **PSA 10**: 16 sales, newest 2026-11-15 at $113
+- **PSA 9**: 16 sales, newest 2026-10-05 at $25
+- **PSA 8**: 7 sales, newest 2023-06-18 at $11
+- **PSA 1**: 1 sale, newest 2021-07-26 at $7
+- **CGC 10**: 1 sale, newest 2026-12-15 at $18
+- **CGC 9.5**: 1 sale, newest 2026-01-25 at $8
+- **CGC 9**: 2 sales, newest 2026-09-14 at $10
+- **CGC 8.5**: 2 sales, newest 2025-08-10 at $13
+- **CGC 7.5**: 2 sales, newest 2026-11-02 at $10
 
 ## 2017 Guardians Rising English Tapu Lele Gx #137
 `tapu-lele-gx-guardians-rising-137` · checked 2026-12-25 · https://alt.xyz/itm/f586db45-4fdf-47ce-965c-d8109ca99a36/sold, https://alt.xyz/itm/98396170-d186-4c5a-9ec7-b7436478db1a/sold
@@ -119081,9 +119089,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $64
 
 ## 2017 Pokémon Sun and Moon Promo Card Gym Pack Japanese Phione #156SMP
-`phione-japanese-card-gym-pack-promo-156` · checked 2026-12-24 · https://alt.xyz/itm/581a9641-2fbd-40c2-b5d5-3f551336fced/sold
+`phione-japanese-card-gym-pack-promo-156` · checked 2026-12-25 · https://alt.xyz/itm/581a9641-2fbd-40c2-b5d5-3f551336fced/sold, https://alt.xyz/itm/bd74c44d-3ce1-4b8e-8c50-9edb17af5da4/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $114
+- **PSA 10**: 7 sales, newest 2026-10-23 at $114
+- **PSA 9**: 2 sales, newest 2026-11-01 at $12
+- **CGC 10**: 1 sale, newest 2026-08-02 at $12
+- **CGC 9.5**: 4 sales, newest 2025-01-26 at $8
+- **CGC 9**: 1 sale, newest 2024-11-10 at $8
+- **BGS 10**: 1 sale, newest 2023-11-05 at $62
+- **CGC Pristine 10**: 1 sale, newest 2026-07-19 at $16
 
 ## 2017 Pokémon Sun and Moon Promo Eevee Mega Campaign Japanese Poncho Wearing Eevee #139SMP
 `poncho-wearing-eevee-japanese-mega-campaign-promo-139` · checked 2026-12-24 · https://alt.xyz/itm/aa830be6-023b-47fe-97a0-7c367f8c18ac/sold, https://alt.xyz/itm/4481954a-375a-466f-8b61-527b9c5b087b/sold
