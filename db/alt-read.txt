@@ -13762,3 +13762,5 @@ jolteon-ex-japanese-best-of-173 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales 
 raichu-gx-shining-legends-75 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 27 grades
 buzzwole-gx-crimson-invasion-115 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 24 grades
 mewtwo-gx-japanese-strength-expansion-pack-shining-legends-75 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 15 grades
+champions-festival-world-championships-participation-card-17 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+m-sharpedo-ex-star-premium-collection-xy200 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2017 Pokemon XY Black Star Promo Premium Collection M Sharpedo Ex #XY200 / 2017 Pokemon XY Black Star Promo Premium Trainer's XY Collection Alternate Art M Sharpedo Ex #XY200a / 2017 Pokemon XY Black Star Promo Premium Collection M Sharpedo Ex #XY200
