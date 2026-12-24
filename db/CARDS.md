@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574273 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574402 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115412,10 +115412,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-23 at $200
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Pikachu #28
-`pikachu-high-class-pack-gx-battle-boost-28` · checked 2026-12-24 · https://alt.xyz/itm/1d13a643-2eba-4faf-b0c0-c61b704e61bc/sold
+`pikachu-high-class-pack-gx-battle-boost-28` · checked 2026-12-25 · https://alt.xyz/itm/1d13a643-2eba-4faf-b0c0-c61b704e61bc/sold, https://alt.xyz/itm/4f855e67-f211-4987-a875-ccad0db2328c/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-19 at $76
-- **PSA 9**: 1 sale, newest 2026-10-19 at $50
+- **PSA 10**: 16 sales, newest 2026-12-19 at $76
+- **PSA 9**: 15 sales, newest 2026-11-19 at $24
+- **PSA 8**: 6 sales, newest 2026-11-29 at $13
+- **CGC 10**: 11 sales, newest 2026-07-23 at $38
+- **CGC 9.5**: 1 sale, newest 2026-01-18 at $12
+- **CGC 9**: 4 sales, newest 2026-10-12 at $23
+- **CGC 8.5**: 3 sales, newest 2026-09-27 at $13
+- **CGC 8**: 2 sales, newest 2026-02-08 at $6
+- **CGC 7**: 1 sale, newest 2025-04-13 at $7
+- **BGS 10**: 12 sales, newest 2026-08-28 at $180
+- **BGS 9.5**: 9 sales, newest 2026-11-09 at $22
+- **BGS 9**: 4 sales, newest 2026-02-18 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $125
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Raichu #29
 `raichu-high-class-pack-gx-battle-boost-29` · checked 2026-12-24 · https://alt.xyz/itm/d0dfa8ae-7a8a-4583-9e1c-d8950dec1930/sold
@@ -118113,10 +118124,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2025-12-04 at $10
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Vikavolt Gx #152
-`vikavolt-gx-guardians-rising-152` · checked 2026-12-24 · https://alt.xyz/itm/7a9eb71b-c47b-43c2-b2b2-6c6b29929988/sold
+`vikavolt-gx-guardians-rising-152` · checked 2026-12-25 · https://alt.xyz/itm/7a9eb71b-c47b-43c2-b2b2-6c6b29929988/sold, https://alt.xyz/itm/00babeaf-ab76-4b77-b0c6-97c7cd13eb98/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-20 at $234
-- **PSA 9**: 1 sale, newest 2026-10-28 at $61
+- **PSA 10**: 16 sales, newest 2026-09-09 at $255
+- **PSA 9**: 16 sales, newest 2026-10-28 at $61
+- **PSA 8**: 5 sales, newest 2024-03-02 at $7
+- **PSA 6**: 2 sales, newest 2024-02-05 at $8
+- **CGC 10**: 2 sales, newest 2026-03-14 at $38
+- **CGC 9**: 1 sale, newest 2025-02-24 at $8
+- **CGC 8.5**: 1 sale, newest 2025-03-23 at $12
+- **CGC 8**: 1 sale, newest 2025-11-11 at $8
+- **CGC 7**: 1 sale, newest 2026-03-24 at $12
+- **CGC 6.5**: 1 sale, newest 2026-03-19 at $5
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Vikavolt Gx #45
 `vikavolt-gx-guardians-rising-45` · checked 2026-12-25 · https://alt.xyz/itm/347282e8-acbe-4efd-adce-7c326ca51e9a/sold, https://alt.xyz/itm/d2d1a053-5cd6-4794-b30a-4208ac751e16/sold
