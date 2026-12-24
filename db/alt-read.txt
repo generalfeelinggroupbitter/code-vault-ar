@@ -13959,3 +13959,5 @@ charizard-gx-to-have-seen-battle-rainbow-11 | ONEREAD-DONE | 2026-12-25 | replac
 arceus-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 5 grades
 lycanroc-gx-guardians-rising-74 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 29 grades
 alakazam-ex-japanese-best-of-40 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 16 grades
+kartana-gx-crimson-invasion-106 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
+hoopa-japanese-best-reverse-holo-57 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 7 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576290 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576364 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114714,9 +114714,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-01-18 at $38
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Hoopa #057
-`hoopa-japanese-best-reverse-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/758ec8ce-a99f-4d1d-9cc4-cb5b8323bc09/sold
+`hoopa-japanese-best-reverse-holo-57` · checked 2026-12-25 · https://alt.xyz/itm/758ec8ce-a99f-4d1d-9cc4-cb5b8323bc09/sold, https://alt.xyz/itm/7e52eecd-dd63-430a-881a-4023602489a5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $165
+- **PSA 10**: 15 sales, newest 2026-11-10 at $168
+- **PSA 9**: 7 sales, newest 2026-08-26 at $50
+- **CGC 10**: 3 sales, newest 2026-11-01 at $18
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Karen #142
 `karen-japanese-best-reverse-holo-142` · checked 2026-12-25 · https://alt.xyz/itm/85e42f37-f729-40d2-a6d4-f43df561dfc8/sold, https://alt.xyz/itm/4adc5f1a-2d8d-4a47-98fb-488c8999134c/sold
@@ -117571,9 +117573,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 6 sales, newest 2026-08-11 at $21
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Kartana Gx #106
-`kartana-gx-crimson-invasion-106` · checked 2026-12-24 · https://alt.xyz/itm/f0f3ee0f-77b7-457c-aa67-789fd44e035d/sold
+`kartana-gx-crimson-invasion-106` · checked 2026-12-25 · https://alt.xyz/itm/f0f3ee0f-77b7-457c-aa67-789fd44e035d/sold, https://alt.xyz/itm/a964d1fa-5d75-4916-a53f-d158d0cee7b1/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-08 at $133
+- **PSA 10**: 16 sales, newest 2026-11-08 at $133
+- **PSA 9**: 16 sales, newest 2026-11-19 at $30
+- **PSA 8**: 14 sales, newest 2026-10-11 at $14
+- **PSA 7**: 3 sales, newest 2026-03-29 at $10
+- **CGC 10**: 2 sales, newest 2026-06-13 at $40
+- **CGC 9.5**: 2 sales, newest 2026-08-07 at $16
+- **CGC 8**: 1 sale, newest 2025-04-06 at $11
+- **BGS 9.5**: 1 sale, newest 2022-07-24 at $13
+- **BGS 8.5**: 1 sale, newest 2024-02-18 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-04-30 at $40
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Kartana Gx #117
 `kartana-gx-crimson-invasion-117` · checked 2026-12-25 · https://alt.xyz/itm/335d9eaf-9a2b-41bd-b32f-2ee327a4672c/sold, https://alt.xyz/itm/997967e9-3534-4d21-96d2-d904d3ec1dce/sold
