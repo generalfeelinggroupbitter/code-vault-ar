@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576102 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576185 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120623,9 +120623,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-20 at $862
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Charizard Gx #11
-`charizard-gx-to-have-seen-battle-rainbow-11` · checked 2026-12-24 · https://alt.xyz/itm/a8e4eb0f-f3f4-44e3-b3ed-f1f8a692ab12/sold
+`charizard-gx-to-have-seen-battle-rainbow-11` · checked 2026-12-25 · https://alt.xyz/itm/a8e4eb0f-f3f4-44e3-b3ed-f1f8a692ab12/sold, https://alt.xyz/itm/5f422087-1059-43c3-9e4d-32e6a6dc4446/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-22 at $100
+- **PSA 10**: 16 sales, newest 2026-12-22 at $100
+- **PSA 9**: 16 sales, newest 2026-11-08 at $21
+- **PSA 8**: 7 sales, newest 2026-04-10 at $28
+- **PSA 6**: 3 sales, newest 2026-09-30 at $19
+- **PSA 5**: 2 sales, newest 2026-03-30 at $85
+- **CGC 10**: 9 sales, newest 2026-11-01 at $31
+- **CGC 9.5**: 1 sale, newest 2025-11-16 at $30
+- **CGC 9**: 5 sales, newest 2025-07-27 at $18
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $10
+- **CGC 8**: 1 sale, newest 2026-03-04 at $33
+- **CGC 7**: 1 sale, newest 2024-07-28 at $10
+- **BGS 10**: 4 sales, newest 2026-09-08 at $185
+- **BGS 9.5**: 2 sales, newest 2026-02-09 at $25
+- **BGS 9**: 2 sales, newest 2025-10-19 at $8
+- **CGC 7.5**: 1 sale, newest 2023-10-17 at $20
+- **CGC Authentic**: 1 sale, newest 2025-01-21 at $18
+- **CGC Pristine 10**: 16 sales, newest 2026-11-17 at $86
+- **SGC 10**: 4 sales, newest 2025-06-29 at $26
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Japanese Ho-Oh Gx #53
 `ho-oh-gx-japanese-to-have-seen-battle-rainbow-53` · checked 2026-12-25 · https://alt.xyz/itm/7c521f6a-1067-4021-96d5-e071c0911994/sold, https://alt.xyz/itm/e020c393-3be4-4ed7-a4fb-651378b85e6d/sold
