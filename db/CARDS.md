@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555001 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555068 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103812,9 +103812,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-03-06 at $90
 
 ## 2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Litten #002
-`litten-japanese-card-game-pikachus-new-friends-collection-2` · checked 2026-12-24 · https://alt.xyz/itm/4d5f7cff-8abb-4f4f-99ad-e9e35ad8646f/sold
+`litten-japanese-card-game-pikachus-new-friends-collection-2` · checked 2026-12-24 · https://alt.xyz/itm/4d5f7cff-8abb-4f4f-99ad-e9e35ad8646f/sold, https://alt.xyz/itm/726364d5-e617-4dd0-812a-908fb9cdeb16/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $50
+- **PSA 10**: 16 sales, newest 2026-11-18 at $50
+- **PSA 9**: 9 sales, newest 2026-11-05 at $14
+- **PSA 8**: 2 sales, newest 2025-12-17 at $24
+- **PSA 6**: 2 sales, newest 2026-09-28 at $7
+- **CGC 10**: 3 sales, newest 2026-07-12 at $13
+- **CGC 9.5**: 1 sale, newest 2025-11-23 at $8
+- **CGC 9**: 1 sale, newest 2026-03-15 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $24
 
 ## 2016 Pokémon Card Game Sun & Moon Pikachu's New Friends Collection Japanese Pikachu #004
 `pikachu-japanese-card-game-pikachus-new-friends-collection-4` · checked 2026-12-23 · https://alt.xyz/itm/3070d6ca-fe41-4cbf-8f4e-8d21c61b6e92/sold, https://alt.xyz/itm/a3a88029-e46d-4fc0-b0c9-aac40f525dab/sold
@@ -113376,9 +113383,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2024-05-05 at $7
 
 ## 2016 Pokémon XY Promos Fever Burst Fighter Cruel Traitor Booster Box Japanese Professor Sycamore #246XYP
-`professor-sycamore-jp-fever-burst-fighter-box-promo-246` · checked 2026-12-24 · https://alt.xyz/itm/d4b1fd5b-e9c9-4092-b55f-19aefd3ce83f/sold
+`professor-sycamore-jp-fever-burst-fighter-box-promo-246` · checked 2026-12-24 · https://alt.xyz/itm/d4b1fd5b-e9c9-4092-b55f-19aefd3ce83f/sold, https://alt.xyz/itm/0b00d0e2-7799-4129-b453-d82a81e2a941/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-20 at $57
+- **PSA 10**: 16 sales, newest 2026-09-22 at $115
+- **PSA 9**: 11 sales, newest 2026-12-20 at $57
+- **PSA 8**: 3 sales, newest 2025-08-28 at $19
+- **CGC 10**: 1 sale, newest 2025-09-05 at $97
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $23
+- **CGC 9**: 1 sale, newest 2026-04-12 at $33
 
 ## 2016 Pokémon XY Rayquaza Special Promo Japanese Rayquaza Poncho Wearing Pikachu Box Rayquaza Poncho Wearing Pikachu #231
 `rayquaza-poncho-wearing-pikachu-japanese-special-promo-231` · checked 2026-12-23 · https://alt.xyz/itm/eb8a91d6-e87a-4e92-8475-22332c7e8813/sold, https://alt.xyz/itm/9abbd656-a528-455d-9cfe-fd93a54307ed/sold
