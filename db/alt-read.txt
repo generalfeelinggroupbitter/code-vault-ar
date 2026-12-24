@@ -13887,3 +13887,5 @@ tapu-koko-gx-guardians-rising-153 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales
 dialga-gx-japanese-ultra-69 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
 raichu-reverse-japanese-best-of-reverse-holo-30 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 6 grades
 giratina-ex-japanese-best-of-98 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades
+greninja-break-best-of-28 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 14 grades
+raikou-japanese-best-of-reverse-holo-33 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades

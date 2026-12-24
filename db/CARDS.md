@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573458 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573503 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114590,10 +114590,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-05 at $53
 
 ## 2017 Best of XY Japanese Reverse Holo Raikou #33
-`raikou-japanese-best-of-reverse-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/4111a5d7-2f55-44eb-986d-67d06cd20055/sold
+`raikou-japanese-best-of-reverse-holo-33` · checked 2026-12-25 · https://alt.xyz/itm/4111a5d7-2f55-44eb-986d-67d06cd20055/sold, https://alt.xyz/itm/789cb145-0f84-494b-9403-852f64a34a82/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $103
-- **PSA 9**: 1 sale, newest 2026-10-11 at $58
+- **PSA 10**: 16 sales, newest 2026-12-16 at $103
+- **PSA 9**: 15 sales, newest 2026-12-11 at $31
+- **PSA 8**: 2 sales, newest 2026-03-24 at $117
+- **CGC 10**: 1 sale, newest 2026-01-11 at $28
+- **BGS 9.5**: 2 sales, newest 2024-09-08 at $65
+- **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $86
 
 ## 2017 Best of XY Japanese Reverse Holo White Kyurem #23
 `white-kyurem-japanese-best-of-reverse-holo-23` · checked 2026-12-25 · https://alt.xyz/itm/1ed0ca7d-98ad-4029-a3be-3181e9e6bb4d/sold, https://alt.xyz/itm/658a2c43-57c8-4e6f-adc2-8dd661da6f64/sold
@@ -119965,9 +119969,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 2 sales, newest 2026-07-20 at $6
 
 ## 2017 Pokémon the Best of XY Greninja Break #28
-`greninja-break-best-of-28` · checked 2026-12-24 · https://alt.xyz/itm/609c3c2b-fa86-43dd-85a4-c561598f1bc3/sold
+`greninja-break-best-of-28` · checked 2026-12-25 · https://alt.xyz/itm/609c3c2b-fa86-43dd-85a4-c561598f1bc3/sold, https://alt.xyz/itm/e9864263-aad9-4465-8dbf-aee453a7e5d6/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $141
+- **PSA 10**: 16 sales, newest 2026-12-17 at $141
+- **PSA 9**: 2 sales, newest 2026-03-01 at $35
+- **CGC 10**: 1 sale, newest 2026-05-24 at $53
+- **CGC 9**: 1 sale, newest 2024-09-29 at $16
+- **CGC 8.5**: 1 sale, newest 2025-05-04 at $16
+- **CGC 8**: 1 sale, newest 2025-09-06 at $24
+- **BGS 9.5**: 1 sale, newest 2026-05-24 at $125
+- **CGC 7.5**: 1 sale, newest 2024-12-01 at $7
+- **CGC Pristine 10**: 1 sale, newest 2024-12-22 at $43
 
 ## 2017 Pokémon the Best of XY Japanese Darkrai Ex #72
 `darkrai-ex-japanese-best-of-72` · checked 2026-12-24 · https://alt.xyz/itm/80f07510-bdf0-40b2-bf83-c96bbef28ad8/sold
