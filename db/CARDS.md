@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552249 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552323 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106248,9 +106248,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-17 at $51
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Nidoking Break #44
-`nidoking-break-japanese-20th-anniversary-collection-44` · checked 2026-12-24 · https://alt.xyz/itm/238bf792-7023-434b-b43f-8054cdea28cc/sold
+`nidoking-break-japanese-20th-anniversary-collection-44` · checked 2026-12-24 · https://alt.xyz/itm/238bf792-7023-434b-b43f-8054cdea28cc/sold, https://alt.xyz/itm/f7e8d445-14fc-487c-af87-213b100144c7/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $89
+- **PSA 10**: 16 sales, newest 2026-11-15 at $89
+- **PSA 9**: 6 sales, newest 2026-09-22 at $48
+- **PSA 8**: 1 sale, newest 2026-11-08 at $16
+- **CGC 10**: 2 sales, newest 2026-08-14 at $21
+- **CGC 9.5**: 1 sale, newest 2025-08-24 at $17
+- **CGC Pristine 10**: 7 sales, newest 2026-06-08 at $175
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Nidorino #42
 `nidorino-japanese-20th-anniversary-collection-42` · checked 2026-12-24 · https://alt.xyz/itm/4e2cb7c1-0bae-4953-a6d6-852673d4f265/sold
@@ -113908,9 +113913,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-01 at $61
 
 ## 2016 XY Break Pokekyun Collection 1st Edition Japanese Crown of Flowers #31
-`crown-of-flowers-japanese-break-pokekyun-collection-1st-edition-31` · checked 2026-12-24 · https://alt.xyz/itm/c16a4af2-5362-414d-aabc-f73c9e43b123/sold
+`crown-of-flowers-japanese-break-pokekyun-collection-1st-edition-31` · checked 2026-12-24 · https://alt.xyz/itm/c16a4af2-5362-414d-aabc-f73c9e43b123/sold, https://alt.xyz/itm/12ceb053-3d0a-4d17-b45a-0c70a9adc2ff/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $115
+- **PSA 10**: 15 sales, newest 2026-12-11 at $115
+- **PSA 9**: 13 sales, newest 2026-12-04 at $12
+- **PSA 8**: 2 sales, newest 2025-12-14 at $21
+- **PSA 7**: 2 sales, newest 2026-09-06 at $14
+- **CGC 10**: 8 sales, newest 2026-09-13 at $21
+- **CGC 8**: 1 sale, newest 2025-12-17 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-05-24 at $38
 
 ## 2016 XY Break Pokekyun Collection 1st Edition Japanese Gulpin #14
 `gulpin-japanese-break-pokekyun-collection-1st-edition-14` · checked 2026-12-23 · https://alt.xyz/itm/dd4f04f9-f9f0-414a-9ca1-731f77faaa30/sold, https://alt.xyz/itm/47abb7d7-1434-478e-837e-bae44b2dbfed/sold
