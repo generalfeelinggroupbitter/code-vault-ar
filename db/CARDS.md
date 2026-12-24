@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577232 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118107,9 +118107,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-05 at $305
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Kommo-O Gx #100
-`kommo-o-gx-guardians-rising-100` · checked 2026-12-24 · https://alt.xyz/itm/358e07c2-8c6e-4b5e-9aa5-a029dfe0f12f/sold
+`kommo-o-gx-guardians-rising-100` · checked 2026-12-25 · https://alt.xyz/itm/358e07c2-8c6e-4b5e-9aa5-a029dfe0f12f/sold, https://alt.xyz/itm/88922bb7-8b86-40ae-b435-e602d5d278ed/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $90
+- **PSA 10**: 14 sales, newest 2026-11-30 at $90
+- **PSA 9**: 15 sales, newest 2026-11-11 at $37
+- **PSA 8**: 7 sales, newest 2026-05-15 at $4
+- **PSA 4**: 1 sale, newest 2023-08-31 at $11
+- **CGC 10**: 3 sales, newest 2026-09-22 at $61
+- **CGC 9**: 2 sales, newest 2026-12-06 at $6
+- **CGC 8.5**: 2 sales, newest 2026-02-15 at $7
+- **CGC 7**: 1 sale, newest 2026-12-18 at $4
+- **BGS 9**: 1 sale, newest 2026-10-12 at $10
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $7
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Kommo-O Gx #141
 `kommo-o-gx-guardians-rising-141` · checked 2026-12-25 · https://alt.xyz/itm/590afa3b-238d-4978-9bb6-3ff62334a602/sold, https://alt.xyz/itm/c143bd7b-3bc9-465d-87f9-e52f9b4f0232/sold
@@ -118491,9 +118500,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-14 at $103
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Wishiwashi Gx #38
-`wishiwashi-gx-guardians-rising-38` · checked 2026-12-24 · https://alt.xyz/itm/0f21596d-7712-4943-8725-93f790b9f007/sold
+`wishiwashi-gx-guardians-rising-38` · checked 2026-12-25 · https://alt.xyz/itm/0f21596d-7712-4943-8725-93f790b9f007/sold, https://alt.xyz/itm/36acf765-479a-4732-962a-40dd9d356b98/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-15 at $100
+- **PSA 10**: 16 sales, newest 2026-12-15 at $100
+- **PSA 9**: 16 sales, newest 2026-08-16 at $45
+- **PSA 8**: 2 sales, newest 2026-07-10 at $35
+- **CGC 10**: 2 sales, newest 2026-12-15 at $24
+- **CGC 9**: 1 sale, newest 2026-07-12 at $10
+- **CGC 8.5**: 1 sale, newest 2025-05-11 at $11
+- **BGS 8.5**: 1 sale, newest 2025-05-29 at $8
 
 ## 2017 Pokémon Sun and Moon Gumshoos Gx #110
 `gumshoos-gx-110` · checked 2026-12-24 · https://alt.xyz/itm/01c1f508-c810-4ca4-902c-6a6c55e6c60f/sold
