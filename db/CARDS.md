@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 563329 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 563472 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117298,14 +117298,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-17 at $197
 
 ## 2017 Pokémon Sun and Moon Japanese Lillie and Cosmog Special Box Lillie #080SMP
-`lillie-japanese-80` · checked 2026-12-24 · https://alt.xyz/itm/2b873415-b08a-4ee4-bfc9-3a49616818c9/sold
+`lillie-japanese-80` · checked 2026-12-24 · https://alt.xyz/itm/2b873415-b08a-4ee4-bfc9-3a49616818c9/sold, https://alt.xyz/itm/f5c4162b-cbbc-4f88-ab31-215428727fd5/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-14 at $900
-- **PSA 9**: 1 sale, newest 2026-09-27 at $254
-- **PSA 8**: 1 sale, newest 2026-10-13 at $311
-- **PSA 7**: 1 sale, newest 2026-10-14 at $310
-- **CGC 9**: 1 sale, newest 2026-10-20 at $425
-- **BGS 10**: 2 sales, newest 2026-11-10 at $1,232
+- **PSA 10**: 16 sales, newest 2026-12-14 at $900
+- **PSA 9**: 15 sales, newest 2026-09-27 at $254
+- **PSA 8**: 9 sales, newest 2026-10-13 at $311
+- **PSA 7**: 4 sales, newest 2026-10-14 at $310
+- **PSA 6**: 2 sales, newest 2024-08-07 at $42
+- **PSA 5**: 1 sale, newest 2024-12-09 at $100
+- **PSA 2**: 1 sale, newest 2025-10-05 at $240
+- **CGC 10**: 6 sales, newest 2026-09-06 at $492
+- **CGC 9**: 2 sales, newest 2026-10-20 at $425
+- **CGC 8**: 1 sale, newest 2026-08-27 at $345
+- **BGS 10**: 6 sales, newest 2026-11-10 at $1,232
+- **BGS 9.5**: 2 sales, newest 2025-09-28 at $449
+- **BGS 9**: 3 sales, newest 2025-09-09 at $359
+- **CGC 7.5**: 1 sale, newest 2025-01-05 at $200
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $132
+- **CGC Pristine 10**: 12 sales, newest 2026-12-11 at $730
 
 ## 2017 Pokémon Sun and Moon Japanese Pokémon Card Gym Summer Festa Pikachu #108
 `pikachu-japanese-108` · checked 2026-12-24 · https://alt.xyz/itm/fd8db54d-bc20-41d3-abd3-5b57a7f54c1a/sold
@@ -118423,12 +118433,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-03 at $58
 
 ## 2017 Pokémon TCG XY Flashfire Promos Blacksmith #88A
-`blacksmith-flashfire-promo-88` · checked 2026-12-24 · https://alt.xyz/itm/692bb5cf-21e0-4621-9dae-df73b58a47c8/sold
+`blacksmith-flashfire-promo-88` · checked 2026-12-24 · https://alt.xyz/itm/692bb5cf-21e0-4621-9dae-df73b58a47c8/sold, https://alt.xyz/itm/10257330-09a0-4e5e-a7d6-a4edeee2a842/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $1,230
-- **PSA 9**: 2 sales, newest 2026-12-16 at $69
-- **PSA 8**: 1 sale, newest 2026-10-16 at $70
-- **CGC 9.5**: 1 sale, newest 2026-10-14 at $50
+- **PSA 10**: 16 sales, newest 2026-11-08 at $1,230
+- **PSA 9**: 15 sales, newest 2026-12-16 at $69
+- **PSA 8**: 16 sales, newest 2026-10-16 at $70
+- **PSA 7**: 9 sales, newest 2026-10-16 at $26
+- **PSA 6**: 2 sales, newest 2026-11-15 at $22
+- **PSA 5**: 1 sale, newest 2023-01-26 at $10
+- **CGC 9.5**: 2 sales, newest 2026-10-14 at $50
+- **CGC 8.5**: 6 sales, newest 2026-11-16 at $20
+- **CGC 8**: 2 sales, newest 2026-09-27 at $15
+- **BGS 9**: 1 sale, newest 2026-06-16 at $56
+- **CGC 6.5**: 2 sales, newest 2025-12-18 at $7
+- **CGC 7.5**: 2 sales, newest 2026-11-05 at $35
+- **CGC Authentic**: 1 sale, newest 2026-05-22 at $22
+- **SGC 8**: 2 sales, newest 2026-07-20 at $6
 
 ## 2017 Pokémon the Best of XY Greninja Break #28
 `greninja-break-best-of-28` · checked 2026-12-24 · https://alt.xyz/itm/609c3c2b-fa86-43dd-85a4-c561598f1bc3/sold

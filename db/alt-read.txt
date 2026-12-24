@@ -13678,3 +13678,5 @@ psyduck-reverse-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 
 gyarados-burning-shadows-holo-33 | ONEREAD-DONE | 2026-12-24 | replaced 7 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 26 grades
 gyarados-gx-crimson-invasion-112 | ONEREAD-DONE | 2026-12-24 | replaced 44 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 34 grades
 shining-ho-oh-star-legends-promo-holo-sm70 | ONEREAD-DONE | 2026-12-24 | replaced 59 sales (last 12 months + Alt's span per grade) with 249 from Alt; pop 39 grades
+lillie-japanese-80 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 28 grades
+blacksmith-flashfire-promo-88 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 23 grades
