@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 563892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564042 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116182,12 +116182,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2024-07-08 at $17
 
 ## 2017 Pokémon Sun and Moon Black Star Promos Mysterious Powers Tins Ho-Oh Gx #SM57
-`ho-oh-gx-star-promo-sm57` · checked 2026-12-24 · https://alt.xyz/itm/013b1a69-4d88-4eff-b31a-8d071bd75076/sold
+`ho-oh-gx-star-promo-sm57` · checked 2026-12-25 · https://alt.xyz/itm/013b1a69-4d88-4eff-b31a-8d071bd75076/sold, https://alt.xyz/itm/8cbe0c6b-f900-4941-9ca6-763aa6f45219/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $900
-- **PSA 9**: 6 sales, newest 2026-11-10 at $90
-- **PSA 8**: 1 sale, newest 2026-11-01 at $55
-- **CGC 10**: 3 sales, newest 2026-12-21 at $57
+- **PSA 10**: 15 sales, newest 2026-12-18 at $900
+- **PSA 9**: 15 sales, newest 2026-11-10 at $90
+- **PSA 8**: 16 sales, newest 2026-12-20 at $28
+- **PSA 7**: 5 sales, newest 2026-10-07 at $26
+- **PSA 6**: 4 sales, newest 2026-06-29 at $16
+- **PSA 3**: 1 sale, newest 2026-07-21 at $16
+- **CGC 10**: 11 sales, newest 2026-12-21 at $57
+- **CGC 9.5**: 1 sale, newest 2026-11-07 at $30
+- **CGC 9**: 7 sales, newest 2026-06-28 at $23
+- **CGC 8.5**: 3 sales, newest 2026-06-13 at $34
+- **CGC 8**: 2 sales, newest 2026-09-20 at $11
+- **CGC 7**: 1 sale, newest 2026-11-11 at $6
+- **CGC 2**: 1 sale, newest 2025-03-24 at $15
+- **CGC 4**: 2 sales, newest 2025-05-25 at $10
+- **CGC 6.5**: 2 sales, newest 2026-05-30 at $8
+- **CGC 7.5**: 4 sales, newest 2026-09-23 at $20
+- **CGC Authentic**: 3 sales, newest 2026-12-06 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-12-14 at $405
+- **PSA 8.5**: 2 sales, newest 2026-02-12 at $14
 
 ## 2017 Pokémon Sun and Moon Black Star Promos Special Collection Zoroark Gx #SM84
 `zoroark-gx-star-promo-sm84` · checked 2026-12-24 · https://alt.xyz/itm/e778e2ed-6be9-4145-93b0-65fddef41233/sold
@@ -118997,12 +119012,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2025-02-23 at $36
 
 ## 2017 Pokémon XY Black Star Promo Volcanion Mythical Collection Celebi #XY187
-`celebi-star-promo-xy187` · checked 2026-12-24 · https://alt.xyz/itm/4dd0318d-8f52-4d33-a194-2c690b3bc14a/sold
+`celebi-star-promo-xy187` · checked 2026-12-25 · https://alt.xyz/itm/4dd0318d-8f52-4d33-a194-2c690b3bc14a/sold, https://alt.xyz/itm/08e06804-7c7e-4190-9c04-6a296f39084e/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $420
-- **PSA 7**: 1 sale, newest 2026-11-18 at $100
-- **CGC 9**: 1 sale, newest 2026-12-01 at $150
-- **CGC 8**: 1 sale, newest 2026-10-14 at $64
+- **PSA 10**: 5 sales, newest 2026-06-22 at $4,799
+- **PSA 9**: 14 sales, newest 2026-11-15 at $420
+- **PSA 8**: 16 sales, newest 2026-09-13 at $49
+- **PSA 7**: 12 sales, newest 2026-11-18 at $100
+- **PSA 6**: 8 sales, newest 2026-05-08 at $13
+- **PSA 5**: 3 sales, newest 2022-12-15 at $2
+- **PSA 4**: 1 sale, newest 2026-08-10 at $14
+- **CGC 9**: 3 sales, newest 2026-12-01 at $150
+- **CGC 8.5**: 4 sales, newest 2026-08-30 at $20
+- **CGC 8**: 8 sales, newest 2026-10-14 at $64
+- **CGC 7**: 1 sale, newest 2026-11-01 at $17
+- **CGC 6**: 1 sale, newest 2026-10-14 at $41
+- **CGC 7.5**: 1 sale, newest 2024-10-06 at $7
+- **CGC Authentic**: 5 sales, newest 2026-05-03 at $17
 
 ## 2017 Pokémon XY Black Star Promo Volcanion Mythical Collection Darkrai #XY194
 `darkrai-star-volcanion-mythical-collection-promo-xy194` · checked 2026-12-24 · https://alt.xyz/itm/ab5c947d-274a-4691-a4af-77a9ebd61fa5/sold, https://alt.xyz/itm/c68cb456-3d6b-4240-b13f-5f4a3c677c64/sold
