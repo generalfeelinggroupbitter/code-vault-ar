@@ -13871,3 +13871,5 @@ raikou-shining-legends-holo-32 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (l
 fairy-energy-burning-shadows-169 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 25 grades
 victini-high-class-pack-gx-battle-boost-14 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 3 grades
 charmander-burning-shadows-general-mills-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 23 grades
+gyarados-gx-japanese-ultradimensional-beasts-8 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 13 grades
+shining-jirachi-japanese-legends-holo-43 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 21 grades

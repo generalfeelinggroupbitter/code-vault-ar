@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572868 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572972 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119227,10 +119227,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2024-11-30 at $711
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Jirachi #043
-`shining-jirachi-japanese-legends-holo-43` · checked 2026-12-24 · https://alt.xyz/itm/f9335423-6cae-424c-84f1-bb5cfbd7cb4d/sold
+`shining-jirachi-japanese-legends-holo-43` · checked 2026-12-25 · https://alt.xyz/itm/f9335423-6cae-424c-84f1-bb5cfbd7cb4d/sold, https://alt.xyz/itm/00e889d9-279a-4210-86b5-fe928b81757b/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-17 at $176
-- **PSA 9**: 1 sale, newest 2026-09-27 at $74
+- **PSA 10**: 16 sales, newest 2026-12-17 at $176
+- **PSA 9**: 16 sales, newest 2026-09-27 at $74
+- **PSA 8**: 4 sales, newest 2024-10-23 at $19
+- **PSA 5**: 1 sale, newest 2021-10-28 at $10
+- **CGC 10**: 6 sales, newest 2026-03-23 at $99
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $42
+- **CGC 8.5**: 1 sale, newest 2026-05-19 at $25
+- **BGS 10**: 2 sales, newest 2025-08-25 at $98
+- **BGS 9.5**: 1 sale, newest 2026-02-09 at $71
+- **BGS Black Label 10**: 4 sales, newest 2026-02-24 at $1,000
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $24
+- **CGC Pristine 10**: 2 sales, newest 2026-12-10 at $249
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Lugia #58
 `shining-lugia-japanese-legends-holo-58` · checked 2026-12-25 · https://alt.xyz/itm/1371d439-230e-40af-b244-3f5332d80f8e/sold, https://alt.xyz/itm/ea28bce9-2385-43e1-a225-cd4802d231e4/sold, https://alt.xyz/itm/788c4482-3906-4c66-85c3-beb9c4a6ff21/sold
@@ -120236,9 +120246,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-07 at $160
 
 ## 2017 Pokémon Ultradimensional Beasts Japanese Gyarados Gx #8
-`gyarados-gx-japanese-ultradimensional-beasts-8` · checked 2026-12-24 · https://alt.xyz/itm/a5310a63-56c5-40dd-927b-e5315396a694/sold
+`gyarados-gx-japanese-ultradimensional-beasts-8` · checked 2026-12-25 · https://alt.xyz/itm/a5310a63-56c5-40dd-927b-e5315396a694/sold, https://alt.xyz/itm/f29bc31f-ed52-4d6d-aa5b-343d46caf6de/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $147
+- **PSA 10**: 15 sales, newest 2026-11-22 at $147
+- **PSA 9**: 15 sales, newest 2026-10-04 at $32
+- **PSA 8**: 1 sale, newest 2021-04-15 at $50
+- **CGC 10**: 16 sales, newest 2026-12-21 at $10
+- **CGC 9.5**: 1 sale, newest 2024-09-16 at $23
+- **CGC 9**: 4 sales, newest 2026-10-11 at $30
+- **CGC 8**: 2 sales, newest 2026-09-26 at $10
+- **BGS 9.5**: 1 sale, newest 2025-10-18 at $15
+- **CGC Pristine 10**: 15 sales, newest 2026-10-28 at $75
 
 ## 2017 Pokémon XY Ancient Origins Promo Premium Trainer's XY Collection Alternate Art Hex Maniac #75a
 `hex-maniac-ancient-origins-premium-trainers-collection-promo-75` · checked 2026-12-24 · https://alt.xyz/itm/3043a0be-6a5c-4a31-b333-042cd878613f/sold, https://alt.xyz/itm/4cb04845-c9e0-4ac6-9539-84be7b839094/sold
