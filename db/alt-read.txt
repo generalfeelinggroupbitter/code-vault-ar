@@ -14058,3 +14058,4 @@ silvally-gx-sparkling-get-campaign-122 | ONEREAD-DONE | 2026-12-25 | replaced 2 
 volcanion-ex-japanese-best-of-15 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 10 grades
 lycanroc-japanese-ash-vs-team-rocket-deck-kit-12 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 5 grades
 hydreigon-ex-japanese-best-of-99 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
+rockruff-japanese-ash-vs-team-rocket-deck-kit-11 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 8 grades
