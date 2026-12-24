@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553188 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553237 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103214,9 +103214,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-17 at $51
 
 ## 2016 Fever-Burst Fighter - Xy11 (Purple) Japanese 1st Edition Steelix Ex #33
-`steelix-ex-japanese-fever-burst-fighter-xy11-purple-1st-edition-33` · checked 2026-12-24 · https://alt.xyz/itm/c45fa9ec-c676-440d-b3a6-3ae19c471c56/sold
+`steelix-ex-japanese-fever-burst-fighter-xy11-purple-1st-edition-33` · checked 2026-12-24 · https://alt.xyz/itm/c45fa9ec-c676-440d-b3a6-3ae19c471c56/sold, https://alt.xyz/itm/01e2905e-dd61-45e3-898f-eccbdfc68df2/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $106
+- **PSA 10**: 16 sales, newest 2026-12-06 at $106
+- **PSA 9**: 5 sales, newest 2026-10-28 at $31
+- **PSA 8**: 1 sale, newest 2024-12-08 at $16
+- **CGC 10**: 3 sales, newest 2026-04-26 at $23
+- **CGC 9.5**: 1 sale, newest 2025-11-23 at $25
+- **BGS 9.5**: 3 sales, newest 2026-03-22 at $31
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $8
+- **CGC Authentic**: 1 sale, newest 2026-11-04 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-10-17 at $123
 
 ## 2016 Fever-Burst Fighter - Xy11 (Purple) Japanese Super Rare Holo Volcanion Ex #55
 `volcanion-ex-japanese-fever-burst-fighter-xy11-purple-holo-55` · checked 2026-12-23 · https://alt.xyz/itm/8156c805-2d34-4784-a3e6-355df508f2c3/sold, https://alt.xyz/itm/2ac38cbf-6ad0-4595-ba67-30c9b6dcba1c/sold
@@ -105150,9 +105158,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-30 at $20
 
 ## 2016 Pokémon Starter Pack Japanese Gastly #24
-`gastly-japanese-starter-pack-24` · checked 2026-12-24 · https://alt.xyz/itm/4ddeff8b-f348-4b88-8dd7-56c9089f2a46/sold
+`gastly-japanese-starter-pack-24` · checked 2026-12-24 · https://alt.xyz/itm/4ddeff8b-f348-4b88-8dd7-56c9089f2a46/sold, https://alt.xyz/itm/d14c31bb-2a29-4c25-be58-88804b2e453a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $103
+- **PSA 10**: 15 sales, newest 2026-11-01 at $103
+- **PSA 9**: 3 sales, newest 2026-03-29 at $23
+- **BGS 9.5**: 1 sale, newest 2024-03-14 at $10
+- **CGC 7.5**: 2 sales, newest 2026-05-24 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-08-10 at $26
 
 ## 2016 Pokémon Starter Pack Japanese Gengar #26
 `gengar-japanese-starter-pack-26` · checked 2026-12-23 · https://alt.xyz/itm/63dd7636-be5b-4d98-b845-034a3b6f5b16/sold, https://alt.xyz/itm/362b514c-3ed8-49ec-8879-6b393f61764f/sold

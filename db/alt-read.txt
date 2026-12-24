@@ -13498,3 +13498,5 @@ charmander-japanese-20th-anniversary-collection-1st-edition-9 | ONEREAD-DONE | 2
 meowth-japanese-cruel-traitor-1st-edition-44 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
 floette-japanese-pokekyun-collection-1st-edition-22 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 16 grades
 pidgeot-pidgeotto-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 9 grades
+gastly-japanese-starter-pack-24 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 8 grades
+steelix-ex-japanese-fever-burst-fighter-xy11-purple-1st-edition-33 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 17 grades
