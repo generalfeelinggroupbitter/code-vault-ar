@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562243 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562367 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116355,16 +116355,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-13 at $8
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Reverse Holo Gyarados #33
-`gyarados-burning-shadows-reverse-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/5deaaaa3-a24e-4b30-b247-75168f82c6f6/sold
+`gyarados-burning-shadows-reverse-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/5deaaaa3-a24e-4b30-b247-75168f82c6f6/sold, https://alt.xyz/itm/bc105506-028c-42a4-9e15-82181da3faf2/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-23 at $741
+- **PSA 10**: 16 sales, newest 2026-12-23 at $741
+- **PSA 9**: 15 sales, newest 2026-02-01 at $35
+- **PSA 8**: 9 sales, newest 2026-06-14 at $20
+- **PSA 7**: 2 sales, newest 2024-04-02 at $4
+- **PSA 6**: 2 sales, newest 2025-01-27 at $20
 - **CGC 10**: 1 sale, newest 2026-12-13 at $198
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $72
+- **CGC 9.5**: 6 sales, newest 2026-11-26 at $72
+- **CGC 9**: 2 sales, newest 2026-12-13 at $22
+- **CGC 8.5**: 3 sales, newest 2026-12-19 at $30
+- **CGC 8**: 2 sales, newest 2026-10-30 at $30
+- **BGS 9**: 1 sale, newest 2026-10-08 at $25
+- **BGS 8**: 1 sale, newest 2024-04-19 at $18
+- **BGS 7.5**: 1 sale, newest 2024-12-08 at $16
+- **CGC 6.5**: 1 sale, newest 2025-01-15 at $5
+- **CGC 7.5**: 3 sales, newest 2026-12-13 at $10
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Salazzle Gx #151
-`salazzle-gx-burning-shadows-151` · checked 2026-12-24 · https://alt.xyz/itm/3ecd4c5f-0668-4f22-be51-e133b2749421/sold
+`salazzle-gx-burning-shadows-151` · checked 2026-12-24 · https://alt.xyz/itm/3ecd4c5f-0668-4f22-be51-e133b2749421/sold, https://alt.xyz/itm/f85c157a-c336-43a1-97db-7d68a87650fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $630
+- **PSA 10**: 16 sales, newest 2026-12-03 at $630
+- **PSA 9**: 16 sales, newest 2026-10-15 at $48
+- **PSA 8**: 15 sales, newest 2025-12-21 at $4
+- **PSA 7**: 2 sales, newest 2025-09-01 at $18
+- **PSA 5**: 1 sale, newest 2026-08-22 at $11
+- **CGC 9**: 4 sales, newest 2026-08-13 at $12
+- **CGC 8.5**: 4 sales, newest 2026-06-28 at $17
+- **CGC 8**: 3 sales, newest 2026-06-07 at $14
+- **BGS 9**: 1 sale, newest 2022-08-21 at $14
+- **BGS 8.5**: 2 sales, newest 2023-12-17 at $17
+- **BGS 8**: 1 sale, newest 2025-09-28 at $18
+- **CGC Authentic**: 1 sale, newest 2026-12-09 at $80
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Salazzle Gx #25
 `salazzle-gx-burning-shadows-25` · checked 2026-12-24 · https://alt.xyz/itm/5e83eecb-4dcc-4998-b703-20a0b3e87c33/sold
