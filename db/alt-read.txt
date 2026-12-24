@@ -13582,3 +13582,5 @@ darkrai-star-volcanion-mythical-collection-promo-xy194 | ONEREAD-DONE | 2026-12-
 jirachi-star-promo-xy67a | ONEREAD-DONE | 2026-12-24 | replaced 46 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 32 grades
 charizard-gx-japanese-to-have-seen-battle-rainbow-58 | ONEREAD-DONE | 2026-12-24 | replaced 12 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 26 grades
 shaymin-ex-trainer-collection-promo-77 | ONEREAD-DONE | 2026-12-24 | replaced 71 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 31 grades
+eevee-101 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
+lillie-japanese-high-class-pack-gx-battle-boost-119 | ONEREAD-DONE | 2026-12-24 | replaced 14 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 32 grades

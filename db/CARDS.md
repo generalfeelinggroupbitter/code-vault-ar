@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556750 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556841 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115549,15 +115549,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-18 at $140
 
 ## 2017 Pokémon Sun & Moon Sequin-General Mills Mini Packs Eevee #101
-`eevee-101` · checked 2026-12-24 · https://alt.xyz/itm/a9439e36-3ab9-49b8-bb07-77639b2c6517/sold, https://alt.xyz/itm/f361c960-775b-4b1c-bd64-5c2bb5262248/sold, https://alt.xyz/itm/a27abeff-466d-4fa1-b499-f7bbbbd2a395/sold
+`eevee-101` · checked 2026-12-24 · https://alt.xyz/itm/a9439e36-3ab9-49b8-bb07-77639b2c6517/sold, https://alt.xyz/itm/f361c960-775b-4b1c-bd64-5c2bb5262248/sold, https://alt.xyz/itm/a27abeff-466d-4fa1-b499-f7bbbbd2a395/sold, https://alt.xyz/itm/1c35f8a4-2f8e-4ebb-bf5e-eda948d3fb51/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $13,800
-- **PSA 9**: 5 sales, newest 2026-11-24 at $235
-- **PSA 8**: 3 sales, newest 2026-12-12 at $50
-- **PSA 7**: 2 sales, newest 2026-12-20 at $104
-- **PSA 6**: 1 sale, newest 2026-12-01 at $178
-- **CGC 10**: 2 sales, newest 2026-12-08 at $275
-- **CGC 9**: 1 sale, newest 2026-11-29 at $77
+- **PSA 10**: 8 sales, newest 2026-09-29 at $300
+- **PSA 9**: 16 sales, newest 2026-11-24 at $235
+- **PSA 8**: 9 sales, newest 2025-10-25 at $32
+- **PSA 7**: 9 sales, newest 2026-12-20 at $104
+- **PSA 6**: 3 sales, newest 2026-12-01 at $178
+- **PSA 4**: 1 sale, newest 2022-03-07 at $5
+- **CGC 10**: 1 sale, newest 2026-08-26 at $299
+- **CGC 9**: 3 sales, newest 2026-11-29 at $77
+- **CGC 8.5**: 2 sales, newest 2025-10-24 at $28
+- **CGC 8**: 2 sales, newest 2026-04-17 at $20
+- **CGC 7.5**: 1 sale, newest 2024-11-25 at $9
 
 ## 2017 Pokémon Sun & Moon Strength Expansion Pack Japanese Hyper Rare Sylveon Gx #64
 `sylveon-gx-japanese-strength-expansion-pack-64` · checked 2026-12-24 · https://alt.xyz/itm/33942a51-349f-40c2-8f52-0ec91fb6d9c0/sold
@@ -116647,12 +116651,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-28 at $72
 
 ## 2017 Pokémon Sun and Moon High Class Pack Gx Battle Boost Japanese Lillie #119
-`lillie-japanese-high-class-pack-gx-battle-boost-119` · checked 2026-12-24 · https://alt.xyz/itm/d3eeac87-998d-47f8-8b4c-4f6e19b078d7/sold
+`lillie-japanese-high-class-pack-gx-battle-boost-119` · checked 2026-12-24 · https://alt.xyz/itm/d3eeac87-998d-47f8-8b4c-4f6e19b078d7/sold, https://alt.xyz/itm/0749013d-0424-45c9-afe8-969d0556fc6c/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-15 at $4,667
-- **PSA 9**: 4 sales, newest 2026-11-21 at $2,319
-- **PSA 8**: 3 sales, newest 2026-11-29 at $2,520
-- **BGS 9**: 1 sale, newest 2026-11-15 at $2,370
+- **PSA 10**: 13 sales, newest 2026-12-15 at $4,667
+- **PSA 9**: 14 sales, newest 2026-11-21 at $2,319
+- **PSA 8**: 11 sales, newest 2026-11-29 at $2,520
+- **PSA 7**: 3 sales, newest 2026-03-03 at $1,999
+- **PSA 6**: 1 sale, newest 2026-03-25 at $2,000
+- **PSA 5**: 1 sale, newest 2023-01-27 at $1,600
+- **PSA 4**: 1 sale, newest 2025-08-14 at $1,700
+- **CGC 10**: 3 sales, newest 2025-04-01 at $7,900
+- **CGC 8**: 1 sale, newest 2024-01-14 at $1,755
+- **BGS 9.5**: 5 sales, newest 2026-04-15 at $4,050
+- **BGS 9**: 5 sales, newest 2026-11-15 at $2,370
+- **BGS 8.5**: 2 sales, newest 2026-09-13 at $1,989
+- **BGS 8**: 1 sale, newest 2021-10-28 at $1,425
+- **BGS 7**: 1 sale, newest 2026-07-20 at $1,443
+- **CGC Pristine 10**: 4 sales, newest 2026-11-08 at $7,500
+- **PSA Authentic**: 1 sale, newest 2025-03-03 at $1,550
 
 ## 2017 Pokémon Sun and Moon High Class Pack Gx Battle Boost Japanese Lusamine #120
 `lusamine-japanese-high-class-pack-gx-battle-boost-120` · checked 2026-12-24 · https://alt.xyz/itm/8585aacb-d6be-481e-bc96-2a01111a9658/sold
