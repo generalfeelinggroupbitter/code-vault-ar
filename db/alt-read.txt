@@ -13818,3 +13818,5 @@ tauros-japanese-14 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 mont
 keldeo-shining-legends-holo-26 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 15 grades
 silvally-gx-crimson-invasion-108 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 25 grades
 rayquaza-ex-japanese-104 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 17 grades
+champions-festival-star-world-championships-promo-sm78 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 8 grades
+eevee-japanese-promo-399 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 9 grades

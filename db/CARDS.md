@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570726 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570775 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116413,9 +116413,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 4 sales, newest 2026-04-28 at $170
 
 ## 2017 Pokémon Sun and Moon Black Star Promo World Championships Semi-Finalist Champions Festival #SM78
-`champions-festival-star-world-championships-promo-sm78` · checked 2026-12-24 · https://alt.xyz/itm/e84df09d-6882-49cd-9715-0ea37ea9a2e2/sold
+`champions-festival-star-world-championships-promo-sm78` · checked 2026-12-25 · https://alt.xyz/itm/e84df09d-6882-49cd-9715-0ea37ea9a2e2/sold, https://alt.xyz/itm/465f3ced-a837-4335-a238-57c20f90e31b/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-19 at $382
+- **PSA 8**: 3 sales, newest 2026-04-19 at $458
+- **PSA 7**: 1 sale, newest 2023-11-18 at $1,098
+- **CGC 10**: 1 sale, newest 2026-03-19 at $1,150
+- **CGC 9.5**: 2 sales, newest 2026-07-12 at $440
+- **CGC 9**: 7 sales, newest 2026-11-19 at $382
+- **CGC 8.5**: 5 sales, newest 2026-04-17 at $450
 - **CGC 8**: 1 sale, newest 2026-12-06 at $372
 
 ## 2017 Pokémon Sun and Moon Black Star Promo World Championships Staff Champions Festival #SM78
@@ -118449,11 +118454,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-06-09 at $463
 
 ## 2017 Pokémon Sun and Moon Promos Japanese Pokémon Card Friendly Shop Eevee #399SMP
-`eevee-japanese-promo-399` · checked 2026-12-24 · https://alt.xyz/itm/2ece3228-1f22-46b6-821a-11a7b19236e0/sold
+`eevee-japanese-promo-399` · checked 2026-12-25 · https://alt.xyz/itm/2ece3228-1f22-46b6-821a-11a7b19236e0/sold, https://alt.xyz/itm/5db903ca-b18e-4414-982b-432e4d07c392/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-10 at $280
-- **PSA 9**: 2 sales, newest 2026-11-21 at $81
-- **PSA 8**: 1 sale, newest 2026-10-09 at $65
+- **PSA 10**: 16 sales, newest 2026-12-23 at $275
+- **PSA 9**: 15 sales, newest 2026-11-21 at $81
+- **PSA 8**: 2 sales, newest 2026-10-09 at $65
+- **PSA 6**: 2 sales, newest 2024-07-18 at $17
+- **PSA 4**: 1 sale, newest 2025-05-01 at $28
+- **BGS 9.5**: 1 sale, newest 2023-12-10 at $41
 
 ## 2017 Pokémon Sun and Moon Psyduck #28
 `psyduck-28` · checked 2026-12-25 · https://alt.xyz/itm/367d9cf1-b0c2-4e9f-8415-70851857561e/sold, https://alt.xyz/itm/dda63f38-2d90-4046-bae3-45780931aceb/sold, https://alt.xyz/itm/9e922f75-ea44-4e48-9dda-2003e7aae92d/sold
