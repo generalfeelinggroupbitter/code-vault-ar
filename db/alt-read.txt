@@ -13766,3 +13766,5 @@ champions-festival-world-championships-participation-card-17 | MACHINE-FAIL | 20
 m-sharpedo-ex-star-premium-collection-xy200 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2017 Pokemon XY Black Star Promo Premium Collection M Sharpedo Ex #XY200 / 2017 Pokemon XY Black Star Promo Premium Trainer's XY Collection Alternate Art M Sharpedo Ex #XY200a / 2017 Pokemon XY Black Star Promo Premium Collection M Sharpedo Ex #XY200
 guzzlord-gx-crimson-invasion-105 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 24 grades
 mewtwo-gx-korean-strength-expansion-pack-shining-legends-82 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 21 grades
+pikachu-japanese-108 | ONEREAD-DONE | 2026-12-25 | replaced 36 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 20 grades
+darkrai-gx-japanese-strength-expansion-pack-facing-a-new-trial-63 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 10 grades

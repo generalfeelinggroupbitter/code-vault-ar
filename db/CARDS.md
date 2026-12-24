@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568611 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568697 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115365,9 +115365,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-08 at $76
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Facing A New Trial Darkrai Gx #63
-`darkrai-gx-japanese-strength-expansion-pack-facing-a-new-trial-63` · checked 2026-12-24 · https://alt.xyz/itm/129895eb-387f-4062-81c4-09afb432d0a1/sold
+`darkrai-gx-japanese-strength-expansion-pack-facing-a-new-trial-63` · checked 2026-12-25 · https://alt.xyz/itm/129895eb-387f-4062-81c4-09afb432d0a1/sold, https://alt.xyz/itm/bfc02bad-f0ba-4508-bb65-0119240690ef/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-06 at $550
+- **PSA 10**: 14 sales, newest 2026-11-06 at $550
+- **PSA 9**: 1 sale, newest 2025-10-26 at $95
+- **PSA 5**: 1 sale, newest 2026-04-19 at $111
+- **CGC 10**: 1 sale, newest 2026-03-27 at $230
+- **CGC 9.5**: 1 sale, newest 2025-06-23 at $125
 
 ## 2017 Pokémon Japanese Sun & Moon Strength Expansion Pack Shining Legends Ivysaur #2
 `ivysaur-japanese-strength-expansion-pack-shining-legends-2` · checked 2026-12-24 · https://alt.xyz/itm/daee75c4-d1ef-4454-a0db-afab54fa9e03/sold
@@ -117779,13 +117783,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-11 at $730
 
 ## 2017 Pokémon Sun and Moon Japanese Pokémon Card Gym Summer Festa Pikachu #108
-`pikachu-japanese-108` · checked 2026-12-24 · https://alt.xyz/itm/fd8db54d-bc20-41d3-abd3-5b57a7f54c1a/sold
+`pikachu-japanese-108` · checked 2026-12-25 · https://alt.xyz/itm/fd8db54d-bc20-41d3-abd3-5b57a7f54c1a/sold, https://alt.xyz/itm/748a5f48-74ee-4750-9ced-c51d5d4aad12/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $255
 - **PSA 9**: 16 sales, newest 2026-12-19 at $69
-- **PSA 8**: 2 sales, newest 2026-11-22 at $76
-- **CGC 8.5**: 1 sale, newest 2026-12-10 at $51
-- **BGS 9.5**: 1 sale, newest 2026-10-15 at $103
+- **PSA 8**: 14 sales, newest 2026-11-22 at $76
+- **PSA 7**: 1 sale, newest 2022-12-11 at $8
+- **CGC 10**: 15 sales, newest 2026-04-12 at $126
+- **CGC 9**: 3 sales, newest 2026-03-25 at $65
+- **CGC 8.5**: 4 sales, newest 2026-12-13 at $22
+- **CGC 8**: 1 sale, newest 2023-09-10 at $9
+- **BGS 9.5**: 9 sales, newest 2026-10-15 at $103
+- **BGS 9**: 11 sales, newest 2026-05-13 at $91
+- **BGS 8.5**: 5 sales, newest 2026-07-05 at $37
+- **BGS 8**: 2 sales, newest 2026-07-04 at $58
+- **BGS 7.5**: 1 sale, newest 2026-07-08 at $46
+- **CGC Pristine 10**: 7 sales, newest 2026-08-16 at $1,080
+- **SGC 10**: 1 sale, newest 2022-04-28 at $36
 
 ## 2017 Pokémon Sun and Moon Japanese Pokémon Center Tohoku Booster Pack Purchase Jirachi #089SMP
 `jirachi-japanese-89` · checked 2026-12-25 · https://alt.xyz/itm/36f070db-fe78-4a7c-8ee8-b4fb56f827a0/sold, https://alt.xyz/itm/1e68aa72-8043-4cfa-b75d-e42cba45987c/sold
