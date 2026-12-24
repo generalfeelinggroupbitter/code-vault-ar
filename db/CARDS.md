@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579510 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -121646,9 +121646,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-01 at $31
 
 ## 2017 Sun & Moon English Professor Kukui #148
-`professor-kukui-148` · checked 2026-12-24 · https://alt.xyz/itm/9206b257-244c-4aef-bb6b-a307285ffdf5/sold
+`professor-kukui-148` · checked 2026-12-25 · https://alt.xyz/itm/9206b257-244c-4aef-bb6b-a307285ffdf5/sold, https://alt.xyz/itm/3786bb8c-95e5-4b44-aedd-2c42711e8aa3/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $80
+- **PSA 10**: 16 sales, newest 2026-12-06 at $80
+- **PSA 9**: 16 sales, newest 2026-12-16 at $12
+- **PSA 8**: 14 sales, newest 2026-10-11 at $7
+- **PSA 7**: 5 sales, newest 2026-08-23 at $4
+- **PSA 6**: 1 sale, newest 2026-03-06 at $13
+- **CGC 10**: 1 sale, newest 2026-12-15 at $23
+- **CGC 9.5**: 1 sale, newest 2024-10-28 at $11
+- **CGC 9**: 2 sales, newest 2025-09-11 at $19
+- **CGC 8.5**: 3 sales, newest 2026-08-05 at $19
+- **CGC 8**: 2 sales, newest 2025-06-08 at $16
+- **BGS 9.5**: 1 sale, newest 2022-08-06 at $21
+- **BGS 8.5**: 1 sale, newest 2022-11-26 at $6
+- **CGC 6.5**: 1 sale, newest 2025-12-31 at $10
+- **CGC 7.5**: 1 sale, newest 2026-02-22 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-11-13 at $100
 
 ## 2017 Sun & Moon English Ultra Rare Holo Tauros #144
 `tauros-holo-144` · checked 2026-12-25 · https://alt.xyz/itm/1e19f9a9-e345-4e33-a735-4eabfdae8ec5/sold, https://alt.xyz/itm/1f83ec05-3c3f-453e-b6bd-0213634ba764/sold
