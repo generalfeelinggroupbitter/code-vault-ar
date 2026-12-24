@@ -13982,3 +13982,5 @@ gardevoir-ex-best-91 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 mon
 palkia-japanese-shining-legends-25 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
 silvally-gx-crimson-invasion-90 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
 zoroark-gx-shining-legends-53 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 27 grades
+glaceon-ex-japanese-best-of-20 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 13 grades
+raichu-japanese-darkness-that-consumes-light-14 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 13 grades

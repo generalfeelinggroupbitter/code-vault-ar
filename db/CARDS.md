@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577066 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115434,9 +115434,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-20 at $153
 
 ## 2017 Pokémon Darkness That Consumes Light Japanese Raichu #14
-`raichu-japanese-darkness-that-consumes-light-14` · checked 2026-12-24 · https://alt.xyz/itm/8c5f7d68-d3f0-4365-9953-71a36039f084/sold
+`raichu-japanese-darkness-that-consumes-light-14` · checked 2026-12-25 · https://alt.xyz/itm/8c5f7d68-d3f0-4365-9953-71a36039f084/sold, https://alt.xyz/itm/0ce29712-3964-4385-838d-8a05216b537d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $98
+- **PSA 10**: 15 sales, newest 2026-11-20 at $98
+- **PSA 9**: 3 sales, newest 2026-11-20 at $26
+- **CGC 10**: 11 sales, newest 2026-06-07 at $12
+- **CGC 9.5**: 2 sales, newest 2026-04-01 at $4
+- **CGC 9**: 10 sales, newest 2026-11-15 at $12
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $8
+- **CGC 8**: 2 sales, newest 2026-09-13 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-09-03 at $52
 
 ## 2017 Pokémon Guardians Rising Evolution Celebration Yellow A Alternate Art Sylveon Gx #92a
 `sylveon-gx-guardians-rising-evolution-celebration-92` · checked 2026-12-25 · https://alt.xyz/itm/e1598593-3171-4658-b402-a7099b3137da/sold, https://alt.xyz/itm/aafadbed-5d4c-4eea-9e3b-8db360c6ce27/sold
@@ -120534,9 +120541,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-02-02 at $29
 
 ## 2017 Pokémon the Best of XY Japanese Glaceon Ex #20
-`glaceon-ex-japanese-best-of-20` · checked 2026-12-24 · https://alt.xyz/itm/56779cf3-6010-4064-b407-042e7774d9e2/sold
+`glaceon-ex-japanese-best-of-20` · checked 2026-12-25 · https://alt.xyz/itm/56779cf3-6010-4064-b407-042e7774d9e2/sold, https://alt.xyz/itm/01b7174c-a1e2-4adf-a741-90c516d48881/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-18 at $102
+- **PSA 10**: 16 sales, newest 2026-12-23 at $100
+- **PSA 9**: 16 sales, newest 2026-12-04 at $31
+- **PSA 8**: 6 sales, newest 2026-10-26 at $21
+- **CGC 10**: 5 sales, newest 2026-07-31 at $46
+- **CGC 9**: 2 sales, newest 2025-12-04 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-05-31 at $91
 
 ## 2017 Pokémon the Best of XY Japanese Hex Maniac #181
 `hex-maniac-japanese-best-of-181` · checked 2026-12-24 · https://alt.xyz/itm/009e3b66-aad2-4177-a761-8494abb9f601/sold, https://alt.xyz/itm/fb863a2c-a0b4-433b-972a-7e409113a8b8/sold
