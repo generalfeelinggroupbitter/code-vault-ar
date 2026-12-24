@@ -14026,3 +14026,5 @@ i-choose-you-movie-insert-promo | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (
 guzma-reverse-foil-burning-shadows-staff-reverse-holo-115 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 1 grades
 magmar-japanese-ultra-15 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 4 grades
 carbink-break-best-67 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 9 grades
+hoopa-ex-japanese-best-of-58 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 9 grades
+teammates-reverse-foil-japanese-best-of-reverse-holo-147 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 6 grades

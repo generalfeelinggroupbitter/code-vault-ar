@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578800 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578845 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114543,10 +114543,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-08 at $8
 
 ## 2017 Best of XY Japanese Hoopa Ex #58
-`hoopa-ex-japanese-best-of-58` · checked 2026-12-24 · https://alt.xyz/itm/9d9af97c-0d08-4aa6-9fbd-dbcc33c486cf/sold
+`hoopa-ex-japanese-best-of-58` · checked 2026-12-25 · https://alt.xyz/itm/9d9af97c-0d08-4aa6-9fbd-dbcc33c486cf/sold, https://alt.xyz/itm/213093c2-a69c-431f-9ed0-8efbe8dd2270/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $51
-- **PSA 8**: 1 sale, newest 2026-11-05 at $66
+- **PSA 10**: 16 sales, newest 2026-10-28 at $51
+- **PSA 9**: 1 sale, newest 2024-01-29 at $11
+- **PSA 8**: 2 sales, newest 2026-11-05 at $66
+- **PSA 6**: 2 sales, newest 2026-08-24 at $18
+- **CGC 10**: 1 sale, newest 2025-10-05 at $17
+- **CGC 9**: 1 sale, newest 2026-12-13 at $10
 
 ## 2017 Best of XY Japanese Jirachi #80
 `jirachi-japanese-best-of-80` · checked 2026-12-25 · https://alt.xyz/itm/cc07babb-ad86-4b96-a46b-61ee419176ee/sold, https://alt.xyz/itm/ee2a3066-b963-46ee-8b7f-df5438d69bb8/sold
@@ -115889,9 +115893,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-31 at $590
 
 ## 2017 Pokémon Japanese the Best of XY Teammates-Reverse Foil #147
-`teammates-reverse-foil-japanese-best-of-reverse-holo-147` · checked 2026-12-24 · https://alt.xyz/itm/9e179e49-44d8-4c28-ab10-190a7da1cd10/sold
+`teammates-reverse-foil-japanese-best-of-reverse-holo-147` · checked 2026-12-25 · https://alt.xyz/itm/9e179e49-44d8-4c28-ab10-190a7da1cd10/sold, https://alt.xyz/itm/f1513a2d-e061-4af4-8816-48ae72a21eb6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-22 at $100
+- **PSA 10**: 16 sales, newest 2026-12-22 at $100
+- **PSA 9**: 8 sales, newest 2026-10-06 at $37
+- **PSA 8**: 3 sales, newest 2026-11-29 at $9
+- **PSA 6**: 1 sale, newest 2023-12-30 at $40
 
 ## 2017 Pokémon Korean Sun & Moon Strength Expansion Pack Shining Legends Mewtwo Gx #82
 `mewtwo-gx-korean-strength-expansion-pack-shining-legends-82` · checked 2026-12-25 · https://alt.xyz/itm/a1406767-89ed-4dba-abb7-0e1f771d819e/sold, https://alt.xyz/itm/59b3a744-27e6-41b4-9a65-55344d9dfe89/sold
