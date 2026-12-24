@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574832 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574880 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118411,10 +118411,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-12 at $550
 
 ## 2017 Pokémon Sun and Moon Japanese Strength Expansion Pack Booster Box Purchase Campaign Hau #020SMP
-`hau-japanese-20` · checked 2026-12-24 · https://alt.xyz/itm/6aefe196-c494-43ff-a022-cf8a77b8876f/sold
+`hau-japanese-20` · checked 2026-12-25 · https://alt.xyz/itm/6aefe196-c494-43ff-a022-cf8a77b8876f/sold, https://alt.xyz/itm/2ecbd588-4645-4d4f-80ec-6f8350545db4/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $213
-- **PSA 9**: 1 sale, newest 2026-12-04 at $70
+- **PSA 10**: 15 sales, newest 2026-11-19 at $213
+- **PSA 9**: 12 sales, newest 2026-12-04 at $70
+- **PSA 8**: 3 sales, newest 2026-07-12 at $17
+- **PSA 7**: 1 sale, newest 2023-01-29 at $16
+- **PSA 6**: 1 sale, newest 2023-09-20 at $19
 
 ## 2017 Pokémon Sun and Moon Japanese To Have Seen the Battle Rainbow Ho-Oh Gx #12
 `ho-oh-gx-japanese-12` · checked 2026-12-24 · https://alt.xyz/itm/51447c9f-1aae-4a4b-97f3-ff4aff1d9f79/sold
@@ -120327,10 +120330,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-02-09 at $66
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Crobat #039
-`crobat-japanese-best-of-reverse-holo-39` · checked 2026-12-24 · https://alt.xyz/itm/22b5b4e4-ac6b-4418-9d18-475f600c1a00/sold
+`crobat-japanese-best-of-reverse-holo-39` · checked 2026-12-25 · https://alt.xyz/itm/22b5b4e4-ac6b-4418-9d18-475f600c1a00/sold, https://alt.xyz/itm/dd13c0aa-1287-41ca-b920-8651d617a963/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $213
-- **PSA 9**: 2 sales, newest 2026-10-19 at $101
+- **PSA 10**: 14 sales, newest 2026-10-14 at $213
+- **PSA 9**: 8 sales, newest 2026-10-19 at $101
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Giratina #048
 `giratina-japanese-best-of-reverse-holo-48` · checked 2026-12-25 · https://alt.xyz/itm/d8c351de-484c-4b1d-9cab-e01616b2f24a/sold, https://alt.xyz/itm/82058586-29ac-4567-ad32-a2a8881e3b94/sold

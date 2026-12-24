@@ -13919,3 +13919,5 @@ kommo-o-gx-guardians-rising-141 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (
 jack-of-diamonds-playing-cards-lillie-gladion-lusamine | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 2 grades
 metagross-gx-guardians-hidden-fates-157 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 19 grades
 jirachi-japanese-best-of-80 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 11 grades
+hau-japanese-20 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 11 grades
+crobat-japanese-best-of-reverse-holo-39 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 4 grades
