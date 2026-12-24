@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556100 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 556256 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115770,16 +115770,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-01 at $55
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Collector Chest Holo Pikachu #SM86
-`pikachu-star-shining-legends-collector-chest-promo-holo-sm86` · checked 2026-12-24 · https://alt.xyz/itm/a7f61795-917b-4959-b732-b3c8e48f4b4c/sold
+`pikachu-star-shining-legends-collector-chest-promo-holo-sm86` · checked 2026-12-24 · https://alt.xyz/itm/a7f61795-917b-4959-b732-b3c8e48f4b4c/sold, https://alt.xyz/itm/33bfbd47-6ab5-4733-9d9d-90f9e70f22bc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $23,850
-- **PSA 9**: 7 sales, newest 2026-12-21 at $336
-- **PSA 8**: 4 sales, newest 2026-11-02 at $280
-- **PSA 7**: 5 sales, newest 2026-12-22 at $90
-- **CGC 9**: 2 sales, newest 2026-12-02 at $67
+- **PSA 10**: 16 sales, newest 2026-12-17 at $23,850
+- **PSA 9**: 14 sales, newest 2026-12-21 at $336
+- **PSA 8**: 16 sales, newest 2026-11-02 at $280
+- **PSA 7**: 13 sales, newest 2026-12-22 at $90
+- **PSA 6**: 16 sales, newest 2026-12-23 at $38
+- **PSA 5**: 8 sales, newest 2026-09-22 at $91
+- **PSA 4**: 2 sales, newest 2026-06-23 at $52
+- **CGC 10**: 5 sales, newest 2026-03-29 at $350
+- **CGC 9**: 11 sales, newest 2026-12-02 at $67
+- **CGC 8.5**: 3 sales, newest 2026-06-12 at $33
+- **CGC 8**: 7 sales, newest 2026-12-02 at $48
+- **CGC 7**: 3 sales, newest 2026-07-10 at $43
+- **BGS 9.5**: 1 sale, newest 2024-12-25 at $111
 - **BGS 8.5**: 1 sale, newest 2026-10-29 at $66
 - **BGS 8**: 1 sale, newest 2026-12-06 at $175
-- **CGC 6.5**: 1 sale, newest 2026-12-21 at $50
+- **CGC 5**: 1 sale, newest 2026-12-02 at $21
+- **CGC 6**: 2 sales, newest 2026-08-30 at $19
+- **CGC 6.5**: 3 sales, newest 2025-10-17 at $25
+- **CGC 7.5**: 5 sales, newest 2025-11-09 at $11
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $27
+- **SGC 6**: 1 sale, newest 2024-12-25 at $10
+- **SGC 8.5**: 1 sale, newest 2026-07-12 at $50
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Collector Chest Latios #SM88
 `latios-star-shining-legends-collector-chest-promo-sm88` · checked 2026-12-24 · https://alt.xyz/itm/7022c5e1-2229-4e1e-96ff-680f9b93248e/sold
@@ -115835,11 +115849,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-06 at $372
 
 ## 2017 Pokémon Sun and Moon Black Star Promo World Championships Staff Champions Festival #SM78
-`champions-festival-star-world-championships-promo-staff-sm78` · checked 2026-12-24 · https://alt.xyz/itm/5b11117e-c1a7-4179-ab64-31f72d9b632b/sold
+`champions-festival-star-world-championships-promo-staff-sm78` · checked 2026-12-24 · https://alt.xyz/itm/5b11117e-c1a7-4179-ab64-31f72d9b632b/sold, https://alt.xyz/itm/b9b9ba96-4a11-48b8-a7b8-08c50c57ad56/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-27 at $29,400
-- **PSA 8**: 2 sales, newest 2026-10-25 at $312
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $348
+- **PSA 9**: 14 sales, newest 2026-08-20 at $451
+- **PSA 8**: 16 sales, newest 2026-10-25 at $312
+- **PSA 7**: 10 sales, newest 2026-08-28 at $450
+- **PSA 6**: 3 sales, newest 2023-03-12 at $205
+- **CGC 9**: 2 sales, newest 2026-09-17 at $370
+- **CGC 8.5**: 4 sales, newest 2026-12-13 at $348
+- **CGC 7.5**: 1 sale, newest 2026-02-21 at $300
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Worlds 17 Champions Festival #SM78
 `champions-festival-star-promo-sm78` · checked 2026-12-24 · https://alt.xyz/itm/075c88a0-59dd-4c8f-b74a-98d33b69312b/sold, https://alt.xyz/itm/e49446df-8ee8-4445-932a-62e1fb03c4d2/sold, https://alt.xyz/itm/82a6af5b-17e6-4dc5-b9f3-f942844da92b/sold
