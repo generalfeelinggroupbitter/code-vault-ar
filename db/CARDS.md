@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564719 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564768 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115773,9 +115773,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-05 at $169
 
 ## 2017 Pokémon Sun and Moon Ash's Pikachu Japanese Get Campaign Ash's Pikachu #075SMP
-`ashs-pikachu-japanese-75` · checked 2026-12-24 · https://alt.xyz/itm/a5332005-d499-445b-98b8-cba3c982ee52/sold
+`ashs-pikachu-japanese-75` · checked 2026-12-25 · https://alt.xyz/itm/a5332005-d499-445b-98b8-cba3c982ee52/sold, https://alt.xyz/itm/7efad542-7288-41c5-9a58-9bf234ab5f31/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-22 at $720
+- **PSA 10**: 16 sales, newest 2026-12-22 at $720
+- **PSA 9**: 11 sales, newest 2026-09-06 at $203
+- **PSA 8**: 3 sales, newest 2026-02-01 at $220
+- **PSA 7**: 2 sales, newest 2026-09-20 at $60
+- **PSA 6**: 3 sales, newest 2026-09-17 at $96
+- **BGS 10**: 1 sale, newest 2024-09-08 at $168
+- **BGS 9.5**: 1 sale, newest 2023-05-06 at $88
+- **PSA 8.5**: 1 sale, newest 2022-02-06 at $20
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Alolan Raichu Figure Collection Holo Alolan Raichu #SM65
 `alolan-raichu-star-promo-holo-sm65` · checked 2026-12-24 · https://alt.xyz/itm/98c5b27a-7bf6-4b8b-8647-c94ec615b668/sold
@@ -116173,10 +116180,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-01-16 at $450
 
 ## 2017 Pokémon Sun and Moon Black Star Promos Holo Zygarde #SM15
-`zygarde-star-promo-holo-sm15` · checked 2026-12-24 · https://alt.xyz/itm/32333489-fd42-4850-987d-d88afbb2acb0/sold
+`zygarde-star-promo-holo-sm15` · checked 2026-12-25 · https://alt.xyz/itm/32333489-fd42-4850-987d-d88afbb2acb0/sold, https://alt.xyz/itm/180d6d6d-cbde-40ba-9054-49df5badcb7f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $1,020
-- **PSA 9**: 1 sale, newest 2026-11-28 at $75
+- **PSA 10**: 3 sales, newest 2026-11-08 at $1,020
+- **PSA 9**: 5 sales, newest 2026-11-28 at $75
+- **PSA 8**: 3 sales, newest 2025-03-09 at $12
+- **PSA 7**: 2 sales, newest 2025-10-08 at $7
+- **PSA 6**: 1 sale, newest 2026-08-13 at $8
+- **CGC 8**: 1 sale, newest 2026-01-04 at $6
+- **CGC Authentic**: 7 sales, newest 2026-11-09 at $10
 
 ## 2017 Pokémon Sun and Moon Black Star Promos I Choose You! Purchase Campaign Ash's Pikachu #SM109
 `ashs-pikachu-star-promo-sm109` · checked 2026-12-24 · https://alt.xyz/itm/577ebeb8-4164-4045-8f08-6f6499253c1f/sold, https://alt.xyz/itm/9f99c106-e8be-4e9a-93ba-6e2049f02122/sold
