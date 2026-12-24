@@ -14077,3 +14077,5 @@ drampa-gx-guardians-rising-115 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (l
 totodile-japanese-shining-legends-19 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 3 grades
 necrozma-gx-burning-shadows-153 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
 alolan-raichu-gx-japanese-card-gym-promo-161 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 9 grades
+tepig-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 2 grades
+unown-japanese-best-reverse-holo-46 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 10 grades

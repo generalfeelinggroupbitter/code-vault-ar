@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 580107 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 580133 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114840,9 +114840,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-07 at $350
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Unown #046
-`unown-japanese-best-reverse-holo-46` · checked 2026-12-24 · https://alt.xyz/itm/e0a32092-5e8d-4856-9b0a-1c9ede443e52/sold
+`unown-japanese-best-reverse-holo-46` · checked 2026-12-25 · https://alt.xyz/itm/e0a32092-5e8d-4856-9b0a-1c9ede443e52/sold, https://alt.xyz/itm/b6c434bd-83b6-49ad-b594-6b8d686ff9bc/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-21 at $55
+- **PSA 10**: 3 sales, newest 2026-04-21 at $245
+- **PSA 9**: 11 sales, newest 2026-11-21 at $55
+- **PSA 8**: 1 sale, newest 2024-11-03 at $7
+- **PSA 6**: 1 sale, newest 2026-06-12 at $20
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $29
+- **CGC Pristine 10**: 3 sales, newest 2026-07-26 at $38
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Wobbuffet #047
 `wobbuffet-japanese-best-reverse-holo-47` · checked 2026-12-25 · https://alt.xyz/itm/19169d6a-588a-46e1-89ba-31cb5ff818a5/sold, https://alt.xyz/itm/b55c1ed2-cfbd-4786-b1bb-b9e91de81acc/sold
@@ -115243,9 +115248,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-27 at $17
 
 ## 2017 Pokémon All Star Playing Cards Five of Hearts Tepig
-`tepig-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/efd75703-f522-40d0-88aa-afeaad981c63/sold
+`tepig-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/efd75703-f522-40d0-88aa-afeaad981c63/sold, https://alt.xyz/itm/12be0b81-5990-4f18-a394-b13632c0d76a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $60
+- **PSA 10**: 9 sales, newest 2026-12-13 at $60
+- **PSA 8**: 1 sale, newest 2026-05-17 at $9
 
 ## 2017 Pokémon All Star Playing Cards Four of Spades Chimchar
 `chimchar-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/a6484a66-b4d7-4d91-965c-e48697f31dc7/sold, https://alt.xyz/itm/8c8bd0d0-ed09-429d-9b0c-2b9c28b95118/sold
