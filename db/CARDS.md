@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566186 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566351 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118807,15 +118807,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 4 sales, newest 2025-04-10 at $46
 
 ## 2017 Pokémon Sun and Moon Umbreon Gx #80
-`umbreon-gx-80` · checked 2026-12-24 · https://alt.xyz/itm/97fd6495-2ed4-4114-baed-51c5e99810c7/sold
+`umbreon-gx-80` · checked 2026-12-25 · https://alt.xyz/itm/97fd6495-2ed4-4114-baed-51c5e99810c7/sold, https://alt.xyz/itm/03c9d2e7-c05e-4825-b050-374efcc6ccab/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $610
-- **PSA 9**: 16 sales, newest 2026-12-10 at $85
-- **PSA 8**: 8 sales, newest 2026-12-05 at $60
-- **CGC 10**: 5 sales, newest 2026-12-13 at $94
-- **CGC 9.5**: 2 sales, newest 2026-10-18 at $90
-- **CGC 9**: 2 sales, newest 2026-11-09 at $54
-- **SGC 10**: 1 sale, newest 2026-10-14 at $180
+- **PSA 10**: 15 sales, newest 2026-12-13 at $610
+- **PSA 9**: 16 sales, newest 2026-12-23 at $55
+- **PSA 8**: 16 sales, newest 2026-12-23 at $55
+- **PSA 7**: 13 sales, newest 2026-12-10 at $32
+- **PSA 6**: 16 sales, newest 2026-12-14 at $25
+- **PSA 5**: 10 sales, newest 2026-09-06 at $26
+- **PSA 4**: 1 sale, newest 2026-05-02 at $28
+- **CGC 10**: 14 sales, newest 2026-12-13 at $94
+- **CGC 9.5**: 11 sales, newest 2026-11-15 at $20
+- **CGC 9**: 16 sales, newest 2026-12-17 at $30
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $21
+- **CGC 8**: 14 sales, newest 2026-09-28 at $35
+- **CGC 7**: 1 sale, newest 2025-07-26 at $11
+- **BGS 9.5**: 4 sales, newest 2026-03-05 at $125
+- **BGS 9**: 5 sales, newest 2025-08-23 at $20
+- **BGS 8.5**: 3 sales, newest 2026-05-10 at $70
+- **BGS 8**: 3 sales, newest 2025-11-06 at $18
+- **BGS 7.5**: 1 sale, newest 2026-02-04 at $10
+- **CGC 2.5**: 1 sale, newest 2025-04-20 at $20
+- **CGC 4.5**: 2 sales, newest 2025-07-19 at $8
+- **CGC 5.5**: 1 sale, newest 2026-12-09 at $16
+- **CGC 6.5**: 1 sale, newest 2026-10-30 at $8
+- **CGC 7.5**: 5 sales, newest 2026-11-11 at $15
+- **CGC Authentic**: 7 sales, newest 2026-10-25 at $19
+- **CGC Pristine 10**: 12 sales, newest 2026-12-13 at $510
+- **PSA 8.5**: 1 sale, newest 2026-09-18 at $119
+- **PSA Authentic**: 1 sale, newest 2026-08-14 at $600
+- **SGC 10**: 4 sales, newest 2026-10-14 at $180
+- **SGC 7**: 2 sales, newest 2025-05-24 at $7
+- **SGC 8**: 1 sale, newest 2025-05-24 at $6
+- **SGC 9**: 1 sale, newest 2026-05-06 at $20
+- **SGC 9.5**: 1 sale, newest 2023-03-30 at $20
 
 ## 2017 Pokémon Sun and Moon Vulpix's Crystal Season Special Box Japanese Alolan Vulpix #147SMP
 `alolan-vulpix-japanese-vulpixs-crystal-season-special-box-147` · checked 2026-12-25 · https://alt.xyz/itm/ea22bfc2-9792-4b20-af7f-d6dff49a3e0a/sold, https://alt.xyz/itm/0c25799b-c1ee-46f8-832e-027c7499ba66/sold
