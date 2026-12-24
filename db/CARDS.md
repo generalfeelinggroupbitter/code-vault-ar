@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554523 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554601 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103560,9 +103560,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2024-12-07 at $171
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese White Kyurem #19
-`white-kyurem-japanese-awakening-psychic-king-1st-edition-19` · checked 2026-12-24 · https://alt.xyz/itm/f8819985-6dfa-472c-8148-abe82f93ff7c/sold
+`white-kyurem-japanese-awakening-psychic-king-1st-edition-19` · checked 2026-12-24 · https://alt.xyz/itm/f8819985-6dfa-472c-8148-abe82f93ff7c/sold, https://alt.xyz/itm/4e91b5cd-c03f-4919-95a7-2f975f0dd9b9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $52
+- **PSA 10**: 16 sales, newest 2026-11-11 at $52
+- **PSA 9**: 1 sale, newest 2026-10-26 at $36
+- **CGC 9**: 2 sales, newest 2026-05-10 at $7
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $8
+- **CGC 8**: 1 sale, newest 2026-10-25 at $10
+- **CGC 7.5**: 3 sales, newest 2026-08-26 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-11-17 at $45
 
 ## 2016 Pokémon Awakening Psychic King 1st Edition Japanese Wigglytuff #53
 `wigglytuff-japanese-awakening-psychic-king-1st-edition-53` · checked 2026-12-24 · https://alt.xyz/itm/5101c54e-0eb1-4698-a1da-6089574a5730/sold, https://alt.xyz/itm/7caf77d7-48c2-4e33-baef-4878ba4c7e91/sold
@@ -106380,9 +106386,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2024-12-22 at $86
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Gastly #45
-`gastly-japanese-20th-anniversary-collection-45` · checked 2026-12-24 · https://alt.xyz/itm/745408b3-7b93-4247-aa1b-2cad53692bce/sold
+`gastly-japanese-20th-anniversary-collection-45` · checked 2026-12-24 · https://alt.xyz/itm/745408b3-7b93-4247-aa1b-2cad53692bce/sold, https://alt.xyz/itm/451dc739-b8c1-4d6f-8fa5-b80a7a2f36e9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $89
+- **PSA 10**: 14 sales, newest 2026-11-29 at $148
+- **PSA 9**: 2 sales, newest 2023-12-06 at $10
+- **CGC 10**: 16 sales, newest 2026-12-04 at $19
+- **CGC 9.5**: 2 sales, newest 2026-09-20 at $8
+- **CGC 9**: 1 sale, newest 2026-08-23 at $8
+- **CGC 8**: 1 sale, newest 2026-09-09 at $3
+- **BGS 9**: 1 sale, newest 2025-04-18 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-10-04 at $25
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Holo Magneton #36
 `magneton-japanese-20th-anniversary-collection-holo-36` · checked 2026-12-24 · https://alt.xyz/itm/8f5a4bf2-ebca-4d6b-b56e-9be0a51edee9/sold, https://alt.xyz/itm/5b3740d5-d5da-43bf-96e9-52a5bfc83f16/sold

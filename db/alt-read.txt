@@ -13536,3 +13536,5 @@ xerneas-break-japanese-fever-burst-fighter-1st-edition-42 | ONEREAD-DONE | 2026-
 beautifly-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
 wally-japanese-pokekyun-collection-1st-edition-32 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
 gardevoir-ex-japanese-cruel-traitor-1st-edition-38 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
+white-kyurem-japanese-awakening-psychic-king-1st-edition-19 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
+gastly-japanese-20th-anniversary-collection-45 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
