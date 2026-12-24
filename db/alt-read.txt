@@ -13905,3 +13905,5 @@ alolan-golem-gx-crimson-invasion-113 | ONEREAD-DONE | 2026-12-25 | replaced 4 sa
 shining-volcanion-legends-holo-27 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 34 grades
 m-camerupt-ex-best-172 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
 incineroar-gx-27 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 30 grades
+vikavolt-gx-guardians-rising-45 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 23 grades
+latios-japanese-shining-legends-holo-42 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades

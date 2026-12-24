@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574208 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574273 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115850,9 +115850,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2026-09-13 at $1,830
 
 ## 2017 Pokémon Shining Legends Japanese Holo Latios #42
-`latios-japanese-shining-legends-holo-42` · checked 2026-12-24 · https://alt.xyz/itm/f5d37584-33ce-4f45-a943-b92c1568833c/sold
+`latios-japanese-shining-legends-holo-42` · checked 2026-12-25 · https://alt.xyz/itm/f5d37584-33ce-4f45-a943-b92c1568833c/sold, https://alt.xyz/itm/e3768d5d-1022-4c2a-84a2-2b5cfb063541/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $82
+- **PSA 10**: 16 sales, newest 2026-12-20 at $82
+- **PSA 9**: 2 sales, newest 2026-09-27 at $26
+- **CGC 10**: 6 sales, newest 2026-08-30 at $12
+- **CGC 9.5**: 2 sales, newest 2026-08-24 at $16
+- **CGC 9**: 3 sales, newest 2026-09-16 at $15
+- **CGC 8.5**: 1 sale, newest 2026-08-07 at $2
+- **CGC Pristine 10**: 6 sales, newest 2026-08-23 at $20
 
 ## 2017 Pokémon Shining Legends Japanese Holo Shining Genesect #10
 `shining-genesect-japanese-legends-holo-10` · checked 2026-12-24 · https://alt.xyz/itm/d49ec4f3-890e-4faa-95a0-4d030ef21ae1/sold
@@ -118113,9 +118119,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-28 at $61
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Vikavolt Gx #45
-`vikavolt-gx-guardians-rising-45` · checked 2026-12-24 · https://alt.xyz/itm/347282e8-acbe-4efd-adce-7c326ca51e9a/sold
+`vikavolt-gx-guardians-rising-45` · checked 2026-12-25 · https://alt.xyz/itm/347282e8-acbe-4efd-adce-7c326ca51e9a/sold, https://alt.xyz/itm/d2d1a053-5cd6-4794-b30a-4208ac751e16/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $71
+- **PSA 10**: 16 sales, newest 2026-12-06 at $71
+- **PSA 9**: 8 sales, newest 2025-06-18 at $4
+- **PSA 8**: 3 sales, newest 2026-04-27 at $14
+- **PSA 7**: 1 sale, newest 2026-08-04 at $14
+- **PSA 6**: 2 sales, newest 2026-05-12 at $10
+- **CGC 10**: 1 sale, newest 2025-10-17 at $10
+- **CGC 9**: 3 sales, newest 2026-05-11 at $9
+- **CGC 8.5**: 1 sale, newest 2026-07-04 at $5
+- **CGC 7.5**: 1 sale, newest 2026-08-03 at $3
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $60
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Wishiwashi Gx #133
 `wishiwashi-gx-guardians-rising-133` · checked 2026-12-25 · https://alt.xyz/itm/aa4d078c-6b58-477e-84f9-18890cc07573/sold, https://alt.xyz/itm/18b66f38-f5f7-482b-b299-e34fe45b6f26/sold
