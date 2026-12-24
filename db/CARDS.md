@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581120 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581124 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125127,18 +125127,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-28 at $100
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Holo Giratina #58
-`giratina-ultra-prism-holo-58` · checked 2026-12-24 · https://alt.xyz/itm/c634c585-e6ca-4cc9-b4af-d1217b0f97fe/sold
+`giratina-ultra-prism-holo-58` · checked 2026-12-25 · https://alt.xyz/itm/c634c585-e6ca-4cc9-b4af-d1217b0f97fe/sold, https://alt.xyz/itm/33049deb-2c7d-417d-be08-99e5e1a3fb5a/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $4,720
-- **PSA 9**: 14 sales, newest 2026-12-17 at $452
-- **PSA 8**: 14 sales, newest 2026-12-22 at $155
-- **PSA 7**: 2 sales, newest 2026-11-24 at $70
-- **PSA 6**: 2 sales, newest 2026-10-07 at $100
-- **CGC 10**: 5 sales, newest 2026-12-10 at $700
-- **CGC 9**: 6 sales, newest 2026-12-14 at $400
-- **CGC 8.5**: 1 sale, newest 2026-11-11 at $246
-- **CGC 8**: 1 sale, newest 2026-11-03 at $203
-- **BGS 9**: 1 sale, newest 2026-12-05 at $400
+- **SGC 10**: 1 sale, newest 2026-12-23 at $415
+- **SGC 8.5**: 1 sale, newest 2024-01-23 at $15
+- **SGC 9**: 1 sale, newest 2024-02-25 at $9
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Holo Solgaleo #89
 `solgaleo-ultra-prism-holo-89` · checked 2026-12-24 · https://alt.xyz/itm/f58330f1-7cb4-4acd-bc8d-3811d5b62f3c/sold
@@ -125870,13 +125863,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-10-27 at $102
 
 ## 2018 Ultra Prism English Holo Darkrai #77
-`darkrai-ultra-prism-holo-77` · checked 2026-12-24 · https://alt.xyz/itm/ef84cde0-8596-4633-91ee-3f0004eb7366/sold
+`darkrai-ultra-prism-holo-77` · checked 2026-12-25 · https://alt.xyz/itm/ef84cde0-8596-4633-91ee-3f0004eb7366/sold, https://alt.xyz/itm/13c91b41-0c6f-44a8-9ce6-a0e1ed055368/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-17 at $1,875
-- **PSA 9**: 7 sales, newest 2026-11-12 at $415
-- **PSA 8**: 8 sales, newest 2026-12-06 at $145
-- **CGC 10**: 1 sale, newest 2026-11-15 at $398
-- **CGC 9**: 2 sales, newest 2026-12-09 at $200
+- **PSA 10**: 14 sales, newest 2026-11-17 at $1,875
+- **PSA 9**: 15 sales, newest 2026-11-12 at $415
+- **PSA 8**: 12 sales, newest 2026-12-06 at $145
+- **PSA 7**: 4 sales, newest 2026-03-06 at $8
+- **PSA 6**: 3 sales, newest 2026-10-31 at $46
+- **PSA 1**: 1 sale, newest 2026-12-03 at $40
+- **CGC 10**: 8 sales, newest 2026-11-15 at $398
+- **CGC 9.5**: 2 sales, newest 2026-08-09 at $19
+- **CGC 9**: 6 sales, newest 2026-12-09 at $200
+- **CGC 8**: 1 sale, newest 2026-08-05 at $25
+- **BGS 9**: 2 sales, newest 2025-04-17 at $25
+- **CGC 5**: 1 sale, newest 2023-11-10 at $2
+- **CGC 7.5**: 1 sale, newest 2026-04-27 at $7
+- **CGC Authentic**: 1 sale, newest 2026-08-20 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-09-29 at $2,500
+- **PSA 3.5**: 1 sale, newest 2026-04-17 at $23
 
 ## 2018 Ultra Prism English Holo Lunala #62
 `lunala-ultra-prism-holo-62` · checked 2026-12-24 · https://alt.xyz/itm/e75f6f27-3b67-4541-83cf-f6b467ead988/sold

@@ -14093,3 +14093,5 @@ champions-festival-world-championships-sm148 | ONEREAD-DONE | 2026-12-25 | repla
 psyduck-japanese-promo-286 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 23 grades
 giratina-star-promo-staff-prerelease-sm151 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 17 grades
 pikachu-mcdonalds-collection-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 31 grades
+giratina-ultra-prism-holo-58 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + Alt's span per grade) with 3 from Alt
+darkrai-ultra-prism-holo-77 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 27 grades
