@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575643 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575691 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114811,9 +114811,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-17 at $60
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Yveltal #078
-`yveltal-japanese-best-reverse-holo-78` · checked 2026-12-24 · https://alt.xyz/itm/921977e0-003d-4e59-bcaa-726cea960d83/sold
+`yveltal-japanese-best-reverse-holo-78` · checked 2026-12-25 · https://alt.xyz/itm/921977e0-003d-4e59-bcaa-726cea960d83/sold, https://alt.xyz/itm/bcf5fbe2-2c30-45a8-92d7-a65a7300606a/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-13 at $176
+- **PSA 10**: 15 sales, newest 2026-10-13 at $176
+- **PSA 9**: 5 sales, newest 2026-11-29 at $35
+- **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $54
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Zorua #073
 `zorua-japanese-best-reverse-holo-73` · checked 2026-12-25 · https://alt.xyz/itm/87b38412-9b26-4b33-ab2b-712720c3997a/sold, https://alt.xyz/itm/20b4d5e1-7f28-4d6f-8ee7-7839552527b8/sold
@@ -121181,9 +121183,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $79
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Palkia Gx #69
-`palkia-gx-japanese-ultra-69` · checked 2026-12-24 · https://alt.xyz/itm/00467526-3241-4429-acd2-4f4d88738a06/sold
+`palkia-gx-japanese-ultra-69` · checked 2026-12-25 · https://alt.xyz/itm/00467526-3241-4429-acd2-4f4d88738a06/sold, https://alt.xyz/itm/ecb49c16-d04c-4ca5-a78d-49e7f5e2e30d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $186
+- **PSA 10**: 16 sales, newest 2026-12-20 at $186
+- **PSA 9**: 5 sales, newest 2025-12-09 at $32
+- **PSA 8**: 2 sales, newest 2025-10-03 at $26
+- **PSA 6**: 1 sale, newest 2022-07-27 at $15
+- **CGC 10**: 5 sales, newest 2026-10-04 at $48
+- **CGC 9.5**: 1 sale, newest 2026-08-09 at $21
+- **CGC Pristine 10**: 2 sales, newest 2026-02-04 at $175
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Palkia Gx #75
 `palkia-gx-japanese-ultra-75` · checked 2026-12-25 · https://alt.xyz/itm/6d33ce80-2e22-491b-967a-0f50f172aedc/sold, https://alt.xyz/itm/f8cecc4c-de59-4086-ab53-84b22992d7ea/sold
