@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569557 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569662 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117667,9 +117667,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-29 at $120
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Toxapex Gx #154
-`toxapex-gx-guardians-rising-154` · checked 2026-12-24 · https://alt.xyz/itm/daa8291e-3cba-478b-a9b4-5bcc59aa6201/sold
+`toxapex-gx-guardians-rising-154` · checked 2026-12-25 · https://alt.xyz/itm/daa8291e-3cba-478b-a9b4-5bcc59aa6201/sold, https://alt.xyz/itm/b566f2b5-7729-43fe-829e-c0fc5ce27854/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-16 at $447
+- **PSA 10**: 15 sales, newest 2026-10-16 at $447
+- **PSA 9**: 16 sales, newest 2026-12-10 at $35
+- **PSA 8**: 4 sales, newest 2025-02-20 at $10
+- **PSA 7**: 1 sale, newest 2024-04-24 at $10
+- **PSA 5**: 3 sales, newest 2026-07-02 at $30
+- **CGC 10**: 3 sales, newest 2026-08-11 at $50
+- **CGC 9**: 1 sale, newest 2026-05-03 at $20
+- **CGC 5.5**: 1 sale, newest 2026-12-07 at $19
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Toys R US Promo Cosmos Holo Alolan Vulpix #21
 `alolan-vulpix-guardians-rising-promo-cosmos-holo-21` · checked 2026-12-24 · https://alt.xyz/itm/1a588749-8165-4916-8eb8-00838731e351/sold, https://alt.xyz/itm/01dabd75-bbcb-49aa-8377-f022dd019605/sold
@@ -119157,11 +119164,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-09 at $196
 
 ## 2017 Pokémon Sun and Moon Solgaleo Gx #155
-`solgaleo-gx-155` · checked 2026-12-24 · https://alt.xyz/itm/270205b5-dda8-42f4-a1fc-cdc5d7fb4005/sold
+`solgaleo-gx-155` · checked 2026-12-25 · https://alt.xyz/itm/270205b5-dda8-42f4-a1fc-cdc5d7fb4005/sold, https://alt.xyz/itm/355d7741-fe54-4cb1-a021-fe2c47e58dcc/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-20 at $240
-- **PSA 9**: 2 sales, newest 2026-11-08 at $90
-- **CGC 10**: 2 sales, newest 2026-12-05 at $75
+- **PSA 10**: 16 sales, newest 2026-11-22 at $360
+- **PSA 9**: 15 sales, newest 2026-11-08 at $90
+- **PSA 8**: 15 sales, newest 2026-11-25 at $48
+- **PSA 7**: 5 sales, newest 2026-12-12 at $33
+- **PSA 6**: 4 sales, newest 2026-06-07 at $20
+- **CGC 10**: 3 sales, newest 2026-12-05 at $75
+- **CGC 9.5**: 1 sale, newest 2026-09-10 at $15
+- **CGC 9**: 8 sales, newest 2026-11-29 at $22
+- **CGC 8.5**: 4 sales, newest 2026-06-24 at $25
+- **CGC 8**: 2 sales, newest 2026-10-25 at $14
+- **CGC 7**: 1 sale, newest 2024-03-31 at $14
+- **BGS 10**: 1 sale, newest 2021-09-10 at $115
+- **BGS 8.5**: 1 sale, newest 2026-03-12 at $18
+- **BGS 7**: 2 sales, newest 2025-07-06 at $12
 
 ## 2017 Pokémon Sun and Moon Solgaleo Gx #89
 `solgaleo-gx-89` · checked 2026-12-24 · https://alt.xyz/itm/851307e0-f66e-4f01-9ff3-6ce2288ec6aa/sold

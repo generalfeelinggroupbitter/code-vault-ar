@@ -13788,3 +13788,5 @@ trubbish-japanese-best-reverse-holo-49 | ONEREAD-DONE | 2026-12-25 | replaced 3 
 zekrom-shining-legends-holo-35 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 18 grades
 lunala-gx-153 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 27 grades
 lycanroc-gx-guardians-rising-138 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
+solgaleo-gx-155 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 32 grades
+toxapex-gx-guardians-rising-154 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 23 grades
