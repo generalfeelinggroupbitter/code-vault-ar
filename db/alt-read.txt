@@ -13738,3 +13738,4 @@ lapras-gx-151 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + 
 mewtwo-gx-japanese-strength-expansion-pack-shining-legends-80 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
 lapras-gx-35 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 32 grades
 karen-japanese-best-reverse-holo-142 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 12 grades
+shining-arceus-legends-holo-57 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + Alt's span per grade) with 191 from Alt; pop 38 grades
