@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570633 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570726 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115352,11 +115352,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-17 at $300
 
 ## 2017 Pokémon Japanese Best of XY Rayquaza Ex #104
-`rayquaza-ex-japanese-104` · checked 2026-12-24 · https://alt.xyz/itm/e9c729dc-b9bb-4b53-b9bf-3904f72db34c/sold
+`rayquaza-ex-japanese-104` · checked 2026-12-25 · https://alt.xyz/itm/e9c729dc-b9bb-4b53-b9bf-3904f72db34c/sold, https://alt.xyz/itm/215188f4-4503-47da-bdf9-df6695b85d9b/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $220
-- **PSA 9**: 6 sales, newest 2026-12-06 at $55
-- **CGC 10**: 3 sales, newest 2026-11-01 at $50
+- **PSA 9**: 16 sales, newest 2026-12-06 at $55
+- **PSA 8**: 2 sales, newest 2024-07-21 at $10
+- **PSA 7**: 1 sale, newest 2026-12-13 at $35
+- **PSA 5**: 1 sale, newest 2025-12-20 at $33
+- **CGC 10**: 8 sales, newest 2026-11-01 at $50
+- **CGC 9.5**: 6 sales, newest 2026-05-31 at $28
+- **CGC 9**: 2 sales, newest 2026-05-31 at $26
+- **CGC 8.5**: 2 sales, newest 2025-09-21 at $26
+- **BGS 10**: 1 sale, newest 2024-01-26 at $89
+- **BGS 9.5**: 1 sale, newest 2023-12-21 at $22
+- **CGC Pristine 10**: 9 sales, newest 2026-09-11 at $198
 
 ## 2017 Pokémon Japanese SM Promo Center Tohoku Reopening Tohoku's Pikachu #88
 `tohoku-reopening-pikachu-promo-center-88` · checked 2026-12-16 · https://alt.xyz/itm/70ab2c0c-2058-48cb-b557-0d8a08473708/sold
@@ -117333,9 +117342,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-01-16 at $37
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Silvally Gx #108
-`silvally-gx-crimson-invasion-108` · checked 2026-12-24 · https://alt.xyz/itm/f79843f4-95b3-40f0-afa7-18bb36082afe/sold
+`silvally-gx-crimson-invasion-108` · checked 2026-12-25 · https://alt.xyz/itm/f79843f4-95b3-40f0-afa7-18bb36082afe/sold, https://alt.xyz/itm/3472be84-8315-475c-9094-609e323560e3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $114
+- **PSA 10**: 16 sales, newest 2026-12-03 at $114
+- **PSA 9**: 15 sales, newest 2026-10-10 at $20
+- **PSA 8**: 11 sales, newest 2026-09-29 at $16
+- **PSA 7**: 1 sale, newest 2025-07-04 at $7
+- **CGC 10**: 3 sales, newest 2026-09-27 at $12
+- **CGC 9.5**: 1 sale, newest 2025-11-27 at $11
+- **CGC 9**: 4 sales, newest 2026-08-24 at $8
+- **CGC 8.5**: 1 sale, newest 2026-08-11 at $6
+- **CGC 8**: 1 sale, newest 2024-10-10 at $17
+- **CGC 7.5**: 1 sale, newest 2025-02-16 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-10-12 at $100
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Silvally Gx #119
 `silvally-gx-crimson-invasion-119` · checked 2026-12-24 · https://alt.xyz/itm/62e96bbe-761f-4edf-96bd-ae9e942ed393/sold
