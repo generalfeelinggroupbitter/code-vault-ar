@@ -13642,3 +13642,5 @@ latios-shining-legends-reverse-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 4 
 yveltal-ex-best-187 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 15 grades
 pikachu-shining-legends-reverse-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 16 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 18 grades
 pikachu-burning-shadows-reverse-holo-40 | ONEREAD-DONE | 2026-12-24 | replaced 18 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 27 grades
+lusamine-japanese-high-class-pack-gx-battle-boost-120 | ONEREAD-DONE | 2026-12-24 | replaced 10 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 25 grades
+raichu-burning-shadows-reverse-holo-41 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades

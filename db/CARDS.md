@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 560807 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 560872 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116109,11 +116109,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-15 at $51
 
 ## 2017 Pokémon Sun and Moon Burning Shadows 3rd Place Pokémon League Reverse Holo Raichu #41
-`raichu-burning-shadows-reverse-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/f64fa0f9-c525-40d7-8339-fac8e73a228e/sold, https://alt.xyz/itm/82f4e91a-2df1-4287-ade2-75b1ac495df3/sold, https://alt.xyz/itm/0e6d6174-f920-4ed7-a50f-27b34d9181f3/sold
+`raichu-burning-shadows-reverse-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/f64fa0f9-c525-40d7-8339-fac8e73a228e/sold, https://alt.xyz/itm/82f4e91a-2df1-4287-ade2-75b1ac495df3/sold, https://alt.xyz/itm/0e6d6174-f920-4ed7-a50f-27b34d9181f3/sold, https://alt.xyz/itm/d35f5b02-cb89-40f1-b171-ac01def9e5b3/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $690
-- **PSA 9**: 5 sales, newest 2026-11-14 at $265
-- **PSA 8**: 3 sales, newest 2026-11-05 at $80
+- **PSA 10**: 6 sales, newest 2026-12-13 at $710
+- **PSA 9**: 10 sales, newest 2026-11-14 at $265
+- **PSA 8**: 2 sales, newest 2026-11-05 at $80
+- **PSA 7**: 1 sale, newest 2023-08-31 at $17
+- **CGC 9**: 1 sale, newest 2026-10-18 at $18
+- **CGC 8.5**: 4 sales, newest 2026-05-25 at $60
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $30
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Alolan Muk Gx #157
 `alolan-muk-gx-burning-shadows-157` · checked 2026-12-24 · https://alt.xyz/itm/27f5c60f-04fd-449c-8ddc-65b59b3cbe86/sold
@@ -117004,14 +117008,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-03-03 at $1,550
 
 ## 2017 Pokémon Sun and Moon High Class Pack Gx Battle Boost Japanese Lusamine #120
-`lusamine-japanese-high-class-pack-gx-battle-boost-120` · checked 2026-12-24 · https://alt.xyz/itm/8585aacb-d6be-481e-bc96-2a01111a9658/sold
+`lusamine-japanese-high-class-pack-gx-battle-boost-120` · checked 2026-12-24 · https://alt.xyz/itm/8585aacb-d6be-481e-bc96-2a01111a9658/sold, https://alt.xyz/itm/63702b69-9697-4ec5-b4a6-e349837d5844/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $2,188
-- **PSA 9**: 3 sales, newest 2026-11-04 at $402
-- **PSA 8**: 2 sales, newest 2026-11-05 at $182
-- **PSA 7**: 1 sale, newest 2026-11-05 at $187
-- **CGC 10**: 1 sale, newest 2026-11-29 at $493
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,188
+- **PSA 9**: 15 sales, newest 2026-11-04 at $402
+- **PSA 8**: 15 sales, newest 2026-11-05 at $182
+- **PSA 7**: 4 sales, newest 2026-11-05 at $187
+- **CGC 10**: 6 sales, newest 2026-11-29 at $493
+- **CGC 9**: 1 sale, newest 2026-06-14 at $396
 - **CGC 8.5**: 1 sale, newest 2026-10-25 at $126
+- **BGS 9.5**: 1 sale, newest 2023-05-02 at $1,250
+- **BGS 5**: 2 sales, newest 2025-05-12 at $175
+- **BGS Black Label 10**: 1 sale, newest 2026-08-24 at $19,000
+- **CGC Pristine 10**: 3 sales, newest 2026-12-13 at $1,500
 
 ## 2017 Pokémon Sun and Moon Ho-Oh Gx Special Jumbo Card Pack Ash's Pikachu #086SMP
 `ashs-pikachu-ho-oh-gx-special-jumbo-card-pack-86` · checked 2026-12-24 · https://alt.xyz/itm/a0897e69-7cec-47b7-8677-4d7de3dbb548/sold
