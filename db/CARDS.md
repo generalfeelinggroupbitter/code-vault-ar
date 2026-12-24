@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566394 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566441 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118734,11 +118734,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-04 at $93
 
 ## 2017 Pokémon Sun and Moon Ultra Moon Japanese Giratina #30
-`giratina-japanese-ultra-30` · checked 2026-12-24 · https://alt.xyz/itm/21f8cd8a-8c2f-4249-a0fc-50dfa2daaa53/sold
+`giratina-japanese-ultra-30` · checked 2026-12-25 · https://alt.xyz/itm/21f8cd8a-8c2f-4249-a0fc-50dfa2daaa53/sold, https://alt.xyz/itm/2a8a7277-c8a4-428b-ae5a-a360e6b28863/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $540
-- **PSA 9**: 1 sale, newest 2026-12-08 at $113
-- **CGC 10**: 2 sales, newest 2026-12-20 at $163
+- **PSA 10**: 14 sales, newest 2026-12-20 at $540
+- **PSA 9**: 7 sales, newest 2026-12-08 at $113
+- **PSA 8**: 2 sales, newest 2025-06-13 at $5
+- **CGC 10**: 15 sales, newest 2026-12-20 at $163
+- **CGC 9**: 1 sale, newest 2025-09-22 at $26
+- **CGC 8**: 1 sale, newest 2026-12-20 at $21
+- **CGC Pristine 10**: 13 sales, newest 2026-11-08 at $1,099
 
 ## 2017 Pokémon Sun and Moon Ultra Moon Japanese Super Rare Cynthia #70
 `cynthia-japanese-ultra-70` · checked 2026-12-25 · https://alt.xyz/itm/94d2a2f7-19c1-4cd5-bb36-cd6e13e1c3b5/sold, https://alt.xyz/itm/696125f0-5604-4900-b399-73fc5dc79c56/sold
