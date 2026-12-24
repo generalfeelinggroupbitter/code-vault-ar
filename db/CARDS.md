@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575907 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575985 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115363,9 +115363,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-28 at $51
 
 ## 2017 Pokémon Darkness Consumes Light Japanese Gyarados #009
-`gyarados-japanese-darkness-consumes-light-9` · checked 2026-12-24 · https://alt.xyz/itm/b76660fe-87ca-433f-8aec-d9d2da038cce/sold
+`gyarados-japanese-darkness-consumes-light-9` · checked 2026-12-25 · https://alt.xyz/itm/b76660fe-87ca-433f-8aec-d9d2da038cce/sold, https://alt.xyz/itm/5b75b644-c4ce-4423-a04d-ee8eb2e636b1/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $108
+- **PSA 10**: 16 sales, newest 2026-12-13 at $108
+- **PSA 9**: 5 sales, newest 2026-09-30 at $32
+- **PSA 8**: 1 sale, newest 2026-02-08 at $12
+- **CGC 10**: 14 sales, newest 2026-12-12 at $13
+- **CGC 9.5**: 3 sales, newest 2026-06-28 at $13
+- **CGC 9**: 6 sales, newest 2026-11-08 at $11
+- **CGC 8.5**: 5 sales, newest 2026-09-14 at $10
+- **CGC 8**: 2 sales, newest 2026-06-02 at $16
+- **CGC Pristine 10**: 15 sales, newest 2026-10-02 at $120
 
 ## 2017 Pokémon Darkness That Consumes Light Japanese Pikachu #13
 `pikachu-japanese-darkness-that-consumes-light-13` · checked 2026-12-25 · https://alt.xyz/itm/6452290a-0485-4c07-8292-c7269f7b17b4/sold, https://alt.xyz/itm/22e3036b-50d3-4102-9498-707f3531f0b4/sold
@@ -121195,9 +121203,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-02 at $174
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Eevee #46
-`eevee-japanese-ultra-46` · checked 2026-12-24 · https://alt.xyz/itm/8e36e648-48c7-478c-b24d-ae31cf45ef68/sold
+`eevee-japanese-ultra-46` · checked 2026-12-25 · https://alt.xyz/itm/8e36e648-48c7-478c-b24d-ae31cf45ef68/sold, https://alt.xyz/itm/1c1e27cd-7484-4be6-b0f0-94c7c4b7fe52/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $63
+- **PSA 10**: 6 sales, newest 2026-12-10 at $63
+- **PSA 9**: 2 sales, newest 2025-09-28 at $19
+- **CGC 10**: 1 sale, newest 2026-09-11 at $19
+- **CGC 9**: 4 sales, newest 2026-10-25 at $10
+- **CGC 8.5**: 2 sales, newest 2026-08-11 at $13
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-12-01 at $33
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Glaceon Gx #73
 `glaceon-gx-japanese-ultra-73` · checked 2026-12-25 · https://alt.xyz/itm/b5222261-855f-4691-bd21-75eca78d6132/sold, https://alt.xyz/itm/b783a9de-9c3e-4545-8f4c-59aab56ce634/sold
