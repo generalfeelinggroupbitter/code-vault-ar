@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579591 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579607 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116415,9 +116415,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-21 at $50
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Tapu Koko #007
-`tapu-koko-japanese-ash-vs-team-rocket-deck-kit-7` · checked 2026-12-24 · https://alt.xyz/itm/da195260-ef5a-45d6-b9db-53b73224c8d2/sold
+`tapu-koko-japanese-ash-vs-team-rocket-deck-kit-7` · checked 2026-12-25 · https://alt.xyz/itm/da195260-ef5a-45d6-b9db-53b73224c8d2/sold, https://alt.xyz/itm/747d5b1d-429c-4b89-a725-861787280ef5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $80
+- **PSA 10**: 12 sales, newest 2026-11-19 at $80
+- **PSA 9**: 3 sales, newest 2026-10-25 at $29
+- **CGC Pristine 10**: 3 sales, newest 2026-11-01 at $26
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Team Rocket's Mimikyu Gx #010
 `team-rockets-mimikyu-gx-japanese-ash-vs-rocket-deck-kit-10` · checked 2026-12-24 · https://alt.xyz/itm/81c7188d-725d-46ec-84b7-a9a0590bb1df/sold, https://alt.xyz/itm/c0f0a4ee-932c-4559-bf30-c6d402d54cae/sold

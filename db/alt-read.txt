@@ -14050,3 +14050,4 @@ mareanie-japanese-ash-vs-team-rocket-deck-kit-2 | ONEREAD-DONE | 2026-12-25 | re
 manectric-ex-best-34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades
 noctowl-u-to-have-seen-battle-rainbow-44 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
 salandit-japanese-ash-vs-team-rocket-deck-kit-9 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 4 grades
+tapu-koko-japanese-ash-vs-team-rocket-deck-kit-7 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 7 grades
