@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576185 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576196 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115126,9 +115126,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-23 at $70
 
 ## 2017 Pokémon All Star Playing Cards Joker Arceus
-`arceus-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/36d33aa6-2fd8-443c-9b25-9196bcd4e2ce/sold
+`arceus-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/36d33aa6-2fd8-443c-9b25-9196bcd4e2ce/sold, https://alt.xyz/itm/cbaac227-5fa4-4970-ad5d-871fd533a9a8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $170
+- **PSA 10**: 9 sales, newest 2026-10-08 at $170
+- **PSA 9**: 2 sales, newest 2026-11-30 at $12
+- **PSA 8**: 1 sale, newest 2026-09-27 at $21
+- **PSA 6**: 1 sale, newest 2026-05-17 at $9
 
 ## 2017 Pokémon All Star Playing Cards Three of Diamonds Torchic
 `torchic-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/fa3c39e3-69be-4ce0-a067-8629a8d3ed52/sold
