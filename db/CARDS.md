@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570775 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570877 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117372,9 +117372,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-20 at $135
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Toys R US Cosmos Holo Jangmo-O #75
-`jangmo-o-crimson-invasion-cosmos-holo-75` · checked 2026-12-24 · https://alt.xyz/itm/2e3bc9cc-03ae-461f-9c22-7799286dd9fc/sold
+`jangmo-o-crimson-invasion-cosmos-holo-75` · checked 2026-12-25 · https://alt.xyz/itm/2e3bc9cc-03ae-461f-9c22-7799286dd9fc/sold, https://alt.xyz/itm/87021b20-21df-43b3-b045-5ebaba10c670/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $375
+- **PSA 10**: 2 sales, newest 2026-07-05 at $1,136
+- **PSA 9**: 16 sales, newest 2026-11-23 at $375
+- **PSA 8**: 15 sales, newest 2026-08-08 at $30
+- **PSA 6**: 3 sales, newest 2026-06-04 at $8
+- **CGC 9**: 7 sales, newest 2026-11-26 at $29
+- **CGC 8.5**: 13 sales, newest 2026-12-14 at $24
+- **CGC 8**: 5 sales, newest 2026-12-21 at $30
+- **Factory Sealed**: 2 sales, newest 2026-11-05 at $29
 
 ## 2017 Pokémon Sun and Moon Decidueye Gx #12
 `decidueye-gx-12` · checked 2026-12-24 · https://alt.xyz/itm/020f10d6-bad8-4c67-98cb-59c2645d2b56/sold
@@ -120314,11 +120321,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-11 at $260
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Team Rocket's Harassment #026
-`team-rockets-harassment-japanese-ash-vs-rocket-deck-kit-26` · checked 2026-12-24 · https://alt.xyz/itm/54b3d0d9-a229-4f21-aba7-3f31c4d80b36/sold
+`team-rockets-harassment-japanese-ash-vs-rocket-deck-kit-26` · checked 2026-12-25 · https://alt.xyz/itm/54b3d0d9-a229-4f21-aba7-3f31c4d80b36/sold, https://alt.xyz/itm/b625cd28-29e7-4b9f-9ce6-628265ec90eb/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $296
-- **PSA 9**: 3 sales, newest 2026-11-28 at $90
-- **PSA 8**: 1 sale, newest 2026-10-18 at $79
+- **PSA 10**: 15 sales, newest 2026-12-23 at $384
+- **PSA 9**: 16 sales, newest 2026-11-28 at $90
+- **PSA 8**: 7 sales, newest 2026-10-18 at $79
+- **PSA 7**: 1 sale, newest 2025-08-06 at $100
+- **CGC 10**: 2 sales, newest 2025-10-07 at $140
+- **CGC 9**: 3 sales, newest 2026-08-23 at $59
+- **CGC 8**: 1 sale, newest 2026-01-18 at $11
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $28
+- **CGC Pristine 10**: 4 sales, newest 2025-11-04 at $455
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Wobbuffet #008
 `wobbuffet-japanese-ash-vs-team-rocket-deck-kit-8` · checked 2026-12-24 · https://alt.xyz/itm/7d8e97f3-2976-4e2e-8642-4b2c5226c710/sold
