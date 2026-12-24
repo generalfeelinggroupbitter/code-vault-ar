@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567495 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567554 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116827,9 +116827,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-25 at $14
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Tapu Fini Gx #133
-`tapu-fini-gx-burning-shadows-133` · checked 2026-12-24 · https://alt.xyz/itm/21a63b1b-8c7b-47db-b915-1c534e54c036/sold
+`tapu-fini-gx-burning-shadows-133` · checked 2026-12-25 · https://alt.xyz/itm/21a63b1b-8c7b-47db-b915-1c534e54c036/sold, https://alt.xyz/itm/723fadd1-4533-4d8c-be67-d95b8e49c2a5/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $590
+- **PSA 10**: 16 sales, newest 2026-12-20 at $590
+- **PSA 9**: 15 sales, newest 2026-10-15 at $25
+- **PSA 8**: 16 sales, newest 2026-05-19 at $25
+- **PSA 7**: 2 sales, newest 2026-10-16 at $16
+- **PSA 6**: 2 sales, newest 2025-02-26 at $14
+- **CGC 9.5**: 1 sale, newest 2026-06-26 at $19
+- **CGC 9**: 1 sale, newest 2026-07-10 at $28
+- **CGC 8.5**: 6 sales, newest 2026-10-18 at $18
+- **CGC 8**: 1 sale, newest 2025-07-29 at $3
+- **BGS 8.5**: 1 sale, newest 2025-04-12 at $21
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Toys R US Cosmos Holo Stufful #110
 `stufful-burning-shadows-cosmos-holo-110` · checked 2026-12-24 · https://alt.xyz/itm/5b1863fe-26ef-4d95-97e4-52a99ad13ce8/sold
