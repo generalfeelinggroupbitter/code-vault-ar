@@ -13911,3 +13911,5 @@ pikachu-high-class-pack-gx-battle-boost-28 | ONEREAD-DONE | 2026-12-25 | replace
 vikavolt-gx-guardians-rising-152 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
 pikachu-japanese-best-of-29 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
 jolteon-ex-japanese-best-of-32 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
+entei-gx-japanese-shining-legends-enhanced-expansion-pack-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 11 grades
+aegislash-ex-best-179 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 10 grades

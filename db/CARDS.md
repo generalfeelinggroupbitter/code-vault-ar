@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574454 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574515 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114636,9 +114636,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $349
 
 ## 2017 Best Pokémon the of XY Aegislash Ex #179
-`aegislash-ex-best-179` · checked 2026-12-24 · https://alt.xyz/itm/d3871923-9048-4f2d-86a5-931eb56ccf33/sold
+`aegislash-ex-best-179` · checked 2026-12-25 · https://alt.xyz/itm/d3871923-9048-4f2d-86a5-931eb56ccf33/sold, https://alt.xyz/itm/92e9f046-9c89-4dcf-b4d6-70bdab27193d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $153
+- **PSA 10**: 16 sales, newest 2026-12-20 at $153
+- **PSA 9**: 13 sales, newest 2026-12-13 at $48
+- **CGC 9.5**: 1 sale, newest 2026-12-22 at $45
+- **CGC Pristine 10**: 5 sales, newest 2026-08-21 at $89
 
 ## 2017 Best Pokémon the of XY Bronzong Break #83
 `bronzong-break-best-83` · checked 2026-12-24 · https://alt.xyz/itm/2694b654-0b16-4bc2-b090-7e9bba7a8eb2/sold
@@ -119049,9 +119052,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-12-10 at $103
 
 ## 2017 Pokémon Sun and Moon Shining Legends Enhanced Expansion Pack Japanese Super Rare Entei Gx #73
-`entei-gx-japanese-shining-legends-enhanced-expansion-pack-73` · checked 2026-12-24 · https://alt.xyz/itm/a3fc28f4-a8d0-4d2c-b632-4423243644b7/sold
+`entei-gx-japanese-shining-legends-enhanced-expansion-pack-73` · checked 2026-12-25 · https://alt.xyz/itm/a3fc28f4-a8d0-4d2c-b632-4423243644b7/sold, https://alt.xyz/itm/d154fbd6-c321-4e6c-9df3-4582238fea28/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-21 at $224
+- **PSA 10**: 14 sales, newest 2026-12-21 at $224
+- **PSA 9**: 9 sales, newest 2026-07-30 at $53
+- **CGC 10**: 4 sales, newest 2026-12-06 at $35
+- **CGC 9.5**: 1 sale, newest 2024-01-12 at $20
+- **CGC 9**: 1 sale, newest 2024-08-21 at $13
+- **CGC 6.5**: 1 sale, newest 2025-09-21 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-08-23 at $62
 
 ## 2017 Pokémon Sun and Moon Shining Legends Entei Gx #10
 `entei-gx-shining-legends-10` · checked 2026-12-25 · https://alt.xyz/itm/ff9809e0-43df-4729-961f-19ab4ea666eb/sold, https://alt.xyz/itm/bedded28-ab98-4146-b4e2-93ca994ae7a5/sold
