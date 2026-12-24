@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553547 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553603 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102913,10 +102913,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-18 at $31
 
 ## 2016 Awakening Psychic King - Xy10 - Japanese 1st Edition Delphox Break #012
-`delphox-break-japanese-awakening-psychic-king-xy10-1st-edition-12` · checked 2026-12-24 · https://alt.xyz/itm/a0004ded-0cbf-423f-81f1-73b06f41e101/sold
+`delphox-break-japanese-awakening-psychic-king-xy10-1st-edition-12` · checked 2026-12-24 · https://alt.xyz/itm/a0004ded-0cbf-423f-81f1-73b06f41e101/sold, https://alt.xyz/itm/f7582037-1e43-4d12-9dd7-24dc96d9d339/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-06 at $105
-- **PSA 9**: 1 sale, newest 2026-10-01 at $53
+- **PSA 10**: 12 sales, newest 2026-10-17 at $79
+- **PSA 9**: 2 sales, newest 2026-10-01 at $53
+- **CGC 10**: 1 sale, newest 2026-07-31 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $60
 
 ## 2016 Awakening Psychic King - Xy10 Japanese 1st Edition M Alakazam Ex #24
 `m-alakazam-ex-japanese-awakening-psychic-king-xy10-1st-edition-24` · checked 2026-12-23 · https://alt.xyz/itm/7619c144-3f68-4a66-83a6-9ad5c4a8f60a/sold, https://alt.xyz/itm/64d55859-ff45-4a73-b238-2653e162ff35/sold
@@ -106332,9 +106334,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-02 at $99
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese M Venusaur Ex #2
-`m-venusaur-ex-japanese-20th-anniversary-collection-2` · checked 2026-12-24 · https://alt.xyz/itm/2158ca5f-dd25-4f5f-85ee-f68dde64c5ec/sold
+`m-venusaur-ex-japanese-20th-anniversary-collection-2` · checked 2026-12-24 · https://alt.xyz/itm/2158ca5f-dd25-4f5f-85ee-f68dde64c5ec/sold, https://alt.xyz/itm/b36e0113-5b07-46f9-a987-6eb647bf84c5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $53
+- **PSA 10**: 13 sales, newest 2026-11-22 at $53
+- **PSA 9**: 14 sales, newest 2026-12-22 at $28
+- **CGC 10**: 6 sales, newest 2026-11-08 at $26
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $16
+- **CGC 8.5**: 1 sale, newest 2024-12-22 at $14
+- **BGS 9.5**: 1 sale, newest 2026-03-01 at $42
+- **BGS Black Label 10**: 2 sales, newest 2026-04-05 at $660
+- **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $44
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Machamp Break #58
 `machamp-break-japanese-20th-anniversary-collection-58` · checked 2026-12-23 · https://alt.xyz/itm/4ace0853-5bee-40dc-9dec-02de7d0e8738/sold, https://alt.xyz/itm/0c36120f-95c5-43c0-aaa4-ea44f4353600/sold

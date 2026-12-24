@@ -13508,3 +13508,5 @@ wigglytuff-japanese-awakening-psychic-king-1st-edition-53 | ONEREAD-DONE | 2026-
 poliwrath-japanese-20th-anniversary-collection-1st-edition-25 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 21 grades
 gyarados-japanese-starter-pack-16 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 4 grades
 diancie-japanese-break-collection-1st-edition-27 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 19 grades
+delphox-break-japanese-awakening-psychic-king-xy10-1st-edition-12 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 9 grades
+m-venusaur-ex-japanese-20th-anniversary-collection-2 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 14 grades
