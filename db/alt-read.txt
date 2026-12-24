@@ -13676,3 +13676,5 @@ sylveon-gx-guardians-rising-158 | ONEREAD-DONE | 2026-12-24 | replaced 32 sales 
 drampa-star-guardians-rising-promo-staff-prerelease-sm21 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 13 grades
 psyduck-reverse-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
 gyarados-burning-shadows-holo-33 | ONEREAD-DONE | 2026-12-24 | replaced 7 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 26 grades
+gyarados-gx-crimson-invasion-112 | ONEREAD-DONE | 2026-12-24 | replaced 44 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 34 grades
+shining-ho-oh-star-legends-promo-holo-sm70 | ONEREAD-DONE | 2026-12-24 | replaced 59 sales (last 12 months + Alt's span per grade) with 249 from Alt; pop 39 grades
