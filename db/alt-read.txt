@@ -13614,3 +13614,5 @@ poncho-wearing-eevee-japanese-promo-142 | ONEREAD-DONE | 2026-12-24 | replaced 3
 lucario-star-crimson-invasion-three-pack-blisters-promo-holo-sm54 | ONEREAD-DONE | 2026-12-24 | replaced 8 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 20 grades
 poncho-wearing-eevee-japanese-promo-138 | ONEREAD-DONE | 2026-12-24 | replaced 26 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 27 grades
 pikachu-shining-legends-21-kanto-5-tin-exclusive-cosmos-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 22 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 13 grades
+poncho-wearing-eevee-japanese-mega-campaign-143 | ONEREAD-DONE | 2026-12-24 | replaced 34 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 30 grades
+lugia-japanese-best-of-reverse-holo-102 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades

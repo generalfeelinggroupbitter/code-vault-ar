@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559035 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559139 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116503,15 +116503,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-21 at $165
 
 ## 2017 Pokémon Sun and Moon Eevee Mega Campaign Japanese Poncho Wearing Eevee #143SMP
-`poncho-wearing-eevee-japanese-mega-campaign-143` · checked 2026-12-24 · https://alt.xyz/itm/c0cf8c14-9ce6-448b-baa9-49cc9beec4fe/sold
+`poncho-wearing-eevee-japanese-mega-campaign-143` · checked 2026-12-24 · https://alt.xyz/itm/c0cf8c14-9ce6-448b-baa9-49cc9beec4fe/sold, https://alt.xyz/itm/b37e4a3e-0314-4695-8a80-27cb79d091f8/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $2,460
-- **PSA 9**: 11 sales, newest 2026-12-05 at $1,100
-- **PSA 7**: 1 sale, newest 2026-11-21 at $625
-- **PSA 5**: 1 sale, newest 2026-10-04 at $360
-- **CGC 10**: 2 sales, newest 2026-10-27 at $960
-- **CGC 9**: 1 sale, newest 2026-10-20 at $850
-- **BGS 9**: 2 sales, newest 2026-11-11 at $880
+- **PSA 9**: 14 sales, newest 2026-12-05 at $1,100
+- **PSA 8**: 14 sales, newest 2026-09-10 at $671
+- **PSA 7**: 10 sales, newest 2026-11-21 at $625
+- **PSA 6**: 7 sales, newest 2026-09-17 at $460
+- **PSA 5**: 3 sales, newest 2026-10-04 at $360
+- **PSA 2**: 1 sale, newest 2025-10-14 at $427
+- **CGC 10**: 10 sales, newest 2026-10-27 at $960
+- **CGC 9**: 4 sales, newest 2026-10-20 at $850
+- **CGC 7**: 2 sales, newest 2026-05-24 at $420
+- **BGS 10**: 1 sale, newest 2025-12-21 at $1,491
+- **BGS 9.5**: 6 sales, newest 2025-11-20 at $588
+- **BGS 9**: 3 sales, newest 2026-11-11 at $880
+- **CGC Authentic**: 1 sale, newest 2026-08-30 at $528
+- **CGC Pristine 10**: 5 sales, newest 2026-11-05 at $1,476
+- **PSA Authentic**: 1 sale, newest 2023-08-06 at $810
 
 ## 2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Alolan Sandshrew #011
 `alolan-sandshrew-japanese-enhanced-facing-a-new-trial-11` · checked 2026-12-24 · https://alt.xyz/itm/6874bf26-0586-438a-9e2c-a409619c2177/sold
@@ -117988,10 +117997,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-14 at $210
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Lugia #102
-`lugia-japanese-best-of-reverse-holo-102` · checked 2026-12-24 · https://alt.xyz/itm/7693262a-ae78-4095-ad2e-abe9a0213032/sold
+`lugia-japanese-best-of-reverse-holo-102` · checked 2026-12-24 · https://alt.xyz/itm/7693262a-ae78-4095-ad2e-abe9a0213032/sold, https://alt.xyz/itm/66be2b6b-e0b3-4957-846c-40927e1a2f23/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-16 at $1,375
-- **PSA 9**: 2 sales, newest 2026-11-07 at $550
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,375
+- **PSA 9**: 16 sales, newest 2026-11-07 at $550
+- **PSA 8**: 8 sales, newest 2026-03-24 at $160
+- **PSA 7**: 1 sale, newest 2026-07-11 at $158
+- **PSA 3**: 1 sale, newest 2025-09-15 at $98
+- **CGC 8**: 1 sale, newest 2026-08-18 at $387
+- **BGS 10**: 4 sales, newest 2026-01-08 at $540
+- **BGS 9.5**: 1 sale, newest 2025-02-09 at $296
+- **BGS Black Label 10**: 1 sale, newest 2026-06-17 at $7,320
+- **CGC Pristine 10**: 2 sales, newest 2026-06-18 at $2,000
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Zubat #037
 `zubat-japanese-best-of-reverse-holo-37` · checked 2026-12-24 · https://alt.xyz/itm/538ecae7-7fc2-4ca4-8e07-f2465022e632/sold
