@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569356 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569441 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114729,10 +114729,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-15 at $110
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Trubbish #049
-`trubbish-japanese-best-reverse-holo-49` · checked 2026-12-24 · https://alt.xyz/itm/64e38b60-f5ec-4a02-8998-337ce21d7f0b/sold
+`trubbish-japanese-best-reverse-holo-49` · checked 2026-12-25 · https://alt.xyz/itm/64e38b60-f5ec-4a02-8998-337ce21d7f0b/sold, https://alt.xyz/itm/6c4a10a5-3ca9-42c1-a2ab-53ebf51a4127/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $475
-- **PSA 9**: 1 sale, newest 2026-10-22 at $110
+- **PSA 10**: 10 sales, newest 2026-10-12 at $475
+- **PSA 9**: 6 sales, newest 2026-10-22 at $110
+- **CGC 10**: 2 sales, newest 2026-03-21 at $40
+- **CGC Pristine 10**: 3 sales, newest 2026-08-07 at $350
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Unown #046
 `unown-japanese-best-reverse-holo-46` · checked 2026-12-24 · https://alt.xyz/itm/e0a32092-5e8d-4856-9b0a-1c9ede443e52/sold
@@ -118775,10 +118777,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-09-10 at $27
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Zekrom #35
-`zekrom-shining-legends-holo-35` · checked 2026-12-24 · https://alt.xyz/itm/8c6d8d31-4542-4fd9-8081-9f6a8c4c9dd3/sold
+`zekrom-shining-legends-holo-35` · checked 2026-12-25 · https://alt.xyz/itm/8c6d8d31-4542-4fd9-8081-9f6a8c4c9dd3/sold, https://alt.xyz/itm/c30f174b-6576-4df3-80e9-b0c734887bd2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-06 at $475
-- **PSA 9**: 2 sales, newest 2026-11-08 at $50
+- **PSA 10**: 16 sales, newest 2026-11-06 at $475
+- **PSA 9**: 16 sales, newest 2026-12-19 at $16
+- **PSA 8**: 15 sales, newest 2026-11-13 at $22
+- **PSA 7**: 2 sales, newest 2026-08-02 at $14
+- **CGC 10**: 10 sales, newest 2026-12-06 at $16
+- **CGC 9**: 3 sales, newest 2026-10-25 at $13
+- **CGC 8.5**: 8 sales, newest 2026-11-10 at $7
+- **CGC Authentic**: 1 sale, newest 2026-07-31 at $5
+- **CGC Pristine 10**: 1 sale, newest 2024-09-06 at $40
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Mewtwo Gx #82
 `mewtwo-gx-japanese-shining-legends-holo-82` · checked 2026-12-24 · https://alt.xyz/itm/c0272c25-1291-481f-a4b2-7c692c261891/sold, https://alt.xyz/itm/e7558fc8-b352-47d7-9e0d-8ebb1ad75a71/sold
