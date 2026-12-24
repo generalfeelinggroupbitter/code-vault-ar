@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553237 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553280 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103330,9 +103330,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-23 at $51
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese October Deerling
-`deerling-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/56375c25-99d1-4c3d-8b9a-a4eb410e7e7e/sold
+`deerling-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/56375c25-99d1-4c3d-8b9a-a4eb410e7e7e/sold, https://alt.xyz/itm/3f0dd384-3b7e-4bf1-bb61-c0f0b1fb7161/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $83
+- **PSA 10**: 16 sales, newest 2026-11-29 at $83
+- **PSA 9**: 11 sales, newest 2026-08-16 at $22
+- **PSA 8**: 2 sales, newest 2026-10-08 at $42
+- **CGC 10**: 1 sale, newest 2026-08-30 at $17
+- **CGC 8**: 1 sale, newest 2025-08-24 at $7
+- **CGC Pristine 10**: 7 sales, newest 2026-11-08 at $37
 
 ## 2016 Mythical & Legendary Dream Shine Collection - Cp5 Japanese 1st Edition Keldeo #14
 `keldeo-japanese-mythical-legendary-dream-shine-collection-cp5-1st-edition-14` · checked 2026-12-23 · https://alt.xyz/itm/d081bedc-acfd-4971-a109-386dee582708/sold, https://alt.xyz/itm/810ad628-2471-4f87-82f2-53ee940d53d9/sold
@@ -103997,9 +104002,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-12-18 at $41
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Persian #45
-`persian-japanese-cruel-traitor-1st-edition-45` · checked 2026-12-24 · https://alt.xyz/itm/6d161e31-ecc2-43e3-9ecd-f5f57db5bac9/sold
+`persian-japanese-cruel-traitor-1st-edition-45` · checked 2026-12-24 · https://alt.xyz/itm/6d161e31-ecc2-43e3-9ecd-f5f57db5bac9/sold, https://alt.xyz/itm/b77ecd4f-44fa-4227-b3d2-15573a41709e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $108
+- **PSA 10**: 5 sales, newest 2026-10-13 at $108
+- **CGC Pristine 10**: 5 sales, newest 2026-07-02 at $38
 
 ## 2016 Pokémon Cruel Traitor 1st Edition Japanese Yveltal Break #34
 `yveltal-break-japanese-cruel-traitor-1st-edition-34` · checked 2026-12-23 · https://alt.xyz/itm/25cfea41-a3f4-473a-9967-83ab7fff9dad/sold, https://alt.xyz/itm/ea892a1d-1c1d-49ac-8054-8147a4e31759/sold
