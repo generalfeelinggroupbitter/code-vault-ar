@@ -13610,3 +13610,5 @@ mimikyu-star-promo-cosmos-holo-sm29 | ONEREAD-DONE | 2026-12-24 | replaced 9 sal
 gengar-crimson-invasion-reverse-holo-38 | ONEREAD-DONE | 2026-12-24 | replaced 25 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 25 grades
 pikachu-japanese-champions-league-68 | ONEREAD-DONE | 2026-12-24 | replaced 15 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 23 grades
 poncho-wearing-eevee-japanese-mega-campaign-promo-139 | ONEREAD-DONE | 2026-12-24 | replaced 25 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 24 grades
+poncho-wearing-eevee-japanese-promo-142 | ONEREAD-DONE | 2026-12-24 | replaced 33 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 29 grades
+lucario-star-crimson-invasion-three-pack-blisters-promo-holo-sm54 | ONEREAD-DONE | 2026-12-24 | replaced 8 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 20 grades

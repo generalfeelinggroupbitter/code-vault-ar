@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 558774 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 558915 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115682,11 +115682,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-12 at $74
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Crimson Invasion Three Pack Blisters Holo Lucario #SM54
-`lucario-star-crimson-invasion-three-pack-blisters-promo-holo-sm54` · checked 2026-12-24 · https://alt.xyz/itm/a1d77294-7b2a-4179-a6e1-3d4ab0df4534/sold
+`lucario-star-crimson-invasion-three-pack-blisters-promo-holo-sm54` · checked 2026-12-24 · https://alt.xyz/itm/a1d77294-7b2a-4179-a6e1-3d4ab0df4534/sold, https://alt.xyz/itm/d719da73-6894-40ce-8153-43f165a95d84/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-17 at $4,000
-- **PSA 9**: 6 sales, newest 2026-12-13 at $100
-- **CGC 10**: 1 sale, newest 2026-12-18 at $135
+- **PSA 10**: 15 sales, newest 2026-12-17 at $4,000
+- **PSA 9**: 15 sales, newest 2026-12-13 at $100
+- **PSA 8**: 15 sales, newest 2026-10-28 at $32
+- **PSA 7**: 7 sales, newest 2026-11-03 at $25
+- **PSA 6**: 6 sales, newest 2026-12-20 at $13
+- **CGC 10**: 8 sales, newest 2026-12-22 at $180
+- **CGC 9.5**: 3 sales, newest 2026-12-04 at $40
+- **CGC 9**: 16 sales, newest 2026-12-19 at $13
+- **CGC 8.5**: 7 sales, newest 2026-12-13 at $8
+- **CGC 8**: 1 sale, newest 2026-01-01 at $11
+- **CGC 7**: 2 sales, newest 2025-02-08 at $3
+- **BGS 8.5**: 3 sales, newest 2023-04-02 at $6
+- **CGC 6.5**: 1 sale, newest 2026-06-30 at $14
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $7
+- **CGC Authentic**: 5 sales, newest 2026-10-02 at $5
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Guardians Rising Prerelease Staff Drampa #SM21
 `drampa-star-guardians-rising-promo-staff-prerelease-sm21` · checked 2026-12-24 · https://alt.xyz/itm/b3bd2295-cfef-4ed2-9756-4604866accaa/sold
@@ -117095,15 +117107,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-02-28 at $1,795
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Eevee Mega Campaign Poncho Wearing Eevee #142
-`poncho-wearing-eevee-japanese-promo-142` · checked 2026-12-24 · https://alt.xyz/itm/076af44a-ab6c-42af-b8ea-ea7eeabe53a8/sold
+`poncho-wearing-eevee-japanese-promo-142` · checked 2026-12-24 · https://alt.xyz/itm/076af44a-ab6c-42af-b8ea-ea7eeabe53a8/sold, https://alt.xyz/itm/fd25b808-4a7a-43a2-a063-bb8f2c554acc/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $3,100
-- **PSA 9**: 11 sales, newest 2026-12-08 at $850
-- **PSA 7**: 2 sales, newest 2026-11-29 at $875
-- **PSA 4**: 1 sale, newest 2026-11-08 at $670
-- **PSA 3**: 1 sale, newest 2026-12-08 at $360
+- **PSA 9**: 16 sales, newest 2026-12-08 at $850
+- **PSA 8**: 15 sales, newest 2026-07-16 at $800
+- **PSA 7**: 5 sales, newest 2026-11-29 at $875
+- **PSA 5**: 1 sale, newest 2024-02-03 at $76
+- **PSA 4**: 2 sales, newest 2026-11-08 at $670
+- **PSA 3**: 3 sales, newest 2026-12-08 at $360
 - **PSA 1**: 1 sale, newest 2026-12-20 at $419
-- **BGS 9.5**: 1 sale, newest 2026-11-14 at $872
+- **CGC 10**: 7 sales, newest 2026-05-12 at $1,050
+- **CGC 9.5**: 2 sales, newest 2026-04-27 at $930
+- **CGC 9**: 1 sale, newest 2025-05-16 at $400
+- **CGC 8.5**: 1 sale, newest 2026-05-04 at $655
+- **BGS 9.5**: 3 sales, newest 2026-11-14 at $872
+- **BGS 9**: 1 sale, newest 2023-05-02 at $178
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $492
+- **CGC Pristine 10**: 1 sale, newest 2026-07-27 at $2,050
+- **Factory Sealed**: 1 sale, newest 2026-11-01 at $1,300
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Eevee Mega Campaign Poncho Wearing Eevee #144SMP
 `poncho-wearing-eevee-japanese-promo-144` · checked 2026-12-24 · https://alt.xyz/itm/c854b5a7-238c-40f7-819c-d76dee8b24f1/sold, https://alt.xyz/itm/eaddca60-b279-4077-80e8-784a773f477f/sold
