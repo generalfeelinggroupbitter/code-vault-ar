@@ -1,0 +1,43 @@
+{
+ "id": "vulpix-japanese-bandai-carddass-quest-collection-stickers-37",
+ "name": "2018 Bandai Carddass Pokémon Quest Collection Stickers Japanese Vulpix #37",
+ "game": "pokemon",
+ "match": [
+  "VULPIX",
+  "BANDAI CARDDASS QUEST COLLECTION STICKERS",
+  "37"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "CGC 9",
+   "usd": 115,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "CGC 10",
+   "usd": 186,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0278b0d0-2f99-496d-bf32-287f058c07c9/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

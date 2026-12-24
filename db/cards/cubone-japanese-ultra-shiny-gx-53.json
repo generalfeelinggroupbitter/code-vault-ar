@@ -1,0 +1,37 @@
+{
+ "id": "cubone-japanese-ultra-shiny-gx-53",
+ "name": "2018 Pokémon Japanese Sun & Moon Ultra Shiny Gx Cubone #53",
+ "game": "pokemon",
+ "match": [
+  "CUBONE",
+  "ULTRA SHINY GX",
+  "53"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/64b4fa39-ead6-4ec4-be72-c28530f85a91/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

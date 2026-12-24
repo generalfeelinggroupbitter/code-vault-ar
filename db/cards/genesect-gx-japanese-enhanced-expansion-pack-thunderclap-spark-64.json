@@ -1,0 +1,37 @@
+{
+ "id": "genesect-gx-japanese-enhanced-expansion-pack-thunderclap-spark-64",
+ "name": "2018 Pokémon Sun and Moon Enhanced Expansion Pack Thunderclap Spark Japanese Genesect Gx #064",
+ "game": "pokemon",
+ "match": [
+  "GENESECT GX",
+  "ENHANCED EXPANSION PACK THUNDERCLAP SPARK",
+  "64"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 57,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 88,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/06119788-d693-4285-b5a8-b3b41d9bce4d/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

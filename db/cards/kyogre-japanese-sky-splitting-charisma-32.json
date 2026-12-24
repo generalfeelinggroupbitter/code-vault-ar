@@ -1,0 +1,43 @@
+{
+ "id": "kyogre-japanese-sky-splitting-charisma-32",
+ "name": "2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Kyogre #032",
+ "game": "pokemon",
+ "match": [
+  "KYOGRE",
+  "SKY SPLITTING CHARISMA",
+  "32"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4241a641-bb25-4c86-ad56-2237dc427ecd/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

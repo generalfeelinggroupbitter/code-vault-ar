@@ -1,0 +1,39 @@
+{
+ "id": "rowlet-daiichi-pan-december-2018-promotion-292",
+ "name": "2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Rowlet #292SMP",
+ "game": "pokemon",
+ "match": [
+  "ROWLET",
+  "DAIICHI PAN DECEMBER 2018 PROMOTION",
+  "292SMP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 59,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d23fb314-12c3-4b16-ab0b-336faaa7d549/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

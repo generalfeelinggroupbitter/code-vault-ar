@@ -1,0 +1,39 @@
+{
+ "id": "jirachi-celestial-storm-reverse-holo-97",
+ "name": "2018 Pokémon Sun and Moon Celestial Storm Reverse Holo Jirachi #97",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI",
+  "CELESTIAL STORM",
+  "97"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8.5",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "CGC 9",
+   "usd": 163,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/91a164b7-3924-490a-9d7a-65c61608fb58/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

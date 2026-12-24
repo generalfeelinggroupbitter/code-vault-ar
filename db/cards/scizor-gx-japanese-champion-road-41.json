@@ -1,0 +1,43 @@
+{
+ "id": "scizor-gx-japanese-champion-road-41",
+ "name": "2018 Pokémon Sun and Moon Champion Road Japanese Scizor Gx #041",
+ "game": "pokemon",
+ "match": [
+  "SCIZOR GX",
+  "CHAMPION ROAD",
+  "41"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 147,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5faf5739-7d4d-4094-be70-d8d2346d820a/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

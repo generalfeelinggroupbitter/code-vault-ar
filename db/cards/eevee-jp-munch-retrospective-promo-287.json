@@ -1,0 +1,43 @@
+{
+ "id": "eevee-jp-munch-retrospective-promo-287",
+ "name": "2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Eevee/(Munch: Retrospective Exhibit Collaboration X Tokyo Metropolitan Art Museum) #287SMP",
+ "game": "pokemon",
+ "match": [
+  "EEVEE MUNCH RETROSPECTIVE EXHIBIT COLLABORATION X TOKYO METROPOLITAN ART MUSEUM",
+  "CARD GAME P",
+  "287SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "BGS 9.5",
+   "usd": 1653,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "BGS 9.5",
+   "usd": 1350,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "BGS 9.5",
+   "usd": 2313,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b6f02c2c-2273-4102-b1b0-9a16f6cdae0e/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

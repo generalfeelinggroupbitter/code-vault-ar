@@ -1,0 +1,39 @@
+{
+ "id": "dawn-wings-necrozma-gx-ultra-prism-143",
+ "name": "2018 Pokémon Sun and Moon Ultra Prism Full Art Dawn Wings Necrozma Gx #143",
+ "game": "pokemon",
+ "match": [
+  "DAWN WINGS NECROZMA GX",
+  "ULTRA PRISM",
+  "143"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "CGC 10",
+   "usd": 60,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 9",
+   "usd": 74,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/94ea2f90-2954-4a4c-852d-d37084106dde/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

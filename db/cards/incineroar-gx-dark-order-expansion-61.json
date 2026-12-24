@@ -1,0 +1,39 @@
+{
+ "id": "incineroar-gx-dark-order-expansion-61",
+ "name": "2018 Pokémon Sun and Moon Dark Order Expansion Incineroar Gx #61",
+ "game": "pokemon",
+ "match": [
+  "INCINEROAR GX",
+  "DARK ORDER EXPANSION",
+  "61"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/81e6cda7-4d7b-4850-849c-f527b154c5f2/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

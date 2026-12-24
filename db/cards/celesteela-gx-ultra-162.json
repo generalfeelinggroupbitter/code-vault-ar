@@ -1,0 +1,39 @@
+{
+ "id": "celesteela-gx-ultra-162",
+ "name": "2018 Ultra Pokémon Sun and Moon Prism Celesteela Gx #162",
+ "game": "pokemon",
+ "match": [
+  "CELESTEELA GX",
+  "ULTRA",
+  "162"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 184,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7a4977d9-48aa-4436-8edb-e26aaf42e54a/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

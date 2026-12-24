@@ -1,0 +1,46 @@
+{
+ "id": "zygarde-gx-forbidden-light-holo-73",
+ "name": "2018 Forbidden Light English Ultra Rare Holo Zygarde Gx #73",
+ "game": "pokemon",
+ "match": [
+  "ZYGARDE GX",
+  "FORBIDDEN LIGHT",
+  "73"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 191,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 173,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 295,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2e5a29ae-28a6-464f-a221-05b56f3f7e5d/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

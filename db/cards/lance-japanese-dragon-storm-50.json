@@ -1,0 +1,37 @@
+{
+ "id": "lance-japanese-dragon-storm-50",
+ "name": "2018 Pokémon Dragon Storm Japanese Lance #50",
+ "game": "pokemon",
+ "match": [
+  "LANCE",
+  "DRAGON STORM",
+  "50"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 215,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/322c0103-c1e0-4227-aa99-f0c0b5d7c89d/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

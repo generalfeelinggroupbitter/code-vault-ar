@@ -1,0 +1,45 @@
+{
+ "id": "zapdos-star-promo-sm145",
+ "name": "2018 Pokémon Sm Black Star Promo Fall 2018 Collector Chest Zapdos #SM145",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "STAR",
+  "SM145"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "CGC 8",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 167,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0ca59920-23d1-459e-8b59-c1c51d8317bd/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

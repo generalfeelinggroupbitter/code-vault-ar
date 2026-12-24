@@ -1,0 +1,37 @@
+{
+ "id": "white-kyurem-japanese-strength-expansion-pack-thunderclap-spark-21",
+ "name": "2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Thunderclap Spark White Kyurem #21",
+ "game": "pokemon",
+ "match": [
+  "WHITE KYUREM",
+  "STRENGTH EXPANSION PACK THUNDERCLAP SPARK",
+  "21"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d3f9a8d6-b9cc-4ef0-af77-8ee3820a91f2/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

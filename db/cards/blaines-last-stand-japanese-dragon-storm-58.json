@@ -1,0 +1,49 @@
+{
+ "id": "blaines-last-stand-japanese-dragon-storm-58",
+ "name": "2018 Pokémon Dragon Storm Japanese Blaine's Last Stand #58",
+ "game": "pokemon",
+ "match": [
+  "BLAINES LAST STAND",
+  "DRAGON STORM",
+  "58"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "BGS 10",
+   "usd": 209,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "CGC 10",
+   "usd": 139,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 449,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "CGC 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/84756da3-0a84-45b9-b903-2f02f1499cb0/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

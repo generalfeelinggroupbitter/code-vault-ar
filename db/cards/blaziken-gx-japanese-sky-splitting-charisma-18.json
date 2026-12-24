@@ -1,0 +1,43 @@
+{
+ "id": "blaziken-gx-japanese-sky-splitting-charisma-18",
+ "name": "2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Blaziken Gx #018",
+ "game": "pokemon",
+ "match": [
+  "BLAZIKEN GX",
+  "SKY SPLITTING CHARISMA",
+  "18"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/073a08a8-5c0a-4a96-b842-f20d58151b82/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dusk-mane-necrozma-gx-japanese-ultra-shiny-86",
+ "name": "2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Dusk Mane Necrozma Gx #86",
+ "game": "pokemon",
+ "match": [
+  "DUSK MANE NECROZMA GX",
+  "ULTRA SHINY",
+  "86"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 144,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "BGS 9.5",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b06a2bea-8dda-4ec5-a08d-de176ec7b7c2/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

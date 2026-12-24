@@ -1,0 +1,38 @@
+{
+ "id": "unit-energy-170",
+ "name": "2018 Pokémon Sun and Moon Ultra Prism Secret Rare Unit Energy #170",
+ "game": "pokemon",
+ "match": [
+  "UNIT ENERGY",
+  "170"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "BGS 9.5",
+   "usd": 65,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7119ae5e-cd0d-4d59-b094-a1efd5e6f46e/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

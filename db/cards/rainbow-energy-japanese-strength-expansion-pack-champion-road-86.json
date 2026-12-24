@@ -1,0 +1,37 @@
+{
+ "id": "rainbow-energy-japanese-strength-expansion-pack-champion-road-86",
+ "name": "2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Rainbow Energy #86",
+ "game": "pokemon",
+ "match": [
+  "RAINBOW ENERGY",
+  "STRENGTH EXPANSION PACK CHAMPION ROAD",
+  "86"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 116,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 212,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7c119cd3-947c-4d8d-85bc-5c58b37851ba/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

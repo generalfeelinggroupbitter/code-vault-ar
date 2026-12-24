@@ -1,0 +1,43 @@
+{
+ "id": "underground-expedition-japanese-strength-expansion-pack-champion-road-73",
+ "name": "2018 Pokémon Sun and Moon Strength Expansion Pack Champion Road Japanese Underground Expedition #073",
+ "game": "pokemon",
+ "match": [
+  "UNDERGROUND EXPEDITION",
+  "STRENGTH EXPANSION PACK CHAMPION ROAD",
+  "73"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 205,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 286,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1c02ccb6-cf6a-4367-a45d-c8cd787c2052/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "virizion-gx-lost-thunder-34",
+ "name": "2018 Pokémon Sun and Moon Lost Thunder Virizion Gx #34",
+ "game": "pokemon",
+ "match": [
+  "VIRIZION GX",
+  "LOST THUNDER",
+  "34"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b977d048-825d-41f0-bf84-56568f953fcc/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

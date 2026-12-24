@@ -1,0 +1,37 @@
+{
+ "id": "evelyn-japanese-mooon-ultra-shiny-gx-159",
+ "name": "2018 Pokémon Sun and Mooon Ultra Shiny Gx Japanese Evelyn #159",
+ "game": "pokemon",
+ "match": [
+  "EVELYN",
+  "MOOON ULTRA SHINY GX",
+  "159"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 98,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/30230a6f-b1f0-42bf-a3bf-3ad8dadf3638/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

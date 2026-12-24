@@ -1,0 +1,39 @@
+{
+ "id": "shiftry-gx-celestial-storm-169",
+ "name": "2018 Pokémon Sun and Moon Celestial Storm Shiftry Gx #169",
+ "game": "pokemon",
+ "match": [
+  "SHIFTRY GX",
+  "CELESTIAL STORM",
+  "169"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 240,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/40baf260-5f1c-45ce-827c-81029e61c6c6/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

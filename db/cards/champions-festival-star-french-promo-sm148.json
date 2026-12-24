@@ -1,0 +1,39 @@
+{
+ "id": "champions-festival-star-french-promo-sm148",
+ "name": "2018 Pokémon Sun and Moon Black Star Promos French Champions Festival #SM148",
+ "game": "pokemon",
+ "match": [
+  "CHAMPIONS FESTIVAL",
+  "STAR FRENCH",
+  "SM148"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 8",
+   "usd": 159,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 8",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/34330bac-6cdc-46fe-9a4a-0cf0a09e68a3/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

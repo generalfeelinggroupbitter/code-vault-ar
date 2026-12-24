@@ -1,0 +1,43 @@
+{
+ "id": "alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-53",
+ "name": "2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Alolan Ninetales Gx #053",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN NINETALES GX",
+  "ENHANCED EXPANSION PACK FAIRY RISE",
+  "53"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 128,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 108,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2f8ccbc6-292d-436b-8e56-90791fa8b033/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

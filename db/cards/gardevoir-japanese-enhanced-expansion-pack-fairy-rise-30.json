@@ -1,0 +1,37 @@
+{
+ "id": "gardevoir-japanese-enhanced-expansion-pack-fairy-rise-30",
+ "name": "2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Gardevoir #030",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR",
+  "ENHANCED EXPANSION PACK FAIRY RISE",
+  "30"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3ce0d4dd-7e52-4c0b-97f8-01f628fabd62/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

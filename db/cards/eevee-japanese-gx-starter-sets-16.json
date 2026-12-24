@@ -1,0 +1,37 @@
+{
+ "id": "eevee-japanese-gx-starter-sets-16",
+ "name": "2018 Eevee Gx Starter Sets Japanese Eevee #16",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "GX STARTER SETS",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 83,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 83,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/045eedc6-6cbf-4c93-94b6-3e876388f876/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "zeraora-japanese-thunderclap-spark-holo-69",
+ "name": "2018 Thunderclap Spark Japanese Hyper Rare Holo Zeraora #69",
+ "game": "pokemon",
+ "match": [
+  "ZERAORA",
+  "THUNDERCLAP SPARK",
+  "69"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 235,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "CGC 10",
+   "usd": 96,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/707662d4-0638-429a-a1a1-da57510fe599/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

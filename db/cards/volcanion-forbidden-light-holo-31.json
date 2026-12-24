@@ -1,0 +1,40 @@
+{
+ "id": "volcanion-forbidden-light-holo-31",
+ "name": "2018 Forbidden Light English Holo Volcanion #31",
+ "game": "pokemon",
+ "match": [
+  "VOLCANION",
+  "FORBIDDEN LIGHT",
+  "31"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 8",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7e1d9cd7-d430-4d02-8549-3c4355537c50/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "suicune-japanese-enhanced-expansion-pack-thunderclap-spark-holo-18",
+ "name": "2018 Pokémon Sun and Moon Enhanced Expansion Pack Thunderclap Spark Japanese Holo Suicune #18",
+ "game": "pokemon",
+ "match": [
+  "SUICUNE",
+  "ENHANCED EXPANSION PACK THUNDERCLAP SPARK",
+  "18"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 124,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7c536e58-61a0-415f-a415-88c7d40b25b6/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

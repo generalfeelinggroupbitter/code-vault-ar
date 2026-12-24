@@ -1,0 +1,37 @@
+{
+ "id": "froakie-japanese-gx-ultra-shiny-high-class-expansion-reverse-holo-31",
+ "name": "2018 Pokémon Sun and Moon Gx Ultra Shiny High-Class Expansion Japanese Reverse Holo Froakie #031",
+ "game": "pokemon",
+ "match": [
+  "FROAKIE",
+  "GX ULTRA SHINY HIGH CLASS EXPANSION",
+  "31"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 107,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/46168ec8-105b-4d75-9182-26ecc2cc7a90/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

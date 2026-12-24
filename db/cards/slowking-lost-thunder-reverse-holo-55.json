@@ -1,0 +1,39 @@
+{
+ "id": "slowking-lost-thunder-reverse-holo-55",
+ "name": "2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Slowking #55",
+ "game": "pokemon",
+ "match": [
+  "SLOWKING",
+  "LOST THUNDER",
+  "55"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 9",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7e105c31-867d-4065-bdb6-4feb62a0d122/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "genesect-gx-japanese-thunderclap-spark-41",
+ "name": "2018 Pokémon Thunderclap Spark Japanese Genesect Gx #41",
+ "game": "pokemon",
+ "match": [
+  "GENESECT GX",
+  "THUNDERCLAP SPARK",
+  "41"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 63,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f082c5fe-757d-45c7-aa58-e465eaa62029/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

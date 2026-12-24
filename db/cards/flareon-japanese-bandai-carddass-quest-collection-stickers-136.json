@@ -1,0 +1,43 @@
+{
+ "id": "flareon-japanese-bandai-carddass-quest-collection-stickers-136",
+ "name": "2018 Pokémon Bandai Carddass Quest Collection Stickers Japanese Flareon #136",
+ "game": "pokemon",
+ "match": [
+  "FLAREON",
+  "BANDAI CARDDASS QUEST COLLECTION STICKERS",
+  "136"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "CGC 8",
+   "usd": 86,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 874,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d2f5ceb1-bbb6-48da-8999-e4e9e1753b3c/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

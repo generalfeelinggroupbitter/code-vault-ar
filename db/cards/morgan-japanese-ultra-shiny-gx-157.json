@@ -1,0 +1,37 @@
+{
+ "id": "morgan-japanese-ultra-shiny-gx-157",
+ "name": "2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Morgan #157",
+ "game": "pokemon",
+ "match": [
+  "MORGAN",
+  "ULTRA SHINY GX",
+  "157"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/991e0d21-9a0e-4851-8029-5d4c32a6976c/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

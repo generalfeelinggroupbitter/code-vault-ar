@@ -1,0 +1,43 @@
+{
+ "id": "treecko-japanese-enhanced-expansion-pack-fairy-rise-3",
+ "name": "2018 Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Treecko #003",
+ "game": "pokemon",
+ "match": [
+  "TREECKO",
+  "ENHANCED EXPANSION PACK FAIRY RISE",
+  "3"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5317ab60-bfd3-45e7-a3da-68badc573fd9/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "raikou-lost-thunder-cracked-ice-79",
+ "name": "2018 Pokémon Sun & Moon Lost Thunder Cracked Ice Storm Caller Theme Deck Raikou #79",
+ "game": "pokemon",
+ "match": [
+  "RAIKOU",
+  "LOST THUNDER",
+  "79"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d2244284-8442-45bb-9983-a26520f4998a/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "metagross-gx-japanese-high-class-pack-ultra-shiny-234",
+ "name": "2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Metagross Gx #234",
+ "game": "pokemon",
+ "match": [
+  "METAGROSS GX",
+  "HIGH CLASS PACK ULTRA SHINY",
+  "234"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "CGC 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 118,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "CGC 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 178,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/be56874c-570d-440b-b91a-9ebf79ed7f31/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

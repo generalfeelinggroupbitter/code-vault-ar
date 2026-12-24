@@ -1,0 +1,37 @@
+{
+ "id": "pokenav-japanese-strength-expansion-pack-champion-road-85",
+ "name": "2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Pokenav #85",
+ "game": "pokemon",
+ "match": [
+  "POKENAV",
+  "STRENGTH EXPANSION PACK CHAMPION ROAD",
+  "85"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1b219019-14b6-478e-a289-ec2ccd4a92b9/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

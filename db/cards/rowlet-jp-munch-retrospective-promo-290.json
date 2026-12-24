@@ -1,0 +1,37 @@
+{
+ "id": "rowlet-jp-munch-retrospective-promo-290",
+ "name": "2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Rowlet/(Munch: Retrospective Exhibit Collaboration X Tokyo Metropolitan Art Museum) #290SMP",
+ "game": "pokemon",
+ "match": [
+  "ROWLET MUNCH RETROSPECTIVE EXHIBIT COLLABORATION X TOKYO METROPOLITAN ART MUSEUM",
+  "CARD GAME P",
+  "290SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-23",
+   "g": "BGS 9",
+   "usd": 813,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "BGS 7",
+   "usd": 559,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9a6e911f-7293-4495-b25e-1bc92c439239/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

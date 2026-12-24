@@ -1,0 +1,46 @@
+{
+ "id": "ralts-ultra-90",
+ "name": "2018 Ultra Pokémon Gx Shiny Parallel Foil Ralts #90",
+ "game": "pokemon",
+ "match": [
+  "RALTS",
+  "ULTRA",
+  "90"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-23",
+   "g": "PSA 10",
+   "usd": 63,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 98,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6d35ff81-55fd-4d2f-8466-f70dfa3f4a6c/sold",
+  "https://alt.xyz/itm/5c70a42f-99b3-4ff4-aefa-961a7de81cc5/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

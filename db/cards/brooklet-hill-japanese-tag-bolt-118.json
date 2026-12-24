@@ -1,0 +1,37 @@
+{
+ "id": "brooklet-hill-japanese-tag-bolt-118",
+ "name": "2018 Pokémon Sun and Moon Tag Bolt Japanese Brooklet Hill #118",
+ "game": "pokemon",
+ "match": [
+  "BROOKLET HILL",
+  "TAG BOLT",
+  "118"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "PSA 9",
+   "usd": 53,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 359,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/657a4d64-9345-4aa4-9bd5-c8e56d86038b/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

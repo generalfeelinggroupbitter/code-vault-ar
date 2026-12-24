@@ -1,0 +1,37 @@
+{
+ "id": "zinnia-japanese-dragon-storm-59",
+ "name": "2018 Pokémon Dragon Storm Japanese Zinnia #59",
+ "game": "pokemon",
+ "match": [
+  "ZINNIA",
+  "DRAGON STORM",
+  "59"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 288,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/281e08b4-820d-4bd2-abda-e27c62d6772c/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

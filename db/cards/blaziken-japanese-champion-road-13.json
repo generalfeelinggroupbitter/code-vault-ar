@@ -1,0 +1,37 @@
+{
+ "id": "blaziken-japanese-champion-road-13",
+ "name": "2018 Pokémon Sun and Moon Champion Road Japanese Blaziken #013",
+ "game": "pokemon",
+ "match": [
+  "BLAZIKEN",
+  "CHAMPION ROAD",
+  "13"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9704d761-b7f4-425c-86ee-a5ccaac580f5/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

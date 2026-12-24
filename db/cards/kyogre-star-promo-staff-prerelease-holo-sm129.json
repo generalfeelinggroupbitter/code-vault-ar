@@ -1,0 +1,40 @@
+{
+ "id": "kyogre-star-promo-staff-prerelease-holo-sm129",
+ "name": "2018 Pokémon Sun and Moon Black Star Promo Holo Celestial Storm Prerelease Staff Kyogre #SM129",
+ "game": "pokemon",
+ "match": [
+  "KYOGRE",
+  "STAR",
+  "SM129"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 9",
+   "usd": 347,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 5758,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

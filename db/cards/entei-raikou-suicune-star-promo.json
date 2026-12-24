@@ -1,0 +1,44 @@
+{
+ "id": "entei-raikou-suicune-star-promo",
+ "name": "2018 Pokémon Sm Black Star Promo Legends of Johto Gx Premium Collection-Jumbo Entei/Raikou/Suicune",
+ "game": "pokemon",
+ "match": [
+  "ENTEI RAIKOU SUICUNE",
+  "STAR"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 7",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 700,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 245,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/498bd0cd-45f6-4eac-b66d-18f9cbfa9569/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

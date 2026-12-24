@@ -1,0 +1,40 @@
+{
+ "id": "kyurem-holo-star-promo-holo-sm142",
+ "name": "2018 Pokémon Sm Black Star Promo Dragon Majesty Special Collection Kyurem-Holo #SM142",
+ "game": "pokemon",
+ "match": [
+  "KYUREM HOLO",
+  "STAR",
+  "SM142"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 3960,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6fb4f031-2309-47c6-a9d9-20c8b7742709/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

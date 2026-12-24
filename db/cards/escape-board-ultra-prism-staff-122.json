@@ -1,0 +1,39 @@
+{
+ "id": "escape-board-ultra-prism-staff-122",
+ "name": "2018 Pokémon Sun and Moon Ultra Prism League Cup Staff Escape Board #122",
+ "game": "pokemon",
+ "match": [
+  "ESCAPE BOARD",
+  "ULTRA PRISM",
+  "122"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 420,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8b884675-758a-4c62-8cfd-df35f048a2a2/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

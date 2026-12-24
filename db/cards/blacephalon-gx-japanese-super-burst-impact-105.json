@@ -1,0 +1,37 @@
+{
+ "id": "blacephalon-gx-japanese-super-burst-impact-105",
+ "name": "2018 Pokémon Japanese Sun & Moon Super-Burst Impact Blacephalon Gx #105",
+ "game": "pokemon",
+ "match": [
+  "BLACEPHALON GX",
+  "SUPER BURST IMPACT",
+  "105"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/34d30b2b-8eaf-4996-9863-e6114795a250/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

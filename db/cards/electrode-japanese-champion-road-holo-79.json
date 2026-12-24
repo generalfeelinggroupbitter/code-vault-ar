@@ -1,0 +1,39 @@
+{
+ "id": "electrode-japanese-champion-road-holo-79",
+ "name": "2018 Champion Road Japanese Hyper Rare Holo Electrode #79",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE",
+  "CHAMPION ROAD",
+  "79"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 78,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/68953d2b-6f7c-49be-8f6e-cc9dfd5a81fd/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

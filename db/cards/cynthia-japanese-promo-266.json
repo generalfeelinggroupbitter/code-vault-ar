@@ -1,0 +1,36 @@
+{
+ "id": "cynthia-japanese-promo-266",
+ "name": "2018 Pokémon Japanese Sm Promo Pokémon Card Gym Cynthia #266",
+ "game": "pokemon",
+ "match": [
+  "CYNTHIA",
+  "266"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/011db8d6-59c4-486f-921b-2b80e7078db0/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

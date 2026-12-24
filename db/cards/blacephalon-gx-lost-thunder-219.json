@@ -1,0 +1,45 @@
+{
+ "id": "blacephalon-gx-lost-thunder-219",
+ "name": "2018 Pokémon Sun and Moon Lost Thunder Blacephalon Gx #219",
+ "game": "pokemon",
+ "match": [
+  "BLACEPHALON GX",
+  "LOST THUNDER",
+  "219"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 702,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 530,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bc75c49b-750a-49f5-9151-9a17848bf47c/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

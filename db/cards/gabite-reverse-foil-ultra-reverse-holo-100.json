@@ -1,0 +1,39 @@
+{
+ "id": "gabite-reverse-foil-ultra-reverse-holo-100",
+ "name": "2018 Ultra Pokémon Gx Shiny Gabite-Reverse Foil #100",
+ "game": "pokemon",
+ "match": [
+  "GABITE REVERSE FOIL",
+  "ULTRA",
+  "100"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ffd9f501-be67-4f38-a984-d9ba155c284b/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

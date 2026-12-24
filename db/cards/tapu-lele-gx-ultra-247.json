@@ -1,0 +1,39 @@
+{
+ "id": "tapu-lele-gx-ultra-247",
+ "name": "2018 Ultra Pokémon Gx Shiny Tapu Lele Gx #247",
+ "game": "pokemon",
+ "match": [
+  "TAPU LELE GX",
+  "ULTRA",
+  "247"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2779ad1b-8d08-415a-8693-a4646a0f977f/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

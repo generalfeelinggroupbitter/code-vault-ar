@@ -1,0 +1,43 @@
+{
+ "id": "lugia-gx-starter-decks-purchase-campaign-japanese-card-game-p-promo-237",
+ "name": "2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Lugia/(Gx Starter Decks Purchase Campaign) #237SMP",
+ "game": "pokemon",
+ "match": [
+  "LUGIA GX STARTER DECKS PURCHASE CAMPAIGN",
+  "CARD GAME P",
+  "237SMP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "BGS 9.5",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "BGS 9.5",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "BGS 9.5",
+   "usd": 117,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/77c3d38f-1e5f-41b9-b4f6-58a62d7d3562/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

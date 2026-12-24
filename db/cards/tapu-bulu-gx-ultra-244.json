@@ -1,0 +1,39 @@
+{
+ "id": "tapu-bulu-gx-ultra-244",
+ "name": "2018 Ultra Pokémon Gx Shiny Tapu Bulu Gx #244",
+ "game": "pokemon",
+ "match": [
+  "TAPU BULU GX",
+  "ULTRA",
+  "244"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9ced068d-b9a2-4fe5-9f5d-04258c610be6/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "hitmonchan-japanese-tag-bolt-55",
+ "name": "2018 Pokémon Sun and Moon Tag Bolt Japanese Hitmonchan #55",
+ "game": "pokemon",
+ "match": [
+  "HITMONCHAN",
+  "TAG BOLT",
+  "55"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 111,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4647a026-4d62-4d9a-9cfd-bd016260d572/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

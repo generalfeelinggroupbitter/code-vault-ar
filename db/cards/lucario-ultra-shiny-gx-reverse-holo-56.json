@@ -1,0 +1,39 @@
+{
+ "id": "lucario-ultra-shiny-gx-reverse-holo-56",
+ "name": "2018 Pokémon Sun and Moon Ultra Shiny Gx Reverse Foil Lucario #56",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO",
+  "ULTRA SHINY GX",
+  "56"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 211,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c15d9c9c-619c-463f-99ec-5592975d682b/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

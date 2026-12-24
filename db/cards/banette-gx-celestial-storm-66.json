@@ -1,0 +1,39 @@
+{
+ "id": "banette-gx-celestial-storm-66",
+ "name": "2018 Pokémon Sun and Moon Celestial Storm Banette Gx #66",
+ "game": "pokemon",
+ "match": [
+  "BANETTE GX",
+  "CELESTIAL STORM",
+  "66"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/47444179-93ac-41f6-a612-782639699b92/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

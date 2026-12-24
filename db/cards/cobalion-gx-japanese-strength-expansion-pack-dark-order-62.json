@@ -1,0 +1,37 @@
+{
+ "id": "cobalion-gx-japanese-strength-expansion-pack-dark-order-62",
+ "name": "2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Dark Order Cobalion Gx #62",
+ "game": "pokemon",
+ "match": [
+  "COBALION GX",
+  "STRENGTH EXPANSION PACK DARK ORDER",
+  "62"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 162,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f5c3b19c-1b4b-481e-9e2b-e4c38ae19682/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

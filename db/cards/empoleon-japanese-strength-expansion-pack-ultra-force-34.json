@@ -1,0 +1,37 @@
+{
+ "id": "empoleon-japanese-strength-expansion-pack-ultra-force-34",
+ "name": "2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Ultra Force Empoleon #34",
+ "game": "pokemon",
+ "match": [
+  "EMPOLEON",
+  "STRENGTH EXPANSION PACK ULTRA FORCE",
+  "34"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e69642cd-13cd-432b-9e93-62728842d59e/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

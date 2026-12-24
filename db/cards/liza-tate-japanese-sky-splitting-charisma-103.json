@@ -1,0 +1,37 @@
+{
+ "id": "liza-tate-japanese-sky-splitting-charisma-103",
+ "name": "2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Liza/Tate #103",
+ "game": "pokemon",
+ "match": [
+  "LIZA TATE",
+  "SKY SPLITTING CHARISMA",
+  "103"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3dcab00c-c1e2-40c6-9553-37f2af64ccda/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

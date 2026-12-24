@@ -1,0 +1,40 @@
+{
+ "id": "suicune-lost-thunder-holo-59",
+ "name": "2018 Pokémon Sun and Moon Lost Thunder Holo Suicune #59",
+ "game": "pokemon",
+ "match": [
+  "SUICUNE",
+  "LOST THUNDER",
+  "59"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b0cf4b77-90c8-496c-8663-1ce68f300904/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}

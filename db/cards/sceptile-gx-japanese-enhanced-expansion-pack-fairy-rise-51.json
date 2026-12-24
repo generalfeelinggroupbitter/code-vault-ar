@@ -1,0 +1,37 @@
+{
+ "id": "sceptile-gx-japanese-enhanced-expansion-pack-fairy-rise-51",
+ "name": "2018 Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Sceptile Gx #051",
+ "game": "pokemon",
+ "match": [
+  "SCEPTILE GX",
+  "ENHANCED EXPANSION PACK FAIRY RISE",
+  "51"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/01ddf4dd-e417-40ed-b72d-a8d42afc9275/sold"
+ ],
+ "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
+ "asOf": "2026-12-24"
+}
