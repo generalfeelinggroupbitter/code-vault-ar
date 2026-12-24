@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 558465 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 558591 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117079,15 +117079,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-14 at $872
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Eevee Mega Campaign Poncho Wearing Eevee #144SMP
-`poncho-wearing-eevee-japanese-promo-144` · checked 2026-12-24 · https://alt.xyz/itm/c854b5a7-238c-40f7-819c-d76dee8b24f1/sold
+`poncho-wearing-eevee-japanese-promo-144` · checked 2026-12-24 · https://alt.xyz/itm/c854b5a7-238c-40f7-819c-d76dee8b24f1/sold, https://alt.xyz/itm/eaddca60-b279-4077-80e8-784a773f477f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $3,510
-- **PSA 9**: 12 sales, newest 2026-12-19 at $850
-- **PSA 8**: 3 sales, newest 2026-12-03 at $850
-- **CGC 10**: 3 sales, newest 2026-12-13 at $877
+- **PSA 10**: 14 sales, newest 2026-12-17 at $3,699
+- **PSA 9**: 16 sales, newest 2026-12-19 at $850
+- **PSA 8**: 16 sales, newest 2026-12-03 at $850
+- **PSA 7**: 11 sales, newest 2026-01-21 at $465
+- **PSA 6**: 2 sales, newest 2026-01-13 at $480
+- **CGC 10**: 12 sales, newest 2026-12-13 at $877
 - **CGC 9.5**: 1 sale, newest 2026-11-05 at $755
-- **CGC 8**: 1 sale, newest 2026-11-05 at $528
-- **BGS 9**: 1 sale, newest 2026-10-25 at $1,046
+- **CGC 9**: 6 sales, newest 2026-06-28 at $1,050
+- **CGC 8**: 2 sales, newest 2026-11-05 at $528
+- **BGS 10**: 1 sale, newest 2025-11-18 at $1,800
+- **BGS 9.5**: 5 sales, newest 2026-09-20 at $1,350
+- **BGS 9**: 2 sales, newest 2026-10-25 at $1,046
+- **BGS 8**: 1 sale, newest 2025-11-01 at $520
+- **BGS 7**: 1 sale, newest 2025-09-21 at $450
+- **CGC 6**: 1 sale, newest 2024-06-10 at $105
+- **CGC 7.5**: 2 sales, newest 2025-06-15 at $400
+- **CGC Pristine 10**: 2 sales, newest 2024-11-22 at $825
+- **Factory Sealed**: 1 sale, newest 2026-09-15 at $1,579
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Get Campaign Ash's Pikachu #074
 `ashs-pikachu-japanese-promo-74` · checked 2026-12-24 · https://alt.xyz/itm/9540397f-e307-41c3-a347-b696aaba30b0/sold
@@ -118103,13 +118114,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-12-05 at $81
 
 ## 2017 Pokémon XY Black Star Promo Magearna Mythical Collection Holo Magearna #XY186
-`magearna-star-mythical-collection-promo-holo-xy186` · checked 2026-12-24 · https://alt.xyz/itm/063c2953-c9bb-4157-aba6-d15aab03065b/sold
+`magearna-star-mythical-collection-promo-holo-xy186` · checked 2026-12-24 · https://alt.xyz/itm/063c2953-c9bb-4157-aba6-d15aab03065b/sold, https://alt.xyz/itm/c608573c-b866-4f58-8b32-1ad0f8fab1eb/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,499
-- **PSA 9**: 16 sales, newest 2026-12-17 at $103
-- **PSA 8**: 3 sales, newest 2026-10-25 at $50
-- **CGC 10**: 5 sales, newest 2026-12-13 at $336
-- **CGC 9**: 1 sale, newest 2026-11-07 at $70
+- **PSA 10**: 12 sales, newest 2026-12-22 at $1,499
+- **PSA 9**: 16 sales, newest 2026-12-23 at $115
+- **PSA 8**: 13 sales, newest 2026-10-25 at $50
+- **PSA 7**: 8 sales, newest 2026-12-05 at $24
+- **PSA 6**: 1 sale, newest 2022-04-17 at $7
+- **CGC 10**: 14 sales, newest 2026-12-13 at $336
+- **CGC 9.5**: 3 sales, newest 2025-11-23 at $23
+- **CGC 9**: 14 sales, newest 2026-11-07 at $70
+- **CGC 8.5**: 11 sales, newest 2026-09-20 at $24
+- **CGC 8**: 5 sales, newest 2026-04-19 at $20
+- **BGS 9.5**: 1 sale, newest 2024-09-22 at $23
+- **CGC 7.5**: 1 sale, newest 2025-12-21 at $18
+- **CGC Authentic**: 5 sales, newest 2026-03-29 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-06-09 at $675
+- **SGC 9**: 3 sales, newest 2024-09-11 at $8
 
 ## 2017 Pokémon XY Black Star Promo Magearna Mythical Collection Holo Mew #XY192
 `mew-star-promo-holo-xy192` · checked 2026-12-24 · https://alt.xyz/itm/6f143308-5134-4f90-a549-cc92d2f4035a/sold, https://alt.xyz/itm/cf756239-0640-417c-9385-ea3742206988/sold
