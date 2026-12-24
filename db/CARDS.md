@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566441 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566512 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116265,10 +116265,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-02-12 at $14
 
 ## 2017 Pokémon Sun and Moon Black Star Promos Special Collection Zoroark Gx #SM84
-`zoroark-gx-star-promo-sm84` · checked 2026-12-24 · https://alt.xyz/itm/e778e2ed-6be9-4145-93b0-65fddef41233/sold
+`zoroark-gx-star-promo-sm84` · checked 2026-12-25 · https://alt.xyz/itm/e778e2ed-6be9-4145-93b0-65fddef41233/sold, https://alt.xyz/itm/970a6462-3fc0-4a8e-9b1f-cd87bd9cb39d/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-13 at $400
-- **CGC 10**: 1 sale, newest 2026-10-13 at $70
+- **PSA 10**: 16 sales, newest 2026-11-13 at $400
+- **PSA 9**: 16 sales, newest 2026-11-29 at $39
+- **PSA 8**: 15 sales, newest 2026-11-13 at $23
+- **PSA 7**: 2 sales, newest 2026-02-26 at $12
+- **PSA 6**: 2 sales, newest 2026-02-26 at $12
+- **PSA 5**: 1 sale, newest 2022-10-21 at $10
+- **PSA 3**: 1 sale, newest 2022-12-25 at $9
+- **CGC 10**: 5 sales, newest 2026-10-13 at $70
+- **CGC 9.5**: 2 sales, newest 2025-06-27 at $14
+- **CGC 9**: 6 sales, newest 2026-04-12 at $40
+- **CGC 8.5**: 2 sales, newest 2026-09-17 at $16
+- **CGC 8**: 1 sale, newest 2026-11-11 at $13
+- **CGC 4.5**: 1 sale, newest 2026-08-11 at $13
+- **CGC 5**: 1 sale, newest 2025-12-21 at $6
+- **CGC 6.5**: 2 sales, newest 2026-03-12 at $8
+- **CGC 7.5**: 1 sale, newest 2026-06-18 at $7
+- **CGC Authentic**: 3 sales, newest 2026-05-17 at $10
+- **SGC 10**: 1 sale, newest 2024-02-20 at $26
 
 ## 2017 Pokémon Sun and Moon Black Star Shining Legends Promo Elite Trainer Box Holo Shining Ho-Oh #SM70
 `shining-ho-oh-star-legends-promo-holo-sm70` · checked 2026-12-24 · https://alt.xyz/itm/492ee480-4260-4df9-bcbe-b3c5a44c88ef/sold, https://alt.xyz/itm/bbfb5df4-4772-4112-ac88-b4155685c5f0/sold
