@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562490 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562587 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116547,11 +116547,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-20 at $60
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Ultra Rare Darkrai Gx #139
-`darkrai-gx-burning-shadows-139` · checked 2026-12-24 · https://alt.xyz/itm/a4db3687-78d9-4c2c-b338-d87400866d1a/sold
+`darkrai-gx-burning-shadows-139` · checked 2026-12-24 · https://alt.xyz/itm/a4db3687-78d9-4c2c-b338-d87400866d1a/sold, https://alt.xyz/itm/a3f3b61f-9ad9-4535-bdd1-bc08b7deb999/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $1,170
-- **PSA 9**: 4 sales, newest 2026-12-14 at $175
-- **PSA 7**: 1 sale, newest 2026-10-29 at $55
+- **PSA 10**: 16 sales, newest 2026-11-15 at $1,500
+- **PSA 9**: 14 sales, newest 2026-12-14 at $175
+- **PSA 8**: 15 sales, newest 2026-09-09 at $61
+- **PSA 7**: 12 sales, newest 2026-10-29 at $55
+- **PSA 6**: 2 sales, newest 2026-07-25 at $41
+- **CGC 10**: 1 sale, newest 2025-07-20 at $100
+- **CGC 9.5**: 1 sale, newest 2024-08-20 at $11
+- **CGC 9**: 4 sales, newest 2026-07-30 at $29
+- **CGC 8.5**: 5 sales, newest 2026-11-10 at $11
+- **BGS 9.5**: 2 sales, newest 2023-02-16 at $16
+- **BGS 8.5**: 1 sale, newest 2026-07-23 at $23
+- **CGC 6**: 2 sales, newest 2026-03-08 at $12
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Yellow A '18 Shining Legends Figure Collection Darkrai Gx #88a
 `darkrai-gx-burning-shadows-88` · checked 2026-12-24 · https://alt.xyz/itm/32c09076-ec4a-4829-9a43-88e8c340f91c/sold, https://alt.xyz/itm/14e1f158-5bad-4cb5-adf3-d186260a8959/sold, https://alt.xyz/itm/ce47d99e-9900-4397-b05f-419e7564808a/sold
@@ -118410,10 +118419,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-14 at $76
 
 ## 2017 Pokémon the Best of XY Japanese N #180
-`n-japanese-best-of-180` · checked 2026-12-24 · https://alt.xyz/itm/e7f008af-0f67-419f-997b-59f9c1462d24/sold
+`n-japanese-best-of-180` · checked 2026-12-24 · https://alt.xyz/itm/e7f008af-0f67-419f-997b-59f9c1462d24/sold, https://alt.xyz/itm/30b08422-a5d5-4623-bce3-315925e60e59/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-08 at $1,500
+- **PSA 10**: 16 sales, newest 2026-10-08 at $1,500
+- **PSA 9**: 9 sales, newest 2026-07-26 at $540
 - **PSA 7**: 1 sale, newest 2026-12-07 at $223
+- **CGC 9**: 1 sale, newest 2025-02-08 at $1,150
+- **BGS 9.5**: 3 sales, newest 2026-03-15 at $990
+- **BGS 9**: 2 sales, newest 2026-01-04 at $1,009
+- **CGC Authentic**: 1 sale, newest 2025-03-02 at $492
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Foil Greninja #027
 `greninja-japanese-best-of-reverse-holo-27` · checked 2026-12-24 · https://alt.xyz/itm/21213c5e-c0ea-4ff3-b19c-5ad81ba467b9/sold
