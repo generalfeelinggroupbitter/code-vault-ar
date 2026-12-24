@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553603 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553686 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103128,10 +103128,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-09-06 at $444
 
 ## 2016 Evolutions English Prerelease Promo Machamp #59
-`machamp-evolutions-promo-prerelease-59` · checked 2026-12-24 · https://alt.xyz/itm/077ad4b7-df68-4d44-a70e-a1deefd3f3b6/sold
+`machamp-evolutions-promo-prerelease-59` · checked 2026-12-24 · https://alt.xyz/itm/077ad4b7-df68-4d44-a70e-a1deefd3f3b6/sold, https://alt.xyz/itm/7ea2a695-0e57-476c-83f3-a465b03f3640/sold
 
-- **CGC 8.5**: 2 sales, newest 2026-12-16 at $56
-- **CGC 7.5**: 2 sales, newest 2026-10-25 at $53
+- **CGC 8.5**: 8 sales, newest 2026-12-16 at $56
+- **CGC 8**: 2 sales, newest 2026-03-21 at $90
+- **CGC 7.5**: 3 sales, newest 2026-10-25 at $65
 
 ## 2016 Evolutions English Reverse Holo Ponyta #19
 `ponyta-evolutions-reverse-holo-19` · checked 2026-12-23 · https://alt.xyz/itm/f616a165-b0a7-40ae-8e02-322463a46181/sold, https://alt.xyz/itm/304639f1-b483-49c8-b227-1df0f7e62b24/sold
@@ -112446,9 +112447,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 12 sales, newest 2026-12-20 at $40
 
 ## 2016 Pokémon XY Japanese '16 Stamp Campaign Venusaur Ex #233/XY-P
-`venusaur-ex-japanese-233` · checked 2026-12-24 · https://alt.xyz/itm/34a65c34-66e8-4fba-9baa-a0e3eef8ecc0/sold
+`venusaur-ex-japanese-233` · checked 2026-12-24 · https://alt.xyz/itm/34a65c34-66e8-4fba-9baa-a0e3eef8ecc0/sold, https://alt.xyz/itm/fffdcb3e-55f3-4bbe-a25d-97c2ec6c2332/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-29 at $75
+- **PSA 10**: 16 sales, newest 2026-11-29 at $75
+- **PSA 9**: 9 sales, newest 2026-09-08 at $21
+- **PSA 8**: 1 sale, newest 2026-12-17 at $15
+- **PSA 6**: 2 sales, newest 2026-08-14 at $22
+- **CGC 10**: 16 sales, newest 2026-09-27 at $19
+- **CGC 9.5**: 5 sales, newest 2026-01-11 at $14
+- **CGC 9**: 14 sales, newest 2026-10-18 at $10
+- **CGC 8.5**: 3 sales, newest 2026-04-19 at $7
+- **CGC 8**: 1 sale, newest 2026-01-18 at $11
+- **CGC 7**: 2 sales, newest 2026-11-03 at $10
+- **CGC Pristine 10**: 14 sales, newest 2026-12-09 at $66
 
 ## 2016 Pokémon XY Japanese Pikachu Pokémon Center Kyoto Okuge-Sama/Maiko-Han #221XYP
 `okuge-sama-maiko-han-japanese-221` · checked 2026-12-23 · https://alt.xyz/itm/271accad-cccd-41e7-b343-e50bd224fc08/sold, https://alt.xyz/itm/f9234d32-0a61-4442-9d45-fb56885b6cc1/sold
