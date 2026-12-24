@@ -13588,3 +13588,5 @@ pikachu-star-promo-sm86 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12
 clefable-guardians-rising-reverse-holo-89 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 8 grades
 mewtwo-gx-shining-legends-78 | ONEREAD-DONE | 2026-12-24 | replaced 156 sales (last 12 months + Alt's span per grade) with 406 from Alt; pop 53 grades
 champions-festival-star-promo-sm78 | ONEREAD-DONE | 2026-12-24 | replaced 14 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 8 grades
+pikachu-star-shining-legends-pin-collection-promo-holo-sm76 | ONEREAD-DONE | 2026-12-24 | replaced 22 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 32 grades
+aegislash-ex-phantom-forces-65 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 19 grades

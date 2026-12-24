@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 557133 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 557310 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114992,13 +114992,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-15 at $255
 
 ## 2017 Pokémon Black Star Promo Shining Legends Pin Collection Holo Pikachu #SM76
-`pikachu-star-shining-legends-pin-collection-promo-holo-sm76` · checked 2026-12-24 · https://alt.xyz/itm/2056a879-5324-4dd8-ac48-06aa13831474/sold
+`pikachu-star-shining-legends-pin-collection-promo-holo-sm76` · checked 2026-12-24 · https://alt.xyz/itm/2056a879-5324-4dd8-ac48-06aa13831474/sold, https://alt.xyz/itm/c08e4e65-fdfd-4e5d-b253-7070b903add6/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $10,140
-- **PSA 9**: 9 sales, newest 2026-12-22 at $280
-- **PSA 8**: 8 sales, newest 2026-12-20 at $55
-- **PSA 6**: 1 sale, newest 2026-10-17 at $55
-- **CGC 9**: 2 sales, newest 2026-11-26 at $86
+- **PSA 10**: 13 sales, newest 2026-12-10 at $10,140
+- **PSA 9**: 15 sales, newest 2026-12-22 at $280
+- **PSA 8**: 16 sales, newest 2026-12-20 at $67
+- **PSA 7**: 14 sales, newest 2026-11-29 at $40
+- **PSA 6**: 14 sales, newest 2026-10-17 at $55
+- **PSA 5**: 2 sales, newest 2026-08-11 at $16
+- **CGC 9.5**: 2 sales, newest 2026-08-20 at $150
+- **CGC 9**: 13 sales, newest 2026-11-26 at $86
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $28
+- **CGC 8**: 16 sales, newest 2026-12-14 at $32
+- **CGC 7**: 4 sales, newest 2026-09-22 at $29
+- **BGS 8**: 2 sales, newest 2022-12-10 at $25
+- **BGS 7.5**: 1 sale, newest 2024-06-16 at $16
+- **CGC 5**: 1 sale, newest 2025-12-21 at $8
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $16
+- **CGC 7.5**: 8 sales, newest 2026-12-04 at $24
+- **CGC Authentic**: 13 sales, newest 2026-11-04 at $17
+- **PSA 8.5**: 4 sales, newest 2023-10-22 at $21
+- **SGC 8**: 1 sale, newest 2024-01-07 at $10
 
 ## 2017 Pokémon Black Star Promo Sidekick Collection Holo Pikachu #SM98
 `pikachu-star-promo-holo-sm98` · checked 2026-12-24 · https://alt.xyz/itm/d760c147-3bc1-47d5-af50-a9600a7a7bd7/sold, https://alt.xyz/itm/bd42f138-c98a-4b8a-864b-b176049c0525/sold
@@ -115414,9 +115428,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-24 at $132
 
 ## 2017 Pokémon Phantom Forces Premium Trainer's XY Collection Aegislash Ex #65a
-`aegislash-ex-phantom-forces-65` · checked 2026-12-24 · https://alt.xyz/itm/54dfd042-1560-4a80-91db-a7653e5a139f/sold
+`aegislash-ex-phantom-forces-65` · checked 2026-12-24 · https://alt.xyz/itm/54dfd042-1560-4a80-91db-a7653e5a139f/sold, https://alt.xyz/itm/d587a3e7-0707-439b-8100-74a98d19cad9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $8,800
+- **PSA 10**: 11 sales, newest 2026-11-24 at $800
+- **PSA 9**: 11 sales, newest 2026-11-30 at $100
+- **PSA 8**: 6 sales, newest 2026-06-01 at $15
+- **PSA 6**: 1 sale, newest 2026-12-09 at $25
+- **CGC 9**: 6 sales, newest 2026-04-26 at $36
+- **CGC 8.5**: 3 sales, newest 2026-10-17 at $10
+- **CGC 8**: 4 sales, newest 2026-05-31 at $11
+- **CGC 6.5**: 2 sales, newest 2025-11-30 at $8
+- **CGC Authentic**: 2 sales, newest 2026-10-07 at $5
 
 ## 2017 Pokémon Playing Cards Lillie, Gladion & Lusamine Lillie & Cosmog Jack of Diamonds
 `jack-of-diamonds-playing-cards-lillie-gladion-lusamine` · checked 2026-12-24 · https://alt.xyz/itm/b9b52495-e26d-4b0a-b092-45f504eb3206/sold
