@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571483 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114674,10 +114674,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-02 at $195
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Gardevoir Spirit Link #128
-`gardevoir-spirit-link-japanese-best-reverse-holo-128` · checked 2026-12-24 · https://alt.xyz/itm/74451fc1-5eb3-4c34-9a51-4e1cd1618f39/sold
+`gardevoir-spirit-link-japanese-best-reverse-holo-128` · checked 2026-12-25 · https://alt.xyz/itm/74451fc1-5eb3-4c34-9a51-4e1cd1618f39/sold, https://alt.xyz/itm/c16f5bc1-83c8-4c6f-9f01-d724f971a54a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-11 at $163
-- **PSA 9**: 1 sale, newest 2026-12-02 at $103
+- **PSA 10**: 12 sales, newest 2026-12-11 at $163
+- **PSA 9**: 10 sales, newest 2026-12-02 at $103
+- **PSA 8**: 2 sales, newest 2025-08-14 at $45
+- **PSA 4**: 1 sale, newest 2025-11-24 at $9
+- **CGC 6.5**: 1 sale, newest 2026-03-27 at $35
+- **CGC Pristine 10**: 2 sales, newest 2025-09-08 at $285
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Golbat #038
 `golbat-japanese-best-reverse-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/49194868-d233-4f65-94cd-7d7aec95aa84/sold
@@ -119514,12 +119518,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-05-25 at $252
 
 ## 2017 Pokémon Sun and Moon Ultra Sun Japanese Holo Darkrai #31
-`darkrai-japanese-ultra-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/dca09dfd-1358-4d4a-ba2a-48e499eea21b/sold
+`darkrai-japanese-ultra-holo-31` · checked 2026-12-25 · https://alt.xyz/itm/dca09dfd-1358-4d4a-ba2a-48e499eea21b/sold, https://alt.xyz/itm/490a5bac-dbc8-4bd8-a524-72e39e292df3/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-19 at $330
-- **PSA 9**: 2 sales, newest 2026-11-10 at $85
-- **PSA 8**: 1 sale, newest 2026-10-10 at $60
-- **CGC 10**: 3 sales, newest 2026-12-13 at $50
+- **PSA 10**: 14 sales, newest 2026-12-19 at $330
+- **PSA 9**: 16 sales, newest 2026-11-10 at $85
+- **PSA 8**: 5 sales, newest 2026-10-10 at $60
+- **CGC 10**: 10 sales, newest 2026-12-13 at $50
+- **CGC 9**: 4 sales, newest 2026-12-13 at $7
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $7
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $7
+- **CGC Pristine 10**: 10 sales, newest 2026-10-12 at $499
 
 ## 2017 Pokémon Sun and Moon Ultradimensional Beasts Japanese Hyper Rare Gyarados Gx #56
 `gyarados-gx-japanese-ultradimensional-beasts-56` · checked 2026-12-25 · https://alt.xyz/itm/4b532a80-4d47-4db5-b046-ec4d6776b1a7/sold, https://alt.xyz/itm/4b74301b-9318-433a-bab5-f8ffe116bf6e/sold
