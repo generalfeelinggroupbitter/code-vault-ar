@@ -13636,3 +13636,5 @@ shauna-japanese-best-of-185 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last
 charizard-gx-star-premium-collection-promo-sm60 | ONEREAD-DONE | 2026-12-24 | replaced 73 sales (last 12 months + Alt's span per grade) with 251 from Alt; pop 43 grades
 shaymin-ex-japanese-best-of-188 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 21 grades
 darkrai-burning-shadows-reverse-holo-87 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 14 grades
+darkrai-gx-burning-shadows-88 | ONEREAD-DONE | 2026-12-24 | replaced 37 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 34 grades
+machamp-gx-burning-shadows-154 | ONEREAD-DONE | 2026-12-24 | replaced 12 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 28 grades

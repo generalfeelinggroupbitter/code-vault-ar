@@ -3567,3 +3567,7 @@ ashs-pikachu-star-promo-sm109 | PSA 7 | $10 | 2026-02-17 | Alt-reported eBay (be
 shining-celebi-star-promo-holo-sm79 | CGC 7.5 | $3 | 2024-07-27 | Alt-reported eBay (auction) | grade median $28 | OPEN
 charizard-gx-star-premium-collection-promo-sm60 | CGC 6 | $6 | 2024-12-13 | Alt-reported eBay (auction) | grade median $25 | OPEN
 darkrai-burning-shadows-reverse-holo-87 | PSA 9 | $4 | 2025-08-14 | Alt-reported eBay (auction) | grade median $20 | OPEN
+darkrai-gx-burning-shadows-88 | PSA 6 | $2 | 2024-11-02 | Alt-reported eBay (auction) | grade median $16 | OPEN
+darkrai-gx-burning-shadows-88 | PSA 5 | $2 | 2022-12-25 | Alt-reported eBay (auction) | grade median $11 | OPEN
+machamp-gx-burning-shadows-154 | PSA 9 | $11 | 2026-05-09 | Alt-reported eBay (auction) | grade median $46 | OPEN
+machamp-gx-burning-shadows-154 | PSA 8 | $6 | 2026-03-01 | Alt-reported eBay (auction) | grade median $30 | OPEN

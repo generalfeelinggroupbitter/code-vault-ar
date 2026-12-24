@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 560468 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 560614 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116369,11 +116369,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-23 at $50
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Machamp Gx #154
-`machamp-gx-burning-shadows-154` · checked 2026-12-24 · https://alt.xyz/itm/dbf4970f-2dcd-40f0-a771-0818ef87e0a2/sold
+`machamp-gx-burning-shadows-154` · checked 2026-12-24 · https://alt.xyz/itm/dbf4970f-2dcd-40f0-a771-0818ef87e0a2/sold, https://alt.xyz/itm/af3def3f-4ed2-4ddc-8a9b-0314e1d752ca/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $1,476
-- **PSA 9**: 4 sales, newest 2026-11-01 at $73
-- **PSA 8**: 1 sale, newest 2026-11-26 at $50
+- **PSA 10**: 16 sales, newest 2026-12-23 at $1,546
+- **PSA 9**: 16 sales, newest 2026-12-02 at $46
+- **PSA 8**: 16 sales, newest 2026-12-13 at $45
+- **PSA 7**: 14 sales, newest 2026-10-08 at $29
+- **PSA 6**: 3 sales, newest 2026-05-31 at $22
+- **PSA 5**: 1 sale, newest 2022-01-08 at $18
+- **PSA 3**: 1 sale, newest 2026-01-22 at $15
+- **CGC 10**: 2 sales, newest 2026-05-24 at $250
+- **CGC 8.5**: 9 sales, newest 2026-06-20 at $30
+- **CGC 8**: 2 sales, newest 2026-11-11 at $12
+- **BGS 9.5**: 2 sales, newest 2026-05-07 at $120
+- **BGS 8**: 1 sale, newest 2025-06-08 at $20
+- **CGC 6**: 1 sale, newest 2025-12-21 at $13
+- **CGC 7.5**: 2 sales, newest 2025-02-14 at $15
+- **SGC 6**: 1 sale, newest 2026-03-19 at $17
+- **SGC 8.5**: 1 sale, newest 2026-09-19 at $30
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Marshadow Gx #156
 `marshadow-gx-burning-shadows-156` · checked 2026-12-24 · https://alt.xyz/itm/fb4b6d92-2ff5-43f6-a422-30c7c638c5cc/sold
@@ -116401,13 +116414,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-29 at $55
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Yellow A '18 Shining Legends Figure Collection Darkrai Gx #88a
-`darkrai-gx-burning-shadows-88` · checked 2026-12-24 · https://alt.xyz/itm/32c09076-ec4a-4829-9a43-88e8c340f91c/sold, https://alt.xyz/itm/14e1f158-5bad-4cb5-adf3-d186260a8959/sold
+`darkrai-gx-burning-shadows-88` · checked 2026-12-24 · https://alt.xyz/itm/32c09076-ec4a-4829-9a43-88e8c340f91c/sold, https://alt.xyz/itm/14e1f158-5bad-4cb5-adf3-d186260a8959/sold, https://alt.xyz/itm/ce47d99e-9900-4397-b05f-419e7564808a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $525
-- **PSA 9**: 15 sales, newest 2026-12-22 at $85
-- **CGC 10**: 4 sales, newest 2026-12-03 at $55
-- **CGC 9.5**: 1 sale, newest 2026-09-27 at $70
-- **CGC 9**: 1 sale, newest 2026-10-13 at $60
+- **PSA 10**: 14 sales, newest 2026-12-17 at $525
+- **PSA 9**: 14 sales, newest 2026-12-18 at $105
+- **PSA 8**: 15 sales, newest 2026-11-30 at $26
+- **PSA 7**: 16 sales, newest 2026-12-23 at $40
+- **PSA 6**: 15 sales, newest 2026-12-16 at $17
+- **PSA 5**: 12 sales, newest 2026-11-10 at $32
+- **PSA 4**: 2 sales, newest 2026-11-21 at $13
+- **PSA 1**: 2 sales, newest 2026-09-25 at $35
+- **CGC 10**: 2 sales, newest 2025-05-11 at $28
+- **CGC 9**: 4 sales, newest 2026-10-13 at $60
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $13
+- **CGC 8**: 3 sales, newest 2026-09-16 at $8
+- **BGS 8.5**: 2 sales, newest 2025-03-12 at $22
+- **CGC 6.5**: 1 sale, newest 2026-12-06 at $7
+- **CGC 7.5**: 1 sale, newest 2026-11-13 at $15
+- **PSA 8.5**: 1 sale, newest 2021-08-25 at $23
+- **SGC 10**: 1 sale, newest 2023-02-23 at $40
 
 ## 2017 Pokémon Sun and Moon Champion's League Japanese '17 Okayama Final Participation Prize Pikachu #068SMP
 `pikachu-japanese-champions-league-68` · checked 2026-12-24 · https://alt.xyz/itm/ba6d9624-986d-4348-a1a0-398ddcb70cc8/sold, https://alt.xyz/itm/8e2f3b11-000d-45ec-8124-ed201f903188/sold
