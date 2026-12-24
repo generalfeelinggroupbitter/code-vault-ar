@@ -13630,3 +13630,5 @@ gardevoir-gx-burning-shadows-159 | ONEREAD-DONE | 2026-12-24 | replaced 9 sales 
 ho-oh-gx-burning-shadows-131 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 28 grades
 poncho-wearing-pikachu-japanese-promo-38 | ONEREAD-DONE | 2026-12-24 | replaced 28 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 28 grades
 ashs-pikachu-star-promo-sm109 | ONEREAD-DONE | 2026-12-24 | replaced 24 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 34 grades
+shining-celebi-star-promo-holo-sm79 | ONEREAD-DONE | 2026-12-24 | replaced 52 sales (last 12 months + Alt's span per grade) with 208 from Alt; pop 33 grades
+ashs-pikachu-star-i-choose-you-promo-sm110 | ONEREAD-DONE | 2026-12-24 | replaced 19 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 26 grades

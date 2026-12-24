@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559925 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 560206 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115739,16 +115739,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2023-12-08 at $15
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Holo Shining Legends Super Premium Collection Shining Celebi #SM79
-`shining-celebi-star-promo-holo-sm79` · checked 2026-12-24 · https://alt.xyz/itm/9cece44e-908c-45c6-82c5-480a6476990d/sold
+`shining-celebi-star-promo-holo-sm79` · checked 2026-12-24 · https://alt.xyz/itm/9cece44e-908c-45c6-82c5-480a6476990d/sold, https://alt.xyz/itm/2d7f98ee-3a4c-4279-a8c9-84fd8035057e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $1,249
-- **PSA 9**: 16 sales, newest 2026-12-21 at $100
-- **PSA 8**: 15 sales, newest 2026-11-25 at $85
-- **PSA 7**: 1 sale, newest 2026-10-15 at $51
-- **PSA 1**: 1 sale, newest 2026-10-15 at $127
-- **CGC 10**: 1 sale, newest 2026-09-27 at $600
-- **CGC 9**: 1 sale, newest 2026-10-11 at $54
-- **BGS 8.5**: 1 sale, newest 2026-11-16 at $80
+- **PSA 9**: 14 sales, newest 2026-12-21 at $100
+- **PSA 8**: 16 sales, newest 2026-11-25 at $85
+- **PSA 7**: 14 sales, newest 2026-10-25 at $46
+- **PSA 6**: 16 sales, newest 2026-09-22 at $69
+- **PSA 5**: 8 sales, newest 2026-10-01 at $41
+- **PSA 4**: 4 sales, newest 2026-07-01 at $19
+- **PSA 1**: 2 sales, newest 2026-10-15 at $127
+- **CGC 10**: 7 sales, newest 2026-09-27 at $600
+- **CGC 9.5**: 2 sales, newest 2026-02-26 at $100
+- **CGC 9**: 16 sales, newest 2026-11-20 at $45
+- **CGC 8.5**: 15 sales, newest 2026-12-07 at $31
+- **CGC 8**: 16 sales, newest 2026-10-13 at $45
+- **CGC 7**: 3 sales, newest 2026-11-15 at $30
+- **BGS 9.5**: 15 sales, newest 2026-08-04 at $247
+- **BGS 9**: 14 sales, newest 2026-01-08 at $32
+- **BGS 8.5**: 6 sales, newest 2026-11-16 at $80
+- **BGS 8**: 2 sales, newest 2025-01-25 at $8
+- **BGS 7**: 1 sale, newest 2022-07-17 at $14
+- **BGS 7.5**: 4 sales, newest 2022-12-29 at $18
+- **CGC 5.5**: 1 sale, newest 2026-04-23 at $19
+- **CGC 6.5**: 3 sales, newest 2026-06-15 at $30
+- **CGC 7.5**: 11 sales, newest 2026-09-16 at $29
+- **CGC Authentic**: 1 sale, newest 2026-11-09 at $30
+- **SGC 9**: 1 sale, newest 2025-12-29 at $50
 
 ## 2017 Pokémon Sun and Moon Black Star Promo I Choose You Ash's Pikachu #SM108
 `ashs-pikachu-star-promo-sm108` · checked 2026-12-24 · https://alt.xyz/itm/9634c612-6127-4f44-aa6d-bb26e89c2a9b/sold
@@ -115783,18 +115800,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-30 at $60
 
 ## 2017 Pokémon Sun and Moon Black Star Promo I Choose You! Purchase Campaign Ash's Pikachu #SM110
-`ashs-pikachu-star-i-choose-you-promo-sm110` · checked 2026-12-24 · https://alt.xyz/itm/e80f9519-6e40-48bb-9029-791268de20b0/sold
+`ashs-pikachu-star-i-choose-you-promo-sm110` · checked 2026-12-24 · https://alt.xyz/itm/e80f9519-6e40-48bb-9029-791268de20b0/sold, https://alt.xyz/itm/36dfac42-897d-4397-8e97-c23a777f091c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $1,525
-- **PSA 9**: 5 sales, newest 2026-12-09 at $143
-- **PSA 8**: 1 sale, newest 2026-11-05 at $60
-- **PSA 7**: 2 sales, newest 2026-11-03 at $60
-- **PSA 6**: 1 sale, newest 2026-10-13 at $195
-- **CGC 10**: 1 sale, newest 2026-11-19 at $437
-- **CGC 9**: 1 sale, newest 2026-12-02 at $65
-- **CGC 8.5**: 1 sale, newest 2026-10-28 at $60
-- **CGC 8**: 2 sales, newest 2026-12-19 at $50
-- **CGC 7**: 2 sales, newest 2026-11-11 at $150
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,525
+- **PSA 9**: 15 sales, newest 2026-12-09 at $143
+- **PSA 8**: 16 sales, newest 2026-11-21 at $43
+- **PSA 7**: 14 sales, newest 2026-11-03 at $60
+- **PSA 6**: 3 sales, newest 2026-10-13 at $195
+- **PSA 5**: 7 sales, newest 2026-07-05 at $35
+- **PSA 3**: 1 sale, newest 2026-06-11 at $25
+- **CGC 10**: 6 sales, newest 2026-11-19 at $437
+- **CGC 9.5**: 3 sales, newest 2026-07-26 at $44
+- **CGC 9**: 13 sales, newest 2026-12-02 at $65
+- **CGC 8.5**: 16 sales, newest 2026-12-10 at $42
+- **CGC 8**: 12 sales, newest 2026-12-19 at $50
+- **CGC 7**: 3 sales, newest 2026-11-11 at $150
+- **BGS 9**: 2 sales, newest 2025-06-10 at $25
+- **BGS 8.5**: 2 sales, newest 2026-11-08 at $38
+- **BGS Authentic**: 1 sale, newest 2023-08-07 at $200
+- **CGC 6**: 1 sale, newest 2026-07-26 at $17
+- **CGC 6.5**: 1 sale, newest 2026-02-23 at $25
+- **CGC 7.5**: 4 sales, newest 2026-06-26 at $36
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $24
+- **PSA 8.5**: 1 sale, newest 2024-01-31 at $16
+- **PSA Authentic**: 6 sales, newest 2025-12-08 at $325
 
 ## 2017 Pokémon Sun and Moon Black Star Promo I Choose You! Purchase Campaign Ash's Pikachu #SM111
 `ashs-pikachu-star-promo-sm111` · checked 2026-12-24 · https://alt.xyz/itm/44c74084-2995-4495-b84f-06b29e7dfbeb/sold
