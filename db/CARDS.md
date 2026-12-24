@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568876 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568923 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115749,9 +115749,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-12-15 at $192
 
 ## 2017 Pokémon Sm Black Star Promo Ultra Beasts Gx Premium Collection Xurkitree Gx #SM68
-`xurkitree-gx-star-promo-sm68` · checked 2026-12-24 · https://alt.xyz/itm/56d73a09-8238-4cf5-be2e-1fe1f30aeddb/sold
+`xurkitree-gx-star-promo-sm68` · checked 2026-12-25 · https://alt.xyz/itm/56d73a09-8238-4cf5-be2e-1fe1f30aeddb/sold, https://alt.xyz/itm/bfd108a9-ca2c-4ffa-8a01-dbe6a44ffd54/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $500
+- **PSA 10**: 15 sales, newest 2026-12-18 at $500
+- **PSA 9**: 8 sales, newest 2026-03-16 at $14
+- **PSA 8**: 1 sale, newest 2026-10-16 at $16
+- **PSA 7**: 1 sale, newest 2022-02-23 at $4
 
 ## 2017 Pokémon Sun & Moon Burning Shadows Charizard Gx Premium Collection Charmander #18
 `charmander-burning-shadows-18` · checked 2026-12-24 · https://alt.xyz/itm/be91e4df-5744-4782-9cb7-a893f92e4f22/sold, https://alt.xyz/itm/c2d9a713-2fce-4c87-bbff-7e54c6da3bb7/sold
@@ -119146,9 +119149,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-13 at $50
 
 ## 2017 Pokémon Sun and Moon Ultradimensional Beasts Japanese Hyper Rare Gyarados Gx #56
-`gyarados-gx-japanese-ultradimensional-beasts-56` · checked 2026-12-24 · https://alt.xyz/itm/4b532a80-4d47-4db5-b046-ec4d6776b1a7/sold
+`gyarados-gx-japanese-ultradimensional-beasts-56` · checked 2026-12-25 · https://alt.xyz/itm/4b532a80-4d47-4db5-b046-ec4d6776b1a7/sold, https://alt.xyz/itm/4b74301b-9318-433a-bab5-f8ffe116bf6e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-10 at $450
+- **PSA 10**: 15 sales, newest 2026-11-10 at $450
+- **PSA 9**: 4 sales, newest 2025-10-31 at $108
+- **PSA 8**: 2 sales, newest 2024-05-25 at $11
+- **PSA 6**: 1 sale, newest 2026-01-27 at $40
+- **PSA 3**: 1 sale, newest 2026-12-17 at $26
+- **CGC 10**: 3 sales, newest 2026-05-20 at $225
+- **CGC 7.5**: 1 sale, newest 2026-02-15 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-01-25 at $920
 
 ## 2017 Pokémon Sun and Moon Ultradimensional Beasts Japanese Pikachu #015
 `pikachu-japanese-ultradimensional-beasts-15` · checked 2026-12-25 · https://alt.xyz/itm/8eec071d-84e9-4641-a219-e93a8f656246/sold, https://alt.xyz/itm/cb2e7ee8-4540-4dff-a75a-feeff0cdb4d2/sold
