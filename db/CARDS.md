@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552926 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552984 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105162,9 +105162,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $86
 
 ## 2016 Pokémon Starter Pack Japanese Meowth #42
-`meowth-japanese-starter-pack-42` · checked 2026-12-24 · https://alt.xyz/itm/1cc179d1-dc27-414e-bb06-62f32045c9db/sold
+`meowth-japanese-starter-pack-42` · checked 2026-12-24 · https://alt.xyz/itm/1cc179d1-dc27-414e-bb06-62f32045c9db/sold, https://alt.xyz/itm/52c0d538-a2ea-432a-9124-aeb0a3926bec/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $91
+- **PSA 10**: 8 sales, newest 2026-11-19 at $87
+- **PSA 9**: 5 sales, newest 2026-11-19 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-01-18 at $36
 
 ## 2016 Pokémon Starter Pack Japanese Pikachu #18
 `pikachu-japanese-starter-pack-18` · checked 2026-12-23 · https://alt.xyz/itm/72c147b1-b569-421a-9ebd-18a4f27a5356/sold, https://alt.xyz/itm/4de2f6d3-62fa-4e4d-b92e-1a216d7d5cb3/sold
@@ -105812,9 +105814,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-05 at $250
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Blastoise Spirit Link #080
-`blastoise-spirit-link-japanese-20th-anniversary-collection-1st-edition-80` · checked 2026-12-24 · https://alt.xyz/itm/43c55b37-ed48-440d-a746-3bd6703b0e7f/sold
+`blastoise-spirit-link-japanese-20th-anniversary-collection-1st-edition-80` · checked 2026-12-24 · https://alt.xyz/itm/43c55b37-ed48-440d-a746-3bd6703b0e7f/sold, https://alt.xyz/itm/c6f4159a-190f-4c8d-bfc2-e646b396c992/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $110
+- **PSA 10**: 16 sales, newest 2026-11-22 at $110
+- **PSA 9**: 8 sales, newest 2026-12-19 at $25
+- **PSA 8**: 3 sales, newest 2026-02-16 at $30
+- **CGC 10**: 7 sales, newest 2026-10-18 at $16
+- **CGC 9.5**: 1 sale, newest 2026-05-10 at $10
+- **CGC 9**: 2 sales, newest 2026-10-08 at $13
+- **CGC 8.5**: 2 sales, newest 2026-09-03 at $25
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $7
+- **CGC Pristine 10**: 7 sales, newest 2026-12-06 at $35
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Brock's Guts #100
 `brocks-guts-japanese-20th-anniversary-collection-1st-edition-100` · checked 2026-12-23 · https://alt.xyz/itm/138730c1-08e2-483c-955d-1f970b46698f/sold, https://alt.xyz/itm/f6a10d50-1e6c-493f-bf8d-a0d3c5f46f2a/sold
