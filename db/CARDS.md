@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 561500 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 561645 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115818,14 +115818,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2024-12-31 at $17
 
 ## 2017 Pokémon Sun and Moon Black Star Promo I Choose You Ash's Pikachu #SM114
-`ashs-pikachu-star-promo-sm114` · checked 2026-12-24 · https://alt.xyz/itm/1c92a62e-a84c-466f-b432-f8e201b53d90/sold
+`ashs-pikachu-star-promo-sm114` · checked 2026-12-24 · https://alt.xyz/itm/1c92a62e-a84c-466f-b432-f8e201b53d90/sold, https://alt.xyz/itm/db61528e-d3fe-4ffe-9d2c-3e39a5fbe00d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-08 at $1,878
-- **PSA 9**: 4 sales, newest 2026-11-22 at $86
-- **PSA 8**: 4 sales, newest 2026-11-22 at $51
-- **PSA 7**: 1 sale, newest 2026-11-12 at $72
-- **CGC 8.5**: 2 sales, newest 2026-12-08 at $80
-- **CGC 8**: 1 sale, newest 2026-10-30 at $60
+- **PSA 10**: 16 sales, newest 2026-10-08 at $1,878
+- **PSA 9**: 16 sales, newest 2026-11-22 at $103
+- **PSA 8**: 14 sales, newest 2026-11-22 at $51
+- **PSA 7**: 14 sales, newest 2026-11-12 at $72
+- **PSA 6**: 3 sales, newest 2026-10-15 at $43
+- **PSA 5**: 1 sale, newest 2022-03-29 at $15
+- **CGC 10**: 1 sale, newest 2025-10-06 at $84
+- **CGC 9.5**: 4 sales, newest 2026-05-09 at $75
+- **CGC 9**: 16 sales, newest 2026-12-17 at $45
+- **CGC 8.5**: 14 sales, newest 2026-12-08 at $80
+- **CGC 8**: 7 sales, newest 2026-10-30 at $60
+- **CGC 7**: 1 sale, newest 2024-04-20 at $21
+- **BGS 9**: 2 sales, newest 2022-12-27 at $28
+- **BGS 8.5**: 3 sales, newest 2025-06-12 at $20
+- **BGS Authentic**: 1 sale, newest 2024-04-06 at $240
+- **CGC 5.5**: 1 sale, newest 2026-04-19 at $15
+- **CGC 6**: 1 sale, newest 2025-09-28 at $20
+- **CGC 6.5**: 2 sales, newest 2026-07-12 at $37
+- **CGC 7.5**: 5 sales, newest 2026-12-17 at $37
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $29
+- **PSA Authentic**: 7 sales, newest 2026-06-30 at $352
 
 ## 2017 Pokémon Sun and Moon Black Star Promo I Choose You! Purchase Campaign Ash's Pikachu #SM110
 `ashs-pikachu-star-i-choose-you-promo-sm110` · checked 2026-12-24 · https://alt.xyz/itm/e80f9519-6e40-48bb-9029-791268de20b0/sold, https://alt.xyz/itm/36dfac42-897d-4397-8e97-c23a777f091c/sold
@@ -118722,11 +118737,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-21 at $55
 
 ## 2017 Pokémon XY Japanese the Best of XY Karen #183
-`karen-japanese-183` · checked 2026-12-24 · https://alt.xyz/itm/df2bbae2-7e9e-4809-b7f0-0b76c7b2636a/sold
+`karen-japanese-183` · checked 2026-12-24 · https://alt.xyz/itm/df2bbae2-7e9e-4809-b7f0-0b76c7b2636a/sold, https://alt.xyz/itm/3651bcd5-2b9a-4fe5-b844-f16340cae93f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-14 at $920
-- **PSA 9**: 1 sale, newest 2026-11-25 at $405
+- **PSA 10**: 16 sales, newest 2026-12-14 at $920
+- **PSA 9**: 13 sales, newest 2026-11-25 at $405
 - **PSA 8**: 1 sale, newest 2026-11-13 at $420
+- **PSA 7**: 1 sale, newest 2026-02-15 at $140
+- **PSA 6**: 2 sales, newest 2025-07-20 at $821
+- **SGC 10**: 1 sale, newest 2022-06-20 at $310
 
 ## 2017 Pokémon XY Promo Japanese 20th Anniversary Team Rocket Special Case Giovanni's Scheme #277
 `giovannis-scheme-japanese-promo-277` · checked 2026-12-24 · https://alt.xyz/itm/6c337461-1b1f-44ca-836d-be821e6e66f0/sold, https://alt.xyz/itm/3bdf65a5-4aec-43db-ae8e-6b541773ae77/sold
