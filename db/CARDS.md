@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570420 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114905,10 +114905,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-01 at $75
 
 ## 2017 Burning Shadows English Gardevoir Gx #140
-`gardevoir-gx-burning-shadows-140` · checked 2026-12-24 · https://alt.xyz/itm/19b8c13b-f809-40cb-9e8f-284cd2982fff/sold
+`gardevoir-gx-burning-shadows-140` · checked 2026-12-25 · https://alt.xyz/itm/19b8c13b-f809-40cb-9e8f-284cd2982fff/sold, https://alt.xyz/itm/beb0f468-9574-4c68-80e8-9f727dc78967/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-21 at $103
+- **PSA 10**: 14 sales, newest 2026-09-30 at $500
+- **PSA 9**: 14 sales, newest 2026-11-21 at $103
+- **PSA 8**: 15 sales, newest 2026-12-13 at $43
+- **PSA 7**: 4 sales, newest 2026-11-29 at $44
+- **PSA 6**: 2 sales, newest 2026-07-14 at $21
 - **CGC 10**: 1 sale, newest 2026-10-12 at $400
+- **CGC 9.5**: 1 sale, newest 2024-09-30 at $7
+- **CGC 9**: 1 sale, newest 2026-09-07 at $8
+- **CGC 8.5**: 7 sales, newest 2026-09-26 at $30
+- **CGC 8**: 4 sales, newest 2026-10-25 at $12
+- **CGC 7**: 1 sale, newest 2026-08-02 at $16
+- **BGS 9.5**: 1 sale, newest 2023-02-12 at $26
+- **BGS 9**: 2 sales, newest 2023-06-01 at $14
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $19
+- **CGC Authentic**: 4 sales, newest 2025-09-21 at $14
 
 ## 2017 Crimson Invasion English Buzzwole Gx #115
 `buzzwole-gx-crimson-invasion-115` · checked 2026-12-25 · https://alt.xyz/itm/9ac24027-b86d-458d-96e1-19291147362d/sold, https://alt.xyz/itm/8f614478-1a89-4e55-84e7-fdfcbb6e3b04/sold
@@ -115830,9 +115843,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-11-09 at $10
 
 ## 2017 Pokémon Sun & Moon Burning Shadows Cosmos Raichu-Holo #41
-`raichu-holo-burning-shadows-cosmos-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/7804c6b0-d510-4588-81cc-aca8e54da1de/sold
+`raichu-holo-burning-shadows-cosmos-holo-41` · checked 2026-12-25 · https://alt.xyz/itm/7804c6b0-d510-4588-81cc-aca8e54da1de/sold, https://alt.xyz/itm/98a3825f-920b-4b55-a992-19a9b180cb54/sold
 
-- **CGC 10**: 3 sales, newest 2026-12-20 at $400
+- **PSA 10**: 16 sales, newest 2026-12-01 at $1,000
+- **PSA 9**: 16 sales, newest 2026-11-17 at $50
+- **PSA 8**: 15 sales, newest 2026-07-08 at $14
+- **PSA 7**: 2 sales, newest 2026-08-04 at $28
+- **PSA 6**: 1 sale, newest 2021-11-19 at $14
+- **PSA 5**: 1 sale, newest 2024-12-09 at $3
+- **CGC 10**: 2 sales, newest 2026-01-12 at $16
+- **CGC 9.5**: 3 sales, newest 2026-12-09 at $38
+- **CGC 9**: 6 sales, newest 2026-11-08 at $8
+- **CGC 8.5**: 6 sales, newest 2026-10-25 at $7
+- **CGC 8**: 2 sales, newest 2025-08-17 at $6
+- **BGS 9**: 2 sales, newest 2026-08-27 at $18
 
 ## 2017 Pokémon Sun & Moon Burning Shadows Regional Champions-Staff Guzma-Reverse Foil #115
 `guzma-reverse-foil-burning-shadows-staff-reverse-holo-115` · checked 2026-12-24 · https://alt.xyz/itm/98296309-5161-4ccb-aaae-a34072e5c023/sold

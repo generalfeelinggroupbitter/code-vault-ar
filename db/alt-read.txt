@@ -13812,3 +13812,5 @@ gumshoos-gx-157 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months +
 charizard-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 4 grades
 guzzlord-gx-crimson-invasion-116 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 25 grades
 drampa-gx-guardians-rising-142 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
+raichu-holo-burning-shadows-cosmos-holo-41 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 19 grades
+gardevoir-gx-burning-shadows-140 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 23 grades
