@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 558915 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559035 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117202,15 +117202,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-09-29 at $70
 
 ## 2017 Pokémon Sun and Moon Promos Japanese Eevee Mega Campaign Poncho Wearing Eevee #138
-`poncho-wearing-eevee-japanese-promo-138` · checked 2026-12-24 · https://alt.xyz/itm/c5377c00-2572-4737-b518-ca9bc43ebd5a/sold
+`poncho-wearing-eevee-japanese-promo-138` · checked 2026-12-24 · https://alt.xyz/itm/c5377c00-2572-4737-b518-ca9bc43ebd5a/sold, https://alt.xyz/itm/876bb089-9c60-47dc-878d-0fad1a25e37b/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-17 at $2,545
-- **PSA 9**: 7 sales, newest 2026-12-20 at $861
-- **PSA 8**: 1 sale, newest 2026-11-19 at $610
-- **PSA 6**: 1 sale, newest 2026-10-23 at $565
-- **CGC 10**: 1 sale, newest 2026-11-15 at $1,145
+- **PSA 10**: 15 sales, newest 2026-12-17 at $2,651
+- **PSA 9**: 16 sales, newest 2026-12-20 at $861
+- **PSA 8**: 12 sales, newest 2026-11-19 at $610
+- **PSA 7**: 3 sales, newest 2026-05-13 at $929
+- **PSA 6**: 4 sales, newest 2026-10-23 at $565
+- **PSA 4**: 1 sale, newest 2026-02-15 at $383
+- **PSA 3**: 1 sale, newest 2025-08-30 at $255
+- **PSA 1**: 4 sales, newest 2026-09-17 at $462
+- **CGC 10**: 9 sales, newest 2026-11-15 at $1,145
+- **CGC 9.5**: 1 sale, newest 2024-06-01 at $315
 - **CGC 9**: 1 sale, newest 2026-10-11 at $810
-- **BGS 9.5**: 1 sale, newest 2026-11-23 at $910
+- **CGC 8**: 1 sale, newest 2026-04-15 at $726
+- **BGS 10**: 3 sales, newest 2026-07-04 at $2,396
+- **BGS 9.5**: 7 sales, newest 2026-11-23 at $910
+- **BGS 9**: 4 sales, newest 2024-08-11 at $257
+- **CGC Pristine 10**: 3 sales, newest 2025-08-10 at $1,680
+- **PSA Authentic**: 1 sale, newest 2024-06-09 at $463
 
 ## 2017 Pokémon Sun and Moon Promos Japanese Pokémon Card Friendly Shop Eevee #399SMP
 `eevee-japanese-promo-399` · checked 2026-12-24 · https://alt.xyz/itm/2ece3228-1f22-46b6-821a-11a7b19236e0/sold
@@ -117292,14 +117302,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-16 at $65
 
 ## 2017 Pokémon Sun and Moon Shining Legends '21 Kanto 5 Tin Exclusive Cosmos Holo Pikachu #28
-`pikachu-shining-legends-21-kanto-5-tin-exclusive-cosmos-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/372fb614-225a-4209-96a2-68dd2bdc34ad/sold
+`pikachu-shining-legends-21-kanto-5-tin-exclusive-cosmos-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/372fb614-225a-4209-96a2-68dd2bdc34ad/sold, https://alt.xyz/itm/77f47707-07bf-4d3e-b3ac-54aa25f8f5db/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $4,000
-- **PSA 9**: 9 sales, newest 2026-12-20 at $300
-- **PSA 8**: 3 sales, newest 2026-11-10 at $179
-- **CGC 10**: 4 sales, newest 2026-12-22 at $325
-- **CGC 9.5**: 2 sales, newest 2026-12-13 at $74
-- **CGC 9**: 2 sales, newest 2026-12-06 at $62
+- **PSA 10**: 15 sales, newest 2026-09-28 at $4,000
+- **PSA 9**: 14 sales, newest 2026-12-20 at $300
+- **PSA 8**: 15 sales, newest 2026-11-10 at $179
+- **PSA 7**: 2 sales, newest 2026-09-03 at $33
+- **CGC 10**: 13 sales, newest 2026-12-06 at $300
+- **CGC 9.5**: 7 sales, newest 2026-12-13 at $74
+- **CGC 9**: 11 sales, newest 2026-12-06 at $62
+- **CGC 8.5**: 2 sales, newest 2025-04-10 at $22
+- **CGC 8**: 1 sale, newest 2026-07-12 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-04-27 at $2,000
 - **PSA 8.5**: 1 sale, newest 2026-12-10 at $103
 
 ## 2017 Pokémon Sun and Moon Shining Legends Enhanced Expansion Pack Japanese Super Rare Entei Gx #73
