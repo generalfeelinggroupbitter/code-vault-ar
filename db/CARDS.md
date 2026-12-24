@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579607 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579608 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115499,9 +115499,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-17 at $88
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Rowlet #001
-`rowlet-japanese-collection-enhanced-expansion-1` · checked 2026-12-24 · https://alt.xyz/itm/5d733123-7783-48bd-afe1-24eae66542de/sold
+`rowlet-japanese-collection-enhanced-expansion-1` · checked 2026-12-25 · https://alt.xyz/itm/5d733123-7783-48bd-afe1-24eae66542de/sold, https://alt.xyz/itm/8b27edbe-38d2-4d49-9c66-026e604a8f79/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $72
+- **PSA 10**: 3 sales, newest 2026-10-18 at $72
 
 ## 2017 Pokémon Collection Sun and Moon Enhanced Expansion Sun and Moon Japanese Sylveon Gx #040
 `sylveon-gx-japanese-collection-enhanced-expansion-40` · checked 2026-12-25 · https://alt.xyz/itm/3cbe24fb-446e-4fcf-8535-bce4a815ca37/sold, https://alt.xyz/itm/e65feb78-46bb-48ba-9887-c1e224926a0f/sold
