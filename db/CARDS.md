@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571281 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571362 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118744,9 +118744,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-01-07 at $13
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Hoopa #55
-`hoopa-shining-legends-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/e6f5c316-ce10-4284-a594-81b6b19f88b6/sold
+`hoopa-shining-legends-holo-55` · checked 2026-12-25 · https://alt.xyz/itm/e6f5c316-ce10-4284-a594-81b6b19f88b6/sold, https://alt.xyz/itm/cee3e09d-6503-4b64-8172-16578ea8d8c3/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $275
+- **PSA 10**: 16 sales, newest 2026-12-07 at $275
+- **PSA 9**: 14 sales, newest 2026-10-22 at $25
+- **PSA 8**: 9 sales, newest 2026-09-04 at $15
+- **PSA 7**: 1 sale, newest 2025-11-06 at $4
+- **CGC 10**: 1 sale, newest 2026-09-13 at $17
+- **CGC 9**: 1 sale, newest 2026-09-12 at $17
+- **CGC 8.5**: 1 sale, newest 2024-09-16 at $5
+- **CGC 6.5**: 1 sale, newest 2025-07-06 at $1
+- **CGC Authentic**: 1 sale, newest 2026-07-31 at $5
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Keldeo #26
 `keldeo-shining-legends-holo-26` · checked 2026-12-25 · https://alt.xyz/itm/65cc1d4d-9376-4cfe-9fde-099095b31d5c/sold, https://alt.xyz/itm/6d15fa32-e7ca-4977-80a3-6b831dca161d/sold
@@ -120361,9 +120369,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-05-11 at $37
 
 ## 2017 Sun & Moon Promos Japanese To Have Seen the Battle Rainbow Box Buy Campaign Lucario #69
-`lucario-japanese-promo-69` · checked 2026-12-24 · https://alt.xyz/itm/d5b0836a-48f1-465e-9fea-2e1b26e01384/sold
+`lucario-japanese-promo-69` · checked 2026-12-25 · https://alt.xyz/itm/d5b0836a-48f1-465e-9fea-2e1b26e01384/sold, https://alt.xyz/itm/f9982769-35e5-4dc1-a147-39ad1dcb6c2b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $350
+- **PSA 10**: 16 sales, newest 2026-12-20 at $350
+- **PSA 9**: 11 sales, newest 2026-08-19 at $100
+- **PSA 8**: 2 sales, newest 2025-11-09 at $40
+- **PSA 7**: 1 sale, newest 2025-11-22 at $11
+- **PSA 6**: 1 sale, newest 2025-03-12 at $9
+- **CGC 10**: 3 sales, newest 2026-01-04 at $16
+- **CGC 9**: 1 sale, newest 2026-05-24 at $15
+- **CGC Pristine 10**: 5 sales, newest 2026-12-19 at $304
 
 ## 2017 Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Ash's Friendship #025
 `ashs-friendship-japanese-ash-vs-team-rocket-deck-kit-25` · checked 2026-12-24 · https://alt.xyz/itm/bf0abd7a-1b28-49f9-8320-5fe245b1a483/sold
