@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564216 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564442 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116285,14 +116285,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2021-03-22 at $51
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Charizard Gx #20
-`charizard-gx-burning-shadows-20` · checked 2026-12-24 · https://alt.xyz/itm/fe4e4526-4412-4bbc-a721-db7ce9aa9341/sold
+`charizard-gx-burning-shadows-20` · checked 2026-12-25 · https://alt.xyz/itm/fe4e4526-4412-4bbc-a721-db7ce9aa9341/sold, https://alt.xyz/itm/50e1752d-b50c-46ee-aefb-15146c424a57/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $400
-- **PSA 9**: 16 sales, newest 2026-12-20 at $52
-- **PSA 8**: 2 sales, newest 2026-11-30 at $75
-- **PSA 1**: 1 sale, newest 2026-10-18 at $96
-- **CGC 10**: 3 sales, newest 2026-12-20 at $82
-- **CGC 9**: 1 sale, newest 2026-11-27 at $55
+- **PSA 10**: 14 sales, newest 2026-12-15 at $497
+- **PSA 9**: 15 sales, newest 2026-12-20 at $52
+- **PSA 8**: 15 sales, newest 2026-12-10 at $41
+- **PSA 7**: 16 sales, newest 2026-12-17 at $17
+- **PSA 6**: 16 sales, newest 2026-12-23 at $16
+- **PSA 5**: 6 sales, newest 2026-02-26 at $7
+- **PSA 4**: 4 sales, newest 2026-05-21 at $20
+- **PSA 3**: 1 sale, newest 2022-05-21 at $13
+- **PSA 1**: 2 sales, newest 2026-10-18 at $96
+- **CGC 10**: 15 sales, newest 2026-10-14 at $90
+- **CGC 9.5**: 6 sales, newest 2026-06-08 at $35
+- **CGC 9**: 15 sales, newest 2026-12-23 at $30
+- **CGC 8.5**: 16 sales, newest 2026-12-14 at $11
+- **CGC 8**: 11 sales, newest 2026-10-25 at $13
+- **CGC 7**: 1 sale, newest 2026-11-02 at $16
+- **BGS 10**: 1 sale, newest 2021-05-17 at $233
+- **BGS 9.5**: 8 sales, newest 2025-06-10 at $45
+- **BGS 9**: 8 sales, newest 2024-06-29 at $35
+- **BGS 8.5**: 7 sales, newest 2025-09-13 at $15
+- **BGS 8**: 5 sales, newest 2026-10-13 at $48
+- **BGS 6**: 2 sales, newest 2025-08-19 at $16
+- **BGS 7.5**: 1 sale, newest 2022-08-28 at $16
+- **CGC 6**: 3 sales, newest 2026-11-09 at $14
+- **CGC 7.5**: 5 sales, newest 2026-11-12 at $20
+- **CGC Authentic**: 6 sales, newest 2026-10-25 at $19
+- **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $340
+- **PSA 8.5**: 3 sales, newest 2021-11-18 at $26
+- **SGC 8**: 1 sale, newest 2023-03-21 at $16
+- **SGC 9**: 1 sale, newest 2023-06-16 at $15
+- **SGC 9.5**: 1 sale, newest 2023-02-17 at $30
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Gardevoir Gx #159
 `gardevoir-gx-burning-shadows-159` · checked 2026-12-24 · https://alt.xyz/itm/bc76ec3f-c980-4b31-aadd-ced2cfd46f89/sold, https://alt.xyz/itm/cdca48f6-fea0-427e-9d08-cb0db8fcdfb9/sold
@@ -117185,14 +117209,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-04 at $85
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Sylveon Gx #140
-`sylveon-gx-guardians-rising-140` · checked 2026-12-24 · https://alt.xyz/itm/a4f3e313-2b18-49b8-99bd-a62903ce6281/sold
+`sylveon-gx-guardians-rising-140` · checked 2026-12-25 · https://alt.xyz/itm/a4f3e313-2b18-49b8-99bd-a62903ce6281/sold, https://alt.xyz/itm/12fbb7ed-7288-4292-8729-d7a9d00c78e1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $640
-- **PSA 9**: 13 sales, newest 2026-12-20 at $109
-- **PSA 8**: 2 sales, newest 2026-11-04 at $80
-- **CGC 10**: 2 sales, newest 2026-11-01 at $126
-- **CGC 9**: 1 sale, newest 2026-12-15 at $100
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $82
+- **PSA 10**: 15 sales, newest 2026-12-18 at $640
+- **PSA 9**: 12 sales, newest 2026-12-20 at $109
+- **PSA 8**: 16 sales, newest 2026-11-04 at $80
+- **PSA 7**: 4 sales, newest 2025-12-28 at $33
+- **PSA 6**: 1 sale, newest 2026-11-26 at $42
+- **PSA 5**: 1 sale, newest 2026-04-16 at $100
+- **CGC 10**: 15 sales, newest 2026-11-01 at $126
+- **CGC 9**: 5 sales, newest 2026-12-15 at $100
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $82
+- **CGC 8**: 5 sales, newest 2026-06-16 at $45
+- **BGS 10**: 1 sale, newest 2026-01-11 at $444
+- **BGS 9.5**: 2 sales, newest 2024-09-08 at $35
+- **BGS 8.5**: 1 sale, newest 2026-04-13 at $75
+- **BGS 7.5**: 2 sales, newest 2026-08-03 at $45
+- **CGC 6**: 1 sale, newest 2026-10-04 at $37
+- **CGC Authentic**: 3 sales, newest 2025-05-25 at $25
+- **CGC Pristine 10**: 1 sale, newest 2025-11-05 at $160
+- **SGC 10**: 1 sale, newest 2022-03-05 at $100
+- **SGC 9**: 2 sales, newest 2026-02-18 at $50
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Sylveon Gx #92
 `sylveon-gx-guardians-rising-92` · checked 2026-12-24 · https://alt.xyz/itm/8b36969c-5a68-475d-97f3-c95e3a44f35c/sold

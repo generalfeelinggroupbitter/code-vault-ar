@@ -13690,3 +13690,5 @@ ho-oh-gx-star-promo-sm57 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 1
 celebi-star-promo-xy187 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 23 grades
 ho-oh-gx-star-promo-sm80 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 32 grades
 pikachu-japanese-ultradimensional-beasts-15 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 19 grades
+sylveon-gx-guardians-rising-140 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 31 grades
+charizard-gx-burning-shadows-20 | ONEREAD-DONE | 2026-12-25 | replaced 39 sales (last 12 months + Alt's span per grade) with 208 from Alt; pop 37 grades
