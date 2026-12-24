@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579970 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 580025 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118320,9 +118320,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-06 at $1,320
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Drampa Gx #115
-`drampa-gx-guardians-rising-115` · checked 2026-12-24 · https://alt.xyz/itm/babf0a7a-3eb6-4774-9b39-22f59ff1f176/sold
+`drampa-gx-guardians-rising-115` · checked 2026-12-25 · https://alt.xyz/itm/babf0a7a-3eb6-4774-9b39-22f59ff1f176/sold, https://alt.xyz/itm/1085f104-1c74-46ec-acc5-6bde3fa88a9c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $65
+- **PSA 10**: 16 sales, newest 2026-10-28 at $65
+- **PSA 9**: 16 sales, newest 2026-11-19 at $21
+- **PSA 8**: 6 sales, newest 2026-12-04 at $5
+- **PSA 7**: 1 sale, newest 2022-01-31 at $6
+- **CGC 10**: 1 sale, newest 2026-08-30 at $22
+- **CGC 9**: 3 sales, newest 2026-10-09 at $9
+- **CGC 8.5**: 1 sale, newest 2025-09-28 at $13
+- **CGC 7**: 1 sale, newest 2026-02-02 at $10
+- **CGC Authentic**: 1 sale, newest 2026-01-23 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-02-10 at $50
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Drampa Gx #142
 `drampa-gx-guardians-rising-142` · checked 2026-12-25 · https://alt.xyz/itm/fd9a176d-380d-47a6-9628-f79c1b0fc848/sold, https://alt.xyz/itm/2a37225e-4324-49a7-8bf9-564ff4ed2630/sold
@@ -120263,9 +120272,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-09-02 at $75
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Totodile #19
-`totodile-japanese-shining-legends-19` · checked 2026-12-24 · https://alt.xyz/itm/b051a308-6816-45f2-a15d-a7a51ceb0f60/sold
+`totodile-japanese-shining-legends-19` · checked 2026-12-25 · https://alt.xyz/itm/b051a308-6816-45f2-a15d-a7a51ceb0f60/sold, https://alt.xyz/itm/60aae923-93f8-4f9f-8ba2-6957b1207d4b/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-03 at $66
+- **PSA 10**: 15 sales, newest 2026-10-03 at $66
+- **PSA 9**: 1 sale, newest 2026-05-17 at $20
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Venusaur #3
 `venusaur-japanese-shining-legends-3` · checked 2026-12-25 · https://alt.xyz/itm/d8b243c5-138e-44f0-a450-f09599dbe6cc/sold, https://alt.xyz/itm/63d5ce14-a405-4e85-8bbc-d45154382056/sold

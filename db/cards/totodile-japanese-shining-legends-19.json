@@ -20,9 +20,15 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-02",
+   "d": "2026-10-03",
    "g": "PSA 10",
-   "usd": 51,
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 33,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -32,9 +38,15 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-29",
+   "d": "2026-10-02",
    "g": "PSA 10",
-   "usd": 50,
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 41,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -44,9 +56,57 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-09-27",
    "g": "PSA 10",
    "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 46,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 46,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-27",
+   "g": "PSA 10",
+   "usd": 113,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 9",
+   "usd": 20,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -54,8 +114,23 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/b051a308-6816-45f2-a15d-a7a51ceb0f60/sold"
+  "https://alt.xyz/itm/b051a308-6816-45f2-a15d-a7a51ceb0f60/sold",
+  "https://alt.xyz/itm/60aae923-93f8-4f9f-8ba2-6957b1207d4b/sold"
  ],
  "note": "Era sweep 2017: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   34
+  ],
+  [
+   "PSA 9",
+   2
+  ],
+  [
+   "PSA 8",
+   1
+  ]
+ ]
 }
