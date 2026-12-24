@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 561782 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 561910 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116234,10 +116234,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-08-09 at $10
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Cracked Ice Luminous Frost Deck Alolan Ninetales #28
-`alolan-ninetales-burning-shadows-cracked-ice-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/70d8f660-e296-472b-9b4d-0bda22be764f/sold
+`alolan-ninetales-burning-shadows-cracked-ice-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/70d8f660-e296-472b-9b4d-0bda22be764f/sold, https://alt.xyz/itm/f865fc59-36a8-4238-84fb-c197d1770084/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $1,800
-- **PSA 9**: 1 sale, newest 2026-12-20 at $86
+- **PSA 10**: 4 sales, newest 2026-10-11 at $1,800
+- **PSA 9**: 12 sales, newest 2026-12-20 at $86
+- **PSA 8**: 7 sales, newest 2026-02-06 at $57
+- **PSA 7**: 4 sales, newest 2026-10-04 at $39
+- **PSA 6**: 3 sales, newest 2025-12-26 at $13
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Holo Dusknoir #53
 `dusknoir-burning-shadows-holo-53` · checked 2026-12-24 · https://alt.xyz/itm/22d97de9-c92f-4eae-9884-0bba16dd36dc/sold
@@ -116991,12 +116994,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-16 at $447
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Toys R US Promo Cosmos Holo Alolan Vulpix #21
-`alolan-vulpix-guardians-rising-promo-cosmos-holo-21` · checked 2026-12-24 · https://alt.xyz/itm/1a588749-8165-4916-8eb8-00838731e351/sold
+`alolan-vulpix-guardians-rising-promo-cosmos-holo-21` · checked 2026-12-24 · https://alt.xyz/itm/1a588749-8165-4916-8eb8-00838731e351/sold, https://alt.xyz/itm/01dabd75-bbcb-49aa-8377-f022dd019605/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $1,625
-- **PSA 9**: 5 sales, newest 2026-11-15 at $195
-- **PSA 5**: 1 sale, newest 2026-12-22 at $57
-- **CGC 10**: 3 sales, newest 2026-12-13 at $280
+- **PSA 10**: 16 sales, newest 2026-11-25 at $1,625
+- **PSA 9**: 13 sales, newest 2026-11-15 at $195
+- **PSA 8**: 15 sales, newest 2026-11-26 at $43
+- **PSA 7**: 10 sales, newest 2026-11-22 at $32
+- **PSA 6**: 2 sales, newest 2025-08-30 at $10
+- **PSA 5**: 5 sales, newest 2026-12-22 at $57
+- **CGC 10**: 4 sales, newest 2026-12-13 at $280
+- **CGC 9.5**: 1 sale, newest 2024-04-19 at $15
+- **CGC 9**: 10 sales, newest 2026-06-12 at $15
+- **CGC 8.5**: 16 sales, newest 2026-12-14 at $40
+- **CGC 8**: 9 sales, newest 2026-05-07 at $18
+- **BGS 9**: 1 sale, newest 2025-07-28 at $44
+- **CGC 7.5**: 1 sale, newest 2025-07-17 at $16
+- **Factory Sealed**: 10 sales, newest 2026-12-23 at $50
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Turtonator Gx #131
 `turtonator-gx-guardians-rising-131` · checked 2026-12-24 · https://alt.xyz/itm/1706a474-5db7-4d59-98d1-bdf29ab11b1a/sold

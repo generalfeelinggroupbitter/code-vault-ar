@@ -13654,3 +13654,5 @@ karen-japanese-183 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 month
 ashs-pikachu-star-promo-sm114 | ONEREAD-DONE | 2026-12-24 | replaced 13 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 30 grades
 jolteon-ex-mega-powers-collection-promo-28 | ONEREAD-DONE | 2026-12-24 | replaced 56 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 28 grades
 delinquent-japanese-best-of-184 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 22 grades
+alolan-vulpix-guardians-rising-promo-cosmos-holo-21 | ONEREAD-DONE | 2026-12-24 | replaced 12 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 22 grades
+alolan-ninetales-burning-shadows-cracked-ice-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 7 grades
