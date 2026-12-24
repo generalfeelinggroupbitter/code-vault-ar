@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573015 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573144 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115118,11 +115118,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-15 at $55
 
 ## 2017 Pokémon Best of XY Japanese M Manectric Ex #174
-`m-manectric-ex-japanese-best-of-174` · checked 2026-12-24 · https://alt.xyz/itm/8220c1ea-31ca-4beb-9438-ae0da33f4830/sold
+`m-manectric-ex-japanese-best-of-174` · checked 2026-12-25 · https://alt.xyz/itm/8220c1ea-31ca-4beb-9438-ae0da33f4830/sold, https://alt.xyz/itm/a6bb4020-3634-4926-9ff6-c8573071cc08/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $156
-- **PSA 9**: 1 sale, newest 2026-11-28 at $61
-- **CGC 9**: 1 sale, newest 2026-11-16 at $80
+- **PSA 10**: 16 sales, newest 2026-11-22 at $156
+- **PSA 9**: 15 sales, newest 2026-11-28 at $61
+- **PSA 8**: 1 sale, newest 2023-03-02 at $15
+- **CGC 10**: 3 sales, newest 2026-04-01 at $92
+- **CGC 9**: 2 sales, newest 2026-11-25 at $49
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $10
 
 ## 2017 Pokémon Best of XY Japanese Mewtwo Ex #43
 `mewtwo-ex-japanese-best-of-43` · checked 2026-12-25 · https://alt.xyz/itm/3a3e64ee-5f2c-41c4-a930-0d43a18f951f/sold, https://alt.xyz/itm/c953254a-c405-4422-aa50-96bb63919d44/sold
@@ -116849,10 +116852,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-08-27 at $18
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Machamp Gx #64
-`machamp-gx-64` · checked 2026-12-24 · https://alt.xyz/itm/023fc902-3b70-4437-b4a2-14567d734512/sold
+`machamp-gx-64` · checked 2026-12-25 · https://alt.xyz/itm/023fc902-3b70-4437-b4a2-14567d734512/sold, https://alt.xyz/itm/097373c2-8ac7-4c0d-b655-36bf458933a1/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $225
-- **CGC 10**: 1 sale, newest 2026-10-06 at $101
+- **PSA 10**: 14 sales, newest 2026-12-13 at $225
+- **PSA 9**: 16 sales, newest 2026-08-19 at $27
+- **PSA 8**: 16 sales, newest 2026-12-13 at $30
+- **PSA 7**: 15 sales, newest 2026-08-31 at $15
+- **PSA 6**: 5 sales, newest 2026-11-14 at $14
+- **PSA 5**: 4 sales, newest 2026-12-14 at $22
+- **PSA 3**: 1 sale, newest 2023-12-04 at $10
+- **CGC 10**: 4 sales, newest 2026-10-06 at $101
+- **CGC 9**: 6 sales, newest 2026-11-08 at $12
+- **CGC 8.5**: 10 sales, newest 2026-10-25 at $10
+- **CGC 8**: 3 sales, newest 2026-06-07 at $12
+- **CGC 7**: 1 sale, newest 2025-05-11 at $10
+- **BGS 9**: 2 sales, newest 2022-10-06 at $22
+- **CGC 6**: 1 sale, newest 2026-06-07 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-10-28 at $500
+- **SGC 6**: 1 sale, newest 2026-02-18 at $12
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Marshadow Gx #137
 `marshadow-gx-burning-shadows-137` · checked 2026-12-24 · https://alt.xyz/itm/6c39f957-e523-45d4-bfed-8478071238db/sold, https://alt.xyz/itm/84e2f554-d5a7-4b48-aaf0-aeebb4e488d7/sold
