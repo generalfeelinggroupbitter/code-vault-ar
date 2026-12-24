@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575779 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575907 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114971,10 +114971,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 11 sales, newest 2026-06-18 at $14
 
 ## 2017 Burning Shadows English Alt. Art Ultra Prism Three Pack Blister Porygon #105a
-`porygon-burning-shadows-105` · checked 2026-12-24 · https://alt.xyz/itm/6458706a-7089-4575-870e-b20cc6fec677/sold
+`porygon-burning-shadows-105` · checked 2026-12-25 · https://alt.xyz/itm/6458706a-7089-4575-870e-b20cc6fec677/sold, https://alt.xyz/itm/bf02c5d6-928a-4a34-8d8b-9a91770b8c1e/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-13 at $180
-- **CGC 10**: 1 sale, newest 2026-12-01 at $75
+- **PSA 10**: 5 sales, newest 2026-05-13 at $565
+- **PSA 9**: 6 sales, newest 2026-10-13 at $180
+- **PSA 8**: 14 sales, newest 2026-10-07 at $36
+- **PSA 7**: 6 sales, newest 2026-10-07 at $36
+- **PSA 6**: 6 sales, newest 2026-07-21 at $16
+- **PSA 5**: 2 sales, newest 2026-08-27 at $20
+- **CGC 10**: 2 sales, newest 2026-12-01 at $75
+- **CGC 9**: 4 sales, newest 2026-12-23 at $12
 
 ## 2017 Burning Shadows English Gardevoir Gx #140
 `gardevoir-gx-burning-shadows-140` · checked 2026-12-25 · https://alt.xyz/itm/19b8c13b-f809-40cb-9e8f-284cd2982fff/sold, https://alt.xyz/itm/beb0f468-9574-4c68-80e8-9f727dc78967/sold
@@ -120052,9 +120058,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-22 at $52
 
 ## 2017 Pokémon Sun and Moon Tauros Gx #100
-`tauros-gx-100` · checked 2026-12-24 · https://alt.xyz/itm/f879ecb3-45c7-468a-893e-6f5549fe2790/sold
+`tauros-gx-100` · checked 2026-12-25 · https://alt.xyz/itm/f879ecb3-45c7-468a-893e-6f5549fe2790/sold, https://alt.xyz/itm/1e39d24b-7a38-4073-acfc-df362d0190c0/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-22 at $180
+- **PSA 10**: 16 sales, newest 2026-12-22 at $180
+- **PSA 9**: 13 sales, newest 2026-10-05 at $25
+- **PSA 8**: 15 sales, newest 2026-12-21 at $13
+- **PSA 7**: 8 sales, newest 2026-09-12 at $21
+- **PSA 6**: 7 sales, newest 2026-10-11 at $14
+- **PSA 5**: 1 sale, newest 2026-03-31 at $11
+- **CGC 10**: 3 sales, newest 2026-03-16 at $13
+- **CGC 9**: 8 sales, newest 2026-09-20 at $11
+- **CGC 8.5**: 7 sales, newest 2026-11-24 at $10
+- **CGC 8**: 3 sales, newest 2026-07-31 at $25
+- **BGS 9**: 1 sale, newest 2023-03-09 at $13
+- **BGS 8.5**: 1 sale, newest 2026-03-31 at $14
+- **BGS 6.5**: 1 sale, newest 2025-06-09 at $3
+- **BGS 7.5**: 1 sale, newest 2022-07-25 at $11
+- **CGC 3.5**: 1 sale, newest 2025-05-11 at $8
+- **CGC 5**: 1 sale, newest 2024-06-03 at $7
+- **CGC 7.5**: 1 sale, newest 2025-05-11 at $11
+- **CGC Authentic**: 3 sales, newest 2026-05-20 at $5
 
 ## 2017 Pokémon Sun and Moon To Have Seen the Battle Rainbow Japanese Charizard Gx #52
 `charizard-gx-japanese-to-have-seen-battle-rainbow-52` · checked 2026-12-24 · https://alt.xyz/itm/1a510cdf-1078-48ed-aae4-47f2fc4e0063/sold, https://alt.xyz/itm/3cb2a8ef-c342-4588-9b6c-c95ff93e15d1/sold
