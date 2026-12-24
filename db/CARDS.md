@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567802 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567923 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117472,11 +117472,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-02-18 at $50
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Sylveon Gx #92
-`sylveon-gx-guardians-rising-92` · checked 2026-12-24 · https://alt.xyz/itm/8b36969c-5a68-475d-97f3-c95e3a44f35c/sold
+`sylveon-gx-guardians-rising-92` · checked 2026-12-25 · https://alt.xyz/itm/8b36969c-5a68-475d-97f3-c95e3a44f35c/sold, https://alt.xyz/itm/aafadbed-5d4c-4eea-9e3b-8db360c6ce27/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-16 at $455
-- **PSA 9**: 9 sales, newest 2026-12-09 at $74
-- **CGC 10**: 1 sale, newest 2026-10-16 at $149
+- **PSA 10**: 15 sales, newest 2026-12-07 at $417
+- **PSA 9**: 14 sales, newest 2026-12-17 at $40
+- **PSA 8**: 15 sales, newest 2026-12-09 at $40
+- **PSA 7**: 8 sales, newest 2026-05-27 at $22
+- **PSA 6**: 16 sales, newest 2026-12-13 at $11
+- **PSA 5**: 14 sales, newest 2026-09-18 at $15
+- **PSA 4**: 3 sales, newest 2026-06-19 at $23
+- **PSA 2**: 1 sale, newest 2024-12-09 at $12
+- **CGC 10**: 15 sales, newest 2026-12-07 at $50
+- **CGC 9.5**: 3 sales, newest 2026-02-24 at $33
+- **CGC 9**: 10 sales, newest 2026-11-18 at $35
+- **CGC 8.5**: 10 sales, newest 2026-11-25 at $19
+- **CGC 8**: 4 sales, newest 2026-08-23 at $23
+- **CGC 6**: 1 sale, newest 2026-11-22 at $11
+- **CGC 6.5**: 2 sales, newest 2026-01-25 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-19 at $4
+- **CGC Pristine 10**: 1 sale, newest 2025-10-20 at $400
+- **PSA 8.5**: 1 sale, newest 2026-04-24 at $26
+- **PSA Authentic**: 7 sales, newest 2025-11-03 at $160
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Tapu Lele Gx #155
 `tapu-lele-gx-guardians-rising-155` · checked 2026-12-24 · https://alt.xyz/itm/6b466bd8-0875-4c43-8a56-da4ef6118d4f/sold

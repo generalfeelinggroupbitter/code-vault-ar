@@ -13750,3 +13750,4 @@ m-manectric-ex-mega-powers-collection-promo-24 | ONEREAD-DONE | 2026-12-25 | rep
 metagross-gx-guardians-rising-139 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 25 grades
 gumshoos-gx-145 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 25 grades
 greninja-japanese-best-of-reverse-holo-26 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades
+sylveon-gx-guardians-rising-92 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 27 grades
