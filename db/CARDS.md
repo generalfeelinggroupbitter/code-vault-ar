@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567658 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 567708 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117326,10 +117326,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-20 at $170
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Metagross Gx #139
-`metagross-gx-guardians-rising-139` · checked 2026-12-24 · https://alt.xyz/itm/c898b4cd-1e23-41f6-9238-db4fb425b752/sold
+`metagross-gx-guardians-rising-139` · checked 2026-12-25 · https://alt.xyz/itm/c898b4cd-1e23-41f6-9238-db4fb425b752/sold, https://alt.xyz/itm/1917562d-61a1-4a88-9838-24f9d556b2c0/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-30 at $500
-- **PSA 9**: 3 sales, newest 2026-11-08 at $100
+- **PSA 10**: 16 sales, newest 2026-10-30 at $500
+- **PSA 9**: 14 sales, newest 2026-11-08 at $100
+- **PSA 8**: 12 sales, newest 2026-10-25 at $40
+- **PSA 7**: 2 sales, newest 2026-08-03 at $15
+- **CGC 10**: 2 sales, newest 2025-07-24 at $30
+- **CGC 9**: 6 sales, newest 2026-09-22 at $30
+- **CGC 8.5**: 2 sales, newest 2026-08-11 at $16
+- **BGS 9**: 1 sale, newest 2025-04-06 at $21
+- **CGC 7.5**: 2 sales, newest 2026-11-04 at $15
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $8
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Metagross Gx #157
 `metagross-gx-guardians-rising-157` · checked 2026-12-24 · https://alt.xyz/itm/3236d880-ae4c-4583-a4f0-3b090dcbaa29/sold
