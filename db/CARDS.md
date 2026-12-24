@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553766 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 553806 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -110880,9 +110880,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-07 at $180
 
 ## 2016 Pokémon XY Fates Collide 2nd Place Pokémon League Lucario-Reverse #63
-`lucario-reverse-fates-collide-reverse-holo-63` · checked 2026-12-24 · https://alt.xyz/itm/dcd24d84-ee44-4969-9e62-44911c883b7c/sold
+`lucario-reverse-fates-collide-reverse-holo-63` · checked 2026-12-24 · https://alt.xyz/itm/dcd24d84-ee44-4969-9e62-44911c883b7c/sold, https://alt.xyz/itm/90a29e9a-461c-4687-b9da-6fc22ed67ace/sold
 
-- **PSA 7**: 2 sales, newest 2026-10-22 at $100
+- **PSA 9**: 2 sales, newest 2026-07-10 at $578
+- **PSA 8**: 9 sales, newest 2026-06-20 at $275
+- **PSA 7**: 10 sales, newest 2026-06-08 at $400
+- **PSA 4**: 1 sale, newest 2024-10-19 at $13
 
 ## 2016 Pokémon XY Fates Collide Alakazam Ex #117
 `alakazam-ex-fates-collide-117` · checked 2026-12-23 · https://alt.xyz/itm/88611c68-a1a3-4b27-a221-1ad2490dc3e3/sold, https://alt.xyz/itm/83ceedff-8b78-4605-83f4-7f845584715f/sold
@@ -114007,10 +114010,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-09-06 at $82
 
 ## 2016 XY & XY Break Promo Japanese May - July 2016 Gym Pack Talonflame Break #238
-`talonflame-break-japanese-promo-238` · checked 2026-12-24 · https://alt.xyz/itm/774f85df-b618-464c-81e0-ed4b48b17915/sold
+`talonflame-break-japanese-promo-238` · checked 2026-12-24 · https://alt.xyz/itm/774f85df-b618-464c-81e0-ed4b48b17915/sold, https://alt.xyz/itm/5517731b-cea7-4408-9c23-4cf522b903fa/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-21 at $81
-- **PSA 9**: 1 sale, newest 2026-12-15 at $100
+- **PSA 10**: 16 sales, newest 2026-11-21 at $81
+- **PSA 9**: 3 sales, newest 2026-12-15 at $100
+- **PSA 5**: 1 sale, newest 2023-02-06 at $13
+- **CGC 10**: 2 sales, newest 2026-04-12 at $31
 
 ## 2016 XY & XY Break Promo Japanese Nov. 2015 - Jan. 2016 Gym Pack Froakie #167
 `froakie-japanese-break-promo-167` · checked 2026-12-23 · https://alt.xyz/itm/6e2ff490-1f14-434e-af5d-32d0921deef2/sold, https://alt.xyz/itm/e2cd5f39-a6fe-4ad2-aa46-2d1cbec79dc1/sold
