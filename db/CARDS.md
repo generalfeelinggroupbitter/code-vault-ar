@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562088 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562243 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115641,14 +115641,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-12-19 at $680
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Ash's Pikachu Gx #005
-`ashs-pikachu-gx-japanese-ash-vs-team-rocket-deck-kit-5` · checked 2026-12-24 · https://alt.xyz/itm/28bf424a-ea20-4e5b-9c3c-57cbd375ee22/sold
+`ashs-pikachu-gx-japanese-ash-vs-team-rocket-deck-kit-5` · checked 2026-12-24 · https://alt.xyz/itm/28bf424a-ea20-4e5b-9c3c-57cbd375ee22/sold, https://alt.xyz/itm/978e941e-ff6c-4393-81e1-2464473693e8/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $1,082
-- **PSA 9**: 8 sales, newest 2026-11-29 at $455
-- **PSA 8**: 3 sales, newest 2026-12-16 at $350
+- **PSA 10**: 15 sales, newest 2026-12-15 at $1,082
+- **PSA 9**: 15 sales, newest 2026-11-29 at $455
+- **PSA 8**: 15 sales, newest 2026-12-16 at $350
+- **PSA 7**: 4 sales, newest 2026-08-15 at $305
+- **PSA 6**: 4 sales, newest 2026-06-07 at $240
+- **PSA 5**: 4 sales, newest 2026-09-02 at $103
+- **PSA 4**: 1 sale, newest 2026-07-06 at $210
+- **PSA 1**: 2 sales, newest 2026-01-17 at $112
+- **CGC 10**: 9 sales, newest 2026-04-19 at $1,044
+- **CGC 9**: 1 sale, newest 2024-07-15 at $68
+- **CGC 8.5**: 4 sales, newest 2026-04-02 at $256
 - **CGC 7**: 1 sale, newest 2026-12-17 at $232
-- **CGC 5.5**: 1 sale, newest 2026-10-18 at $118
+- **BGS 10**: 1 sale, newest 2025-04-08 at $360
+- **BGS 9.5**: 1 sale, newest 2026-07-16 at $600
+- **BGS 7**: 1 sale, newest 2025-07-03 at $70
+- **BGS 7.5**: 1 sale, newest 2026-08-02 at $318
+- **CGC 3.5**: 1 sale, newest 2026-01-09 at $65
+- **CGC 5**: 1 sale, newest 2026-03-25 at $100
+- **CGC 5.5**: 2 sales, newest 2026-10-18 at $118
+- **CGC 6**: 1 sale, newest 2025-02-16 at $60
+- **CGC 6.5**: 1 sale, newest 2024-04-28 at $28
 - **CGC 7.5**: 1 sale, newest 2026-12-09 at $245
+- **CGC Pristine 10**: 6 sales, newest 2026-12-20 at $1,825
+- **PSA Authentic**: 3 sales, newest 2026-04-20 at $700
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Lycanroc #012
 `lycanroc-japanese-ash-vs-team-rocket-deck-kit-12` · checked 2026-12-24 · https://alt.xyz/itm/060d161d-2b71-44b7-a2c2-988260b1ff62/sold
@@ -116780,15 +116798,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-19 at $90
 
 ## 2017 Pokémon Sun and Moon Espeon Gx #140
-`espeon-gx-140` · checked 2026-12-24 · https://alt.xyz/itm/89af298f-bf47-44c0-8eb4-f896dc7e8444/sold
+`espeon-gx-140` · checked 2026-12-24 · https://alt.xyz/itm/89af298f-bf47-44c0-8eb4-f896dc7e8444/sold, https://alt.xyz/itm/0a8d2f31-6f4a-48a9-8ecd-097414bf6d2a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $465
-- **PSA 9**: 16 sales, newest 2026-12-21 at $68
-- **PSA 8**: 1 sale, newest 2026-11-28 at $67
+- **PSA 10**: 13 sales, newest 2026-12-21 at $465
+- **PSA 9**: 14 sales, newest 2026-12-21 at $68
+- **PSA 8**: 15 sales, newest 2026-12-19 at $50
+- **PSA 7**: 10 sales, newest 2026-09-19 at $30
+- **PSA 6**: 1 sale, newest 2026-02-03 at $24
+- **PSA 4**: 1 sale, newest 2025-02-12 at $15
 - **PSA 1**: 2 sales, newest 2026-12-17 at $96
-- **CGC 10**: 3 sales, newest 2026-10-11 at $119
-- **CGC 9**: 2 sales, newest 2026-12-21 at $50
-- **BGS 9**: 1 sale, newest 2026-10-07 at $58
+- **CGC 10**: 13 sales, newest 2026-10-11 at $119
+- **CGC 9.5**: 4 sales, newest 2026-03-01 at $22
+- **CGC 9**: 15 sales, newest 2026-12-15 at $53
+- **CGC 8.5**: 16 sales, newest 2026-10-31 at $34
+- **CGC 8**: 5 sales, newest 2026-12-09 at $35
+- **BGS 9.5**: 3 sales, newest 2025-09-25 at $113
+- **BGS 9**: 4 sales, newest 2026-10-07 at $58
+- **BGS 8.5**: 1 sale, newest 2026-02-14 at $26
+- **BGS 8**: 1 sale, newest 2025-08-24 at $20
+- **CGC 7.5**: 2 sales, newest 2025-11-16 at $17
+- **CGC Authentic**: 8 sales, newest 2026-11-08 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-05-27 at $269
+- **SGC 6**: 1 sale, newest 2023-08-16 at $10
+- **SGC 9**: 1 sale, newest 2026-10-18 at $37
 
 ## 2017 Pokémon Sun and Moon Espeon Gx #61
 `espeon-gx-61` · checked 2026-12-24 · https://alt.xyz/itm/86fd9588-26f3-4245-882a-6a52350e74e7/sold
