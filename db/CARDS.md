@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571851 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571930 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114912,9 +114912,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-10-20 at $60
 
 ## 2017 Black Star Promos - XY English Holo Magearna Mythical Collection Meloetta #XY193
-`meloetta-star-promo-holo-xy193` · checked 2026-12-24 · https://alt.xyz/itm/d8122d6b-70a5-4bdf-9abc-bbd1da7ed3a0/sold
+`meloetta-star-promo-holo-xy193` · checked 2026-12-25 · https://alt.xyz/itm/d8122d6b-70a5-4bdf-9abc-bbd1da7ed3a0/sold, https://alt.xyz/itm/738d6451-8b34-4eee-9c90-38873b18fbc7/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-28 at $325
+- **PSA 10**: 4 sales, newest 2026-08-02 at $1,325
+- **PSA 9**: 9 sales, newest 2026-10-28 at $325
+- **PSA 8**: 6 sales, newest 2026-06-30 at $15
+- **PSA 7**: 3 sales, newest 2026-10-06 at $23
+- **PSA 6**: 3 sales, newest 2026-11-06 at $23
+- **PSA 5**: 2 sales, newest 2026-06-15 at $9
+- **CGC 9**: 1 sale, newest 2025-11-09 at $8
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $8
+- **CGC Authentic**: 11 sales, newest 2026-06-18 at $14
 
 ## 2017 Burning Shadows English Alt. Art Ultra Prism Three Pack Blister Porygon #105a
 `porygon-burning-shadows-105` · checked 2026-12-24 · https://alt.xyz/itm/6458706a-7089-4575-870e-b20cc6fec677/sold
@@ -117914,10 +117922,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-14 at $52
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Wishiwashi Gx #151
-`wishiwashi-gx-guardians-rising-151` · checked 2026-12-24 · https://alt.xyz/itm/7c8e6676-95bc-4444-a919-9075a856a981/sold
+`wishiwashi-gx-guardians-rising-151` · checked 2026-12-25 · https://alt.xyz/itm/7c8e6676-95bc-4444-a919-9075a856a981/sold, https://alt.xyz/itm/65cc6b0b-4ddb-4c8e-b2a6-f86500f8725f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $156
-- **CGC 10**: 1 sale, newest 2026-10-05 at $50
+- **PSA 10**: 16 sales, newest 2026-12-23 at $275
+- **PSA 9**: 16 sales, newest 2026-10-24 at $40
+- **PSA 8**: 5 sales, newest 2025-07-04 at $16
+- **PSA 7**: 1 sale, newest 2025-08-11 at $28
+- **CGC 10**: 3 sales, newest 2026-10-05 at $50
+- **CGC 9.5**: 1 sale, newest 2024-03-17 at $15
+- **CGC 8**: 1 sale, newest 2026-01-20 at $17
+- **BGS 9**: 1 sale, newest 2021-05-15 at $35
+- **CGC 2.5**: 1 sale, newest 2026-02-05 at $17
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $103
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Wishiwashi Gx #38
 `wishiwashi-gx-guardians-rising-38` · checked 2026-12-24 · https://alt.xyz/itm/0f21596d-7712-4943-8725-93f790b9f007/sold
