@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565876 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565969 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118528,16 +118528,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-22 at $140
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Mewtwo Gx #76
-`mewtwo-gx-shining-legends-76` · checked 2026-12-24 · https://alt.xyz/itm/d02d4c5e-376b-4b1a-a5a6-2133373bc6e9/sold
+`mewtwo-gx-shining-legends-76` · checked 2026-12-25 · https://alt.xyz/itm/d02d4c5e-376b-4b1a-a5a6-2133373bc6e9/sold, https://alt.xyz/itm/5f9af720-8687-40de-b516-efeb2124e9ca/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $750
-- **PSA 9**: 14 sales, newest 2026-12-14 at $101
-- **PSA 8**: 5 sales, newest 2026-12-19 at $68
-- **PSA 6**: 1 sale, newest 2026-10-29 at $70
-- **CGC 9**: 2 sales, newest 2026-10-28 at $120
-- **CGC 8.5**: 1 sale, newest 2026-11-12 at $76
-- **BGS 9**: 1 sale, newest 2026-12-08 at $150
-- **BGS 8.5**: 1 sale, newest 2026-11-07 at $66
+- **PSA 10**: 15 sales, newest 2026-12-18 at $750
+- **PSA 9**: 13 sales, newest 2026-12-14 at $101
+- **PSA 8**: 16 sales, newest 2026-12-19 at $68
+- **PSA 7**: 6 sales, newest 2026-12-09 at $40
+- **PSA 6**: 4 sales, newest 2026-10-29 at $70
+- **PSA 5**: 1 sale, newest 2026-01-14 at $35
+- **PSA 3**: 1 sale, newest 2021-12-17 at $20
+- **CGC 10**: 8 sales, newest 2026-05-14 at $203
+- **CGC 9.5**: 2 sales, newest 2026-06-14 at $91
+- **CGC 9**: 12 sales, newest 2026-10-28 at $120
+- **CGC 8.5**: 8 sales, newest 2026-11-12 at $76
+- **CGC 8**: 7 sales, newest 2026-06-25 at $90
+- **BGS 10**: 1 sale, newest 2024-05-24 at $275
+- **BGS 9.5**: 15 sales, newest 2026-09-20 at $200
+- **BGS 9**: 11 sales, newest 2026-12-08 at $150
+- **BGS 8.5**: 5 sales, newest 2026-11-07 at $66
+- **BGS 8**: 2 sales, newest 2026-03-28 at $99
+- **BGS 7**: 1 sale, newest 2025-09-28 at $40
+- **CGC 5.5**: 1 sale, newest 2026-03-03 at $48
+- **CGC 6**: 1 sale, newest 2023-12-11 at $30
+- **PSA 8.5**: 1 sale, newest 2021-03-27 at $135
+- **SGC 10**: 1 sale, newest 2022-04-03 at $164
+- **SGC 8**: 1 sale, newest 2022-03-06 at $49
+- **SGC 9.5**: 1 sale, newest 2022-07-23 at $74
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Mewtwo Gx #78
 `mewtwo-gx-shining-legends-78` · checked 2026-12-24 · https://alt.xyz/itm/bc41b112-85a2-49dd-92bf-4a068a375c40/sold, https://alt.xyz/itm/d645aa9b-93b3-4571-bd68-81d64b5d3e47/sold, https://alt.xyz/itm/df34a475-3853-4de7-b2e4-1bf37617fc7b/sold
