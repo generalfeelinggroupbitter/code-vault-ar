@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552155 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552249 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -73133,12 +73133,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 2 sales, newest 2024-08-16 at $217
 
 ## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Dialga #074
-`dialga-japanese-legendary-present-campaign-promo-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/7b8fbba5-45ba-4461-8169-5223006ef902/sold
+`dialga-japanese-legendary-present-campaign-promo-holo-74` · checked 2026-12-24 · https://alt.xyz/itm/7b8fbba5-45ba-4461-8169-5223006ef902/sold, https://alt.xyz/itm/0993b4e0-17d9-46f4-a34d-d23228bf86d8/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-03 at $3,172
-- **PSA 9**: 2 sales, newest 2026-11-15 at $870
+- **PSA 10**: 13 sales, newest 2026-12-03 at $3,638
+- **PSA 9**: 16 sales, newest 2026-12-19 at $595
+- **PSA 8**: 9 sales, newest 2026-05-22 at $413
+- **PSA 7**: 5 sales, newest 2026-09-02 at $277
+- **PSA 6**: 1 sale, newest 2026-07-11 at $173
+- **PSA 5**: 1 sale, newest 2021-10-16 at $67
+- **CGC 10**: 3 sales, newest 2026-03-04 at $510
+- **CGC 9.5**: 1 sale, newest 2026-03-03 at $329
 - **CGC 8.5**: 1 sale, newest 2026-11-22 at $372
+- **CGC 8**: 3 sales, newest 2025-03-02 at $86
+- **BGS 9.5**: 2 sales, newest 2024-07-08 at $240
+- **BGS 6**: 1 sale, newest 2023-04-24 at $50
+- **CGC 6**: 1 sale, newest 2025-05-25 at $50
 - **CGC 6.5**: 1 sale, newest 2026-12-06 at $228
+- **CGC Pristine 10**: 4 sales, newest 2026-05-03 at $3,400
 
 ## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Kyogre #071LP
 `kyogre-japanese-legendary-present-campaign-promo-holo-71` · checked 2026-12-18 · https://alt.xyz/itm/a4f2b55b-abad-43c1-90ac-51cd8b006d1e/sold, https://alt.xyz/itm/63910ae5-fe82-46ba-9377-1f32c1df017c/sold
@@ -105404,10 +105415,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2024-11-05 at $7
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Kyogre #SM129
-`kyogre-star-promo-sm129` · checked 2026-12-22 · https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold
+`kyogre-star-promo-sm129` · checked 2026-12-24 · https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold, https://alt.xyz/itm/6483befd-7655-45fb-a733-058525a46876/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-21 at $405
-- **PSA 7**: 1 sale, newest 2026-10-11 at $275
+- **PSA 10**: 5 sales, newest 2026-12-23 at $8,100
+- **PSA 9**: 14 sales, newest 2026-11-20 at $223
+- **PSA 8**: 15 sales, newest 2026-12-06 at $87
+- **PSA 7**: 2 sales, newest 2026-10-23 at $123
+- **CGC 9**: 3 sales, newest 2026-07-28 at $45
+- **CGC 8.5**: 6 sales, newest 2026-10-21 at $170
+- **CGC 8**: 4 sales, newest 2026-11-07 at $44
+- **CGC 6.5**: 1 sale, newest 2025-10-14 at $20
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $86
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Oricorio #SM19
 `oricorio-star-promo-sm19` · checked 2026-12-23 · https://alt.xyz/itm/a8f97aaf-4c48-428c-ac9f-171701f0e85f/sold, https://alt.xyz/itm/94c02d62-c6d9-4b75-a4cc-a02f388fbc63/sold

@@ -13476,3 +13476,5 @@ kyogre-star-promo-sm129 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-check
 lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 1998 Gym Booster 1: Leaders' Stadium Japanese Holo (No Rarity) Kuchiba City Gym Deck Lt. Surge's Magneton
 moltres-bandai-carddass-vending-1996-red-prism | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 1996 Pokemon Bandai Carddass Vending Red Card Prism Holo Moltres #146
 rayquaza-vmax-japanese-vmax-climax-csr-252 | MACHINE-RETRY | 2026-12-24 | exact Alt name hand-checked by manager: 2021 Pokemon Sword and Shield Vmax Climax Japanese Character Super Rare Rayquaza Vmax #252
+dialga-japanese-legendary-present-campaign-promo-holo-74 | ONEREAD-DONE | 2026-12-24 | replaced 14 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 27 grades
+kyogre-star-promo-sm129 | ONEREAD-DONE | 2026-12-24 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 15 grades
