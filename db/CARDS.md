@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554325 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554379 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106387,9 +106387,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-10-11 at $65
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Koffing #48
-`koffing-japanese-20th-anniversary-collection-48` · checked 2026-12-24 · https://alt.xyz/itm/72988dfd-fae1-4884-a4aa-55440a8b7825/sold
+`koffing-japanese-20th-anniversary-collection-48` · checked 2026-12-24 · https://alt.xyz/itm/72988dfd-fae1-4884-a4aa-55440a8b7825/sold, https://alt.xyz/itm/d7abc1d1-abe2-4cab-94a5-5a4eca9bd198/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-02 at $99
+- **PSA 10**: 16 sales, newest 2026-12-02 at $99
+- **PSA 9**: 5 sales, newest 2026-04-08 at $16
+- **CGC 10**: 8 sales, newest 2026-12-06 at $9
+- **CGC 9.5**: 1 sale, newest 2026-08-02 at $12
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $7
+- **CGC 6**: 2 sales, newest 2025-03-23 at $10
+- **CGC 7.5**: 1 sale, newest 2026-06-29 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-12-02 at $31
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese M Venusaur Ex #2
 `m-venusaur-ex-japanese-20th-anniversary-collection-2` · checked 2026-12-24 · https://alt.xyz/itm/2158ca5f-dd25-4f5f-85ee-f68dde64c5ec/sold, https://alt.xyz/itm/b36e0113-5b07-46f9-a987-6eb647bf84c5/sold
@@ -113742,9 +113750,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-10-08 at $45
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Oshawott #30
-`oshawott-steam-siege-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/d505901f-af96-400f-91cf-29450bfa61ba/sold
+`oshawott-steam-siege-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/d505901f-af96-400f-91cf-29450bfa61ba/sold, https://alt.xyz/itm/afcb2887-dac1-42d3-af92-0b3b1a2c3adc/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-18 at $99
+- **PSA 10**: 1 sale, newest 2022-09-11 at $16
+- **PSA 9**: 4 sales, newest 2026-11-18 at $99
+- **PSA 8**: 4 sales, newest 2026-03-11 at $10
+- **PSA 7**: 3 sales, newest 2022-10-25 at $8
+- **CGC 10**: 1 sale, newest 2025-05-18 at $11
+- **CGC 9.5**: 1 sale, newest 2026-04-17 at $34
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $10
+- **CGC 8**: 1 sale, newest 2026-05-31 at $11
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Pyroar Break #24
 `pyroar-break-steam-siege-reverse-holo-24` · checked 2026-12-23 · https://alt.xyz/itm/eaa2d2cb-3ce5-41a1-9dc2-2e23ab9e5343/sold, https://alt.xyz/itm/7c4fcd27-c179-4147-8cfa-b3b5c2ffb1c0/sold
