@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 573672 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 573731 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115562,9 +115562,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $200
 
 ## 2017 Pokémon Japanese Sun & Moon Ultra Sun Dialga Gx #75
-`dialga-gx-japanese-ultra-75` · checked 2026-12-24 · https://alt.xyz/itm/f3cb96c5-ac3f-42ea-bc27-a7e472a52d55/sold
+`dialga-gx-japanese-ultra-75` · checked 2026-12-25 · https://alt.xyz/itm/f3cb96c5-ac3f-42ea-bc27-a7e472a52d55/sold, https://alt.xyz/itm/2fdbc85a-15c3-4a98-b7b8-27e8e1ef2af4/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $240
+- **PSA 10**: 16 sales, newest 2026-11-22 at $240
+- **PSA 9**: 2 sales, newest 2025-06-01 at $22
+- **PSA 6**: 1 sale, newest 2022-12-18 at $23
+- **CGC 10**: 1 sale, newest 2026-06-23 at $142
+- **BGS Black Label 10**: 1 sale, newest 2024-02-07 at $375
 
 ## 2017 Pokémon Japanese the Best of XY Articuno-Reverse Foil #17
 `articuno-reverse-foil-japanese-best-of-reverse-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/b5c6ccd6-d01d-4fdc-a68d-965ac9999ce9/sold, https://alt.xyz/itm/4135762b-18e1-433d-bae7-329af57911d4/sold
@@ -117401,9 +117405,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-13 at $148
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Nihilego Gx #49
-`nihilego-gx-crimson-invasion-49` · checked 2026-12-24 · https://alt.xyz/itm/22f9b785-70b9-429b-80f1-1846f8be4973/sold
+`nihilego-gx-crimson-invasion-49` · checked 2026-12-25 · https://alt.xyz/itm/22f9b785-70b9-429b-80f1-1846f8be4973/sold, https://alt.xyz/itm/33545ee5-065c-4bc8-baaa-9828e81e8185/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-11 at $252
+- **PSA 10**: 15 sales, newest 2026-11-11 at $252
+- **PSA 9**: 16 sales, newest 2026-11-11 at $25
+- **PSA 8**: 4 sales, newest 2026-09-30 at $19
+- **PSA 7**: 2 sales, newest 2026-03-21 at $10
+- **PSA 5**: 1 sale, newest 2022-02-22 at $4
+- **CGC 9**: 2 sales, newest 2024-10-27 at $7
+- **CGC 8.5**: 1 sale, newest 2026-06-14 at $11
+- **BGS 10**: 1 sale, newest 2022-01-31 at $75
+- **CGC Pristine 10**: 3 sales, newest 2026-08-28 at $25
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Rainbow Rare Alolan Exeggutor Gx #118
 `alolan-exeggutor-gx-crimson-invasion-118` · checked 2026-12-25 · https://alt.xyz/itm/f0c19003-61e4-4ef3-afe9-11b274051b14/sold, https://alt.xyz/itm/dd48ebeb-1722-45f4-be2c-5205a1c5ab60/sold
