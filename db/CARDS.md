@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 562689 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 562810 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115191,11 +115191,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-09 at $105
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Lana #118
-`lana-high-class-pack-gx-battle-boost-118` · checked 2026-12-24 · https://alt.xyz/itm/1d2c3569-c632-4da1-8950-d9722b2c2a90/sold
+`lana-high-class-pack-gx-battle-boost-118` · checked 2026-12-24 · https://alt.xyz/itm/1d2c3569-c632-4da1-8950-d9722b2c2a90/sold, https://alt.xyz/itm/17523d65-ec5e-4132-bbc6-6af008503c02/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $1,365
-- **PSA 9**: 5 sales, newest 2026-11-27 at $133
+- **PSA 10**: 15 sales, newest 2026-11-15 at $1,365
+- **PSA 9**: 16 sales, newest 2026-11-27 at $133
+- **PSA 8**: 8 sales, newest 2026-09-16 at $67
+- **PSA 7**: 2 sales, newest 2026-07-05 at $65
 - **CGC 10**: 1 sale, newest 2026-10-18 at $126
+- **BGS 10**: 1 sale, newest 2023-07-15 at $2,000
+- **BGS 9.5**: 1 sale, newest 2025-05-18 at $372
+- **BGS 9**: 1 sale, newest 2025-05-18 at $252
+- **CGC 7.5**: 1 sale, newest 2025-10-11 at $140
 
 ## 2017 Pokémon High Class Pack Gx Battle Boost Mimikyu #43
 `mimikyu-high-class-pack-gx-battle-boost-43` · checked 2026-12-24 · https://alt.xyz/itm/a6ec057e-de0b-4412-9556-842a68124d8f/sold
@@ -118846,11 +118852,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 9 sales, newest 2026-07-26 at $13
 
 ## 2017 Pokémon XY Black Star Promo Volcanion Mythical Collection Volcanion #XY185
-`volcanion-star-promo-xy185` · checked 2026-12-24 · https://alt.xyz/itm/e73bc13e-d2ea-43d8-89c2-7ad057521812/sold
+`volcanion-star-promo-xy185` · checked 2026-12-24 · https://alt.xyz/itm/e73bc13e-d2ea-43d8-89c2-7ad057521812/sold, https://alt.xyz/itm/3a08e7d8-1047-4a52-b3f8-f66e4220bec6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $475
-- **PSA 9**: 11 sales, newest 2026-12-17 at $51
-- **CGC 10**: 3 sales, newest 2026-11-14 at $56
+- **PSA 10**: 16 sales, newest 2026-12-23 at $610
+- **PSA 9**: 13 sales, newest 2026-12-17 at $51
+- **PSA 8**: 15 sales, newest 2026-11-10 at $50
+- **PSA 7**: 2 sales, newest 2026-07-31 at $40
+- **PSA 5**: 2 sales, newest 2026-08-02 at $20
+- **CGC 10**: 15 sales, newest 2026-11-14 at $56
+- **CGC 9.5**: 5 sales, newest 2025-11-23 at $76
+- **CGC 9**: 16 sales, newest 2026-12-15 at $33
+- **CGC 8.5**: 13 sales, newest 2026-11-28 at $13
+- **CGC 8**: 4 sales, newest 2026-06-21 at $14
+- **CGC 7**: 2 sales, newest 2026-06-21 at $11
+- **BGS 9.5**: 1 sale, newest 2025-06-03 at $68
+- **CGC Authentic**: 6 sales, newest 2026-08-23 at $19
+- **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $380
 
 ## 2017 Pokémon XY Black Star Promos Mega Camerupt Ex Premium Collection M Camerupt Ex #XY198
 `m-camerupt-ex-star-promo-xy198` · checked 2026-12-24 · https://alt.xyz/itm/6b9b3e6d-936b-41f1-a1c0-4a6285f94b68/sold

@@ -13668,3 +13668,5 @@ darkrai-gx-burning-shadows-139 | ONEREAD-DONE | 2026-12-24 | replaced 9 sales (l
 n-japanese-best-of-180 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 21 grades
 pikachu-shining-legends-holo-28 | ONEREAD-DONE | 2026-12-24 | replaced 33 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 27 grades
 pikachu-japanese-promo-179 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 19 grades
+volcanion-star-promo-xy185 | ONEREAD-DONE | 2026-12-24 | replaced 30 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 24 grades
+lana-high-class-pack-gx-battle-boost-118 | ONEREAD-DONE | 2026-12-24 | replaced 10 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
