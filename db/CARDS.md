@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 558104 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 558324 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115881,21 +115881,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-12-10 at $79
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Shining Legends Super Premium Collection Holo Shining Lugia #SM82
-`shining-lugia-star-legends-super-premium-collection-promo-holo-sm82` · checked 2026-12-24 · https://alt.xyz/itm/c4cee7e6-f2a9-450b-a76b-824a4aa9f203/sold
+`shining-lugia-star-legends-super-premium-collection-promo-holo-sm82` · checked 2026-12-24 · https://alt.xyz/itm/c4cee7e6-f2a9-450b-a76b-824a4aa9f203/sold, https://alt.xyz/itm/f311db9c-a991-41a6-84be-57fe43a4730b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $3,100
+- **PSA 10**: 14 sales, newest 2026-12-15 at $3,467
 - **PSA 9**: 16 sales, newest 2026-12-22 at $300
-- **PSA 8**: 16 sales, newest 2026-12-21 at $144
-- **PSA 7**: 12 sales, newest 2026-12-14 at $155
-- **PSA 6**: 3 sales, newest 2026-11-17 at $110
-- **PSA 4**: 1 sale, newest 2026-12-11 at $75
-- **PSA 1**: 3 sales, newest 2026-12-03 at $127
-- **CGC 10**: 4 sales, newest 2026-12-21 at $1,200
-- **CGC 9**: 4 sales, newest 2026-11-12 at $180
-- **CGC 8.5**: 9 sales, newest 2026-12-13 at $115
-- **CGC 8**: 4 sales, newest 2026-11-06 at $100
-- **BGS 9.5**: 3 sales, newest 2026-11-17 at $900
+- **PSA 8**: 15 sales, newest 2026-12-21 at $144
+- **PSA 7**: 13 sales, newest 2026-12-14 at $155
+- **PSA 6**: 16 sales, newest 2026-11-17 at $110
+- **PSA 5**: 16 sales, newest 2026-09-24 at $75
+- **PSA 4**: 7 sales, newest 2026-12-11 at $75
+- **PSA 3**: 1 sale, newest 2022-06-29 at $40
+- **PSA 1**: 6 sales, newest 2026-12-03 at $127
+- **CGC 10**: 7 sales, newest 2026-11-17 at $1,025
+- **CGC 9.5**: 6 sales, newest 2026-09-09 at $500
+- **CGC 9**: 15 sales, newest 2026-11-12 at $180
+- **CGC 8.5**: 14 sales, newest 2026-12-13 at $115
+- **CGC 8**: 15 sales, newest 2026-11-06 at $100
+- **CGC 7**: 9 sales, newest 2026-06-29 at $56
+- **BGS 9.5**: 8 sales, newest 2026-11-17 at $900
+- **BGS 9**: 13 sales, newest 2026-07-02 at $169
+- **BGS 8.5**: 9 sales, newest 2026-04-01 at $100
+- **BGS 8**: 6 sales, newest 2025-08-26 at $54
+- **BGS 3.5**: 1 sale, newest 2022-12-15 at $18
+- **CGC 3**: 2 sales, newest 2024-12-16 at $20
 - **CGC 4**: 1 sale, newest 2026-11-15 at $52
+- **CGC 5**: 1 sale, newest 2026-04-06 at $43
+- **CGC 5.5**: 1 sale, newest 2024-06-06 at $30
+- **CGC 6.5**: 2 sales, newest 2025-06-15 at $30
+- **CGC 7.5**: 4 sales, newest 2026-03-31 at $65
+- **CGC Authentic**: 3 sales, newest 2026-09-13 at $74
+- **PSA 8.5**: 1 sale, newest 2026-06-13 at $204
+- **SGC 10**: 1 sale, newest 2024-10-28 at $80
+- **SGC 6**: 1 sale, newest 2026-03-24 at $45
+- **SGC 7**: 1 sale, newest 2026-04-03 at $60
+- **SGC 9**: 4 sales, newest 2026-04-28 at $170
 
 ## 2017 Pokémon Sun and Moon Black Star Promo World Championships Semi-Finalist Champions Festival #SM78
 `champions-festival-star-world-championships-promo-sm78` · checked 2026-12-24 · https://alt.xyz/itm/e84df09d-6882-49cd-9715-0ea37ea9a2e2/sold
@@ -118157,15 +118176,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7**: 1 sale, newest 2026-05-21 at $127
 
 ## 2017 Pokémon XY Black Star Promo Premium Trainer's XY Collection Alternate Art M Sharpedo Ex #XY200a
-`m-sharpedo-ex-star-promo-xy200a` · checked 2026-12-24 · https://alt.xyz/itm/34284230-3449-4440-b478-c01f733eed8c/sold
+`m-sharpedo-ex-star-promo-xy200a` · checked 2026-12-24 · https://alt.xyz/itm/34284230-3449-4440-b478-c01f733eed8c/sold, https://alt.xyz/itm/99a1e071-e3b4-43b3-87a2-c07b572123d3/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $2,640
-- **PSA 9**: 4 sales, newest 2026-12-13 at $225
-- **PSA 8**: 5 sales, newest 2026-12-13 at $90
-- **PSA 7**: 5 sales, newest 2026-12-21 at $66
-- **PSA 6**: 2 sales, newest 2026-12-15 at $60
-- **CGC 9**: 1 sale, newest 2026-11-13 at $120
-- **CGC 8.5**: 1 sale, newest 2026-11-12 at $70
+- **PSA 10**: 14 sales, newest 2026-11-15 at $2,640
+- **PSA 9**: 16 sales, newest 2026-12-13 at $225
+- **PSA 8**: 15 sales, newest 2026-12-13 at $90
+- **PSA 7**: 16 sales, newest 2026-12-21 at $66
+- **PSA 6**: 9 sales, newest 2026-12-15 at $60
+- **PSA 5**: 1 sale, newest 2026-12-14 at $40
+- **PSA 4**: 1 sale, newest 2026-06-20 at $22
+- **PSA 3**: 2 sales, newest 2026-11-12 at $41
+- **PSA 2**: 1 sale, newest 2026-05-07 at $35
+- **PSA 1**: 1 sale, newest 2026-04-23 at $150
+- **CGC 10**: 1 sale, newest 2025-01-19 at $55
+- **CGC 9**: 7 sales, newest 2026-11-22 at $37
+- **CGC 8.5**: 13 sales, newest 2026-11-30 at $22
+- **CGC 8**: 2 sales, newest 2026-09-06 at $35
+- **CGC 6.5**: 2 sales, newest 2026-08-23 at $19
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $16
+- **CGC Authentic**: 1 sale, newest 2026-11-24 at $36
+- **PSA 8.5**: 2 sales, newest 2025-02-23 at $36
 
 ## 2017 Pokémon XY Black Star Promo Volcanion Mythical Collection Celebi #XY187
 `celebi-star-promo-xy187` · checked 2026-12-24 · https://alt.xyz/itm/4dd0318d-8f52-4d33-a194-2c690b3bc14a/sold
