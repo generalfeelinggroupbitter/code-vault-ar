@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 580594 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 580846 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124228,20 +124228,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-12-12 at $140
 
 ## 2018 Pokémon Sun and Moon Promo '19 Yellow A Hidden Fates Premium Collection Rayquaza Gx #177A
-`rayquaza-gx-promo-177` · checked 2026-12-24 · https://alt.xyz/itm/b06cb342-763e-485c-b312-5eabd6fc6f53/sold
+`rayquaza-gx-promo-177` · checked 2026-12-25 · https://alt.xyz/itm/b06cb342-763e-485c-b312-5eabd6fc6f53/sold, https://alt.xyz/itm/f7417d70-e1ba-46fa-939f-4284a5164172/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $420
-- **PSA 9**: 16 sales, newest 2026-12-21 at $157
-- **PSA 8**: 4 sales, newest 2026-12-22 at $150
-- **CGC 10**: 16 sales, newest 2026-12-22 at $240
-- **CGC 9.5**: 1 sale, newest 2026-10-11 at $162
-- **CGC 9**: 9 sales, newest 2026-12-21 at $130
-- **CGC 8.5**: 2 sales, newest 2026-12-13 at $120
-- **CGC 8**: 1 sale, newest 2026-11-15 at $108
-- **CGC 7**: 1 sale, newest 2026-11-15 at $124
-- **BGS 9.5**: 2 sales, newest 2026-11-30 at $457
-- **BBlack Label 10**: 1 sale, newest 2026-10-11 at $18,600
-- **SGC 8**: 1 sale, newest 2026-10-18 at $148
+- **PSA 10**: 12 sales, newest 2026-12-23 at $465
+- **PSA 9**: 15 sales, newest 2026-12-21 at $157
+- **PSA 8**: 16 sales, newest 2026-12-22 at $150
+- **PSA 7**: 15 sales, newest 2026-05-09 at $95
+- **PSA 6**: 13 sales, newest 2026-08-04 at $135
+- **PSA 5**: 10 sales, newest 2026-04-18 at $66
+- **PSA 4**: 2 sales, newest 2024-08-02 at $23
+- **CGC 10**: 13 sales, newest 2026-12-14 at $275
+- **CGC 9.5**: 14 sales, newest 2026-10-11 at $162
+- **CGC 9**: 14 sales, newest 2026-12-21 at $130
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $120
+- **CGC 8**: 12 sales, newest 2026-11-15 at $108
+- **CGC 7**: 4 sales, newest 2026-11-15 at $124
+- **BGS 10**: 15 sales, newest 2025-05-15 at $400
+- **BGS 9.5**: 16 sales, newest 2026-11-30 at $457
+- **BGS 9**: 15 sales, newest 2026-01-04 at $85
+- **BGS 8.5**: 5 sales, newest 2025-03-01 at $41
+- **BGS 8**: 2 sales, newest 2025-02-05 at $50
+- **BGS 7**: 1 sale, newest 2025-06-08 at $40
+- **BGS Black Label 10**: 2 sales, newest 2026-10-11 at $18,600
+- **CGC 5**: 3 sales, newest 2026-07-31 at $150
+- **CGC 5.5**: 2 sales, newest 2026-08-16 at $174
+- **CGC 7.5**: 1 sale, newest 2024-08-29 at $35
+- **CGC Authentic**: 2 sales, newest 2026-11-22 at $138
+- **CGC Pristine 10**: 14 sales, newest 2026-11-15 at $468
+- **SGC 10**: 12 sales, newest 2026-09-13 at $213
+- **SGC 8**: 2 sales, newest 2026-10-18 at $148
+- **SGC 9**: 4 sales, newest 2024-04-05 at $60
+- **SGC 9.5**: 8 sales, newest 2026-05-14 at $200
 
 ## 2018 Pokémon Sun and Moon Promo Gx Start Battle Japanese Eevee Gx #245SMP
 `eevee-gx-japanese-start-battle-promo-245` · checked 2026-12-24 · https://alt.xyz/itm/249d235d-d446-4bfc-872d-7afc014b63eb/sold
@@ -124984,16 +125001,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-15 at $324
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Pikachu/Zekrom Gx #101
-`pikachu-zekrom-gx-japanese-tag-bolt-101` · checked 2026-12-24 · https://alt.xyz/itm/60117919-041e-44d4-a22d-543f379fd51b/sold
+`pikachu-zekrom-gx-japanese-tag-bolt-101` · checked 2026-12-25 · https://alt.xyz/itm/60117919-041e-44d4-a22d-543f379fd51b/sold, https://alt.xyz/itm/1b9da02b-efbf-4992-9927-2b76c3f233ca/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-16 at $3,500
-- **PSA 9**: 4 sales, newest 2026-12-20 at $816
-- **PSA 8**: 1 sale, newest 2026-12-18 at $707
-- **PSA 6**: 2 sales, newest 2026-11-24 at $781
-- **PSA 5**: 1 sale, newest 2026-11-22 at $355
-- **CGC 10**: 2 sales, newest 2026-12-13 at $1,290
-- **BGS 10**: 1 sale, newest 2026-10-06 at $4,181
-- **BBlack Label 10**: 2 sales, newest 2026-11-12 at $16,800
+- **PSA 10**: 14 sales, newest 2026-12-16 at $3,500
+- **PSA 9**: 16 sales, newest 2026-12-20 at $816
+- **PSA 8**: 7 sales, newest 2026-12-18 at $707
+- **PSA 7**: 1 sale, newest 2025-10-15 at $500
+- **PSA 6**: 3 sales, newest 2026-11-24 at $781
+- **PSA 5**: 2 sales, newest 2026-11-22 at $355
+- **PSA 1**: 1 sale, newest 2025-12-06 at $325
+- **CGC 10**: 4 sales, newest 2026-12-13 at $1,290
+- **CGC 9.5**: 2 sales, newest 2026-06-22 at $1,065
+- **CGC 9**: 2 sales, newest 2025-04-16 at $475
+- **BGS 10**: 10 sales, newest 2026-10-06 at $4,181
+- **BGS 9.5**: 7 sales, newest 2024-07-13 at $338
+- **BGS 9**: 1 sale, newest 2023-05-21 at $600
+- **BGS 8.5**: 1 sale, newest 2024-07-29 at $207
+- **BGS Black Label 10**: 8 sales, newest 2026-11-12 at $16,800
+- **CGC Pristine 10**: 9 sales, newest 2026-11-04 at $4,000
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Psyduck #24
 `psyduck-japanese-tag-bolt-24` · checked 2026-12-24 · https://alt.xyz/itm/9d6afd78-88ef-42fa-afdb-96edfaa5b989/sold
