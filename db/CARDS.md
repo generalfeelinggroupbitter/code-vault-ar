@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 580548 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 580594 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122886,11 +122886,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-15 at $750
 
 ## 2018 Pokémon Sm Black Star Promo World 18-Champion Champions Festival #SM148
-`champions-festival-star-promo-sm148` · checked 2026-12-24 · https://alt.xyz/itm/4a717fa4-fe62-40ba-b05d-5f08c56578b6/sold, https://alt.xyz/itm/3738e512-614c-4b6c-ad89-6a73c21998cd/sold, https://alt.xyz/itm/0596068d-fdf8-4fbe-97d9-99180cfc5dab/sold
+`champions-festival-star-promo-sm148` · checked 2026-12-25 · https://alt.xyz/itm/4a717fa4-fe62-40ba-b05d-5f08c56578b6/sold, https://alt.xyz/itm/3738e512-614c-4b6c-ad89-6a73c21998cd/sold, https://alt.xyz/itm/0596068d-fdf8-4fbe-97d9-99180cfc5dab/sold, https://alt.xyz/itm/fb9ec5cd-3fc3-4dc2-a50b-4e62a092e4be/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-16 at $23,363
-- **PSA 8**: 2 sales, newest 2026-11-22 at $9,600
-- **CGC 8.5**: 2 sales, newest 2026-11-05 at $2,964
+- **PSA 10**: 2 sales, newest 2026-12-16 at $23,363
+- **PSA 9**: 1 sale, newest 2024-11-30 at $2,379
+- **PSA 8**: 5 sales, newest 2026-11-22 at $9,600
+- **PSA 7**: 1 sale, newest 2025-03-01 at $1,166
 
 ## 2018 Pokémon Sm Promo Staff Champions Festival #SM148
 `champions-festival-promo-staff-sm148` · checked 2026-12-24 · https://alt.xyz/itm/2f7e3fa8-6f9d-4054-8697-566e4f6e48b4/sold
@@ -124361,16 +124362,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-29 at $82
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Tokyo Dx Firefighter Pikachu #209SMP
-`firefighter-pikachu-japanese-promo-209` · checked 2026-12-24 · https://alt.xyz/itm/d27c5c85-c282-4ada-a1f8-59e30acf4dba/sold
+`firefighter-pikachu-japanese-promo-209` · checked 2026-12-25 · https://alt.xyz/itm/d27c5c85-c282-4ada-a1f8-59e30acf4dba/sold, https://alt.xyz/itm/ac7340a8-296a-48f6-95ab-42005a5ae2cc/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-22 at $3,100
-- **PSA 9**: 8 sales, newest 2026-12-12 at $899
-- **PSA 8**: 1 sale, newest 2026-10-08 at $710
-- **PSA 6**: 2 sales, newest 2026-10-04 at $490
-- **PSA 4**: 1 sale, newest 2026-10-09 at $500
-- **CGC 10**: 4 sales, newest 2026-11-29 at $977
-- **BGS 9.5**: 1 sale, newest 2026-11-26 at $1,039
-- **BBlack Label 10**: 1 sale, newest 2026-09-27 at $25,200
+- **PSA 10**: 16 sales, newest 2026-12-24 at $2,350
+- **PSA 9**: 16 sales, newest 2026-12-12 at $899
+- **PSA 8**: 14 sales, newest 2026-10-08 at $710
+- **PSA 6**: 3 sales, newest 2026-10-04 at $520
+- **PSA 4**: 3 sales, newest 2026-10-09 at $500
+- **CGC 10**: 5 sales, newest 2026-11-29 at $977
+- **CGC 9.5**: 1 sale, newest 2024-07-07 at $240
+- **CGC 9**: 1 sale, newest 2025-09-07 at $516
+- **BGS 10**: 3 sales, newest 2026-08-08 at $3,650
+- **BGS 9.5**: 7 sales, newest 2026-11-26 at $1,039
+- **BGS Black Label 10**: 1 sale, newest 2026-09-27 at $25,200
+- **CGC Pristine 10**: 1 sale, newest 2025-05-09 at $1,010
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Tokyo Dx Hakama Pikachu #208
 `hakama-pikachu-japanese-promo-208` · checked 2026-12-24 · https://alt.xyz/itm/55a5acf4-daf6-44cc-8ad7-521f0f2966ce/sold
