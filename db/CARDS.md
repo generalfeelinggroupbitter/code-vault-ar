@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574997 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575059 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117550,10 +117550,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-09-11 at $13
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Magikarp #17
-`magikarp-crimson-invasion-reverse-holo-17` · checked 2026-12-24 · https://alt.xyz/itm/2a0a6a57-9112-4b76-b614-92948ce0da6b/sold
+`magikarp-crimson-invasion-reverse-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/2a0a6a57-9112-4b76-b614-92948ce0da6b/sold, https://alt.xyz/itm/179fc631-3fe9-41ce-b0e2-57225c178955/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-05 at $199
+- **PSA 10**: 14 sales, newest 2026-09-09 at $536
+- **PSA 9**: 15 sales, newest 2026-12-05 at $199
+- **PSA 8**: 4 sales, newest 2026-11-26 at $25
+- **PSA 7**: 1 sale, newest 2023-10-11 at $203
+- **CGC 10**: 2 sales, newest 2026-04-13 at $75
+- **CGC 8.5**: 1 sale, newest 2024-11-05 at $20
+- **CGC 8**: 1 sale, newest 2026-09-11 at $12
+- **CGC 7**: 1 sale, newest 2026-09-11 at $12
 - **BGS 9.5**: 1 sale, newest 2026-12-20 at $105
+- **BGS 9**: 1 sale, newest 2025-07-10 at $8
+- **CGC 5.5**: 1 sale, newest 2026-06-23 at $10
+- **CGC 7.5**: 4 sales, newest 2026-09-11 at $12
+- **CGC Authentic**: 1 sale, newest 2026-07-25 at $10
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Reverse Holo Pikachu #30
 `pikachu-crimson-invasion-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/41938d35-f2dc-476a-a5c4-2a3e99e384fa/sold, https://alt.xyz/itm/218ad76f-44a2-40ae-b52c-a9bca2c424ff/sold
@@ -120510,9 +120521,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-04-27 at $46
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Meowth #41
-`meowth-to-have-seen-battle-rainbow-41` · checked 2026-12-24 · https://alt.xyz/itm/448b1c04-11e7-47e8-bfd4-f016fb4649f0/sold
+`meowth-to-have-seen-battle-rainbow-41` · checked 2026-12-25 · https://alt.xyz/itm/448b1c04-11e7-47e8-bfd4-f016fb4649f0/sold, https://alt.xyz/itm/af6a4772-59c2-48d9-abe5-8ddee5f1d26d/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-27 at $74
+- **PSA 10**: 16 sales, newest 2026-11-27 at $74
+- **PSA 9**: 6 sales, newest 2026-11-29 at $34
+- **PSA 8**: 2 sales, newest 2026-10-16 at $14
+- **PSA 7**: 1 sale, newest 2026-05-17 at $15
+- **CGC 10**: 3 sales, newest 2026-12-13 at $11
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Noctowl U #44
 `noctowl-u-to-have-seen-battle-rainbow-44` · checked 2026-12-24 · https://alt.xyz/itm/e59e314f-e824-49f9-97f5-19e46d901a86/sold
