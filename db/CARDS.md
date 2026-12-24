@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552701 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552777 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106274,9 +106274,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-10 at $115
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Misty's Determination #85
-`mistys-determination-japanese-20th-anniversary-collection-85` · checked 2026-12-24 · https://alt.xyz/itm/e92a9605-3a3a-4311-882a-a85b3f1cbd79/sold
+`mistys-determination-japanese-20th-anniversary-collection-85` · checked 2026-12-24 · https://alt.xyz/itm/e92a9605-3a3a-4311-882a-a85b3f1cbd79/sold, https://alt.xyz/itm/34c56c79-e995-4582-9cc9-dad7220334ce/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $51
+- **PSA 10**: 16 sales, newest 2026-12-17 at $51
+- **PSA 9**: 9 sales, newest 2026-07-14 at $40
+- **CGC 10**: 9 sales, newest 2026-11-28 at $19
+- **CGC 9**: 5 sales, newest 2026-07-26 at $17
+- **BGS 9.5**: 1 sale, newest 2025-01-22 at $16
+- **CGC Pristine 10**: 5 sales, newest 2026-10-04 at $26
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Nidoking Break #44
 `nidoking-break-japanese-20th-anniversary-collection-44` · checked 2026-12-24 · https://alt.xyz/itm/238bf792-7023-434b-b43f-8054cdea28cc/sold, https://alt.xyz/itm/f7e8d445-14fc-487c-af87-213b100144c7/sold
@@ -106304,9 +106309,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-09-13 at $55
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Pidgeot Spirit Link #81
-`pidgeot-spirit-link-japanese-20th-anniversary-collection-81` · checked 2026-12-24 · https://alt.xyz/itm/42fc84e2-bced-41d7-bbb9-1ddc1dcc5561/sold
+`pidgeot-spirit-link-japanese-20th-anniversary-collection-81` · checked 2026-12-24 · https://alt.xyz/itm/42fc84e2-bced-41d7-bbb9-1ddc1dcc5561/sold, https://alt.xyz/itm/276bf4c3-e3d6-462d-a264-c2d207c8666b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $58
+- **PSA 10**: 16 sales, newest 2026-12-13 at $37
+- **PSA 9**: 3 sales, newest 2024-03-24 at $8
+- **CGC 10**: 6 sales, newest 2026-10-16 at $25
+- **CGC 9**: 3 sales, newest 2026-05-17 at $10
+- **CGC 8.5**: 3 sales, newest 2026-09-16 at $10
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $6
+- **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $19
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Poliwag #23
 `poliwag-japanese-20th-anniversary-collection-23` · checked 2026-12-23 · https://alt.xyz/itm/838b7238-f099-4257-8024-5a4db4f1c496/sold, https://alt.xyz/itm/41962b37-2602-4b60-abf7-ade3898885d9/sold
