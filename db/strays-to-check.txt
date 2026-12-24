@@ -3750,3 +3750,5 @@ pikachu-japanese-promo-288 | PSA 4 | $700 | 2024-01-12 | Alt-reported eBay (best
 pikachu-japanese-promo-288 | PSA 1 | $214 | 2023-04-10 | Alt-reported eBay (auction) | grade median $1,500 | OPEN
 pikachu-japanese-promo-288 | PSA 1 | $350 | 2022-07-12 | Alt-reported eBay (auction) | grade median $1,500 | OPEN
 pikachu-japanese-promo-288 | BGS 8 | $501 | 2021-05-30 | Alt-reported eBay (auction) | grade median $2,383 | OPEN
+giratina-holo-lost-thunder-cosmos-holo-97 | PSA 9 | $13 | 2024-05-19 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $66 | OPEN
+giratina-holo-lost-thunder-cosmos-holo-97 | PSA 9 | $15 | 2023-06-18 | Alt-reported eBay (auction) | grade median $66 | OPEN

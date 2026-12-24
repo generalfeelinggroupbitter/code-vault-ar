@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 580468 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 580548 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122941,10 +122941,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-09 at $60
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Cosmos Giratina-Holo #97
-`giratina-holo-lost-thunder-cosmos-holo-97` · checked 2026-12-24 · https://alt.xyz/itm/28fc25b0-24cf-4f29-ba0c-2b36a0d39843/sold
+`giratina-holo-lost-thunder-cosmos-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/28fc25b0-24cf-4f29-ba0c-2b36a0d39843/sold, https://alt.xyz/itm/ffa7c986-bd09-4f5f-8957-760a63dbabcf/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $28,100
-- **PSA 7**: 1 sale, newest 2026-11-04 at $206
+- **PSA 10**: 7 sales, newest 2026-12-06 at $6,300
+- **PSA 9**: 7 sales, newest 2026-12-06 at $790
+- **PSA 8**: 10 sales, newest 2026-12-06 at $350
+- **PSA 7**: 2 sales, newest 2026-12-23 at $65
+- **PSA 6**: 1 sale, newest 2026-06-23 at $40
+- **CGC 10**: 2 sales, newest 2025-10-26 at $150
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $399
+- **CGC 8.5**: 5 sales, newest 2026-12-18 at $11
+- **CGC 8**: 2 sales, newest 2025-11-13 at $14
+- **CGC 7**: 1 sale, newest 2026-09-27 at $5
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Cosmos Suicune #59
 `suicune-lost-thunder-cosmos-59` · checked 2026-12-24 · https://alt.xyz/itm/3f668d63-8fb1-47eb-8d74-516508014b81/sold
@@ -124272,13 +124280,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-09 at $86
 
 ## 2018 Pokémon Sun and Moon Promo Japanese It's Mimikyu Special Box Pikachu #199SMP
-`pikachu-japanese-promo-199` · checked 2026-12-24 · https://alt.xyz/itm/3875870a-f0da-46b6-bf83-60eee87b36d8/sold
+`pikachu-japanese-promo-199` · checked 2026-12-25 · https://alt.xyz/itm/3875870a-f0da-46b6-bf83-60eee87b36d8/sold, https://alt.xyz/itm/6ba5745d-f1fd-44b7-9ad5-b778aa385805/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-17 at $2,270
-- **PSA 9**: 1 sale, newest 2026-11-19 at $665
-- **PSA 8**: 1 sale, newest 2026-10-18 at $276
+- **PSA 10**: 16 sales, newest 2026-12-17 at $2,270
+- **PSA 9**: 14 sales, newest 2026-11-19 at $665
+- **PSA 8**: 7 sales, newest 2026-10-18 at $276
 - **PSA 6**: 2 sales, newest 2026-12-02 at $380
-- **BBlack Label 10**: 1 sale, newest 2026-11-22 at $27,000
+- **CGC 10**: 6 sales, newest 2026-04-02 at $1,250
+- **CGC 9**: 1 sale, newest 2025-03-02 at $163
+- **BGS 10**: 2 sales, newest 2025-01-07 at $550
+- **BGS 9.5**: 2 sales, newest 2026-04-03 at $1,100
+- **BGS 9**: 1 sale, newest 2025-12-18 at $645
+- **BGS Black Label 10**: 1 sale, newest 2026-11-22 at $27,000
+- **CGC 6.5**: 1 sale, newest 2024-12-15 at $89
+- **CGC Authentic**: 1 sale, newest 2025-09-14 at $300
+- **CGC Pristine 10**: 1 sale, newest 2026-02-18 at $1,465
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Munch A Retrospective Exhibit Collaboration X Tokyo Metropolitan Art Museum Psyduck #286
 `psyduck-japanese-promo-286` · checked 2026-12-24 · https://alt.xyz/itm/d60cf0c0-29e3-4247-92ed-db7d9a724106/sold

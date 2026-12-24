@@ -14083,3 +14083,5 @@ charmander-burning-shadows-reverse-holo-18 | ONEREAD-DONE | 2026-12-25 | replace
 mimikyu-japanese-munch-a-retrospective-promo-289 | ONEREAD-DONE | 2026-12-25 | replaced 36 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 37 grades
 psyduck-japanese-munch-a-retrospective-promo-286 | ONEREAD-DONE | 2026-12-25 | replaced 72 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 23 grades
 pikachu-japanese-promo-288 | ONEREAD-DONE | 2026-12-25 | replaced 69 sales (last 12 months + Alt's span per grade) with 254 from Alt; pop 46 grades
+giratina-holo-lost-thunder-cosmos-holo-97 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
+pikachu-japanese-promo-199 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
