@@ -3724,3 +3724,5 @@ gumshoos-gx-110 | PSA 9 | $3 | 2024-03-08 | Alt-reported eBay (auction) | grade 
 gumshoos-gx-110 | PSA 9 | $1 | 2024-01-21 | Alt-reported eBay (auction) | grade median $15 | OPEN
 gumshoos-gx-110 | PSA 8 | $1 | 2023-05-17 | Alt-reported eBay (auction) | grade median $10 | OPEN
 tapu-koko-gx-guardians-rising-47 | PSA 9 | $2 | 2024-04-06 | Alt-reported eBay (auction) | grade median $16 | OPEN
+carbink-break-best-67 | PSA 10 | $19 | 2023-06-25 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $82 | OPEN
+carbink-break-best-67 | PSA 10 | $19 | 2023-06-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $82 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578786 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578800 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114667,9 +114667,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-23 at $66
 
 ## 2017 Best Pokémon the of XY Carbink Break #67
-`carbink-break-best-67` · checked 2026-12-24 · https://alt.xyz/itm/6f0133fc-1e4f-4913-8f62-a419a5eb6aac/sold
+`carbink-break-best-67` · checked 2026-12-25 · https://alt.xyz/itm/6f0133fc-1e4f-4913-8f62-a419a5eb6aac/sold, https://alt.xyz/itm/1346476d-570c-4316-a92b-e811b5f10877/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-21 at $91
+- **PSA 10**: 8 sales, newest 2026-10-21 at $91
+- **PSA 9**: 1 sale, newest 2026-11-04 at $14
+- **PSA 8**: 1 sale, newest 2026-08-27 at $19
+- **CGC 7**: 1 sale, newest 2026-02-22 at $8
+- **BGS 10**: 1 sale, newest 2026-04-20 at $27
+- **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $55
 
 ## 2017 Best Pokémon the of XY Gardevoir Ex #91
 `gardevoir-ex-best-91` · checked 2026-12-25 · https://alt.xyz/itm/bcb87810-637d-4d6b-bc2c-8bf3505c5d7f/sold, https://alt.xyz/itm/3bd673f6-f8ad-4b29-ab61-5a12bf0eeb89/sold
@@ -121749,9 +121754,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $154
 
 ## 2017 Ultra Pokémon Sun and Moon Sun Japanese Magmar #15
-`magmar-japanese-ultra-15` · checked 2026-12-24 · https://alt.xyz/itm/860d9b9d-5473-4ac5-92b8-d35f12824293/sold
+`magmar-japanese-ultra-15` · checked 2026-12-25 · https://alt.xyz/itm/860d9b9d-5473-4ac5-92b8-d35f12824293/sold, https://alt.xyz/itm/1de88f0e-aa1b-41db-b142-6ea55238e175/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-28 at $64
+- **PSA 10**: 6 sales, newest 2026-10-28 at $64
+- **PSA 9**: 1 sale, newest 2026-06-24 at $9
+- **CGC 10**: 1 sale, newest 2026-10-18 at $5
 
 ## 2017 Ultra Sun - Sm5s Japanese Dialga Gx #45
 `dialga-gx-japanese-ultra-sm5s-45` · checked 2026-12-25 · https://alt.xyz/itm/36ca7a41-969b-4a42-bd7a-4754fd7f7ad7/sold, https://alt.xyz/itm/50723787-d24e-4b23-8cc2-773018022f0f/sold
