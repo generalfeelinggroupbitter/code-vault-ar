@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579862 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114672,9 +114672,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $43
 
 ## 2017 Best Pokémon the of XY Camerupt Ex #12
-`camerupt-ex-best-12` · checked 2026-12-24 · https://alt.xyz/itm/36d3883f-aab0-43fe-98b7-8d2985ad83d7/sold
+`camerupt-ex-best-12` · checked 2026-12-25 · https://alt.xyz/itm/36d3883f-aab0-43fe-98b7-8d2985ad83d7/sold, https://alt.xyz/itm/1a0a1b43-e7a4-43d9-a396-83600b638ffc/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-23 at $66
+- **PSA 10**: 15 sales, newest 2026-10-23 at $66
+- **PSA 9**: 6 sales, newest 2025-08-25 at $20
+- **CGC 10**: 2 sales, newest 2026-11-01 at $22
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $5
+- **CGC Pristine 10**: 3 sales, newest 2026-02-11 at $30
 
 ## 2017 Best Pokémon the of XY Carbink Break #67
 `carbink-break-best-67` · checked 2026-12-25 · https://alt.xyz/itm/6f0133fc-1e4f-4913-8f62-a419a5eb6aac/sold, https://alt.xyz/itm/1346476d-570c-4316-a92b-e811b5f10877/sold
@@ -118157,9 +118161,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-21 at $96
 
 ## 2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Sableye #039
-`sableye-japanese-enhanced-facing-a-new-trial-39` · checked 2026-12-24 · https://alt.xyz/itm/0c8e26c2-3522-44b7-8818-a4e90b6269ed/sold
+`sableye-japanese-enhanced-facing-a-new-trial-39` · checked 2026-12-25 · https://alt.xyz/itm/0c8e26c2-3522-44b7-8818-a4e90b6269ed/sold, https://alt.xyz/itm/21b2d593-6485-4cf0-b6bf-567212b8a037/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $72
+- **PSA 10**: 12 sales, newest 2026-12-06 at $35
+- **PSA 9**: 2 sales, newest 2026-10-14 at $22
 
 ## 2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Slowking #023
 `slowking-japanese-enhanced-facing-a-new-trial-23` · checked 2026-12-24 · https://alt.xyz/itm/5a06a670-61f0-4aef-aaa9-ff1905d4281e/sold
