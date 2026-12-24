@@ -3493,3 +3493,9 @@ pikachu-star-promo-holo-sm98 | CGC 9 | $8 | 2025-02-02 | Alt-reported eBay (auct
 pikachu-star-promo-holo-sm98 | CGC 8.5 | $6 | 2025-01-18 | Alt-reported eBay (auction) | grade median $55 | OPEN
 pikachu-star-promo-holo-sm98 | PSA 6 | $11 | 2023-02-06 | Alt-reported eBay (auction) | grade median $46 | OPEN
 pikachu-star-promo-holo-sm98 | PSA 6 | $9 | 2023-01-24 | Alt-reported eBay (auction) | grade median $46 | OPEN
+mew-star-promo-holo-xy192 | PSA 10 | $271 | 2022-04-08 | Alt-reported eBay (best offer) | grade median $2,000 | OPEN
+mew-star-promo-holo-xy192 | PSA 8.5 | $60 | 2021-05-13 | Alt-reported eBay (auction) | grade median $925 | OPEN
+umbreon-gx-star-promo-holo-sm36 | PSA 10 | $150 | 2024-11-11 | Alt-reported eBay (auction) | grade median $3,446 | OPEN
+umbreon-gx-star-promo-holo-sm36 | PSA 6 | $5 | 2024-08-17 | Alt-reported eBay (auction) | grade median $30 | OPEN
+umbreon-gx-star-promo-holo-sm36 | PSA 10 | $103 | 2024-04-09 | Alt-reported eBay (auction) | grade median $3,446 | OPEN
+umbreon-gx-star-promo-holo-sm36 | PSA 10 | $175 | 2024-03-28 | Alt-reported eBay (best offer) | grade median $3,446 | OPEN

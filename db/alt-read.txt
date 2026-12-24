@@ -13568,3 +13568,5 @@ venusaur-ex-japanese-starter-pack-1 | ONEREAD-DONE | 2026-12-24 | replaced 2 sal
 dewgong-evolutions-reverse-holo-29 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 22 grades
 raichu-japanese-premium-champion-pack-37 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
 pikachu-star-promo-holo-sm98 | ONEREAD-DONE | 2026-12-24 | replaced 68 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 26 grades
+mew-star-promo-holo-xy192 | ONEREAD-DONE | 2026-12-24 | replaced 65 sales (last 12 months + Alt's span per grade) with 188 from Alt; pop 33 grades
+umbreon-gx-star-promo-holo-sm36 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 30 grades
