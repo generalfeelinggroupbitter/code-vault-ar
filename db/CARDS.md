@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572092 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572147 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117309,9 +117309,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-08 at $133
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Kartana Gx #117
-`kartana-gx-crimson-invasion-117` · checked 2026-12-24 · https://alt.xyz/itm/335d9eaf-9a2b-41bd-b32f-2ee327a4672c/sold
+`kartana-gx-crimson-invasion-117` · checked 2026-12-25 · https://alt.xyz/itm/335d9eaf-9a2b-41bd-b32f-2ee327a4672c/sold, https://alt.xyz/itm/997967e9-3534-4d21-96d2-d904d3ec1dce/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $168
+- **PSA 10**: 16 sales, newest 2026-10-15 at $316
+- **PSA 9**: 15 sales, newest 2026-09-21 at $33
+- **PSA 8**: 11 sales, newest 2026-11-18 at $17
+- **PSA 7**: 5 sales, newest 2026-11-28 at $7
+- **PSA 6**: 1 sale, newest 2026-08-09 at $8
+- **CGC 10**: 1 sale, newest 2024-06-02 at $20
+- **CGC 8**: 1 sale, newest 2026-03-12 at $8
+- **BGS 7**: 1 sale, newest 2026-05-20 at $8
+- **CGC Pristine 10**: 2 sales, newest 2024-08-04 at $85
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Kartana Gx #70
 `kartana-gx-crimson-invasion-70` · checked 2026-12-24 · https://alt.xyz/itm/0a4e26f2-68a8-406d-9292-793644fc1748/sold
@@ -117501,9 +117509,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-20 at $61
 
 ## 2017 Pokémon Sun and Moon Enhanced Facing A New Trial Japanese Wailord #016
-`wailord-japanese-enhanced-facing-a-new-trial-16` · checked 2026-12-24 · https://alt.xyz/itm/fd1dce19-9d38-46f7-8798-8ab8ece6e659/sold
+`wailord-japanese-enhanced-facing-a-new-trial-16` · checked 2026-12-25 · https://alt.xyz/itm/fd1dce19-9d38-46f7-8798-8ab8ece6e659/sold, https://alt.xyz/itm/197e0dd3-79ec-4b27-971f-94827251a2ea/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $309
+- **PSA 10**: 10 sales, newest 2026-12-17 at $309
+- **PSA 9**: 1 sale, newest 2026-04-20 at $30
 
 ## 2017 Pokémon Sun and Moon Enhanced Japanese Facing A New Trial Slowpoke #022
 `slowpoke-japanese-enhanced-22` · checked 2026-12-24 · https://alt.xyz/itm/1ef800ec-72f8-4eec-ba0f-271a9f03bdf6/sold
