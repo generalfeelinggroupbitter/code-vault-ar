@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579260 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579403 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115447,9 +115447,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-10-13 at $150
 
 ## 2017 Pokémon Center I Choose You! Purchase Promo Ash's Pikachu
-`ashs-pikachu-center-i-choose-you-purchase-promo` · checked 2026-12-24 · https://alt.xyz/itm/3f38f593-768b-456e-b397-bbe2cf9e82ac/sold
+`ashs-pikachu-center-i-choose-you-purchase-promo` · checked 2026-12-25 · https://alt.xyz/itm/3f38f593-768b-456e-b397-bbe2cf9e82ac/sold, https://alt.xyz/itm/b9a364d8-1054-4576-b3b5-743d5d3a2398/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-10 at $85
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,525
+- **PSA 9**: 15 sales, newest 2026-12-09 at $143
+- **PSA 8**: 16 sales, newest 2026-11-21 at $43
+- **PSA 7**: 14 sales, newest 2026-11-03 at $60
+- **PSA 6**: 3 sales, newest 2026-10-13 at $195
+- **PSA 5**: 7 sales, newest 2026-07-05 at $35
+- **PSA 3**: 1 sale, newest 2026-06-11 at $25
+- **CGC 10**: 6 sales, newest 2026-11-19 at $437
+- **CGC 9.5**: 3 sales, newest 2026-07-26 at $44
+- **CGC 9**: 13 sales, newest 2026-12-02 at $65
+- **CGC 8.5**: 16 sales, newest 2026-12-10 at $42
+- **CGC 8**: 12 sales, newest 2026-12-19 at $50
+- **CGC 7**: 4 sales, newest 2026-12-24 at $40
+- **BGS 9**: 2 sales, newest 2025-06-10 at $25
+- **BGS 8.5**: 2 sales, newest 2026-11-08 at $38
+- **BGS Authentic**: 1 sale, newest 2023-08-07 at $200
+- **CGC 6**: 1 sale, newest 2026-07-26 at $17
+- **CGC 6.5**: 1 sale, newest 2026-02-23 at $25
+- **CGC 7.5**: 4 sales, newest 2026-06-26 at $36
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $24
+- **PSA 8.5**: 1 sale, newest 2024-01-31 at $16
+- **PSA Authentic**: 6 sales, newest 2025-12-08 at $325
 
 ## 2017 Pokémon Center Online Monthly Postcard October Ditto/Mimikyu/Pikachu
 `ditto-mimikyu-pikachu-center-online-monthly-postcard` · checked 2026-12-25 · https://alt.xyz/itm/76566e3a-c5ad-45fd-8740-3609532f69ca/sold, https://alt.xyz/itm/d0328130-7f54-4da5-a86b-31722576d0be/sold
