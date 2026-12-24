@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579510 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579535 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118947,9 +118947,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-10-25 at $28
 
 ## 2017 Pokémon Sun and Moon Japanese To Have Seen the Battle Rainbow Holo Lucario #28
-`lucario-japanese-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/cba543b2-c0f2-4644-a05e-e7f8e37d2994/sold
+`lucario-japanese-holo-28` · checked 2026-12-25 · https://alt.xyz/itm/cba543b2-c0f2-4644-a05e-e7f8e37d2994/sold, https://alt.xyz/itm/57c087c9-e335-4040-91cd-56f750e9c686/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $80
+- **PSA 10**: 13 sales, newest 2026-12-17 at $80
+- **PSA 9**: 3 sales, newest 2026-11-22 at $14
+- **CGC 10**: 5 sales, newest 2026-12-23 at $40
+- **CGC 9.5**: 1 sale, newest 2026-05-26 at $12
+- **CGC 9**: 1 sale, newest 2026-05-10 at $8
+- **CGC 8.5**: 2 sales, newest 2026-05-17 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-10-28 at $60
 
 ## 2017 Pokémon Sun and Moon Japanese Ultra Moon Glaceon Gx #11
 `glaceon-gx-japanese-11` · checked 2026-12-25 · https://alt.xyz/itm/5cb8aefa-8e97-4419-9487-582892220253/sold, https://alt.xyz/itm/a04e22ef-d9ad-4101-aa7a-cc3876ecb375/sold
