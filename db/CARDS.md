@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579558 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579573 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114916,9 +114916,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-05 at $265
 
 ## 2017 Best Pokémon the of XY Manectric Ex #34
-`manectric-ex-best-34` · checked 2026-12-24 · https://alt.xyz/itm/e81769e9-b112-40ea-a8ac-11188eed9bbf/sold
+`manectric-ex-best-34` · checked 2026-12-25 · https://alt.xyz/itm/e81769e9-b112-40ea-a8ac-11188eed9bbf/sold, https://alt.xyz/itm/f346fb13-ca7b-4a19-9c02-259b489e1b0e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $57
+- **PSA 10**: 9 sales, newest 2026-11-22 at $42
+- **PSA 9**: 1 sale, newest 2024-10-06 at $27
+- **CGC 10**: 4 sales, newest 2026-09-11 at $42
+- **CGC Pristine 10**: 3 sales, newest 2026-12-14 at $22
 
 ## 2017 Best Pokémon the of XY Sceptile Ex #6
 `sceptile-ex-best-6` · checked 2026-12-25 · https://alt.xyz/itm/f03c8be4-951f-4cc1-99bb-dc2c1bca79fa/sold, https://alt.xyz/itm/c2a4895c-fffc-43d5-91a3-06aa6cefa98b/sold
