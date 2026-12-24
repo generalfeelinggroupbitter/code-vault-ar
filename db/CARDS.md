@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 560674 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 560807 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116244,12 +116244,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-27 at $60
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Reverse Foil Pikachu #40
-`pikachu-burning-shadows-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/b1c46e7c-69d5-45f5-89af-afb7a4bfd335/sold
+`pikachu-burning-shadows-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/b1c46e7c-69d5-45f5-89af-afb7a4bfd335/sold, https://alt.xyz/itm/c53c5d23-b7e0-44ab-8357-3da6491853ba/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-15 at $600
-- **PSA 9**: 9 sales, newest 2026-12-07 at $200
-- **PSA 8**: 1 sale, newest 2026-10-31 at $60
-- **CGC 10**: 2 sales, newest 2026-12-22 at $120
+- **PSA 10**: 15 sales, newest 2026-12-15 at $600
+- **PSA 9**: 12 sales, newest 2026-12-07 at $200
+- **PSA 8**: 16 sales, newest 2026-10-31 at $60
+- **PSA 7**: 6 sales, newest 2026-05-09 at $15
+- **PSA 6**: 5 sales, newest 2026-12-13 at $14
+- **PSA 4**: 1 sale, newest 2021-11-10 at $11
+- **CGC 10**: 5 sales, newest 2026-12-13 at $101
+- **CGC 9.5**: 2 sales, newest 2026-10-01 at $20
+- **CGC 9**: 9 sales, newest 2026-12-17 at $45
+- **CGC 8.5**: 9 sales, newest 2026-12-06 at $13
+- **CGC 8**: 1 sale, newest 2026-12-21 at $12
+- **BGS 9.5**: 2 sales, newest 2023-04-16 at $16
+- **BGS 8.5**: 1 sale, newest 2024-08-19 at $10
+- **CGC 7.5**: 2 sales, newest 2026-08-09 at $10
+- **CGC Authentic**: 6 sales, newest 2026-10-25 at $10
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Reverse Holo Charmander #18
 `charmander-burning-shadows-reverse-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/f03f235a-7b62-47ba-b995-c0d94561ec8a/sold
@@ -117804,12 +117815,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-29 at $69
 
 ## 2017 Pokémon Sun and Moon Shining Legends Reverse Foil Pikachu #28
-`pikachu-shining-legends-reverse-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/017341ef-d2dc-4488-9167-24ba5e629b1c/sold
+`pikachu-shining-legends-reverse-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/017341ef-d2dc-4488-9167-24ba5e629b1c/sold, https://alt.xyz/itm/6eac56f5-935f-4021-9acd-c2e9158579c7/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $944
-- **PSA 9**: 3 sales, newest 2026-11-22 at $118
-- **PSA 8**: 3 sales, newest 2026-12-21 at $90
+- **PSA 10**: 15 sales, newest 2026-12-13 at $944
+- **PSA 9**: 16 sales, newest 2026-11-22 at $118
+- **PSA 8**: 13 sales, newest 2026-12-21 at $90
+- **PSA 7**: 6 sales, newest 2026-11-13 at $33
+- **PSA 6**: 1 sale, newest 2026-05-10 at $20
 - **CGC 10**: 2 sales, newest 2026-11-12 at $163
+- **CGC 9.5**: 4 sales, newest 2026-06-28 at $35
+- **CGC 9**: 13 sales, newest 2026-12-13 at $25
+- **CGC 8.5**: 1 sale, newest 2024-08-04 at $9
+- **CGC 8**: 1 sale, newest 2025-07-27 at $12
+- **BGS 8.5**: 1 sale, newest 2025-05-19 at $11
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $50
+- **PSA Authentic**: 1 sale, newest 2026-10-19 at $390
 
 ## 2017 Pokémon Sun and Moon Shining Legends Reverse Holo Bulbasaur #1
 `bulbasaur-shining-legends-reverse-holo-1` · checked 2026-12-24 · https://alt.xyz/itm/9809e022-2d98-40de-afaa-062e901a4204/sold
