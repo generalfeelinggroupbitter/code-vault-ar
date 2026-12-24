@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575384 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575443 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114686,9 +114686,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-15 at $80
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Cobalion #085
-`cobalion-japanese-best-reverse-holo-85` · checked 2026-12-24 · https://alt.xyz/itm/8b2732ca-f02e-4973-b54b-108a8d9e27ac/sold
+`cobalion-japanese-best-reverse-holo-85` · checked 2026-12-25 · https://alt.xyz/itm/8b2732ca-f02e-4973-b54b-108a8d9e27ac/sold, https://alt.xyz/itm/f4ee064e-3f34-42cb-8b13-d057d69b94c7/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $195
+- **PSA 10**: 16 sales, newest 2026-11-02 at $195
+- **PSA 9**: 8 sales, newest 2026-11-09 at $40
+- **CGC 10**: 4 sales, newest 2026-04-19 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-01-11 at $30
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Gardevoir Spirit Link #128
 `gardevoir-spirit-link-japanese-best-reverse-holo-128` · checked 2026-12-25 · https://alt.xyz/itm/74451fc1-5eb3-4c34-9a51-4e1cd1618f39/sold, https://alt.xyz/itm/c16f5bc1-83c8-4c6f-9f01-d724f971a54a/sold
@@ -118583,12 +118586,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-23 at $68
 
 ## 2017 Pokémon Sun and Moon Lillie and Cosmog Special Box Japanese Cosmog #081SMP
-`cosmog-japanese-lillie-special-box-81` · checked 2026-12-24 · https://alt.xyz/itm/6794f697-b0dc-4932-b8f8-533db13a8c6b/sold
+`cosmog-japanese-lillie-special-box-81` · checked 2026-12-25 · https://alt.xyz/itm/6794f697-b0dc-4932-b8f8-533db13a8c6b/sold, https://alt.xyz/itm/7960ca8b-7b50-422a-9c5d-1e3b60ea7afd/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-12 at $100
-- **PSA 9**: 1 sale, newest 2026-10-13 at $155
+- **PSA 10**: 16 sales, newest 2026-12-12 at $100
+- **PSA 9**: 15 sales, newest 2026-10-13 at $155
+- **PSA 8**: 5 sales, newest 2026-11-10 at $20
 - **PSA 6**: 1 sale, newest 2026-11-13 at $60
-- **BGS 9.5**: 1 sale, newest 2026-10-18 at $107
+- **PSA 4**: 1 sale, newest 2024-08-07 at $6
+- **CGC 8.5**: 1 sale, newest 2026-04-01 at $50
+- **BGS 10**: 2 sales, newest 2025-09-28 at $124
+- **BGS 9.5**: 3 sales, newest 2026-10-18 at $107
+- **BGS Black Label 10**: 1 sale, newest 2025-06-15 at $463
+- **CGC Pristine 10**: 2 sales, newest 2026-11-10 at $113
 
 ## 2017 Pokémon Sun and Moon Lunala Gx #141
 `lunala-gx-141` · checked 2026-12-25 · https://alt.xyz/itm/6debd823-c6ca-4665-acf4-a6e0419d4aee/sold, https://alt.xyz/itm/dac376f4-3415-4f2c-8c78-ae43ee65c147/sold
