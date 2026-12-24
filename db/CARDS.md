@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576640 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115633,9 +115633,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $111
 
 ## 2017 Pokémon Japanese Sun & Moon Alolan Moonlight Alolan Moonlight Alolan Golem Holo #17
-`alolan-golem-holo-japanese-moonlight-holo-17` · checked 2026-12-24 · https://alt.xyz/itm/41349b7d-46b2-49c0-a5f9-dfe2cc3f0de0/sold
+`alolan-golem-holo-japanese-moonlight-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/41349b7d-46b2-49c0-a5f9-dfe2cc3f0de0/sold, https://alt.xyz/itm/3c88ffb8-8501-45a6-860f-4a005a6d24b9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $105
+- **PSA 10**: 3 sales, newest 2026-12-07 at $105
+- **PSA 9**: 1 sale, newest 2026-09-27 at $13
 
 ## 2017 Pokémon Japanese Sun & Moon Alolan Moonlight Mimikyu #20
 `mimikyu-japanese-alolan-moonlight-20` · checked 2026-12-25 · https://alt.xyz/itm/cccd962b-e7bd-409c-8450-1a5dff5ab073/sold, https://alt.xyz/itm/a8b22943-a2c2-4052-bea0-88651d806f1b/sold, https://alt.xyz/itm/9ea3ace4-ace0-4b33-98d1-0eb315e67d2a/sold
@@ -117538,10 +117539,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2022-06-20 at $16
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Guzzlord Gx #63
-`guzzlord-gx-crimson-invasion-63` · checked 2026-12-24 · https://alt.xyz/itm/db7cd121-c135-45fc-9be5-5e00e8af1379/sold, https://alt.xyz/itm/a268f800-2fa7-4a08-9d50-0c7d75b15eb4/sold
+`guzzlord-gx-crimson-invasion-63` · checked 2026-12-25 · https://alt.xyz/itm/db7cd121-c135-45fc-9be5-5e00e8af1379/sold, https://alt.xyz/itm/a268f800-2fa7-4a08-9d50-0c7d75b15eb4/sold, https://alt.xyz/itm/ab9ca496-2efe-45d5-b04c-ed9c53501369/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-15 at $153
-- **PSA 9**: 1 sale, newest 2026-09-29 at $100
+- **PSA 10**: 15 sales, newest 2026-10-15 at $153
+- **PSA 9**: 16 sales, newest 2026-09-24 at $30
+- **PSA 8**: 13 sales, newest 2026-09-30 at $29
+- **PSA 7**: 3 sales, newest 2026-08-27 at $16
+- **PSA 6**: 1 sale, newest 2026-07-26 at $4
+- **CGC 10**: 3 sales, newest 2024-07-29 at $10
+- **CGC 9.5**: 1 sale, newest 2024-08-20 at $12
+- **CGC 9**: 7 sales, newest 2026-11-05 at $8
+- **CGC 8.5**: 5 sales, newest 2026-11-09 at $10
+- **BGS 9.5**: 2 sales, newest 2023-02-23 at $11
+- **SGC 10**: 1 sale, newest 2024-05-07 at $16
+- **SGC 9**: 1 sale, newest 2026-10-04 at $49
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Gyarados Gx #101
 `gyarados-gx-crimson-invasion-101` · checked 2026-12-24 · https://alt.xyz/itm/6610e6a1-6692-48e1-b0f7-c42a1f906dd5/sold, https://alt.xyz/itm/bb5925db-b405-474f-9ccf-c8d5c8842c64/sold

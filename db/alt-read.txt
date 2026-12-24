@@ -13969,3 +13969,5 @@ sceptile-spirit-link-japanese-best-reverse-holo-130 | ONEREAD-DONE | 2026-12-25 
 pikachu-japanese-shining-legends-29 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 9 grades
 zoroark-break-best-75 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
 lunala-gx-japanese-battle-boost-124 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
+guzzlord-gx-crimson-invasion-63 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 25 grades
+alolan-golem-holo-japanese-moonlight-holo-17 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 2 grades
