@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 558003 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 558104 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117018,16 +117018,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-25 at $900
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Eevee Mega Campaign Poncho Wearing Eevee #137SMP
-`poncho-wearing-eevee-japanese-promo-137` · checked 2026-12-24 · https://alt.xyz/itm/7adb8b3b-cabb-48c4-952a-1c79bacb3e3d/sold
+`poncho-wearing-eevee-japanese-promo-137` · checked 2026-12-24 · https://alt.xyz/itm/7adb8b3b-cabb-48c4-952a-1c79bacb3e3d/sold, https://alt.xyz/itm/9c7ddf36-ee04-406f-ac50-46384ece6bd3/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $4,946
-- **PSA 9**: 11 sales, newest 2026-12-19 at $800
-- **PSA 8**: 1 sale, newest 2026-11-09 at $560
-- **PSA 5**: 1 sale, newest 2026-10-28 at $550
-- **PSA 3**: 1 sale, newest 2026-10-11 at $504
-- **CGC 10**: 2 sales, newest 2026-12-13 at $927
-- **CGC 9.5**: 1 sale, newest 2026-12-17 at $810
-- **CGC 9**: 1 sale, newest 2026-11-01 at $787
+- **PSA 10**: 15 sales, newest 2026-12-17 at $4,946
+- **PSA 9**: 16 sales, newest 2026-12-19 at $800
+- **PSA 8**: 9 sales, newest 2026-11-09 at $560
+- **PSA 7**: 3 sales, newest 2026-03-08 at $650
+- **PSA 6**: 2 sales, newest 2024-11-30 at $174
+- **PSA 5**: 2 sales, newest 2026-10-28 at $550
+- **PSA 4**: 2 sales, newest 2025-12-15 at $262
+- **PSA 3**: 2 sales, newest 2026-10-11 at $504
+- **PSA 1**: 1 sale, newest 2026-02-15 at $450
+- **CGC 10**: 6 sales, newest 2026-12-13 at $927
+- **CGC 9.5**: 2 sales, newest 2026-12-17 at $810
+- **CGC 9**: 4 sales, newest 2026-11-01 at $787
+- **BGS 9.5**: 5 sales, newest 2026-05-11 at $1,325
+- **BGS 8**: 1 sale, newest 2025-08-01 at $475
+- **CGC 6.5**: 1 sale, newest 2025-01-16 at $210
+- **Factory Sealed**: 1 sale, newest 2026-02-28 at $1,795
 
 ## 2017 Pokémon Sun and Moon Promo Japanese Eevee Mega Campaign Poncho Wearing Eevee #142
 `poncho-wearing-eevee-japanese-promo-142` · checked 2026-12-24 · https://alt.xyz/itm/076af44a-ab6c-42af-b8ea-ea7eeabe53a8/sold
@@ -117364,15 +117372,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-08 at $50
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Mewtwo Gx #82
-`mewtwo-gx-japanese-shining-legends-holo-82` · checked 2026-12-24 · https://alt.xyz/itm/c0272c25-1291-481f-a4b2-7c692c261891/sold
+`mewtwo-gx-japanese-shining-legends-holo-82` · checked 2026-12-24 · https://alt.xyz/itm/c0272c25-1291-481f-a4b2-7c692c261891/sold, https://alt.xyz/itm/e7558fc8-b352-47d7-9e0d-8ebb1ad75a71/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $3,999
-- **PSA 9**: 6 sales, newest 2026-12-11 at $1,025
-- **PSA 8**: 2 sales, newest 2026-11-27 at $842
-- **PSA 6**: 1 sale, newest 2026-12-11 at $700
-- **BGS 10**: 2 sales, newest 2026-11-14 at $5,400
-- **BGS 9.5**: 1 sale, newest 2026-12-20 at $2,921
-- **BGS 9**: 1 sale, newest 2026-10-04 at $1,553
+- **PSA 10**: 16 sales, newest 2026-12-23 at $3,600
+- **PSA 9**: 15 sales, newest 2026-12-11 at $1,025
+- **PSA 8**: 13 sales, newest 2026-11-27 at $842
+- **PSA 7**: 4 sales, newest 2026-01-18 at $396
+- **PSA 6**: 2 sales, newest 2026-12-11 at $700
+- **PSA 5**: 2 sales, newest 2026-05-19 at $1,125
+- **PSA 1**: 1 sale, newest 2026-06-21 at $1,350
+- **BGS 10**: 13 sales, newest 2026-11-14 at $5,400
+- **BGS 9.5**: 6 sales, newest 2026-12-20 at $2,921
+- **BGS 9**: 2 sales, newest 2026-10-04 at $1,553
+- **BGS 8.5**: 2 sales, newest 2023-04-16 at $127
+- **BGS Black Label 10**: 8 sales, newest 2026-08-22 at $34,100
+- **PSA Authentic**: 3 sales, newest 2024-11-30 at $711
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Jirachi #043
 `shining-jirachi-japanese-legends-holo-43` · checked 2026-12-24 · https://alt.xyz/itm/f9335423-6cae-424c-84f1-bb5cfbd7cb4d/sold
