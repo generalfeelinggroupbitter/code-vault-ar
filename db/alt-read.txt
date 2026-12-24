@@ -13526,3 +13526,5 @@ manectric-ex-cp-4-premium-champion-pack-42 | ONEREAD-DONE | 2026-12-24 | replace
 ho-oh-ex-breakpoint-holo-92 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 27 grades
 dedenne-japanese-pok-kyun-collection-cp3-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 7 grades
 articuno-japanese-premium-champion-pack-23 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 8 grades
+raichu-generations-reverse-holo-27 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 18 grades
+manaphy-japanese-break-mythical-legendary-dream-shine-collection-11 | ONEREAD-DONE | 2026-12-24 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 16 grades

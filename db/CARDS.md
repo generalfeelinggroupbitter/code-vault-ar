@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554209 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554287 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103267,10 +103267,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-04-22 at $21
 
 ## 2016 Generations English Reverse Holo Raichu #27
-`raichu-generations-reverse-holo-27` · checked 2026-12-24 · https://alt.xyz/itm/32694745-3128-4af1-86b7-f76f9ecdc81f/sold
+`raichu-generations-reverse-holo-27` · checked 2026-12-24 · https://alt.xyz/itm/32694745-3128-4af1-86b7-f76f9ecdc81f/sold, https://alt.xyz/itm/bcb30769-e99f-437d-a3ac-34f2dae36c39/sold
 
+- **PSA 10**: 3 sales, newest 2023-10-21 at $42
+- **PSA 9**: 12 sales, newest 2026-06-20 at $34
+- **PSA 8**: 5 sales, newest 2026-10-29 at $39
+- **PSA 7**: 1 sale, newest 2026-08-17 at $20
+- **PSA 6**: 1 sale, newest 2026-09-08 at $12
 - **PSA 1**: 1 sale, newest 2026-11-04 at $100
-- **CGC 10**: 1 sale, newest 2026-11-04 at $100
+- **CGC 10**: 2 sales, newest 2026-11-04 at $100
+- **CGC 9.5**: 1 sale, newest 2026-03-10 at $30
+- **CGC 9**: 2 sales, newest 2026-06-28 at $14
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $10
+- **CGC Authentic**: 2 sales, newest 2026-12-13 at $12
 
 ## 2016 Generations English Vaporeon Ex #24
 `vaporeon-ex-generations-24` · checked 2026-12-24 · https://alt.xyz/itm/78787800-4219-40fd-8745-71194c0a41ac/sold
@@ -114131,9 +114140,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-06-07 at $194
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Manaphy #011
-`manaphy-japanese-break-mythical-legendary-dream-shine-collection-11` · checked 2026-12-24 · https://alt.xyz/itm/55e4d462-da56-4911-8c55-5861c3827bb7/sold
+`manaphy-japanese-break-mythical-legendary-dream-shine-collection-11` · checked 2026-12-24 · https://alt.xyz/itm/55e4d462-da56-4911-8c55-5861c3827bb7/sold, https://alt.xyz/itm/7c4fca55-27b2-46b6-9d68-4324767c0701/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-06 at $61
+- **PSA 10**: 16 sales, newest 2026-11-23 at $55
+- **PSA 9**: 11 sales, newest 2026-12-09 at $16
+- **PSA 8**: 3 sales, newest 2026-10-17 at $41
+- **CGC 10**: 4 sales, newest 2026-05-10 at $20
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $8
+- **CGC 9**: 2 sales, newest 2026-07-19 at $8
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC 8**: 1 sale, newest 2026-07-05 at $10
+- **BGS Black Label 10**: 1 sale, newest 2026-10-26 at $510
+- **CGC 6**: 1 sale, newest 2024-11-24 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-11-07 at $65
 
 ## 2016 XY Break Mythical and Legendary Dream Shine Collection Japanese Rayquaza Ex #034
 `rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34` · checked 2026-12-23 · https://alt.xyz/itm/5a10ea32-af96-49dd-8aa9-bfee1bf61de6/sold, https://alt.xyz/itm/5c7d42ba-a0cf-4ba1-a792-69f6f9377096/sold
