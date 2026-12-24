@@ -13992,3 +13992,5 @@ eevee-japanese-strength-expansion-pack-41 | ONEREAD-DONE | 2026-12-25 | replaced
 arcanine-break-star-promo-xy180 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 7 grades
 team-flare-grunt-japanese-best-of-186 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 13 grades
 charizard-gx-star-promo-sm60 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 257 from Alt; pop 43 grades
+glaceon-gx-japanese-11 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 17 grades
+jynx-japanese-shining-legends-39 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades

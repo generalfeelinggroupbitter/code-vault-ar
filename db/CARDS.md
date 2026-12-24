@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 577643 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 577731 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116026,9 +116026,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-29 at $55
 
 ## 2017 Pokémon Shining Legends Japanese Jynx #39
-`jynx-japanese-shining-legends-39` · checked 2026-12-24 · https://alt.xyz/itm/795c1b7e-0a67-4077-8506-d56014d73759/sold
+`jynx-japanese-shining-legends-39` · checked 2026-12-25 · https://alt.xyz/itm/795c1b7e-0a67-4077-8506-d56014d73759/sold, https://alt.xyz/itm/e6e88940-e802-4d96-b28e-5228ba87ac40/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-12 at $125
+- **PSA 9**: 1 sale, newest 2026-07-19 at $13
+- **CGC 10**: 3 sales, newest 2026-11-15 at $42
+- **CGC Pristine 10**: 2 sales, newest 2026-06-28 at $25
 
 ## 2017 Pokémon Shining Legends Mewtwo Gx #39
 `mewtwo-gx-shining-legends-39` · checked 2026-12-25 · https://alt.xyz/itm/202393fe-25e3-4ed0-b74b-e5cd55849b26/sold, https://alt.xyz/itm/34f54106-69e9-4057-85b0-a75090ed99f1/sold
@@ -118751,9 +118754,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-17 at $80
 
 ## 2017 Pokémon Sun and Moon Japanese Ultra Moon Glaceon Gx #11
-`glaceon-gx-japanese-11` · checked 2026-12-24 · https://alt.xyz/itm/5cb8aefa-8e97-4419-9487-582892220253/sold
+`glaceon-gx-japanese-11` · checked 2026-12-25 · https://alt.xyz/itm/5cb8aefa-8e97-4419-9487-582892220253/sold, https://alt.xyz/itm/a04e22ef-d9ad-4101-aa7a-cc3876ecb375/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $50
+- **PSA 10**: 16 sales, newest 2026-11-29 at $46
+- **PSA 9**: 11 sales, newest 2026-09-11 at $8
+- **PSA 8**: 3 sales, newest 2026-12-19 at $12
+- **PSA 7**: 1 sale, newest 2021-10-28 at $10
+- **PSA 6**: 1 sale, newest 2022-12-24 at $13
+- **CGC 10**: 16 sales, newest 2026-12-19 at $19
+- **CGC 9.5**: 4 sales, newest 2026-12-20 at $9
+- **CGC 9**: 8 sales, newest 2026-10-18 at $10
+- **CGC 8**: 2 sales, newest 2026-11-28 at $9
+- **BGS 9**: 2 sales, newest 2026-01-02 at $18
+- **CGC Authentic**: 4 sales, newest 2026-12-08 at $9
+- **CGC Pristine 10**: 16 sales, newest 2026-10-25 at $25
 
 ## 2017 Pokémon Sun and Moon Kodomo Newspaper Subscription Promos Litten #050SMP
 `litten-kodomo-newspaper-subscription-promo-50` · checked 2026-12-25 · https://alt.xyz/itm/2736b21c-818e-4dfd-b84f-77c29d7b6965/sold, https://alt.xyz/itm/5f051a58-9110-4b19-9b28-bf1dd2412423/sold
