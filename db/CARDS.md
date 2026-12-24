@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578946 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578952 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115424,9 +115424,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-14 at $150
 
 ## 2017 Pokémon Center Clear Cards - Japanese Invisible To Me Kecleon #
-`kecleon-japanese-center-clear-cards` · checked 2026-12-24 · https://alt.xyz/itm/490ea7f2-3b6f-40fa-b4b3-c96763521a8b/sold
+`kecleon-japanese-center-clear-cards` · checked 2026-12-25 · https://alt.xyz/itm/490ea7f2-3b6f-40fa-b4b3-c96763521a8b/sold, https://alt.xyz/itm/aacf9bae-7b8f-4da3-8d3e-80010f2bde7d/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-12 at $100
+- **CGC 10**: 6 sales, newest 2026-12-06 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-07-05 at $43
 
 ## 2017 Pokémon Center Clear Cards - Japanese Invisible To Me Latias #
 `latias-japanese-center-clear-cards` · checked 2026-12-25 · https://alt.xyz/itm/f946f52a-9585-4ce7-a8dc-10664b06840b/sold, https://alt.xyz/itm/cc554fe0-56a0-41f0-acab-f6889eaff220/sold
