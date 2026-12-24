@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579901 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579936 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115440,9 +115440,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-05-07 at $39
 
 ## 2017 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Pikachu Stamp [Summer Pokémon Card Gym Festival 2017]/(Event Participation Prize) #108SMP
-`pikachu-jp-summer-gym-festival-2017-participation-promo-108` · checked 2026-12-24 · https://alt.xyz/itm/27ad84a6-f28d-4d4d-9bb9-e79823ed67dc/sold
+`pikachu-jp-summer-gym-festival-2017-participation-promo-108` · checked 2026-12-25 · https://alt.xyz/itm/27ad84a6-f28d-4d4d-9bb9-e79823ed67dc/sold, https://alt.xyz/itm/da06bffb-2e63-4d6b-a10c-84fac75f586c/sold
 
-- **BGS 8.5**: 2 sales, newest 2026-10-28 at $51
+- **BGS 9**: 1 sale, newest 2026-09-24 at $46
+- **BGS 8.5**: 5 sales, newest 2026-11-07 at $45
 
 ## 2017 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Tohoku's Pikachu Stamp [Pokémon Center Tohoku]/(Reopening Event Purchase Campaign) #088SMP
 `tohokus-pikachu-jp-pokemon-center-tohoku-reopening-promo-88` · checked 2026-12-24 · https://alt.xyz/itm/a37c5c0e-8911-4789-8f92-d32443df9c8d/sold
@@ -116241,10 +116242,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-12-23 at $21
 
 ## 2017 Pokémon Sm Black Star Promo Burning Shadows Prerelease-Staff Seviper #SM46
-`seviper-star-promo-staff-prerelease-sm46` · checked 2026-12-24 · https://alt.xyz/itm/c507198c-f319-4a3a-b059-2c1a0bcbdcea/sold
+`seviper-star-promo-staff-prerelease-sm46` · checked 2026-12-25 · https://alt.xyz/itm/c507198c-f319-4a3a-b059-2c1a0bcbdcea/sold, https://alt.xyz/itm/f8a82771-a9a7-4482-a6ac-18f788aa74dd/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-28 at $51
-- **PSA 7**: 1 sale, newest 2026-11-15 at $70
+- **PSA 10**: 2 sales, newest 2025-02-15 at $270
+- **PSA 9**: 5 sales, newest 2024-12-02 at $18
+- **PSA 8**: 16 sales, newest 2026-09-28 at $51
+- **PSA 7**: 6 sales, newest 2026-11-15 at $70
+- **CGC 8**: 1 sale, newest 2025-11-30 at $48
+- **BGS 9**: 1 sale, newest 2024-09-21 at $49
+- **CGC 6**: 1 sale, newest 2026-04-11 at $54
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $17
 
 ## 2017 Pokémon Sm Black Star Promo Burning Shadows Prerelease-Staff Zygarde #SM48
 `zygarde-star-promo-staff-prerelease-sm48` · checked 2026-12-25 · https://alt.xyz/itm/c1197be3-e5c7-4d43-9255-6690ec2e407d/sold, https://alt.xyz/itm/5e71e4a0-028a-49cd-9528-1a5dc620a40c/sold
