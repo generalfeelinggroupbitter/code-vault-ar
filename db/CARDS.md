@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578376 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 578466 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114692,10 +114692,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-19 at $65
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Brigette #137
-`brigette-japanese-best-reverse-holo-137` · checked 2026-12-24 · https://alt.xyz/itm/2cf54c38-0234-4eb6-8003-1d640fe0773b/sold
+`brigette-japanese-best-reverse-holo-137` · checked 2026-12-25 · https://alt.xyz/itm/2cf54c38-0234-4eb6-8003-1d640fe0773b/sold, https://alt.xyz/itm/d19ac1be-c220-4f51-8848-b11b22d2744e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $60
-- **PSA 9**: 1 sale, newest 2026-10-15 at $80
+- **PSA 10**: 12 sales, newest 2026-12-12 at $60
+- **PSA 9**: 9 sales, newest 2026-10-15 at $80
+- **PSA 8**: 3 sales, newest 2026-09-27 at $15
+- **CGC 10**: 5 sales, newest 2026-03-22 at $10
+- **CGC 9.5**: 1 sale, newest 2026-01-11 at $13
+- **CGC 8.5**: 1 sale, newest 2026-04-19 at $6
+- **CGC 8**: 1 sale, newest 2026-01-18 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-03-22 at $34
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Cobalion #085
 `cobalion-japanese-best-reverse-holo-85` · checked 2026-12-25 · https://alt.xyz/itm/8b2732ca-f02e-4973-b54b-108a8d9e27ac/sold, https://alt.xyz/itm/f4ee064e-3f34-42cb-8b13-d057d69b94c7/sold
@@ -118619,10 +118625,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2025-05-29 at $8
 
 ## 2017 Pokémon Sun and Moon Gumshoos Gx #110
-`gumshoos-gx-110` · checked 2026-12-24 · https://alt.xyz/itm/01c1f508-c810-4ca4-902c-6a6c55e6c60f/sold
+`gumshoos-gx-110` · checked 2026-12-25 · https://alt.xyz/itm/01c1f508-c810-4ca4-902c-6a6c55e6c60f/sold, https://alt.xyz/itm/4e1a6850-f430-4791-9a68-4d82a1f069c6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $115
-- **CGC 10**: 1 sale, newest 2026-11-09 at $72
+- **PSA 10**: 15 sales, newest 2026-12-18 at $115
+- **PSA 9**: 16 sales, newest 2026-10-14 at $27
+- **PSA 8**: 13 sales, newest 2026-11-29 at $11
+- **PSA 7**: 3 sales, newest 2026-10-14 at $9
+- **PSA 6**: 3 sales, newest 2026-05-24 at $11
+- **CGC 10**: 3 sales, newest 2026-11-09 at $72
+- **CGC 9**: 3 sales, newest 2026-11-08 at $20
+- **CGC 8.5**: 1 sale, newest 2025-07-11 at $15
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $7
+- **SGC 8**: 2 sales, newest 2026-11-29 at $6
 
 ## 2017 Pokémon Sun and Moon Gumshoos Gx #145
 `gumshoos-gx-145` · checked 2026-12-25 · https://alt.xyz/itm/7809705d-6e12-4271-bb43-33e25e1abf65/sold, https://alt.xyz/itm/175f5805-4d47-47da-9867-a048496d60a6/sold

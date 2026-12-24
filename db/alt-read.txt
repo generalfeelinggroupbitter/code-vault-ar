@@ -14010,3 +14010,5 @@ poliwag-japanese-collection-enhanced-expansion-11 | ONEREAD-DONE | 2026-12-25 | 
 machamp-guardians-rising-promo-cosmos-holo-65 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 15 grades
 manaphy-ex-japanese-best-of-21 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
 tapu-lele-gx-guardians-rising-60 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 26 grades
+brigette-japanese-best-reverse-holo-137 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 11 grades
+gumshoos-gx-110 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 27 grades
