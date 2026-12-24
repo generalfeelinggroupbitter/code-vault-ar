@@ -14071,3 +14071,5 @@ yveltal-japanese-best-reverse-holo-77 | ONEREAD-DONE | 2026-12-25 | replaced 2 s
 chimchar-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 2 grades
 seviper-star-promo-staff-prerelease-sm46 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 14 grades
 pikachu-jp-summer-gym-festival-2017-participation-promo-108 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
+trevenant-break-best-55 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 10 grades
+stufful-japanese-ash-vs-team-rocket-deck-kit-17 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
