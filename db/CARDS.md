@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575209 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575266 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114813,11 +114813,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-13 at $176
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Zorua #073
-`zorua-japanese-best-reverse-holo-73` · checked 2026-12-24 · https://alt.xyz/itm/87b38412-9b26-4b33-ab2b-712720c3997a/sold
+`zorua-japanese-best-reverse-holo-73` · checked 2026-12-25 · https://alt.xyz/itm/87b38412-9b26-4b33-ab2b-712720c3997a/sold, https://alt.xyz/itm/20b4d5e1-7f28-4d6f-8ee7-7839552527b8/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-14 at $200
-- **PSA 9**: 2 sales, newest 2026-11-10 at $135
+- **PSA 10**: 10 sales, newest 2026-10-14 at $200
+- **PSA 9**: 11 sales, newest 2026-11-10 at $135
+- **PSA 8**: 3 sales, newest 2026-04-28 at $20
 - **CGC 10**: 2 sales, newest 2026-11-12 at $56
+- **CGC 9**: 1 sale, newest 2026-11-15 at $14
 
 ## 2017 Best Pokémon the of XY M Camerupt Ex #13
 `m-camerupt-ex-best-13` · checked 2026-12-24 · https://alt.xyz/itm/53d98c0f-db6c-45fe-b764-8de5103eacc9/sold
@@ -116216,11 +116218,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-02-06 at $20
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Alolan Raichu Figure Collection Holo Alolan Raichu #SM65
-`alolan-raichu-star-promo-holo-sm65` · checked 2026-12-24 · https://alt.xyz/itm/98c5b27a-7bf6-4b8b-8647-c94ec615b668/sold
+`alolan-raichu-star-promo-holo-sm65` · checked 2026-12-25 · https://alt.xyz/itm/98c5b27a-7bf6-4b8b-8647-c94ec615b668/sold, https://alt.xyz/itm/c5060ebd-e978-4d80-8d89-7cf413a40fe4/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-11 at $200
-- **PSA 8**: 1 sale, newest 2026-11-06 at $125
+- **PSA 10**: 6 sales, newest 2026-04-07 at $950
+- **PSA 9**: 15 sales, newest 2026-10-11 at $200
+- **PSA 8**: 8 sales, newest 2026-11-06 at $125
+- **PSA 7**: 1 sale, newest 2026-11-26 at $22
+- **PSA 6**: 1 sale, newest 2026-11-24 at $16
+- **PSA 5**: 1 sale, newest 2022-05-16 at $3
+- **PSA 1**: 1 sale, newest 2026-07-26 at $31
+- **CGC 10**: 1 sale, newest 2023-12-24 at $12
 - **CGC 9**: 1 sale, newest 2026-10-28 at $60
+- **CGC 8.5**: 2 sales, newest 2026-08-16 at $11
+- **CGC 6.5**: 1 sale, newest 2026-11-24 at $4
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Burning Shadows Three Pack Blisters Alolan Meowth #SM43
 `alolan-meowth-star-promo-sm43` · checked 2026-12-24 · https://alt.xyz/itm/b00d6f4b-3b98-4e84-8886-b82457a4aad5/sold
