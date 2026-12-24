@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575736 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575779 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115318,9 +115318,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-12 at $100
 
 ## 2017 Pokémon Center Clear Cards - Japanese Invisible To Me Latias #
-`latias-japanese-center-clear-cards` · checked 2026-12-24 · https://alt.xyz/itm/f946f52a-9585-4ce7-a8dc-10664b06840b/sold
+`latias-japanese-center-clear-cards` · checked 2026-12-25 · https://alt.xyz/itm/f946f52a-9585-4ce7-a8dc-10664b06840b/sold, https://alt.xyz/itm/cc554fe0-56a0-41f0-acab-f6889eaff220/sold
 
-- **CGC 10**: 2 sales, newest 2026-10-21 at $182
+- **CGC 10**: 4 sales, newest 2026-10-21 at $182
+- **CGC 9**: 3 sales, newest 2026-07-22 at $25
+- **CGC Pristine 10**: 11 sales, newest 2026-10-13 at $150
 
 ## 2017 Pokémon Center I Choose You! Purchase Promo Ash's Pikachu
 `ashs-pikachu-center-i-choose-you-purchase-promo` · checked 2026-12-24 · https://alt.xyz/itm/3f38f593-768b-456e-b397-bbe2cf9e82ac/sold
@@ -120637,9 +120639,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-18 at $51
 
 ## 2017 Pokémon To Have Seen the Battle Rainbow Plumeria #57
-`plumeria-to-have-seen-battle-rainbow-57` · checked 2026-12-24 · https://alt.xyz/itm/40450a6e-056d-4095-920b-a05611240991/sold
+`plumeria-to-have-seen-battle-rainbow-57` · checked 2026-12-25 · https://alt.xyz/itm/40450a6e-056d-4095-920b-a05611240991/sold, https://alt.xyz/itm/f46f0348-b753-48d7-8cd2-e0a770572ec6/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-09 at $110
+- **PSA 10**: 14 sales, newest 2026-11-09 at $110
+- **PSA 9**: 14 sales, newest 2026-05-31 at $66
+- **CGC 10**: 1 sale, newest 2024-12-21 at $75
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $31
+- **CGC 9**: 1 sale, newest 2025-12-27 at $60
+- **SGC 9.5**: 1 sale, newest 2025-06-29 at $17
 
 ## 2017 Pokémon Trainer XY Collection Promo Shaymin Ex #77a
 `shaymin-ex-trainer-collection-promo-77` · checked 2026-12-24 · https://alt.xyz/itm/c9f24bda-0922-411f-a690-e0cae12234bb/sold, https://alt.xyz/itm/34968216-43db-42a3-a6b7-8bee418a3ebb/sold

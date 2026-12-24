@@ -13947,3 +13947,5 @@ yveltal-japanese-best-reverse-holo-78 | ONEREAD-DONE | 2026-12-25 | replaced 3 s
 palkia-gx-japanese-ultra-69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
 mudkip-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 2 grades
 darkrai-gx-japanese-enhanced-facing-a-new-trial-40 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 13 grades
+latias-japanese-center-clear-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 3 grades
+plumeria-to-have-seen-battle-rainbow-57 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
