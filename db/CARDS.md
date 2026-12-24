@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579700 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579725 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120925,9 +120925,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-02-06 at $2,240
 
 ## 2017 Pokémon the Best of XY Japanese Hydreigon Ex #099
-`hydreigon-ex-japanese-best-of-99` · checked 2026-12-24 · https://alt.xyz/itm/fcb1ccd1-e5c7-496b-a07d-143dea0eae4d/sold
+`hydreigon-ex-japanese-best-of-99` · checked 2026-12-25 · https://alt.xyz/itm/fcb1ccd1-e5c7-496b-a07d-143dea0eae4d/sold, https://alt.xyz/itm/b9b2bd67-5a2f-4721-864c-14be0eb714b4/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $51
+- **PSA 10**: 16 sales, newest 2026-12-02 at $51
+- **PSA 9**: 6 sales, newest 2026-11-15 at $21
+- **CGC 10**: 1 sale, newest 2026-11-01 at $22
+- **BGS 9.5**: 1 sale, newest 2026-08-17 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-08-28 at $92
 
 ## 2017 Pokémon the Best of XY Japanese Jolteon Ex #173
 `jolteon-ex-japanese-best-of-173` · checked 2026-12-25 · https://alt.xyz/itm/09b6b312-a86c-40d3-bba3-6054b975f3f4/sold, https://alt.xyz/itm/00a98a9a-3fc7-412e-936f-c6f46901c70c/sold
