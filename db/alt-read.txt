@@ -14095,3 +14095,5 @@ giratina-star-promo-staff-prerelease-sm151 | ONEREAD-DONE | 2026-12-25 | replace
 pikachu-mcdonalds-collection-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 31 grades
 giratina-ultra-prism-holo-58 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + Alt's span per grade) with 3 from Alt
 darkrai-ultra-prism-holo-77 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 27 grades
+latias-celestial-storm-holo-107 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 28 grades
+latios-celestial-storm-holo-108 | ONEREAD-DONE | 2026-12-25 | replaced 33 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 25 grades

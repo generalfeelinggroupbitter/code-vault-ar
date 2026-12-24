@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581124 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581261 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122082,16 +122082,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $3,000
 
 ## 2018 Celestial Storm English Holo Latios #108
-`latios-celestial-storm-holo-108` · checked 2026-12-24 · https://alt.xyz/itm/71f10f96-c561-4558-9252-9bc2b4f7d8ee/sold
+`latios-celestial-storm-holo-108` · checked 2026-12-25 · https://alt.xyz/itm/71f10f96-c561-4558-9252-9bc2b4f7d8ee/sold, https://alt.xyz/itm/209fcbe6-4f04-4b6f-abac-461699c7f60e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $3,720
-- **PSA 9**: 9 sales, newest 2026-12-18 at $910
-- **PSA 8**: 8 sales, newest 2026-12-21 at $125
-- **PSA 7**: 4 sales, newest 2026-12-18 at $62
-- **CGC 10**: 1 sale, newest 2026-11-01 at $1,299
-- **CGC 9**: 3 sales, newest 2026-12-13 at $103
-- **BGS 9**: 1 sale, newest 2026-11-22 at $163
-- **BGS 8.5**: 1 sale, newest 2026-11-11 at $230
+- **PSA 10**: 14 sales, newest 2026-11-30 at $2,980
+- **PSA 9**: 14 sales, newest 2026-12-18 at $910
+- **PSA 8**: 15 sales, newest 2026-12-21 at $125
+- **PSA 7**: 10 sales, newest 2026-12-23 at $60
+- **PSA 6**: 6 sales, newest 2026-07-18 at $13
+- **PSA 1**: 1 sale, newest 2026-04-20 at $15
+- **CGC 10**: 12 sales, newest 2026-11-01 at $1,299
+- **CGC 9.5**: 4 sales, newest 2026-03-01 at $49
+- **CGC 9**: 11 sales, newest 2026-12-13 at $103
+- **CGC 8.5**: 6 sales, newest 2026-06-20 at $15
+- **BGS 9.5**: 1 sale, newest 2026-02-19 at $175
+- **BGS 9**: 4 sales, newest 2026-11-22 at $163
+- **BGS 8.5**: 4 sales, newest 2026-11-11 at $230
+- **CGC 5**: 1 sale, newest 2025-05-18 at $10
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $48
+- **CGC Authentic**: 2 sales, newest 2026-10-10 at $30
+- **SGC 9**: 1 sale, newest 2023-10-02 at $11
 
 ## 2018 Celestial Storm English Legendary Pokémon Stamp Gamestop/Eb Games Groudon #81
 `groudon-celestial-storm-81` · checked 2026-12-24 · https://alt.xyz/itm/16af274f-bcba-41e2-93c2-409b5106daef/sold
@@ -122386,18 +122395,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-18 at $129
 
 ## 2018 Pokémon Celestial Storm Holo Latias #107
-`latias-celestial-storm-holo-107` · checked 2026-12-24 · https://alt.xyz/itm/57c2108d-c8c0-4864-b6cd-04a0529a2a50/sold
+`latias-celestial-storm-holo-107` · checked 2026-12-25 · https://alt.xyz/itm/57c2108d-c8c0-4864-b6cd-04a0529a2a50/sold, https://alt.xyz/itm/151dbb91-f672-4653-b9fd-b378f33705ec/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-26 at $3,840
-- **PSA 9**: 5 sales, newest 2026-12-05 at $432
-- **PSA 8**: 11 sales, newest 2026-12-15 at $116
-- **PSA 7**: 6 sales, newest 2026-12-18 at $71
+- **PSA 10**: 15 sales, newest 2026-11-26 at $3,840
+- **PSA 9**: 16 sales, newest 2026-12-24 at $265
+- **PSA 8**: 14 sales, newest 2026-12-15 at $116
+- **PSA 7**: 13 sales, newest 2026-12-23 at $158
+- **PSA 6**: 1 sale, newest 2026-04-26 at $16
 - **PSA 5**: 1 sale, newest 2026-10-09 at $150
-- **CGC 10**: 3 sales, newest 2026-12-15 at $171
-- **CGC 9.5**: 1 sale, newest 2026-11-08 at $235
-- **CGC 9**: 1 sale, newest 2026-09-29 at $60
-- **CGC 8**: 1 sale, newest 2026-10-10 at $225
-- **BGS 9**: 1 sale, newest 2026-11-25 at $178
+- **PSA 4**: 1 sale, newest 2024-08-31 at $9
+- **CGC 10**: 11 sales, newest 2026-12-15 at $171
+- **CGC 9.5**: 2 sales, newest 2026-11-08 at $235
+- **CGC 9**: 4 sales, newest 2026-09-29 at $60
+- **CGC 8.5**: 4 sales, newest 2026-06-16 at $25
+- **CGC 8**: 4 sales, newest 2026-10-10 at $225
+- **BGS 9**: 2 sales, newest 2026-11-25 at $178
+- **BGS 8.5**: 1 sale, newest 2026-02-11 at $30
+- **BGS 8**: 2 sales, newest 2021-10-18 at $12
+- **CGC 5.5**: 1 sale, newest 2025-07-27 at $7
+- **CGC 6.5**: 1 sale, newest 2023-12-10 at $1
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $35
+- **CGC Authentic**: 1 sale, newest 2026-02-13 at $12
+- **PSA 8.5**: 1 sale, newest 2025-06-21 at $16
 
 ## 2018 Pokémon Dragon Majesty Super-Premium Collection Kingdra Gx #SM155
 `kingdra-gx-dragon-majesty-super-premium-collection-sm155` · checked 2026-12-24 · https://alt.xyz/itm/2d4c3f1c-3bbe-4cc9-9fa7-ec09bb79b1a9/sold
