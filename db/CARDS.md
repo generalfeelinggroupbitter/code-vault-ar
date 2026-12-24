@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568392 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568451 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118947,13 +118947,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 5 sales, newest 2026-06-09 at $1,025
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Raichu Gx #75
-`raichu-gx-shining-legends-75` · checked 2026-12-24 · https://alt.xyz/itm/c9fc85ba-c519-4fa2-a1b7-f44aecf54983/sold
+`raichu-gx-shining-legends-75` · checked 2026-12-25 · https://alt.xyz/itm/c9fc85ba-c519-4fa2-a1b7-f44aecf54983/sold, https://alt.xyz/itm/bd6958ea-c222-40a6-b350-52e44517dcae/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-20 at $465
-- **PSA 9**: 10 sales, newest 2026-12-06 at $61
-- **PSA 8**: 1 sale, newest 2026-11-03 at $51
-- **CGC 10**: 1 sale, newest 2026-09-27 at $131
-- **CGC 9**: 1 sale, newest 2026-12-15 at $65
+- **PSA 10**: 15 sales, newest 2026-12-20 at $465
+- **PSA 9**: 15 sales, newest 2026-12-06 at $61
+- **PSA 8**: 12 sales, newest 2026-12-04 at $42
+- **PSA 7**: 2 sales, newest 2023-02-10 at $20
+- **PSA 6**: 6 sales, newest 2026-08-18 at $31
+- **PSA 5**: 3 sales, newest 2024-12-08 at $20
+- **CGC 10**: 7 sales, newest 2026-09-27 at $131
+- **CGC 9.5**: 2 sales, newest 2025-01-21 at $95
+- **CGC 9**: 7 sales, newest 2026-12-15 at $65
+- **CGC 8.5**: 3 sales, newest 2026-11-13 at $47
+- **CGC 8**: 4 sales, newest 2026-07-26 at $26
+- **BGS 9.5**: 5 sales, newest 2026-08-30 at $95
+- **BGS 8.5**: 1 sale, newest 2022-08-06 at $26
+- **CGC 5**: 1 sale, newest 2026-11-10 at $20
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $18
+- **CGC Pristine 10**: 1 sale, newest 2025-03-11 at $315
+- **SGC 10**: 1 sale, newest 2022-11-28 at $24
 
 ## 2017 Pokémon Sun and Moon Shining Legends Zoroark Gx #53
 `zoroark-gx-shining-legends-53` · checked 2026-12-24 · https://alt.xyz/itm/892f56b5-4998-4584-92d7-501197a4b6dc/sold
