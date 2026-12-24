@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579535 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579558 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116385,9 +116385,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $61
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Mareanie #002
-`mareanie-japanese-ash-vs-team-rocket-deck-kit-2` · checked 2026-12-24 · https://alt.xyz/itm/ee5289c8-8f31-4d91-b180-2406b19dc43c/sold
+`mareanie-japanese-ash-vs-team-rocket-deck-kit-2` · checked 2026-12-25 · https://alt.xyz/itm/ee5289c8-8f31-4d91-b180-2406b19dc43c/sold, https://alt.xyz/itm/94c06b14-81cf-4753-8b74-3807ef6fba84/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-18 at $76
+- **PSA 10**: 16 sales, newest 2026-12-18 at $76
+- **PSA 9**: 5 sales, newest 2026-08-16 at $30
+- **PSA 8**: 1 sale, newest 2026-09-13 at $16
+- **CGC 10**: 1 sale, newest 2025-11-04 at $9
+- **CGC 9**: 1 sale, newest 2026-07-26 at $13
+- **CGC 8**: 1 sale, newest 2024-09-29 at $8
+- **CGC Pristine 10**: 3 sales, newest 2025-11-04 at $41
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Rockruff #011
 `rockruff-japanese-ash-vs-team-rocket-deck-kit-11` · checked 2026-12-24 · https://alt.xyz/itm/85f0d29d-c4e0-4255-8fda-5eda21b66c0f/sold
