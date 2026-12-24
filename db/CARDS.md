@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 559484 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 559621 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117636,13 +117636,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-19 at $75
 
 ## 2017 Pokémon Sun and Moon Shining Legends Promo Let's Play Pikachu! Theme Deck Cracked Ice Holo Raikou #32
-`raikou-shining-legends-lets-play-pikachu-theme-deck-promo-cracked-ice-holo-32` · checked 2026-12-24 · https://alt.xyz/itm/9f3c84e9-b797-4574-a8e0-85eaa28a2af9/sold
+`raikou-shining-legends-lets-play-pikachu-theme-deck-promo-cracked-ice-holo-32` · checked 2026-12-24 · https://alt.xyz/itm/9f3c84e9-b797-4574-a8e0-85eaa28a2af9/sold, https://alt.xyz/itm/cb2791a1-925b-4042-b941-729ff297248c/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-20 at $762
-- **PSA 9**: 5 sales, newest 2026-11-14 at $250
-- **PSA 8**: 2 sales, newest 2026-10-21 at $60
+- **PSA 10**: 16 sales, newest 2026-12-20 at $762
+- **PSA 9**: 15 sales, newest 2026-11-14 at $250
+- **PSA 8**: 6 sales, newest 2026-10-21 at $65
 - **PSA 7**: 1 sale, newest 2026-10-21 at $65
-- **CGC 10**: 2 sales, newest 2026-11-27 at $65
+- **CGC 10**: 11 sales, newest 2026-12-06 at $25
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $13
+- **CGC 9**: 5 sales, newest 2026-09-16 at $9
+- **CGC 8.5**: 5 sales, newest 2026-09-16 at $8
+- **CGC Authentic**: 2 sales, newest 2026-07-31 at $5
+- **CGC Pristine 10**: 1 sale, newest 2026-10-07 at $501
 
 ## 2017 Pokémon Sun and Moon Shining Legends Raichu Gx #29
 `raichu-gx-shining-legends-29` · checked 2026-12-24 · https://alt.xyz/itm/a23771d7-ce88-44bd-9260-59e3ee18b857/sold
@@ -118205,19 +118210,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-22 at $147
 
 ## 2017 Pokémon XY Ancient Origins Promo Premium Trainer's XY Collection Alternate Art Hex Maniac #75a
-`hex-maniac-ancient-origins-premium-trainers-collection-promo-75` · checked 2026-12-24 · https://alt.xyz/itm/3043a0be-6a5c-4a31-b333-042cd878613f/sold
+`hex-maniac-ancient-origins-premium-trainers-collection-promo-75` · checked 2026-12-24 · https://alt.xyz/itm/3043a0be-6a5c-4a31-b333-042cd878613f/sold, https://alt.xyz/itm/4cb04845-c9e0-4ac6-9539-84be7b839094/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $2,600
-- **PSA 9**: 8 sales, newest 2026-12-20 at $243
-- **PSA 8**: 9 sales, newest 2026-12-20 at $128
-- **PSA 7**: 8 sales, newest 2026-11-22 at $105
-- **PSA 6**: 4 sales, newest 2026-12-21 at $90
+- **PSA 10**: 15 sales, newest 2026-11-21 at $2,600
+- **PSA 9**: 15 sales, newest 2026-12-20 at $243
+- **PSA 8**: 15 sales, newest 2026-12-20 at $128
+- **PSA 7**: 16 sales, newest 2026-11-22 at $105
+- **PSA 6**: 16 sales, newest 2026-12-21 at $90
+- **PSA 5**: 2 sales, newest 2024-11-28 at $52
 - **PSA 4**: 1 sale, newest 2026-11-12 at $116
 - **PSA 1**: 1 sale, newest 2026-12-07 at $100
-- **CGC 10**: 5 sales, newest 2026-12-05 at $382
-- **CGC 8.5**: 3 sales, newest 2026-12-04 at $75
-- **BGS 8.5**: 1 sale, newest 2026-12-20 at $125
-- **CGC 7.5**: 1 sale, newest 2026-11-15 at $62
+- **CGC 10**: 6 sales, newest 2026-12-05 at $382
+- **CGC 9.5**: 4 sales, newest 2026-01-22 at $299
+- **CGC 9**: 9 sales, newest 2026-09-05 at $200
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $75
+- **CGC 8**: 6 sales, newest 2026-05-10 at $135
+- **CGC 7**: 3 sales, newest 2026-06-24 at $110
+- **BGS 9**: 1 sale, newest 2024-05-12 at $72
+- **BGS 8.5**: 4 sales, newest 2026-12-20 at $125
+- **CGC 6.5**: 1 sale, newest 2025-01-16 at $50
+- **CGC 7.5**: 8 sales, newest 2026-11-15 at $62
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $65
+- **PSA 8.5**: 1 sale, newest 2025-08-10 at $210
+- **SGC 9.5**: 1 sale, newest 2024-05-18 at $120
 
 ## 2017 Pokémon XY Black Star Premium Collection M Sharpedo Ex #XY200
 `m-sharpedo-ex-star-premium-collection-xy200` · checked 2026-12-24 · https://alt.xyz/itm/218cdd59-6cc4-4651-9b75-3925875d3869/sold

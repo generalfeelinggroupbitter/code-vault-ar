@@ -13624,3 +13624,5 @@ poncho-wearing-eevee-japanese-mega-campaign-promo-140 | ONEREAD-DONE | 2026-12-2
 pikachu-shining-legends-cracked-ice-28 | ONEREAD-DONE | 2026-12-24 | replaced 41 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 27 grades
 hex-maniac-japanese-best-of-181 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 23 grades
 poncho-wearing-pikachu-japanese-promo-37 | ONEREAD-DONE | 2026-12-24 | replaced 33 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 24 grades
+hex-maniac-ancient-origins-premium-trainers-collection-promo-75 | ONEREAD-DONE | 2026-12-24 | replaced 45 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 27 grades
+raikou-shining-legends-lets-play-pikachu-theme-deck-promo-cracked-ice-holo-32 | ONEREAD-DONE | 2026-12-24 | replaced 22 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 14 grades
