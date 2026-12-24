@@ -13518,3 +13518,5 @@ lucario-reverse-fates-collide-reverse-holo-63 | ONEREAD-DONE | 2026-12-24 | repl
 talonflame-break-japanese-promo-238 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades
 venusaur-spirit-link-japanese-20th-anniversary-collection-1st-edition-82 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 15 grades
 shroomish-japanese-pokekyun-collection-1st-edition-2 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 19 grades
+team-rocket-japanese-20th-anniversary-collection-103 | ONEREAD-DONE | 2026-12-24 | replaced 4 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
+magneton-japanese-20th-anniversary-collection-holo-36 | ONEREAD-DONE | 2026-12-24 | replaced 12 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 19 grades

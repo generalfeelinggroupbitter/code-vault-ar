@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 553902 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554044 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106341,10 +106341,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-24 at $89
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Holo Magneton #36
-`magneton-japanese-20th-anniversary-collection-holo-36` · checked 2026-12-24 · https://alt.xyz/itm/8f5a4bf2-ebca-4d6b-b56e-9be0a51edee9/sold
+`magneton-japanese-20th-anniversary-collection-holo-36` · checked 2026-12-24 · https://alt.xyz/itm/8f5a4bf2-ebca-4d6b-b56e-9be0a51edee9/sold, https://alt.xyz/itm/5b3740d5-d5da-43bf-96e9-52a5bfc83f16/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $65
-- **CGC 10**: 1 sale, newest 2026-10-15 at $68
+- **PSA 10**: 16 sales, newest 2026-12-04 at $81
+- **PSA 9**: 13 sales, newest 2026-12-10 at $32
+- **PSA 8**: 16 sales, newest 2026-11-20 at $35
+- **PSA 7**: 1 sale, newest 2026-10-25 at $13
+- **PSA 6**: 1 sale, newest 2023-04-23 at $10
+- **CGC 10**: 15 sales, newest 2026-12-12 at $50
+- **CGC 9.5**: 3 sales, newest 2026-10-07 at $13
+- **CGC 9**: 9 sales, newest 2026-11-16 at $15
+- **CGC 8.5**: 3 sales, newest 2026-06-21 at $18
+- **CGC 8**: 1 sale, newest 2024-12-08 at $8
+- **BGS 10**: 6 sales, newest 2025-09-13 at $23
+- **BGS 9.5**: 15 sales, newest 2026-01-21 at $11
+- **BGS 9**: 2 sales, newest 2026-07-19 at $22
+- **CGC Authentic**: 2 sales, newest 2026-05-13 at $15
+- **CGC Pristine 10**: 15 sales, newest 2026-10-11 at $65
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Koffing #48
 `koffing-japanese-20th-anniversary-collection-48` · checked 2026-12-24 · https://alt.xyz/itm/72988dfd-fae1-4884-a4aa-55440a8b7825/sold
@@ -106460,9 +106473,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-01 at $25
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Team Rocket #103
-`team-rocket-japanese-20th-anniversary-collection-103` · checked 2026-12-24 · https://alt.xyz/itm/1b13c370-31c9-4c70-8efa-1cf5047c0e96/sold
+`team-rocket-japanese-20th-anniversary-collection-103` · checked 2026-12-24 · https://alt.xyz/itm/1b13c370-31c9-4c70-8efa-1cf5047c0e96/sold, https://alt.xyz/itm/d98f60cd-f71f-4f67-aa85-9bbc384b59d5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-12 at $86
+- **PSA 10**: 15 sales, newest 2026-11-19 at $71
+- **PSA 9**: 7 sales, newest 2026-09-16 at $23
+- **PSA 8**: 1 sale, newest 2026-07-19 at $23
+- **PSA 7**: 1 sale, newest 2021-12-06 at $2
+- **CGC 10**: 5 sales, newest 2026-10-17 at $13
+- **CGC 9.5**: 1 sale, newest 2026-05-03 at $8
+- **CGC 7**: 1 sale, newest 2025-05-11 at $8
+- **BGS 9.5**: 3 sales, newest 2024-07-20 at $15
+- **CGC Pristine 10**: 6 sales, newest 2026-06-13 at $100
 
 ## 2016 Pokémon XY 20th Anniversary Japanese 1st Edition Holo Nidoking #43
 `nidoking-japanese-20th-anniversary-1st-edition-holo-43` · checked 2026-12-23 · https://alt.xyz/itm/325c4813-ee0c-478b-bbc0-b314496a2e7c/sold, https://alt.xyz/itm/f90e9e1d-0ad2-4de8-a304-cd17d237eebf/sold
