@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571930 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572026 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -119208,10 +119208,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-22 at $82
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Shining Arceus #59
-`shining-arceus-japanese-legends-59` · checked 2026-12-24 · https://alt.xyz/itm/a4e39c84-b7cd-497c-92a9-8b1e4da1e1bd/sold
+`shining-arceus-japanese-legends-59` · checked 2026-12-25 · https://alt.xyz/itm/a4e39c84-b7cd-497c-92a9-8b1e4da1e1bd/sold, https://alt.xyz/itm/46cb5f7f-6bb5-41e6-91a3-1b7e414bb9f4/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-09 at $163
-- **PSA 9**: 1 sale, newest 2026-11-10 at $170
+- **PSA 9**: 16 sales, newest 2026-11-10 at $170
+- **PSA 8**: 2 sales, newest 2026-05-28 at $38
+- **PSA 6**: 3 sales, newest 2026-12-03 at $24
+- **PSA 5**: 1 sale, newest 2024-02-25 at $16
+- **CGC 10**: 7 sales, newest 2025-09-07 at $65
+- **CGC 9.5**: 1 sale, newest 2023-09-15 at $28
+- **CGC 9**: 1 sale, newest 2026-03-23 at $33
+- **CGC 8.5**: 2 sales, newest 2025-02-13 at $6
+- **BGS 10**: 1 sale, newest 2022-09-18 at $108
+- **BGS 9.5**: 6 sales, newest 2026-07-05 at $104
+- **BGS 7.5**: 1 sale, newest 2026-12-06 at $36
+- **CGC Pristine 10**: 6 sales, newest 2026-11-29 at $100
+- **SGC 10**: 1 sale, newest 2023-09-02 at $75
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Totodile #19
 `totodile-japanese-shining-legends-19` · checked 2026-12-24 · https://alt.xyz/itm/b051a308-6816-45f2-a15d-a7a51ceb0f60/sold
@@ -120084,11 +120096,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2025-01-24 at $130
 
 ## 2017 Pokémon Ultradimensional Beasts Japanese Gyarados Gx #51
-`gyarados-gx-japanese-ultradimensional-beasts-51` · checked 2026-12-24 · https://alt.xyz/itm/aa82e121-4192-40ac-8e6e-022c14ee7c33/sold
+`gyarados-gx-japanese-ultradimensional-beasts-51` · checked 2026-12-25 · https://alt.xyz/itm/aa82e121-4192-40ac-8e6e-022c14ee7c33/sold, https://alt.xyz/itm/0215f7da-5cfd-4812-873f-a292c03c9d50/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-22 at $178
-- **PSA 9**: 1 sale, newest 2026-10-28 at $61
-- **CGC 10**: 1 sale, newest 2026-12-04 at $82
+- **PSA 10**: 16 sales, newest 2026-12-22 at $178
+- **PSA 9**: 16 sales, newest 2026-10-28 at $61
+- **PSA 8**: 2 sales, newest 2026-05-10 at $50
+- **PSA 6**: 2 sales, newest 2024-06-20 at $9
+- **CGC 10**: 12 sales, newest 2026-12-04 at $82
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $16
+- **CGC 9**: 2 sales, newest 2026-08-30 at $25
+- **CGC 6**: 1 sale, newest 2023-12-26 at $9
+- **CGC Pristine 10**: 6 sales, newest 2026-10-07 at $160
 
 ## 2017 Pokémon Ultradimensional Beasts Japanese Gyarados Gx #8
 `gyarados-gx-japanese-ultradimensional-beasts-8` · checked 2026-12-24 · https://alt.xyz/itm/a5310a63-56c5-40dd-927b-e5315396a694/sold
