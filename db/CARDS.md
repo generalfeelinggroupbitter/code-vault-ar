@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568292 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568340 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114911,10 +114911,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-18 at $165
 
 ## 2017 Guardians Rising English Kommo-O Gx #159
-`kommo-o-gx-guardians-rising-159` · checked 2026-12-24 · https://alt.xyz/itm/153e6c31-0f06-464a-abb0-d784c20269e1/sold
+`kommo-o-gx-guardians-rising-159` · checked 2026-12-25 · https://alt.xyz/itm/153e6c31-0f06-464a-abb0-d784c20269e1/sold, https://alt.xyz/itm/0a1d5fb9-e0d7-44ad-9ad4-af6a6d45a9fb/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $360
+- **PSA 10**: 16 sales, newest 2026-10-08 at $600
+- **PSA 9**: 16 sales, newest 2026-09-10 at $33
+- **PSA 8**: 10 sales, newest 2026-07-19 at $29
+- **PSA 7**: 4 sales, newest 2025-07-15 at $8
+- **PSA 6**: 1 sale, newest 2022-05-13 at $9
+- **PSA 5**: 1 sale, newest 2022-03-16 at $14
 - **CGC 10**: 1 sale, newest 2026-10-15 at $90
+- **CGC 9**: 1 sale, newest 2023-12-06 at $33
+- **CGC 8.5**: 1 sale, newest 2024-08-04 at $12
+- **BGS 7**: 1 sale, newest 2026-10-23 at $14
 
 ## 2017 Guardians Rising English Lycanroc Gx #138
 `lycanroc-gx-guardians-rising-138` · checked 2026-12-24 · https://alt.xyz/itm/8995ccdc-8960-4c95-b377-a499e8eeeb51/sold
