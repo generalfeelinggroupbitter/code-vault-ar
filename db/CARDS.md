@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 569076 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 569201 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115758,10 +115758,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2022-02-23 at $4
 
 ## 2017 Pokémon Sun & Moon Burning Shadows Charizard Gx Premium Collection Charmander #18
-`charmander-burning-shadows-18` · checked 2026-12-24 · https://alt.xyz/itm/be91e4df-5744-4782-9cb7-a893f92e4f22/sold, https://alt.xyz/itm/c2d9a713-2fce-4c87-bbff-7e54c6da3bb7/sold
+`charmander-burning-shadows-18` · checked 2026-12-25 · https://alt.xyz/itm/be91e4df-5744-4782-9cb7-a893f92e4f22/sold, https://alt.xyz/itm/c2d9a713-2fce-4c87-bbff-7e54c6da3bb7/sold, https://alt.xyz/itm/af2bbc0c-7a70-40cc-96f1-5f48803691f5/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $200
-- **PSA 9**: 1 sale, newest 2026-10-09 at $129
+- **PSA 10**: 16 sales, newest 2026-10-03 at $200
+- **PSA 9**: 14 sales, newest 2026-11-15 at $17
+- **PSA 8**: 9 sales, newest 2025-05-18 at $9
+- **PSA 7**: 2 sales, newest 2024-10-29 at $4
+- **PSA 6**: 2 sales, newest 2026-05-10 at $15
+- **PSA 4**: 2 sales, newest 2024-10-10 at $3
+- **CGC 10**: 1 sale, newest 2024-10-01 at $13
+- **CGC 9**: 2 sales, newest 2026-09-13 at $8
+- **CGC 8.5**: 2 sales, newest 2026-08-09 at $8
+- **CGC 7.5**: 1 sale, newest 2026-05-11 at $14
+- **CGC Authentic**: 4 sales, newest 2026-11-09 at $10
 
 ## 2017 Pokémon Sun & Moon Burning Shadows Cosmos Raichu-Holo #41
 `raichu-holo-burning-shadows-cosmos-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/7804c6b0-d510-4588-81cc-aca8e54da1de/sold
@@ -116529,10 +116538,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2023-06-12 at $20
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Gardevoir Gx #93
-`gardevoir-gx-burning-shadows-93` · checked 2026-12-24 · https://alt.xyz/itm/b21a6580-9cb7-4f9e-9fe6-a4fbbbddf094/sold
+`gardevoir-gx-burning-shadows-93` · checked 2026-12-25 · https://alt.xyz/itm/b21a6580-9cb7-4f9e-9fe6-a4fbbbddf094/sold, https://alt.xyz/itm/a7a94247-cd0d-4db3-b9bf-7b6d70569dbb/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-11 at $295
-- **PSA 9**: 1 sale, newest 2026-11-17 at $56
+- **PSA 10**: 15 sales, newest 2026-12-11 at $295
+- **PSA 9**: 14 sales, newest 2026-11-17 at $56
+- **PSA 8**: 15 sales, newest 2026-11-11 at $10
+- **PSA 7**: 3 sales, newest 2026-03-07 at $9
+- **PSA 6**: 1 sale, newest 2022-08-23 at $5
+- **PSA 5**: 1 sale, newest 2026-03-31 at $11
+- **PSA 4**: 1 sale, newest 2025-11-14 at $7
+- **PSA 3**: 1 sale, newest 2022-05-07 at $18
+- **CGC 10**: 5 sales, newest 2026-06-07 at $18
+- **CGC 9.5**: 2 sales, newest 2024-10-19 at $11
+- **CGC 9**: 7 sales, newest 2026-08-02 at $14
+- **CGC 8.5**: 7 sales, newest 2026-12-13 at $8
+- **CGC 8**: 2 sales, newest 2026-12-06 at $7
+- **CGC 7**: 3 sales, newest 2026-04-13 at $25
+- **BGS 9**: 1 sale, newest 2024-10-27 at $12
+- **BGS 8.5**: 1 sale, newest 2025-06-29 at $28
+- **CGC 7.5**: 3 sales, newest 2026-11-02 at $20
 
 ## 2017 Pokémon Sun and Moon Burning Shadows General Mills Yellow A Alternate Art Sequin Holo Charmander #18a
 `charmander-burning-shadows-general-mills-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/75673c89-da27-462b-b6d8-c6a5a7a83219/sold
