@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 580275 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 580468 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124294,22 +124294,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-12 at $1,426
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Munch A Retrospective Pikachu #288
-`pikachu-japanese-promo-288` · checked 2026-12-24 · https://alt.xyz/itm/4b7a4bad-afa4-4bfb-9f00-f791df2fa7e3/sold, https://alt.xyz/itm/3d310d25-ce71-445a-86b8-0e21085f5555/sold
+`pikachu-japanese-promo-288` · checked 2026-12-25 · https://alt.xyz/itm/4b7a4bad-afa4-4bfb-9f00-f791df2fa7e3/sold, https://alt.xyz/itm/3d310d25-ce71-445a-86b8-0e21085f5555/sold, https://alt.xyz/itm/df7ab9d9-93ba-4739-a12b-efecae4f56a3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $12,000
-- **PSA 9**: 15 sales, newest 2026-12-22 at $4,922
-- **PSA 8**: 7 sales, newest 2026-12-13 at $4,100
-- **PSA 7**: 3 sales, newest 2026-12-15 at $3,800
-- **PSA 6**: 4 sales, newest 2026-12-19 at $3,400
-- **PSA 5**: 5 sales, newest 2026-12-21 at $3,900
-- **PSA 4**: 1 sale, newest 2026-10-18 at $4,000
-- **PSA 3**: 3 sales, newest 2026-11-02 at $3,240
-- **PSA 2**: 1 sale, newest 2026-10-01 at $2,880
-- **BGS 10**: 8 sales, newest 2026-12-19 at $14,305
-- **BGS 9.5**: 3 sales, newest 2026-11-22 at $7,200
-- **BGS 8**: 1 sale, newest 2026-10-01 at $4,085
-- **BBlack Label 10**: 1 sale, newest 2026-11-12 at $80,400
+- **PSA 10**: 14 sales, newest 2026-12-22 at $12,000
+- **PSA 9**: 16 sales, newest 2026-12-22 at $4,922
+- **PSA 8**: 16 sales, newest 2026-12-13 at $4,100
+- **PSA 7**: 15 sales, newest 2026-12-15 at $3,800
+- **PSA 6**: 16 sales, newest 2026-12-19 at $3,400
+- **PSA 5**: 15 sales, newest 2026-12-21 at $3,900
+- **PSA 4**: 14 sales, newest 2026-10-18 at $4,000
+- **PSA 3**: 15 sales, newest 2026-11-02 at $3,240
+- **PSA 2**: 8 sales, newest 2026-10-01 at $2,880
+- **PSA 1**: 11 sales, newest 2026-12-23 at $2,500
+- **CGC 10**: 10 sales, newest 2026-08-16 at $7,500
+- **CGC 9.5**: 1 sale, newest 2025-12-13 at $3,250
+- **CGC 9**: 2 sales, newest 2026-01-25 at $4,440
+- **CGC 8.5**: 2 sales, newest 2025-08-10 at $2,250
+- **CGC 8**: 3 sales, newest 2024-08-29 at $950
+- **CGC 7**: 1 sale, newest 2024-11-09 at $720
+- **BGS 10**: 16 sales, newest 2026-12-17 at $13,099
+- **BGS 9.5**: 15 sales, newest 2026-10-02 at $11,000
+- **BGS 9**: 15 sales, newest 2026-09-19 at $7,523
+- **BGS 8.5**: 6 sales, newest 2026-07-12 at $5,000
+- **BGS 8**: 4 sales, newest 2026-10-01 at $4,085
+- **BGS 5**: 1 sale, newest 2026-02-21 at $2,950
+- **BGS 5.5**: 1 sale, newest 2024-02-14 at $600
+- **BGS 6**: 1 sale, newest 2023-08-20 at $588
+- **BGS Black Label 10**: 16 sales, newest 2026-11-12 at $80,400
+- **CGC 5.5**: 2 sales, newest 2026-09-02 at $3,267
 - **CGC 6**: 1 sale, newest 2026-11-08 at $2,880
+- **CGC 7.5**: 2 sales, newest 2025-06-13 at $1,420
+- **CGC Authentic**: 5 sales, newest 2026-01-18 at $2,880
+- **CGC Pristine 10**: 5 sales, newest 2026-11-22 at $15,000
+- **PSA Authentic**: 3 sales, newest 2026-12-10 at $1,690
+- **SGC 10**: 1 sale, newest 2025-12-25 at $6,000
+- **TAG 1.5**: 1 sale, newest 2026-10-15 at $2,047
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Card Friendly Shop Purchase Campaign Holo Pikachu #227SMP
 `pikachu-japanese-promo-holo-227` · checked 2026-12-24 · https://alt.xyz/itm/bbcc3f65-6ea7-4dca-95d5-b52e0d3366c2/sold
@@ -124477,22 +124496,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-11 at $3,550
 
 ## 2018 Pokémon Sun and Moon Promo Munch A Retrospective Japanese Psyduck #286
-`psyduck-japanese-munch-a-retrospective-promo-286` · checked 2026-12-24 · https://alt.xyz/itm/1aff110c-951c-478e-84b1-1ac46fb5fb55/sold
+`psyduck-japanese-munch-a-retrospective-promo-286` · checked 2026-12-25 · https://alt.xyz/itm/1aff110c-951c-478e-84b1-1ac46fb5fb55/sold, https://alt.xyz/itm/98e4ccaa-7fb4-4a06-9ea7-d136ea2859a3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $9,202
-- **PSA 9**: 16 sales, newest 2026-12-22 at $1,787
-- **PSA 8**: 16 sales, newest 2026-12-20 at $1,650
-- **PSA 7**: 4 sales, newest 2026-12-14 at $1,500
-- **PSA 6**: 6 sales, newest 2026-12-16 at $1,201
-- **PSA 5**: 2 sales, newest 2026-11-22 at $1,175
-- **PSA 4**: 1 sale, newest 2026-11-08 at $1,064
-- **PSA 1**: 1 sale, newest 2026-10-18 at $1,080
-- **CGC 9.5**: 1 sale, newest 2026-12-17 at $1,513
-- **BGS 10**: 1 sale, newest 2026-12-03 at $10,285
-- **BGS 9.5**: 4 sales, newest 2026-12-11 at $3,999
-- **BGS 8.5**: 1 sale, newest 2026-11-18 at $1,500
-- **BBlack Label 10**: 2 sales, newest 2026-11-01 at $84,000
-- **PSA 8.5**: 1 sale, newest 2026-12-02 at $1,950
+- **CGC 10**: 15 sales, newest 2026-11-06 at $3,812
+- **CGC 9.5**: 9 sales, newest 2026-11-24 at $1,785
+- **CGC 9**: 15 sales, newest 2026-10-23 at $2,025
+- **CGC 8.5**: 12 sales, newest 2026-09-26 at $1,800
+- **CGC 8**: 6 sales, newest 2026-10-15 at $1,500
+- **CGC 7**: 1 sale, newest 2026-06-28 at $1,534
+- **BGS 10**: 1 sale, newest 2026-10-01 at $13,301
+- **BGS 9.5**: 5 sales, newest 2026-12-23 at $3,400
+- **BGS 9**: 4 sales, newest 2026-10-28 at $2,375
+- **BGS 8.5**: 4 sales, newest 2026-11-12 at $1,426
+- **BGS Authentic**: 1 sale, newest 2026-08-24 at $30
+- **CGC 4.5**: 1 sale, newest 2024-04-28 at $126
+- **CGC 6.5**: 3 sales, newest 2025-06-22 at $408
+- **CGC 7.5**: 1 sale, newest 2025-07-04 at $550
+- **CGC Authentic**: 2 sales, newest 2025-07-06 at $600
 
 ## 2018 Pokémon Sun and Moon Promo Munch A Retrospective Japanese Rowlet #290
 `rowlet-japanese-munch-a-retrospective-promo-290` · checked 2026-12-24 · https://alt.xyz/itm/7ce888ec-0fd3-43b0-accd-395675f1e19b/sold

@@ -14081,3 +14081,5 @@ tepig-all-star-playing-cards | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (las
 unown-japanese-best-reverse-holo-46 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 10 grades
 charmander-burning-shadows-reverse-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 16 grades
 mimikyu-japanese-munch-a-retrospective-promo-289 | ONEREAD-DONE | 2026-12-25 | replaced 36 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 37 grades
+psyduck-japanese-munch-a-retrospective-promo-286 | ONEREAD-DONE | 2026-12-25 | replaced 72 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 23 grades
+pikachu-japanese-promo-288 | ONEREAD-DONE | 2026-12-25 | replaced 69 sales (last 12 months + Alt's span per grade) with 254 from Alt; pop 46 grades

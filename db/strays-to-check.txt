@@ -3744,3 +3744,9 @@ pikachu-promo-227 | CGC 9 | $18 | 2025-04-28 | Alt-reported eBay (auction) | gra
 camerupt-ex-best-12 | PSA 9 | $2 | 2023-10-01 | Alt-reported eBay (auction) | grade median $16 | OPEN
 unown-japanese-best-reverse-holo-46 | PSA 9 | $6 | 2024-12-10 | Alt-reported eBay (auction) | grade median $27 | OPEN
 charmander-burning-shadows-reverse-holo-18 | PSA 10 | $9 | 2024-05-14 | Alt-reported eBay (best offer) | grade median $66 | OPEN
+psyduck-japanese-munch-a-retrospective-promo-286 | CGC 10 | $564 | 2024-09-22 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $3,240 | OPEN
+pikachu-japanese-promo-288 | PSA 4 | $525 | 2024-07-13 | Alt-reported eBay (best offer) | grade median $3,125 | OPEN
+pikachu-japanese-promo-288 | PSA 4 | $700 | 2024-01-12 | Alt-reported eBay (best offer) | grade median $3,125 | OPEN
+pikachu-japanese-promo-288 | PSA 1 | $214 | 2023-04-10 | Alt-reported eBay (auction) | grade median $1,500 | OPEN
+pikachu-japanese-promo-288 | PSA 1 | $350 | 2022-07-12 | Alt-reported eBay (auction) | grade median $1,500 | OPEN
+pikachu-japanese-promo-288 | BGS 8 | $501 | 2021-05-30 | Alt-reported eBay (auction) | grade median $2,383 | OPEN
