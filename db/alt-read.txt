@@ -13696,3 +13696,4 @@ ashs-pikachu-japanese-promo-74 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (
 rayquaza-spirit-link-japanese-best-reverse-holo-136 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades
 umbreon-gx-142 | ONEREAD-DONE | 2026-12-25 | replaced 59 sales (last 12 months + Alt's span per grade) with 177 from Alt; pop 37 grades
 shining-ho-oh-japanese-promo-83 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 19 grades
+shining-mew-japanese-legends-holo-41 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 5 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564674 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564644 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118190,14 +118190,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-12-20 at $183
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Mew #041
-`shining-mew-japanese-legends-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/89907a65-9392-4f7e-9f27-04c1ae4dbbe8/sold
+`shining-mew-japanese-legends-holo-41` · checked 2026-12-25 · https://alt.xyz/itm/89907a65-9392-4f7e-9f27-04c1ae4dbbe8/sold, https://alt.xyz/itm/ac26c35b-fd33-44aa-a88b-fd8fe9a9b621/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $610
-- **PSA 9**: 11 sales, newest 2026-12-13 at $268
-- **PSA 6**: 1 sale, newest 2026-09-29 at $52
-- **PSA 5**: 1 sale, newest 2026-10-09 at $70
-- **CGC 10**: 1 sale, newest 2026-12-20 at $436
-- **BGS 9**: 1 sale, newest 2026-10-23 at $385
+- **BGS 10**: 1 sale, newest 2025-07-05 at $300
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Rayquaza #057
 `shining-rayquaza-japanese-legends-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/2519948d-66ee-4247-9c17-d96b211def18/sold
