@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570877 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570984 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118575,10 +118575,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2022-03-06 at $40
 
 ## 2017 Pokémon Sun and Moon Secret Rare Lurantis Gx #150
-`lurantis-gx-150` · checked 2026-12-24 · https://alt.xyz/itm/afe54e70-9cb4-4bd0-adc6-981c35d6a437/sold
+`lurantis-gx-150` · checked 2026-12-25 · https://alt.xyz/itm/afe54e70-9cb4-4bd0-adc6-981c35d6a437/sold, https://alt.xyz/itm/a1dc85b4-dcce-47d8-a20e-8eb7d0b7766d/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-20 at $198
-- **CGC 9**: 1 sale, newest 2026-11-03 at $100
+- **PSA 10**: 16 sales, newest 2026-12-06 at $370
+- **PSA 9**: 15 sales, newest 2026-12-12 at $19
+- **PSA 8**: 15 sales, newest 2026-11-29 at $30
+- **PSA 7**: 2 sales, newest 2025-12-11 at $12
+- **PSA 6**: 1 sale, newest 2022-11-25 at $10
+- **CGC 10**: 4 sales, newest 2026-12-15 at $41
+- **CGC 9.5**: 2 sales, newest 2025-10-05 at $19
+- **CGC 9**: 6 sales, newest 2026-11-08 at $13
+- **CGC 8.5**: 1 sale, newest 2025-03-06 at $9
+- **CGC 8**: 1 sale, newest 2025-03-07 at $11
+- **BGS 8.5**: 2 sales, newest 2026-05-04 at $9
 
 ## 2017 Pokémon Sun and Moon Secret Rare Tauros Gx #156
 `tauros-gx-156` · checked 2026-12-25 · https://alt.xyz/itm/cecc8ec2-71d7-455f-a463-89ee968a7310/sold, https://alt.xyz/itm/567889a2-41d7-45f2-9077-8e9d4fe8f08e/sold
@@ -119639,9 +119648,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-02 at $204
 
 ## 2017 Pokémon the Best of XY Japanese Entei #11
-`entei-japanese-best-of-11` · checked 2026-12-24 · https://alt.xyz/itm/f5dbbe51-4a1b-4597-8331-f781e15a2268/sold
+`entei-japanese-best-of-11` · checked 2026-12-25 · https://alt.xyz/itm/f5dbbe51-4a1b-4597-8331-f781e15a2268/sold, https://alt.xyz/itm/a8dae894-f3f5-4cd4-9339-0bf1996e5186/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-30 at $200
+- **PSA 10**: 9 sales, newest 2026-11-30 at $200
+- **PSA 9**: 6 sales, newest 2026-10-11 at $50
+- **CGC 10**: 16 sales, newest 2026-11-01 at $25
+- **CGC 9.5**: 2 sales, newest 2026-06-28 at $26
+- **CGC 9**: 7 sales, newest 2026-12-17 at $11
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $11
+- **BGS 10**: 3 sales, newest 2025-02-13 at $196
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $8
+- **CGC 7.5**: 2 sales, newest 2026-12-18 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-11-05 at $193
+- **PSA Authentic**: 1 sale, newest 2021-10-06 at $320
 
 ## 2017 Pokémon the Best of XY Japanese Giratina Ex #98
 `giratina-ex-japanese-best-of-98` · checked 2026-12-24 · https://alt.xyz/itm/c1a05b9b-3ae8-414f-860e-c25bcb0c6b7e/sold

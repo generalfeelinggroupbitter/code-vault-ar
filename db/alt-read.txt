@@ -13822,3 +13822,5 @@ champions-festival-star-world-championships-promo-sm78 | ONEREAD-DONE | 2026-12-
 eevee-japanese-promo-399 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 9 grades
 jangmo-o-crimson-invasion-cosmos-holo-75 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 18 grades
 team-rockets-harassment-japanese-ash-vs-rocket-deck-kit-26 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades
+lurantis-gx-150 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 26 grades
+entei-japanese-best-of-11 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 18 grades
