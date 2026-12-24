@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579204 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579260 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116458,10 +116458,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-24 at $4
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Burning Shadows Three Pack Blisters Alolan Meowth #SM43
-`alolan-meowth-star-promo-sm43` · checked 2026-12-24 · https://alt.xyz/itm/b00d6f4b-3b98-4e84-8886-b82457a4aad5/sold
+`alolan-meowth-star-promo-sm43` · checked 2026-12-25 · https://alt.xyz/itm/b00d6f4b-3b98-4e84-8886-b82457a4aad5/sold, https://alt.xyz/itm/71dad7be-5505-48a0-98a2-aeeed88ddff3/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-18 at $90
-- **PSA 7**: 1 sale, newest 2026-10-12 at $74
+- **PSA 9**: 16 sales, newest 2026-12-18 at $90
+- **PSA 8**: 14 sales, newest 2026-09-24 at $32
+- **PSA 7**: 10 sales, newest 2026-10-12 at $74
+- **PSA 6**: 4 sales, newest 2026-09-24 at $14
+- **PSA 5**: 3 sales, newest 2026-03-06 at $8
+- **CGC 9**: 2 sales, newest 2026-05-31 at $22
+- **CGC 8**: 2 sales, newest 2025-05-18 at $7
+- **CGC 7**: 1 sale, newest 2026-04-09 at $4
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $7
+- **CGC 7.5**: 2 sales, newest 2026-11-04 at $11
+- **CGC Authentic**: 4 sales, newest 2026-05-17 at $7
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Crimson Invasion Three Pack Blisters Holo Lucario #SM54
 `lucario-star-crimson-invasion-three-pack-blisters-promo-holo-sm54` · checked 2026-12-24 · https://alt.xyz/itm/a1d77294-7b2a-4179-a6e1-3d4ab0df4534/sold, https://alt.xyz/itm/d719da73-6894-40ce-8153-43f165a95d84/sold

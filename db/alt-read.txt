@@ -14039,3 +14039,4 @@ xerneas-japanese-best-reverse-holo-96 | ONEREAD-DONE | 2026-12-25 | replaced 2 s
 mandibuzz-break-star-promo-xy182 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 16 grades
 lucario-ex-japanese-best-of-62 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 10 grades
 primarina-gx-star-promo-sm39 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
+alolan-meowth-star-promo-sm43 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 16 grades
