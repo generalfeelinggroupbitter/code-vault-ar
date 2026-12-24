@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 567923 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568000 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116594,9 +116594,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2022-07-24 at $12
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Marshadow Gx #80
-`marshadow-gx-burning-shadows-80` · checked 2026-12-24 · https://alt.xyz/itm/4ab790cd-ca68-456b-b5e1-175e9947b48e/sold
+`marshadow-gx-burning-shadows-80` · checked 2026-12-25 · https://alt.xyz/itm/4ab790cd-ca68-456b-b5e1-175e9947b48e/sold, https://alt.xyz/itm/7165109a-bd2a-46ff-a8aa-4d564b01c77a/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-07 at $640
+- **PSA 10**: 14 sales, newest 2026-12-07 at $640
+- **PSA 9**: 15 sales, newest 2026-11-08 at $38
+- **PSA 8**: 16 sales, newest 2026-10-31 at $26
+- **PSA 7**: 7 sales, newest 2026-09-06 at $6
+- **PSA 6**: 3 sales, newest 2026-10-16 at $9
+- **PSA 5**: 1 sale, newest 2026-11-08 at $13
+- **CGC 10**: 4 sales, newest 2026-10-25 at $22
+- **CGC 9**: 9 sales, newest 2026-11-08 at $12
+- **CGC 8.5**: 8 sales, newest 2026-12-16 at $14
+- **CGC 7**: 1 sale, newest 2026-12-19 at $4
+- **BGS 9.5**: 1 sale, newest 2024-04-17 at $15
+- **BGS 8**: 1 sale, newest 2025-11-05 at $26
+- **CGC 6**: 1 sale, newest 2025-12-28 at $11
+- **CGC 7.5**: 1 sale, newest 2024-09-16 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-12-22 at $301
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Necrozma Gx #153
 `necrozma-gx-burning-shadows-153` · checked 2026-12-24 · https://alt.xyz/itm/79dd4e8d-64f1-4af6-8789-fbc417621057/sold
