@@ -13602,3 +13602,5 @@ mewtwo-gx-japanese-shining-legends-holo-82 | ONEREAD-DONE | 2026-12-24 | replace
 poncho-wearing-eevee-japanese-promo-137 | ONEREAD-DONE | 2026-12-24 | replaced 29 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 27 grades
 m-sharpedo-ex-star-promo-xy200a | ONEREAD-DONE | 2026-12-24 | replaced 22 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 22 grades
 shining-lugia-star-legends-super-premium-collection-promo-holo-sm82 | ONEREAD-DONE | 2026-12-24 | replaced 92 sales (last 12 months + Alt's span per grade) with 229 from Alt; pop 41 grades
+mewtwo-gx-japanese-shining-legends-82 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 19 grades
+mimikyu-star-promo-holo-sm99 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 18 grades

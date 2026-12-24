@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 558324 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 558465 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115780,11 +115780,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-29 at $55
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Mimikyu Sidekick Collection Holo Mimikyu #SM99
-`mimikyu-star-promo-holo-sm99` · checked 2026-12-24 · https://alt.xyz/itm/6a6c86d8-c827-45d4-9cb6-082ffc7249e9/sold
+`mimikyu-star-promo-holo-sm99` · checked 2026-12-24 · https://alt.xyz/itm/6a6c86d8-c827-45d4-9cb6-082ffc7249e9/sold, https://alt.xyz/itm/598ee40b-f714-45f0-b4d8-6b0bc178dd45/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $4,925
-- **PSA 9**: 4 sales, newest 2026-11-17 at $209
-- **PSA 8**: 1 sale, newest 2026-10-23 at $91
+- **PSA 10**: 6 sales, newest 2026-09-30 at $4,925
+- **PSA 9**: 15 sales, newest 2026-11-17 at $209
+- **PSA 8**: 14 sales, newest 2026-12-13 at $46
+- **PSA 7**: 7 sales, newest 2026-04-23 at $17
+- **PSA 6**: 3 sales, newest 2026-10-13 at $36
+- **PSA 5**: 3 sales, newest 2026-10-12 at $19
+- **PSA 4**: 3 sales, newest 2026-01-22 at $15
+- **CGC 9**: 3 sales, newest 2026-10-26 at $19
+- **CGC 8**: 1 sale, newest 2026-07-05 at $18
+- **CGC 7**: 1 sale, newest 2025-11-30 at $6
+- **BGS 8.5**: 2 sales, newest 2025-09-28 at $24
+- **BGS 8**: 1 sale, newest 2025-09-28 at $17
+- **BGS 7.5**: 2 sales, newest 2025-09-28 at $18
+- **CGC 7.5**: 2 sales, newest 2026-03-17 at $9
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Premium Collection Charizard Gx #SM60
 `charizard-gx-star-premium-collection-promo-sm60` · checked 2026-12-24 · https://alt.xyz/itm/1228de52-7e5c-40c5-a405-ed28fdde12d8/sold
@@ -117447,9 +117458,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-28 at $85
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Mewtwo Gx #82
-`mewtwo-gx-japanese-shining-legends-82` · checked 2026-12-24 · https://alt.xyz/itm/ff724783-8500-4d2a-af83-1e515a5a8ab2/sold
+`mewtwo-gx-japanese-shining-legends-82` · checked 2026-12-24 · https://alt.xyz/itm/ff724783-8500-4d2a-af83-1e515a5a8ab2/sold, https://alt.xyz/itm/e7558fc8-b352-47d7-9e0d-8ebb1ad75a71/sold
 
-- **CGC 10**: 3 sales, newest 2026-12-20 at $1,860
+- **PSA 10**: 16 sales, newest 2026-12-23 at $3,600
+- **PSA 9**: 15 sales, newest 2026-12-11 at $1,025
+- **PSA 8**: 13 sales, newest 2026-11-27 at $842
+- **PSA 7**: 4 sales, newest 2026-01-18 at $396
+- **PSA 6**: 2 sales, newest 2026-12-11 at $700
+- **PSA 5**: 2 sales, newest 2026-05-19 at $1,125
+- **PSA 1**: 1 sale, newest 2026-06-21 at $1,350
+- **BGS 10**: 13 sales, newest 2026-11-14 at $5,400
+- **BGS 9.5**: 6 sales, newest 2026-12-20 at $2,921
+- **BGS 9**: 2 sales, newest 2026-10-04 at $1,553
+- **BGS 8.5**: 2 sales, newest 2023-04-16 at $127
+- **BGS Black Label 10**: 8 sales, newest 2026-08-22 at $34,100
+- **PSA Authentic**: 3 sales, newest 2024-11-30 at $711
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Palkia #25
 `palkia-japanese-shining-legends-25` · checked 2026-12-24 · https://alt.xyz/itm/49c04be9-cda4-471c-8755-cbc7fd0174a6/sold
