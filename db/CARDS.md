@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 572305 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 572355 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115030,10 +115030,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-29 at $51
 
 ## 2017 Guardians Rising English Ultra Rare Holo Toxapex Gx #136
-`toxapex-gx-guardians-rising-holo-136` · checked 2026-12-24 · https://alt.xyz/itm/1270b7e6-87e5-4f98-a99f-54dac490e968/sold
+`toxapex-gx-guardians-rising-holo-136` · checked 2026-12-25 · https://alt.xyz/itm/1270b7e6-87e5-4f98-a99f-54dac490e968/sold, https://alt.xyz/itm/e59600c3-fa3c-4af8-8e18-975bafe3b348/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $305
-- **PSA 9**: 3 sales, newest 2026-11-25 at $55
+- **PSA 10**: 15 sales, newest 2026-11-08 at $305
+- **PSA 9**: 15 sales, newest 2026-11-25 at $55
+- **PSA 8**: 5 sales, newest 2026-07-05 at $11
+- **PSA 6**: 1 sale, newest 2022-06-05 at $14
+- **PSA 5**: 1 sale, newest 2022-10-29 at $5
+- **CGC 10**: 2 sales, newest 2026-12-15 at $13
+- **CGC 9**: 4 sales, newest 2026-12-13 at $7
 
 ## 2017 Gx Battle Boost Japanese Lunala Gx #124
 `lunala-gx-japanese-battle-boost-124` · checked 2026-12-24 · https://alt.xyz/itm/a6b6a994-4529-4b2e-9f14-7a5c863a614d/sold
@@ -115231,10 +115236,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-12-20 at $279
 
 ## 2017 Pokémon Center Clear Cards - Japanese Invisible To Me Dragapult #
-`dragapult-japanese-center-clear-cards` · checked 2026-12-24 · https://alt.xyz/itm/e4bb18dc-3ec6-4348-aba8-67d440e2a43d/sold
+`dragapult-japanese-center-clear-cards` · checked 2026-12-25 · https://alt.xyz/itm/e4bb18dc-3ec6-4348-aba8-67d440e2a43d/sold, https://alt.xyz/itm/789cb9cb-3433-4478-b46c-f525ed24202d/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-22 at $305
+- **CGC 10**: 7 sales, newest 2026-11-22 at $305
 - **CGC 9**: 1 sale, newest 2026-11-20 at $70
+- **CGC Pristine 10**: 5 sales, newest 2026-10-14 at $150
 
 ## 2017 Pokémon Center Clear Cards - Japanese Invisible To Me Kecleon #
 `kecleon-japanese-center-clear-cards` · checked 2026-12-24 · https://alt.xyz/itm/490ea7f2-3b6f-40fa-b4b3-c96763521a8b/sold
