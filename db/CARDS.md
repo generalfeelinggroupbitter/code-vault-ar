@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565446 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565510 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117434,12 +117434,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-13 at $1,500
 
 ## 2017 Pokémon Sun and Moon Ho-Oh Gx Special Jumbo Card Pack Ash's Pikachu #086SMP
-`ashs-pikachu-ho-oh-gx-special-jumbo-card-pack-86` · checked 2026-12-24 · https://alt.xyz/itm/a0897e69-7cec-47b7-8677-4d7de3dbb548/sold
+`ashs-pikachu-ho-oh-gx-special-jumbo-card-pack-86` · checked 2026-12-25 · https://alt.xyz/itm/a0897e69-7cec-47b7-8677-4d7de3dbb548/sold, https://alt.xyz/itm/92b811b3-4a22-4d23-b217-0426b08251ba/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-29 at $799
-- **PSA 9**: 3 sales, newest 2026-12-19 at $162
-- **PSA 8**: 1 sale, newest 2026-11-14 at $103
-- **PSA 1**: 1 sale, newest 2026-11-27 at $119
+- **PSA 10**: 16 sales, newest 2026-11-29 at $890
+- **PSA 9**: 15 sales, newest 2026-12-19 at $162
+- **PSA 8**: 8 sales, newest 2026-11-14 at $103
+- **PSA 7**: 3 sales, newest 2026-08-09 at $90
+- **PSA 6**: 1 sale, newest 2026-07-02 at $46
+- **PSA 3**: 1 sale, newest 2026-07-03 at $40
+- **PSA 1**: 4 sales, newest 2026-11-27 at $119
+- **BGS 10**: 1 sale, newest 2024-09-08 at $312
+- **CGC Pristine 10**: 2 sales, newest 2026-03-18 at $900
 
 ## 2017 Pokémon Sun and Moon Holo Dragonite #96
 `dragonite-holo-96` · checked 2026-12-24 · https://alt.xyz/itm/c3981fcb-6c4d-49e8-8b0b-39613b4e2c5b/sold, https://alt.xyz/itm/39c932d9-953b-4dfb-8fcc-114e4e09676a/sold
@@ -117502,10 +117507,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-15 at $103
 
 ## 2017 Pokémon Sun and Moon Japanese Pokémon Center Tohoku Booster Pack Purchase Jirachi #089SMP
-`jirachi-japanese-89` · checked 2026-12-24 · https://alt.xyz/itm/36f070db-fe78-4a7c-8ee8-b4fb56f827a0/sold
+`jirachi-japanese-89` · checked 2026-12-25 · https://alt.xyz/itm/36f070db-fe78-4a7c-8ee8-b4fb56f827a0/sold, https://alt.xyz/itm/1e68aa72-8043-4cfa-b75d-e42cba45987c/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-01 at $739
-- **PSA 9**: 5 sales, newest 2026-11-29 at $276
+- **PSA 10**: 16 sales, newest 2026-12-01 at $739
+- **PSA 9**: 16 sales, newest 2026-11-29 at $276
+- **PSA 8**: 3 sales, newest 2026-05-01 at $159
+- **PSA 7**: 1 sale, newest 2024-12-15 at $28
+- **CGC 10**: 1 sale, newest 2024-11-10 at $52
+- **CGC Pristine 10**: 1 sale, newest 2026-05-12 at $550
 
 ## 2017 Pokémon Sun and Moon Japanese Strength Expansion Pack Booster Box Purchase Campaign Hau #020SMP
 `hau-japanese-20` · checked 2026-12-24 · https://alt.xyz/itm/6aefe196-c494-43ff-a022-cf8a77b8876f/sold
