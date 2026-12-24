@@ -13768,3 +13768,5 @@ guzzlord-gx-crimson-invasion-105 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales 
 mewtwo-gx-korean-strength-expansion-pack-shining-legends-82 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 21 grades
 pikachu-japanese-108 | ONEREAD-DONE | 2026-12-25 | replaced 36 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 20 grades
 darkrai-gx-japanese-strength-expansion-pack-facing-a-new-trial-63 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 10 grades
+palkia-shining-legends-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades
+metagross-gx-guardians-rising-157 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 24 grades

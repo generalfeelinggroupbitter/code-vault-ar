@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568697 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568792 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117421,12 +117421,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-04 at $8
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Metagross Gx #157
-`metagross-gx-guardians-rising-157` · checked 2026-12-24 · https://alt.xyz/itm/3236d880-ae4c-4583-a4f0-3b090dcbaa29/sold
+`metagross-gx-guardians-rising-157` · checked 2026-12-25 · https://alt.xyz/itm/3236d880-ae4c-4583-a4f0-3b090dcbaa29/sold, https://alt.xyz/itm/6db49e7d-8750-4bb3-b18d-1cb7aac43bd6/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-20 at $384
-- **PSA 9**: 3 sales, newest 2026-11-16 at $86
-- **PSA 5**: 1 sale, newest 2026-11-27 at $90
-- **CGC 10**: 2 sales, newest 2026-12-10 at $80
+- **PSA 10**: 16 sales, newest 2026-12-12 at $375
+- **PSA 9**: 15 sales, newest 2026-11-16 at $86
+- **PSA 8**: 14 sales, newest 2026-08-06 at $21
+- **PSA 7**: 1 sale, newest 2026-04-10 at $35
+- **PSA 6**: 5 sales, newest 2026-07-31 at $16
+- **PSA 5**: 3 sales, newest 2026-11-27 at $90
+- **CGC 10**: 3 sales, newest 2026-12-10 at $80
+- **CGC 9**: 4 sales, newest 2026-10-04 at $43
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $25
+- **CGC 8**: 1 sale, newest 2025-08-23 at $29
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $17
 
 ## 2017 Pokémon Sun and Moon Guardians Rising Primarina Gx #149
 `primarina-gx-guardians-rising-149` · checked 2026-12-24 · https://alt.xyz/itm/3d758176-fb02-43c7-8ba7-16380619b9ac/sold
@@ -118453,10 +118460,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-17 at $9
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Palkia #24
-`palkia-shining-legends-holo-24` · checked 2026-12-24 · https://alt.xyz/itm/fef26eb4-961b-4f27-89f4-90ce40925a43/sold
+`palkia-shining-legends-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/fef26eb4-961b-4f27-89f4-90ce40925a43/sold, https://alt.xyz/itm/4d1d075d-dac8-45f6-8267-4ec16ea63209/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $540
-- **PSA 9**: 2 sales, newest 2026-10-13 at $145
+- **PSA 10**: 16 sales, newest 2026-10-23 at $540
+- **PSA 9**: 16 sales, newest 2026-10-13 at $145
+- **PSA 8**: 7 sales, newest 2026-10-22 at $19
+- **PSA 7**: 5 sales, newest 2026-11-13 at $12
+- **PSA 6**: 1 sale, newest 2023-03-26 at $10
+- **CGC 10**: 1 sale, newest 2024-12-29 at $11
+- **CGC 9**: 3 sales, newest 2026-10-11 at $10
+- **CGC Authentic**: 1 sale, newest 2026-10-01 at $150
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $56
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Pikachu #28
 `pikachu-shining-legends-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/03de48c3-6fbb-4322-bf6b-1a8c703d7f0b/sold, https://alt.xyz/itm/37859d28-9c25-4632-9bf4-be392d2016c1/sold, https://alt.xyz/itm/898316f2-60f8-4396-a564-17d722377940/sold, https://alt.xyz/itm/e71e84a7-8800-4957-a595-318423199111/sold
