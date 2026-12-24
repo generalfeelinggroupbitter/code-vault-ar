@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565876 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116709,11 +116709,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-09-19 at $30
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Secret Rare Marshadow Gx #156
-`marshadow-gx-burning-shadows-156` · checked 2026-12-24 · https://alt.xyz/itm/fb4b6d92-2ff5-43f6-a422-30c7c638c5cc/sold
+`marshadow-gx-burning-shadows-156` · checked 2026-12-25 · https://alt.xyz/itm/fb4b6d92-2ff5-43f6-a422-30c7c638c5cc/sold, https://alt.xyz/itm/7ea460b7-85eb-4f51-a2ee-95848c73790e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $884
-- **PSA 9**: 5 sales, newest 2026-12-06 at $60
-- **PSA 8**: 1 sale, newest 2026-11-27 at $85
+- **PSA 10**: 16 sales, newest 2026-11-23 at $884
+- **PSA 9**: 12 sales, newest 2026-12-06 at $60
+- **PSA 8**: 15 sales, newest 2026-11-27 at $85
+- **PSA 7**: 5 sales, newest 2026-10-04 at $26
+- **CGC 9**: 2 sales, newest 2026-08-01 at $52
+- **CGC 8.5**: 4 sales, newest 2025-11-11 at $16
+- **BGS 9**: 4 sales, newest 2026-09-06 at $33
+- **BGS 8.5**: 1 sale, newest 2025-09-28 at $24
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $14
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Tapu Fini Gx #133
 `tapu-fini-gx-burning-shadows-133` · checked 2026-12-24 · https://alt.xyz/itm/21a63b1b-8c7b-47db-b915-1c534e54c036/sold
