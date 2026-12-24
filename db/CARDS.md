@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554379 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554458 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103321,9 +103321,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $444
 
 ## 2016 Mario Pikachu Hanafuda (2016) - Japanese June Beautifly
-`beautifly-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/b1531d1a-a8eb-4d0f-963b-2d251cd2164b/sold
+`beautifly-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/b1531d1a-a8eb-4d0f-963b-2d251cd2164b/sold, https://alt.xyz/itm/e8a26e84-c1a3-4f50-906b-11fb9aee92f7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $95
+- **PSA 10**: 16 sales, newest 2026-12-22 at $55
+- **PSA 9**: 5 sales, newest 2026-11-28 at $49
+- **PSA 8**: 4 sales, newest 2026-10-18 at $34
+- **CGC 10**: 1 sale, newest 2026-07-23 at $40
+- **CGC 9**: 1 sale, newest 2025-08-24 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $37
 
 ## 2016 Mario Pikachu Hanafuda (2016) Japanese August Pidgeot/Pidgeotto
 `pidgeot-pidgeotto-japanese-mario-pikachu-hanafuda-2016` · checked 2026-12-24 · https://alt.xyz/itm/98cb175a-247f-47ee-a6a1-e8c068580413/sold, https://alt.xyz/itm/d86403a8-25a7-4ff6-a815-0f7eebdc1c23/sold
@@ -104340,9 +104345,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-05-27 at $255
 
 ## 2016 Pokémon Fever Burst Fighter 1st Edition Japanese Xerneas Break #42
-`xerneas-break-japanese-fever-burst-fighter-1st-edition-42` · checked 2026-12-24 · https://alt.xyz/itm/2a6c8a1d-5821-4989-908b-eea7f50acb60/sold
+`xerneas-break-japanese-fever-burst-fighter-1st-edition-42` · checked 2026-12-24 · https://alt.xyz/itm/2a6c8a1d-5821-4989-908b-eea7f50acb60/sold, https://alt.xyz/itm/61ee957e-2e41-4f0a-b0b4-6a53d8943df6/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $99
+- **PSA 10**: 16 sales, newest 2026-10-12 at $180
+- **PSA 9**: 1 sale, newest 2026-05-09 at $19
+- **CGC 10**: 7 sales, newest 2026-09-25 at $45
+- **CGC 9.5**: 4 sales, newest 2026-03-29 at $12
+- **CGC 9**: 5 sales, newest 2026-12-05 at $27
+- **CGC 8.5**: 3 sales, newest 2026-09-07 at $43
+- **CGC 8**: 1 sale, newest 2026-09-27 at $11
+- **CGC Pristine 10**: 14 sales, newest 2026-12-13 at $53
 
 ## 2016 Pokémon Fever Burst Fighter Japanese 1st Edition Steelix Ex #57
 `steelix-ex-japanese-fever-burst-fighter-1st-edition-57` · checked 2026-12-23 · https://alt.xyz/itm/c36b7972-81cd-41dc-af6b-94427804943f/sold, https://alt.xyz/itm/973c6285-12d4-4ead-ae64-bd38b3844e15/sold

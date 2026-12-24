@@ -13532,3 +13532,5 @@ zygarde-star-promo-xy129 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12
 aerodactyl-japanese-awakening-psychic-king-1st-edition-56 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 7 grades
 koffing-japanese-20th-anniversary-collection-48 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 14 grades
 oshawott-steam-siege-reverse-holo-30 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 14 grades
+xerneas-break-japanese-fever-burst-fighter-1st-edition-42 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 12 grades
+beautifly-japanese-mario-pikachu-hanafuda-2016 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
