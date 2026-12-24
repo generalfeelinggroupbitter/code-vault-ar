@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 552777 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 552828 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104135,9 +104135,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-02-12 at $677
 
 ## 2016 Pokémon Expansion Base Pack 20th Anniversary Korean Zapdos R Holo #42
-`zapdos-r-holo-expansion-base-pack-20th-anniversary-korean-holo-42` · checked 2026-12-24 · https://alt.xyz/itm/dd974138-f49e-4fa7-8b32-f6de9610f00b/sold
+`zapdos-r-holo-expansion-base-pack-20th-anniversary-korean-holo-42` · checked 2026-12-24 · https://alt.xyz/itm/dd974138-f49e-4fa7-8b32-f6de9610f00b/sold, https://alt.xyz/itm/618aff79-9457-46a3-b95f-171362a11e4b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $110
+- **PSA 10**: 5 sales, newest 2026-11-29 at $110
+- **PSA 9**: 1 sale, newest 2025-02-01 at $14
+- **PSA 8**: 1 sale, newest 2026-05-17 at $17
+- **PSA 5**: 1 sale, newest 2025-02-01 at $5
+- **CGC 10**: 1 sale, newest 2026-05-10 at $18
+- **CGC 9**: 1 sale, newest 2026-10-04 at $16
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $7
 
 ## 2016 Pokémon Expansion Pack 20th Anniversary Japanese 1st Edition Blastoise Ex #92
 `blastoise-ex-japanese-expansion-pack-20th-anniversary-1st-edition-92` · checked 2026-12-23 · https://alt.xyz/itm/d1f5d4f0-14e7-4d55-9ff3-63e37b09c7bf/sold, https://alt.xyz/itm/94bcdd88-05b1-4055-b376-9488b14735c7/sold
@@ -106248,9 +106254,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $62
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Magmar #20
-`magmar-japanese-20th-anniversary-collection-20` · checked 2026-12-24 · https://alt.xyz/itm/59c0da5a-a6b7-4b1b-91d0-86f570a11c1c/sold
+`magmar-japanese-20th-anniversary-collection-20` · checked 2026-12-24 · https://alt.xyz/itm/59c0da5a-a6b7-4b1b-91d0-86f570a11c1c/sold, https://alt.xyz/itm/4f57fcec-e52f-43cf-94c3-9cb384e119f6/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-27 at $100
+- **PSA 10**: 15 sales, newest 2026-11-23 at $36
+- **PSA 9**: 3 sales, newest 2026-09-13 at $25
+- **CGC 10**: 3 sales, newest 2025-09-28 at $17
+- **CGC 9.5**: 2 sales, newest 2026-10-24 at $15
+- **CGC 9**: 3 sales, newest 2026-10-04 at $8
+- **CGC 7.5**: 2 sales, newest 2026-08-23 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-11-01 at $20
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese Mega Pidgeot Ex #97
 `mega-pidgeot-ex-japanese-20th-anniversary-collection-97` · checked 2026-12-23 · https://alt.xyz/itm/f7efa4e0-def1-4e49-8441-425449c8cefb/sold, https://alt.xyz/itm/e73d2d7d-546b-4c4a-b964-391d1c8d191f/sold

@@ -13488,3 +13488,5 @@ magikarp-japanese-20th-anniversary-collection-1st-edition-31 | ONEREAD-DONE | 20
 haunter-japanese-20th-anniversary-collection-1st-edition-46 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 12 grades
 mistys-determination-japanese-20th-anniversary-collection-85 | ONEREAD-DONE | 2026-12-24 | replaced 6 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 9 grades
 pidgeot-spirit-link-japanese-20th-anniversary-collection-81 | ONEREAD-DONE | 2026-12-24 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 10 grades
+magmar-japanese-20th-anniversary-collection-20 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
+zapdos-r-holo-expansion-base-pack-20th-anniversary-korean-holo-42 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 12 grades
