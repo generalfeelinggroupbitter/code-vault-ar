@@ -13586,3 +13586,5 @@ eevee-101 | ONEREAD-DONE | 2026-12-24 | replaced 17 sales (last 12 months + Alt'
 lillie-japanese-high-class-pack-gx-battle-boost-119 | ONEREAD-DONE | 2026-12-24 | replaced 14 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 32 grades
 pikachu-star-promo-sm86 | ONEREAD-DONE | 2026-12-24 | replaced 11 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 23 grades
 clefable-guardians-rising-reverse-holo-89 | ONEREAD-DONE | 2026-12-24 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 8 grades
+mewtwo-gx-shining-legends-78 | ONEREAD-DONE | 2026-12-24 | replaced 156 sales (last 12 months + Alt's span per grade) with 406 from Alt; pop 53 grades
+champions-festival-star-promo-sm78 | ONEREAD-DONE | 2026-12-24 | replaced 14 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 8 grades

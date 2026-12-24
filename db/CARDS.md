@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 556881 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 557133 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115889,14 +115889,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-21 at $300
 
 ## 2017 Pokémon Sun and Moon Black Star Promo Worlds 17 Champions Festival #SM78
-`champions-festival-star-promo-sm78` · checked 2026-12-24 · https://alt.xyz/itm/075c88a0-59dd-4c8f-b74a-98d33b69312b/sold, https://alt.xyz/itm/e49446df-8ee8-4445-932a-62e1fb03c4d2/sold, https://alt.xyz/itm/82a6af5b-17e6-4dc5-b9f3-f942844da92b/sold
+`champions-festival-star-promo-sm78` · checked 2026-12-24 · https://alt.xyz/itm/075c88a0-59dd-4c8f-b74a-98d33b69312b/sold, https://alt.xyz/itm/e49446df-8ee8-4445-932a-62e1fb03c4d2/sold, https://alt.xyz/itm/82a6af5b-17e6-4dc5-b9f3-f942844da92b/sold, https://alt.xyz/itm/db444372-bb71-4c55-a757-06f6719e0479/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-02 at $650
-- **PSA 8**: 1 sale, newest 2026-11-15 at $240
-- **PSA 7**: 1 sale, newest 2026-10-02 at $207
-- **CGC 10**: 2 sales, newest 2026-11-05 at $3,362
-- **CGC 9**: 4 sales, newest 2026-12-11 at $410
-- **CGC 8.5**: 3 sales, newest 2026-12-11 at $335
+- **PSA 9**: 3 sales, newest 2025-03-30 at $312
+- **PSA 8**: 2 sales, newest 2025-07-20 at $281
+- **CGC 10**: 2 sales, newest 2024-12-18 at $320
+- **CGC 9**: 6 sales, newest 2026-12-11 at $410
+- **CGC 8.5**: 1 sale, newest 2026-11-28 at $510
+- **CGC 7.5**: 2 sales, newest 2026-01-16 at $450
 
 ## 2017 Pokémon Sun and Moon Black Star Promos Holo Zygarde #SM15
 `zygarde-star-promo-holo-sm15` · checked 2026-12-24 · https://alt.xyz/itm/32333489-fd42-4850-987d-d88afbb2acb0/sold
@@ -117405,34 +117405,57 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-07 at $66
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Mewtwo Gx #78
-`mewtwo-gx-shining-legends-78` · checked 2026-12-24 · https://alt.xyz/itm/bc41b112-85a2-49dd-92bf-4a068a375c40/sold, https://alt.xyz/itm/d645aa9b-93b3-4571-bd68-81d64b5d3e47/sold
+`mewtwo-gx-shining-legends-78` · checked 2026-12-24 · https://alt.xyz/itm/bc41b112-85a2-49dd-92bf-4a068a375c40/sold, https://alt.xyz/itm/d645aa9b-93b3-4571-bd68-81d64b5d3e47/sold, https://alt.xyz/itm/df34a475-3853-4de7-b2e4-1bf37617fc7b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $7,200
+- **PSA 10**: 11 sales, newest 2026-12-23 at $8,302
 - **PSA 9**: 16 sales, newest 2026-12-22 at $991
-- **PSA 8**: 16 sales, newest 2026-12-22 at $768
-- **PSA 7**: 16 sales, newest 2026-12-22 at $629
-- **PSA 6**: 10 sales, newest 2026-12-19 at $455
-- **PSA 5**: 1 sale, newest 2026-10-25 at $444
-- **PSA 4**: 1 sale, newest 2026-10-27 at $500
-- **PSA 3**: 6 sales, newest 2026-12-13 at $425
-- **PSA 2**: 2 sales, newest 2026-12-09 at $306
-- **PSA 1**: 14 sales, newest 2026-12-19 at $500
-- **CGC 10**: 4 sales, newest 2026-11-23 at $2,600
-- **CGC 9**: 5 sales, newest 2026-11-23 at $1,481
-- **CGC 8.5**: 10 sales, newest 2026-12-21 at $645
-- **CGC 8**: 12 sales, newest 2026-12-18 at $650
-- **BGS 9.5**: 2 sales, newest 2026-12-07 at $3,318
-- **BGS 9**: 6 sales, newest 2026-12-16 at $1,025
-- **BGS 8.5**: 7 sales, newest 2026-12-21 at $600
-- **BGS 8**: 2 sales, newest 2026-11-23 at $495
+- **PSA 8**: 16 sales, newest 2026-12-23 at $710
+- **PSA 7**: 15 sales, newest 2026-12-23 at $585
+- **PSA 6**: 15 sales, newest 2026-12-19 at $455
+- **PSA 5**: 16 sales, newest 2026-10-25 at $444
+- **PSA 4**: 16 sales, newest 2026-12-23 at $567
+- **PSA 3**: 16 sales, newest 2026-12-13 at $425
+- **PSA 2**: 12 sales, newest 2026-12-09 at $306
+- **PSA 1**: 16 sales, newest 2026-12-23 at $270
+- **CGC 10**: 13 sales, newest 2026-11-23 at $2,600
+- **CGC 9.5**: 3 sales, newest 2026-06-20 at $1,825
+- **CGC 9**: 16 sales, newest 2026-11-23 at $1,481
+- **CGC 8.5**: 15 sales, newest 2026-12-21 at $645
+- **CGC 8**: 16 sales, newest 2026-12-18 at $650
+- **CGC 7**: 4 sales, newest 2026-04-17 at $600
+- **BGS 10**: 9 sales, newest 2026-09-04 at $12,250
+- **BGS 9.5**: 16 sales, newest 2026-12-07 at $3,318
+- **BGS 9**: 15 sales, newest 2026-12-16 at $1,025
+- **BGS 8.5**: 15 sales, newest 2026-12-21 at $600
+- **BGS 8**: 14 sales, newest 2026-11-23 at $495
+- **BGS 3**: 1 sale, newest 2026-09-04 at $385
+- **BGS 4**: 2 sales, newest 2026-08-23 at $400
+- **BGS 6.5**: 5 sales, newest 2025-05-15 at $255
+- **BGS 7**: 3 sales, newest 2026-07-09 at $800
+- **BGS 7.5**: 10 sales, newest 2026-07-22 at $710
+- **BGS Black Label 10**: 3 sales, newest 2026-06-03 at $75,100
+- **CGC 2.5**: 1 sale, newest 2024-12-24 at $100
+- **CGC 3**: 2 sales, newest 2026-05-08 at $350
 - **CGC 3.5**: 1 sale, newest 2026-12-01 at $450
-- **CGC 5.5**: 1 sale, newest 2026-10-04 at $408
-- **CGC 6.5**: 2 sales, newest 2026-11-29 at $528
-- **CGC 7.5**: 2 sales, newest 2026-12-04 at $699
+- **CGC 4**: 4 sales, newest 2026-09-17 at $390
+- **CGC 4.5**: 2 sales, newest 2026-01-11 at $198
+- **CGC 5**: 3 sales, newest 2026-01-26 at $284
+- **CGC 5.5**: 3 sales, newest 2026-10-04 at $408
+- **CGC 6**: 2 sales, newest 2025-12-06 at $251
+- **CGC 6.5**: 8 sales, newest 2026-11-29 at $528
+- **CGC 7.5**: 16 sales, newest 2026-12-04 at $699
+- **CGC Authentic**: 6 sales, newest 2026-10-04 at $660
+- **CGC Pristine 10**: 4 sales, newest 2026-11-22 at $6,000
 - **PSA 1.5**: 1 sale, newest 2026-10-20 at $619
 - **PSA 6.5**: 1 sale, newest 2026-10-18 at $575
-- **PSA 8.5**: 1 sale, newest 2026-09-28 at $986
-- **SGC 9**: 1 sale, newest 2026-11-05 at $1,150
+- **PSA 8.5**: 8 sales, newest 2026-09-28 at $986
+- **PSA Authentic**: 12 sales, newest 2026-11-01 at $560
+- **SGC 10**: 7 sales, newest 2025-11-10 at $2,500
+- **SGC 6**: 1 sale, newest 2025-01-27 at $100
+- **SGC 8**: 2 sales, newest 2025-09-05 at $425
+- **SGC 8.5**: 6 sales, newest 2024-12-08 at $150
+- **SGC 9**: 2 sales, newest 2026-03-17 at $830
+- **SGC 9.5**: 5 sales, newest 2026-06-09 at $1,025
 
 ## 2017 Pokémon Sun and Moon Shining Legends Secret Rare Raichu Gx #75
 `raichu-gx-shining-legends-75` · checked 2026-12-24 · https://alt.xyz/itm/c9fc85ba-c519-4fa2-a1b7-f44aecf54983/sold

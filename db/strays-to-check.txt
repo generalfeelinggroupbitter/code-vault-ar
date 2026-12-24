@@ -3518,3 +3518,10 @@ shaymin-ex-trainer-collection-promo-77 | CGC 8 | $25 | 2024-05-25 | Alt-reported
 eevee-101 | PSA 10 | $38 | 2023-06-12 | Alt-reported eBay (auction) | grade median $264 | OPEN
 lillie-japanese-high-class-pack-gx-battle-boost-119 | BGS 9 | $74 | 2025-01-12 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $1,800 | OPEN
 lillie-japanese-high-class-pack-gx-battle-boost-119 | BGS 9 | $91 | 2024-02-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $1,800 | OPEN
+mewtwo-gx-shining-legends-78 | PSA 3 | $90 | 2024-11-30 | Alt-reported eBay (best offer) | grade median $380 | OPEN
+mewtwo-gx-shining-legends-78 | PSA 3 | $78 | 2024-10-24 | Alt-reported eBay (auction) | grade median $380 | OPEN
+mewtwo-gx-shining-legends-78 | PSA 2 | $70 | 2024-03-17 | Alt-reported eBay (best offer) | grade median $376 | OPEN
+mewtwo-gx-shining-legends-78 | PSA 3 | $75 | 2024-01-16 | Alt-reported eBay (best offer) | grade median $380 | OPEN
+mewtwo-gx-shining-legends-78 | BGS 7.5 | $35 | 2022-03-05 | Alt-reported eBay (auction) | grade median $252 | OPEN
+mewtwo-gx-shining-legends-78 | PSA 8.5 | $128 | 2021-03-22 | Alt-reported eBay (auction) | grade median $1,030 | OPEN
+mewtwo-gx-shining-legends-78 | PSA 8.5 | $200 | 2021-02-25 | Alt-reported eBay (best offer) | grade median $1,030 | OPEN
