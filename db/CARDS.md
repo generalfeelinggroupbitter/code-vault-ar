@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 570556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 570633 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117916,12 +117916,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-29 at $103
 
 ## 2017 Pokémon Sun and Moon Japanese Ash Vs Team Rocket Deck Kit Tauros #14
-`tauros-japanese-14` · checked 2026-12-24 · https://alt.xyz/itm/2a5758c1-209e-4327-8ed7-4d6334b4ef48/sold
+`tauros-japanese-14` · checked 2026-12-25 · https://alt.xyz/itm/2a5758c1-209e-4327-8ed7-4d6334b4ef48/sold, https://alt.xyz/itm/601365e1-8b78-4ec3-bac9-04d8c0d910da/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-18 at $250
-- **PSA 9**: 2 sales, newest 2026-10-18 at $110
-- **CGC 10**: 1 sale, newest 2026-12-11 at $81
+- **PSA 10**: 16 sales, newest 2026-12-18 at $250
+- **PSA 9**: 7 sales, newest 2026-10-18 at $110
+- **PSA 8**: 1 sale, newest 2025-09-28 at $71
+- **CGC 10**: 3 sales, newest 2026-12-11 at $81
 - **CGC 9**: 1 sale, newest 2026-12-04 at $80
+- **CGC Pristine 10**: 7 sales, newest 2026-05-08 at $125
 
 ## 2017 Pokémon Sun and Moon Japanese Get Campaign Ash's Pikachu #072SMP
 `ashs-pikachu-japanese-72` · checked 2026-12-25 · https://alt.xyz/itm/314f1e4d-c10e-4ea3-b11d-16eae802cce0/sold, https://alt.xyz/itm/4b63feed-e7fe-43bd-902e-45bcab5d2d53/sold
@@ -118684,9 +118686,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-07 at $275
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Keldeo #26
-`keldeo-shining-legends-holo-26` · checked 2026-12-24 · https://alt.xyz/itm/65cc1d4d-9376-4cfe-9fde-099095b31d5c/sold
+`keldeo-shining-legends-holo-26` · checked 2026-12-25 · https://alt.xyz/itm/65cc1d4d-9376-4cfe-9fde-099095b31d5c/sold, https://alt.xyz/itm/6d15fa32-e7ca-4977-80a3-6b831dca161d/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-28 at $399
+- **PSA 10**: 16 sales, newest 2026-10-28 at $399
+- **PSA 9**: 16 sales, newest 2026-11-09 at $20
+- **PSA 8**: 15 sales, newest 2026-08-19 at $19
+- **PSA 7**: 5 sales, newest 2026-10-02 at $8
+- **PSA 6**: 1 sale, newest 2026-08-10 at $5
+- **CGC 10**: 2 sales, newest 2026-09-22 at $36
+- **CGC Authentic**: 2 sales, newest 2026-11-04 at $10
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Latios #41
 `latios-shining-legends-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/9aea6fcb-3464-4603-8182-5700311a0a39/sold, https://alt.xyz/itm/dab75eec-759a-4906-9380-0a5a63545f98/sold

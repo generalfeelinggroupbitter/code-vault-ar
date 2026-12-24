@@ -3657,3 +3657,8 @@ gardenia-japanese-ultra-70 | BGS 9.5 | $96 | 2026-03-05 | Alt-reported eBay (auc
 turtonator-gx-guardians-rising-148 | PSA 9 | $5 | 2023-10-29 | Alt-reported eBay (auction) | grade median $26 | OPEN
 charizard-all-star-playing-cards | PSA 10 | $38 | 2024-11-02 | Alt-reported eBay (auction) | grade median $161 | OPEN
 charizard-all-star-playing-cards | PSA 10 | $27 | 2024-08-17 | Alt-reported eBay (auction) | grade median $161 | OPEN
+tauros-japanese-14 | PSA 9 | $13 | 2024-08-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $110 | OPEN
+tauros-japanese-14 | PSA 9 | $17 | 2022-05-29 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $110 | OPEN
+keldeo-shining-legends-holo-26 | PSA 9 | $1 | 2025-03-02 | Alt-reported eBay (auction) | grade median $12 | OPEN
+keldeo-shining-legends-holo-26 | PSA 7 | $1 | 2023-01-13 | Alt-reported eBay (auction) | grade median $8 | OPEN
+keldeo-shining-legends-holo-26 | PSA 8 | $2 | 2022-10-10 | Alt-reported eBay (auction) | grade median $9 | OPEN
