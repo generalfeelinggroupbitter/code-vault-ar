@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 571556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 571633 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115076,10 +115076,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-23 at $108
 
 ## 2017 Pokémon Best of XY Japanese Espeon Ex #45
-`espeon-ex-japanese-best-of-45` · checked 2026-12-24 · https://alt.xyz/itm/133716a0-7a49-4c1f-8680-b0cbe1cfb4e0/sold
+`espeon-ex-japanese-best-of-45` · checked 2026-12-25 · https://alt.xyz/itm/133716a0-7a49-4c1f-8680-b0cbe1cfb4e0/sold, https://alt.xyz/itm/80136e54-c5c9-42fa-b990-6e4687d5fa4d/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-07 at $157
-- **PSA 8**: 1 sale, newest 2026-11-24 at $70
+- **PSA 10**: 16 sales, newest 2026-12-24 at $115
+- **PSA 9**: 16 sales, newest 2026-12-04 at $43
+- **PSA 8**: 3 sales, newest 2026-11-24 at $70
+- **PSA 7**: 1 sale, newest 2024-08-29 at $15
+- **CGC 10**: 6 sales, newest 2026-11-08 at $45
+- **CGC 9**: 2 sales, newest 2025-12-24 at $16
+- **CGC 8**: 1 sale, newest 2025-01-19 at $19
+- **BGS 9.5**: 1 sale, newest 2024-03-12 at $26
+- **BGS 9**: 2 sales, newest 2026-09-06 at $35
+- **CGC Pristine 10**: 3 sales, newest 2026-12-05 at $123
 
 ## 2017 Pokémon Best of XY Japanese Jolteon Ex #32
 `jolteon-ex-japanese-best-of-32` · checked 2026-12-24 · https://alt.xyz/itm/0b46c898-ea8c-4ff3-a3a0-485e9aaad035/sold
@@ -119780,11 +119788,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-20 at $54
 
 ## 2017 Pokémon the Best of XY Japanese M Lucario Ex #63
-`m-lucario-ex-japanese-best-of-63` · checked 2026-12-24 · https://alt.xyz/itm/e36cb87a-b587-4d3b-93d7-8e32ba9347c2/sold
+`m-lucario-ex-japanese-best-of-63` · checked 2026-12-25 · https://alt.xyz/itm/e36cb87a-b587-4d3b-93d7-8e32ba9347c2/sold, https://alt.xyz/itm/95484b14-2d67-46fa-9b38-a2826f242ae2/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-08 at $123
-- **CGC 10**: 1 sale, newest 2026-10-11 at $69
+- **PSA 10**: 16 sales, newest 2026-12-08 at $123
+- **PSA 9**: 9 sales, newest 2026-04-09 at $44
+- **PSA 6**: 1 sale, newest 2026-12-22 at $21
+- **CGC 10**: 4 sales, newest 2026-10-11 at $69
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $17
 - **BGS 10**: 1 sale, newest 2026-10-18 at $339
+- **CGC Pristine 10**: 11 sales, newest 2026-12-14 at $103
 
 ## 2017 Pokémon the Best of XY Japanese M Manectric Ex #035
 `m-manectric-ex-japanese-best-of-35` · checked 2026-12-24 · https://alt.xyz/itm/9a03c327-9146-40d8-9edd-e8b2a91e0235/sold
