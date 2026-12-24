@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 564042 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 564216 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115071,12 +115071,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 2 sales, newest 2026-06-16 at $27
 
 ## 2017 Pokémon Black Star Promos Sun and Moon Shining Legends Super Premium Collection Ho-Oh Gx #SM80
-`ho-oh-gx-star-promo-sm80` · checked 2026-12-24 · https://alt.xyz/itm/7c22b5af-3d53-4287-8579-6ab582d6106b/sold
+`ho-oh-gx-star-promo-sm80` · checked 2026-12-25 · https://alt.xyz/itm/7c22b5af-3d53-4287-8579-6ab582d6106b/sold, https://alt.xyz/itm/9896e8cb-9222-46c9-b612-6fe86f3d99d9/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $732
+- **PSA 10**: 15 sales, newest 2026-12-13 at $732
 - **PSA 9**: 16 sales, newest 2026-12-17 at $50
+- **PSA 8**: 16 sales, newest 2026-10-19 at $8
+- **PSA 7**: 16 sales, newest 2026-09-20 at $29
+- **PSA 6**: 8 sales, newest 2026-05-20 at $14
+- **PSA 5**: 3 sales, newest 2026-04-29 at $20
 - **PSA 1**: 1 sale, newest 2026-12-19 at $73
-- **CGC 10**: 1 sale, newest 2026-12-20 at $62
+- **CGC 9**: 9 sales, newest 2026-04-18 at $28
+- **CGC 8.5**: 13 sales, newest 2026-12-06 at $19
+- **CGC 8**: 4 sales, newest 2026-11-16 at $21
+- **BGS 9**: 12 sales, newest 2024-07-05 at $20
+- **BGS 8.5**: 3 sales, newest 2024-04-12 at $30
+- **BGS 8**: 1 sale, newest 2022-12-29 at $17
+- **CGC 6.5**: 2 sales, newest 2026-04-05 at $14
+- **CGC 7.5**: 1 sale, newest 2026-05-20 at $16
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $28
+- **PSA 1.5**: 1 sale, newest 2026-05-07 at $39
 
 ## 2017 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Pikachu Stamp [Summer Pokémon Card Gym Festival 2017]/(Event Participation Prize) #108SMP
 `pikachu-jp-summer-gym-festival-2017-participation-promo-108` · checked 2026-12-24 · https://alt.xyz/itm/27ad84a6-f28d-4d4d-9bb9-e79823ed67dc/sold
@@ -118437,10 +118450,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-10 at $450
 
 ## 2017 Pokémon Sun and Moon Ultradimensional Beasts Japanese Pikachu #015
-`pikachu-japanese-ultradimensional-beasts-15` · checked 2026-12-24 · https://alt.xyz/itm/8eec071d-84e9-4641-a219-e93a8f656246/sold
+`pikachu-japanese-ultradimensional-beasts-15` · checked 2026-12-25 · https://alt.xyz/itm/8eec071d-84e9-4641-a219-e93a8f656246/sold, https://alt.xyz/itm/cb2e7ee8-4540-4dff-a75a-feeff0cdb4d2/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-12 at $160
-- **PSA 9**: 1 sale, newest 2026-09-29 at $54
+- **PSA 9**: 16 sales, newest 2026-12-05 at $25
+- **PSA 8**: 7 sales, newest 2026-12-05 at $20
+- **PSA 7**: 1 sale, newest 2026-10-18 at $14
+- **PSA 6**: 4 sales, newest 2026-08-16 at $21
+- **CGC 10**: 16 sales, newest 2026-11-19 at $31
+- **CGC 9.5**: 6 sales, newest 2026-11-29 at $16
+- **CGC 9**: 16 sales, newest 2026-09-27 at $11
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $11
+- **CGC 8**: 1 sale, newest 2026-08-16 at $19
+- **CGC 7.5**: 1 sale, newest 2026-10-03 at $40
+- **CGC Pristine 10**: 11 sales, newest 2026-11-01 at $180
 
 ## 2017 Pokémon Sun and Moon Umbreon Gx #142
 `umbreon-gx-142` · checked 2026-12-24 · https://alt.xyz/itm/3d2927c0-72da-4633-857f-d9c94eb1cfb2/sold
