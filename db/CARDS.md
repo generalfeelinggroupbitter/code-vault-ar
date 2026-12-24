@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 574090 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 574208 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114809,9 +114809,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-17 at $50
 
 ## 2017 Best Pokémon the of XY M Camerupt Ex #172
-`m-camerupt-ex-best-172` · checked 2026-12-24 · https://alt.xyz/itm/082c3433-f892-4695-872d-8017ed2e5183/sold
+`m-camerupt-ex-best-172` · checked 2026-12-25 · https://alt.xyz/itm/082c3433-f892-4695-872d-8017ed2e5183/sold, https://alt.xyz/itm/ae8b8df9-553b-41a0-b6d7-82b50f194b25/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $245
+- **PSA 10**: 15 sales, newest 2026-11-01 at $245
+- **PSA 9**: 7 sales, newest 2025-05-16 at $33
+- **PSA 8**: 1 sale, newest 2026-07-01 at $36
+- **PSA 6**: 1 sale, newest 2026-04-14 at $36
+- **CGC 10**: 1 sale, newest 2024-11-15 at $24
+- **BGS 10**: 1 sale, newest 2023-08-14 at $113
+- **CGC 7.5**: 1 sale, newest 2025-12-11 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $128
 
 ## 2017 Best Pokémon the of XY M Rayquaza Ex #105
 `m-rayquaza-ex-best-105` · checked 2026-12-25 · https://alt.xyz/itm/e26a5d06-e7d5-4045-a506-faff751455ae/sold, https://alt.xyz/itm/17e4900e-41ba-4673-a1ea-527fb81b28cc/sold
@@ -118227,9 +118234,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2023-03-04 at $4
 
 ## 2017 Pokémon Sun and Moon Incineroar Gx #27
-`incineroar-gx-27` · checked 2026-12-24 · https://alt.xyz/itm/5d6a0656-3635-4baa-a518-ac36df0343e2/sold
+`incineroar-gx-27` · checked 2026-12-25 · https://alt.xyz/itm/5d6a0656-3635-4baa-a518-ac36df0343e2/sold, https://alt.xyz/itm/21c60d4f-28ba-46ac-a78c-e4bfaa8a6152/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $103
+- **PSA 10**: 14 sales, newest 2026-11-29 at $103
+- **PSA 9**: 13 sales, newest 2026-12-03 at $35
+- **PSA 8**: 15 sales, newest 2026-08-29 at $14
+- **PSA 7**: 6 sales, newest 2026-07-19 at $7
+- **PSA 6**: 9 sales, newest 2026-11-30 at $11
+- **PSA 5**: 1 sale, newest 2023-02-16 at $8
+- **CGC 10**: 15 sales, newest 2026-10-25 at $16
+- **CGC 9.5**: 3 sales, newest 2026-08-14 at $13
+- **CGC 9**: 7 sales, newest 2026-12-13 at $8
+- **CGC 8.5**: 1 sale, newest 2026-07-06 at $5
+- **CGC 8**: 5 sales, newest 2026-10-06 at $10
+- **CGC 7**: 2 sales, newest 2026-02-01 at $7
+- **BGS 9**: 1 sale, newest 2025-10-14 at $6
+- **CGC 6.5**: 1 sale, newest 2025-05-11 at $7
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-12-10 at $27
 
 ## 2017 Pokémon Sun and Moon Japanese Ash Vs Team Rocket Deck Kit Tauros #14
 `tauros-japanese-14` · checked 2026-12-25 · https://alt.xyz/itm/2a5758c1-209e-4327-8ed7-4d6334b4ef48/sold, https://alt.xyz/itm/601365e1-8b78-4ec3-bac9-04d8c0d910da/sold

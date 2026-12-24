@@ -13903,3 +13903,5 @@ tapu-lele-gx-guardians-rising-137 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales
 lurantis-gx-138 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 25 grades
 alolan-golem-gx-crimson-invasion-113 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 24 grades
 shining-volcanion-legends-holo-27 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 34 grades
+m-camerupt-ex-best-172 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
+incineroar-gx-27 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 30 grades
