@@ -13755,3 +13755,4 @@ marshadow-gx-burning-shadows-80 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (
 m-camerupt-ex-star-promo-xy198 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades
 shining-lugia-korean-strength-expansion-pack-legends-58 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades
 mewtwo-gx-shining-legends-39 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 38 grades
+shining-jirachi-legends-holo-42 | ONEREAD-DONE | 2026-12-25 | replaced 45 sales (last 12 months + Alt's span per grade) with 211 from Alt; pop 33 grades

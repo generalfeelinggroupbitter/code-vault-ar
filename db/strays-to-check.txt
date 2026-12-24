@@ -3633,3 +3633,5 @@ lapras-gx-35 | PSA 8 | $2 | 2025-05-25 | Alt-reported eBay (auction) | grade med
 lapras-gx-35 | PSA 6 | $3 | 2023-03-18 | Alt-reported eBay (auction) | grade median $14 | OPEN
 shining-arceus-legends-holo-57 | CGC 7.5 | $3 | 2024-12-01 | Alt-reported eBay (auction) | grade median $18 | OPEN
 gumshoos-gx-145 | PSA 9 | $4 | 2024-11-10 | Alt-reported eBay (auction) | grade median $17 | OPEN
+shining-jirachi-legends-holo-42 | PSA 6 | $3 | 2023-08-07 | Alt-reported eBay (auction) | grade median $16 | OPEN
+shining-jirachi-legends-holo-42 | PSA 7 | $4 | 2023-06-25 | Alt-reported eBay (auction) | grade median $19 | OPEN

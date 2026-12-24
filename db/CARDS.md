@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 568126 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 568292 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118503,14 +118503,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-09-27 at $60
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shining Jirachi #42
-`shining-jirachi-legends-holo-42` · checked 2026-12-24 · https://alt.xyz/itm/4e1a6ce2-8c95-42ae-aaec-232459dd5e15/sold
+`shining-jirachi-legends-holo-42` · checked 2026-12-25 · https://alt.xyz/itm/4e1a6ce2-8c95-42ae-aaec-232459dd5e15/sold, https://alt.xyz/itm/9b4551df-992a-46fb-b72a-44385278a658/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $300
-- **PSA 9**: 16 sales, newest 2026-11-29 at $75
-- **PSA 8**: 3 sales, newest 2026-12-22 at $55
+- **PSA 10**: 16 sales, newest 2026-12-23 at $315
+- **PSA 9**: 14 sales, newest 2026-11-29 at $75
+- **PSA 8**: 12 sales, newest 2026-12-13 at $46
+- **PSA 7**: 15 sales, newest 2026-12-10 at $40
+- **PSA 6**: 12 sales, newest 2026-11-09 at $19
+- **PSA 5**: 5 sales, newest 2026-01-18 at $13
+- **PSA 4**: 4 sales, newest 2025-11-20 at $13
+- **PSA 3**: 2 sales, newest 2023-02-15 at $5
 - **PSA 1**: 1 sale, newest 2026-10-10 at $140
-- **CGC 10**: 8 sales, newest 2026-12-21 at $165
-- **BGS 9.5**: 1 sale, newest 2026-11-08 at $96
+- **CGC 10**: 16 sales, newest 2026-12-21 at $165
+- **CGC 9.5**: 7 sales, newest 2026-08-31 at $42
+- **CGC 9**: 15 sales, newest 2026-12-19 at $33
+- **CGC 8.5**: 16 sales, newest 2026-11-08 at $24
+- **CGC 8**: 11 sales, newest 2026-10-04 at $23
+- **CGC 7**: 7 sales, newest 2026-10-25 at $30
+- **BGS 10**: 5 sales, newest 2025-05-27 at $340
+- **BGS 9.5**: 15 sales, newest 2026-11-08 at $96
+- **BGS 9**: 13 sales, newest 2026-11-22 at $41
+- **BGS 8.5**: 4 sales, newest 2022-08-06 at $26
+- **BGS 8**: 2 sales, newest 2025-06-25 at $15
+- **CGC 6**: 2 sales, newest 2026-02-02 at $14
+- **CGC 7.5**: 3 sales, newest 2026-08-02 at $19
+- **CGC Pristine 10**: 8 sales, newest 2026-05-03 at $248
+- **PSA 8.5**: 3 sales, newest 2021-10-08 at $26
+- **SGC 9**: 1 sale, newest 2023-09-05 at $12
+- **SGC 9.5**: 2 sales, newest 2024-05-02 at $20
 
 ## 2017 Pokémon Sun and Moon Shining Legends Holo Shining Mew #40
 `shining-mew-legends-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/dadc67a8-99c1-4b46-8021-2cd6e65a160d/sold, https://alt.xyz/itm/f8d6b4e9-59cb-4765-a06b-01d137e02309/sold
