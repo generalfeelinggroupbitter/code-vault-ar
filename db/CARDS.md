@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 554157 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 554209 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103397,9 +103397,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-06-02 at $100
 
 ## 2016 Pok^Kyun Collection - Cp3 Japanese Holo 1st Edition Dedenne #12
-`dedenne-japanese-pok-kyun-collection-cp3-1st-edition-holo-12` · checked 2026-12-24 · https://alt.xyz/itm/5f54599c-ad93-46b2-ae64-2a1486b425a4/sold
+`dedenne-japanese-pok-kyun-collection-cp3-1st-edition-holo-12` · checked 2026-12-24 · https://alt.xyz/itm/5f54599c-ad93-46b2-ae64-2a1486b425a4/sold, https://alt.xyz/itm/bc630682-89d7-40dc-823c-4f8e289f3ccb/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-01 at $100
+- **CGC 10**: 11 sales, newest 2026-12-01 at $100
+- **CGC 9**: 2 sales, newest 2026-07-05 at $88
+- **CGC 7.5**: 1 sale, newest 2025-03-18 at $28
+- **CGC Pristine 10**: 8 sales, newest 2026-10-02 at $157
 
 ## 2016 Pokemo XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #026
 `sylveon-ex-japanese-pokemo-pokekyun-collection-1st-edition-26` · checked 2026-12-23 · https://alt.xyz/itm/8e0b9cd7-2325-4138-964c-7cd422828432/sold, https://alt.xyz/itm/d8851be1-73c4-434d-bae8-051974ded684/sold
@@ -105044,9 +105047,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-10-22 at $218
 
 ## 2016 Pokémon Premium Champion Pack Japanese Articuno #23
-`articuno-japanese-premium-champion-pack-23` · checked 2026-12-24 · https://alt.xyz/itm/9803d059-5e1f-4f1e-bd8c-ee92080f9db4/sold
+`articuno-japanese-premium-champion-pack-23` · checked 2026-12-24 · https://alt.xyz/itm/9803d059-5e1f-4f1e-bd8c-ee92080f9db4/sold, https://alt.xyz/itm/58765eac-6d2d-4627-bbfd-1edd561f5b78/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $100
+- **PSA 10**: 16 sales, newest 2026-12-14 at $100
+- **PSA 9**: 15 sales, newest 2026-10-10 at $35
+- **PSA 8**: 1 sale, newest 2023-04-01 at $25
+- **PSA 6**: 1 sale, newest 2023-03-01 at $23
+- **BGS 9.5**: 1 sale, newest 2024-08-04 at $14
 
 ## 2016 Pokémon Premium Champion Pack Japanese Gengar Ex #048
 `gengar-ex-japanese-premium-champion-pack-48` · checked 2026-12-23 · https://alt.xyz/itm/501a670b-9b03-45e6-8547-7fff85d1a550/sold, https://alt.xyz/itm/6160d6dc-7a29-400f-a66c-1329e5bf682e/sold
