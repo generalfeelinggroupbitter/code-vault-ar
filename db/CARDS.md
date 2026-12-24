@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 579688 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579700 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -116393,9 +116393,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-04-20 at $700
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Lycanroc #012
-`lycanroc-japanese-ash-vs-team-rocket-deck-kit-12` · checked 2026-12-24 · https://alt.xyz/itm/060d161d-2b71-44b7-a2c2-988260b1ff62/sold
+`lycanroc-japanese-ash-vs-team-rocket-deck-kit-12` · checked 2026-12-25 · https://alt.xyz/itm/060d161d-2b71-44b7-a2c2-988260b1ff62/sold, https://alt.xyz/itm/335763e6-8cd6-4d6d-992c-59b2900f6756/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $61
+- **PSA 10**: 7 sales, newest 2026-10-25 at $61
+- **PSA 9**: 1 sale, newest 2026-01-06 at $20
+- **PSA 8**: 1 sale, newest 2026-09-06 at $14
+- **CGC 10**: 2 sales, newest 2026-06-24 at $18
+- **CGC Pristine 10**: 3 sales, newest 2026-12-08 at $11
 
 ## 2017 Pokémon Sun and Moon Ash Vs Team Rocket Deck Kit Japanese Mareanie #002
 `mareanie-japanese-ash-vs-team-rocket-deck-kit-2` · checked 2026-12-25 · https://alt.xyz/itm/ee5289c8-8f31-4d91-b180-2406b19dc43c/sold, https://alt.xyz/itm/94c06b14-81cf-4753-8b74-3807ef6fba84/sold
