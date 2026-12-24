@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565654 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565725 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115771,11 +115771,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $150
 
 ## 2017 Pokémon Sun and Moon Ash's Pikachu Get Campaign Japanese Ash's Pikachu #076SMP
-`ashs-pikachu-japanese-get-campaign-76` · checked 2026-12-24 · https://alt.xyz/itm/e243da65-fb4d-4e70-8a9f-a089c475a77a/sold
+`ashs-pikachu-japanese-get-campaign-76` · checked 2026-12-25 · https://alt.xyz/itm/e243da65-fb4d-4e70-8a9f-a089c475a77a/sold, https://alt.xyz/itm/ecfa7ccb-4438-4a13-9103-25c3cc2b28d7/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $660
-- **PSA 9**: 1 sale, newest 2026-11-19 at $223
+- **PSA 10**: 15 sales, newest 2026-12-13 at $680
+- **PSA 9**: 14 sales, newest 2026-11-19 at $223
+- **PSA 8**: 4 sales, newest 2025-09-14 at $118
+- **PSA 6**: 3 sales, newest 2026-03-29 at $46
+- **PSA 3**: 1 sale, newest 2026-10-11 at $28
 - **PSA 1**: 1 sale, newest 2026-12-05 at $169
+- **CGC 10**: 1 sale, newest 2025-07-13 at $123
+- **CGC 9.5**: 2 sales, newest 2026-06-24 at $200
+- **CGC 9**: 2 sales, newest 2026-10-25 at $29
+- **SGC 10**: 1 sale, newest 2026-03-05 at $346
 
 ## 2017 Pokémon Sun and Moon Ash's Pikachu Japanese Get Campaign Ash's Pikachu #075SMP
 `ashs-pikachu-japanese-75` · checked 2026-12-25 · https://alt.xyz/itm/a5332005-d499-445b-98b8-cba3c982ee52/sold, https://alt.xyz/itm/7efad542-7288-41c5-9a58-9bf234ab5f31/sold
@@ -117472,12 +117479,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-18 at $900
 
 ## 2017 Pokémon Sun and Moon Holo Dragonite #96
-`dragonite-holo-96` · checked 2026-12-24 · https://alt.xyz/itm/c3981fcb-6c4d-49e8-8b0b-39613b4e2c5b/sold, https://alt.xyz/itm/39c932d9-953b-4dfb-8fcc-114e4e09676a/sold
+`dragonite-holo-96` · checked 2026-12-25 · https://alt.xyz/itm/c3981fcb-6c4d-49e8-8b0b-39613b4e2c5b/sold, https://alt.xyz/itm/39c932d9-953b-4dfb-8fcc-114e4e09676a/sold, https://alt.xyz/itm/207c25ad-1397-4487-9be3-d8c99b1d6f8e/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $910
-- **PSA 9**: 2 sales, newest 2026-11-10 at $63
-- **PSA 8**: 1 sale, newest 2026-10-29 at $66
-- **PSA 7**: 1 sale, newest 2026-11-28 at $55
+- **PSA 10**: 16 sales, newest 2026-11-29 at $910
+- **PSA 9**: 16 sales, newest 2026-12-23 at $41
+- **PSA 8**: 8 sales, newest 2026-12-09 at $40
+- **PSA 7**: 2 sales, newest 2026-11-28 at $55
+- **PSA 6**: 1 sale, newest 2023-03-04 at $4
 
 ## 2017 Pokémon Sun and Moon Incineroar Gx #27
 `incineroar-gx-27` · checked 2026-12-24 · https://alt.xyz/itm/5d6a0656-3635-4baa-a518-ac36df0343e2/sold
