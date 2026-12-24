@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 566830 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 566869 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114673,11 +114673,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-10 at $165
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Karen #142
-`karen-japanese-best-reverse-holo-142` · checked 2026-12-24 · https://alt.xyz/itm/85e42f37-f729-40d2-a6d4-f43df561dfc8/sold
+`karen-japanese-best-reverse-holo-142` · checked 2026-12-25 · https://alt.xyz/itm/85e42f37-f729-40d2-a6d4-f43df561dfc8/sold, https://alt.xyz/itm/4adc5f1a-2d8d-4a47-98fb-488c8999134c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-26 at $650
-- **PSA 9**: 2 sales, newest 2026-11-18 at $161
+- **PSA 10**: 16 sales, newest 2026-11-26 at $650
+- **PSA 9**: 16 sales, newest 2026-11-18 at $161
+- **PSA 8**: 11 sales, newest 2026-04-21 at $105
 - **CGC 10**: 1 sale, newest 2026-12-07 at $475
+- **CGC 9**: 2 sales, newest 2026-08-11 at $154
 
 ## 2017 Best Pokémon the of XY Japanese Reverse Starlight Foil Lucario Spirit Link #135
 `lucario-spirit-link-japanese-best-reverse-holo-135` · checked 2026-12-24 · https://alt.xyz/itm/87be4cc1-6c1a-4256-90b7-2e35dfa6c581/sold
