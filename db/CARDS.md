@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 576831 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 576881 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115157,9 +115157,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-05-17 at $9
 
 ## 2017 Pokémon All Star Playing Cards Three of Diamonds Torchic
-`torchic-all-star-playing-cards` · checked 2026-12-24 · https://alt.xyz/itm/fa3c39e3-69be-4ce0-a067-8629a8d3ed52/sold
+`torchic-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/fa3c39e3-69be-4ce0-a067-8629a8d3ed52/sold, https://alt.xyz/itm/5f649dd3-4d4d-4b22-bfd5-513c69383159/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-04 at $76
+- **PSA 10**: 10 sales, newest 2026-10-04 at $76
 
 ## 2017 Pokémon All Star Playing Cards Three of Spades Mudkip
 `mudkip-all-star-playing-cards` · checked 2026-12-25 · https://alt.xyz/itm/73b054b6-0dd2-4ca6-8a67-55ee06e3fb31/sold, https://alt.xyz/itm/a6681d70-95f5-48f5-98d7-e010733656f0/sold
@@ -117648,9 +117648,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2024-08-04 at $85
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Kartana Gx #70
-`kartana-gx-crimson-invasion-70` · checked 2026-12-24 · https://alt.xyz/itm/0a4e26f2-68a8-406d-9292-793644fc1748/sold
+`kartana-gx-crimson-invasion-70` · checked 2026-12-25 · https://alt.xyz/itm/0a4e26f2-68a8-406d-9292-793644fc1748/sold, https://alt.xyz/itm/c736ca8e-d5a7-49a9-80d3-4a61f26eed39/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $148
+- **PSA 10**: 16 sales, newest 2026-11-13 at $148
+- **PSA 9**: 16 sales, newest 2026-11-17 at $25
+- **PSA 8**: 7 sales, newest 2025-04-15 at $8
+- **PSA 7**: 1 sale, newest 2022-07-25 at $1
+- **CGC 10**: 1 sale, newest 2024-10-27 at $14
+- **BGS 9**: 2 sales, newest 2022-10-24 at $10
+- **BGS 8.5**: 1 sale, newest 2025-07-02 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-07-05 at $31
 
 ## 2017 Pokémon Sun and Moon Crimson Invasion Nihilego Gx #49
 `nihilego-gx-crimson-invasion-49` · checked 2026-12-25 · https://alt.xyz/itm/22f9b785-70b9-429b-80f1-1846f8be4973/sold, https://alt.xyz/itm/33545ee5-065c-4bc8-baaa-9828e81e8185/sold
