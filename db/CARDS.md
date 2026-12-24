@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 580025 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 580107 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117392,10 +117392,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-22 at $301
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Necrozma Gx #153
-`necrozma-gx-burning-shadows-153` · checked 2026-12-24 · https://alt.xyz/itm/79dd4e8d-64f1-4af6-8789-fbc417621057/sold
+`necrozma-gx-burning-shadows-153` · checked 2026-12-25 · https://alt.xyz/itm/79dd4e8d-64f1-4af6-8789-fbc417621057/sold, https://alt.xyz/itm/653b5c91-6841-439d-8571-7fda5f34f6b9/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-04 at $65
-- **PSA 8**: 1 sale, newest 2026-11-30 at $51
+- **PSA 10**: 15 sales, newest 2026-07-10 at $560
+- **PSA 9**: 16 sales, newest 2026-11-12 at $40
+- **PSA 8**: 16 sales, newest 2026-11-30 at $51
+- **PSA 7**: 3 sales, newest 2026-05-24 at $16
+- **PSA 6**: 4 sales, newest 2026-04-26 at $17
+- **CGC 9.5**: 1 sale, newest 2026-05-24 at $24
+- **CGC 9**: 1 sale, newest 2024-09-09 at $15
+- **CGC 8.5**: 3 sales, newest 2026-11-05 at $7
+- **CGC 8**: 3 sales, newest 2026-11-13 at $36
+- **BGS 8.5**: 4 sales, newest 2025-09-28 at $17
+- **CGC 6**: 2 sales, newest 2026-12-09 at $10
+- **PSA 8.5**: 1 sale, newest 2026-01-05 at $20
 
 ## 2017 Pokémon Sun and Moon Burning Shadows Necrozma Gx #63
 `necrozma-gx-burning-shadows-63` · checked 2026-12-25 · https://alt.xyz/itm/6dab08c0-cbba-4cf7-a9f7-cead86eb1618/sold, https://alt.xyz/itm/53659ef3-d02a-4580-9da0-d52b9c180324/sold
@@ -119258,10 +119268,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-10-30 at $787
 
 ## 2017 Pokémon Sun and Moon Promo Card Gym Japanese Alolan Raichu Gx #161SMP
-`alolan-raichu-gx-japanese-card-gym-promo-161` · checked 2026-12-24 · https://alt.xyz/itm/9874011e-18b4-438f-80cc-264913c7bf8a/sold
+`alolan-raichu-gx-japanese-card-gym-promo-161` · checked 2026-12-25 · https://alt.xyz/itm/9874011e-18b4-438f-80cc-264913c7bf8a/sold, https://alt.xyz/itm/f9686aee-8cc3-49fd-a6b1-d6329f4b5b67/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $60
-- **PSA 9**: 1 sale, newest 2026-12-03 at $64
+- **PSA 10**: 10 sales, newest 2026-12-03 at $60
+- **PSA 9**: 3 sales, newest 2026-12-03 at $64
+- **CGC 10**: 3 sales, newest 2026-11-25 at $34
+- **CGC 9.5**: 1 sale, newest 2026-08-02 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-08-16 at $18
 
 ## 2017 Pokémon Sun and Moon Promo Card Gym Pack Japanese Phione #156SMP
 `phione-japanese-card-gym-pack-promo-156` · checked 2026-12-25 · https://alt.xyz/itm/581a9641-2fbd-40c2-b5d5-3f551336fced/sold, https://alt.xyz/itm/bd74c44d-3ce1-4b8e-8c50-9edb17af5da4/sold

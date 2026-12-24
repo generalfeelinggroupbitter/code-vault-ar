@@ -14075,3 +14075,5 @@ trevenant-break-best-55 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 
 stufful-japanese-ash-vs-team-rocket-deck-kit-17 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
 drampa-gx-guardians-rising-115 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 23 grades
 totodile-japanese-shining-legends-19 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 3 grades
+necrozma-gx-burning-shadows-153 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
+alolan-raichu-gx-japanese-card-gym-promo-161 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 9 grades
