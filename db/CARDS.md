@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 565725 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 565801 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118343,12 +118343,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-27 at $74
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Lugia #58
-`shining-lugia-japanese-legends-holo-58` · checked 2026-12-24 · https://alt.xyz/itm/1371d439-230e-40af-b244-3f5332d80f8e/sold, https://alt.xyz/itm/ea28bce9-2385-43e1-a225-cd4802d231e4/sold
+`shining-lugia-japanese-legends-holo-58` · checked 2026-12-25 · https://alt.xyz/itm/1371d439-230e-40af-b244-3f5332d80f8e/sold, https://alt.xyz/itm/ea28bce9-2385-43e1-a225-cd4802d231e4/sold, https://alt.xyz/itm/788c4482-3906-4c66-85c3-beb9c4a6ff21/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $565
-- **PSA 9**: 5 sales, newest 2026-12-13 at $160
-- **CGC 10**: 1 sale, newest 2026-12-20 at $200
-- **BGS 9.5**: 1 sale, newest 2026-12-20 at $183
+- **PSA 10**: 15 sales, newest 2026-12-20 at $565
+- **PSA 9**: 16 sales, newest 2026-12-13 at $160
+- **PSA 8**: 5 sales, newest 2026-09-13 at $92
+- **PSA 7**: 3 sales, newest 2026-08-12 at $78
+- **PSA 5**: 3 sales, newest 2026-08-17 at $83
+- **CGC 10**: 14 sales, newest 2026-12-20 at $200
+- **CGC 9.5**: 3 sales, newest 2025-06-29 at $56
+- **CGC 9**: 3 sales, newest 2026-05-24 at $150
+- **CGC 8.5**: 2 sales, newest 2025-11-09 at $36
+- **CGC 8**: 1 sale, newest 2025-05-23 at $57
+- **BGS 10**: 1 sale, newest 2023-06-25 at $234
+- **BGS 9**: 1 sale, newest 2023-06-11 at $49
+- **BGS 6.5**: 1 sale, newest 2024-03-05 at $35
+- **CGC 6.5**: 1 sale, newest 2024-12-28 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-11-18 at $925
+- **PSA Authentic**: 1 sale, newest 2025-03-22 at $2,250
 
 ## 2017 Pokémon Sun and Moon Shining Legends Japanese Holo Shining Mew #041
 `shining-mew-japanese-legends-holo-41` · checked 2026-12-25 · https://alt.xyz/itm/89907a65-9392-4f7e-9f27-04c1ae4dbbe8/sold, https://alt.xyz/itm/ac26c35b-fd33-44aa-a88b-fd8fe9a9b621/sold
@@ -118936,10 +118948,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-19 at $101
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Giratina #048
-`giratina-japanese-best-of-reverse-holo-48` · checked 2026-12-24 · https://alt.xyz/itm/d8c351de-484c-4b1d-9cab-e01616b2f24a/sold
+`giratina-japanese-best-of-reverse-holo-48` · checked 2026-12-25 · https://alt.xyz/itm/d8c351de-484c-4b1d-9cab-e01616b2f24a/sold, https://alt.xyz/itm/82058586-29ac-4567-ad32-a2a8881e3b94/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $557
-- **PSA 9**: 4 sales, newest 2026-12-14 at $182
+- **PSA 10**: 16 sales, newest 2026-12-13 at $557
+- **PSA 9**: 16 sales, newest 2026-12-14 at $182
+- **PSA 8**: 1 sale, newest 2024-01-28 at $25
+- **PSA 5**: 1 sale, newest 2023-12-27 at $31
 
 ## 2017 Pokémon the Best of XY Japanese Reverse Holo Jolteon #031
 `jolteon-japanese-best-of-reverse-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/5df9d98e-3ef8-410c-8206-52d1f1cf3cc9/sold

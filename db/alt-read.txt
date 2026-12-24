@@ -13720,3 +13720,5 @@ mewtwo-spirit-link-japanese-best-reverse-holo-133 | ONEREAD-DONE | 2026-12-25 | 
 ho-oh-gx-burning-shadows-21 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 31 grades
 dragonite-holo-96 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 6 grades
 ashs-pikachu-japanese-get-campaign-76 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 21 grades
+shining-lugia-japanese-legends-holo-58 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 28 grades
+giratina-japanese-best-of-reverse-holo-48 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades

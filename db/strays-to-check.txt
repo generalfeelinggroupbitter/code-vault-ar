@@ -3620,3 +3620,5 @@ espeon-gx-61 | CGC 8 | $1 | 2026-01-16 | Alt-reported eBay (auction) | grade med
 espeon-gx-61 | CGC 7.5 | $6 | 2025-07-19 | Alt-reported eBay (auction) | grade median $29 | OPEN
 ashs-pikachu-ho-oh-gx-special-jumbo-card-pack-86 | PSA 8 | $21 | 2025-02-09 | Alt-reported eBay (auction) | grade median $92 | OPEN
 ashs-pikachu-ho-oh-gx-special-jumbo-card-pack-86 | PSA 8 | $20 | 2024-11-08 | Alt-reported eBay (auction) | grade median $92 | OPEN
+giratina-japanese-best-of-reverse-holo-48 | PSA 9 | $9 | 2024-10-27 | Alt-reported eBay (auction) | grade median $97 | OPEN
+giratina-japanese-best-of-reverse-holo-48 | PSA 9 | $23 | 2023-11-26 | Alt-reported eBay (auction) | grade median $97 | OPEN
