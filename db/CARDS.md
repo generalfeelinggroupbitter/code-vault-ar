@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 575443 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 575568 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -117723,9 +117723,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 2 sales, newest 2026-11-05 at $29
 
 ## 2017 Pokémon Sun and Moon Decidueye Gx #12
-`decidueye-gx-12` · checked 2026-12-24 · https://alt.xyz/itm/020f10d6-bad8-4c67-98cb-59c2645d2b56/sold
+`decidueye-gx-12` · checked 2026-12-25 · https://alt.xyz/itm/020f10d6-bad8-4c67-98cb-59c2645d2b56/sold, https://alt.xyz/itm/c588d257-d0c1-47d6-8cf8-95930dee5753/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $165
+- **PSA 10**: 16 sales, newest 2026-12-21 at $165
+- **PSA 9**: 15 sales, newest 2026-09-24 at $13
+- **PSA 8**: 15 sales, newest 2026-12-05 at $6
+- **PSA 7**: 12 sales, newest 2026-04-12 at $10
+- **PSA 6**: 16 sales, newest 2026-07-08 at $13
+- **PSA 5**: 3 sales, newest 2026-02-22 at $8
+- **PSA 3**: 1 sale, newest 2026-07-08 at $14
+- **CGC 10**: 3 sales, newest 2026-11-01 at $25
+- **CGC 9.5**: 2 sales, newest 2026-06-14 at $11
+- **CGC 9**: 11 sales, newest 2026-12-18 at $10
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $8
+- **CGC 8**: 3 sales, newest 2026-06-28 at $10
+- **BGS 9.5**: 3 sales, newest 2023-03-12 at $13
+- **BGS 9**: 2 sales, newest 2025-10-14 at $9
+- **CGC 6**: 1 sale, newest 2025-10-12 at $6
+- **CGC 6.5**: 2 sales, newest 2026-05-21 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-03-23 at $37
 
 ## 2017 Pokémon Sun and Moon Eevee Mega Campaign Japanese Poncho Wearing Eevee #143SMP
 `poncho-wearing-eevee-japanese-mega-campaign-143` · checked 2026-12-24 · https://alt.xyz/itm/c0cf8c14-9ce6-448b-baa9-49cc9beec4fe/sold, https://alt.xyz/itm/b37e4a3e-0314-4695-8a80-27cb79d091f8/sold
@@ -121165,10 +121181,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-20 at $186
 
 ## 2017 Ultra Pokémon Sun and Moon Moon Japanese Palkia Gx #75
-`palkia-gx-japanese-ultra-75` · checked 2026-12-24 · https://alt.xyz/itm/6d33ce80-2e22-491b-967a-0f50f172aedc/sold
+`palkia-gx-japanese-ultra-75` · checked 2026-12-25 · https://alt.xyz/itm/6d33ce80-2e22-491b-967a-0f50f172aedc/sold, https://alt.xyz/itm/f8cecc4c-de59-4086-ab53-84b22992d7ea/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-08 at $190
-- **PSA 9**: 1 sale, newest 2026-10-19 at $65
+- **PSA 10**: 13 sales, newest 2026-10-08 at $190
+- **PSA 9**: 6 sales, newest 2026-10-19 at $65
+- **PSA 8**: 1 sale, newest 2026-06-30 at $60
+- **CGC 10**: 1 sale, newest 2026-01-23 at $49
+- **CGC 8.5**: 1 sale, newest 2025-12-03 at $20
+- **CGC Pristine 10**: 1 sale, newest 2023-09-12 at $62
 
 ## 2017 Ultra Pokémon Sun and Moon Sun Japanese Gardenia #70
 `gardenia-japanese-ultra-70` · checked 2026-12-25 · https://alt.xyz/itm/6feba1ce-0aa1-45a9-b5ee-003f5890df7b/sold, https://alt.xyz/itm/27e14e73-8d57-4bda-ad89-c22a3fb2ec7a/sold
