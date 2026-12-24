@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 563633 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 563782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -115427,24 +115427,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2025-09-10 at $24
 
 ## 2017 Pokémon Mega Powers Collection Promo M Lucario Ex #55a
-`m-lucario-ex-mega-powers-collection-promo-55` · checked 2026-12-24 · https://alt.xyz/itm/b6a6c84d-cb5e-42f6-b5ae-3ab9b755f074/sold
+`m-lucario-ex-mega-powers-collection-promo-55` · checked 2026-12-25 · https://alt.xyz/itm/b6a6c84d-cb5e-42f6-b5ae-3ab9b755f074/sold, https://alt.xyz/itm/81acf811-796c-4a02-a8c7-995efd6f492a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $984
-- **PSA 9**: 16 sales, newest 2026-12-17 at $130
-- **PSA 8**: 16 sales, newest 2026-12-20 at $52
-- **PSA 7**: 4 sales, newest 2026-12-06 at $66
-- **PSA 6**: 2 sales, newest 2026-11-20 at $65
-- **PSA 5**: 1 sale, newest 2026-11-20 at $75
-- **PSA 1**: 3 sales, newest 2026-12-03 at $104
-- **CGC 10**: 15 sales, newest 2026-12-21 at $210
-- **CGC 9.5**: 1 sale, newest 2026-10-29 at $234
-- **CGC 9**: 10 sales, newest 2026-12-15 at $85
-- **CGC 8.5**: 4 sales, newest 2026-12-13 at $53
-- **CGC 8**: 1 sale, newest 2026-11-11 at $61
-- **BGS 8.5**: 1 sale, newest 2026-10-15 at $62
-- **CGC 7.5**: 1 sale, newest 2026-10-25 at $55
+- **PSA 10**: 12 sales, newest 2026-12-23 at $840
+- **PSA 9**: 15 sales, newest 2026-12-23 at $113
+- **PSA 8**: 15 sales, newest 2026-12-23 at $51
+- **PSA 7**: 16 sales, newest 2026-12-06 at $66
+- **PSA 6**: 10 sales, newest 2026-11-20 at $65
+- **PSA 5**: 10 sales, newest 2026-11-20 at $75
+- **PSA 4**: 5 sales, newest 2026-12-10 at $21
+- **PSA 3**: 4 sales, newest 2026-07-29 at $45
+- **PSA 1**: 12 sales, newest 2026-12-03 at $104
+- **CGC 10**: 12 sales, newest 2026-12-21 at $210
+- **CGC 9.5**: 10 sales, newest 2026-10-29 at $234
+- **CGC 9**: 15 sales, newest 2026-12-15 at $85
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $53
+- **CGC 8**: 13 sales, newest 2026-12-13 at $43
+- **CGC 7**: 1 sale, newest 2026-08-16 at $54
+- **BGS 9.5**: 1 sale, newest 2025-10-24 at $735
+- **BGS 9**: 3 sales, newest 2026-07-04 at $83
+- **BGS 8.5**: 8 sales, newest 2026-10-15 at $62
+- **BGS 8**: 1 sale, newest 2026-06-03 at $65
+- **CGC 3.5**: 1 sale, newest 2026-09-22 at $10
+- **CGC 4**: 1 sale, newest 2025-09-13 at $55
+- **CGC 5**: 1 sale, newest 2025-11-12 at $26
+- **CGC 5.5**: 1 sale, newest 2026-10-13 at $38
+- **CGC 6**: 2 sales, newest 2026-03-01 at $50
+- **CGC 6.5**: 1 sale, newest 2025-10-14 at $65
+- **CGC 7.5**: 7 sales, newest 2026-10-25 at $55
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $28
+- **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $750
 - **PSA 7.5**: 1 sale, newest 2026-10-02 at $130
-- **PSA 8.5**: 1 sale, newest 2026-09-30 at $110
+- **PSA 8.5**: 2 sales, newest 2026-09-30 at $110
+- **PSA Authentic**: 1 sale, newest 2024-09-21 at $36
+- **SGC 10**: 2 sales, newest 2024-09-11 at $86
+- **SGC 7**: 1 sale, newest 2024-07-17 at $12
 
 ## 2017 Pokémon Mega Powers Collection Promo M Manectric Ex #24A
 `m-manectric-ex-mega-powers-collection-promo-24` · checked 2026-12-24 · https://alt.xyz/itm/0afb8d53-28e3-4a1b-a011-4000e61d9f97/sold
@@ -118426,11 +118443,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-10-14 at $180
 
 ## 2017 Pokémon Sun and Moon Vulpix's Crystal Season Special Box Japanese Alolan Vulpix #147SMP
-`alolan-vulpix-japanese-vulpixs-crystal-season-special-box-147` · checked 2026-12-24 · https://alt.xyz/itm/ea22bfc2-9792-4b20-af7f-d6dff49a3e0a/sold
+`alolan-vulpix-japanese-vulpixs-crystal-season-special-box-147` · checked 2026-12-25 · https://alt.xyz/itm/ea22bfc2-9792-4b20-af7f-d6dff49a3e0a/sold, https://alt.xyz/itm/0c25799b-c1ee-46f8-832e-027c7499ba66/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-22 at $651
-- **PSA 9**: 2 sales, newest 2026-12-16 at $424
-- **BGS 10**: 1 sale, newest 2026-10-15 at $914
+- **PSA 10**: 16 sales, newest 2026-12-22 at $651
+- **PSA 9**: 16 sales, newest 2026-12-16 at $424
+- **PSA 8**: 4 sales, newest 2024-12-08 at $24
+- **PSA 7**: 2 sales, newest 2023-06-11 at $100
+- **PSA 6**: 2 sales, newest 2025-12-15 at $150
+- **CGC 10**: 3 sales, newest 2026-05-06 at $500
+- **CGC 9**: 1 sale, newest 2026-02-22 at $196
+- **BGS 10**: 2 sales, newest 2026-10-15 at $914
+- **BGS 9.5**: 2 sales, newest 2025-12-23 at $280
+- **CGC Pristine 10**: 1 sale, newest 2026-05-07 at $600
 
 ## 2017 Pokémon Sun and Moon Vulpix's Crystal Season Special Box Vulpix #146SMP
 `vulpix-vulpixs-crystal-season-special-box-146` · checked 2026-12-24 · https://alt.xyz/itm/bf6f2dbb-2ba9-4800-aad8-b20911233098/sold
