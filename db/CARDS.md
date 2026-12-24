@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 555686 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 555787 verified sales. Updated 2026-12-24. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105225,9 +105225,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-23 at $250
 
 ## 2016 Pokémon Premium Champion Pack Japanese Raichu #37
-`raichu-japanese-premium-champion-pack-37` · checked 2026-12-24 · https://alt.xyz/itm/b3bf5d7e-56ac-40dc-bf7a-dcefe84fa097/sold
+`raichu-japanese-premium-champion-pack-37` · checked 2026-12-24 · https://alt.xyz/itm/b3bf5d7e-56ac-40dc-bf7a-dcefe84fa097/sold, https://alt.xyz/itm/e1f88d23-ddf0-4544-9d40-f3ec7f6953e9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $52
+- **PSA 10**: 16 sales, newest 2026-12-11 at $52
+- **PSA 9**: 8 sales, newest 2026-11-13 at $22
+- **PSA 5**: 1 sale, newest 2026-08-01 at $8
+- **CGC 9**: 1 sale, newest 2025-04-27 at $11
+- **CGC Pristine 10**: 4 sales, newest 2026-10-08 at $65
 
 ## 2016 Pokémon Premium Champion Pack Japanese Rayquaza Spirit Link #116
 `rayquaza-spirit-link-japanese-premium-champion-pack-116` · checked 2026-12-23 · https://alt.xyz/itm/9123f928-70b0-40fa-b131-e2319f6dba56/sold, https://alt.xyz/itm/e83922bb-6561-4ed7-a889-47fb0e5a9db3/sold
@@ -114997,23 +115001,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-26 at $86
 
 ## 2017 Pokémon Black Star Promo Sidekick Collection Holo Pikachu #SM98
-`pikachu-star-promo-holo-sm98` · checked 2026-12-24 · https://alt.xyz/itm/d760c147-3bc1-47d5-af50-a9600a7a7bd7/sold
+`pikachu-star-promo-holo-sm98` · checked 2026-12-24 · https://alt.xyz/itm/d760c147-3bc1-47d5-af50-a9600a7a7bd7/sold, https://alt.xyz/itm/bd42f138-c98a-4b8a-864b-b176049c0525/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $49,500
+- **PSA 10**: 13 sales, newest 2026-12-03 at $49,500
 - **PSA 9**: 15 sales, newest 2026-12-13 at $1,400
-- **PSA 8**: 16 sales, newest 2026-12-21 at $228
-- **PSA 7**: 9 sales, newest 2026-12-19 at $105
-- **PSA 6**: 4 sales, newest 2026-12-13 at $60
-- **PSA 5**: 1 sale, newest 2026-12-13 at $70
-- **PSA 4**: 2 sales, newest 2026-12-13 at $50
-- **CGC 10**: 1 sale, newest 2026-09-27 at $831
-- **CGC 9**: 3 sales, newest 2026-12-22 at $360
-- **CGC 8.5**: 6 sales, newest 2026-12-13 at $99
-- **CGC 8**: 1 sale, newest 2026-12-21 at $175
-- **CGC 7**: 1 sale, newest 2026-12-17 at $59
+- **PSA 8**: 16 sales, newest 2026-12-21 at $300
+- **PSA 7**: 16 sales, newest 2026-12-19 at $105
+- **PSA 6**: 15 sales, newest 2026-12-20 at $46
+- **PSA 5**: 3 sales, newest 2026-12-13 at $70
+- **PSA 4**: 3 sales, newest 2026-12-13 at $50
+- **CGC 10**: 5 sales, newest 2026-09-27 at $831
+- **CGC 9.5**: 3 sales, newest 2026-06-15 at $250
+- **CGC 9**: 14 sales, newest 2026-12-22 at $360
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $99
+- **CGC 8**: 8 sales, newest 2026-12-21 at $175
+- **CGC 7**: 4 sales, newest 2026-12-17 at $59
 - **BGS 9.5**: 1 sale, newest 2026-12-03 at $3,853
 - **BGS 9**: 1 sale, newest 2026-10-10 at $600
-- **CGC 7.5**: 1 sale, newest 2026-11-18 at $72
+- **BGS 8.5**: 1 sale, newest 2025-12-04 at $13
+- **CGC 6**: 1 sale, newest 2025-11-06 at $18
+- **CGC 7.5**: 2 sales, newest 2026-11-18 at $72
+- **CGC Authentic**: 1 sale, newest 2026-06-03 at $45
+- **PSA 8.5**: 1 sale, newest 2025-11-21 at $86
+- **SGC 10**: 1 sale, newest 2025-04-15 at $160
+- **SGC 9.5**: 1 sale, newest 2024-08-08 at $20
 
 ## 2017 Pokémon Black Star Promos General Mills Sun and Moon Pikachu #SM86
 `pikachu-star-promo-sm86` · checked 2026-12-24 · https://alt.xyz/itm/dec03e04-9e8f-4334-a806-70156a4a9940/sold, https://alt.xyz/itm/8c15ef24-3621-4e1c-8e9c-be3033d049b3/sold
