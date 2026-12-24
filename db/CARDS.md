@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 578952 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 579044 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -120178,9 +120178,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-12-29 at $66
 
 ## 2017 Pokémon Sun and Moon Shining Legends Pokémon Breeder #73
-`pokemon-breeder-shining-legends-73` · checked 2026-12-24 · https://alt.xyz/itm/45dc8d81-0866-463b-8013-9e334ec3fbe3/sold
+`pokemon-breeder-shining-legends-73` · checked 2026-12-25 · https://alt.xyz/itm/45dc8d81-0866-463b-8013-9e334ec3fbe3/sold, https://alt.xyz/itm/fb59edf1-829f-49bc-92d7-6b5d26795657/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-19 at $75
+- **PSA 10**: 16 sales, newest 2026-12-23 at $85
+- **PSA 9**: 16 sales, newest 2026-12-18 at $23
+- **PSA 8**: 15 sales, newest 2026-10-25 at $20
+- **PSA 7**: 4 sales, newest 2026-08-16 at $16
+- **PSA 6**: 1 sale, newest 2025-07-11 at $15
+- **PSA 5**: 2 sales, newest 2024-08-14 at $5
+- **CGC 10**: 10 sales, newest 2026-12-02 at $25
+- **CGC 9.5**: 3 sales, newest 2026-10-25 at $10
+- **CGC 9**: 16 sales, newest 2026-11-16 at $10
+- **CGC 8.5**: 6 sales, newest 2026-10-17 at $8
+- **CGC 8**: 2 sales, newest 2026-09-16 at $10
+- **BGS 9**: 7 sales, newest 2026-11-29 at $18
+- **BGS 8.5**: 1 sale, newest 2022-06-07 at $25
+- **CGC 6**: 1 sale, newest 2025-11-22 at $3
+- **CGC 6.5**: 1 sale, newest 2025-06-08 at $7
+- **CGC Pristine 10**: 2 sales, newest 2025-07-13 at $62
 
 ## 2017 Pokémon Sun and Moon Shining Legends Promo Let's Play Pikachu! Theme Deck Cracked Ice Holo Raikou #32
 `raikou-shining-legends-lets-play-pikachu-theme-deck-promo-cracked-ice-holo-32` · checked 2026-12-24 · https://alt.xyz/itm/9f3c84e9-b797-4574-a8e0-85eaa28a2af9/sold, https://alt.xyz/itm/cb2791a1-925b-4042-b941-729ff297248c/sold

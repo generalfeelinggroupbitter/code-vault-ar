@@ -14033,3 +14033,4 @@ m-camerupt-ex-best-13 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 mo
 lunala-japanese-ultra-32 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 8 grades
 delinquent-japanese-best-of-reverse-holo-145 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
 kecleon-japanese-center-clear-cards | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
+pokemon-breeder-shining-legends-73 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 24 grades
