@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599218 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599237 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123563,9 +123563,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-13 at $8
 
 ## 2018 Pokémon Sun & Moon Forbidden Light Lysandre #110
-`lysandre-forbidden-light-110` · checked 2026-12-24 · https://alt.xyz/itm/d28a33e1-a66e-4b74-83b4-abaf3ed81296/sold
+`lysandre-forbidden-light-110` · checked 2026-12-25 · https://alt.xyz/itm/d28a33e1-a66e-4b74-83b4-abaf3ed81296/sold, https://alt.xyz/itm/8221c748-d39b-446c-93d7-81940b1f6df8/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-30 at $140
+- **PSA 9**: 14 sales, newest 2026-12-08 at $12
+- **PSA 8**: 1 sale, newest 2022-02-15 at $12
+- **PSA 7**: 3 sales, newest 2026-02-26 at $13
+- **CGC 9**: 1 sale, newest 2026-10-10 at $20
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $8
+- **CGC 8**: 1 sale, newest 2023-09-23 at $6
+- **BGS 9**: 1 sale, newest 2026-10-09 at $28
 
 ## 2018 Pokémon Sun & Moon Forbidden Light Naganadel Gx #121
 `naganadel-gx-forbidden-light-121` · checked 2026-12-25 · https://alt.xyz/itm/6211b95a-dad4-4aed-82bf-b09417702086/sold, https://alt.xyz/itm/74c14173-f202-45dd-81ac-14b354471328/sold
