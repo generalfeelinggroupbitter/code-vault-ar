@@ -3779,3 +3779,5 @@ groudon-celestial-storm-81 | PSA 7 | $6 | 2024-09-10 | Alt-reported eBay (auctio
 xerneas-lost-thunder-holo-144 | PSA 7 | $3 | 2026-04-25 | Alt-reported eBay (auction) | grade median $16 | OPEN
 xerneas-lost-thunder-holo-144 | PSA 8 | $4 | 2025-11-16 | Alt-reported eBay (auction) | grade median $25 | OPEN
 xerneas-lost-thunder-holo-144 | PSA 7 | $2 | 2025-10-30 | Alt-reported eBay (best offer) | grade median $16 | OPEN
+gengar-mimikyu-gx-japanese-tag-bolt-38 | PSA 6 | $10 | 2024-11-04 | Alt-reported eBay (best offer) | grade median $68 | OPEN
+kyurem-holo-star-promo-holo-sm142 | PSA 9 | $6 | 2023-05-21 | Alt-reported eBay (auction) | grade median $30 | OPEN

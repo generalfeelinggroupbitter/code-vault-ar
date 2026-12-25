@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582330 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582498 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122847,10 +122847,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-03 at $51
 
 ## 2018 Pokémon Sm Black Star Promo Dragon Majesty Special Collection Kyurem-Holo #SM142
-`kyurem-holo-star-promo-holo-sm142` · checked 2026-12-24 · https://alt.xyz/itm/6fb4f031-2309-47c6-a9d9-20c8b7742709/sold
+`kyurem-holo-star-promo-holo-sm142` · checked 2026-12-25 · https://alt.xyz/itm/6fb4f031-2309-47c6-a9d9-20c8b7742709/sold, https://alt.xyz/itm/7e51f14a-9ffc-4fe5-be98-2bc397e00a7e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $3,960
-- **PSA 9**: 1 sale, newest 2026-10-11 at $100
+- **PSA 10**: 6 sales, newest 2026-11-08 at $3,960
+- **PSA 9**: 7 sales, newest 2026-10-11 at $100
+- **PSA 8**: 7 sales, newest 2026-11-18 at $19
+- **PSA 7**: 1 sale, newest 2026-08-02 at $21
 
 ## 2018 Pokémon Sm Black Star Promo Dragon Majesty Special Collection Salamence-Holo #SM140
 `salamence-holo-star-promo-holo-sm140` · checked 2026-12-24 · https://alt.xyz/itm/ce5ab0e6-e2f5-4b49-a43a-e7fea4839a92/sold
@@ -125003,23 +125005,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-04 at $74
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Gengar/Mimikyu Gx #038
-`gengar-mimikyu-gx-japanese-tag-bolt-38` · checked 2026-12-24 · https://alt.xyz/itm/ca942e0b-1f05-4172-8772-4ed3d469ec19/sold
+`gengar-mimikyu-gx-japanese-tag-bolt-38` · checked 2026-12-25 · https://alt.xyz/itm/ca942e0b-1f05-4172-8772-4ed3d469ec19/sold, https://alt.xyz/itm/8947a62a-2c09-467a-9c1e-b8daec1894bd/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $350
-- **PSA 9**: 16 sales, newest 2026-12-22 at $85
-- **PSA 8**: 4 sales, newest 2026-12-17 at $74
-- **PSA 7**: 2 sales, newest 2026-12-16 at $64
-- **PSA 6**: 2 sales, newest 2026-12-19 at $68
-- **CGC 10**: 16 sales, newest 2026-12-20 at $81
-- **CGC 9.5**: 1 sale, newest 2026-11-24 at $103
-- **CGC 9**: 9 sales, newest 2026-12-17 at $84
-- **CGC 8.5**: 2 sales, newest 2026-12-01 at $100
-- **CGC 7**: 1 sale, newest 2026-10-18 at $77
-- **BGS 10**: 2 sales, newest 2026-09-28 at $498
-- **BGS 9.5**: 2 sales, newest 2026-10-01 at $239
-- **BGS 8.5**: 1 sale, newest 2026-11-29 at $174
-- **BBlack Label 10**: 1 sale, newest 2026-12-12 at $4,000
-- **CGC 7.5**: 1 sale, newest 2026-12-11 at $70
+- **PSA 10**: 13 sales, newest 2026-12-24 at $285
+- **PSA 9**: 15 sales, newest 2026-12-23 at $115
+- **PSA 8**: 14 sales, newest 2026-12-17 at $74
+- **PSA 7**: 16 sales, newest 2026-12-16 at $64
+- **PSA 6**: 15 sales, newest 2026-12-19 at $68
+- **PSA 5**: 7 sales, newest 2026-05-17 at $55
+- **PSA 3**: 1 sale, newest 2026-09-09 at $75
+- **CGC 10**: 16 sales, newest 2026-12-23 at $160
+- **CGC 9.5**: 16 sales, newest 2026-11-24 at $103
+- **CGC 9**: 16 sales, newest 2026-12-17 at $84
+- **CGC 8.5**: 14 sales, newest 2026-12-01 at $100
+- **CGC 8**: 7 sales, newest 2026-07-26 at $45
+- **CGC 7**: 4 sales, newest 2026-10-18 at $77
+- **BGS 10**: 15 sales, newest 2026-09-28 at $1,053
+- **BGS 9.5**: 16 sales, newest 2026-10-01 at $239
+- **BGS 9**: 3 sales, newest 2026-06-22 at $110
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $174
+- **BGS 8**: 1 sale, newest 2026-04-19 at $82
+- **BGS 7.5**: 1 sale, newest 2023-11-19 at $16
+- **BGS Black Label 10**: 6 sales, newest 2026-12-12 at $4,000
+- **CGC 5.5**: 1 sale, newest 2025-12-07 at $52
+- **CGC 6**: 1 sale, newest 2025-04-11 at $26
+- **CGC 7.5**: 6 sales, newest 2026-12-11 at $70
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $69
+- **CGC Pristine 10**: 13 sales, newest 2026-12-20 at $500
+- **SGC 10**: 1 sale, newest 2024-09-30 at $26
+- **SGC 8**: 1 sale, newest 2025-02-13 at $18
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Gengar/Mimikyu Gx #102
 `gengar-mimikyu-gx-japanese-tag-bolt-102` · checked 2026-12-24 · https://alt.xyz/itm/7e86a34e-ad08-4339-be5f-74c2420f6455/sold
