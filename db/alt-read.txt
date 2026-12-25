@@ -14963,3 +14963,5 @@ snivy-venusaur-gx-cosmic-eclipse-1 | ONEREAD-DONE | 2026-12-25 | replaced 14 sal
 jigglypuff-detective-pikachu-holo-14 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 23 grades
 excadrill-cosmic-eclipse-246 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 25 grades
 persian-gx-unbroken-bonds-227 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 17 grades
+munchlax-japanese-tag-team-gx-all-stars-114 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades
+lunala-solgaleo-gx-cosmic-eclipse-254 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 32 grades
