@@ -14911,3 +14911,5 @@ entei-star-promo-staff-prerelease-sm219 | ONEREAD-DONE | 2026-12-25 | replaced 7
 kangaskhan-sword-shield-star-darkness-ablaze-promo-prerelease-swsh038 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 14 grades
 darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-sm12a-215 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 21 grades
 blastoise-gx-unbroken-bonds-35 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 27 grades
+pikachu-zekrom-gx-japanese-tag-team-all-stars-41 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 27 grades
+caitlin-cynthia-cosmic-eclipse-228 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 31 grades

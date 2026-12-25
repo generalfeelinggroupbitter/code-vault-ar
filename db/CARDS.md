@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 626256 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 626510 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132549,13 +132549,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-12-12 at $330
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Ultra Rare Caitlin/Cynthia #228
-`caitlin-cynthia-cosmic-eclipse-228` · checked 2026-12-24 · https://alt.xyz/itm/066b2edb-bc73-4846-b551-ea5405625268/sold
+`caitlin-cynthia-cosmic-eclipse-228` · checked 2026-12-25 · https://alt.xyz/itm/066b2edb-bc73-4846-b551-ea5405625268/sold, https://alt.xyz/itm/aabd072e-e7c4-48b6-935d-3dcc4b6436a3/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-16 at $470
-- **PSA 9**: 4 sales, newest 2026-12-08 at $185
-- **PSA 8**: 1 sale, newest 2026-10-26 at $138
-- **CGC 10**: 1 sale, newest 2026-11-12 at $171
-- **CGC 9.5**: 1 sale, newest 2026-11-29 at $186
+- **PSA 10**: 16 sales, newest 2026-12-23 at $500
+- **PSA 9**: 16 sales, newest 2026-12-08 at $185
+- **PSA 8**: 15 sales, newest 2026-10-26 at $138
+- **PSA 7**: 4 sales, newest 2026-09-06 at $143
+- **PSA 6**: 4 sales, newest 2025-06-17 at $108
+- **PSA 2**: 1 sale, newest 2024-02-18 at $26
+- **PSA 1**: 1 sale, newest 2025-05-04 at $71
+- **CGC 10**: 14 sales, newest 2026-11-12 at $171
+- **CGC 9.5**: 3 sales, newest 2026-11-29 at $186
+- **CGC 9**: 7 sales, newest 2026-09-06 at $126
+- **CGC 8.5**: 3 sales, newest 2026-11-11 at $100
+- **CGC 8**: 2 sales, newest 2025-06-15 at $130
+- **CGC 7**: 1 sale, newest 2024-06-16 at $80
+- **BGS 10**: 1 sale, newest 2023-05-25 at $357
+- **BGS 9.5**: 9 sales, newest 2026-08-26 at $310
+- **BGS 8.5**: 2 sales, newest 2026-05-03 at $115
+- **CGC Authentic**: 2 sales, newest 2026-08-16 at $82
+- **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $405
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Ultra Rare Vileplume Gx #211
 `vileplume-gx-cosmic-eclipse-211` · checked 2026-12-25 · https://alt.xyz/itm/e0375484-1de4-45c6-9574-5e3edb64fa12/sold, https://alt.xyz/itm/9f65d4cd-a661-4def-aa46-c49b59397b35/sold
@@ -134303,11 +134316,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-21 at $397
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Pikachu/Zekrom Gx #041
-`pikachu-zekrom-gx-japanese-tag-team-all-stars-41` · checked 2026-12-24 · https://alt.xyz/itm/abc43c06-3869-4366-9f98-0445ddada20d/sold
+`pikachu-zekrom-gx-japanese-tag-team-all-stars-41` · checked 2026-12-25 · https://alt.xyz/itm/abc43c06-3869-4366-9f98-0445ddada20d/sold, https://alt.xyz/itm/ca3643cf-5671-4225-b481-3ce69d9acae3/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $133
-- **PSA 8**: 1 sale, newest 2026-11-22 at $276
-- **BGS 10**: 1 sale, newest 2026-11-13 at $499
+- **PSA 10**: 14 sales, newest 2026-12-22 at $75
+- **PSA 9**: 16 sales, newest 2026-12-22 at $40
+- **PSA 8**: 15 sales, newest 2026-11-22 at $276
+- **PSA 7**: 1 sale, newest 2026-12-18 at $20
+- **PSA 6**: 1 sale, newest 2022-01-23 at $19
+- **PSA 5**: 1 sale, newest 2026-11-28 at $22
+- **PSA 3**: 1 sale, newest 2026-09-16 at $19
+- **CGC 10**: 16 sales, newest 2026-12-20 at $34
+- **CGC 9.5**: 15 sales, newest 2026-10-15 at $32
+- **CGC 9**: 15 sales, newest 2026-11-24 at $30
+- **CGC 8.5**: 15 sales, newest 2026-11-08 at $10
+- **CGC 8**: 6 sales, newest 2026-11-08 at $17
+- **CGC 7**: 1 sale, newest 2026-06-11 at $27
+- **BGS 10**: 16 sales, newest 2026-12-05 at $110
+- **BGS 9.5**: 16 sales, newest 2026-12-09 at $52
+- **BGS 9**: 2 sales, newest 2026-06-21 at $88
+- **BGS Black Label 10**: 3 sales, newest 2026-01-14 at $1,300
+- **CGC 7.5**: 1 sale, newest 2026-06-01 at $30
+- **CGC Authentic**: 7 sales, newest 2026-06-03 at $43
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $50
+- **PSA Authentic**: 1 sale, newest 2024-09-08 at $528
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Pikachu/Zekrom Gx #221
 `pikachu-zekrom-gx-japanese-tag-team-all-stars-221` · checked 2026-12-25 · https://alt.xyz/itm/ab063534-3d18-4923-bae8-8be41b0d0174/sold, https://alt.xyz/itm/744eae52-0543-4d6a-8f88-b1f01da71dec/sold
