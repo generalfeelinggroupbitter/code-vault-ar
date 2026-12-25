@@ -14540,3 +14540,5 @@ greninja-gx-japanese-forbidden-light-20 | ONEREAD-DONE | 2026-12-25 | replaced 2
 deoxys-japanese-sky-splitting-charisma-42 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 13 grades
 swampert-japanese-sky-splitting-charisma-24 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 7 grades
 lugia-gx-starter-decks-purchase-campaign-japanese-card-game-p-promo-237 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 4 grades
+reshiram-holo-ultra-holo-17 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
+entei-super-burst-impact-holo-22 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 13 grades

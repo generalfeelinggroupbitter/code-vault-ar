@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600600 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600667 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126767,9 +126767,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-12 at $7
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Holo Entei #022
-`entei-super-burst-impact-holo-22` · checked 2026-12-24 · https://alt.xyz/itm/9f464e1f-9bbc-47ed-a15e-6161cd8554b1/sold
+`entei-super-burst-impact-holo-22` · checked 2026-12-25 · https://alt.xyz/itm/9f464e1f-9bbc-47ed-a15e-6161cd8554b1/sold, https://alt.xyz/itm/17ef9741-d8cd-4c89-a71a-94b6ac34f9c1/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-21 at $115
+- **PSA 10**: 14 sales, newest 2026-10-21 at $115
+- **PSA 9**: 4 sales, newest 2026-10-10 at $50
+- **PSA 7**: 1 sale, newest 2021-08-17 at $12
+- **CGC 10**: 16 sales, newest 2026-12-20 at $21
+- **CGC 9.5**: 3 sales, newest 2026-10-06 at $10
+- **CGC 9**: 3 sales, newest 2026-12-07 at $10
+- **CGC 8.5**: 2 sales, newest 2026-10-20 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-11-19 at $19
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Holo Celebi #015
 `celebi-japanese-super-burst-impact-holo-15` · checked 2026-12-25 · https://alt.xyz/itm/96c2470f-64a3-479e-a500-486bb7e73520/sold, https://alt.xyz/itm/118f8444-82a0-4934-9d06-a2e4086eeca9/sold
@@ -128793,9 +128800,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-11 at $31
 
 ## 2018 Ultra Pokémon Gx Shiny Reshiram-Holo #17
-`reshiram-holo-ultra-holo-17` · checked 2026-12-24 · https://alt.xyz/itm/bf09c843-0e98-4111-953d-060fa1b947b0/sold
+`reshiram-holo-ultra-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/bf09c843-0e98-4111-953d-060fa1b947b0/sold, https://alt.xyz/itm/8e14cfaf-5458-4c05-9a53-a91cc0d879a2/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $115
+- **PSA 10**: 11 sales, newest 2026-12-21 at $49
+- **PSA 9**: 3 sales, newest 2026-11-11 at $31
 
 ## 2018 Ultra Pokémon Gx Shiny Sableye #67
 `sableye-ultra-67` · checked 2026-12-25 · https://alt.xyz/itm/51ae3e6b-3666-4db8-94a1-a7773aafda5f/sold, https://alt.xyz/itm/14382566-4bf0-4587-97f3-9d2a9c1b4b28/sold
