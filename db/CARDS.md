@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639353 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639433 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130581,10 +130581,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-20 at $183
 
 ## 2019 Pokémon Japanese Sun & Moon Strength Expansion Pack Night Unison Gardevoir/Sylveon Gx #67
-`gardevoir-sylveon-gx-japanese-strength-expansion-pack-night-unison-67` · checked 2026-12-24 · https://alt.xyz/itm/61de6494-75be-4ed3-a5d7-f84f023e7c62/sold
+`gardevoir-sylveon-gx-japanese-strength-expansion-pack-night-unison-67` · checked 2026-12-25 · https://alt.xyz/itm/61de6494-75be-4ed3-a5d7-f84f023e7c62/sold, https://alt.xyz/itm/1acbd5e4-246e-4ea4-900a-24364f653a31/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-26 at $198
-- **PSA 9**: 1 sale, newest 2026-12-22 at $150
+- **PSA 10**: 16 sales, newest 2026-10-26 at $198
+- **PSA 9**: 13 sales, newest 2026-08-17 at $94
+- **PSA 8**: 3 sales, newest 2025-07-03 at $70
+- **CGC 10**: 3 sales, newest 2026-06-07 at $123
+- **CGC 9.5**: 1 sale, newest 2024-02-25 at $47
+- **CGC Pristine 10**: 5 sales, newest 2026-09-13 at $275
 
 ## 2019 Pokémon Japanese Sun & Moon Strength Expansion Pack Night Unison Quagsire #22
 `quagsire-japanese-strength-expansion-pack-night-unison-22` · checked 2026-12-24 · https://alt.xyz/itm/4e29672b-ca39-4443-851a-52d915213248/sold
@@ -132889,9 +132893,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-05-05 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Oricorio Gx #255
-`oricorio-gx-cosmic-eclipse-255` · checked 2026-12-24 · https://alt.xyz/itm/8f5dad54-e5dc-480a-b31b-05d7bf5b63f4/sold
+`oricorio-gx-cosmic-eclipse-255` · checked 2026-12-25 · https://alt.xyz/itm/8f5dad54-e5dc-480a-b31b-05d7bf5b63f4/sold, https://alt.xyz/itm/e4c0a2ea-f9d7-4905-b8c2-6f06b5845f88/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $180
+- **PSA 10**: 16 sales, newest 2026-12-20 at $180
+- **PSA 9**: 16 sales, newest 2026-12-19 at $23
+- **PSA 8**: 8 sales, newest 2026-03-07 at $20
+- **PSA 7**: 1 sale, newest 2026-06-24 at $23
+- **PSA 6**: 1 sale, newest 2022-03-11 at $17
+- **PSA 5**: 1 sale, newest 2025-08-31 at $10
+- **CGC 10**: 1 sale, newest 2026-05-26 at $40
+- **CGC 9.5**: 1 sale, newest 2026-01-18 at $17
+- **CGC 8.5**: 1 sale, newest 2025-11-02 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-10-10 at $150
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Pikachu #241
 `pikachu-cosmic-eclipse-241` · checked 2026-12-25 · https://alt.xyz/itm/d574c95e-2cb6-41e1-83cd-4b0abc5d74f6/sold, https://alt.xyz/itm/4dfc5c11-2594-441f-986d-f0ac8489e194/sold

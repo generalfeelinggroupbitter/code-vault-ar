@@ -15100,3 +15100,5 @@ piplup-japanese-dream-league-52 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales 
 eevee-japanese-371 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 10 grades
 eevee-japanese-promo-306 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
 psyduck-japanese-card-game-family-card-game-13 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
+gardevoir-sylveon-gx-japanese-strength-expansion-pack-night-unison-67 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
+oricorio-gx-cosmic-eclipse-255 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 20 grades
