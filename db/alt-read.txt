@@ -14532,3 +14532,5 @@ riolu-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-55 | ONEREAD-DONE | 
 metang-ultra-191 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades
 suicune-japanese-enhanced-expansion-pack-thunderclap-spark-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 11 grades
 groudon-japanese-sky-splitting-charisma-50 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 11 grades
+celebi-venusaur-gx-japanese-tag-bolt-1 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 32 grades
+mina-japanese-fairy-rise-56 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 18 grades

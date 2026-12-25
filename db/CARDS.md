@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600248 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600432 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124770,11 +124770,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-19 at $34
 
 ## 2018 Pokémon Sun and Moon Fairy Rise Japanese Mina #56
-`mina-japanese-fairy-rise-56` · checked 2026-12-24 · https://alt.xyz/itm/a80d41bd-df5d-47c1-8294-929a5ca8c0c2/sold
+`mina-japanese-fairy-rise-56` · checked 2026-12-25 · https://alt.xyz/itm/a80d41bd-df5d-47c1-8294-929a5ca8c0c2/sold, https://alt.xyz/itm/bea4d330-c11f-4133-aae1-285284e01c5c/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-07 at $90
-- **PSA 9**: 2 sales, newest 2026-10-25 at $98
-- **CGC 10**: 1 sale, newest 2026-11-15 at $53
+- **PSA 10**: 16 sales, newest 2026-12-07 at $90
+- **PSA 9**: 16 sales, newest 2026-10-25 at $98
+- **PSA 8**: 7 sales, newest 2025-12-07 at $52
+- **PSA 4**: 1 sale, newest 2022-08-14 at $8
+- **CGC 10**: 4 sales, newest 2026-11-15 at $53
+- **CGC 9**: 2 sales, newest 2026-11-04 at $40
+- **BGS 10**: 1 sale, newest 2025-03-28 at $120
+- **BGS 9.5**: 2 sales, newest 2024-08-14 at $70
+- **BGS 9**: 2 sales, newest 2026-05-04 at $50
+- **CGC Pristine 10**: 1 sale, newest 2025-01-28 at $141
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Dialga Gx #125
 `dialga-gx-forbidden-light-125` · checked 2026-12-25 · https://alt.xyz/itm/b15fe70b-8435-4f73-a48f-ca42839df5d3/sold, https://alt.xyz/itm/bba5f922-db33-4d8e-b361-c25573d63aab/sold
@@ -126920,11 +126927,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-02 at $77
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Celebi/Venusaur Gx #001
-`celebi-venusaur-gx-japanese-tag-bolt-1` · checked 2026-12-24 · https://alt.xyz/itm/58556b37-4d65-4018-81a9-fbd33f1e9ba1/sold
+`celebi-venusaur-gx-japanese-tag-bolt-1` · checked 2026-12-25 · https://alt.xyz/itm/58556b37-4d65-4018-81a9-fbd33f1e9ba1/sold, https://alt.xyz/itm/308d10b0-a3cc-47b1-b84b-4d62181da18e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $86
-- **PSA 9**: 1 sale, newest 2026-12-06 at $54
-- **CGC 10**: 1 sale, newest 2026-11-02 at $51
+- **PSA 10**: 13 sales, newest 2026-12-21 at $73
+- **PSA 9**: 13 sales, newest 2026-12-06 at $54
+- **PSA 8**: 12 sales, newest 2026-11-03 at $22
+- **PSA 7**: 6 sales, newest 2026-06-26 at $30
+- **PSA 6**: 1 sale, newest 2026-04-23 at $20
+- **CGC 10**: 16 sales, newest 2026-12-13 at $24
+- **CGC 9.5**: 11 sales, newest 2026-09-20 at $20
+- **CGC 9**: 16 sales, newest 2026-11-10 at $20
+- **CGC 8.5**: 16 sales, newest 2026-12-20 at $18
+- **CGC 8**: 8 sales, newest 2026-05-17 at $13
+- **BGS 10**: 4 sales, newest 2026-03-14 at $70
+- **BGS 9.5**: 13 sales, newest 2026-09-29 at $40
+- **BGS 9**: 1 sale, newest 2025-11-26 at $20
+- **CGC 4**: 1 sale, newest 2026-08-05 at $12
+- **CGC 4.5**: 1 sale, newest 2026-08-11 at $6
+- **CGC 5.5**: 1 sale, newest 2026-08-04 at $11
+- **CGC 6**: 1 sale, newest 2026-08-12 at $7
+- **CGC 6.5**: 4 sales, newest 2026-08-03 at $18
+- **CGC 7.5**: 5 sales, newest 2026-05-16 at $9
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $43
+- **PSA Authentic**: 1 sale, newest 2024-09-08 at $324
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Celebi/Venusaur Gx #110
 `celebi-venusaur-gx-japanese-tag-bolt-110` · checked 2026-12-25 · https://alt.xyz/itm/a70240c8-a3c0-4628-9d0e-fd3c2342d6ab/sold, https://alt.xyz/itm/6421a1e5-1fee-484c-ad95-5b192818d317/sold
