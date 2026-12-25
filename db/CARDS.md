@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591517 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591592 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124073,10 +124073,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-31 at $50
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Kingdra Gx #66
-`kingdra-gx-dragon-majesty-66` · checked 2026-12-24 · https://alt.xyz/itm/568c265b-804f-4014-a485-eee6bb49f78e/sold
+`kingdra-gx-dragon-majesty-66` · checked 2026-12-25 · https://alt.xyz/itm/568c265b-804f-4014-a485-eee6bb49f78e/sold, https://alt.xyz/itm/991549a4-17c3-44c0-bc71-cc318f9f6f63/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-06 at $192
-- **CGC 10**: 1 sale, newest 2026-10-09 at $50
+- **PSA 10**: 14 sales, newest 2026-12-06 at $192
+- **PSA 9**: 14 sales, newest 2026-10-11 at $30
+- **PSA 8**: 2 sales, newest 2026-12-02 at $18
+- **PSA 6**: 1 sale, newest 2021-09-09 at $10
+- **CGC 10**: 9 sales, newest 2026-12-06 at $43
+- **CGC 9.5**: 2 sales, newest 2026-09-02 at $38
+- **CGC 9**: 3 sales, newest 2026-11-08 at $13
+- **CGC 8.5**: 3 sales, newest 2026-08-30 at $9
+- **CGC Pristine 10**: 2 sales, newest 2026-12-15 at $153
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Reshiram Gx #11
 `reshiram-gx-dragon-majesty-11` · checked 2026-12-25 · https://alt.xyz/itm/6470e366-2f44-499e-b4ed-43ea4b278e2c/sold, https://alt.xyz/itm/9a4a8e0c-5918-43cc-bd6d-21f7739a96c2/sold
@@ -124278,11 +124285,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-06-24 at $22
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Dialga Gx #82
-`dialga-gx-forbidden-light-82` · checked 2026-12-24 · https://alt.xyz/itm/14e05475-f733-47b7-aa2e-4b75fc2683f9/sold
+`dialga-gx-forbidden-light-82` · checked 2026-12-25 · https://alt.xyz/itm/14e05475-f733-47b7-aa2e-4b75fc2683f9/sold, https://alt.xyz/itm/59321291-eb35-461b-b594-e491d2f1e5e2/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-09 at $313
-- **PSA 9**: 1 sale, newest 2026-09-30 at $65
-- **CGC 10**: 1 sale, newest 2026-10-06 at $90
+- **PSA 10**: 12 sales, newest 2026-12-09 at $313
+- **PSA 9**: 16 sales, newest 2026-09-30 at $65
+- **PSA 8**: 7 sales, newest 2026-12-21 at $45
+- **CGC 10**: 3 sales, newest 2026-10-06 at $90
+- **CGC 9**: 2 sales, newest 2026-10-10 at $20
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $10
+- **CGC 6.5**: 1 sale, newest 2026-03-22 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-08-30 at $150
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Greninja Gx #120
 `greninja-gx-forbidden-light-120` · checked 2026-12-25 · https://alt.xyz/itm/390e79c9-ff5a-4d5b-a0f7-ba9dee32fb15/sold, https://alt.xyz/itm/732af08f-c4ca-44ac-91f7-f3fa08ec63d6/sold
