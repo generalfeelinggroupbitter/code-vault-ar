@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 617296 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 617459 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130519,9 +130519,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-05 at $10
 
 ## 2019 Pokémon Sm Black Star Promo Flareon Gx Special Collection Eevee Gx #SM174
-`eevee-gx-star-promo-sm174` · checked 2026-12-24 · https://alt.xyz/itm/4de59ca6-1879-4091-b735-d7a5bd071095/sold
+`eevee-gx-star-promo-sm174` · checked 2026-12-25 · https://alt.xyz/itm/4de59ca6-1879-4091-b735-d7a5bd071095/sold, https://alt.xyz/itm/c5e1af07-2a50-4d0c-8ec6-e16a1705d6c9/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $1,000
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,000
+- **PSA 9**: 16 sales, newest 2026-11-21 at $75
+- **PSA 8**: 4 sales, newest 2026-11-15 at $39
+- **PSA 6**: 2 sales, newest 2023-07-05 at $11
+- **PSA 5**: 1 sale, newest 2023-07-09 at $17
+- **CGC 10**: 2 sales, newest 2026-01-13 at $52
+- **CGC 9.5**: 2 sales, newest 2026-09-24 at $75
+- **CGC 9**: 3 sales, newest 2026-10-04 at $17
+- **CGC 8.5**: 1 sale, newest 2025-12-12 at $55
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-08-02 at $222
 
 ## 2019 Pokémon Sm Black Star Promo Flareon Gx Special Collection Flareon Gx #SM171
 `flareon-gx-star-promo-sm171` · checked 2026-12-25 · https://alt.xyz/itm/4f6e34d5-befb-4a3f-a1f7-8fa2d489b729/sold, https://alt.xyz/itm/73fec1b9-1f12-44cf-a356-694336c21ba3/sold
@@ -134728,9 +134738,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-22 at $600
 
 ## 2019 Pokémon Sun and Moon Unified Minds '20 Yellow A Alternate Art Collection Jirachi Gx #79A
-`jirachi-gx-unified-minds-79` · checked 2026-12-24 · https://alt.xyz/itm/88462fcb-292b-49b4-b351-829dae638932/sold, https://alt.xyz/itm/871e7644-f1f2-4044-a7cd-a7abb9277ef6/sold
+`jirachi-gx-unified-minds-79` · checked 2026-12-25 · https://alt.xyz/itm/88462fcb-292b-49b4-b351-829dae638932/sold, https://alt.xyz/itm/871e7644-f1f2-4044-a7cd-a7abb9277ef6/sold, https://alt.xyz/itm/9c04de79-bf08-4e3d-9314-c27130b8d939/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $500
+- **PSA 10**: 15 sales, newest 2026-12-10 at $498
+- **PSA 9**: 13 sales, newest 2026-12-22 at $28
+- **PSA 8**: 14 sales, newest 2026-12-11 at $25
+- **PSA 7**: 14 sales, newest 2026-06-25 at $25
+- **PSA 6**: 2 sales, newest 2026-02-25 at $9
+- **PSA 5**: 1 sale, newest 2025-02-16 at $12
+- **CGC 10**: 16 sales, newest 2026-12-23 at $39
+- **CGC 9.5**: 7 sales, newest 2026-11-16 at $31
+- **CGC 9**: 16 sales, newest 2026-12-20 at $12
+- **CGC 8.5**: 16 sales, newest 2026-10-28 at $25
+- **CGC 8**: 4 sales, newest 2026-10-11 at $13
+- **BGS 9.5**: 4 sales, newest 2023-10-18 at $25
+- **CGC 7.5**: 1 sale, newest 2026-03-13 at $10
+- **CGC Pristine 10**: 8 sales, newest 2026-12-13 at $204
+- **SGC 10**: 2 sales, newest 2025-01-23 at $12
+- **SGC 4**: 1 sale, newest 2024-06-30 at $6
+- **SGC 9.5**: 2 sales, newest 2024-09-18 at $8
 
 ## 2019 Pokémon Sun and Moon Unified Minds Aerodactyl Gx #106
 `aerodactyl-gx-unified-minds-106` · checked 2026-12-24 · https://alt.xyz/itm/205d0698-10e6-4612-9cb9-ee187736f56c/sold

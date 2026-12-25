@@ -14792,3 +14792,5 @@ greens-exploration-japanese-tag-team-gx-all-stars-196 | ONEREAD-DONE | 2026-12-2
 eevee-gx-japanese-tag-team-all-stars-188 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 23 grades
 cleffa-igglybuff-togepi-gx-cosmic-eclipse-143 | ONEREAD-DONE | 2026-12-25 | replaced 51 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 36 grades
 jirachi-2019-world-championships-deck-fire-box-99 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
+eevee-gx-star-promo-sm174 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
+jirachi-gx-unified-minds-79 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 21 grades
