@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592659 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592719 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124397,10 +124397,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-16 at $70
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Greninja Gx #103
-`greninja-gx-japanese-forbidden-light-103` · checked 2026-12-24 · https://alt.xyz/itm/b28698e4-24fd-4936-9198-828cd1f9464b/sold
+`greninja-gx-japanese-forbidden-light-103` · checked 2026-12-25 · https://alt.xyz/itm/b28698e4-24fd-4936-9198-828cd1f9464b/sold, https://alt.xyz/itm/44ca5d89-2b46-4d80-9a37-8f9c2adeeef2/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $355
-- **PSA 9**: 2 sales, newest 2026-11-15 at $125
+- **PSA 10**: 16 sales, newest 2026-09-28 at $355
+- **PSA 9**: 11 sales, newest 2026-11-15 at $125
+- **PSA 8**: 2 sales, newest 2025-02-18 at $32
+- **PSA 3**: 1 sale, newest 2026-09-04 at $22
+- **CGC 10**: 2 sales, newest 2026-04-17 at $100
+- **CGC 9**: 3 sales, newest 2026-06-18 at $88
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Greninja Gx #20
 `greninja-gx-japanese-forbidden-light-20` · checked 2026-12-24 · https://alt.xyz/itm/27609a5a-ae90-4653-b03d-7abf00145d57/sold
@@ -126201,10 +126205,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $690
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Brooklet Hill #118
-`brooklet-hill-japanese-tag-bolt-118` · checked 2026-12-24 · https://alt.xyz/itm/657a4d64-9345-4aa4-9bd5-c8e56d86038b/sold
+`brooklet-hill-japanese-tag-bolt-118` · checked 2026-12-25 · https://alt.xyz/itm/657a4d64-9345-4aa4-9bd5-c8e56d86038b/sold, https://alt.xyz/itm/d8e01313-8562-4d0b-ad11-865c7dc3b4c9/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $359
-- **PSA 9**: 1 sale, newest 2026-11-17 at $53
+- **PSA 10**: 15 sales, newest 2026-11-05 at $359
+- **PSA 9**: 6 sales, newest 2026-11-17 at $53
+- **PSA 8**: 2 sales, newest 2026-03-15 at $7
+- **CGC 10**: 3 sales, newest 2026-06-06 at $72
+- **CGC 9**: 1 sale, newest 2025-08-10 at $11
+- **BGS 9.5**: 2 sales, newest 2024-08-25 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-07-02 at $77
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Celebi/Venusaur Gx #001
 `celebi-venusaur-gx-japanese-tag-bolt-1` · checked 2026-12-24 · https://alt.xyz/itm/58556b37-4d65-4018-81a9-fbd33f1e9ba1/sold
