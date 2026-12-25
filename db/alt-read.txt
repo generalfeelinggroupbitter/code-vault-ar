@@ -14721,3 +14721,5 @@ pikachu-star-fall-collector-chest-promo-sm227 | ONEREAD-DONE | 2026-12-25 | repl
 pikachu-cosmic-eclipse-reverse-holo-66 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 21 grades
 charizard-reshiram-gx-japanese-tag-team-all-stars-16 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 208 from Alt; pop 31 grades
 pikachu-star-eevee-gx-special-collection-promo-holo-sm234 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 29 grades
+pikachu-unbroken-bonds-reverse-holo-54 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 15 grades
+spare-card-japanese-old-maid | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 29 grades

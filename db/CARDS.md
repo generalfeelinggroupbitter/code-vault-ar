@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 612733 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 612939 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130385,11 +130385,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $280
 
 ## 2019 Pokémon Old Maid Japanese Spare Card
-`spare-card-japanese-old-maid` · checked 2026-12-24 · https://alt.xyz/itm/f77b931d-168d-434b-a580-f992cd32a946/sold
+`spare-card-japanese-old-maid` · checked 2026-12-25 · https://alt.xyz/itm/f77b931d-168d-434b-a580-f992cd32a946/sold, https://alt.xyz/itm/aa5de530-36c0-41b4-8543-0c09e14590e6/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $140
-- **PSA 9**: 1 sale, newest 2026-11-06 at $492
-- **CGC 10**: 1 sale, newest 2026-11-15 at $159
+- **PSA 10**: 16 sales, newest 2026-12-24 at $52
+- **PSA 9**: 16 sales, newest 2026-11-30 at $30
+- **PSA 8**: 4 sales, newest 2026-06-28 at $200
+- **PSA 7**: 2 sales, newest 2025-08-02 at $1,783
+- **PSA 6**: 1 sale, newest 2025-10-25 at $103
+- **PSA 5**: 1 sale, newest 2025-07-03 at $91
+- **CGC 10**: 15 sales, newest 2026-12-14 at $26
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $8
+- **CGC 9**: 16 sales, newest 2026-12-09 at $109
+- **CGC 8.5**: 15 sales, newest 2026-11-29 at $7
+- **CGC 8**: 6 sales, newest 2026-11-29 at $6
+- **CGC 7**: 2 sales, newest 2026-10-03 at $3
+- **BGS 9.5**: 4 sales, newest 2023-10-29 at $7
+- **CGC 7.5**: 3 sales, newest 2026-08-16 at $6
+- **CGC Authentic**: 3 sales, newest 2026-10-23 at $123
+- **CGC Pristine 10**: 16 sales, newest 2026-12-23 at $83
+- **PSA Authentic**: 16 sales, newest 2026-12-15 at $91
 
 ## 2019 Pokémon Old Maid Japanese Squirtle
 `squirtle-japanese-old-maid` · checked 2026-12-24 · https://alt.xyz/itm/b6aeecd5-a4d4-4417-8c37-74c0a2f1f568/sold
@@ -134048,10 +134062,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-26 at $239
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Pikachu #54
-`pikachu-unbroken-bonds-reverse-holo-54` · checked 2026-12-24 · https://alt.xyz/itm/c7dc7316-c8a9-477e-8ddd-3b4ff8774e89/sold
+`pikachu-unbroken-bonds-reverse-holo-54` · checked 2026-12-25 · https://alt.xyz/itm/c7dc7316-c8a9-477e-8ddd-3b4ff8774e89/sold, https://alt.xyz/itm/54435d49-297c-4527-898e-92cc8488b7d9/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $1,825
-- **PSA 9**: 1 sale, newest 2026-11-08 at $133
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,825
+- **PSA 9**: 16 sales, newest 2026-11-08 at $133
+- **PSA 8**: 7 sales, newest 2026-12-15 at $105
+- **PSA 7**: 3 sales, newest 2026-09-14 at $30
+- **CGC 10**: 5 sales, newest 2026-11-06 at $107
+- **CGC 9**: 7 sales, newest 2026-11-16 at $16
+- **CGC 8.5**: 3 sales, newest 2026-08-11 at $30
+- **CGC 8**: 6 sales, newest 2026-12-20 at $8
+- **CGC 7**: 1 sale, newest 2026-05-15 at $12
+- **CGC 6.5**: 2 sales, newest 2026-09-27 at $7
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $15
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Porygon #154
 `porygon-unbroken-bonds-reverse-holo-154` · checked 2026-12-24 · https://alt.xyz/itm/cd7a425d-343a-44f9-9d64-a99f386fdff3/sold
