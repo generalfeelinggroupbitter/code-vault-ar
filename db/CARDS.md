@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 604530 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 604625 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130468,10 +130468,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-07 at $375
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds Blastoise-Gx Premium Collection Squirtle #33
-`squirtle-unbroken-bonds-33` · checked 2026-12-24 · https://alt.xyz/itm/31d94b09-9dd9-499f-82a9-e80e19118d8a/sold, https://alt.xyz/itm/362f0f4f-c016-4539-87ff-0832504aa077/sold
+`squirtle-unbroken-bonds-33` · checked 2026-12-25 · https://alt.xyz/itm/31d94b09-9dd9-499f-82a9-e80e19118d8a/sold, https://alt.xyz/itm/362f0f4f-c016-4539-87ff-0832504aa077/sold, https://alt.xyz/itm/41fc2422-80e5-445a-9f76-4243aa829678/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $6,300
-- **PSA 9**: 1 sale, newest 2026-11-01 at $255
+- **PSA 10**: 16 sales, newest 2026-11-15 at $6,300
+- **PSA 9**: 15 sales, newest 2026-11-01 at $255
+- **PSA 8**: 15 sales, newest 2026-11-21 at $36
+- **PSA 7**: 6 sales, newest 2026-12-23 at $70
+- **PSA 5**: 3 sales, newest 2026-12-17 at $12
+- **CGC 10**: 3 sales, newest 2025-12-09 at $35
+- **CGC 9.5**: 1 sale, newest 2024-10-06 at $11
+- **CGC 9**: 2 sales, newest 2026-10-16 at $40
+- **CGC 8.5**: 1 sale, newest 2024-08-04 at $2
+- **CGC 8**: 1 sale, newest 2026-08-23 at $10
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $8
+- **CGC Authentic**: 3 sales, newest 2026-08-21 at $5
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds League Battle Deck Volcanion Holo #25
 `volcanion-holo-unbroken-bonds-holo-25` · checked 2026-12-24 · https://alt.xyz/itm/ec36a433-4028-49a6-ac9c-c05593462ed4/sold
@@ -131870,12 +131880,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-02 at $211
 
 ## 2019 Pokémon Sun and Moon Limited Collection Master Battle Set Japanese Pikachu #400
-`pikachu-japanese-limited-collection-master-battle-set-400` · checked 2026-12-24 · https://alt.xyz/itm/8eeb01b0-3a4f-4235-95ba-b5b1b42e4d70/sold
+`pikachu-japanese-limited-collection-master-battle-set-400` · checked 2026-12-25 · https://alt.xyz/itm/8eeb01b0-3a4f-4235-95ba-b5b1b42e4d70/sold, https://alt.xyz/itm/b10d919b-7085-466d-b81e-c535e828b8b9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $3,500
-- **PSA 9**: 1 sale, newest 2026-12-22 at $1,900
-- **BGS 10**: 1 sale, newest 2026-11-19 at $3,240
-- **BBlack Label 10**: 1 sale, newest 2026-10-08 at $23,400
+- **PSA 10**: 16 sales, newest 2026-12-23 at $3,450
+- **PSA 9**: 14 sales, newest 2026-12-22 at $1,900
+- **PSA 8**: 1 sale, newest 2025-05-25 at $1,470
+- **PSA 6**: 1 sale, newest 2026-05-14 at $740
+- **PSA 3**: 1 sale, newest 2025-09-14 at $1,113
+- **CGC 8.5**: 1 sale, newest 2025-09-23 at $620
+- **BGS 10**: 3 sales, newest 2026-11-19 at $3,240
+- **BGS Black Label 10**: 5 sales, newest 2026-10-08 at $23,400
+- **CGC Authentic**: 1 sale, newest 2025-12-28 at $870
+- **CGC Pristine 10**: 7 sales, newest 2026-11-29 at $2,882
+- **PSA Authentic**: 1 sale, newest 2026-11-04 at $2,325
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite Gx #103
 `dragonite-gx-japanese-miracle-twin-103` · checked 2026-12-24 · https://alt.xyz/itm/0cb8696b-ec69-4840-a591-639d94d5da07/sold
