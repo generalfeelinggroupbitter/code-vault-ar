@@ -14840,3 +14840,5 @@ darkrai-japanese-tag-team-gx-all-stars-77 | ONEREAD-DONE | 2026-12-25 | replaced
 greninja-detective-pikachu-holo-9 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 23 grades
 butterfree-hidden-fates-reverse-holo-3 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 4 grades
 blastoise-piplup-gx-japanese-remix-bout-70 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 23 grades
+zapdos-star-promo-staff-prerelease-sm159 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 16 grades
+mew-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 25 grades

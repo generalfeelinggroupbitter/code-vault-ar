@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 621640 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 621856 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130465,9 +130465,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-24 at $52
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Mew
-`mew-japanese-playing-cards-old-maid` · checked 2026-12-24 · https://alt.xyz/itm/c5d8c8ad-5667-48b2-ac05-3c929ae444f6/sold
+`mew-japanese-playing-cards-old-maid` · checked 2026-12-25 · https://alt.xyz/itm/c5d8c8ad-5667-48b2-ac05-3c929ae444f6/sold, https://alt.xyz/itm/0edd6c61-8f26-40ad-ab35-f43740c21b7c/sold
 
-- **BBlack Label 10**: 3 sales, newest 2026-11-14 at $400
+- **PSA 10**: 14 sales, newest 2026-12-23 at $44
+- **PSA 9**: 16 sales, newest 2026-12-16 at $23
+- **PSA 8**: 6 sales, newest 2025-12-21 at $9
+- **PSA 7**: 1 sale, newest 2025-08-27 at $14
+- **PSA 6**: 1 sale, newest 2025-08-10 at $14
+- **CGC 10**: 14 sales, newest 2026-12-22 at $42
+- **CGC 9.5**: 15 sales, newest 2026-10-25 at $7
+- **CGC 9**: 15 sales, newest 2026-12-06 at $11
+- **CGC 8.5**: 7 sales, newest 2026-11-23 at $9
+- **CGC 8**: 4 sales, newest 2026-09-18 at $15
+- **CGC 7**: 2 sales, newest 2026-10-04 at $8
+- **BGS 10**: 15 sales, newest 2026-12-25 at $51
+- **BGS 9.5**: 15 sales, newest 2026-12-19 at $29
+- **BGS 9**: 4 sales, newest 2025-07-28 at $9
+- **BGS 8.5**: 4 sales, newest 2025-05-22 at $11
+- **BGS Black Label 10**: 7 sales, newest 2026-11-14 at $400
+- **CGC 6.5**: 2 sales, newest 2026-09-18 at $6
+- **CGC 7.5**: 3 sales, newest 2026-10-04 at $10
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-24 at $25
 
 ## 2019 Pokémon Promo Corocoro Ichiban Japanese Holo Snorlax #156SP
 `snorlax-japanese-corocoro-ichiban-promo-holo-156` · checked 2026-12-24 · https://alt.xyz/itm/4ede3b7c-969f-4376-ba25-faab98699671/sold
@@ -131448,10 +131467,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-15 at $223
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Staff Zapdos #SM159
-`zapdos-star-promo-staff-prerelease-sm159` · checked 2026-12-24 · https://alt.xyz/itm/ca1d2f8e-010f-4080-b0bc-95f9fa47840c/sold
+`zapdos-star-promo-staff-prerelease-sm159` · checked 2026-12-25 · https://alt.xyz/itm/ca1d2f8e-010f-4080-b0bc-95f9fa47840c/sold, https://alt.xyz/itm/4fae2a7f-c2e5-4d76-befc-0fdf54271486/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-06 at $750
-- **PSA 8**: 1 sale, newest 2026-12-15 at $400
+- **PSA 10**: 12 sales, newest 2026-06-06 at $1,897
+- **PSA 9**: 14 sales, newest 2026-11-06 at $750
+- **PSA 8**: 16 sales, newest 2026-12-15 at $400
+- **PSA 7**: 2 sales, newest 2026-07-21 at $228
+- **PSA 6**: 4 sales, newest 2026-09-06 at $400
+- **CGC 9**: 1 sale, newest 2025-12-14 at $82
+- **CGC 8.5**: 1 sale, newest 2026-05-23 at $235
+- **BGS 9**: 5 sales, newest 2026-08-24 at $300
+- **BGS 8.5**: 3 sales, newest 2024-02-04 at $93
+- **BGS 6.5**: 1 sale, newest 2023-12-09 at $20
+- **CGC Authentic**: 3 sales, newest 2025-05-11 at $65
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Single Pack Blister Holo Pikachu #SM162
 `pikachu-star-team-up-promo-holo-sm162` · checked 2026-12-25 · https://alt.xyz/itm/eba665f5-0be9-4c6b-ba00-220ef94dc593/sold, https://alt.xyz/itm/2bb9167b-284f-4a41-bc62-f895a3ed0b9d/sold
