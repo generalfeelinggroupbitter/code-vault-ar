@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 624241 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 624314 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134265,9 +134265,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-17 at $225
 
 ## 2019 Pokémon Sun and Moon Team Up Cobalion Gx #168
-`cobalion-gx-team-up-168` · checked 2026-12-24 · https://alt.xyz/itm/dfcefbff-1c7f-4faf-a690-442343e619a0/sold
+`cobalion-gx-team-up-168` · checked 2026-12-25 · https://alt.xyz/itm/dfcefbff-1c7f-4faf-a690-442343e619a0/sold, https://alt.xyz/itm/7a84b84f-1c5e-4751-9449-7ab2ce869f5e/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-12 at $600
+- **PSA 10**: 16 sales, newest 2026-11-12 at $600
+- **PSA 9**: 16 sales, newest 2026-10-17 at $35
+- **PSA 8**: 5 sales, newest 2026-07-14 at $35
+- **PSA 7**: 1 sale, newest 2023-06-11 at $10
+- **PSA 6**: 1 sale, newest 2024-05-05 at $11
+- **CGC 10**: 1 sale, newest 2024-07-18 at $20
+- **CGC 9**: 5 sales, newest 2026-11-19 at $11
+- **BGS 10**: 2 sales, newest 2025-05-08 at $80
 
 ## 2019 Pokémon Sun and Moon Team Up Cosmos Holo Dragonite #119
 `dragonite-team-up-cosmos-holo-119` · checked 2026-12-25 · https://alt.xyz/itm/8e4e08f4-95b6-4607-8b6d-a6bf0df83ab7/sold, https://alt.xyz/itm/16ae4f8e-8b0f-46e3-9bf6-4c715338e2b1/sold
@@ -135575,9 +135582,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-20 at $228
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Venomoth Gx #216
-`venomoth-gx-unbroken-bonds-216` · checked 2026-12-24 · https://alt.xyz/itm/3e8de7ad-c942-4461-a390-30ae4db02feb/sold
+`venomoth-gx-unbroken-bonds-216` · checked 2026-12-25 · https://alt.xyz/itm/3e8de7ad-c942-4461-a390-30ae4db02feb/sold, https://alt.xyz/itm/fcf6eba6-1a24-4700-88ba-b58d88489f54/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-22 at $600
+- **PSA 10**: 16 sales, newest 2026-12-22 at $600
+- **PSA 9**: 16 sales, newest 2026-11-02 at $45
+- **PSA 8**: 4 sales, newest 2025-09-02 at $15
+- **PSA 5**: 1 sale, newest 2026-08-01 at $48
+- **CGC 10**: 2 sales, newest 2026-11-01 at $34
+- **CGC 9**: 1 sale, newest 2026-05-01 at $10
+- **CGC 7.5**: 1 sale, newest 2024-07-14 at $16
 
 ## 2019 Pokémon Sun and Moon Unified Minds '20 Yellow A Alternate Art Collection Jirachi Gx #79A
 `jirachi-gx-unified-minds-79` · checked 2026-12-25 · https://alt.xyz/itm/88462fcb-292b-49b4-b351-829dae638932/sold, https://alt.xyz/itm/871e7644-f1f2-4044-a7cd-a7abb9277ef6/sold, https://alt.xyz/itm/9c04de79-bf08-4e3d-9314-c27130b8d939/sold
