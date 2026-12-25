@@ -14171,3 +14171,5 @@ moltres-lost-thunder-cracked-ice-holo-38 | ONEREAD-DONE | 2026-12-25 | replaced 
 mimikyu-gx-lost-thunder-149 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
 tyranitar-gx-lost-thunder-203 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 25 grades
 lycanroc-star-promo-staff-prerelease-sm118 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
+greninja-gx-forbidden-light-120 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades
+mimikyu-daiichi-pan-december-2018-promotion-294 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 15 grades

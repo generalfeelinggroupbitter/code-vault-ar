@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585035 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585112 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123498,12 +123498,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-27 at $105
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Mimikyu #294SMP
-`mimikyu-daiichi-pan-december-2018-promotion-294` · checked 2026-12-24 · https://alt.xyz/itm/e47bb366-bb79-431f-a7ce-f35917f9db7d/sold
+`mimikyu-daiichi-pan-december-2018-promotion-294` · checked 2026-12-25 · https://alt.xyz/itm/e47bb366-bb79-431f-a7ce-f35917f9db7d/sold, https://alt.xyz/itm/0c8f13f7-4074-4b55-8497-dc1f3fbc7a70/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $510
-- **PSA 9**: 1 sale, newest 2026-09-26 at $125
+- **PSA 10**: 16 sales, newest 2026-12-13 at $510
+- **PSA 9**: 15 sales, newest 2026-09-26 at $125
+- **PSA 8**: 3 sales, newest 2023-11-21 at $17
+- **PSA 7**: 6 sales, newest 2026-02-08 at $48
+- **PSA 6**: 4 sales, newest 2025-05-04 at $16
+- **PSA 5**: 1 sale, newest 2025-03-26 at $13
+- **PSA 3**: 1 sale, newest 2022-08-25 at $16
+- **CGC 10**: 1 sale, newest 2025-02-11 at $32
 - **CGC 9.5**: 1 sale, newest 2026-10-01 at $189
 - **CGC 9**: 2 sales, newest 2026-10-07 at $149
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $47
+- **CGC 6.5**: 1 sale, newest 2025-10-12 at $12
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Pikachu #291SMP
 `pikachu-daiichi-pan-december-2018-promotion-291` · checked 2026-12-24 · https://alt.xyz/itm/0491260b-8148-4844-82f4-3f60f9ec5ac9/sold
@@ -123809,16 +123817,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-06 at $90
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Greninja Gx #120
-`greninja-gx-forbidden-light-120` · checked 2026-12-24 · https://alt.xyz/itm/390e79c9-ff5a-4d5b-a0f7-ba9dee32fb15/sold
+`greninja-gx-forbidden-light-120` · checked 2026-12-25 · https://alt.xyz/itm/390e79c9-ff5a-4d5b-a0f7-ba9dee32fb15/sold, https://alt.xyz/itm/732af08f-c4ca-44ac-91f7-f3fa08ec63d6/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-15 at $710
-- **PSA 9**: 9 sales, newest 2026-12-07 at $190
-- **PSA 8**: 1 sale, newest 2026-12-10 at $53
+- **PSA 10**: 15 sales, newest 2026-11-15 at $710
+- **PSA 9**: 16 sales, newest 2026-12-07 at $190
+- **PSA 8**: 10 sales, newest 2026-12-10 at $53
+- **PSA 7**: 3 sales, newest 2026-07-06 at $35
+- **PSA 6**: 1 sale, newest 2026-10-01 at $36
 - **PSA 1**: 1 sale, newest 2026-10-12 at $80
-- **CGC 10**: 2 sales, newest 2026-10-09 at $199
+- **CGC 10**: 7 sales, newest 2026-10-09 at $199
+- **CGC 9.5**: 1 sale, newest 2025-02-21 at $27
 - **CGC 9**: 1 sale, newest 2026-11-06 at $90
+- **CGC 8**: 3 sales, newest 2026-07-05 at $46
 - **BGS 9.5**: 1 sale, newest 2026-09-28 at $131
-- **SGC 10**: 1 sale, newest 2026-10-18 at $178
+- **BGS 9**: 1 sale, newest 2025-12-24 at $21
+- **CGC Authentic**: 1 sale, newest 2026-04-07 at $45
+- **PSA 8.5**: 1 sale, newest 2025-12-20 at $34
+- **SGC 10**: 3 sales, newest 2026-10-18 at $178
+- **SGC 9**: 1 sale, newest 2025-02-07 at $27
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Holo Arceus #96
 `arceus-forbidden-light-holo-96` · checked 2026-12-25 · https://alt.xyz/itm/9ec1afbd-5f54-4722-b7d5-1eb128aea317/sold, https://alt.xyz/itm/f3768175-8fe1-4dd8-9485-932bea17ef78/sold
