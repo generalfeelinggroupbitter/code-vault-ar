@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585855 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585949 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123505,11 +123505,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-16 at $200
 
 ## 2018 Pokémon Sun and Moon Championship Point Reward Player's Ceremony #398SMP
-`players-ceremony-championship-point-reward-398` · checked 2026-12-24 · https://alt.xyz/itm/19a7a3e9-8d2f-4ab9-aa39-895f3a523cba/sold
+`players-ceremony-championship-point-reward-398` · checked 2026-12-25 · https://alt.xyz/itm/19a7a3e9-8d2f-4ab9-aa39-895f3a523cba/sold, https://alt.xyz/itm/7c277f25-9fa6-4397-9b5d-c82c561c9e45/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $930
-- **PSA 9**: 1 sale, newest 2026-10-16 at $535
-- **PSA 8**: 1 sale, newest 2026-11-24 at $465
+- **PSA 10**: 15 sales, newest 2026-11-08 at $930
+- **PSA 9**: 13 sales, newest 2026-10-16 at $535
+- **PSA 8**: 8 sales, newest 2026-11-24 at $465
+- **PSA 7**: 2 sales, newest 2026-05-24 at $252
+- **PSA 6**: 1 sale, newest 2023-01-05 at $200
+- **PSA 5**: 1 sale, newest 2023-08-31 at $250
+- **CGC 9**: 1 sale, newest 2024-08-20 at $399
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Alolan Vulpix #293SMP
 `alolan-vulpix-daiichi-pan-december-2018-promotion-293` · checked 2026-12-24 · https://alt.xyz/itm/00704e00-4e2e-47e8-a6ad-e92d19b1e2b5/sold
@@ -123655,11 +123659,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2025-09-25 at $11
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Gyarados #20
-`gyarados-dragon-majesty-holo-20` · checked 2026-12-24 · https://alt.xyz/itm/67c7ef81-6941-4222-9521-9507182b8524/sold
+`gyarados-dragon-majesty-holo-20` · checked 2026-12-25 · https://alt.xyz/itm/67c7ef81-6941-4222-9521-9507182b8524/sold, https://alt.xyz/itm/88f56653-5717-46d6-92eb-b803ecd58afa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $1,088
-- **PSA 9**: 5 sales, newest 2026-11-27 at $105
-- **BGS 8.5**: 1 sale, newest 2026-11-04 at $51
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,088
+- **PSA 9**: 15 sales, newest 2026-11-27 at $105
+- **PSA 8**: 9 sales, newest 2026-10-04 at $44
+- **PSA 7**: 1 sale, newest 2026-10-30 at $40
+- **PSA 6**: 1 sale, newest 2026-10-11 at $39
+- **CGC 10**: 6 sales, newest 2026-08-19 at $46
+- **CGC 9.5**: 2 sales, newest 2026-11-15 at $19
+- **CGC 9**: 6 sales, newest 2026-08-11 at $14
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $14
+- **CGC 8**: 1 sale, newest 2026-11-15 at $10
+- **BGS 9**: 2 sales, newest 2022-10-24 at $13
+- **BGS 8.5**: 2 sales, newest 2026-11-04 at $51
+- **CGC Authentic**: 1 sale, newest 2025-12-28 at $6
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Lance #61
 `lance-dragon-majesty-holo-61` · checked 2026-12-24 · https://alt.xyz/itm/43b48eaf-754c-4cdb-95c5-d8a0f267d075/sold
