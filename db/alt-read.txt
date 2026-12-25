@@ -14945,3 +14945,5 @@ jigglypuff-gx-mega-lopunny-cosmic-eclipse-261 | ONEREAD-DONE | 2026-12-25 | repl
 gallade-cosmic-eclipse-244 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 25 grades
 lucario-melmetal-gx-unbroken-bonds-203 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 25 grades
 lunala-solgaleo-gx-cosmic-eclipse-75 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 1 from Alt
+mewtwo-gx-detective-pikachu-special-jumbo-card-pack-version-smp | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 8 grades
+jigglypuff-gx-mega-lopunny-cosmic-eclipse-225 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 1 from Alt

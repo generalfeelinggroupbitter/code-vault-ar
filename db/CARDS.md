@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628422 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628425 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132102,9 +132102,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-11-27 at $32
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Jigglypuff Gx/Mega Lopunny #225
-`jigglypuff-gx-mega-lopunny-cosmic-eclipse-225` · checked 2026-12-24 · https://alt.xyz/itm/503e896d-209d-4728-ac16-d52d246dc449/sold
+`jigglypuff-gx-mega-lopunny-cosmic-eclipse-225` · checked 2026-12-25 · https://alt.xyz/itm/503e896d-209d-4728-ac16-d52d246dc449/sold, https://alt.xyz/itm/bc816f26-acea-4a8a-a29d-7b6e5c1f5c62/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-15 at $325
+- **SGC 10**: 1 sale, newest 2025-03-06 at $70
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Jigglypuff Gx/Mega Lopunny #226
 `jigglypuff-gx-mega-lopunny-cosmic-eclipse-226` · checked 2026-12-25 · https://alt.xyz/itm/90f0dd83-c989-40a3-8af2-e262e1e7d506/sold, https://alt.xyz/itm/c85455bd-d862-4266-992d-d9bb68e17ee9/sold
@@ -132918,9 +132918,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-25 at $674
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Special Jumbo Card Pack Mewtwo-Gx Version Mewtwo Gx #SMP
-`mewtwo-gx-detective-pikachu-special-jumbo-card-pack-version-smp` · checked 2026-12-24 · https://alt.xyz/itm/ae0630b8-15dc-41a5-af86-e4cdbd1abf49/sold
+`mewtwo-gx-detective-pikachu-special-jumbo-card-pack-version-smp` · checked 2026-12-25 · https://alt.xyz/itm/ae0630b8-15dc-41a5-af86-e4cdbd1abf49/sold, https://alt.xyz/itm/537735ad-69be-45ae-92d4-7c1c8b3831a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-21 at $202
+- **PSA 10**: 9 sales, newest 2026-12-24 at $255
+- **PSA 8**: 2 sales, newest 2026-07-11 at $109
 
 ## 2019 Pokémon Sun and Moon Double Blaze Hyper Japanese Charizard Gx/Reshiram #108
 `charizard-gx-reshiram-japanese-double-blaze-hyper-108` · checked 2026-12-24 · https://alt.xyz/itm/a84a0a51-898a-464c-8748-a864ae81221d/sold
