@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 615655 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 615825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130997,9 +130997,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-06-11 at $9
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Jolteon Gx Special Collection Jolteon Gx #SM173
-`jolteon-gx-star-special-collection-promo-sm173` · checked 2026-12-24 · https://alt.xyz/itm/21929583-e3be-45c3-8dce-9d4c5eb36eb5/sold
+`jolteon-gx-star-special-collection-promo-sm173` · checked 2026-12-25 · https://alt.xyz/itm/21929583-e3be-45c3-8dce-9d4c5eb36eb5/sold, https://alt.xyz/itm/40c33301-de5f-4b19-96b6-843a36e83699/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-22 at $1,100
+- **PSA 10**: 16 sales, newest 2026-12-22 at $1,100
+- **PSA 9**: 15 sales, newest 2026-12-07 at $43
+- **PSA 8**: 16 sales, newest 2026-12-22 at $33
+- **PSA 7**: 9 sales, newest 2026-12-13 at $11
+- **PSA 6**: 6 sales, newest 2026-08-16 at $19
+- **PSA 5**: 1 sale, newest 2026-09-30 at $13
+- **PSA 4**: 1 sale, newest 2025-10-14 at $21
+- **CGC 10**: 11 sales, newest 2026-11-10 at $37
+- **CGC 9.5**: 2 sales, newest 2026-02-11 at $35
+- **CGC 9**: 9 sales, newest 2026-10-12 at $28
+- **CGC 8.5**: 6 sales, newest 2026-11-20 at $11
+- **CGC 8**: 4 sales, newest 2026-02-24 at $9
+- **CGC 7**: 1 sale, newest 2024-07-29 at $11
+- **CGC 6**: 1 sale, newest 2026-10-04 at $7
+- **CGC 6.5**: 2 sales, newest 2025-05-11 at $10
+- **CGC 7.5**: 2 sales, newest 2026-10-06 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-11-09 at $133
+- **SGC 8.5**: 1 sale, newest 2026-07-19 at $25
+- **SGC 9**: 1 sale, newest 2025-11-02 at $13
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Pikachu and Eevee Gx Special Collection Holo Pikachu #SM234
 `pikachu-star-eevee-gx-special-collection-promo-holo-sm234` · checked 2026-12-25 · https://alt.xyz/itm/ccb7a981-6337-4089-9a37-3195a532c659/sold, https://alt.xyz/itm/dfb8b390-f1f6-43dd-a6b6-0b296e772773/sold
@@ -132390,12 +132408,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-12 at $220
 
 ## 2019 Pokémon Sun and Moon Enhanced Expansion Pack Gg End Japanese Tag Team Alolan Raichu Gx/Raichu #57
-`alolan-raichu-gx-raichu-japanese-enhanced-expansion-pack-gg-end-57` · checked 2026-12-24 · https://alt.xyz/itm/1efc9b3f-d0fa-4d4f-91b0-a43eb7806cd8/sold
+`alolan-raichu-gx-raichu-japanese-enhanced-expansion-pack-gg-end-57` · checked 2026-12-25 · https://alt.xyz/itm/1efc9b3f-d0fa-4d4f-91b0-a43eb7806cd8/sold, https://alt.xyz/itm/c511fcb4-8900-4008-819f-a43742050c07/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-14 at $900
-- **PSA 9**: 1 sale, newest 2026-11-24 at $203
-- **PSA 8**: 1 sale, newest 2026-11-28 at $196
-- **PSA 7**: 1 sale, newest 2026-12-23 at $240
+- **PSA 10**: 14 sales, newest 2026-12-14 at $900
+- **PSA 9**: 16 sales, newest 2026-11-24 at $203
+- **PSA 8**: 8 sales, newest 2026-11-28 at $196
+- **PSA 7**: 3 sales, newest 2026-12-23 at $240
+- **PSA 5**: 1 sale, newest 2023-12-08 at $47
+- **CGC 10**: 14 sales, newest 2026-08-20 at $348
+- **CGC 9**: 4 sales, newest 2026-09-15 at $120
+- **CGC 8.5**: 2 sales, newest 2025-09-18 at $158
+- **CGC 8**: 1 sale, newest 2024-06-28 at $65
+- **BGS 10**: 2 sales, newest 2024-07-22 at $408
+- **BGS 9.5**: 5 sales, newest 2026-05-03 at $350
+- **BGS 9**: 2 sales, newest 2026-01-20 at $204
+- **CGC Pristine 10**: 3 sales, newest 2026-12-22 at $792
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Green's Exploration #61
 `greens-exploration-japanese-full-metal-wall-61` · checked 2026-12-24 · https://alt.xyz/itm/e4d086b8-34bf-4a70-b7c6-1f094c234956/sold
