@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583723 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583800 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123693,12 +123693,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-15 at $53
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Dialga Gx #125
-`dialga-gx-forbidden-light-125` · checked 2026-12-24 · https://alt.xyz/itm/b15fe70b-8435-4f73-a48f-ca42839df5d3/sold
+`dialga-gx-forbidden-light-125` · checked 2026-12-25 · https://alt.xyz/itm/b15fe70b-8435-4f73-a48f-ca42839df5d3/sold, https://alt.xyz/itm/bba5f922-db33-4d8e-b361-c25573d63aab/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-14 at $1,534
-- **PSA 9**: 7 sales, newest 2026-11-29 at $230
-- **PSA 8**: 1 sale, newest 2026-11-29 at $98
-- **CGC 9.5**: 1 sale, newest 2026-09-26 at $57
+- **PSA 10**: 13 sales, newest 2026-12-14 at $1,534
+- **PSA 9**: 15 sales, newest 2026-11-29 at $230
+- **PSA 8**: 8 sales, newest 2026-11-29 at $98
+- **PSA 7**: 1 sale, newest 2023-06-01 at $14
+- **PSA 6**: 1 sale, newest 2026-09-29 at $16
+- **PSA 5**: 1 sale, newest 2026-12-04 at $35
+- **CGC 10**: 3 sales, newest 2025-05-08 at $75
+- **CGC 9.5**: 2 sales, newest 2026-09-26 at $57
+- **CGC 9**: 4 sales, newest 2026-04-06 at $42
+- **CGC 8.5**: 1 sale, newest 2024-12-08 at $14
+- **CGC 8**: 1 sale, newest 2026-04-26 at $31
+- **BGS 9**: 1 sale, newest 2026-01-20 at $99
+- **CGC Pristine 10**: 5 sales, newest 2026-09-05 at $515
+- **SGC 10**: 1 sale, newest 2025-06-29 at $81
+- **SGC 9.5**: 1 sale, newest 2022-06-24 at $22
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Dialga Gx #82
 `dialga-gx-forbidden-light-82` · checked 2026-12-24 · https://alt.xyz/itm/14e05475-f733-47b7-aa2e-4b75fc2683f9/sold
@@ -123775,12 +123786,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-29 at $385
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Lucario Gx #122
-`lucario-gx-forbidden-light-122` · checked 2026-12-24 · https://alt.xyz/itm/7adf8ecd-8069-482f-a63c-bd409d18d39a/sold
+`lucario-gx-forbidden-light-122` · checked 2026-12-25 · https://alt.xyz/itm/7adf8ecd-8069-482f-a63c-bd409d18d39a/sold, https://alt.xyz/itm/c9de58ca-b470-4930-977f-f9944a2d7e41/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-28 at $1,000
-- **PSA 9**: 6 sales, newest 2026-12-10 at $182
-- **PSA 8**: 3 sales, newest 2026-11-17 at $80
-- **PSA 7**: 2 sales, newest 2026-11-27 at $70
+- **PSA 10**: 14 sales, newest 2026-11-28 at $1,000
+- **PSA 9**: 16 sales, newest 2026-12-10 at $182
+- **PSA 8**: 7 sales, newest 2026-11-17 at $80
+- **PSA 7**: 5 sales, newest 2026-11-27 at $70
+- **PSA 6**: 1 sale, newest 2026-02-26 at $11
+- **CGC 10**: 5 sales, newest 2026-05-08 at $65
+- **CGC 9**: 2 sales, newest 2026-12-20 at $40
+- **CGC 8.5**: 3 sales, newest 2025-09-25 at $20
+- **CGC 8**: 1 sale, newest 2025-09-17 at $23
+- **CGC Authentic**: 1 sale, newest 2026-05-29 at $105
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Naganadel Gx #56
 `naganadel-gx-forbidden-light-56` · checked 2026-12-24 · https://alt.xyz/itm/9025928c-8e47-4ac1-a334-5247f9a0a412/sold
