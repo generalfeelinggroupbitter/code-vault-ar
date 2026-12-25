@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 610487 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 610738 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131143,22 +131143,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-15 at $400
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Single Pack Blister Holo Pikachu #SM162
-`pikachu-star-team-up-promo-holo-sm162` · checked 2026-12-24 · https://alt.xyz/itm/eba665f5-0be9-4c6b-ba00-220ef94dc593/sold
+`pikachu-star-team-up-promo-holo-sm162` · checked 2026-12-25 · https://alt.xyz/itm/eba665f5-0be9-4c6b-ba00-220ef94dc593/sold, https://alt.xyz/itm/2bb9167b-284f-4a41-bc62-f895a3ed0b9d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $1,794
-- **PSA 9**: 16 sales, newest 2026-12-23 at $200
-- **PSA 8**: 16 sales, newest 2026-12-23 at $280
-- **PSA 7**: 9 sales, newest 2026-12-15 at $163
+- **PSA 10**: 13 sales, newest 2026-12-21 at $1,794
+- **PSA 9**: 15 sales, newest 2026-12-23 at $235
+- **PSA 8**: 14 sales, newest 2026-12-23 at $280
+- **PSA 7**: 15 sales, newest 2026-12-19 at $124
+- **PSA 6**: 13 sales, newest 2026-12-19 at $90
+- **PSA 5**: 15 sales, newest 2026-11-26 at $115
+- **PSA 4**: 7 sales, newest 2026-11-05 at $68
+- **PSA 2**: 1 sale, newest 2026-08-02 at $499
+- **PSA 1**: 2 sales, newest 2026-10-21 at $125
 - **CGC 10**: 16 sales, newest 2026-12-21 at $475
-- **CGC 9.5**: 8 sales, newest 2026-12-15 at $225
-- **CGC 9**: 13 sales, newest 2026-12-17 at $175
-- **CGC 8.5**: 7 sales, newest 2026-11-10 at $140
-- **CGC 7**: 1 sale, newest 2026-11-12 at $140
-- **BGS 9.5**: 5 sales, newest 2026-12-20 at $630
-- **BGS 9**: 2 sales, newest 2026-11-17 at $195
-- **BGS 8.5**: 1 sale, newest 2026-10-21 at $150
-- **BGS 8**: 1 sale, newest 2026-11-22 at $155
-- **SGC 10**: 1 sale, newest 2026-10-27 at $600
+- **CGC 9.5**: 14 sales, newest 2026-12-15 at $225
+- **CGC 9**: 15 sales, newest 2026-12-17 at $175
+- **CGC 8.5**: 15 sales, newest 2026-11-10 at $145
+- **CGC 8**: 16 sales, newest 2026-12-19 at $126
+- **CGC 7**: 14 sales, newest 2026-12-20 at $89
+- **BGS 9.5**: 12 sales, newest 2026-12-20 at $630
+- **BGS 9**: 11 sales, newest 2026-11-17 at $195
+- **BGS 8.5**: 4 sales, newest 2026-10-21 at $150
+- **BGS 8**: 5 sales, newest 2026-11-22 at $155
+- **BGS 6.5**: 1 sale, newest 2026-01-29 at $68
+- **BGS 7**: 1 sale, newest 2026-12-06 at $76
+- **CGC 4.5**: 2 sales, newest 2026-08-02 at $60
+- **CGC 5**: 1 sale, newest 2025-09-06 at $6
+- **CGC 5.5**: 1 sale, newest 2026-04-19 at $77
+- **CGC 6**: 5 sales, newest 2026-09-27 at $94
+- **CGC 6.5**: 3 sales, newest 2026-05-11 at $120
+- **CGC 7.5**: 16 sales, newest 2026-11-24 at $99
+- **CGC Authentic**: 4 sales, newest 2026-02-22 at $62
+- **CGC Pristine 10**: 14 sales, newest 2026-11-24 at $1,450
+- **PSA 8.5**: 5 sales, newest 2026-05-20 at $250
+- **SGC 10**: 2 sales, newest 2026-10-27 at $600
+- **SGC 8.5**: 2 sales, newest 2025-01-02 at $20
+- **SGC 9**: 1 sale, newest 2024-01-21 at $30
+- **SGC 9.5**: 2 sales, newest 2026-03-22 at $150
+- **TAG**: 1 sale, newest 2026-04-09 at $86
+- **TAG 10**: 1 sale, newest 2026-09-10 at $1,560
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Single Pack Blisters Holo Mimikyu #SM163
 `mimikyu-star-promo-holo-sm163` · checked 2026-12-24 · https://alt.xyz/itm/5769b044-4cab-4fa4-a43f-0f1be8bc1e7d/sold
@@ -131511,18 +131533,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-20 at $140
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reshiram/Zekrom Gx #222
-`reshiram-zekrom-gx-cosmic-eclipse-222` · checked 2026-12-24 · https://alt.xyz/itm/d9f2f6bf-f391-47f9-a8e5-3734a4646b34/sold
+`reshiram-zekrom-gx-cosmic-eclipse-222` · checked 2026-12-25 · https://alt.xyz/itm/d9f2f6bf-f391-47f9-a8e5-3734a4646b34/sold, https://alt.xyz/itm/65775d9c-3a37-471b-ac13-b3c847820396/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $1,766
-- **PSA 9**: 16 sales, newest 2026-12-22 at $383
-- **PSA 8**: 5 sales, newest 2026-12-21 at $312
-- **PSA 7**: 3 sales, newest 2026-12-19 at $300
+- **PSA 10**: 15 sales, newest 2026-12-17 at $2,395
+- **PSA 9**: 12 sales, newest 2026-12-24 at $405
+- **PSA 8**: 14 sales, newest 2026-12-21 at $312
+- **PSA 7**: 15 sales, newest 2026-12-19 at $300
+- **PSA 6**: 6 sales, newest 2026-08-31 at $275
 - **PSA 5**: 1 sale, newest 2026-11-04 at $300
-- **PSA 1**: 1 sale, newest 2026-11-03 at $252
-- **CGC 10**: 2 sales, newest 2026-10-16 at $950
-- **CGC 9**: 5 sales, newest 2026-12-06 at $300
-- **CGC 8.5**: 3 sales, newest 2026-12-20 at $348
+- **PSA 1**: 3 sales, newest 2026-11-03 at $252
+- **CGC 10**: 15 sales, newest 2026-10-16 at $950
+- **CGC 9.5**: 5 sales, newest 2026-05-17 at $408
+- **CGC 9**: 16 sales, newest 2026-12-06 at $300
+- **CGC 8.5**: 7 sales, newest 2026-12-20 at $348
+- **CGC 8**: 2 sales, newest 2026-09-06 at $55
+- **BGS 10**: 1 sale, newest 2025-09-28 at $3,377
+- **BGS 9.5**: 5 sales, newest 2026-08-31 at $845
+- **BGS 9**: 6 sales, newest 2026-03-29 at $470
+- **BGS 8.5**: 3 sales, newest 2026-03-01 at $355
+- **BGS 8**: 1 sale, newest 2025-10-29 at $276
+- **BGS 5.5**: 1 sale, newest 2026-12-09 at $126
+- **BGS 7.5**: 1 sale, newest 2025-11-17 at $250
+- **CGC Pristine 10**: 2 sales, newest 2026-09-23 at $2,500
+- **PSA 8.5**: 2 sales, newest 2026-05-19 at $380
 - **SGC 10**: 1 sale, newest 2026-10-20 at $396
+- **SGC 9**: 1 sale, newest 2024-08-22 at $75
+- **SGC 9.5**: 2 sales, newest 2024-01-18 at $106
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Cosmog #99
 `cosmog-cosmic-eclipse-reverse-holo-99` · checked 2026-12-25 · https://alt.xyz/itm/15534387-319a-462e-882c-1ffacf21d95d/sold, https://alt.xyz/itm/9627c400-37c0-47dd-9a6d-7e63920b6f7e/sold

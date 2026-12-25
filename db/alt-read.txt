@@ -14701,3 +14701,5 @@ psyduck-slowpoke-gx-unified-minds-218 | ONEREAD-DONE | 2026-12-25 | replaced 50 
 pikachu-zekrom-gx-star-promo-sm168 | ONEREAD-DONE | 2026-12-25 | replaced 94 sales (last 12 months + Alt's span per grade) with 258 from Alt; pop 47 grades
 clefairy-japanese-381 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 30 grades
 greninja-zoroark-gx-unbroken-bonds-201 | ONEREAD-DONE | 2026-12-25 | replaced 46 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 32 grades
+reshiram-zekrom-gx-cosmic-eclipse-222 | ONEREAD-DONE | 2026-12-25 | replaced 53 sales (last 12 months + Alt's span per grade) with 137 from Alt; pop 34 grades
+pikachu-star-team-up-promo-holo-sm162 | ONEREAD-DONE | 2026-12-25 | replaced 112 sales (last 12 months + Alt's span per grade) with 279 from Alt; pop 37 grades
