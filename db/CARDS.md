@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 630769 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 630926 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132788,9 +132788,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $62
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Weavile #238
-`weavile-cosmic-eclipse-238` · checked 2026-12-24 · https://alt.xyz/itm/21823c80-1aa6-4111-8956-ba56748478cb/sold
+`weavile-cosmic-eclipse-238` · checked 2026-12-25 · https://alt.xyz/itm/21823c80-1aa6-4111-8956-ba56748478cb/sold, https://alt.xyz/itm/3f3e37bc-3684-4b8e-afdc-bf215797ea57/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $333
+- **PSA 10**: 15 sales, newest 2026-12-17 at $333
+- **PSA 9**: 12 sales, newest 2026-12-07 at $30
+- **PSA 8**: 14 sales, newest 2026-12-19 at $16
+- **PSA 7**: 2 sales, newest 2026-10-14 at $20
+- **PSA 6**: 2 sales, newest 2022-12-29 at $10
+- **CGC 10**: 9 sales, newest 2026-05-31 at $35
+- **CGC 9.5**: 2 sales, newest 2026-08-28 at $58
+- **CGC 9**: 16 sales, newest 2026-12-19 at $16
+- **CGC 8.5**: 6 sales, newest 2026-08-02 at $10
+- **CGC 8**: 2 sales, newest 2026-01-30 at $8
+- **BGS 9.5**: 11 sales, newest 2026-10-18 at $31
+- **BGS 9**: 4 sales, newest 2026-11-20 at $25
+- **CGC Authentic**: 1 sale, newest 2025-09-21 at $14
+- **CGC Pristine 10**: 7 sales, newest 2026-06-25 at $400
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Wishiwashi #240
 `wishiwashi-cosmic-eclipse-240` · checked 2026-12-25 · https://alt.xyz/itm/acfb5fc8-d267-4905-83d3-97376e9adce6/sold, https://alt.xyz/itm/47407c25-7e74-4147-a3bc-68ba013858ff/sold
@@ -136393,11 +136406,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-15 at $775
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Lucario/Melmetal Gx #224
-`lucario-melmetal-gx-unbroken-bonds-224` · checked 2026-12-24 · https://alt.xyz/itm/88627b82-3a16-400f-9f5b-5bb77e2ff707/sold
+`lucario-melmetal-gx-unbroken-bonds-224` · checked 2026-12-25 · https://alt.xyz/itm/88627b82-3a16-400f-9f5b-5bb77e2ff707/sold, https://alt.xyz/itm/162961bd-23e1-4bad-9d1e-773c0c4904bd/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-19 at $329
-- **PSA 9**: 1 sale, newest 2026-10-31 at $141
-- **CGC 10**: 1 sale, newest 2026-11-09 at $190
+- **PSA 10**: 15 sales, newest 2026-12-19 at $329
+- **PSA 9**: 16 sales, newest 2026-12-09 at $70
+- **PSA 8**: 13 sales, newest 2026-12-19 at $46
+- **PSA 7**: 1 sale, newest 2026-11-28 at $36
+- **CGC 10**: 10 sales, newest 2026-11-09 at $190
+- **CGC 9.5**: 3 sales, newest 2026-11-17 at $78
+- **CGC 9**: 7 sales, newest 2026-10-26 at $50
+- **CGC 8.5**: 1 sale, newest 2024-12-01 at $17
+- **BGS 9.5**: 3 sales, newest 2025-12-07 at $61
+- **CGC Pristine 10**: 2 sales, newest 2025-04-18 at $81
+- **SGC 10**: 2 sales, newest 2026-10-18 at $103
+- **SGC 9**: 1 sale, newest 2025-06-30 at $50
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Persian Gx #227
 `persian-gx-unbroken-bonds-227` · checked 2026-12-25 · https://alt.xyz/itm/40697f8c-70ec-414d-a6c7-0c14a3854ff2/sold, https://alt.xyz/itm/9f0f723b-ab9a-4783-8ef0-a69df7ccdb57/sold

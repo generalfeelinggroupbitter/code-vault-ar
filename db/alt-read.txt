@@ -14979,3 +14979,5 @@ greninja-zoroark-gx-unbroken-bonds-200 | ONEREAD-DONE | 2026-12-25 | replaced 16
 snubbull-detective-pikachu-holo-15 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 20 grades
 mawile-gx-unified-minds-246 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
 alolan-raichu-raichu-gx-unified-minds-54 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 34 grades
+weavile-cosmic-eclipse-238 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 25 grades
+lucario-melmetal-gx-unbroken-bonds-224 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 23 grades
