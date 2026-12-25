@@ -17,66 +17,19 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-22",
-   "g": "PSA 9",
-   "usd": 100,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-12-21",
-   "g": "PSA 10",
-   "usd": 1600,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-12-20",
-   "g": "PSA 9",
-   "usd": 82,
+   "d": "2026-03-02",
+   "g": "SGC 9.5",
+   "usd": 24,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-17",
-   "g": "PSA 10",
-   "usd": 1433,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-12-17",
-   "g": "PSA 10",
-   "usd": 1442,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-10-29",
-   "g": "PSA 10",
-   "usd": 962,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-10-27",
-   "g": "PSA 10",
-   "usd": 2000,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-10-26",
-   "g": "PSA 10",
-   "usd": 765,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-29",
-   "g": "PSA 9",
-   "usd": 180,
-   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/d22259da-c681-44e9-bbe5-8d0b328420cf/sold"
+  "https://alt.xyz/itm/d22259da-c681-44e9-bbe5-8d0b328420cf/sold",
+  "https://alt.xyz/itm/19ca9216-e269-407d-8a2f-ca0f0b6595e1/sold"
  ],
  "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25"
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583955 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584036 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122829,10 +122829,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-30 at $100
 
 ## 2018 Pokémon Lost Thunder Cosmos Holo '19 Strong Bond Tin Blissey #153
-`blissey-lost-thunder-cosmos-holo-153` · checked 2026-12-24 · https://alt.xyz/itm/d22259da-c681-44e9-bbe5-8d0b328420cf/sold
+`blissey-lost-thunder-cosmos-holo-153` · checked 2026-12-25 · https://alt.xyz/itm/d22259da-c681-44e9-bbe5-8d0b328420cf/sold, https://alt.xyz/itm/19ca9216-e269-407d-8a2f-ca0f0b6595e1/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $1,600
-- **PSA 9**: 3 sales, newest 2026-12-22 at $100
+- **SGC 9.5**: 1 sale, newest 2026-03-02 at $24
 
 ## 2018 Pokémon Lost Thunder Cracked Ice Holo Let's Play Moltres #38
 `moltres-lost-thunder-cracked-ice-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/957ac6e4-06af-46d8-9c86-0a0418991d55/sold
@@ -124766,18 +124765,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-15 at $552
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Yokohama's Pikachu #283SMP
-`yokohamas-pikachu-japanese-promo-283` · checked 2026-12-24 · https://alt.xyz/itm/2d74ba8e-194f-4ce8-9308-fe17b0346dd7/sold
+`yokohamas-pikachu-japanese-promo-283` · checked 2026-12-25 · https://alt.xyz/itm/2d74ba8e-194f-4ce8-9308-fe17b0346dd7/sold, https://alt.xyz/itm/72129431-ee7c-4b6c-878f-6a4529111280/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $741
-- **PSA 9**: 16 sales, newest 2026-12-21 at $255
-- **PSA 8**: 3 sales, newest 2026-11-29 at $144
+- **PSA 9**: 15 sales, newest 2026-12-21 at $255
+- **PSA 8**: 16 sales, newest 2026-12-08 at $231
+- **PSA 7**: 15 sales, newest 2026-09-12 at $340
+- **PSA 6**: 7 sales, newest 2026-01-22 at $175
+- **PSA 5**: 7 sales, newest 2026-08-07 at $130
+- **PSA 4**: 3 sales, newest 2025-01-13 at $24
+- **PSA 3**: 3 sales, newest 2026-08-30 at $123
 - **PSA 2**: 1 sale, newest 2026-10-08 at $108
-- **PSA 1**: 2 sales, newest 2026-10-18 at $225
-- **CGC 10**: 2 sales, newest 2026-12-05 at $296
-- **CGC 9**: 1 sale, newest 2026-10-25 at $234
+- **PSA 1**: 5 sales, newest 2026-10-18 at $225
+- **CGC 10**: 16 sales, newest 2026-12-05 at $296
+- **CGC 9.5**: 2 sales, newest 2025-12-14 at $237
+- **CGC 9**: 5 sales, newest 2026-10-25 at $234
+- **CGC 8.5**: 1 sale, newest 2025-07-18 at $100
+- **CGC 8**: 1 sale, newest 2026-05-03 at $252
 - **CGC 7**: 1 sale, newest 2026-11-29 at $174
-- **BGS 10**: 1 sale, newest 2026-11-08 at $1,026
-- **BGS 9.5**: 2 sales, newest 2026-12-15 at $334
+- **BGS 10**: 2 sales, newest 2026-11-08 at $1,026
+- **BGS 9.5**: 6 sales, newest 2026-12-15 at $334
+- **BGS 9**: 2 sales, newest 2025-09-22 at $191
+- **BGS 8.5**: 1 sale, newest 2023-09-14 at $75
+- **BGS 8**: 1 sale, newest 2024-03-05 at $40
+- **CGC 3**: 1 sale, newest 2024-04-28 at $34
+- **CGC 4.5**: 1 sale, newest 2024-04-28 at $35
+- **CGC 6**: 1 sale, newest 2025-09-13 at $100
+- **CGC Pristine 10**: 5 sales, newest 2026-06-28 at $891
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Special Box Mimikyu #198
 `mimikyu-japanese-promo-198` · checked 2026-12-24 · https://alt.xyz/itm/8017a827-4b09-4d4d-ad15-cd91cc2f2493/sold

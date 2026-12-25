@@ -14149,3 +14149,5 @@ quilava-lost-thunder-reverse-holo-41 | ONEREAD-DONE | 2026-12-25 | replaced 2 sa
 espeon-lost-thunder-reverse-holo-89 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 14 grades
 yokohamas-pikachu-japanese-promo-280 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
 charizard-gx-japanese-209 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 33 grades
+yokohamas-pikachu-japanese-promo-283 | ONEREAD-DONE | 2026-12-25 | replaced 45 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 33 grades
+blissey-lost-thunder-cosmos-holo-153 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 1 from Alt
