@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586102 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586219 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125992,12 +125992,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-30 at $60
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Dialga Gx #164
-`dialga-gx-ultra-prism-164` · checked 2026-12-24 · https://alt.xyz/itm/11c96bbe-c244-4713-ac1b-1892600a7b36/sold
+`dialga-gx-ultra-prism-164` · checked 2026-12-25 · https://alt.xyz/itm/11c96bbe-c244-4713-ac1b-1892600a7b36/sold, https://alt.xyz/itm/9a8bb727-2686-4310-a750-7f32a7b506ec/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $552
-- **PSA 9**: 8 sales, newest 2026-12-08 at $80
-- **PSA 8**: 2 sales, newest 2026-11-29 at $61
-- **BGS 9**: 1 sale, newest 2026-12-02 at $106
+- **PSA 10**: 14 sales, newest 2026-12-13 at $660
+- **PSA 9**: 14 sales, newest 2026-12-08 at $80
+- **PSA 8**: 14 sales, newest 2026-11-29 at $61
+- **PSA 7**: 3 sales, newest 2026-10-18 at $35
+- **PSA 6**: 1 sale, newest 2025-09-16 at $23
+- **CGC 10**: 3 sales, newest 2026-08-17 at $90
+- **CGC 9**: 5 sales, newest 2026-05-11 at $60
+- **CGC 8.5**: 3 sales, newest 2026-07-30 at $35
+- **BGS 9.5**: 2 sales, newest 2026-09-06 at $153
+- **BGS 9**: 2 sales, newest 2026-12-02 at $106
+- **BGS 7**: 1 sale, newest 2025-06-08 at $37
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Dusk Mane Necrozma Gx #163
 `dusk-mane-necrozma-gx-ultra-prism-163` · checked 2026-12-24 · https://alt.xyz/itm/d51dd4ff-ab69-40f6-bd36-1cca045bdf98/sold
@@ -126235,14 +126242,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-14 at $60
 
 ## 2018 Pokémon Ultra Prism Toys 'R US Holo Cosmos Piplup #32
-`piplup-ultra-prism-cosmos-holo-32` · checked 2026-12-24 · https://alt.xyz/itm/9d8a2247-fe4d-44ed-8dcf-0135f8211ad2/sold
+`piplup-ultra-prism-cosmos-holo-32` · checked 2026-12-25 · https://alt.xyz/itm/9d8a2247-fe4d-44ed-8dcf-0135f8211ad2/sold, https://alt.xyz/itm/0068b97b-eadd-4a2d-84b2-f6bc49a0b535/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-03 at $1,000
-- **PSA 7**: 1 sale, newest 2026-10-06 at $65
-- **PSA 6**: 1 sale, newest 2026-12-05 at $71
+- **PSA 9**: 14 sales, newest 2026-11-03 at $1,000
+- **PSA 8**: 14 sales, newest 2026-08-21 at $107
+- **PSA 7**: 5 sales, newest 2026-10-06 at $65
+- **PSA 6**: 11 sales, newest 2026-12-05 at $71
 - **CGC 10**: 1 sale, newest 2026-09-28 at $1,000
-- **CGC 9**: 4 sales, newest 2026-12-22 at $70
-- **CGC 8**: 1 sale, newest 2026-10-13 at $60
+- **CGC 9**: 15 sales, newest 2026-12-22 at $70
+- **CGC 8.5**: 16 sales, newest 2026-07-10 at $45
+- **CGC 8**: 7 sales, newest 2026-10-13 at $60
+- **CGC 7**: 1 sale, newest 2026-07-23 at $25
+- **CGC 7.5**: 4 sales, newest 2026-04-15 at $20
+- **CGC Authentic**: 2 sales, newest 2026-10-16 at $125
+- **PSA Authentic**: 2 sales, newest 2024-05-14 at $113
+- **SGC 8.5**: 1 sale, newest 2022-12-28 at $17
 
 ## 2018 Pokémon Ultra Shiny Gx Japanese Greninja Gx #216
 `greninja-gx-japanese-ultra-shiny-216` · checked 2026-12-24 · https://alt.xyz/itm/ea07a52a-5c21-422d-b91b-3261a4ae3ab7/sold
