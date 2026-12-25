@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635728 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635880 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134530,9 +134530,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-22 at $138
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Pokémon Center Gardevoir #408SMP
-`gardevoir-japanese-promo-408` · checked 2026-12-24 · https://alt.xyz/itm/00147e68-0b7e-48a4-9206-25c56a3910ff/sold
+`gardevoir-japanese-promo-408` · checked 2026-12-25 · https://alt.xyz/itm/00147e68-0b7e-48a4-9206-25c56a3910ff/sold, https://alt.xyz/itm/7426ca2a-5491-47c0-ab48-c39837964329/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-19 at $270
+- **PSA 10**: 16 sales, newest 2026-12-24 at $114
+- **PSA 9**: 15 sales, newest 2026-12-04 at $26
+- **PSA 8**: 16 sales, newest 2026-10-18 at $31
+- **PSA 7**: 7 sales, newest 2026-05-15 at $50
+- **PSA 6**: 3 sales, newest 2025-07-20 at $12
+- **PSA 5**: 1 sale, newest 2023-12-27 at $13
+- **CGC 10**: 16 sales, newest 2026-11-27 at $30
+- **CGC 9.5**: 3 sales, newest 2025-02-23 at $12
+- **CGC 9**: 6 sales, newest 2026-06-05 at $40
+- **CGC 8.5**: 3 sales, newest 2026-10-12 at $20
+- **CGC 8**: 2 sales, newest 2025-11-02 at $8
+- **BGS 10**: 2 sales, newest 2024-09-15 at $24
+- **BGS 9.5**: 2 sales, newest 2026-05-18 at $100
+- **CGC 7.5**: 1 sale, newest 2026-09-15 at $16
+- **CGC Pristine 10**: 7 sales, newest 2026-10-03 at $120
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Pokémon Center Midsummer Shining Grand Plan Booster Pack Playing In the Sea Pikachu #392
 `playing-in-the-sea-pikachu-japanese-promo-392` · checked 2026-12-25 · https://alt.xyz/itm/54decb69-a898-4549-ba68-dceabe7dcfae/sold, https://alt.xyz/itm/6dacd286-bcc8-4dd0-960d-67fb01e96adf/sold
@@ -134691,9 +134705,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-10-15 at $40
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #76
-`blastoise-piplup-gx-japanese-remix-bout-76` · checked 2026-12-24 · https://alt.xyz/itm/a04db415-2e94-4cd3-98ed-375669087669/sold
+`blastoise-piplup-gx-japanese-remix-bout-76` · checked 2026-12-25 · https://alt.xyz/itm/a04db415-2e94-4cd3-98ed-375669087669/sold, https://alt.xyz/itm/f070145d-f99f-4c53-8273-7dbed070835f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $172
+- **PSA 10**: 15 sales, newest 2026-11-22 at $172
+- **PSA 9**: 15 sales, newest 2026-12-13 at $53
+- **PSA 8**: 7 sales, newest 2026-09-26 at $63
+- **CGC 10**: 10 sales, newest 2026-10-24 at $100
+- **CGC 9**: 4 sales, newest 2026-10-25 at $30
+- **CGC 8**: 1 sale, newest 2026-10-11 at $65
+- **BGS 8.5**: 2 sales, newest 2024-07-28 at $20
+- **CGC 2**: 1 sale, newest 2025-01-12 at $13
+- **CGC 7.5**: 1 sale, newest 2026-02-28 at $22
+- **CGC Pristine 10**: 5 sales, newest 2026-09-06 at $146
+- **SGC 9.5**: 1 sale, newest 2025-05-20 at $35
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Braixen Gx/Charizard #067
 `braixen-gx-charizard-japanese-remix-bout-67` · checked 2026-12-24 · https://alt.xyz/itm/8661b1e0-531a-4f38-ba02-1a265aa7164c/sold

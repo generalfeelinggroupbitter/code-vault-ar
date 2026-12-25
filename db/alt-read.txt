@@ -15049,3 +15049,5 @@ buzzwole-pheromosa-gx-unbroken-bonds-215 | ONEREAD-DONE | 2026-12-25 | replaced 
 lana-mallow-cosmic-eclipse-231 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 1 from Alt
 vileplume-gx-cosmic-eclipse-4 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 23 grades
 vileplume-gx-japanese-dream-league-69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 18 grades
+blastoise-piplup-gx-japanese-remix-bout-76 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
+gardevoir-japanese-promo-408 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 21 grades
