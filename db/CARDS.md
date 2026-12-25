@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 605481 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 605709 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130609,11 +130609,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-12 at $153
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Detective Pikachu On the Case Figure Collection Holo Detective Pikachu #SM170
-`detective-pikachu-star-on-case-figure-collection-promo-holo-sm170` · checked 2026-12-24 · https://alt.xyz/itm/df91be19-daf3-4b5c-ae80-39cd14f2ef89/sold
+`detective-pikachu-star-on-case-figure-collection-promo-holo-sm170` · checked 2026-12-25 · https://alt.xyz/itm/df91be19-daf3-4b5c-ae80-39cd14f2ef89/sold, https://alt.xyz/itm/87ba30a2-649c-46e7-925b-2a2967b79cee/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $7,262
-- **PSA 9**: 4 sales, newest 2026-11-16 at $355
-- **CGC 9**: 2 sales, newest 2026-10-11 at $168
+- **PSA 10**: 16 sales, newest 2026-12-10 at $7,262
+- **PSA 9**: 13 sales, newest 2026-11-16 at $355
+- **PSA 8**: 15 sales, newest 2026-11-13 at $90
+- **PSA 7**: 2 sales, newest 2026-09-13 at $34
+- **PSA 6**: 4 sales, newest 2026-11-08 at $40
+- **PSA 4**: 1 sale, newest 2025-07-17 at $8
+- **PSA 3**: 1 sale, newest 2026-07-27 at $14
+- **PSA 2**: 1 sale, newest 2025-12-15 at $7
+- **CGC 9**: 5 sales, newest 2026-10-11 at $168
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $43
+- **BGS 8.5**: 1 sale, newest 2023-07-16 at $10
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Eevee Gx Special Collection Pikachu Gx #SM232
 `pikachu-gx-star-promo-sm232` · checked 2026-12-24 · https://alt.xyz/itm/ff49c69f-4091-4158-919b-28ee638bf129/sold
@@ -130735,15 +130743,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-06 at $150
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Holo Fall Collector Chest Charizard #SM226
-`charizard-star-promo-holo-sm226` · checked 2026-12-24 · https://alt.xyz/itm/5155fdcf-c23f-4a9f-b4db-d1b40b335627/sold
+`charizard-star-promo-holo-sm226` · checked 2026-12-25 · https://alt.xyz/itm/5155fdcf-c23f-4a9f-b4db-d1b40b335627/sold, https://alt.xyz/itm/d1a640d5-13f7-47be-89a8-cff9b57ce0a5/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-02 at $5,100
-- **PSA 9**: 16 sales, newest 2026-12-20 at $250
-- **PSA 8**: 14 sales, newest 2026-12-09 at $153
-- **PSA 7**: 1 sale, newest 2026-11-19 at $150
-- **CGC 10**: 2 sales, newest 2026-11-13 at $576
-- **CGC 9**: 1 sale, newest 2026-11-23 at $200
+- **PSA 10**: 15 sales, newest 2026-12-02 at $5,100
+- **PSA 9**: 16 sales, newest 2026-12-24 at $314
+- **PSA 8**: 15 sales, newest 2026-12-17 at $128
+- **PSA 7**: 16 sales, newest 2026-12-02 at $65
+- **PSA 6**: 16 sales, newest 2026-11-05 at $75
+- **PSA 5**: 16 sales, newest 2026-08-13 at $60
+- **PSA 4**: 4 sales, newest 2026-11-22 at $59
+- **PSA 2**: 2 sales, newest 2026-04-24 at $66
+- **PSA 1**: 7 sales, newest 2026-11-23 at $91
+- **CGC 10**: 6 sales, newest 2026-11-13 at $576
+- **CGC 9.5**: 4 sales, newest 2026-08-09 at $250
+- **CGC 9**: 15 sales, newest 2026-11-23 at $200
+- **CGC 8.5**: 15 sales, newest 2026-10-04 at $74
+- **CGC 8**: 16 sales, newest 2026-12-16 at $90
+- **CGC 7**: 2 sales, newest 2026-08-21 at $45
+- **BGS 10**: 1 sale, newest 2023-05-22 at $392
 - **BGS 9.5**: 1 sale, newest 2026-10-29 at $540
+- **BGS 9**: 8 sales, newest 2026-07-22 at $180
+- **BGS 8.5**: 7 sales, newest 2026-05-20 at $94
+- **BGS 8**: 1 sale, newest 2026-01-29 at $55
+- **CGC 4.5**: 1 sale, newest 2025-05-29 at $13
+- **CGC 5.5**: 2 sales, newest 2026-01-30 at $38
+- **CGC 6**: 3 sales, newest 2026-04-20 at $40
+- **CGC 6.5**: 7 sales, newest 2026-09-06 at $19
+- **CGC 7.5**: 6 sales, newest 2026-03-22 at $31
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $29
+- **PSA 8.5**: 4 sales, newest 2024-08-18 at $29
+- **PSA Authentic**: 1 sale, newest 2026-05-31 at $73
+- **SGC 6**: 1 sale, newest 2026-01-23 at $37
+- **SGC 8**: 1 sale, newest 2025-08-04 at $26
+- **SGC 9**: 6 sales, newest 2026-02-15 at $100
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Holo Unbroken Bonds 3 Pack Blister Typhlosion #SM185
 `typhlosion-star-promo-holo-sm185` · checked 2026-12-25 · https://alt.xyz/itm/7883c56e-c4b5-4da6-b121-1798a41f07f7/sold, https://alt.xyz/itm/79f4f142-2882-463a-b09e-ea982224ed70/sold
