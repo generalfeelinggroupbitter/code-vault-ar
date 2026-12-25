@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587440 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587635 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122240,10 +122240,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $191
 
 ## 2018 Gx Ultra Shiny - Sm8b Japanese Cracked Ice Reverse Holo Eevee #105
-`eevee-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-105` · checked 2026-12-24 · https://alt.xyz/itm/8aa02f3b-5c62-4282-8fb8-cd23fe0d575e/sold
+`eevee-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-105` · checked 2026-12-25 · https://alt.xyz/itm/8aa02f3b-5c62-4282-8fb8-cd23fe0d575e/sold, https://alt.xyz/itm/6c29e9c4-bd45-414e-be77-91285ffc87bb/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-13 at $840
-- **PSA 9**: 1 sale, newest 2026-12-03 at $52
+- **PSA 10**: 16 sales, newest 2026-12-23 at $220
+- **PSA 9**: 9 sales, newest 2026-12-03 at $52
+- **PSA 6**: 1 sale, newest 2024-03-28 at $10
+- **CGC 10**: 3 sales, newest 2026-11-22 at $38
+- **CGC 9.5**: 1 sale, newest 2025-01-12 at $32
+- **CGC 9**: 1 sale, newest 2025-07-27 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $156
 
 ## 2018 Gx Ultra Shiny - Sm8b Japanese Cracked Ice Reverse Holo Riolu #55
 `riolu-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/7a49b7d2-98d4-438a-a84d-b8a7c5b05771/sold
@@ -122498,10 +122503,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-20 at $422
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Rowlet/(Munch: Retrospective Exhibit Collaboration X Tokyo Metropolitan Art Museum) #290SMP
-`rowlet-jp-munch-retrospective-promo-290` · checked 2026-12-24 · https://alt.xyz/itm/9a6e911f-7293-4495-b25e-1bc92c439239/sold
+`rowlet-jp-munch-retrospective-promo-290` · checked 2026-12-25 · https://alt.xyz/itm/9a6e911f-7293-4495-b25e-1bc92c439239/sold, https://alt.xyz/itm/6804d0ba-fe2e-473c-a659-256fe64abb27/sold
 
-- **BGS 9**: 1 sale, newest 2026-12-23 at $813
-- **BGS 7**: 1 sale, newest 2026-10-04 at $559
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,950
+- **PSA 9**: 13 sales, newest 2026-12-14 at $900
+- **PSA 8**: 16 sales, newest 2026-12-13 at $660
+- **PSA 7**: 16 sales, newest 2026-12-13 at $446
+- **PSA 6**: 15 sales, newest 2026-11-21 at $561
+- **PSA 5**: 15 sales, newest 2026-11-17 at $575
+- **PSA 4**: 7 sales, newest 2025-10-17 at $300
+- **PSA 3**: 5 sales, newest 2026-11-20 at $450
+- **CGC 10**: 13 sales, newest 2026-11-25 at $860
+- **CGC 9.5**: 2 sales, newest 2026-12-17 at $780
+- **CGC 9**: 12 sales, newest 2026-05-06 at $1,025
+- **CGC 8.5**: 4 sales, newest 2026-10-13 at $740
+- **CGC 8**: 2 sales, newest 2026-12-16 at $585
+- **BGS 9.5**: 13 sales, newest 2026-06-25 at $1,387
+- **BGS 9**: 8 sales, newest 2026-08-02 at $780
+- **BGS 8.5**: 1 sale, newest 2023-11-19 at $123
+- **BGS 6.5**: 1 sale, newest 2026-06-13 at $670
+- **BGS Black Label 10**: 1 sale, newest 2023-07-30 at $3,240
+- **CGC 6**: 1 sale, newest 2026-01-27 at $329
+- **CGC Authentic**: 3 sales, newest 2025-12-28 at $240
+- **CGC Pristine 10**: 4 sales, newest 2026-12-10 at $1,576
+- **Factory Sealed**: 1 sale, newest 2026-07-31 at $1,000
+- **PSA 8.5**: 3 sales, newest 2026-02-23 at $620
+- **SGC 10**: 1 sale, newest 2026-01-04 at $1,000
+- **SGC 9.5**: 1 sale, newest 2025-08-27 at $150
 
 ## 2018 Pokémon Card Game Sun Moon Promos Japanese Dragon Storm Booster Campaign Altaria #222SMP
 `altaria-japanese-card-game-promo-222` · checked 2026-12-24 · https://alt.xyz/itm/404407d6-2986-4f8d-b8ee-e92e7ac646a1/sold

@@ -14227,3 +14227,5 @@ flareon-japanese-bandai-carddass-quest-collection-stickers-136 | ONEREAD-DONE | 
 sceptile-gx-lost-thunder-216 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
 gengar-mimikyu-gx-japanese-tag-bolt-102 | ONEREAD-DONE | 2026-12-25 | replaced 33 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 25 grades
 electrode-gx-celestial-storm-172 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 22 grades
+eevee-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-105 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 13 grades
+rowlet-jp-munch-retrospective-promo-290 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 174 from Alt; pop 38 grades
