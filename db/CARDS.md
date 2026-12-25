@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593555 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593625 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122810,9 +122810,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-05 at $125
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Lunala #047
-`lunala-japanese-gx-ultra-shiny-47` · checked 2026-12-24 · https://alt.xyz/itm/6cbfddf8-fce6-433c-92f0-2dd8edda3294/sold
+`lunala-japanese-gx-ultra-shiny-47` · checked 2026-12-25 · https://alt.xyz/itm/6cbfddf8-fce6-433c-92f0-2dd8edda3294/sold, https://alt.xyz/itm/87becca9-3c29-47c0-8734-40fdb298eb32/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-05 at $159
+- **PSA 10**: 13 sales, newest 2026-11-05 at $159
+- **PSA 9**: 3 sales, newest 2026-09-02 at $13
+- **CGC 10**: 14 sales, newest 2026-10-10 at $50
+- **CGC 9**: 3 sales, newest 2026-11-06 at $14
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $13
+- **CGC Pristine 10**: 15 sales, newest 2026-11-28 at $200
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Shiny Super Rare Rayquaza Gx #240
 `rayquaza-gx-japanese-ultra-shiny-240` · checked 2026-12-25 · https://alt.xyz/itm/38505c80-3b70-49c8-ac9f-179d27343d38/sold, https://alt.xyz/itm/7840b798-a28d-4ef6-a81a-bb78a0035d65/sold
@@ -126033,11 +126038,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-08-10 at $108
 
 ## 2018 Pokémon Sun and Moon Sky Splitting Charisma Japanese Holo Jirachi #057
-`jirachi-japanese-sky-splitting-charisma-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/7c3684e3-bd96-49f2-bef9-1175672e39d5/sold
+`jirachi-japanese-sky-splitting-charisma-holo-57` · checked 2026-12-25 · https://alt.xyz/itm/7c3684e3-bd96-49f2-bef9-1175672e39d5/sold, https://alt.xyz/itm/dc92157c-9d90-404e-b840-605a52086c6a/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-04 at $250
-- **PSA 9**: 2 sales, newest 2026-12-06 at $74
-- **CGC 10**: 4 sales, newest 2026-12-13 at $70
+- **PSA 10**: 13 sales, newest 2026-12-04 at $250
+- **PSA 9**: 8 sales, newest 2026-12-06 at $74
+- **PSA 8**: 1 sale, newest 2026-07-02 at $17
+- **PSA 6**: 1 sale, newest 2023-05-28 at $8
+- **CGC 10**: 5 sales, newest 2026-12-13 at $70
+- **CGC 9**: 3 sales, newest 2026-12-06 at $16
+- **BGS 9.5**: 1 sale, newest 2026-06-25 at $41
+- **CGC Pristine 10**: 6 sales, newest 2026-11-05 at $250
 
 ## 2018 Pokémon Sun and Moon Sky Splitting Charisma Japanese Hyper Rare Rayquaza Gx #109
 `rayquaza-gx-japanese-sky-splitting-charisma-109` · checked 2026-12-25 · https://alt.xyz/itm/c1755556-5630-4943-b135-e9beb23c55d3/sold, https://alt.xyz/itm/3a7238b3-65ea-4cd9-aca8-18dd06c060b7/sold
