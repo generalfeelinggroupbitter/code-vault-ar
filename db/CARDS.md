@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 615497 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 615651 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134000,14 +134000,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-13 at $144
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Pikachu/Zekrom Gx #184
-`pikachu-zekrom-gx-team-up-184` · checked 2026-12-24 · https://alt.xyz/itm/b5bf29e7-e5c2-41bf-ae2f-a2a042495277/sold
+`pikachu-zekrom-gx-team-up-184` · checked 2026-12-25 · https://alt.xyz/itm/b5bf29e7-e5c2-41bf-ae2f-a2a042495277/sold, https://alt.xyz/itm/2b79e569-04cb-4145-8374-7b3f8f07d42d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $880
-- **PSA 9**: 3 sales, newest 2026-12-20 at $204
-- **PSA 8**: 2 sales, newest 2026-10-23 at $179
-- **PSA 7**: 1 sale, newest 2026-09-30 at $218
-- **CGC 10**: 1 sale, newest 2026-10-18 at $252
-- **BGS 10**: 1 sale, newest 2026-10-26 at $1,200
+- **PSA 10**: 15 sales, newest 2026-12-23 at $900
+- **PSA 9**: 15 sales, newest 2026-12-20 at $204
+- **PSA 8**: 16 sales, newest 2026-10-23 at $179
+- **PSA 7**: 2 sales, newest 2026-09-30 at $218
+- **PSA 6**: 1 sale, newest 2026-08-09 at $158
+- **PSA 5**: 1 sale, newest 2026-03-14 at $121
+- **PSA 4**: 1 sale, newest 2025-10-22 at $40
+- **CGC 10**: 8 sales, newest 2026-10-18 at $252
+- **CGC 9.5**: 2 sales, newest 2026-03-13 at $180
+- **CGC 9**: 9 sales, newest 2026-04-26 at $110
+- **CGC 8.5**: 3 sales, newest 2026-03-19 at $115
+- **CGC 8**: 1 sale, newest 2026-02-22 at $150
+- **CGC 7**: 1 sale, newest 2026-08-23 at $185
+- **BGS 10**: 6 sales, newest 2026-10-26 at $1,200
+- **BGS 9.5**: 2 sales, newest 2025-04-16 at $200
+- **BGS 9**: 5 sales, newest 2025-03-02 at $86
+- **BGS 8.5**: 3 sales, newest 2026-05-03 at $150
+- **BGS 8**: 8 sales, newest 2023-01-05 at $52
+- **CGC 1**: 1 sale, newest 2026-03-29 at $53
+- **PSA 8.5**: 3 sales, newest 2022-03-03 at $43
+- **SGC 10**: 2 sales, newest 2022-08-22 at $115
+- **SGC 8**: 1 sale, newest 2024-07-22 at $53
+- **SGC 9**: 2 sales, newest 2022-03-06 at $105
+- **SGC 9.5**: 1 sale, newest 2024-06-30 at $66
 
 ## 2019 Pokémon Sun and Moon Team Up Team Up - Fa Celebi/Venusaur Gx #159
 `celebi-venusaur-gx-team-up-159` · checked 2026-12-24 · https://alt.xyz/itm/664682c8-c5e6-4dc5-9e0f-667b5e3eb3fd/sold
@@ -134622,10 +134640,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-19 at $455
 
 ## 2019 Pokémon Sun and Moon Unified Minds Latios Gx #223
-`latios-gx-unified-minds-223` · checked 2026-12-24 · https://alt.xyz/itm/e1d393d7-6fdd-411f-93db-788dcbd1ce0f/sold
+`latios-gx-unified-minds-223` · checked 2026-12-25 · https://alt.xyz/itm/e1d393d7-6fdd-411f-93db-788dcbd1ce0f/sold, https://alt.xyz/itm/61eebd91-abcc-41e7-aebd-d5fb391fa77e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-16 at $750
-- **CGC 10**: 2 sales, newest 2026-11-30 at $150
+- **PSA 10**: 15 sales, newest 2026-12-16 at $750
+- **PSA 9**: 15 sales, newest 2026-12-03 at $99
+- **PSA 8**: 12 sales, newest 2026-10-13 at $38
+- **PSA 7**: 3 sales, newest 2026-10-30 at $60
+- **CGC 10**: 9 sales, newest 2026-11-30 at $150
+- **CGC 9.5**: 9 sales, newest 2026-12-05 at $66
+- **CGC 9**: 3 sales, newest 2026-12-22 at $60
+- **CGC 8.5**: 2 sales, newest 2026-07-26 at $14
+- **CGC 8**: 2 sales, newest 2026-11-19 at $19
+- **BGS 9.5**: 6 sales, newest 2025-12-01 at $90
+- **BGS 9**: 1 sale, newest 2022-07-25 at $27
 
 ## 2019 Pokémon Sun and Moon Unified Minds Latios Gx #78
 `latios-gx-unified-minds-78` · checked 2026-12-24 · https://alt.xyz/itm/9f107bb5-3820-48aa-8cd5-6a84f6a23401/sold
