@@ -14115,3 +14115,5 @@ zapdos-star-promo-sm145 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 
 zekrom-gx-japanese-239 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
 espeon-lost-thunder-holo-89 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 17 grades
 rayquaza-gx-celestial-storm-177 | ONEREAD-DONE | 2026-12-25 | replaced 42 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 33 grades
+lugia-gx-lost-thunder-227 | ONEREAD-DONE | 2026-12-25 | replaced 46 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 39 grades
+umbreon-lost-thunder-reverse-holo-120 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 14 grades
