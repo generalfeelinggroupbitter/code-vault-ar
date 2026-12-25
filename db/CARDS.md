@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586433 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586561 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123615,13 +123615,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-24 at $104
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Dragonite Gx #37
-`dragonite-gx-dragon-majesty-37` · checked 2026-12-24 · https://alt.xyz/itm/e48a49ff-af60-4f8c-8730-a50cc60a908c/sold
+`dragonite-gx-dragon-majesty-37` · checked 2026-12-25 · https://alt.xyz/itm/e48a49ff-af60-4f8c-8730-a50cc60a908c/sold, https://alt.xyz/itm/7aecde63-0125-4690-8605-299bc81f565b/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-20 at $375
-- **PSA 9**: 9 sales, newest 2026-12-17 at $70
-- **PSA 8**: 1 sale, newest 2026-10-18 at $65
+- **PSA 10**: 14 sales, newest 2026-12-20 at $375
+- **PSA 9**: 14 sales, newest 2026-12-17 at $70
+- **PSA 8**: 8 sales, newest 2026-10-18 at $65
+- **PSA 6**: 1 sale, newest 2023-01-16 at $8
 - **PSA 1**: 1 sale, newest 2026-10-11 at $96
-- **CGC 10**: 1 sale, newest 2026-12-15 at $123
+- **CGC 10**: 10 sales, newest 2026-12-15 at $123
+- **CGC 9.5**: 4 sales, newest 2026-08-09 at $22
+- **CGC 9**: 5 sales, newest 2026-04-19 at $12
+- **CGC 8**: 3 sales, newest 2026-09-13 at $10
+- **CGC 7**: 1 sale, newest 2025-07-06 at $10
+- **CGC Authentic**: 1 sale, newest 2025-11-09 at $34
+- **CGC Pristine 10**: 3 sales, newest 2026-09-20 at $60
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Dragonite Gx #67
 `dragonite-gx-dragon-majesty-67` · checked 2026-12-25 · https://alt.xyz/itm/e92090e1-0626-4e4b-9335-e67ab8ad4068/sold, https://alt.xyz/itm/bb5fdd79-92f9-4cbd-a9d4-06a1065505f4/sold
@@ -125816,15 +125823,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-04 at $310
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Cynthia #148
-`cynthia-ultra-prism-148` · checked 2026-12-24 · https://alt.xyz/itm/cb544705-21ff-4903-a6fa-0794de85ea62/sold
+`cynthia-ultra-prism-148` · checked 2026-12-25 · https://alt.xyz/itm/cb544705-21ff-4903-a6fa-0794de85ea62/sold, https://alt.xyz/itm/054bf3fc-c6b4-4818-95e9-c89082794384/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $727
-- **PSA 9**: 12 sales, newest 2026-12-13 at $162
-- **PSA 8**: 4 sales, newest 2026-12-20 at $180
-- **PSA 7**: 2 sales, newest 2026-11-15 at $120
-- **PSA 6**: 2 sales, newest 2026-11-15 at $106
-- **CGC 10**: 1 sale, newest 2026-11-01 at $324
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $220
+- **PSA 10**: 14 sales, newest 2026-12-16 at $727
+- **PSA 9**: 15 sales, newest 2026-12-13 at $162
+- **PSA 8**: 16 sales, newest 2026-12-20 at $180
+- **PSA 7**: 10 sales, newest 2026-11-15 at $120
+- **PSA 6**: 5 sales, newest 2026-11-15 at $106
+- **PSA 5**: 1 sale, newest 2025-11-16 at $105
+- **PSA 4**: 1 sale, newest 2025-02-07 at $70
+- **PSA 1**: 1 sale, newest 2026-03-16 at $114
+- **CGC 10**: 13 sales, newest 2026-11-01 at $324
+- **CGC 9**: 7 sales, newest 2025-11-19 at $150
+- **CGC 8.5**: 6 sales, newest 2026-12-13 at $220
+- **CGC 8**: 3 sales, newest 2025-12-14 at $155
+- **BGS 9.5**: 7 sales, newest 2026-06-25 at $341
+- **BGS 9**: 2 sales, newest 2025-11-14 at $350
+- **BGS 8.5**: 4 sales, newest 2025-10-09 at $156
+- **BGS 8**: 1 sale, newest 2025-09-14 at $126
+- **BGS 7.5**: 1 sale, newest 2022-04-03 at $55
+- **CGC 6.5**: 1 sale, newest 2024-10-06 at $86
+- **CGC 7.5**: 2 sales, newest 2026-02-14 at $225
+- **CGC Authentic**: 4 sales, newest 2025-09-21 at $240
+- **CGC Pristine 10**: 3 sales, newest 2026-05-15 at $2,000
+- **SGC 10**: 4 sales, newest 2025-05-19 at $570
+- **SGC 8.5**: 2 sales, newest 2022-07-10 at $74
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Dawn Wings Necrozma Gx #63
 `dawn-wings-necrozma-gx-63` · checked 2026-12-24 · https://alt.xyz/itm/670c0dde-8872-4108-acd7-2bb0ed5fd5fa/sold
