@@ -14538,3 +14538,5 @@ sylveon-japanese-forbidden-light-61 | ONEREAD-DONE | 2026-12-25 | replaced 2 sal
 zorua-ultra-69 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 6 grades
 greninja-gx-japanese-forbidden-light-20 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 17 grades
 deoxys-japanese-sky-splitting-charisma-42 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 13 grades
+swampert-japanese-sky-splitting-charisma-24 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 7 grades
+lugia-gx-starter-decks-purchase-campaign-japanese-card-game-p-promo-237 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 4 grades

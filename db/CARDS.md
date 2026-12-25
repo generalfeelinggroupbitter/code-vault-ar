@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600557 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600600 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122660,9 +122660,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-10-19 at $745
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Lugia/(Gx Starter Decks Purchase Campaign) #237SMP
-`lugia-gx-starter-decks-purchase-campaign-japanese-card-game-p-promo-237` · checked 2026-12-24 · https://alt.xyz/itm/77c3d38f-1e5f-41b9-b4f6-58a62d7d3562/sold
+`lugia-gx-starter-decks-purchase-campaign-japanese-card-game-p-promo-237` · checked 2026-12-25 · https://alt.xyz/itm/77c3d38f-1e5f-41b9-b4f6-58a62d7d3562/sold, https://alt.xyz/itm/5648abf1-6a11-4f1c-a0fa-4e9ee224762f/sold
 
-- **BGS 9.5**: 3 sales, newest 2026-11-10 at $52
+- **BGS 9.5**: 8 sales, newest 2026-12-17 at $23
+- **BGS 9**: 3 sales, newest 2026-11-13 at $28
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Red's Pikachu P/(Th Anniversary Pokémon Center Purchase Campaign) #270SMP
 `reds-pikachu-jp-20th-anniversary-pokemon-center-promo-270` · checked 2026-12-25 · https://alt.xyz/itm/492f9ecd-2269-496e-a069-162d50866b99/sold, https://alt.xyz/itm/7d17c998-4518-45b0-934f-fed8dcd60e2a/sold
@@ -126711,9 +126712,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-05-01 at $28
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Swampert #024
-`swampert-japanese-sky-splitting-charisma-24` · checked 2026-12-24 · https://alt.xyz/itm/dfdb35a6-dfc1-45db-800f-11db6b4e211b/sold
+`swampert-japanese-sky-splitting-charisma-24` · checked 2026-12-25 · https://alt.xyz/itm/dfdb35a6-dfc1-45db-800f-11db6b4e211b/sold, https://alt.xyz/itm/9d3ed641-cd32-4122-89bb-487918b2106e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $70
+- **PSA 10**: 15 sales, newest 2026-12-11 at $70
+- **PSA 9**: 1 sale, newest 2026-10-18 at $23
+- **CGC 10**: 14 sales, newest 2026-12-13 at $12
+- **CGC 9**: 6 sales, newest 2026-10-26 at $15
+- **CGC Pristine 10**: 3 sales, newest 2026-07-12 at $16
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Torchic #016
 `torchic-japanese-sky-splitting-charisma-16` · checked 2026-12-25 · https://alt.xyz/itm/a3691872-07d5-4a29-9895-26820032b878/sold, https://alt.xyz/itm/f3eb8023-2e2c-4cb6-809e-e3400b5c252b/sold
