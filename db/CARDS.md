@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637393 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637586 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133520,9 +133520,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-17 at $811
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Gengar #33
-`gengar-japanese-double-blaze-33` · checked 2026-12-24 · https://alt.xyz/itm/dd4d4643-c0b9-47ba-974b-f1e02cc9f3b1/sold
+`gengar-japanese-double-blaze-33` · checked 2026-12-25 · https://alt.xyz/itm/dd4d4643-c0b9-47ba-974b-f1e02cc9f3b1/sold, https://alt.xyz/itm/c8b35931-e349-4e32-b675-abedefc4bdb8/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-25 at $163
+- **PSA 10**: 16 sales, newest 2026-12-23 at $70
+- **PSA 9**: 13 sales, newest 2026-12-22 at $41
+- **PSA 8**: 7 sales, newest 2026-12-15 at $75
+- **PSA 7**: 1 sale, newest 2025-11-03 at $67
+- **PSA 6**: 2 sales, newest 2026-09-03 at $21
+- **PSA 5**: 2 sales, newest 2026-06-13 at $21
+- **PSA 4**: 1 sale, newest 2026-02-10 at $16
+- **CGC 10**: 15 sales, newest 2026-12-20 at $18
+- **CGC 9.5**: 6 sales, newest 2026-10-04 at $15
+- **CGC 9**: 13 sales, newest 2026-12-20 at $11
+- **CGC 8.5**: 7 sales, newest 2026-12-20 at $8
+- **CGC 8**: 3 sales, newest 2026-11-29 at $25
+- **CGC 7**: 1 sale, newest 2026-07-19 at $8
+- **BGS 10**: 1 sale, newest 2026-03-09 at $300
+- **BGS 9.5**: 2 sales, newest 2026-07-05 at $70
+- **BGS 9**: 1 sale, newest 2026-11-04 at $20
+- **CGC 7.5**: 1 sale, newest 2025-06-26 at $10
+- **CGC Authentic**: 6 sales, newest 2026-11-01 at $10
+- **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $38
+- **PSA Authentic**: 1 sale, newest 2024-08-26 at $243
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Mew #37
 `mew-japanese-double-blaze-holo-37` · checked 2026-12-24 · https://alt.xyz/itm/46c5bae9-107b-454a-aa48-bcddf0c02d0e/sold
@@ -133564,10 +133583,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-10-19 at $33
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Red's Challenge #107
-`reds-challenge-japanese-double-blaze-107` · checked 2026-12-24 · https://alt.xyz/itm/1988c8ba-461c-4817-b3de-0bfade3ebdbf/sold
+`reds-challenge-japanese-double-blaze-107` · checked 2026-12-25 · https://alt.xyz/itm/1988c8ba-461c-4817-b3de-0bfade3ebdbf/sold, https://alt.xyz/itm/9b663367-e3a4-4cc5-b80f-9d1759785e3b/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-09 at $160
-- **CGC 10**: 1 sale, newest 2026-10-23 at $140
+- **PSA 10**: 16 sales, newest 2026-12-18 at $105
+- **PSA 9**: 16 sales, newest 2026-12-14 at $50
+- **PSA 8**: 15 sales, newest 2026-11-04 at $73
+- **PSA 5**: 2 sales, newest 2025-10-26 at $26
+- **CGC 10**: 16 sales, newest 2026-12-23 at $73
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $41
+- **CGC 9**: 4 sales, newest 2026-09-16 at $92
+- **CGC 8.5**: 3 sales, newest 2026-09-20 at $40
+- **CGC 8**: 4 sales, newest 2026-12-09 at $23
+- **BGS 10**: 2 sales, newest 2025-12-13 at $225
+- **BGS 9.5**: 9 sales, newest 2026-06-21 at $135
+- **CGC Pristine 10**: 16 sales, newest 2026-08-20 at $133
+- **PSA Authentic**: 1 sale, newest 2026-03-31 at $560
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Piplup #052
 `piplup-japanese-dream-league-52` · checked 2026-12-24 · https://alt.xyz/itm/3a8e258d-5b01-4e7f-96eb-f129913bf489/sold
