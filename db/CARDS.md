@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628182 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628291 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134266,9 +134266,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-17 at $175
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Dedenne Gx #175
-`dedenne-gx-japanese-tag-team-all-stars-175` · checked 2026-12-24 · https://alt.xyz/itm/fb1948ba-6add-44da-b6cf-d590aa79a245/sold
+`dedenne-gx-japanese-tag-team-all-stars-175` · checked 2026-12-25 · https://alt.xyz/itm/fb1948ba-6add-44da-b6cf-d590aa79a245/sold, https://alt.xyz/itm/61b80331-0185-4fd6-b36c-7336860f34e5/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-23 at $309
+- **PSA 9**: 15 sales, newest 2026-12-23 at $50
+- **PSA 8**: 6 sales, newest 2026-12-19 at $46
+- **CGC 10**: 14 sales, newest 2026-11-15 at $54
+- **CGC 9.5**: 1 sale, newest 2026-03-03 at $92
+- **CGC 9**: 1 sale, newest 2024-06-19 at $18
+- **CGC 7**: 1 sale, newest 2024-04-28 at $14
+- **BGS 10**: 5 sales, newest 2026-07-03 at $350
+- **BGS 9.5**: 4 sales, newest 2025-09-15 at $59
+- **BGS 9**: 2 sales, newest 2025-06-04 at $30
+- **BGS Black Label 10**: 2 sales, newest 2025-01-12 at $187
+- **CGC Pristine 10**: 13 sales, newest 2026-11-01 at $168
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Ditto #108
 `ditto-japanese-tag-team-gx-all-stars-108` · checked 2026-12-25 · https://alt.xyz/itm/43a3e201-8ba3-4b46-b9c4-a1bdff858d16/sold, https://alt.xyz/itm/ab219f11-6714-4fec-8220-08eeca1c9bc8/sold
@@ -135485,9 +135496,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-26 at $157
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Celesteela Gx #228
-`celesteela-gx-unbroken-bonds-228` · checked 2026-12-24 · https://alt.xyz/itm/fd0ff2d8-f257-4ea5-b930-e17807a42ed7/sold
+`celesteela-gx-unbroken-bonds-228` · checked 2026-12-25 · https://alt.xyz/itm/fd0ff2d8-f257-4ea5-b930-e17807a42ed7/sold, https://alt.xyz/itm/0bcbd372-5919-4258-81d0-cbf75d656cc3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $320
+- **PSA 10**: 16 sales, newest 2026-12-17 at $320
+- **PSA 9**: 15 sales, newest 2026-05-31 at $25
+- **PSA 8**: 12 sales, newest 2026-03-05 at $11
+- **PSA 7**: 1 sale, newest 2021-06-20 at $30
+- **PSA 2**: 1 sale, newest 2023-03-29 at $3
+- **CGC 10**: 1 sale, newest 2025-05-19 at $22
+- **CGC 9**: 2 sales, newest 2026-10-31 at $22
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $12
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Charizard Gx/Reshiram #194
 `charizard-gx-reshiram-unbroken-bonds-194` · checked 2026-12-25 · https://alt.xyz/itm/4224bbd5-be71-4b3e-9447-20888c9ba17c/sold, https://alt.xyz/itm/a18b9a43-7133-4e67-afc9-7001acddfa45/sold
