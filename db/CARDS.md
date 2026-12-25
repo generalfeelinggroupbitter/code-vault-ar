@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642351 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642390 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129711,9 +129711,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-13 at $75
 
 ## 2019 Pokémon 2019 World Championships Deck: Mind Blown Naganadel Gx #160
-`naganadel-gx-2019-world-championships-deck-mind-blown-160` · checked 2026-12-24 · https://alt.xyz/itm/8cf7ddf0-efbb-4365-b1f9-1d22e13d661e/sold
+`naganadel-gx-2019-world-championships-deck-mind-blown-160` · checked 2026-12-26 · https://alt.xyz/itm/8cf7ddf0-efbb-4365-b1f9-1d22e13d661e/sold, https://alt.xyz/itm/61a00370-208e-4dff-9751-f3e3e7ec20e8/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $175
+- **PSA 10**: 6 sales, newest 2026-12-05 at $175
+- **PSA 8**: 1 sale, newest 2026-11-01 at $18
 
 ## 2019 Pokémon 2019 World Championships Deck: Perfection Reshiram Charizard Gx #20
 `reshiram-charizard-gx-2019-world-championships-deck-perfection-20` · checked 2026-12-25 · https://alt.xyz/itm/05ca3136-3536-4def-93a7-f133d42cd4dc/sold, https://alt.xyz/itm/da23f786-e1c7-450c-bd49-a024f3653bf1/sold
@@ -129946,9 +129947,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-10-21 at $750
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Munchlax #40
-`munchlax-japanese-enhanced-expansion-pack-gg-end-40` · checked 2026-12-24 · https://alt.xyz/itm/6472f741-37ca-4a56-a7ab-7196b5655bd7/sold
+`munchlax-japanese-enhanced-expansion-pack-gg-end-40` · checked 2026-12-26 · https://alt.xyz/itm/6472f741-37ca-4a56-a7ab-7196b5655bd7/sold, https://alt.xyz/itm/da8ed093-58b3-4611-88aa-bda6b3555fc8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $180
+- **PSA 10**: 16 sales, newest 2026-11-29 at $180
+- **PSA 9**: 8 sales, newest 2026-12-11 at $22
+- **PSA 8**: 2 sales, newest 2026-08-09 at $19
+- **CGC 10**: 3 sales, newest 2026-09-27 at $25
+- **CGC 9**: 4 sales, newest 2026-08-16 at $11
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $6
+- **CGC 6.5**: 2 sales, newest 2026-08-02 at $6
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Pikachu #009
 `pikachu-japanese-enhanced-expansion-pack-gg-end-9` · checked 2026-12-24 · https://alt.xyz/itm/aa230c72-316a-449c-a5b2-54e75bb2e3bc/sold
