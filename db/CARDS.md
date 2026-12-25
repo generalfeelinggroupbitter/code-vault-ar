@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589335 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589543 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122197,11 +122197,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-12-12 at $51
 
 ## 2018 Forbidden Light English Ultra Necrozma Gx #127
-`ultra-necrozma-gx-forbidden-light-127` · checked 2026-12-24 · https://alt.xyz/itm/60e1869c-a753-49ac-b9c8-ad9d9caff0aa/sold
+`ultra-necrozma-gx-forbidden-light-127` · checked 2026-12-25 · https://alt.xyz/itm/60e1869c-a753-49ac-b9c8-ad9d9caff0aa/sold, https://alt.xyz/itm/24ca5537-c76b-438a-a512-c70a30ffc40b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $650
-- **PSA 9**: 3 sales, newest 2026-11-25 at $85
+- **PSA 10**: 16 sales, newest 2026-11-13 at $650
+- **PSA 9**: 16 sales, newest 2026-11-25 at $85
+- **PSA 8**: 8 sales, newest 2026-06-13 at $47
+- **PSA 7**: 2 sales, newest 2026-02-12 at $32
+- **PSA 6**: 1 sale, newest 2026-07-29 at $34
+- **PSA 5**: 1 sale, newest 2023-04-30 at $11
+- **CGC 10**: 1 sale, newest 2026-11-29 at $29
+- **CGC 9.5**: 2 sales, newest 2025-10-05 at $20
+- **CGC 9**: 2 sales, newest 2026-05-09 at $20
+- **CGC 8.5**: 3 sales, newest 2026-09-16 at $7
+- **BGS 10**: 1 sale, newest 2024-03-15 at $68
 - **BGS 9.5**: 1 sale, newest 2026-11-05 at $130
+- **BGS 8**: 1 sale, newest 2025-05-25 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-03-16 at $111
+- **SGC 9**: 1 sale, newest 2025-11-09 at $40
 
 ## 2018 Forbidden Light English Ultra Necrozma Gx #140
 `ultra-necrozma-gx-forbidden-light-140` · checked 2026-12-25 · https://alt.xyz/itm/9009179f-fea1-4cd7-b153-e47b9642d3d3/sold, https://alt.xyz/itm/50361123-d4d0-4ca8-ac16-1b6791e90a97/sold
@@ -125313,12 +125325,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 1.5**: 1 sale, newest 2026-10-15 at $2,047
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Card Friendly Shop Purchase Campaign Holo Pikachu #227SMP
-`pikachu-japanese-promo-holo-227` · checked 2026-12-24 · https://alt.xyz/itm/bbcc3f65-6ea7-4dca-95d5-b52e0d3366c2/sold
+`pikachu-japanese-promo-holo-227` · checked 2026-12-25 · https://alt.xyz/itm/bbcc3f65-6ea7-4dca-95d5-b52e0d3366c2/sold, https://alt.xyz/itm/ac9281dc-ca58-4125-a9a2-251710c93087/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $259
-- **PSA 9**: 8 sales, newest 2026-12-18 at $75
-- **PSA 8**: 1 sale, newest 2026-12-20 at $77
-- **CGC 9**: 1 sale, newest 2026-11-30 at $135
+- **PSA 10**: 12 sales, newest 2026-12-21 at $2,699
+- **PSA 9**: 16 sales, newest 2026-12-20 at $1,500
+- **PSA 8**: 16 sales, newest 2026-12-13 at $1,100
+- **PSA 7**: 16 sales, newest 2026-12-18 at $1,900
+- **PSA 6**: 5 sales, newest 2026-03-15 at $1,830
+- **PSA 5**: 6 sales, newest 2026-07-24 at $1,800
+- **PSA 4**: 1 sale, newest 2025-10-09 at $550
+- **PSA 3**: 2 sales, newest 2026-04-01 at $2,000
+- **PSA 2**: 1 sale, newest 2026-04-13 at $1,500
+- **CGC 10**: 14 sales, newest 2026-12-17 at $1,392
+- **CGC 9**: 2 sales, newest 2024-09-13 at $275
+- **CGC 8.5**: 4 sales, newest 2026-09-01 at $1,500
+- **BGS 10**: 15 sales, newest 2026-12-20 at $2,640
+- **BGS 9.5**: 16 sales, newest 2026-11-11 at $2,225
+- **BGS 9**: 2 sales, newest 2025-01-30 at $380
+- **BGS Black Label 10**: 15 sales, newest 2026-12-21 at $9,000
+- **CGC Authentic**: 1 sale, newest 2025-06-29 at $810
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $3,480
+- **Factory Sealed**: 6 sales, newest 2026-12-04 at $1,926
+- **PSA Authentic**: 8 sales, newest 2025-03-23 at $429
+- **SGC 10**: 8 sales, newest 2026-11-28 at $1,446
+- **SGC 9.5**: 2 sales, newest 2022-05-09 at $320
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Card Gym Alolan Marowak Gx #252SMP
 `alolan-marowak-gx-japanese-promo-252` · checked 2026-12-24 · https://alt.xyz/itm/729dad08-91a6-40f2-8fe7-2a884be9c236/sold
