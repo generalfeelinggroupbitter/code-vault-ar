@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636135 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636189 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134599,9 +134599,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2025-03-06 at $75
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Special Jumbo Card Pack Mewtwo Gx Version Detective Pikachu #339SMP
-`detective-pikachu-japanese-promo-339` · checked 2026-12-24 · https://alt.xyz/itm/52f80afa-eeaf-4d96-8d55-aa14e835433e/sold
+`detective-pikachu-japanese-promo-339` · checked 2026-12-25 · https://alt.xyz/itm/52f80afa-eeaf-4d96-8d55-aa14e835433e/sold, https://alt.xyz/itm/d562e6a6-ea05-4400-ad3b-e2e7557179a8/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-18 at $208
+- **PSA 9**: 15 sales, newest 2026-12-23 at $33
+- **PSA 8**: 8 sales, newest 2026-09-17 at $29
+- **PSA 7**: 4 sales, newest 2022-08-15 at $5
+- **PSA 6**: 3 sales, newest 2025-12-03 at $15
+- **PSA 1**: 7 sales, newest 2026-12-24 at $40
+- **CGC 10**: 6 sales, newest 2026-12-20 at $36
+- **CGC 9.5**: 1 sale, newest 2025-09-21 at $26
+- **CGC 9**: 1 sale, newest 2026-02-22 at $34
+- **CGC 8**: 1 sale, newest 2026-12-19 at $2
+- **BGS 10**: 3 sales, newest 2025-09-28 at $177
+- **BGS 9.5**: 1 sale, newest 2024-06-30 at $18
+- **CGC Authentic**: 1 sale, newest 2026-04-04 at $21
+- **CGC Pristine 10**: 3 sales, newest 2026-09-27 at $144
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Stamp Friendly Shop Retailer Purchase Campaign Eevee #326SMP
 `eevee-japanese-promo-326` · checked 2026-12-24 · https://alt.xyz/itm/5356eebd-d41f-4fc4-a2b3-b40f26fc12b3/sold
