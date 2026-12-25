@@ -14127,3 +14127,5 @@ mimikyu-gx-lost-thunder-226 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales (las
 professor-elms-lecture-lost-thunder-188 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 11 grades
 pretend-boss-pikachu-team-skull-japanese-promo-197 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 26 grades
 pretend-boss-pikachu-team-galactic-japanese-194 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 15 grades
+pretend-boss-pikachu-japanese-192 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 24 grades
+rayquaza-gx-celestial-storm-160 | ONEREAD-DONE | 2026-12-25 | replaced 42 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 31 grades

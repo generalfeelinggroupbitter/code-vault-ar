@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582821 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582927 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123198,17 +123198,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-11-05 at $140
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Rayquaza Gx #160
-`rayquaza-gx-celestial-storm-160` · checked 2026-12-24 · https://alt.xyz/itm/103d6fe8-9e9e-4557-91a3-50dbfc3d5515/sold
+`rayquaza-gx-celestial-storm-160` · checked 2026-12-25 · https://alt.xyz/itm/103d6fe8-9e9e-4557-91a3-50dbfc3d5515/sold, https://alt.xyz/itm/3aabd31f-fd86-440d-9feb-13e99b841dad/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $1,350
 - **PSA 9**: 16 sales, newest 2026-12-20 at $174
-- **PSA 8**: 3 sales, newest 2026-12-13 at $188
-- **PSA 7**: 1 sale, newest 2026-12-19 at $108
-- **PSA 6**: 1 sale, newest 2026-11-04 at $123
-- **CGC 10**: 2 sales, newest 2026-10-18 at $404
-- **CGC 8.5**: 1 sale, newest 2026-12-20 at $123
-- **BGS 9.5**: 1 sale, newest 2026-11-27 at $1,150
+- **PSA 8**: 13 sales, newest 2026-12-13 at $188
+- **PSA 7**: 6 sales, newest 2026-12-19 at $108
+- **PSA 6**: 6 sales, newest 2026-11-04 at $123
+- **PSA 5**: 1 sale, newest 2023-02-02 at $6
+- **PSA 4**: 1 sale, newest 2026-05-06 at $35
+- **CGC 10**: 9 sales, newest 2026-10-18 at $404
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $125
+- **CGC 9**: 8 sales, newest 2026-04-26 at $67
+- **CGC 8.5**: 3 sales, newest 2026-12-20 at $123
+- **CGC 8**: 1 sale, newest 2024-04-08 at $36
+- **BGS 9.5**: 4 sales, newest 2026-11-27 at $1,150
+- **BGS 9**: 5 sales, newest 2026-07-22 at $275
 - **BGS 8.5**: 1 sale, newest 2026-12-03 at $127
+- **BGS 8**: 1 sale, newest 2025-01-20 at $39
+- **CGC 7.5**: 1 sale, newest 2026-09-18 at $54
+- **CGC Authentic**: 3 sales, newest 2025-05-25 at $25
+- **CGC Pristine 10**: 5 sales, newest 2026-07-06 at $1,300
+- **SGC 10**: 1 sale, newest 2025-04-01 at $170
+- **TAG 9**: 1 sale, newest 2026-04-23 at $137
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Reverse Holo Jirachi #97
 `jirachi-celestial-storm-reverse-holo-97` · checked 2026-12-24 · https://alt.xyz/itm/91a164b7-3924-490a-9d7a-65c61608fb58/sold
@@ -123918,13 +123930,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-03 at $100
 
 ## 2018 Pokémon Sun and Moon Japanese Team Aqua Team Rainbow Rocket's Ambition Campaign Pretend Boss Pikachu #192
-`pretend-boss-pikachu-japanese-192` · checked 2026-12-24 · https://alt.xyz/itm/c1ba7144-e48d-4732-804c-fbe73e7eda58/sold
+`pretend-boss-pikachu-japanese-192` · checked 2026-12-25 · https://alt.xyz/itm/c1ba7144-e48d-4732-804c-fbe73e7eda58/sold, https://alt.xyz/itm/09c23b0b-dde1-45b9-a415-1d7ddd485942/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-17 at $2,160
-- **PSA 9**: 1 sale, newest 2026-11-15 at $870
-- **PSA 8**: 2 sales, newest 2026-10-31 at $495
-- **CGC 10**: 1 sale, newest 2026-12-19 at $910
-- **CGC 8**: 1 sale, newest 2026-11-01 at $786
+- **PSA 10**: 16 sales, newest 2026-12-17 at $2,160
+- **PSA 9**: 16 sales, newest 2026-11-15 at $870
+- **PSA 8**: 16 sales, newest 2026-10-31 at $495
+- **PSA 7**: 3 sales, newest 2024-05-12 at $180
+- **PSA 4**: 1 sale, newest 2025-12-05 at $200
+- **CGC 10**: 3 sales, newest 2026-12-19 at $910
+- **CGC 8**: 2 sales, newest 2026-11-01 at $786
+- **BGS 10**: 2 sales, newest 2026-04-05 at $4,500
+- **BGS 9.5**: 4 sales, newest 2026-04-30 at $1,115
+- **BGS Black Label 10**: 1 sale, newest 2025-07-27 at $3,880
 
 ## 2018 Pokémon Sun and Moon Japanese Team Flare Team Rainbow Rocket's Ambition Pretend Boss Pikachu #196
 `pretend-boss-pikachu-japanese-196` · checked 2026-12-24 · https://alt.xyz/itm/af8ad34a-2bbd-4cc4-a398-ddfa767b56a1/sold
