@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639856 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639995 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129558,9 +129558,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-10-18 at $312
 
 ## 2019 Extra Regulation Box Japanese M Rayquaza Ex #20
-`m-rayquaza-ex-japanese-extra-regulation-box-20` · checked 2026-12-24 · https://alt.xyz/itm/16359748-ec19-4666-94b7-8d187db6ae0e/sold
+`m-rayquaza-ex-japanese-extra-regulation-box-20` · checked 2026-12-25 · https://alt.xyz/itm/16359748-ec19-4666-94b7-8d187db6ae0e/sold, https://alt.xyz/itm/6ebdede9-18cf-4d41-9158-f1e727178955/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-22 at $155
+- **PSA 10**: 16 sales, newest 2026-12-20 at $131
+- **PSA 9**: 15 sales, newest 2026-11-30 at $43
+- **PSA 8**: 1 sale, newest 2026-04-10 at $43
+- **PSA 7**: 1 sale, newest 2026-10-25 at $60
+- **PSA 5**: 1 sale, newest 2025-09-17 at $27
+- **CGC 10**: 16 sales, newest 2026-12-11 at $58
+- **CGC 9**: 6 sales, newest 2026-05-31 at $49
+- **CGC 8.5**: 3 sales, newest 2025-10-26 at $26
+- **CGC Authentic**: 2 sales, newest 2026-12-06 at $43
+- **CGC Pristine 10**: 7 sales, newest 2026-11-11 at $208
 
 ## 2019 Hidden Fates - German Hidden Fates Ultra-Premium Collection Alt. Art Rayquaza Gx #177a
 `rayquaza-gx-hidden-fates-german-177` · checked 2026-12-25 · https://alt.xyz/itm/524f9d33-9c6c-4f14-babf-ce0aacdd09c0/sold, https://alt.xyz/itm/5139dd93-27b6-47aa-ba4a-101e605041dc/sold
@@ -135150,10 +135159,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-10-29 at $75
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Braixen/Charizard Gx #75
-`braixen-charizard-gx-japanese-remix-bout-75` · checked 2026-12-24 · https://alt.xyz/itm/b2c30eb4-a960-45d5-944c-0cebdb294825/sold
+`braixen-charizard-gx-japanese-remix-bout-75` · checked 2026-12-25 · https://alt.xyz/itm/b2c30eb4-a960-45d5-944c-0cebdb294825/sold, https://alt.xyz/itm/d3c891e8-6b4f-40fd-80ea-74b77a3a559c/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $192
+- **PSA 10**: 15 sales, newest 2026-12-06 at $192
+- **PSA 9**: 15 sales, newest 2026-11-09 at $61
+- **PSA 8**: 10 sales, newest 2026-02-06 at $55
+- **PSA 7**: 1 sale, newest 2022-03-06 at $23
+- **PSA 6**: 1 sale, newest 2025-06-18 at $29
+- **PSA 4**: 1 sale, newest 2023-06-25 at $32
+- **CGC 10**: 16 sales, newest 2026-12-13 at $74
+- **CGC 9.5**: 3 sales, newest 2026-06-13 at $72
+- **CGC 9**: 6 sales, newest 2026-10-18 at $50
+- **CGC 8.5**: 2 sales, newest 2024-11-10 at $38
 - **BGS 10**: 1 sale, newest 2026-10-18 at $191
+- **BGS 9.5**: 4 sales, newest 2026-04-09 at $113
+- **BGS 9**: 3 sales, newest 2026-07-05 at $54
+- **CGC Pristine 10**: 10 sales, newest 2026-10-25 at $156
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Venusaur/Snivy Gx #066
 `venusaur-snivy-gx-japanese-remix-bout-66` · checked 2026-12-25 · https://alt.xyz/itm/c05a32e6-0d1d-40b3-b505-4723e4e19c3d/sold, https://alt.xyz/itm/b201b22a-5b73-4b9a-96ea-98194eb10d65/sold
