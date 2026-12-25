@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627138 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627271 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129528,10 +129528,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-11-22 at $155
 
 ## 2019 Hidden Fates - German Hidden Fates Ultra-Premium Collection Alt. Art Rayquaza Gx #177a
-`rayquaza-gx-hidden-fates-german-177` · checked 2026-12-24 · https://alt.xyz/itm/524f9d33-9c6c-4f14-babf-ce0aacdd09c0/sold
+`rayquaza-gx-hidden-fates-german-177` · checked 2026-12-25 · https://alt.xyz/itm/524f9d33-9c6c-4f14-babf-ce0aacdd09c0/sold, https://alt.xyz/itm/5139dd93-27b6-47aa-ba4a-101e605041dc/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $467
-- **PSA 9**: 1 sale, newest 2026-11-19 at $165
+- **PSA 10**: 9 sales, newest 2026-12-09 at $456
+- **PSA 9**: 7 sales, newest 2026-12-13 at $148
+- **BGS 10**: 3 sales, newest 2026-12-14 at $2,800
+- **BGS 8**: 1 sale, newest 2026-09-18 at $129
+- **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $315
 
 ## 2019 Hidden Fates English Holo Alolan Vulpix #SV8
 `alolan-vulpix-hidden-fates-holo-sv8` · checked 2026-12-24 · https://alt.xyz/itm/b6742a79-09a4-4498-affb-84c196f9a9db/sold
@@ -136144,9 +136147,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2023-02-19 at $50
 
 ## 2019 Pokémon Sun and Moon Unified Minds Garchomp/Giratina Gx #146
-`garchomp-giratina-gx-unified-minds-146` · checked 2026-12-24 · https://alt.xyz/itm/5f2fd01c-f5a5-423e-b213-d890decb919d/sold
+`garchomp-giratina-gx-unified-minds-146` · checked 2026-12-25 · https://alt.xyz/itm/5f2fd01c-f5a5-423e-b213-d890decb919d/sold, https://alt.xyz/itm/98be1a9f-97b2-414e-b9a3-870f8ed496d1/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-15 at $370
+- **PSA 10**: 13 sales, newest 2026-12-15 at $370
+- **PSA 9**: 12 sales, newest 2026-12-22 at $72
+- **PSA 8**: 15 sales, newest 2026-11-22 at $60
+- **PSA 7**: 15 sales, newest 2026-12-07 at $35
+- **PSA 6**: 3 sales, newest 2026-12-21 at $36
+- **CGC 10**: 16 sales, newest 2026-11-26 at $76
+- **CGC 9.5**: 3 sales, newest 2026-07-05 at $50
+- **CGC 9**: 16 sales, newest 2026-10-19 at $65
+- **CGC 8.5**: 9 sales, newest 2026-12-13 at $32
+- **CGC 8**: 4 sales, newest 2026-11-22 at $34
+- **CGC 7**: 2 sales, newest 2025-08-03 at $25
+- **BGS 9.5**: 4 sales, newest 2026-12-06 at $99
+- **BGS 9**: 3 sales, newest 2026-09-10 at $65
+- **BGS 8.5**: 2 sales, newest 2026-05-03 at $46
+- **CGC 5.5**: 2 sales, newest 2026-10-04 at $26
+- **CGC 7.5**: 3 sales, newest 2026-08-02 at $32
+- **CGC Authentic**: 4 sales, newest 2026-09-05 at $100
+- **CGC Pristine 10**: 2 sales, newest 2025-12-07 at $204
+- **SGC 8.5**: 1 sale, newest 2023-02-02 at $16
 
 ## 2019 Pokémon Sun and Moon Unified Minds Garchomp/Giratina Gx #228
 `garchomp-giratina-gx-unified-minds-228` · checked 2026-12-25 · https://alt.xyz/itm/105cb340-48ed-48c3-9ff7-89a2e6e8adef/sold, https://alt.xyz/itm/f621688d-9331-4fd3-a11d-9455e4aa9979/sold
