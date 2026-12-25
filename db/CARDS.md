@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599774 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599785 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128774,9 +128774,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-01-21 at $11
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Eevee #105
-`eevee-ultra-105` · checked 2026-12-24 · https://alt.xyz/itm/c683b83e-3ca7-438c-92d1-9aff015e96aa/sold
+`eevee-ultra-105` · checked 2026-12-25 · https://alt.xyz/itm/c683b83e-3ca7-438c-92d1-9aff015e96aa/sold, https://alt.xyz/itm/03d2f57f-47c4-4a59-835c-1c96d1e9f5b1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $175
+- **PSA 10**: 3 sales, newest 2026-10-16 at $175
+- **PSA 9**: 2 sales, newest 2026-07-17 at $17
+- **PSA 8**: 2 sales, newest 2025-12-21 at $10
+- **CGC 10**: 1 sale, newest 2025-05-13 at $20
+- **CGC 9**: 1 sale, newest 2025-07-15 at $10
+- **CGC Authentic**: 4 sales, newest 2026-08-02 at $5
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Lillie #125a
 `lillie-ultra-125` · checked 2026-12-25 · https://alt.xyz/itm/95554dcb-1bbd-48c2-a45c-756aca27b3ba/sold, https://alt.xyz/itm/b48de771-2e25-4c21-8813-470787997bbe/sold, https://alt.xyz/itm/5e1735af-67ff-4bad-89cf-d39cb047c1bd/sold
