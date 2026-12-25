@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585490 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585553 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123615,9 +123615,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-16 at $650
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Altaria #40
-`altaria-dragon-majesty-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/4ad452c6-2612-4f9a-ad95-222689a89c25/sold
+`altaria-dragon-majesty-holo-40` · checked 2026-12-25 · https://alt.xyz/itm/4ad452c6-2612-4f9a-ad95-222689a89c25/sold, https://alt.xyz/itm/585ee5ba-c081-4ee7-94b2-89c43e8f50f7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $922
+- **PSA 10**: 10 sales, newest 2026-12-13 at $922
+- **PSA 9**: 12 sales, newest 2026-06-18 at $14
+- **PSA 8**: 2 sales, newest 2026-05-03 at $14
+- **PSA 7**: 2 sales, newest 2026-05-01 at $15
+- **CGC 9.5**: 1 sale, newest 2025-11-20 at $16
+- **CGC 9**: 2 sales, newest 2026-07-14 at $20
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $7
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Charizard #3
 `charizard-dragon-majesty-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/0ad94292-88c3-4b30-aa80-608fc6efd72d/sold
@@ -125900,10 +125906,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-14 at $70
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Palkia Gx #147
-`palkia-gx-ultra-prism-147` · checked 2026-12-24 · https://alt.xyz/itm/c9bd084e-183e-420f-8a39-80dc7e4ae471/sold
+`palkia-gx-ultra-prism-147` · checked 2026-12-25 · https://alt.xyz/itm/c9bd084e-183e-420f-8a39-80dc7e4ae471/sold, https://alt.xyz/itm/e268d475-fe0b-4d53-9c74-60416106f505/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-23 at $770
-- **PSA 9**: 5 sales, newest 2026-11-08 at $118
+- **PSA 10**: 11 sales, newest 2026-12-23 at $770
+- **PSA 9**: 15 sales, newest 2026-11-08 at $118
+- **PSA 8**: 13 sales, newest 2026-01-25 at $25
+- **PSA 7**: 4 sales, newest 2026-05-06 at $25
+- **PSA 6**: 2 sales, newest 2026-02-14 at $12
+- **CGC 10**: 1 sale, newest 2025-11-02 at $26
+- **CGC 9**: 4 sales, newest 2025-05-02 at $27
+- **CGC 8**: 1 sale, newest 2024-12-08 at $11
+- **CGC 2.5**: 1 sale, newest 2026-09-18 at $6
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Pokémon Fan Club #155
 `pokemon-fan-club-ultra-prism-155` · checked 2026-12-24 · https://alt.xyz/itm/a4e74b4c-b4cd-4220-93cc-b5460002d231/sold
