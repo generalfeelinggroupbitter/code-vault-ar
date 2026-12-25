@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637826 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637959 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136585,9 +136585,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-09-25 at $25
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Buzzwole/Pheromosa Gx #1
-`buzzwole-pheromosa-gx-unbroken-bonds-1` · checked 2026-12-24 · https://alt.xyz/itm/16b34800-fac7-43ad-8097-812f8ed47e54/sold
+`buzzwole-pheromosa-gx-unbroken-bonds-1` · checked 2026-12-25 · https://alt.xyz/itm/16b34800-fac7-43ad-8097-812f8ed47e54/sold, https://alt.xyz/itm/4673d893-1622-4f08-8800-eb2346f13c0b/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-10 at $151
+- **PSA 10**: 16 sales, newest 2026-12-10 at $151
+- **PSA 9**: 16 sales, newest 2026-12-24 at $38
+- **PSA 8**: 16 sales, newest 2026-10-16 at $30
+- **PSA 7**: 5 sales, newest 2026-08-24 at $15
+- **PSA 6**: 4 sales, newest 2026-04-19 at $16
+- **PSA 5**: 1 sale, newest 2026-01-22 at $14
+- **PSA 4**: 1 sale, newest 2022-10-22 at $9
+- **PSA 1**: 1 sale, newest 2026-06-23 at $37
+- **CGC 10**: 15 sales, newest 2026-12-03 at $44
+- **CGC 9.5**: 1 sale, newest 2024-10-27 at $8
+- **CGC 9**: 5 sales, newest 2026-10-24 at $25
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $11
+- **CGC 8**: 4 sales, newest 2026-12-13 at $11
+- **BGS 9.5**: 2 sales, newest 2025-01-22 at $18
+- **BGS 9**: 3 sales, newest 2026-03-08 at $18
+- **CGC 7.5**: 1 sale, newest 2026-09-30 at $15
+- **CGC Authentic**: 3 sales, newest 2025-12-07 at $13
+- **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $103
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Buzzwole/Pheromosa Gx #191
 `buzzwole-pheromosa-gx-unbroken-bonds-191` · checked 2026-12-25 · https://alt.xyz/itm/599c0a74-ec81-4985-b970-d7b4f2c66b98/sold, https://alt.xyz/itm/e1c6732a-2ff0-4188-81a9-0f42e2017402/sold
@@ -137184,9 +137201,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 2 sales, newest 2026-10-26 at $24
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Mewtwo #75
-`mewtwo-unbroken-bonds-reverse-holo-75` · checked 2026-12-24 · https://alt.xyz/itm/4eed1e1e-aeb6-4223-91d0-5a38fc71820f/sold
+`mewtwo-unbroken-bonds-reverse-holo-75` · checked 2026-12-25 · https://alt.xyz/itm/4eed1e1e-aeb6-4223-91d0-5a38fc71820f/sold, https://alt.xyz/itm/fcc84891-edae-47b6-a0df-e3896fae43d8/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-26 at $239
+- **PSA 10**: 14 sales, newest 2026-09-16 at $770
+- **PSA 9**: 15 sales, newest 2026-11-26 at $239
+- **PSA 8**: 3 sales, newest 2026-10-10 at $16
+- **PSA 6**: 1 sale, newest 2026-12-18 at $31
+- **CGC 10**: 1 sale, newest 2026-12-20 at $96
+- **CGC 9.5**: 1 sale, newest 2024-12-20 at $7
+- **CGC 9**: 3 sales, newest 2026-10-21 at $75
+- **CGC 8.5**: 4 sales, newest 2026-12-13 at $8
+- **CGC 8**: 1 sale, newest 2026-06-14 at $23
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-03-26 at $175
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Pikachu #54
 `pikachu-unbroken-bonds-reverse-holo-54` · checked 2026-12-25 · https://alt.xyz/itm/c7dc7316-c8a9-477e-8ddd-3b4ff8774e89/sold, https://alt.xyz/itm/54435d49-297c-4527-898e-92cc8488b7d9/sold
