@@ -3998,3 +3998,5 @@ latias-latios-gx-team-up-113 | PSA 7 | $11 | 2024-12-22 | Alt-reported eBay (auc
 latias-latios-gx-team-up-113 | CGC 8.5 | $11 | 2024-10-13 | Alt-reported eBay (auction) | grade median $50 | OPEN
 latias-latios-gx-team-up-113 | BGS 9.5 | $37 | 2024-08-11 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $165 | OPEN
 latias-latios-gx-team-up-113 | PSA 7 | $13 | 2024-06-09 | Alt-reported eBay (auction) | grade median $52 | OPEN
+dragonite-unified-minds-151 | PSA 9 | $13 | 2025-05-24 | Alt-reported eBay (auction) | grade median $68 | OPEN
+dragonite-unified-minds-151 | PSA 5 | $3 | 2024-08-04 | Alt-reported eBay (auction) | grade median $14 | OPEN

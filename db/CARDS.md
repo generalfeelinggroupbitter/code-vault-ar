@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 605214 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 605351 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130514,11 +130514,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-08 at $165
 
 ## 2019 Pokémon Sun & Moon Unified Minds Unm-Csms-'21 Kanto 5-Tin Dragonite #151
-`dragonite-unified-minds-151` · checked 2026-12-24 · https://alt.xyz/itm/65650cc4-94bc-4611-be59-6084497cb8fc/sold, https://alt.xyz/itm/527d88f7-4e14-4a37-bebc-725a08609f7a/sold
+`dragonite-unified-minds-151` · checked 2026-12-25 · https://alt.xyz/itm/65650cc4-94bc-4611-be59-6084497cb8fc/sold, https://alt.xyz/itm/527d88f7-4e14-4a37-bebc-725a08609f7a/sold, https://alt.xyz/itm/5f5424d5-6dd1-4290-8724-e04dfbaf7f9c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $10,000
-- **PSA 9**: 1 sale, newest 2026-09-29 at $159
-- **CGC 10**: 2 sales, newest 2026-10-28 at $150
+- **PSA 10**: 16 sales, newest 2026-09-27 at $3,619
+- **PSA 9**: 14 sales, newest 2026-10-13 at $396
+- **PSA 8**: 7 sales, newest 2026-10-08 at $165
+- **PSA 7**: 4 sales, newest 2026-12-24 at $100
+- **PSA 6**: 2 sales, newest 2025-11-23 at $14
+- **PSA 5**: 3 sales, newest 2026-01-01 at $35
+- **PSA 1**: 1 sale, newest 2026-08-30 at $75
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $36
+- **CGC 7**: 1 sale, newest 2025-01-09 at $2
 
 ## 2019 Pokémon Sun and Moon All Stars Collection Set A Traditional Chinese Charizard Gx #170
 `charizard-gx-all-stars-collection-set-a-traditional-chinese-170` · checked 2026-12-24 · https://alt.xyz/itm/2dd8f1f5-3af7-4964-870f-4f0f3ca5a4ea/sold
@@ -130740,10 +130746,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-29 at $540
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Holo Unbroken Bonds 3 Pack Blister Typhlosion #SM185
-`typhlosion-star-promo-holo-sm185` · checked 2026-12-24 · https://alt.xyz/itm/7883c56e-c4b5-4da6-b121-1798a41f07f7/sold
+`typhlosion-star-promo-holo-sm185` · checked 2026-12-25 · https://alt.xyz/itm/7883c56e-c4b5-4da6-b121-1798a41f07f7/sold, https://alt.xyz/itm/79f4f142-2882-463a-b09e-ea982224ed70/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $10,200
-- **PSA 9**: 1 sale, newest 2026-10-17 at $289
+- **PSA 10**: 16 sales, newest 2026-10-18 at $10,200
+- **PSA 9**: 15 sales, newest 2026-10-17 at $289
+- **PSA 8**: 15 sales, newest 2026-12-11 at $48
+- **PSA 7**: 15 sales, newest 2026-08-21 at $27
+- **PSA 6**: 7 sales, newest 2026-09-17 at $6
+- **PSA 5**: 4 sales, newest 2026-08-22 at $17
+- **CGC 10**: 2 sales, newest 2024-11-15 at $28
+- **CGC 9**: 2 sales, newest 2026-07-10 at $11
+- **CGC 8.5**: 4 sales, newest 2026-09-04 at $20
+- **CGC 8**: 3 sales, newest 2026-12-13 at $12
+- **CGC 7**: 1 sale, newest 2026-10-04 at $10
+- **BGS 9**: 1 sale, newest 2025-02-24 at $19
+- **CGC 7.5**: 3 sales, newest 2026-12-13 at $8
+- **CGC Authentic**: 5 sales, newest 2026-06-11 at $9
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Jolteon Gx Special Collection Jolteon Gx #SM173
 `jolteon-gx-star-special-collection-promo-sm173` · checked 2026-12-24 · https://alt.xyz/itm/21929583-e3be-45c3-8dce-9d4c5eb36eb5/sold
