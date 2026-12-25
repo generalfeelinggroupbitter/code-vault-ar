@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593170 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593284 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126297,12 +126297,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-12 at $52
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Eevee/Snorlax Gx #106
-`eevee-snorlax-gx-japanese-tag-bolt-106` · checked 2026-12-24 · https://alt.xyz/itm/fb8e0b09-d688-4acd-a0a7-82d747870cd6/sold
+`eevee-snorlax-gx-japanese-tag-bolt-106` · checked 2026-12-25 · https://alt.xyz/itm/fb8e0b09-d688-4acd-a0a7-82d747870cd6/sold, https://alt.xyz/itm/1d8b4fdf-29e9-4953-8195-5c7e5ba18438/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-18 at $260
-- **PSA 9**: 3 sales, newest 2026-12-10 at $80
-- **PSA 8**: 1 sale, newest 2026-11-10 at $85
-- **CGC 10**: 3 sales, newest 2026-12-20 at $66
+- **PSA 10**: 14 sales, newest 2026-12-23 at $213
+- **PSA 9**: 16 sales, newest 2026-12-10 at $80
+- **PSA 8**: 6 sales, newest 2026-11-10 at $85
+- **PSA 7**: 1 sale, newest 2026-03-05 at $55
+- **PSA 1**: 1 sale, newest 2026-09-19 at $77
+- **CGC 10**: 16 sales, newest 2026-12-20 at $66
+- **CGC 9.5**: 4 sales, newest 2026-06-12 at $90
+- **CGC 9**: 6 sales, newest 2026-09-03 at $90
+- **CGC 8.5**: 1 sale, newest 2025-05-28 at $40
+- **CGC 8**: 1 sale, newest 2026-02-08 at $42
+- **BGS 9.5**: 2 sales, newest 2025-08-31 at $96
+- **BGS 9**: 3 sales, newest 2026-08-20 at $42
+- **CGC 6**: 1 sale, newest 2026-10-26 at $21
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $45
+- **CGC Pristine 10**: 15 sales, newest 2026-06-07 at $85
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Eevee/Snorlax Gx #115
 `eevee-snorlax-gx-japanese-tag-bolt-115` · checked 2026-12-25 · https://alt.xyz/itm/f5e8f931-0f54-4806-9733-1e6200864799/sold, https://alt.xyz/itm/e011ca9a-d135-4679-ada2-d39c4bd6e621/sold
@@ -127780,10 +127791,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-25 at $35
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Pheromosa Gx #158
-`pheromosa-gx-ultra-158` · checked 2026-12-24 · https://alt.xyz/itm/3ff7668a-07e1-4cbe-83b0-cad5083a7b0c/sold
+`pheromosa-gx-ultra-158` · checked 2026-12-25 · https://alt.xyz/itm/3ff7668a-07e1-4cbe-83b0-cad5083a7b0c/sold, https://alt.xyz/itm/f0ad61aa-8092-4650-a71b-b46e79d19f40/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $198
-- **PSA 9**: 1 sale, newest 2026-10-11 at $75
+- **PSA 10**: 16 sales, newest 2026-12-20 at $198
+- **PSA 9**: 16 sales, newest 2026-11-18 at $44
+- **PSA 8**: 11 sales, newest 2026-12-03 at $46
+- **PSA 7**: 2 sales, newest 2024-11-24 at $6
+- **CGC 10**: 1 sale, newest 2026-10-20 at $46
+- **CGC 8.5**: 3 sales, newest 2026-03-03 at $15
+- **BGS 9**: 1 sale, newest 2023-12-17 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $114
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Piplup #31
 `piplup-ultra-31` · checked 2026-12-24 · https://alt.xyz/itm/2065dfb8-0faf-4b80-a219-37b0e7217e99/sold
