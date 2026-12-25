@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581848 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581957 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122103,14 +122103,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2023-10-02 at $11
 
 ## 2018 Celestial Storm English Legendary Pokémon Stamp Gamestop/Eb Games Groudon #81
-`groudon-celestial-storm-81` · checked 2026-12-24 · https://alt.xyz/itm/16af274f-bcba-41e2-93c2-409b5106daef/sold
+`groudon-celestial-storm-81` · checked 2026-12-25 · https://alt.xyz/itm/16af274f-bcba-41e2-93c2-409b5106daef/sold, https://alt.xyz/itm/95acd18c-4c58-4d22-9a92-14c625124db1/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $2,885
-- **PSA 9**: 3 sales, newest 2026-10-28 at $274
-- **PSA 8**: 4 sales, newest 2026-11-15 at $94
-- **PSA 6**: 1 sale, newest 2026-10-12 at $50
+- **PSA 10**: 14 sales, newest 2026-12-10 at $2,885
+- **PSA 9**: 16 sales, newest 2026-10-28 at $274
+- **PSA 8**: 14 sales, newest 2026-11-15 at $94
+- **PSA 7**: 4 sales, newest 2026-04-22 at $45
+- **PSA 6**: 2 sales, newest 2026-10-12 at $50
 - **PSA 1**: 1 sale, newest 2026-10-27 at $150
-- **CGC 10**: 1 sale, newest 2026-11-10 at $700
+- **CGC 10**: 2 sales, newest 2026-11-10 at $700
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $12
+- **CGC 9**: 11 sales, newest 2026-12-10 at $26
+- **CGC 8.5**: 2 sales, newest 2025-10-06 at $28
+- **CGC 8**: 1 sale, newest 2026-04-18 at $40
+- **Factory Sealed**: 16 sales, newest 2026-12-14 at $40
 
 ## 2018 Champion Road Japanese Hyper Rare Holo Electrode #79
 `electrode-japanese-champion-road-holo-79` · checked 2026-12-24 · https://alt.xyz/itm/68953d2b-6f7c-49be-8f6e-cc9dfd5a81fd/sold
@@ -124078,14 +124084,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-20 at $59
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Mimikyu Gx #206
-`mimikyu-gx-lost-thunder-206` · checked 2026-12-24 · https://alt.xyz/itm/c693143a-d353-418a-841b-e704c7ea4e41/sold
+`mimikyu-gx-lost-thunder-206` · checked 2026-12-25 · https://alt.xyz/itm/c693143a-d353-418a-841b-e704c7ea4e41/sold, https://alt.xyz/itm/6ee57955-f2c5-4c9a-8eaa-892172d5050c/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-30 at $2,901
-- **PSA 9**: 9 sales, newest 2026-12-09 at $400
-- **PSA 8**: 4 sales, newest 2026-12-13 at $250
-- **PSA 7**: 2 sales, newest 2026-11-25 at $100
-- **CGC 10**: 2 sales, newest 2026-12-15 at $560
-- **CGC 9**: 1 sale, newest 2026-10-18 at $184
+- **PSA 10**: 14 sales, newest 2026-11-30 at $2,901
+- **PSA 9**: 14 sales, newest 2026-12-09 at $435
+- **PSA 8**: 16 sales, newest 2026-12-13 at $250
+- **PSA 7**: 5 sales, newest 2026-11-25 at $100
+- **PSA 6**: 2 sales, newest 2026-07-23 at $90
+- **CGC 10**: 7 sales, newest 2026-12-15 at $560
+- **CGC 9.5**: 1 sale, newest 2025-08-19 at $48
+- **CGC 9**: 4 sales, newest 2026-10-18 at $184
+- **CGC 8.5**: 1 sale, newest 2025-03-10 at $24
+- **CGC 8**: 1 sale, newest 2026-05-22 at $125
+- **CGC 7**: 1 sale, newest 2025-02-14 at $22
+- **BGS 9.5**: 1 sale, newest 2023-12-28 at $96
+- **BGS 9**: 1 sale, newest 2026-09-22 at $265
+- **BGS 8.5**: 1 sale, newest 2022-08-07 at $21
+- **CGC 7.5**: 1 sale, newest 2025-08-24 at $19
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Espeon #89
 `espeon-lost-thunder-reverse-holo-89` · checked 2026-12-24 · https://alt.xyz/itm/2f421302-13d6-435a-98d2-2b7150dae8a0/sold

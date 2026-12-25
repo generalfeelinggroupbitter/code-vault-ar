@@ -3772,3 +3772,7 @@ latias-latios-gx-japanese-tag-bolt-105 | BGS 9 | $161 | 2021-12-14 | Alt-reporte
 giratina-lost-thunder-holo-97 | PSA 9 | $13 | 2024-05-19 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $66 | OPEN
 giratina-lost-thunder-holo-97 | PSA 9 | $15 | 2023-06-18 | Alt-reported eBay (auction) | grade median $66 | OPEN
 umbreon-lost-thunder-cosmos-holo-120 | PSA 6 | $3 | 2024-06-09 | Alt-reported eBay (auction) | grade median $14 | OPEN
+mimikyu-gx-lost-thunder-206 | PSA 7 | $9 | 2024-11-01 | Alt-reported eBay (auction) | grade median $90 | OPEN
+mimikyu-gx-lost-thunder-206 | PSA 8 | $6 | 2024-09-11 | Alt-reported eBay (auction) | grade median $109 | OPEN
+groudon-celestial-storm-81 | PSA 9 | $16 | 2025-05-02 | Alt-reported eBay (auction) | grade median $72 | OPEN
+groudon-celestial-storm-81 | PSA 7 | $6 | 2024-09-10 | Alt-reported eBay (auction) | grade median $30 | OPEN
