@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 618712 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 618851 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131305,10 +131305,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2022-06-05 at $77
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Holo Zapdos #SM159
-`zapdos-star-promo-prerelease-holo-sm159` · checked 2026-12-24 · https://alt.xyz/itm/a9ed00a7-11a8-4301-8759-f8c6d1d6f338/sold
+`zapdos-star-promo-prerelease-holo-sm159` · checked 2026-12-25 · https://alt.xyz/itm/a9ed00a7-11a8-4301-8759-f8c6d1d6f338/sold, https://alt.xyz/itm/d21d2b67-bc6a-445a-9e3b-6274ca0c5f6c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $876
-- **PSA 9**: 3 sales, newest 2026-10-15 at $320
+- **PSA 10**: 14 sales, newest 2026-10-01 at $876
+- **PSA 9**: 15 sales, newest 2026-10-15 at $320
+- **PSA 8**: 15 sales, newest 2026-05-20 at $36
+- **PSA 7**: 2 sales, newest 2025-08-29 at $30
+- **PSA 6**: 4 sales, newest 2025-07-05 at $19
+- **CGC 9.5**: 1 sale, newest 2026-11-30 at $26
+- **CGC 9**: 2 sales, newest 2026-04-10 at $41
+- **CGC 8.5**: 8 sales, newest 2026-08-16 at $23
+- **CGC 8**: 6 sales, newest 2026-12-02 at $19
+- **BGS 8.5**: 1 sale, newest 2025-09-28 at $19
+- **CGC 7.5**: 1 sale, newest 2024-11-26 at $3
+- **Factory Sealed**: 1 sale, newest 2026-11-25 at $35
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Participation Holo Jirachi #SM161
 `jirachi-star-promo-prerelease-holo-sm161` · checked 2026-12-24 · https://alt.xyz/itm/52231efe-476a-4f93-bd42-80f2f69d1176/sold
@@ -134040,10 +134050,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-09-04 at $4,604
 
 ## 2019 Pokémon Sun and Moon Team Up Magikarp/Wailord Gx #160
-`magikarp-wailord-gx-team-up-160` · checked 2026-12-24 · https://alt.xyz/itm/0e315d6e-dd98-4324-880a-1b97a0399436/sold
+`magikarp-wailord-gx-team-up-160` · checked 2026-12-25 · https://alt.xyz/itm/0e315d6e-dd98-4324-880a-1b97a0399436/sold, https://alt.xyz/itm/b6dcf046-0bad-4b54-a7f8-c557f5634cd3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $670
-- **PSA 9**: 10 sales, newest 2026-12-22 at $190
+- **PSA 10**: 13 sales, newest 2026-12-22 at $670
+- **PSA 9**: 16 sales, newest 2026-12-22 at $190
+- **PSA 8**: 15 sales, newest 2026-10-10 at $121
+- **PSA 7**: 3 sales, newest 2026-08-20 at $91
+- **PSA 6**: 1 sale, newest 2026-07-22 at $109
+- **PSA 4**: 1 sale, newest 2025-10-22 at $83
+- **PSA 1**: 1 sale, newest 2026-09-12 at $204
+- **CGC 10**: 9 sales, newest 2026-07-28 at $225
+- **CGC 9.5**: 5 sales, newest 2026-08-23 at $123
+- **CGC 9**: 16 sales, newest 2026-11-08 at $98
+- **CGC 8.5**: 5 sales, newest 2026-11-16 at $120
+- **CGC 8**: 3 sales, newest 2026-03-02 at $129
+- **CGC 7**: 1 sale, newest 2026-09-07 at $80
+- **BGS 9.5**: 1 sale, newest 2023-07-29 at $57
+- **BGS 9**: 2 sales, newest 2024-05-17 at $26
+- **BGS 7.5**: 1 sale, newest 2023-08-20 at $16
+- **CGC 6.5**: 1 sale, newest 2025-02-09 at $25
+- **CGC 7.5**: 1 sale, newest 2026-02-09 at $67
+- **CGC Pristine 10**: 3 sales, newest 2026-09-07 at $850
+- **SGC 9**: 1 sale, newest 2025-07-01 at $106
 
 ## 2019 Pokémon Sun and Moon Team Up Magikarp/Wailord Gx #161
 `magikarp-wailord-gx-team-up-161` · checked 2026-12-25 · https://alt.xyz/itm/1ce9f28f-dfe0-4750-8aee-4d8fd0692545/sold, https://alt.xyz/itm/b525217b-8559-4a51-b30a-ec111c9ffda7/sold, https://alt.xyz/itm/30f60be2-0e1e-4038-8065-803b545564b0/sold

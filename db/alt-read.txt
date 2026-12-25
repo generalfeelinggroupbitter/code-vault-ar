@@ -14808,3 +14808,5 @@ celebi-japanese-promo-361 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 1
 pikachu-indonesian-promo-172 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
 charizard-reshiram-gx-unbroken-bonds-20 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 252 from Alt; pop 40 grades
 garchomp-giratina-gx-star-promo-sm193 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 206 from Alt; pop 38 grades
+zapdos-star-promo-prerelease-holo-sm159 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
+magikarp-wailord-gx-team-up-160 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 33 grades
