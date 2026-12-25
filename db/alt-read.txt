@@ -14330,3 +14330,5 @@ glaceon-gx-ultra-prism-39 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 
 eevee-snorlax-gx-japanese-tag-bolt-115 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
 torchic-ultra-12 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
 sylveon-gx-japanese-ultra-shiny-238 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 23 grades
+palkia-gx-japanese-strength-expansion-pack-ultra-force-51 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 12 grades
+torchic-japanese-sky-splitting-charisma-16 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 5 grades

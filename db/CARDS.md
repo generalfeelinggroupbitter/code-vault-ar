@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591922 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591966 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125971,9 +125971,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-11 at $70
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Torchic #016
-`torchic-japanese-sky-splitting-charisma-16` · checked 2026-12-24 · https://alt.xyz/itm/a3691872-07d5-4a29-9895-26820032b878/sold
+`torchic-japanese-sky-splitting-charisma-16` · checked 2026-12-25 · https://alt.xyz/itm/a3691872-07d5-4a29-9895-26820032b878/sold, https://alt.xyz/itm/f3eb8023-2e2c-4cb6-809e-e3400b5c252b/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-04 at $283
+- **PSA 10**: 13 sales, newest 2026-12-04 at $283
+- **PSA 9**: 2 sales, newest 2026-07-21 at $19
+- **PSA 6**: 1 sale, newest 2026-10-16 at $11
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Champion Road Japanese Underground Expedition #073
 `underground-expedition-japanese-strength-expansion-pack-champion-road-73` · checked 2026-12-24 · https://alt.xyz/itm/1c02ccb6-cf6a-4367-a45d-c8cd787c2052/sold
@@ -125993,9 +125995,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-07-27 at $250
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Ultra Force Japanese Palkia Gx #51
-`palkia-gx-japanese-strength-expansion-pack-ultra-force-51` · checked 2026-12-24 · https://alt.xyz/itm/693c01c0-6eed-4401-b3b3-0db9a0ac2070/sold
+`palkia-gx-japanese-strength-expansion-pack-ultra-force-51` · checked 2026-12-25 · https://alt.xyz/itm/693c01c0-6eed-4401-b3b3-0db9a0ac2070/sold, https://alt.xyz/itm/e086f65a-da3b-49dc-bf45-b8e424c61631/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $195
+- **PSA 10**: 15 sales, newest 2026-12-13 at $195
+- **PSA 9**: 12 sales, newest 2026-08-07 at $80
+- **CGC 10**: 5 sales, newest 2026-09-25 at $65
+- **CGC 9.5**: 1 sale, newest 2025-09-28 at $16
+- **CGC 9**: 1 sale, newest 2025-08-03 at $21
+- **BGS 9.5**: 2 sales, newest 2026-05-03 at $107
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $7
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Holo Entei #022
 `entei-super-burst-impact-holo-22` · checked 2026-12-24 · https://alt.xyz/itm/9f464e1f-9bbc-47ed-a15e-6161cd8554b1/sold
