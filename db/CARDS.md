@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 620445 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 620504 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132812,9 +132812,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2023-10-29 at $12
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Kangaskhan #47
-`kangaskhan-hidden-fates-reverse-holo-47` · checked 2026-12-24 · https://alt.xyz/itm/96d2b4dc-2ea9-4546-882d-4249857c8729/sold
+`kangaskhan-hidden-fates-reverse-holo-47` · checked 2026-12-25 · https://alt.xyz/itm/96d2b4dc-2ea9-4546-882d-4249857c8729/sold, https://alt.xyz/itm/d865fca7-c691-4549-83db-e09cb7eb483e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $492
+- **PSA 10**: 16 sales, newest 2026-11-08 at $492
+- **PSA 9**: 16 sales, newest 2025-09-21 at $10
+- **PSA 8**: 5 sales, newest 2025-12-10 at $11
+- **PSA 7**: 1 sale, newest 2023-03-16 at $5
+- **CGC 10**: 1 sale, newest 2026-08-16 at $19
+- **CGC 9.5**: 2 sales, newest 2026-08-09 at $13
+- **CGC 9**: 2 sales, newest 2026-08-16 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-03-12 at $60
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Magikarp #15
 `magikarp-hidden-fates-reverse-holo-15` · checked 2026-12-25 · https://alt.xyz/itm/822c7fb6-3783-4575-81be-606fbe83bd34/sold, https://alt.xyz/itm/784a09bc-b0e8-4c8c-bcef-fcecaf732ac4/sold
@@ -133372,9 +133379,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2025-08-27 at $344
 
 ## 2019 Pokémon Sun and Moon Promos Indonesian Tag Team Collection Set B Umbreon/Darkrai Gx #177SMP
-`umbreon-darkrai-gx-indonesian-promo-177` · checked 2026-12-24 · https://alt.xyz/itm/fc43958d-9e17-4260-83e7-23e04325533b/sold
+`umbreon-darkrai-gx-indonesian-promo-177` · checked 2026-12-25 · https://alt.xyz/itm/fc43958d-9e17-4260-83e7-23e04325533b/sold, https://alt.xyz/itm/eb7c9c80-8a8a-4f85-b6cc-719d26dea208/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-27 at $800
+- **PSA 10**: 16 sales, newest 2026-11-27 at $800
+- **PSA 9**: 4 sales, newest 2026-06-23 at $249
 
 ## 2019 Pokémon Sun and Moon Promos Japanese Mewtwo Strikes Back Evolution Charizard #366SMP
 `charizard-japanese-promo-366` · checked 2026-12-24 · https://alt.xyz/itm/3834e2ef-91c7-4e83-9609-077a537da084/sold
