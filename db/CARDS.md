@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603508 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603523 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123316,9 +123316,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2021-10-28 at $10
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Thunderclap Spark White Kyurem #21
-`white-kyurem-japanese-strength-expansion-pack-thunderclap-spark-21` · checked 2026-12-24 · https://alt.xyz/itm/d3f9a8d6-b9cc-4ef0-af77-8ee3820a91f2/sold
+`white-kyurem-japanese-strength-expansion-pack-thunderclap-spark-21` · checked 2026-12-25 · https://alt.xyz/itm/d3f9a8d6-b9cc-4ef0-af77-8ee3820a91f2/sold, https://alt.xyz/itm/4e799fe0-fdfb-42d5-85cc-cf60aa5f1d70/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $58
+- **PSA 10**: 6 sales, newest 2026-10-15 at $58
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Ultra Force Arceus #37
 `arceus-japanese-strength-expansion-pack-ultra-force-37` · checked 2026-12-25 · https://alt.xyz/itm/a2736e85-3a3f-4c8c-90fa-846e5c32754e/sold, https://alt.xyz/itm/a55d3e6f-2464-4898-b8e0-cdb1bb37805d/sold
@@ -123347,9 +123347,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-05-10 at $204
 
 ## 2018 Pokémon Japanese Sun & Moon Super-Burst Impact Blacephalon Gx #105
-`blacephalon-gx-japanese-super-burst-impact-105` · checked 2026-12-24 · https://alt.xyz/itm/34d30b2b-8eaf-4996-9863-e6114795a250/sold
+`blacephalon-gx-japanese-super-burst-impact-105` · checked 2026-12-25 · https://alt.xyz/itm/34d30b2b-8eaf-4996-9863-e6114795a250/sold, https://alt.xyz/itm/9c595dcf-70ff-4ea1-97fd-23e99c8364ae/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $58
+- **PSA 10**: 11 sales, newest 2026-12-19 at $58
+- **CGC 10**: 1 sale, newest 2025-07-11 at $22
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $13
 
 ## 2018 Pokémon Japanese Sun & Moon Super-Burst Impact Shuckle Gx #104
 `shuckle-gx-japanese-super-burst-impact-104` · checked 2026-12-25 · https://alt.xyz/itm/e24a741e-d690-4d47-a104-a5a4a8429705/sold, https://alt.xyz/itm/b32b208e-9d6c-4599-92af-7da0f4c3a2fc/sold

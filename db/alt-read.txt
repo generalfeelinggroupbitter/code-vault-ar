@@ -14608,3 +14608,5 @@ tapu-lele-gx-ultra-247 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 m
 slowking-lost-thunder-reverse-holo-55 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 7 grades
 cynthia-japanese-promo-266 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
 riolu-japanese-ultra-29 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 3 grades
+blacephalon-gx-japanese-super-burst-impact-105 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 8 grades
+white-kyurem-japanese-strength-expansion-pack-thunderclap-spark-21 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 3 grades
