@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641881 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642017 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129544,9 +129544,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-09-08 at $40
 
 ## 2019 Dream League - Sm11b Japanese Lillie's Poke Doll #74
-`lillies-poke-doll-japanese-dream-league-sm11b-74` · checked 2026-12-24 · https://alt.xyz/itm/04a21730-71e6-420e-8c61-86984563188d/sold
+`lillies-poke-doll-japanese-dream-league-sm11b-74` · checked 2026-12-26 · https://alt.xyz/itm/04a21730-71e6-420e-8c61-86984563188d/sold, https://alt.xyz/itm/78bc6054-8337-48ed-b0fb-9829e6542a66/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $140
+- **PSA 10**: 16 sales, newest 2026-12-22 at $115
+- **PSA 9**: 12 sales, newest 2026-10-04 at $38
+- **CGC 10**: 4 sales, newest 2025-08-02 at $26
+- **BGS 9.5**: 3 sales, newest 2024-09-15 at $17
+- **CGC Pristine 10**: 5 sales, newest 2025-08-29 at $133
 
 ## 2019 Dream League - Sm11b Japanese Rosa #67
 `rosa-japanese-dream-league-sm11b-67` · checked 2026-12-25 · https://alt.xyz/itm/90c0fa91-b13a-4482-b712-375202527d31/sold, https://alt.xyz/itm/03bd09b0-adad-46c5-9ca4-c5f41a24fa3e/sold
@@ -134234,9 +134238,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-26 at $83
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Lucario #SV22
-`lucario-hidden-fates-holo-sv22` · checked 2026-12-24 · https://alt.xyz/itm/b4e51b8a-9bcb-45ce-afd7-43212f4869a0/sold
+`lucario-hidden-fates-holo-sv22` · checked 2026-12-26 · https://alt.xyz/itm/b4e51b8a-9bcb-45ce-afd7-43212f4869a0/sold, https://alt.xyz/itm/3ab1818c-69d9-496f-bf0a-732b96bb323a/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $133
+- **PSA 10**: 16 sales, newest 2026-12-24 at $115
+- **PSA 9**: 15 sales, newest 2026-12-06 at $42
+- **PSA 8**: 15 sales, newest 2026-02-11 at $13
+- **PSA 7**: 2 sales, newest 2025-05-06 at $14
+- **PSA 6**: 1 sale, newest 2022-06-29 at $17
+- **CGC 10**: 15 sales, newest 2026-12-15 at $60
+- **CGC 9.5**: 3 sales, newest 2026-08-23 at $18
+- **CGC 9**: 16 sales, newest 2026-12-20 at $11
+- **CGC 8.5**: 1 sale, newest 2025-08-17 at $8
+- **CGC 8**: 1 sale, newest 2025-12-07 at $14
+- **BGS 9.5**: 4 sales, newest 2026-11-01 at $45
+- **BGS 9**: 2 sales, newest 2025-06-18 at $24
+- **BGS 8.5**: 1 sale, newest 2022-06-19 at $12
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $11
+- **CGC Pristine 10**: 11 sales, newest 2026-10-05 at $250
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Vaporeon #18
 `vaporeon-hidden-fates-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/8997e54b-f304-4670-80b3-85eb49d1407f/sold, https://alt.xyz/itm/b34d0ffa-e86a-4a32-b78a-78d95d561105/sold
