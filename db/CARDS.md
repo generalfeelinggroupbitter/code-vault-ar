@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594867 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594950 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122741,9 +122741,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-24 at $100
 
 ## 2018 Pokémon Dragon Storm Japanese Dragonite Gx #28
-`dragonite-gx-japanese-dragon-storm-28` · checked 2026-12-24 · https://alt.xyz/itm/1aa47f4c-d453-4000-bc20-3d1246d75765/sold
+`dragonite-gx-japanese-dragon-storm-28` · checked 2026-12-25 · https://alt.xyz/itm/1aa47f4c-d453-4000-bc20-3d1246d75765/sold, https://alt.xyz/itm/ac255962-8d64-4b98-8652-394b9f69dd75/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-10 at $153
+- **PSA 10**: 6 sales, newest 2026-12-10 at $153
+- **PSA 9**: 9 sales, newest 2026-12-09 at $30
+- **PSA 8**: 1 sale, newest 2026-11-12 at $16
+- **CGC 10**: 16 sales, newest 2026-12-04 at $40
+- **CGC 9.5**: 5 sales, newest 2026-05-24 at $14
+- **CGC 9**: 5 sales, newest 2026-05-13 at $20
+- **BGS 10**: 1 sale, newest 2021-03-10 at $180
+- **CGC 6**: 1 sale, newest 2026-03-09 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-15 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $60
 
 ## 2018 Pokémon Dragon Storm Japanese Dragonite Gx #56
 `dragonite-gx-japanese-dragon-storm-56` · checked 2026-12-24 · https://alt.xyz/itm/6460674d-d500-4074-96b4-23cfbab37561/sold
@@ -122822,10 +122831,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2024-05-06 at $235
 
 ## 2018 Pokémon Forbidden Light Xerneas Gx #90
-`xerneas-gx-forbidden-light-90` · checked 2026-12-24 · https://alt.xyz/itm/f5b37de3-e5f7-4403-8b77-03be4ea3f3de/sold
+`xerneas-gx-forbidden-light-90` · checked 2026-12-25 · https://alt.xyz/itm/f5b37de3-e5f7-4403-8b77-03be4ea3f3de/sold, https://alt.xyz/itm/24868379-a31a-4ce7-8faf-988e2e163350/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $208
-- **CGC 10**: 2 sales, newest 2026-10-31 at $75
+- **PSA 10**: 13 sales, newest 2026-12-13 at $208
+- **PSA 9**: 15 sales, newest 2026-11-26 at $41
+- **PSA 8**: 2 sales, newest 2025-07-20 at $18
+- **CGC 10**: 5 sales, newest 2026-10-31 at $75
+- **CGC 9.5**: 1 sale, newest 2026-02-08 at $11
+- **CGC 9**: 1 sale, newest 2026-05-10 at $7
+- **CGC 8.5**: 2 sales, newest 2026-11-04 at $13
+- **SGC 10**: 2 sales, newest 2025-07-20 at $10
+- **SGC 9**: 1 sale, newest 2025-05-02 at $11
 
 ## 2018 Pokémon Gx Ultra Shiny Greninja Gx #33
 `greninja-gx-ultra-shiny-33` · checked 2026-12-24 · https://alt.xyz/itm/f266df56-086b-4133-b919-f86c83cc2193/sold
