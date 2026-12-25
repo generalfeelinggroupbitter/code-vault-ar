@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 620224 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 620339 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129598,9 +129598,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-07 at $328
 
 ## 2019 Pokémon Alter Genesis Japanese Jigglypuff Gx/Mega Lopunny #104
-`jigglypuff-gx-mega-lopunny-japanese-alter-genesis-104` · checked 2026-12-24 · https://alt.xyz/itm/e8ea30ca-d242-47a9-bf6f-e8f5bb461aae/sold
+`jigglypuff-gx-mega-lopunny-japanese-alter-genesis-104` · checked 2026-12-25 · https://alt.xyz/itm/e8ea30ca-d242-47a9-bf6f-e8f5bb461aae/sold, https://alt.xyz/itm/e8003382-7cd4-44af-bd8e-e2348aa5b755/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-23 at $340
+- **PSA 10**: 16 sales, newest 2026-12-23 at $340
+- **PSA 9**: 16 sales, newest 2026-06-27 at $143
+- **PSA 8**: 3 sales, newest 2026-06-15 at $200
+- **CGC 10**: 8 sales, newest 2026-08-12 at $147
+- **CGC 8**: 2 sales, newest 2026-11-08 at $67
+- **BGS 10**: 3 sales, newest 2026-08-02 at $610
+- **BGS 9.5**: 6 sales, newest 2025-12-04 at $123
+- **CGC Pristine 10**: 10 sales, newest 2026-12-17 at $180
+- **PSA Authentic**: 1 sale, newest 2025-07-12 at $471
 
 ## 2019 Pokémon Black Star Promo Detective Pikachu Charizard Gx #SM195
 `charizard-gx-star-detective-pikachu-promo-sm195` · checked 2026-12-24 · https://alt.xyz/itm/bd56e516-1d34-4860-b4c7-d745fc0d1e58/sold
@@ -133178,12 +133186,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-11 at $1,100
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Greninja/Zoroark Gx #059
-`greninja-zoroark-gx-japanese-night-unison-59` · checked 2026-12-24 · https://alt.xyz/itm/0418f1d2-88fd-4a3c-922d-78910b26d5b7/sold
+`greninja-zoroark-gx-japanese-night-unison-59` · checked 2026-12-25 · https://alt.xyz/itm/0418f1d2-88fd-4a3c-922d-78910b26d5b7/sold, https://alt.xyz/itm/8c343ffa-afdf-4576-baba-bcdd7528d20e/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-17 at $800
-- **PSA 9**: 5 sales, newest 2026-12-08 at $225
-- **CGC 10**: 1 sale, newest 2026-12-05 at $154
+- **PSA 10**: 16 sales, newest 2026-12-17 at $800
+- **PSA 9**: 16 sales, newest 2026-12-08 at $225
+- **PSA 8**: 16 sales, newest 2026-08-09 at $170
+- **PSA 6**: 1 sale, newest 2026-06-15 at $106
+- **PSA 5**: 1 sale, newest 2024-09-09 at $45
+- **CGC 10**: 7 sales, newest 2026-12-05 at $154
+- **CGC 9.5**: 1 sale, newest 2024-12-15 at $50
+- **CGC 9**: 5 sales, newest 2026-10-18 at $126
+- **BGS 9.5**: 1 sale, newest 2026-01-20 at $200
 - **BGS 9**: 1 sale, newest 2026-12-09 at $199
+- **CGC 7.5**: 1 sale, newest 2025-04-07 at $60
+- **CGC Pristine 10**: 12 sales, newest 2026-12-20 at $492
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Holo Greninja #28
 `greninja-japanese-night-unison-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/26886081-bd35-4db0-928f-05a875355303/sold
