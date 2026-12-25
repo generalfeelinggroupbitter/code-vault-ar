@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 604553 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 604705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130363,15 +130363,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2021-03-26 at $9,900
 
 ## 2019 Pokémon Promo Japanese Mewtwo Strikes Back Evolution Ancient Mew
-`ancient-mew-japanese-promo` · checked 2026-12-24 · https://alt.xyz/itm/364ecad4-4617-4c66-8a66-391d8aa6098f/sold
+`ancient-mew-japanese-promo` · checked 2026-12-25 · https://alt.xyz/itm/364ecad4-4617-4c66-8a66-391d8aa6098f/sold, https://alt.xyz/itm/d9494a3a-dd76-42c5-9d71-da3a3fd782ae/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $810
-- **PSA 9**: 10 sales, newest 2026-12-21 at $380
-- **PSA 8**: 3 sales, newest 2026-11-24 at $215
-- **PSA 7**: 1 sale, newest 2026-12-06 at $163
-- **BGS 10**: 5 sales, newest 2026-12-20 at $960
-- **BBlack Label 10**: 2 sales, newest 2026-11-08 at $13,200
+- **PSA 10**: 15 sales, newest 2026-12-13 at $930
+- **PSA 9**: 15 sales, newest 2026-12-21 at $380
+- **PSA 8**: 16 sales, newest 2026-11-24 at $215
+- **PSA 7**: 5 sales, newest 2026-12-06 at $163
+- **PSA 6**: 1 sale, newest 2026-05-09 at $101
+- **PSA 5**: 3 sales, newest 2026-04-13 at $153
+- **PSA 4**: 1 sale, newest 2026-07-17 at $175
+- **PSA 1**: 5 sales, newest 2026-09-08 at $199
+- **CGC 10**: 12 sales, newest 2026-09-05 at $485
+- **CGC 9.5**: 1 sale, newest 2026-04-01 at $314
+- **CGC 9**: 2 sales, newest 2026-08-16 at $153
+- **CGC 8**: 2 sales, newest 2026-08-06 at $208
+- **CGC 7**: 1 sale, newest 2026-02-15 at $79
+- **BGS 10**: 13 sales, newest 2026-12-20 at $960
+- **BGS 9.5**: 14 sales, newest 2026-08-10 at $529
+- **BGS 9**: 1 sale, newest 2025-02-09 at $125
+- **BGS Black Label 10**: 11 sales, newest 2026-11-08 at $13,200
 - **CGC 4**: 1 sale, newest 2026-11-27 at $160
+- **CGC 5**: 1 sale, newest 2026-10-24 at $69
+- **CGC Pristine 10**: 13 sales, newest 2026-12-20 at $810
 
 ## 2019 Pokémon Shield Japanese Marnie #068
 `marnie-japanese-shield-68` · checked 2026-12-24 · https://alt.xyz/itm/26ec75ba-a8a3-4e3e-9bb3-b312d23d532d/sold
@@ -133064,13 +133077,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-05 at $900
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Gengar #70
-`gengar-unbroken-bonds-reverse-holo-70` · checked 2026-12-24 · https://alt.xyz/itm/c5c23b20-5535-4b89-bc62-d37cddc6e9d4/sold
+`gengar-unbroken-bonds-reverse-holo-70` · checked 2026-12-25 · https://alt.xyz/itm/c5c23b20-5535-4b89-bc62-d37cddc6e9d4/sold, https://alt.xyz/itm/65b5b9e5-076d-455b-95a7-e83db8cc9161/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-09 at $14,000
-- **PSA 9**: 7 sales, newest 2026-12-12 at $424
-- **PSA 8**: 7 sales, newest 2026-11-18 at $450
-- **CGC 9**: 3 sales, newest 2026-12-20 at $190
-- **CGC 8**: 1 sale, newest 2026-10-24 at $148
+- **PSA 10**: 15 sales, newest 2026-12-09 at $14,000
+- **PSA 9**: 16 sales, newest 2026-12-12 at $424
+- **PSA 8**: 15 sales, newest 2026-11-18 at $450
+- **PSA 7**: 3 sales, newest 2026-12-11 at $126
+- **PSA 6**: 2 sales, newest 2026-06-07 at $48
+- **PSA 1**: 2 sales, newest 2026-07-17 at $130
+- **CGC 10**: 4 sales, newest 2026-07-16 at $435
+- **CGC 9.5**: 2 sales, newest 2026-09-24 at $225
+- **CGC 9**: 7 sales, newest 2026-12-20 at $190
+- **CGC 8.5**: 7 sales, newest 2026-12-13 at $86
+- **CGC 8**: 2 sales, newest 2026-10-24 at $148
+- **CGC 7**: 1 sale, newest 2026-12-20 at $38
+- **CGC Authentic**: 1 sale, newest 2026-07-17 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-03-30 at $900
+- **PSA Authentic**: 1 sale, newest 2025-03-22 at $135
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Greninja #117
 `greninja-unbroken-bonds-reverse-holo-117` · checked 2026-12-24 · https://alt.xyz/itm/4abb661d-6526-4183-a213-360a89449b5f/sold
