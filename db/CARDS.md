@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627405 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627557 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130326,12 +130326,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-01 at $3,000
 
 ## 2019 Pokémon Japanese Miracle Twins Misty's Favor #104
-`mistys-favor-japanese-104` · checked 2026-12-24 · https://alt.xyz/itm/011d4da9-2760-440a-b2c1-c021679212e5/sold
+`mistys-favor-japanese-104` · checked 2026-12-25 · https://alt.xyz/itm/011d4da9-2760-440a-b2c1-c021679212e5/sold, https://alt.xyz/itm/ee36465b-6c03-4715-86d1-65e94bb279e0/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $355
-- **PSA 9**: 7 sales, newest 2026-12-03 at $163
-- **CGC 10**: 3 sales, newest 2026-12-06 at $150
-- **BGS 9.5**: 1 sale, newest 2026-12-16 at $184
+- **PSA 10**: 15 sales, newest 2026-12-20 at $355
+- **PSA 9**: 14 sales, newest 2026-12-03 at $163
+- **PSA 8**: 15 sales, newest 2026-09-13 at $89
+- **PSA 7**: 2 sales, newest 2026-10-24 at $73
+- **PSA 6**: 2 sales, newest 2026-07-04 at $159
+- **PSA 5**: 2 sales, newest 2025-10-20 at $129
+- **PSA 4**: 1 sale, newest 2023-11-04 at $70
+- **CGC 10**: 15 sales, newest 2026-12-06 at $150
+- **CGC 9**: 8 sales, newest 2026-08-04 at $225
+- **CGC 8.5**: 2 sales, newest 2026-08-26 at $149
+- **CGC 8**: 3 sales, newest 2025-07-06 at $89
+- **BGS 10**: 7 sales, newest 2026-06-03 at $469
+- **BGS 9.5**: 8 sales, newest 2026-12-16 at $184
+- **BGS 9**: 5 sales, newest 2026-07-19 at $230
+- **BGS Black Label 10**: 2 sales, newest 2025-04-13 at $4,050
+- **CGC Pristine 10**: 10 sales, newest 2026-11-09 at $500
+- **PSA Authentic**: 1 sale, newest 2023-10-01 at $283
+- **SGC 9.5**: 1 sale, newest 2023-06-29 at $400
 
 ## 2019 Pokémon Japanese S-P Promo Center Shibuya Opening Shibuya's Pikachu #002 Holo
 `shibuya-pikachu-promo-center-2` · checked 2026-12-11 · https://alt.xyz/itm/88a0210b-b905-4d7f-95c2-43de714b849e/sold
@@ -135343,9 +135357,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-17 at $375
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk/Muk Gx #196
-`alolan-muk-muk-gx-unbroken-bonds-196` · checked 2026-12-24 · https://alt.xyz/itm/641a5a65-acbb-47cf-a327-eec65cebd7f7/sold
+`alolan-muk-muk-gx-unbroken-bonds-196` · checked 2026-12-25 · https://alt.xyz/itm/641a5a65-acbb-47cf-a327-eec65cebd7f7/sold, https://alt.xyz/itm/940007d0-8c24-402d-ac9e-bf1f63d247f6/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-22 at $215
+- **PSA 10**: 16 sales, newest 2026-12-22 at $215
+- **PSA 9**: 16 sales, newest 2026-11-04 at $55
+- **PSA 8**: 13 sales, newest 2026-07-10 at $78
+- **PSA 7**: 2 sales, newest 2026-01-25 at $30
+- **PSA 5**: 1 sale, newest 2022-05-08 at $12
+- **CGC 10**: 10 sales, newest 2026-10-25 at $70
+- **CGC 9**: 4 sales, newest 2026-09-06 at $22
+- **CGC 8.5**: 2 sales, newest 2026-05-28 at $24
+- **CGC 4.5**: 1 sale, newest 2026-11-10 at $13
+- **CGC 7.5**: 1 sale, newest 2024-09-09 at $10
+- **CGC Pristine 10**: 6 sales, newest 2026-12-02 at $145
+- **PSA 8.5**: 1 sale, newest 2021-04-13 at $50
+- **SGC 10**: 1 sale, newest 2022-07-19 at $13
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk/Muk Gx #197
 `alolan-muk-muk-gx-unbroken-bonds-197` · checked 2026-12-25 · https://alt.xyz/itm/4023f8b0-9583-41ab-80d8-d1059ef7f1aa/sold, https://alt.xyz/itm/f69c5c0d-920e-4daa-85e5-72c1004081c2/sold
