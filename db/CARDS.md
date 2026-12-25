@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594722 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126320,10 +126320,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-19 at $150
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Hyper Rare Tyranitar Gx #107
-`tyranitar-gx-japanese-super-burst-impact-107` · checked 2026-12-24 · https://alt.xyz/itm/0c4ba492-2963-4216-9edf-20be59e1b852/sold
+`tyranitar-gx-japanese-super-burst-impact-107` · checked 2026-12-25 · https://alt.xyz/itm/0c4ba492-2963-4216-9edf-20be59e1b852/sold, https://alt.xyz/itm/efe9f347-ba4b-429b-8251-cef12af892d0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $190
-- **BGS 10**: 2 sales, newest 2026-11-15 at $276
+- **PSA 10**: 14 sales, newest 2026-12-15 at $190
+- **PSA 9**: 15 sales, newest 2026-01-29 at $28
+- **PSA 8**: 7 sales, newest 2026-08-15 at $60
+- **PSA 6**: 2 sales, newest 2024-04-07 at $16
+- **CGC 10**: 1 sale, newest 2026-02-26 at $105
+- **CGC 8.5**: 3 sales, newest 2026-10-15 at $46
+- **BGS 10**: 3 sales, newest 2026-11-15 at $276
+- **BGS 9.5**: 1 sale, newest 2026-08-29 at $37
+- **CGC Pristine 10**: 8 sales, newest 2026-08-16 at $142
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Lugia Gx #72
 `lugia-gx-japanese-super-burst-impact-72` · checked 2026-12-24 · https://alt.xyz/itm/5c4f57ca-98b7-4200-bf2a-56ddb2851bda/sold
@@ -127782,9 +127789,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-10-13 at $62
 
 ## 2018 Ultra Pokémon Gx Shiny Diancie #58
-`diancie-ultra-58` · checked 2026-12-24 · https://alt.xyz/itm/291f8d1a-45f8-4031-906a-25e825b55945/sold
+`diancie-ultra-58` · checked 2026-12-25 · https://alt.xyz/itm/291f8d1a-45f8-4031-906a-25e825b55945/sold, https://alt.xyz/itm/1a40d7b4-970e-43f2-a455-4060845d133e/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $211
+- **PSA 10**: 12 sales, newest 2026-12-09 at $211
+- **PSA 9**: 1 sale, newest 2024-01-14 at $14
 
 ## 2018 Ultra Pokémon Gx Shiny Emmet/Ingo #155
 `emmet-ingo-ultra-155` · checked 2026-12-24 · https://alt.xyz/itm/6f611ad1-70bc-44ee-8e1c-304380cab5c8/sold
