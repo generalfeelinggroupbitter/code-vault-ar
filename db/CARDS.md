@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596720 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596804 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126358,10 +126358,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-20 at $73
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Blaziken Gx #106
-`blaziken-gx-japanese-sky-splitting-charisma-106` · checked 2026-12-24 · https://alt.xyz/itm/28df2915-07db-4a70-9d76-6db61ca11a26/sold
+`blaziken-gx-japanese-sky-splitting-charisma-106` · checked 2026-12-25 · https://alt.xyz/itm/28df2915-07db-4a70-9d76-6db61ca11a26/sold, https://alt.xyz/itm/39ed8cba-ef04-472c-a777-40151bb9c489/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $158
-- **PSA 9**: 1 sale, newest 2026-09-26 at $53
+- **PSA 10**: 16 sales, newest 2026-11-08 at $158
+- **PSA 9**: 9 sales, newest 2026-09-26 at $53
+- **PSA 8**: 3 sales, newest 2025-12-31 at $28
+- **CGC 10**: 6 sales, newest 2026-04-28 at $60
+- **CGC 9**: 2 sales, newest 2025-07-11 at $21
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $13
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Deoxys #042
 `deoxys-japanese-sky-splitting-charisma-42` · checked 2026-12-24 · https://alt.xyz/itm/7ad62f79-23f7-404b-babb-eba835e3c9a2/sold
@@ -127528,9 +127532,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-01 at $65
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Silvally Gx #116
-`silvally-gx-ultra-prism-116` · checked 2026-12-24 · https://alt.xyz/itm/15ae48a7-f812-4fd1-82d1-83ac17d11917/sold
+`silvally-gx-ultra-prism-116` · checked 2026-12-25 · https://alt.xyz/itm/15ae48a7-f812-4fd1-82d1-83ac17d11917/sold, https://alt.xyz/itm/2b58adec-0cd4-4165-88ef-26eab013c18b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $200
+- **PSA 10**: 15 sales, newest 2026-10-22 at $200
+- **PSA 9**: 13 sales, newest 2026-12-04 at $27
+- **PSA 8**: 8 sales, newest 2026-09-25 at $10
+- **PSA 6**: 1 sale, newest 2026-12-05 at $7
+- **CGC 10**: 1 sale, newest 2026-05-17 at $13
+- **CGC 9.5**: 1 sale, newest 2026-10-29 at $37
+- **CGC 9**: 5 sales, newest 2026-11-02 at $11
+- **CGC 8.5**: 1 sale, newest 2026-07-05 at $11
+- **BGS 8.5**: 1 sale, newest 2025-04-18 at $8
+- **CGC Authentic**: 5 sales, newest 2026-11-09 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $29
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Volkner #156
 `volkner-ultra-prism-156` · checked 2026-12-24 · https://alt.xyz/itm/c4c7d405-7cd9-4176-8d41-caca46114f79/sold
