@@ -3862,3 +3862,9 @@ tauros-gx-japanese-promo-263 | PSA 10 | $21 | 2023-02-12 | Alt-reported eBay (au
 tauros-gx-japanese-promo-263 | PSA 9 | $17 | 2023-02-12 | Alt-reported eBay (auction) | grade median $130 | OPEN
 tauros-gx-japanese-promo-263 | PSA 10 | $36 | 2022-11-27 | Alt-reported eBay (auction) | grade median $150 | OPEN
 tauros-gx-japanese-promo-263 | PSA 9 | $11 | 2021-10-17 | Alt-reported eBay (auction) | grade median $130 | OPEN
+glaceon-gx-star-evolution-celebration-tins-promo-sm147 | CGC 8.5 | $2 | 2026-01-13 | Alt-reported eBay (auction) | grade median $10 | OPEN
+kyogre-star-promo-prerelease-sm129 | PSA 8 | $16 | 2026-01-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $87 | OPEN
+kyogre-star-promo-prerelease-sm129 | PSA 8 | $14 | 2025-02-09 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $87 | OPEN
+kyogre-star-promo-prerelease-sm129 | PSA 8 | $18 | 2024-12-20 | Alt-reported eBay (best offer) | grade median $87 | OPEN
+kyogre-star-promo-prerelease-sm129 | PSA 8 | $8 | 2024-09-29 | Alt-reported eBay (auction) | grade median $87 | OPEN
+kyogre-star-promo-prerelease-sm129 | PSA 8 | $20 | 2024-01-04 | Alt-reported Goldin (auction) | grade median $87 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590003 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590146 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122041,12 +122041,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $528
 
 ## 2018 Black Star Promos - Sun & Moon English Celestial Storm Prerelease Kyogre #SM129
-`kyogre-star-promo-prerelease-sm129` · checked 2026-12-24 · https://alt.xyz/itm/1668780a-95de-4150-b10a-4a47f05226f9/sold
+`kyogre-star-promo-prerelease-sm129` · checked 2026-12-25 · https://alt.xyz/itm/1668780a-95de-4150-b10a-4a47f05226f9/sold, https://alt.xyz/itm/6483befd-7655-45fb-a733-058525a46876/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-20 at $223
-- **PSA 8**: 5 sales, newest 2026-12-06 at $87
-- **PSA 7**: 1 sale, newest 2026-10-23 at $123
-- **CGC 8.5**: 1 sale, newest 2026-10-21 at $170
+- **PSA 10**: 5 sales, newest 2026-12-23 at $8,100
+- **PSA 9**: 14 sales, newest 2026-11-20 at $223
+- **PSA 8**: 15 sales, newest 2026-12-06 at $87
+- **PSA 7**: 2 sales, newest 2026-10-23 at $123
+- **CGC 9**: 3 sales, newest 2026-07-28 at $45
+- **CGC 8.5**: 6 sales, newest 2026-10-21 at $170
+- **CGC 8**: 4 sales, newest 2026-11-07 at $44
+- **CGC 6.5**: 1 sale, newest 2025-10-14 at $20
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $86
 
 ## 2018 Black Star Promos - Sun & Moon English Forbidden Light Prerelease Staff Lycanroc #SM118
 `lycanroc-star-promo-staff-prerelease-sm118` · checked 2026-12-25 · https://alt.xyz/itm/78b9fc34-0646-4fb9-ac8e-cce16662fda3/sold, https://alt.xyz/itm/5e0b6813-f5c3-4263-906c-a283691ffec5/sold
@@ -123332,11 +123337,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-06-10 at $30
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Evolution Celebration Tins Glaceon Gx #SM147
-`glaceon-gx-star-evolution-celebration-tins-promo-sm147` · checked 2026-12-24 · https://alt.xyz/itm/41230ad4-f928-4fd5-9d12-96003decbc1d/sold
+`glaceon-gx-star-evolution-celebration-tins-promo-sm147` · checked 2026-12-25 · https://alt.xyz/itm/41230ad4-f928-4fd5-9d12-96003decbc1d/sold, https://alt.xyz/itm/0c76a7f1-6f8a-4fa8-a59a-8cf0a1eb3bd0/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-09 at $575
-- **PSA 9**: 3 sales, newest 2026-11-16 at $56
-- **CGC 10**: 1 sale, newest 2026-11-24 at $150
+- **PSA 10**: 15 sales, newest 2026-12-09 at $575
+- **PSA 9**: 15 sales, newest 2026-11-16 at $56
+- **PSA 8**: 16 sales, newest 2026-12-17 at $23
+- **PSA 7**: 6 sales, newest 2026-07-01 at $12
+- **PSA 6**: 7 sales, newest 2026-12-12 at $12
+- **PSA 5**: 7 sales, newest 2025-02-15 at $15
+- **PSA 4**: 2 sales, newest 2026-02-12 at $5
+- **PSA 3**: 1 sale, newest 2025-10-10 at $8
+- **CGC 10**: 12 sales, newest 2026-11-24 at $150
+- **CGC 9.5**: 1 sale, newest 2026-10-31 at $17
+- **CGC 9**: 9 sales, newest 2026-10-28 at $12
+- **CGC 8.5**: 7 sales, newest 2026-11-17 at $12
+- **CGC 8**: 3 sales, newest 2026-09-27 at $12
+- **CGC 7**: 5 sales, newest 2026-12-20 at $7
+- **BGS 9.5**: 1 sale, newest 2025-04-26 at $47
+- **BGS 9**: 2 sales, newest 2026-12-08 at $30
+- **BGS 8**: 2 sales, newest 2022-06-26 at $14
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $7
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Evolution Celebration Tins Leafeon Gx #SM146
 `leafeon-gx-star-evolution-celebration-tins-promo-sm146` · checked 2026-12-24 · https://alt.xyz/itm/5c3c134d-b1e8-4f24-945a-99ec38f07d09/sold
