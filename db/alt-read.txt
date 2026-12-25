@@ -14798,3 +14798,5 @@ arbok-hidden-fates-reverse-holo-27 | ONEREAD-DONE | 2026-12-25 | replaced 2 sale
 mew-hidden-fates-reverse-holo-32 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 21 grades
 james-jessie-hidden-fates-68 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 212 from Alt; pop 37 grades
 jolteon-hidden-fates-reverse-holo-23 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 17 grades
+raichu-reverse-unbroken-bonds-reverse-holo-55 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 6 grades
+gardevoir-sylveon-gx-unbroken-bonds-225 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 28 grades

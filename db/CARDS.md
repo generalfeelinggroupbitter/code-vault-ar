@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 617823 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 617902 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134611,9 +134611,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $153
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Raichu-Reverse #55
-`raichu-reverse-unbroken-bonds-reverse-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/168152c1-e29f-41a0-b7dc-f1b63358500c/sold
+`raichu-reverse-unbroken-bonds-reverse-holo-55` · checked 2026-12-25 · https://alt.xyz/itm/168152c1-e29f-41a0-b7dc-f1b63358500c/sold, https://alt.xyz/itm/f19015b7-e3e0-483a-8ffe-6f2da7e359a3/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $900
+- **PSA 10**: 12 sales, newest 2026-12-05 at $900
+- **PSA 9**: 8 sales, newest 2026-10-10 at $60
+- **PSA 8**: 1 sale, newest 2022-04-14 at $12
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Gengar #70
 `gengar-unbroken-bonds-reverse-holo-70` · checked 2026-12-25 · https://alt.xyz/itm/c5c23b20-5535-4b89-bc62-d37cddc6e9d4/sold, https://alt.xyz/itm/65b5b9e5-076d-455b-95a7-e83db8cc9161/sold
@@ -134755,12 +134757,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-11-16 at $265
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Gardevoir/Sylveon Gx #225
-`gardevoir-sylveon-gx-unbroken-bonds-225` · checked 2026-12-24 · https://alt.xyz/itm/75179e98-2ed8-4286-95a8-228a4c47ebc3/sold
+`gardevoir-sylveon-gx-unbroken-bonds-225` · checked 2026-12-25 · https://alt.xyz/itm/75179e98-2ed8-4286-95a8-228a4c47ebc3/sold, https://alt.xyz/itm/58cfd728-1e23-4edd-8377-89375b39cd86/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-20 at $600
-- **PSA 9**: 5 sales, newest 2026-12-22 at $165
-- **PSA 8**: 1 sale, newest 2026-12-03 at $160
-- **CGC 10**: 3 sales, newest 2026-12-06 at $156
+- **PSA 10**: 16 sales, newest 2026-12-20 at $990
+- **PSA 9**: 16 sales, newest 2026-12-22 at $165
+- **PSA 8**: 15 sales, newest 2026-12-03 at $160
+- **PSA 7**: 5 sales, newest 2026-08-24 at $85
+- **CGC 10**: 14 sales, newest 2026-12-06 at $156
+- **CGC 9.5**: 1 sale, newest 2025-10-28 at $76
+- **CGC 9**: 8 sales, newest 2026-03-22 at $98
+- **CGC 8.5**: 2 sales, newest 2026-09-20 at $158
+- **CGC 7**: 1 sale, newest 2025-08-30 at $72
+- **BGS 9.5**: 1 sale, newest 2023-06-19 at $46
+- **BGS 8.5**: 1 sale, newest 2023-12-11 at $90
+- **BGS 8**: 1 sale, newest 2021-11-21 at $40
+- **CGC Pristine 10**: 3 sales, newest 2026-07-15 at $775
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Lucario/Melmetal Gx #224
 `lucario-melmetal-gx-unbroken-bonds-224` · checked 2026-12-24 · https://alt.xyz/itm/88627b82-3a16-400f-9f5b-5bb77e2ff707/sold
