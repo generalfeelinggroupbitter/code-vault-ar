@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589048 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589120 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122378,9 +122378,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-20 at $179
 
 ## 2018 Panini Limited Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Pikachu #276SMP
-`pikachu-panini-limited-276` · checked 2026-12-24 · https://alt.xyz/itm/6e29781c-5faf-42c8-a98a-3b67145e6c88/sold
+`pikachu-panini-limited-276` · checked 2026-12-25 · https://alt.xyz/itm/6e29781c-5faf-42c8-a98a-3b67145e6c88/sold, https://alt.xyz/itm/37390f94-1686-4f1e-a214-0d49c7b0c0cb/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $325
+- **PSA 10**: 15 sales, newest 2026-12-20 at $625
+- **PSA 9**: 12 sales, newest 2026-04-11 at $280
+- **PSA 8**: 2 sales, newest 2026-04-26 at $72
+- **CGC 10**: 7 sales, newest 2026-08-14 at $293
+- **CGC 9**: 1 sale, newest 2026-05-03 at $115
+- **CGC 8**: 1 sale, newest 2026-01-18 at $47
+- **BGS 10**: 2 sales, newest 2022-08-31 at $51
+- **BGS 9.5**: 2 sales, newest 2023-12-10 at $13
+- **BGS 9**: 1 sale, newest 2022-01-17 at $34
+- **CGC Pristine 10**: 4 sales, newest 2026-08-30 at $765
 
 ## 2018 Panini Limited Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Zapdos #279SMP
 `zapdos-panini-limited-279` · checked 2026-12-24 · https://alt.xyz/itm/3b81dfcf-6d5d-452c-a4d3-3d3db5192db6/sold
@@ -126763,11 +126772,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2024-03-06 at $81
 
 ## 2018 Sky-Splitting Charisma - Sm7 Japanese Rayquaza Gx #101
-`rayquaza-gx-japanese-sky-splitting-charisma-sm7-101` · checked 2026-12-24 · https://alt.xyz/itm/76364d8d-fd31-4dc3-a9d2-204aae12e075/sold
+`rayquaza-gx-japanese-sky-splitting-charisma-sm7-101` · checked 2026-12-25 · https://alt.xyz/itm/76364d8d-fd31-4dc3-a9d2-204aae12e075/sold, https://alt.xyz/itm/3ebea1a7-78e7-457b-8b33-8ebd0ca9d869/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $372
-- **PSA 9**: 3 sales, newest 2026-11-20 at $153
-- **CGC 10**: 1 sale, newest 2026-11-22 at $139
+- **PSA 10**: 14 sales, newest 2026-12-13 at $593
+- **PSA 9**: 16 sales, newest 2026-11-25 at $157
+- **PSA 8**: 2 sales, newest 2026-08-25 at $180
+- **PSA 7**: 1 sale, newest 2024-01-22 at $30
+- **CGC 10**: 6 sales, newest 2026-11-22 at $139
+- **CGC 9.5**: 1 sale, newest 2026-04-15 at $79
+- **BGS 9.5**: 1 sale, newest 2026-03-12 at $61
+- **CGC Pristine 10**: 7 sales, newest 2026-10-25 at $372
 
 ## 2018 Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Sceptile Gx #051
 `sceptile-gx-japanese-enhanced-expansion-pack-fairy-rise-51` · checked 2026-12-24 · https://alt.xyz/itm/01ddf4dd-e417-40ed-b72d-a8d42afc9275/sold
