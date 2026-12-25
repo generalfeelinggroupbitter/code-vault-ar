@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588086 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588167 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123322,11 +123322,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7.5**: 1 sale, newest 2026-08-20 at $16
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Articuno Gx #31
-`articuno-gx-celestial-storm-31` · checked 2026-12-24 · https://alt.xyz/itm/c9a52ac4-4481-4602-adc7-0e5ab23780a2/sold
+`articuno-gx-celestial-storm-31` · checked 2026-12-25 · https://alt.xyz/itm/c9a52ac4-4481-4602-adc7-0e5ab23780a2/sold, https://alt.xyz/itm/1197505c-ce3d-44f2-bc22-f84b788576bb/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-19 at $281
-- **PSA 9**: 3 sales, newest 2026-11-09 at $80
-- **CGC 10**: 1 sale, newest 2026-10-04 at $94
+- **PSA 10**: 12 sales, newest 2026-12-19 at $282
+- **PSA 9**: 16 sales, newest 2026-11-09 at $77
+- **PSA 8**: 7 sales, newest 2026-01-19 at $16
+- **PSA 7**: 3 sales, newest 2026-05-08 at $23
+- **PSA 6**: 2 sales, newest 2026-12-12 at $16
+- **PSA 5**: 2 sales, newest 2026-10-26 at $18
+- **PSA 1**: 1 sale, newest 2025-03-02 at $35
+- **CGC 10**: 5 sales, newest 2026-10-04 at $94
+- **CGC 9.5**: 1 sale, newest 2026-02-08 at $12
+- **CGC 9**: 1 sale, newest 2026-07-12 at $6
+- **CGC 8.5**: 5 sales, newest 2026-10-04 at $7
+- **CGC 8**: 2 sales, newest 2026-09-20 at $14
+- **BGS 9**: 1 sale, newest 2022-07-24 at $21
+- **CGC 7.5**: 1 sale, newest 2024-09-24 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-12-23 at $205
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Banette Gx #157
 `banette-gx-celestial-storm-157` · checked 2026-12-25 · https://alt.xyz/itm/f71f282f-aa3c-46cf-959a-0bba7139fbe2/sold, https://alt.xyz/itm/2e14108b-7e18-4f78-b365-1e9216ce6e3f/sold
@@ -124491,10 +124503,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-05-15 at $21
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Blacephalon Gx #199
-`blacephalon-gx-lost-thunder-199` · checked 2026-12-24 · https://alt.xyz/itm/0077d307-8ff5-4ad1-9bb1-57d49aa5645f/sold
+`blacephalon-gx-lost-thunder-199` · checked 2026-12-25 · https://alt.xyz/itm/0077d307-8ff5-4ad1-9bb1-57d49aa5645f/sold, https://alt.xyz/itm/fbc99533-ac01-4d72-9d57-28f48e76509b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $598
-- **PSA 9**: 3 sales, newest 2026-10-30 at $77
+- **PSA 10**: 16 sales, newest 2026-12-07 at $598
+- **PSA 9**: 15 sales, newest 2026-10-30 at $80
+- **PSA 8**: 4 sales, newest 2026-12-19 at $45
+- **PSA 6**: 1 sale, newest 2023-04-14 at $7
+- **CGC 10**: 2 sales, newest 2026-05-12 at $95
+- **CGC 9**: 2 sales, newest 2026-06-17 at $15
+- **CGC 8.5**: 1 sale, newest 2026-12-03 at $7
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Blacephalon Gx #219
 `blacephalon-gx-lost-thunder-219` · checked 2026-12-24 · https://alt.xyz/itm/bc75c49b-750a-49f5-9151-9a17848bf47c/sold
