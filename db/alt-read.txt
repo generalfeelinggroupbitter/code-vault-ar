@@ -14316,3 +14316,5 @@ dialga-gx-ultra-prism-100 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 
 scizor-gx-celestial-storm-90 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades
 celebi-venusaur-gx-japanese-tag-bolt-97 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 20 grades
 cynthia-japanese-ultra-shiny-gx-153 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 14 grades
+mewtwo-gx-japanese-high-class-pack-ultra-shiny-219 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 26 grades
+dusk-mane-necrozma-gx-ultra-145 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 22 grades

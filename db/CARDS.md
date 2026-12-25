@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591333 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591463 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124597,13 +124597,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-10 at $54
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Mewtwo Gx #219
-`mewtwo-gx-japanese-high-class-pack-ultra-shiny-219` · checked 2026-12-24 · https://alt.xyz/itm/ca9d0100-e37f-41a3-b83d-fcbd8790aa00/sold
+`mewtwo-gx-japanese-high-class-pack-ultra-shiny-219` · checked 2026-12-25 · https://alt.xyz/itm/ca9d0100-e37f-41a3-b83d-fcbd8790aa00/sold, https://alt.xyz/itm/321ebaf3-1339-4bf3-a045-637449f38919/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $335
-- **PSA 9**: 4 sales, newest 2026-12-07 at $105
-- **CGC 10**: 2 sales, newest 2026-12-20 at $98
-- **BGS 10**: 2 sales, newest 2026-11-15 at $336
+- **PSA 10**: 15 sales, newest 2026-12-13 at $400
+- **PSA 9**: 14 sales, newest 2026-12-07 at $105
+- **PSA 8**: 6 sales, newest 2026-03-19 at $68
+- **PSA 7**: 3 sales, newest 2025-12-09 at $21
+- **PSA 6**: 1 sale, newest 2023-02-07 at $25
+- **PSA 3**: 1 sale, newest 2026-11-29 at $37
+- **CGC 10**: 15 sales, newest 2026-12-20 at $98
+- **CGC 9.5**: 5 sales, newest 2026-01-01 at $75
+- **CGC 9**: 1 sale, newest 2026-04-26 at $62
+- **BGS 10**: 5 sales, newest 2026-11-15 at $408
+- **BGS 9.5**: 9 sales, newest 2026-08-02 at $118
 - **BGS 9**: 1 sale, newest 2026-11-25 at $200
+- **BGS 8.5**: 3 sales, newest 2023-01-07 at $40
+- **BGS Black Label 10**: 4 sales, newest 2026-01-17 at $2,005
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $52
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $299
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Rayquaza Gx #98
 `rayquaza-gx-japanese-high-class-pack-ultra-shiny-98` · checked 2026-12-24 · https://alt.xyz/itm/cac23bb3-68cb-4277-a394-99f7ffb58977/sold
@@ -127444,11 +127455,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $92
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Dusk Mane Necrozma Gx #145
-`dusk-mane-necrozma-gx-ultra-145` · checked 2026-12-24 · https://alt.xyz/itm/c1730429-6205-4f55-93ee-bbfcc13672df/sold
+`dusk-mane-necrozma-gx-ultra-145` · checked 2026-12-25 · https://alt.xyz/itm/c1730429-6205-4f55-93ee-bbfcc13672df/sold, https://alt.xyz/itm/cf3efaf5-9091-4e7d-a693-b122e9d791bb/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-15 at $400
-- **PSA 9**: 1 sale, newest 2026-10-15 at $57
-- **PSA 8**: 1 sale, newest 2026-10-28 at $60
+- **PSA 10**: 16 sales, newest 2026-10-15 at $460
+- **PSA 9**: 16 sales, newest 2026-10-15 at $57
+- **PSA 8**: 16 sales, newest 2026-10-28 at $60
+- **PSA 7**: 3 sales, newest 2026-03-22 at $27
+- **PSA 6**: 1 sale, newest 2026-03-06 at $19
+- **CGC 10**: 1 sale, newest 2025-05-15 at $59
+- **CGC 9**: 2 sales, newest 2026-11-01 at $26
+- **BGS 9.5**: 1 sale, newest 2025-07-03 at $11
+- **BGS 9**: 1 sale, newest 2024-06-30 at $20
+- **CGC 6.5**: 1 sale, newest 2025-12-21 at $10
+- **CGC 7.5**: 1 sale, newest 2026-01-21 at $11
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Eevee #105
 `eevee-ultra-105` · checked 2026-12-24 · https://alt.xyz/itm/c683b83e-3ca7-438c-92d1-9aff015e96aa/sold
