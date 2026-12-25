@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632685 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 632740 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129666,9 +129666,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-07-09 at $75
 
 ## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Zeraora Gx #86
-`zeraora-gx-2019-world-championships-deck-pikarom-judge-86` · checked 2026-12-24 · https://alt.xyz/itm/97cdcd7f-7808-497b-b682-8a75f3d9c150/sold
+`zeraora-gx-2019-world-championships-deck-pikarom-judge-86` · checked 2026-12-25 · https://alt.xyz/itm/97cdcd7f-7808-497b-b682-8a75f3d9c150/sold, https://alt.xyz/itm/13b9bb99-cba7-4a0c-acdf-81a8482e2e35/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $328
+- **PSA 10**: 5 sales, newest 2026-12-07 at $328
+- **PSA 9**: 2 sales, newest 2026-10-19 at $32
 
 ## 2019 Pokémon Alter Genesis Japanese Jigglypuff Gx/Mega Lopunny #104
 `jigglypuff-gx-mega-lopunny-japanese-alter-genesis-104` · checked 2026-12-25 · https://alt.xyz/itm/e8ea30ca-d242-47a9-bf6f-e8f5bb461aae/sold, https://alt.xyz/itm/e8003382-7cd4-44af-bd8e-e2348aa5b755/sold
@@ -135097,9 +135098,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-06 at $299
 
 ## 2019 Pokémon Sun and Moon Team Up Ampharos Gx #43
-`ampharos-gx-team-up-43` · checked 2026-12-24 · https://alt.xyz/itm/017612b2-07ec-4b6a-b9ce-944674390427/sold
+`ampharos-gx-team-up-43` · checked 2026-12-25 · https://alt.xyz/itm/017612b2-07ec-4b6a-b9ce-944674390427/sold, https://alt.xyz/itm/c6065ba1-1434-4dda-a66d-aaa1a66e4384/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-10 at $266
+- **PSA 10**: 14 sales, newest 2026-11-10 at $266
+- **PSA 9**: 16 sales, newest 2026-11-17 at $75
+- **PSA 8**: 9 sales, newest 2026-10-08 at $40
+- **PSA 7**: 3 sales, newest 2026-10-29 at $22
+- **PSA 6**: 1 sale, newest 2023-06-15 at $6
+- **CGC 10**: 4 sales, newest 2026-12-13 at $31
+- **CGC 9**: 2 sales, newest 2026-12-14 at $14
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $18
+- **CGC 8**: 1 sale, newest 2026-07-12 at $11
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $151
 
 ## 2019 Pokémon Sun and Moon Team Up Celebi/Venusaur Gx #1
 `celebi-venusaur-gx-team-up-1` · checked 2026-12-25 · https://alt.xyz/itm/9782042c-e36e-4362-b45e-b4d20d8642da/sold, https://alt.xyz/itm/f3f959a6-0c33-438a-8746-dbe110f85af4/sold
