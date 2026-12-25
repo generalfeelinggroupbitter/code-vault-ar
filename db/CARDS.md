@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642982 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 643158 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130895,9 +130895,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-22 at $565
 
 ## 2019 Pokémon Shield Japanese Snorlax Vmax #70
-`snorlax-vmax-japanese-shield-70` · checked 2026-12-24 · https://alt.xyz/itm/954ef8d3-c6c7-4d5d-9032-182b55145c7d/sold
+`snorlax-vmax-japanese-shield-70` · checked 2026-12-26 · https://alt.xyz/itm/954ef8d3-c6c7-4d5d-9032-182b55145c7d/sold, https://alt.xyz/itm/66211a43-1c7b-4c02-99e8-9f29d26e4e1a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $152
+- **PSA 10**: 15 sales, newest 2026-11-19 at $159
+- **PSA 9**: 15 sales, newest 2026-11-23 at $85
+- **PSA 8**: 1 sale, newest 2023-07-05 at $30
+- **PSA 7**: 1 sale, newest 2026-03-24 at $26
+- **PSA 5**: 1 sale, newest 2024-05-05 at $11
+- **CGC 10**: 16 sales, newest 2026-12-20 at $70
+- **CGC 9.5**: 1 sale, newest 2024-10-25 at $33
+- **CGC 9**: 1 sale, newest 2026-01-14 at $53
+- **BGS 9.5**: 10 sales, newest 2026-10-04 at $68
+- **CGC Pristine 10**: 16 sales, newest 2026-11-12 at $66
 
 ## 2019 Pokémon Sm Black Star Promo Cosmic Eclipse Single Pack Blisters Celebi #SM224
 `celebi-star-promo-sm224` · checked 2026-12-25 · https://alt.xyz/itm/ec579d89-6e40-48ec-9a2a-0f1102bb5328/sold, https://alt.xyz/itm/6813e730-ed73-42bd-9f85-9b66cb0a3134/sold
@@ -135100,9 +135109,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-20 at $492
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Holo Greninja #28
-`greninja-japanese-night-unison-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/26886081-bd35-4db0-928f-05a875355303/sold
+`greninja-japanese-night-unison-holo-28` · checked 2026-12-26 · https://alt.xyz/itm/26886081-bd35-4db0-928f-05a875355303/sold, https://alt.xyz/itm/4099e414-b116-4419-b410-ef95412aef5d/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-19 at $140
+- **PSA 10**: 16 sales, newest 2026-12-22 at $45
+- **PSA 9**: 16 sales, newest 2026-12-24 at $32
+- **PSA 8**: 11 sales, newest 2026-09-22 at $14
+- **PSA 7**: 1 sale, newest 2026-12-12 at $11
+- **PSA 6**: 2 sales, newest 2026-08-09 at $12
+- **CGC 10**: 16 sales, newest 2026-12-20 at $16
+- **CGC 9.5**: 4 sales, newest 2026-12-20 at $8
+- **CGC 9**: 16 sales, newest 2026-12-20 at $7
+- **CGC 8.5**: 5 sales, newest 2026-12-20 at $6
+- **CGC 8**: 1 sale, newest 2024-09-08 at $6
+- **CGC 7.5**: 3 sales, newest 2026-12-20 at $6
+- **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $37
 
 ## 2019 Pokémon Sun and Moon Pokémon Japan Championships 2019 8 Play Point Prize Glaceon Gx #269SMP
 `glaceon-gx-japan-championships-2019-8-play-point-prize-269` · checked 2026-12-25 · https://alt.xyz/itm/69a01e31-47ba-4ec5-b852-02f73872290e/sold, https://alt.xyz/itm/a754ecda-4dd0-45e6-a4e9-df9af77622da/sold

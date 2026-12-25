@@ -15158,3 +15158,5 @@ volcanion-unbroken-bonds-holo-25 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales 
 entei-star-promo-prerelease-sm219 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
 magikarp-team-up-reverse-holo-29 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 14 grades
 pikachu-japanese-enhanced-expansion-pack-gg-end-9 | ONEREAD-DONE | 2026-12-26 | replaced 12 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 28 grades
+greninja-japanese-night-unison-holo-28 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 16 grades
+snorlax-vmax-japanese-shield-70 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 19 grades
