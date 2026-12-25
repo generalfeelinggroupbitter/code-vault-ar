@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596521 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596544 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122572,9 +122572,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-04 at $56
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Wailord/(Water - Lapras Gx) #028
-`wailord-water-lapras-gx-japanese-card-game-starter-decks-28` · checked 2026-12-24 · https://alt.xyz/itm/20eff88c-56fa-4a4b-9bcb-641b527c62b1/sold
+`wailord-water-lapras-gx-japanese-card-game-starter-decks-28` · checked 2026-12-25 · https://alt.xyz/itm/20eff88c-56fa-4a4b-9bcb-641b527c62b1/sold, https://alt.xyz/itm/45a6dc93-43c3-4a64-8d28-39252c575028/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $138
+- **PSA 10**: 7 sales, newest 2026-12-04 at $138
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Eevee & Snorlax Gx Stamp [Set Logo]/(Pokémon Card Gym Tag Bolt Booster Box Purchase Campaig) #297SMP
 `eevee-snorlax-gx-jp-tag-bolt-gym-box-campaign-promo-297` · checked 2026-12-24 · https://alt.xyz/itm/0b69337f-f660-42d1-a52c-3a52ad1dc1c0/sold
@@ -124069,9 +124069,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-29 at $57
 
 ## 2018 Pokémon Sun and Moon Champion's League 2018 Nagoya Kyoto 8 Play Point Prize Necrozma Gx #220SMP
-`necrozma-gx-champions-league-2018-nagoya-kyoto-8-play-point-prize-220` · checked 2026-12-24 · https://alt.xyz/itm/c8452d68-4141-445a-aca2-4127c2eb75cc/sold
+`necrozma-gx-champions-league-2018-nagoya-kyoto-8-play-point-prize-220` · checked 2026-12-25 · https://alt.xyz/itm/c8452d68-4141-445a-aca2-4127c2eb75cc/sold, https://alt.xyz/itm/672de823-7811-4d1a-8a16-31322d05074d/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-16 at $200
+- **PSA 10**: 16 sales, newest 2026-10-16 at $200
+- **PSA 9**: 3 sales, newest 2026-11-17 at $33
+- **PSA 8**: 1 sale, newest 2024-03-12 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-04-26 at $32
 
 ## 2018 Pokémon Sun and Moon Championship Point Reward Player's Ceremony #398SMP
 `players-ceremony-championship-point-reward-398` · checked 2026-12-25 · https://alt.xyz/itm/19a7a3e9-8d2f-4ab9-aa39-895f3a523cba/sold, https://alt.xyz/itm/7c277f25-9fa6-4397-9b5d-c82c561c9e45/sold
