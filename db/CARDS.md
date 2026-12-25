@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601322 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601406 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128499,9 +128499,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-25 at $372
 
 ## 2018 Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Sceptile Gx #051
-`sceptile-gx-japanese-enhanced-expansion-pack-fairy-rise-51` · checked 2026-12-24 · https://alt.xyz/itm/01ddf4dd-e417-40ed-b72d-a8d42afc9275/sold
+`sceptile-gx-japanese-enhanced-expansion-pack-fairy-rise-51` · checked 2026-12-25 · https://alt.xyz/itm/01ddf4dd-e417-40ed-b72d-a8d42afc9275/sold, https://alt.xyz/itm/468165c1-d85f-4f07-88fa-1269c73742c0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $103
+- **PSA 10**: 15 sales, newest 2026-11-11 at $103
+- **PSA 9**: 13 sales, newest 2026-12-12 at $40
+- **CGC 10**: 16 sales, newest 2026-12-04 at $30
+- **CGC 9.5**: 2 sales, newest 2026-10-26 at $45
+- **CGC 9**: 2 sales, newest 2024-12-01 at $10
+- **CGC Pristine 10**: 10 sales, newest 2026-11-26 at $100
 
 ## 2018 Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Sceptile Gx #057
 `sceptile-gx-japanese-enhanced-expansion-pack-fairy-rise-57` · checked 2026-12-24 · https://alt.xyz/itm/2149425a-79e8-47c0-a8af-8bb98d00e9a6/sold
@@ -128690,9 +128695,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-18 at $198
 
 ## 2018 Ultra Pokémon Gx Shiny Beldum #190
-`beldum-ultra-190` · checked 2026-12-24 · https://alt.xyz/itm/37e5f13b-2ce1-4173-bf32-6949ccd8913c/sold
+`beldum-ultra-190` · checked 2026-12-25 · https://alt.xyz/itm/37e5f13b-2ce1-4173-bf32-6949ccd8913c/sold, https://alt.xyz/itm/281d07cf-5515-45ed-b23d-056b2a0559b2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $100
+- **PSA 10**: 15 sales, newest 2026-11-05 at $100
+- **PSA 9**: 4 sales, newest 2024-09-01 at $55
+- **CGC 10**: 5 sales, newest 2026-09-21 at $26
+- **CGC 9**: 4 sales, newest 2026-06-24 at $10
+- **CGC Pristine 10**: 2 sales, newest 2025-07-27 at $14
 
 ## 2018 Ultra Pokémon Gx Shiny Bulbasaur #1
 `bulbasaur-ultra-1` · checked 2026-12-25 · https://alt.xyz/itm/2f11e0b8-d359-4ee8-8438-873bbb48ba3b/sold, https://alt.xyz/itm/5b36ebf5-cd03-474f-99ec-4b3710e99196/sold, https://alt.xyz/itm/336523a6-b8e5-4cc3-a2f2-72c71416ce15/sold
