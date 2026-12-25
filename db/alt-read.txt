@@ -14977,3 +14977,5 @@ groudon-cosmic-eclipse-cracked-ice-holo-113 | ONEREAD-DONE | 2026-12-25 | replac
 coalossal-sword-shield-star-promo-staff-prerelease-holo-swsh024 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
 greninja-zoroark-gx-unbroken-bonds-200 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 31 grades
 snubbull-detective-pikachu-holo-15 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 20 grades
+mawile-gx-unified-minds-246 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
+alolan-raichu-raichu-gx-unified-minds-54 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 34 grades
