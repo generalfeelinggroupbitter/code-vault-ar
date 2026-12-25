@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 630926 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 631062 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133188,9 +133188,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-21 at $137
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Machamp/Marshadow Gx #101
-`machamp-marshadow-gx-japanese-double-blaze-101` · checked 2026-12-24 · https://alt.xyz/itm/0d3dc3da-9f9e-454d-83c9-ed2642845da6/sold
+`machamp-marshadow-gx-japanese-double-blaze-101` · checked 2026-12-25 · https://alt.xyz/itm/0d3dc3da-9f9e-454d-83c9-ed2642845da6/sold, https://alt.xyz/itm/4cc11544-2fe7-4f46-b47a-5b19d3fe3531/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-23 at $234
+- **PSA 10**: 16 sales, newest 2026-12-23 at $234
+- **PSA 9**: 15 sales, newest 2026-12-19 at $58
+- **PSA 8**: 3 sales, newest 2023-11-15 at $46
+- **PSA 7**: 3 sales, newest 2026-11-26 at $88
+- **PSA 6**: 1 sale, newest 2026-09-02 at $54
+- **PSA 5**: 1 sale, newest 2025-12-20 at $44
+- **CGC 10**: 14 sales, newest 2026-08-09 at $179
+- **CGC 9.5**: 1 sale, newest 2026-12-09 at $71
+- **CGC 9**: 5 sales, newest 2026-06-15 at $65
+- **CGC 8.5**: 2 sales, newest 2026-07-15 at $50
+- **BGS 9.5**: 6 sales, newest 2025-04-07 at $78
+- **BGS 9**: 2 sales, newest 2025-12-05 at $75
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $264
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Meowth #67
 `meowth-japanese-double-blaze-67` · checked 2026-12-24 · https://alt.xyz/itm/e5bd0844-3e50-41ba-8e5e-b04d44d19617/sold
@@ -134360,9 +134372,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-21 at $175
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Alolan Exeggutor/Rowlet Gx #56
-`alolan-exeggutor-rowlet-gx-japanese-sky-legend-56` · checked 2026-12-24 · https://alt.xyz/itm/28a452b4-7878-410b-a800-e31b38927687/sold
+`alolan-exeggutor-rowlet-gx-japanese-sky-legend-56` · checked 2026-12-25 · https://alt.xyz/itm/28a452b4-7878-410b-a800-e31b38927687/sold, https://alt.xyz/itm/6a14faa9-d097-4e36-ab34-caec924fcdc6/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-18 at $225
+- **PSA 10**: 16 sales, newest 2026-12-18 at $225
+- **PSA 9**: 13 sales, newest 2026-12-13 at $119
+- **PSA 8**: 8 sales, newest 2026-12-16 at $90
+- **PSA 6**: 1 sale, newest 2025-06-07 at $14
+- **CGC 10**: 16 sales, newest 2026-12-17 at $129
+- **CGC 9.5**: 2 sales, newest 2026-12-14 at $119
+- **CGC 9**: 3 sales, newest 2025-11-10 at $31
+- **CGC 8**: 1 sale, newest 2026-04-05 at $36
+- **BGS 10**: 1 sale, newest 2025-02-23 at $283
+- **BGS 9.5**: 2 sales, newest 2026-08-02 at $86
+- **BGS 9**: 1 sale, newest 2025-11-15 at $90
+- **CGC 6**: 1 sale, newest 2026-01-22 at $24
+- **CGC 6.5**: 1 sale, newest 2026-12-06 at $35
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $49
+- **CGC Pristine 10**: 8 sales, newest 2026-12-17 at $455
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Articuno/Moltres/Zapdos Gx #59
 `articuno-moltres-zapdos-gx-japanese-sky-legend-59` · checked 2026-12-24 · https://alt.xyz/itm/2114df3a-df3f-4f21-ba17-3843b66e1856/sold

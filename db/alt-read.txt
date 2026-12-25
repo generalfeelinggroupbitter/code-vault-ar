@@ -14981,3 +14981,5 @@ mawile-gx-unified-minds-246 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last
 alolan-raichu-raichu-gx-unified-minds-54 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 34 grades
 weavile-cosmic-eclipse-238 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 25 grades
 lucario-melmetal-gx-unbroken-bonds-224 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 23 grades
+alolan-exeggutor-rowlet-gx-japanese-sky-legend-56 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 21 grades
+machamp-marshadow-gx-japanese-double-blaze-101 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 18 grades
