@@ -14245,3 +14245,5 @@ articuno-gx-celestial-storm-154 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales 
 yveltal-gx-forbidden-light-79 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
 eevee-snorlax-gx-japanese-tag-bolt-booster-box-campaign-297 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 27 grades
 lucario-star-promo-staff-prerelease-sm95 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 17 grades
+zygarde-gx-forbidden-light-123 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 21 grades
+virizion-gx-lost-thunder-217 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 16 grades

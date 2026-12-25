@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588408 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588488 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123197,10 +123197,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-07 at $50
 
 ## 2018 Pokémon Sun & Moon Forbidden Light Zygarde Gx #123
-`zygarde-gx-forbidden-light-123` · checked 2026-12-24 · https://alt.xyz/itm/73a7942f-e801-4cb6-b40c-3021738b3d0f/sold
+`zygarde-gx-forbidden-light-123` · checked 2026-12-25 · https://alt.xyz/itm/73a7942f-e801-4cb6-b40c-3021738b3d0f/sold, https://alt.xyz/itm/25df3998-85f2-485c-9cfe-9d8bf620796e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $400
-- **PSA 9**: 3 sales, newest 2026-11-09 at $60
+- **PSA 10**: 15 sales, newest 2026-12-21 at $400
+- **PSA 9**: 16 sales, newest 2026-11-09 at $60
+- **PSA 6**: 1 sale, newest 2026-07-16 at $23
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $25
+- **CGC 9**: 2 sales, newest 2026-12-13 at $13
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $18
+- **CGC 8**: 2 sales, newest 2026-05-31 at $20
+- **CGC 7**: 1 sale, newest 2024-07-24 at $4
+- **CGC 7.5**: 1 sale, newest 2026-03-08 at $10
+- **CGC Authentic**: 3 sales, newest 2026-08-09 at $14
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Cosmos Giratina-Holo #97
 `giratina-holo-lost-thunder-cosmos-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/28fc25b0-24cf-4f29-ba0c-2b36a0d39843/sold, https://alt.xyz/itm/ffa7c986-bd09-4f5f-8957-760a63dbabcf/sold
@@ -124933,10 +124941,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-15 at $71
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Virizion Gx #217
-`virizion-gx-lost-thunder-217` · checked 2026-12-24 · https://alt.xyz/itm/a9136fba-abd8-4ff9-b497-01749346d080/sold
+`virizion-gx-lost-thunder-217` · checked 2026-12-25 · https://alt.xyz/itm/a9136fba-abd8-4ff9-b497-01749346d080/sold, https://alt.xyz/itm/123764e2-d302-4c16-8962-b94d43a64b39/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-21 at $600
-- **PSA 9**: 4 sales, newest 2026-12-21 at $60
+- **PSA 10**: 15 sales, newest 2026-11-21 at $600
+- **PSA 9**: 15 sales, newest 2026-12-22 at $41
+- **PSA 8**: 16 sales, newest 2026-12-13 at $21
+- **PSA 7**: 1 sale, newest 2026-07-14 at $20
+- **CGC 10**: 2 sales, newest 2025-06-20 at $35
+- **CGC 9**: 1 sale, newest 2025-04-27 at $16
+- **CGC 8.5**: 1 sale, newest 2024-09-09 at $9
+- **BGS 8**: 1 sale, newest 2022-04-17 at $25
+- **CGC Pristine 10**: 3 sales, newest 2026-04-11 at $149
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Zeraora Gx #221
 `zeraora-gx-lost-thunder-221` · checked 2026-12-25 · https://alt.xyz/itm/a42a9626-dc5d-4f2b-8a5e-246184ed7d6d/sold, https://alt.xyz/itm/c9512ed4-6980-4d6a-8256-44eb3c5f9059/sold
