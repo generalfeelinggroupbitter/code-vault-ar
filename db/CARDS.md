@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642390 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642408 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130660,9 +130660,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-27 at $110
 
 ## 2019 Pokémon Japanese Sword & Shield V Starter Set Grass Snorlax #10
-`snorlax-japanese-sword-shield-v-starter-set-grass-10` · checked 2026-12-24 · https://alt.xyz/itm/cfa231e4-607d-4b55-9b93-dba1dca46477/sold
+`snorlax-japanese-sword-shield-v-starter-set-grass-10` · checked 2026-12-26 · https://alt.xyz/itm/cfa231e4-607d-4b55-9b93-dba1dca46477/sold, https://alt.xyz/itm/a4cf05dd-529f-4400-86d6-5d7522f3d43b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $140
+- **PSA 10**: 8 sales, newest 2026-11-17 at $175
+- **PSA 9**: 2 sales, newest 2026-11-25 at $16
+- **CGC 9**: 2 sales, newest 2026-11-10 at $130
 
 ## 2019 Pokémon Japanese Tag All Stars Mewtwo & Mew GX #222/173 Special Art
 `mewtwo-mew-gx-tag-all-stars-222-jp` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/7104702f-76f1-45aa-afc1-1a5795adc22b/sold
@@ -137732,9 +137734,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-02-18 at $520
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Jigglypuff #134
-`jigglypuff-unbroken-bonds-reverse-holo-134` · checked 2026-12-24 · https://alt.xyz/itm/477acb33-3960-433d-87dd-4b00ebe3040e/sold
+`jigglypuff-unbroken-bonds-reverse-holo-134` · checked 2026-12-26 · https://alt.xyz/itm/477acb33-3960-433d-87dd-4b00ebe3040e/sold, https://alt.xyz/itm/b9b5bffc-fb55-440c-a326-d7f0b03790ec/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-22 at $150
+- **PSA 10**: 1 sale, newest 2026-04-28 at $1,700
+- **PSA 9**: 6 sales, newest 2026-12-22 at $175
+- **CGC 10**: 1 sale, newest 2026-03-21 at $75
+- **CGC 9**: 2 sales, newest 2026-08-31 at $39
+- **CGC 8.5**: 1 sale, newest 2026-08-02 at $11
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Mew #76
 `mew-unbroken-bonds-reverse-holo-76` · checked 2026-12-25 · https://alt.xyz/itm/faa4036d-f5fe-4412-82ce-71c327609e5f/sold, https://alt.xyz/itm/083c3011-950e-4e2c-9c7b-af078790c389/sold
