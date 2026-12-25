@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 608966 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 609210 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130439,11 +130439,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-26 at $150
 
 ## 2019 Pokémon Sm Black Star Promo Detective Pikachu Store Event Holo Psyduck #SM199
-`psyduck-star-promo-holo-sm199` · checked 2026-12-24 · https://alt.xyz/itm/06601409-e2c9-4be5-b220-f87eb0afcba6/sold
+`psyduck-star-promo-holo-sm199` · checked 2026-12-25 · https://alt.xyz/itm/06601409-e2c9-4be5-b220-f87eb0afcba6/sold, https://alt.xyz/itm/c5451852-d4b7-49b3-b268-d8ab8f8d1c42/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-07 at $3,000
-- **PSA 9**: 1 sale, newest 2026-10-11 at $150
-- **CGC 10**: 1 sale, newest 2026-10-05 at $275
+- **PSA 10**: 15 sales, newest 2026-09-19 at $1,150
+- **PSA 9**: 16 sales, newest 2026-12-05 at $81
+- **PSA 8**: 15 sales, newest 2026-12-15 at $58
+- **PSA 7**: 5 sales, newest 2026-12-17 at $22
+- **PSA 6**: 1 sale, newest 2026-08-22 at $18
+- **CGC 10**: 1 sale, newest 2026-06-05 at $69
+- **CGC 9**: 3 sales, newest 2026-08-30 at $19
+- **CGC 8.5**: 5 sales, newest 2026-12-18 at $20
+- **CGC 8**: 2 sales, newest 2026-12-13 at $49
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $10
 
 ## 2019 Pokémon Sm Black Star Promo Flareon Gx Special Collection Eevee Gx #SM174
 `eevee-gx-star-promo-sm174` · checked 2026-12-24 · https://alt.xyz/itm/4de59ca6-1879-4091-b735-d7a5bd071095/sold
@@ -132936,24 +132943,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2024-01-06 at $455
 
 ## 2019 Pokémon Sun and Moon Team Up Gengar/Mimikyu Gx #53
-`gengar-mimikyu-gx-team-up-53` · checked 2026-12-24 · https://alt.xyz/itm/89f25324-d23f-4719-9959-cd7d7f2a7d9b/sold
+`gengar-mimikyu-gx-team-up-53` · checked 2026-12-25 · https://alt.xyz/itm/89f25324-d23f-4719-9959-cd7d7f2a7d9b/sold, https://alt.xyz/itm/7fe55882-fd07-4faf-990d-6f1a93f701c4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $2,300
-- **PSA 9**: 16 sales, newest 2026-12-22 at $444
-- **PSA 8**: 12 sales, newest 2026-12-19 at $323
-- **PSA 7**: 6 sales, newest 2026-12-09 at $301
-- **PSA 6**: 7 sales, newest 2026-12-19 at $274
-- **PSA 3**: 1 sale, newest 2026-12-17 at $170
-- **PSA 1**: 3 sales, newest 2026-12-18 at $290
-- **CGC 10**: 3 sales, newest 2026-11-01 at $865
-- **CGC 9.5**: 1 sale, newest 2026-11-21 at $488
-- **CGC 9**: 4 sales, newest 2026-12-10 at $422
-- **CGC 8.5**: 2 sales, newest 2026-12-14 at $275
-- **CGC 8**: 1 sale, newest 2026-12-07 at $300
-- **BGS 9.5**: 3 sales, newest 2026-12-21 at $1,100
-- **BGS 9**: 3 sales, newest 2026-11-17 at $470
-- **BGS 8.5**: 1 sale, newest 2026-10-14 at $420
-- **CGC 7.5**: 1 sale, newest 2026-12-12 at $341
+- **PSA 10**: 14 sales, newest 2026-12-22 at $2,300
+- **PSA 9**: 16 sales, newest 2026-12-24 at $435
+- **PSA 8**: 16 sales, newest 2026-12-19 at $323
+- **PSA 7**: 16 sales, newest 2026-12-09 at $301
+- **PSA 6**: 16 sales, newest 2026-12-19 at $274
+- **PSA 5**: 5 sales, newest 2026-06-15 at $190
+- **PSA 4**: 6 sales, newest 2026-09-10 at $210
+- **PSA 3**: 2 sales, newest 2026-12-17 at $170
+- **PSA 2**: 4 sales, newest 2026-08-25 at $160
+- **PSA 1**: 13 sales, newest 2026-12-18 at $290
+- **CGC 10**: 13 sales, newest 2026-11-01 at $865
+- **CGC 9.5**: 15 sales, newest 2026-11-21 at $488
+- **CGC 9**: 14 sales, newest 2026-12-10 at $422
+- **CGC 8.5**: 16 sales, newest 2026-12-14 at $275
+- **CGC 8**: 15 sales, newest 2026-12-07 at $300
+- **CGC 7**: 3 sales, newest 2026-09-20 at $264
+- **BGS 9.5**: 14 sales, newest 2026-12-21 at $1,100
+- **BGS 9**: 12 sales, newest 2026-11-17 at $483
+- **BGS 8.5**: 8 sales, newest 2026-10-14 at $420
+- **CGC 3.5**: 1 sale, newest 2025-08-22 at $90
+- **CGC 5.5**: 3 sales, newest 2026-09-20 at $113
+- **CGC 6**: 2 sales, newest 2026-06-28 at $264
+- **CGC 6.5**: 1 sale, newest 2026-06-10 at $200
+- **CGC 7.5**: 9 sales, newest 2026-12-12 at $341
+- **CGC Authentic**: 5 sales, newest 2025-07-27 at $192
+- **CGC Pristine 10**: 15 sales, newest 2026-12-02 at $1,500
+- **SGC 10**: 2 sales, newest 2025-03-16 at $260
+- **SGC 8.5**: 2 sales, newest 2024-12-25 at $63
+- **SGC 9**: 2 sales, newest 2023-09-20 at $26
+- **SGC 9.5**: 3 sales, newest 2025-05-22 at $225
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Jirachi #99
 `jirachi-team-up-holo-99` · checked 2026-12-24 · https://alt.xyz/itm/8fe030ad-7f03-497c-847e-64559314f3b8/sold

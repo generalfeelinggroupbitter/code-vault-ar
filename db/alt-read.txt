@@ -14681,3 +14681,5 @@ greninja-unbroken-bonds-holo-117 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales
 pikachu-star-unified-minds-single-pack-blisters-holo-sm206 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 31 grades
 alola-friends-japanese-limited-collection-master-battle-set-promo-401 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 19 grades
 mew-mewtwo-gx-japanese-miracle-twins-98 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 30 grades
+psyduck-star-promo-holo-sm199 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 19 grades
+gengar-mimikyu-gx-team-up-53 | ONEREAD-DONE | 2026-12-25 | replaced 80 sales (last 12 months + Alt's span per grade) with 263 from Alt; pop 40 grades

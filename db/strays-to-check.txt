@@ -4069,3 +4069,14 @@ blastoise-piplup-gx-cosmic-eclipse-215 | PSA 5 | $50 | 2024-02-15 | Alt-reported
 blastoise-piplup-gx-cosmic-eclipse-215 | CGC 9.5 | $86 | 2023-10-15 | Alt-reported eBay (auction) | grade median $348 | OPEN
 blastoise-piplup-gx-cosmic-eclipse-215 | BGS 9 | $36 | 2022-09-27 | Alt-reported eBay (auction) | grade median $400 | OPEN
 mew-mewtwo-gx-japanese-miracle-twins-98 | PSA 8 | $96 | 2024-08-12 | Alt-reported eBay (best offer) | grade median $394 | OPEN
+gengar-mimikyu-gx-team-up-53 | CGC 7.5 | $46 | 2024-12-16 | Alt-reported eBay (auction) | grade median $200 | OPEN
+gengar-mimikyu-gx-team-up-53 | PSA 5 | $21 | 2024-10-18 | Alt-reported eBay (auction) | grade median $128 | OPEN
+gengar-mimikyu-gx-team-up-53 | CGC 8 | $39 | 2024-09-26 | Alt-reported eBay (best offer) | grade median $200 | OPEN
+gengar-mimikyu-gx-team-up-53 | BGS 9 | $68 | 2024-05-19 | Alt-reported eBay (best offer) | grade median $350 | OPEN
+gengar-mimikyu-gx-team-up-53 | CGC 9.5 | $70 | 2024-03-25 | Alt-reported eBay (auction) | grade median $312 | OPEN
+gengar-mimikyu-gx-team-up-53 | CGC Pristine 10 | $125 | 2023-10-13 | Alt-reported eBay (auction) | grade median $1,375 | OPEN
+gengar-mimikyu-gx-team-up-53 | BGS 9.5 | $100 | 2023-09-27 | Alt-reported eBay (best offer) | grade median $535 | OPEN
+gengar-mimikyu-gx-team-up-53 | BGS 9 | $60 | 2023-08-20 | Alt-reported eBay (auction) | grade median $350 | OPEN
+gengar-mimikyu-gx-team-up-53 | BGS 9.5 | $59 | 2023-01-15 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $535 | OPEN
+gengar-mimikyu-gx-team-up-53 | PSA 5 | $10 | 2022-10-23 | Alt-reported eBay (best offer) | grade median $128 | OPEN
+gengar-mimikyu-gx-team-up-53 | BGS 9.5 | $59 | 2022-05-15 | Alt-reported eBay (auction) | grade median $535 | OPEN
