@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597062 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597200 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122480,10 +122480,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-30 at $765
 
 ## 2018 Panini Limited Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Zapdos #279SMP
-`zapdos-panini-limited-279` · checked 2026-12-24 · https://alt.xyz/itm/3b81dfcf-6d5d-452c-a4d3-3d3db5192db6/sold
+`zapdos-panini-limited-279` · checked 2026-12-25 · https://alt.xyz/itm/3b81dfcf-6d5d-452c-a4d3-3d3db5192db6/sold, https://alt.xyz/itm/3cd45292-3f52-4666-b52f-f499ee69db7e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $129
-- **PSA 9**: 1 sale, newest 2026-11-13 at $50
+- **PSA 10**: 15 sales, newest 2026-11-01 at $129
+- **PSA 9**: 12 sales, newest 2026-11-13 at $50
+- **PSA 8**: 1 sale, newest 2023-05-12 at $17
+- **PSA 7**: 1 sale, newest 2026-04-26 at $12
+- **CGC 10**: 4 sales, newest 2026-11-15 at $30
+- **CGC 6.5**: 1 sale, newest 2023-09-24 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $106
 
 ## 2018 Pokémon Bandai Carddass Quest Collection Stickers Japanese Flareon #136
 `flareon-japanese-bandai-carddass-quest-collection-stickers-136` · checked 2026-12-25 · https://alt.xyz/itm/d2f5ceb1-bbb6-48da-8999-e4e9e1753b3c/sold, https://alt.xyz/itm/c6305dfb-403d-4e37-9870-5836536d8f24/sold
@@ -126513,11 +126518,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-08-16 at $142
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Lugia Gx #72
-`lugia-gx-japanese-super-burst-impact-72` · checked 2026-12-24 · https://alt.xyz/itm/5c4f57ca-98b7-4200-bf2a-56ddb2851bda/sold
+`lugia-gx-japanese-super-burst-impact-72` · checked 2026-12-25 · https://alt.xyz/itm/5c4f57ca-98b7-4200-bf2a-56ddb2851bda/sold, https://alt.xyz/itm/d256ee93-dfb5-449b-821f-1460943ef9dd/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $76
-- **PSA 9**: 1 sale, newest 2026-12-09 at $50
-- **CGC 10**: 3 sales, newest 2026-12-04 at $53
+- **PSA 10**: 14 sales, newest 2026-12-22 at $76
+- **PSA 9**: 13 sales, newest 2026-12-21 at $41
+- **PSA 8**: 9 sales, newest 2026-09-16 at $20
+- **PSA 7**: 3 sales, newest 2026-10-25 at $17
+- **PSA 6**: 2 sales, newest 2026-05-03 at $11
+- **CGC 10**: 16 sales, newest 2026-12-21 at $45
+- **CGC 9.5**: 12 sales, newest 2026-12-12 at $34
+- **CGC 9**: 13 sales, newest 2026-10-25 at $11
+- **CGC 8.5**: 9 sales, newest 2026-10-08 at $26
+- **CGC 8**: 2 sales, newest 2026-10-11 at $14
+- **BGS 10**: 4 sales, newest 2026-04-05 at $200
+- **BGS 9.5**: 5 sales, newest 2025-08-04 at $43
+- **BGS 9**: 2 sales, newest 2024-06-09 at $16
+- **BGS 8.5**: 2 sales, newest 2024-09-13 at $18
+- **BGS Black Label 10**: 2 sales, newest 2023-07-02 at $276
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $14
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $38
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Professor Elm's Lecture #102
 `professor-elms-lecture-japanese-super-burst-impact-102` · checked 2026-12-25 · https://alt.xyz/itm/4728fc6e-05d8-44b8-b860-21d73fd8c28b/sold, https://alt.xyz/itm/3da2cdb5-ff9a-4aa5-9979-cbc5d8d81c26/sold
