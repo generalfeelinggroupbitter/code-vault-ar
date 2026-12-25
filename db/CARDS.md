@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 629275 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 629377 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132111,9 +132111,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-12 at $180
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzzlord Gx/Naganadel #223
-`guzzlord-gx-naganadel-cosmic-eclipse-223` · checked 2026-12-24 · https://alt.xyz/itm/ba97c027-1342-42f7-a798-e495373f4c6c/sold
+`guzzlord-gx-naganadel-cosmic-eclipse-223` · checked 2026-12-25 · https://alt.xyz/itm/ba97c027-1342-42f7-a798-e495373f4c6c/sold, https://alt.xyz/itm/8960141a-7e58-4180-8e9e-9befbf02e809/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $350
+- **PSA 10**: 16 sales, newest 2026-11-22 at $350
+- **PSA 9**: 16 sales, newest 2026-12-11 at $46
+- **PSA 8**: 6 sales, newest 2026-03-26 at $21
+- **PSA 7**: 2 sales, newest 2026-05-06 at $20
+- **PSA 6**: 2 sales, newest 2026-07-14 at $37
+- **CGC 10**: 5 sales, newest 2026-12-10 at $65
+- **CGC 9.5**: 1 sale, newest 2024-01-11 at $22
+- **CGC 9**: 8 sales, newest 2026-10-11 at $17
+- **CGC 8.5**: 1 sale, newest 2026-09-04 at $19
+- **CGC 8**: 1 sale, newest 2026-08-31 at $21
+- **BGS 9.5**: 1 sale, newest 2021-09-05 at $42
+- **CGC Pristine 10**: 1 sale, newest 2024-09-29 at $33
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzzlord/Naganadel Gx #224
 `guzzlord-naganadel-gx-cosmic-eclipse-224` · checked 2026-12-25 · https://alt.xyz/itm/8a7aff9f-9650-479d-afce-6f71d729fc6a/sold, https://alt.xyz/itm/6e8ffa00-b48b-47d1-8199-9fa0fca262e4/sold
@@ -134180,9 +134191,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-23 at $175
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Hyper Rare Articuno/Moltres/Zapdos Gx #66
-`articuno-moltres-zapdos-gx-japanese-sky-legend-66` · checked 2026-12-24 · https://alt.xyz/itm/bf569973-a2bf-49e7-966b-3f32a3a6c613/sold
+`articuno-moltres-zapdos-gx-japanese-sky-legend-66` · checked 2026-12-25 · https://alt.xyz/itm/bf569973-a2bf-49e7-966b-3f32a3a6c613/sold, https://alt.xyz/itm/3a491933-56ab-470a-b77d-0739d493fb37/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-07 at $400
+- **PSA 10**: 16 sales, newest 2026-11-07 at $400
+- **PSA 9**: 13 sales, newest 2026-08-24 at $41
+- **PSA 8**: 6 sales, newest 2025-01-16 at $62
+- **PSA 7**: 2 sales, newest 2024-12-04 at $14
+- **PSA 5**: 1 sale, newest 2025-11-14 at $29
+- **CGC 10**: 2 sales, newest 2026-11-08 at $84
+- **CGC 9.5**: 1 sale, newest 2026-03-01 at $35
+- **CGC 9**: 4 sales, newest 2026-11-08 at $26
+- **BGS 9.5**: 1 sale, newest 2026-07-23 at $62
+- **CGC 6.5**: 1 sale, newest 2026-07-27 at $28
+- **CGC Pristine 10**: 1 sale, newest 2026-04-18 at $155
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese James/Jessie #062
 `james-jessie-japanese-sky-legend-62` · checked 2026-12-25 · https://alt.xyz/itm/5708a6b0-0823-4b67-951a-ae7b45660c1b/sold, https://alt.xyz/itm/cf712a7a-e2d4-4a5d-9f42-7082047a901b/sold

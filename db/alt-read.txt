@@ -14957,3 +14957,5 @@ aerodactyl-gx-unified-minds-224 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (
 galarian-slowpoke-japanese-sword-shield-promo-172 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 6 grades
 articuno-moltres-zapdos-gx-hidden-fates-tag-team-66 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 243 from Alt; pop 37 grades
 darkrai-umbreon-gx-japanese-promo-181 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 24 grades
+guzzlord-gx-naganadel-cosmic-eclipse-223 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 19 grades
+articuno-moltres-zapdos-gx-japanese-sky-legend-66 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 20 grades
