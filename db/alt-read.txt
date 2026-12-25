@@ -14782,3 +14782,5 @@ detective-pikachu-holo-10 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt se
 pikachu-unified-minds-reverse-holo-55 | MACHINE-FAIL | 2026-12-25 | TypeError: Cannot read properties of null (reading 'getElementById') - frame removed when the queue-refill line re-loaded the machine mid-card; not an Alt miss
 porygon-z-gx-star-promo-sm216 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search (failed twice); Alt showed: 2019 Pokemon Sm Black Star Promo Porygon-Z-Gx Box-Jumbo Porygon Z Gx
 latias-latios-gx-team-up-169 | MACHINE-FAIL | 2026-12-25 | no sales on https://alt.xyz/itm/b584a7dc-1892-4918-91b5-4296645c1fa5/sold
+ampharos-gx-team-up-163 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
+mew-mewtwo-gx-unified-minds-71 | ONEREAD-DONE | 2026-12-25 | replaced 46 sales (last 12 months + Alt's span per grade) with 200 from Alt; pop 37 grades

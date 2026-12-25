@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616626 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616817 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133502,9 +133502,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-17 at $186
 
 ## 2019 Pokémon Sun and Moon Team Up Ampharos Gx #163
-`ampharos-gx-team-up-163` · checked 2026-12-24 · https://alt.xyz/itm/a0e56a4b-6908-4908-bffb-39151ac5ca13/sold
+`ampharos-gx-team-up-163` · checked 2026-12-25 · https://alt.xyz/itm/a0e56a4b-6908-4908-bffb-39151ac5ca13/sold, https://alt.xyz/itm/0c2eba7e-c835-4a07-8095-309642237184/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $435
+- **PSA 10**: 16 sales, newest 2026-12-20 at $435
+- **PSA 9**: 15 sales, newest 2026-11-09 at $66
+- **PSA 8**: 3 sales, newest 2024-10-10 at $9
+- **CGC 10**: 4 sales, newest 2026-12-10 at $75
+- **CGC 9.5**: 1 sale, newest 2025-12-14 at $31
+- **CGC 9**: 3 sales, newest 2026-10-18 at $21
+- **CGC 8.5**: 1 sale, newest 2025-10-29 at $25
+- **CGC 8**: 1 sale, newest 2026-08-31 at $23
+- **BGS 10**: 1 sale, newest 2022-01-13 at $110
+- **BGS 9.5**: 1 sale, newest 2026-10-12 at $120
+- **CGC Pristine 10**: 2 sales, newest 2026-10-06 at $299
 
 ## 2019 Pokémon Sun and Moon Team Up Ampharos Gx #43
 `ampharos-gx-team-up-43` · checked 2026-12-24 · https://alt.xyz/itm/017612b2-07ec-4b6a-b9ce-944674390427/sold
@@ -134866,16 +134876,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-05 at $700
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mew/Mewtwo Gx #71
-`mew-mewtwo-gx-unified-minds-71` · checked 2026-12-24 · https://alt.xyz/itm/389e8e18-743f-47f6-bbb1-021de6663f7f/sold
+`mew-mewtwo-gx-unified-minds-71` · checked 2026-12-25 · https://alt.xyz/itm/389e8e18-743f-47f6-bbb1-021de6663f7f/sold, https://alt.xyz/itm/a897975b-866d-430b-ae84-b3ec2700dc6e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $710
+- **PSA 10**: 14 sales, newest 2026-12-24 at $700
 - **PSA 9**: 16 sales, newest 2026-12-22 at $150
-- **PSA 8**: 4 sales, newest 2026-11-07 at $150
-- **PSA 1**: 1 sale, newest 2026-10-01 at $140
-- **CGC 10**: 5 sales, newest 2026-12-13 at $144
-- **CGC 9.5**: 2 sales, newest 2026-12-23 at $165
-- **CGC 9**: 1 sale, newest 2026-11-04 at $250
-- **BGS 9.5**: 1 sale, newest 2026-10-17 at $400
+- **PSA 8**: 16 sales, newest 2026-12-24 at $118
+- **PSA 7**: 15 sales, newest 2026-07-05 at $72
+- **PSA 6**: 14 sales, newest 2026-12-24 at $76
+- **PSA 5**: 2 sales, newest 2026-11-04 at $72
+- **PSA 4**: 4 sales, newest 2026-05-30 at $60
+- **PSA 3**: 1 sale, newest 2025-09-12 at $40
+- **PSA 1**: 6 sales, newest 2026-12-20 at $108
+- **CGC 10**: 16 sales, newest 2026-12-13 at $144
+- **CGC 9.5**: 6 sales, newest 2026-12-23 at $165
+- **CGC 9**: 16 sales, newest 2026-11-04 at $250
+- **CGC 8.5**: 14 sales, newest 2026-12-06 at $89
+- **CGC 8**: 7 sales, newest 2026-08-23 at $84
+- **CGC 7**: 3 sales, newest 2026-07-23 at $55
+- **BGS 10**: 4 sales, newest 2026-08-12 at $1,250
+- **BGS 9.5**: 15 sales, newest 2026-10-17 at $400
+- **BGS 9**: 10 sales, newest 2026-12-21 at $130
+- **BGS 8.5**: 2 sales, newest 2025-12-10 at $105
+- **BGS 8**: 1 sale, newest 2026-09-17 at $140
+- **CGC 3**: 1 sale, newest 2025-09-01 at $30
+- **CGC Authentic**: 2 sales, newest 2025-08-17 at $62
+- **CGC Pristine 10**: 13 sales, newest 2026-11-22 at $660
+- **SGC 5**: 1 sale, newest 2023-02-22 at $16
+- **SGC 9.5**: 1 sale, newest 2023-05-25 at $26
 
 ## 2019 Pokémon Sun and Moon Unified Minds Naganadel Gx #160
 `naganadel-gx-unified-minds-160` · checked 2026-12-24 · https://alt.xyz/itm/008e0e64-9a93-4fed-a811-55873456f624/sold
