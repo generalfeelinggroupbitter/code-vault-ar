@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598690 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598860 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126986,12 +126986,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-19 at $105
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Charizard #013
-`charizard-japanese-tag-bolt-holo-13` · checked 2026-12-24 · https://alt.xyz/itm/3d59c952-ad9a-4700-b066-7b988f1986ae/sold
+`charizard-japanese-tag-bolt-holo-13` · checked 2026-12-25 · https://alt.xyz/itm/3d59c952-ad9a-4700-b066-7b988f1986ae/sold, https://alt.xyz/itm/dec69d05-550b-4435-a496-701e651d27a2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $95
-- **PSA 9**: 1 sale, newest 2026-12-10 at $70
-- **CGC 10**: 2 sales, newest 2026-11-14 at $53
-- **BGS 10**: 1 sale, newest 2026-12-20 at $82
+- **PSA 10**: 15 sales, newest 2026-12-23 at $78
+- **PSA 9**: 15 sales, newest 2026-12-19 at $20
+- **PSA 8**: 15 sales, newest 2026-12-19 at $21
+- **PSA 7**: 4 sales, newest 2026-12-12 at $26
+- **PSA 6**: 2 sales, newest 2026-10-04 at $35
+- **PSA 5**: 2 sales, newest 2022-08-05 at $15
+- **CGC 10**: 15 sales, newest 2026-12-20 at $39
+- **CGC 9.5**: 14 sales, newest 2026-12-07 at $16
+- **CGC 9**: 14 sales, newest 2026-12-16 at $20
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $6
+- **CGC 8**: 9 sales, newest 2026-12-20 at $31
+- **CGC 7**: 1 sale, newest 2026-03-16 at $12
+- **BGS 10**: 11 sales, newest 2026-12-20 at $82
+- **BGS 9.5**: 15 sales, newest 2025-03-26 at $30
+- **BGS 9**: 3 sales, newest 2025-07-24 at $20
+- **BGS 8.5**: 2 sales, newest 2025-03-04 at $20
+- **BGS Black Label 10**: 3 sales, newest 2024-07-06 at $888
+- **CGC 7.5**: 6 sales, newest 2026-05-06 at $25
+- **CGC Authentic**: 6 sales, newest 2026-11-01 at $30
+- **CGC Pristine 10**: 15 sales, newest 2026-12-22 at $45
+- **SGC 10**: 3 sales, newest 2026-10-25 at $35
+- **SGC 9**: 1 sale, newest 2026-01-29 at $192
+- **SGC 9.5**: 3 sales, newest 2026-08-15 at $21
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Dragonite #065
 `dragonite-japanese-tag-bolt-holo-65` · checked 2026-12-24 · https://alt.xyz/itm/11cbb2d3-b7dd-452b-b421-f101ab8deba5/sold
