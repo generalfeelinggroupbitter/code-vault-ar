@@ -4301,3 +4301,4 @@ celebi-star-promo-sm224 | PSA 8 | $2 | 2023-06-25 | Alt-reported eBay (auction) 
 celebi-star-promo-sm224 | PSA 7 | $1 | 2021-05-07 | Alt-reported eBay (auction) | grade median $20 | OPEN
 eevee-hidden-fates-holo-48 | BGS 9.5 | $2 | 2023-10-08 | Alt-reported eBay (auction) | grade median $12 | OPEN
 vileplume-gx-cosmic-eclipse-4 | CGC 9 | $4 | 2024-05-28 | Alt-reported eBay (auction) | grade median $17 | OPEN
+bulbasaur-detective-pikachu-holo-1 | CGC 10 | $1 | 2026-05-08 | Alt-reported Alt (auction) | grade median $20 | OPEN

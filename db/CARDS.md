@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635974 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636069 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133171,9 +133171,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-08 at $40
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Bulbasaur #1
-`bulbasaur-detective-pikachu-holo-1` · checked 2026-12-24 · https://alt.xyz/itm/4422d0b9-e883-4c78-be22-78040c1ef124/sold
+`bulbasaur-detective-pikachu-holo-1` · checked 2026-12-25 · https://alt.xyz/itm/4422d0b9-e883-4c78-be22-78040c1ef124/sold, https://alt.xyz/itm/9c866cd7-96fd-44e5-8c68-47daec9e8d10/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-12 at $210
+- **PSA 10**: 16 sales, newest 2026-11-22 at $85
+- **PSA 9**: 16 sales, newest 2026-11-15 at $19
+- **PSA 8**: 15 sales, newest 2026-10-10 at $13
+- **PSA 7**: 7 sales, newest 2026-10-24 at $18
+- **PSA 6**: 4 sales, newest 2026-03-31 at $14
+- **PSA 5**: 2 sales, newest 2025-04-14 at $10
+- **CGC 10**: 10 sales, newest 2026-11-03 at $28
+- **CGC 9.5**: 3 sales, newest 2026-07-25 at $9
+- **CGC 9**: 12 sales, newest 2026-11-19 at $20
+- **CGC 8.5**: 4 sales, newest 2026-07-24 at $8
+- **CGC 8**: 3 sales, newest 2026-11-15 at $8
+- **CGC 7**: 1 sale, newest 2026-02-25 at $5
+- **BGS 9**: 1 sale, newest 2023-07-15 at $7
+- **BGS 8**: 1 sale, newest 2022-06-20 at $15
+- **BGS Authentic**: 1 sale, newest 2026-05-15 at $53
+- **CGC 7.5**: 2 sales, newest 2026-09-14 at $10
+- **CGC Authentic**: 1 sale, newest 2026-06-06 at $9
+- **PSA 8.5**: 1 sale, newest 2021-04-18 at $50
+- **SGC 10**: 2 sales, newest 2023-05-20 at $20
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Charizard #5
 `charizard-detective-pikachu-holo-5` · checked 2026-12-25 · https://alt.xyz/itm/4f3d4fb1-53f5-4f09-bc8f-1acd6944ba0b/sold, https://alt.xyz/itm/7ae19b00-67ed-453b-a915-05e4c1fb1e3a/sold
