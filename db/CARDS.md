@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588552 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588629 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124036,11 +124036,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-01 at $50
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Mimikyu Gx #60
-`mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-60` · checked 2026-12-24 · https://alt.xyz/itm/4ed6eeaf-d144-413e-8284-7404af9769c3/sold
+`mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-60` · checked 2026-12-25 · https://alt.xyz/itm/4ed6eeaf-d144-413e-8284-7404af9769c3/sold, https://alt.xyz/itm/7c0c1ae9-5405-4745-a3a6-057ea5b25e30/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-21 at $700
-- **PSA 9**: 2 sales, newest 2026-10-26 at $140
-- **CGC 10**: 2 sales, newest 2026-10-28 at $230
+- **PSA 10**: 15 sales, newest 2026-12-21 at $700
+- **PSA 9**: 16 sales, newest 2026-10-26 at $140
+- **PSA 8**: 2 sales, newest 2026-09-13 at $150
+- **PSA 7**: 2 sales, newest 2026-06-15 at $48
+- **CGC 10**: 3 sales, newest 2026-10-28 at $230
+- **BGS 9.5**: 1 sale, newest 2025-03-28 at $120
+- **CGC Pristine 10**: 3 sales, newest 2026-09-29 at $629
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Thunderclap Spark Japanese Genesect Gx #064
 `genesect-gx-japanese-enhanced-expansion-pack-thunderclap-spark-64` · checked 2026-12-24 · https://alt.xyz/itm/06119788-d693-4285-b5a8-b3b41d9bce4d/sold
@@ -126434,10 +126438,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-10 at $118
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Palkia Gx #165
-`palkia-gx-ultra-prism-165` · checked 2026-12-24 · https://alt.xyz/itm/9ff9d52f-f9c0-46cd-a726-d4f70ffe4d23/sold
+`palkia-gx-ultra-prism-165` · checked 2026-12-25 · https://alt.xyz/itm/9ff9d52f-f9c0-46cd-a726-d4f70ffe4d23/sold, https://alt.xyz/itm/ff98ee5f-6745-4416-851c-49d15fcdf6f6/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-21 at $457
-- **PSA 9**: 8 sales, newest 2026-11-29 at $115
+- **PSA 10**: 15 sales, newest 2026-11-21 at $457
+- **PSA 9**: 14 sales, newest 2026-11-29 at $115
+- **PSA 8**: 15 sales, newest 2026-06-03 at $40
+- **PSA 7**: 1 sale, newest 2026-10-27 at $46
+- **PSA 5**: 2 sales, newest 2024-06-25 at $13
+- **PSA 2**: 1 sale, newest 2026-10-14 at $35
+- **CGC 10**: 7 sales, newest 2026-06-21 at $219
+- **CGC 9**: 1 sale, newest 2025-10-13 at $25
+- **CGC 8.5**: 1 sale, newest 2025-10-03 at $20
+- **BGS 9.5**: 1 sale, newest 2023-03-29 at $47
+- **CGC Pristine 10**: 4 sales, newest 2026-11-07 at $600
+- **SGC 10**: 1 sale, newest 2023-08-14 at $51
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Unit Energy #170
 `unit-energy-170` · checked 2026-12-24 · https://alt.xyz/itm/7119ae5e-cd0d-4d59-b094-a1efd5e6f46e/sold
