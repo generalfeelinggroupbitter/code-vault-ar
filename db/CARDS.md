@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625218 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625302 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134034,10 +134034,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $309
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Ditto #108
-`ditto-japanese-tag-team-gx-all-stars-108` · checked 2026-12-24 · https://alt.xyz/itm/43a3e201-8ba3-4b46-b9c4-a1bdff858d16/sold
+`ditto-japanese-tag-team-gx-all-stars-108` · checked 2026-12-25 · https://alt.xyz/itm/43a3e201-8ba3-4b46-b9c4-a1bdff858d16/sold, https://alt.xyz/itm/ab219f11-6714-4fec-8220-08eeca1c9bc8/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-21 at $155
-- **CGC 10**: 1 sale, newest 2026-10-12 at $200
+- **PSA 10**: 16 sales, newest 2026-12-21 at $155
+- **PSA 9**: 6 sales, newest 2026-07-24 at $49
+- **CGC 10**: 6 sales, newest 2026-10-12 at $200
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $16
+- **CGC 9**: 3 sales, newest 2026-10-26 at $65
+- **CGC 8.5**: 2 sales, newest 2026-04-19 at $10
+- **CGC Pristine 10**: 5 sales, newest 2025-12-19 at $100
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Dusknoir/Trevenant Gx #179
 `dusknoir-trevenant-gx-japanese-tag-team-all-stars-179` · checked 2026-12-24 · https://alt.xyz/itm/a4a1ca11-3809-4442-b7ba-d7bdfcce872d/sold
@@ -135921,9 +135926,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2021-11-26 at $48
 
 ## 2019 Pokémon Sun and Moon Unified Minds Keldeo Gx #240
-`keldeo-gx-unified-minds-240` · checked 2026-12-24 · https://alt.xyz/itm/0ff4a753-0a9e-4141-889c-c1c593d7f3fb/sold
+`keldeo-gx-unified-minds-240` · checked 2026-12-25 · https://alt.xyz/itm/0ff4a753-0a9e-4141-889c-c1c593d7f3fb/sold, https://alt.xyz/itm/e68a5b0b-8acf-4b1c-8737-1607c2a08fd9/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $455
+- **PSA 10**: 16 sales, newest 2026-12-19 at $455
+- **PSA 9**: 16 sales, newest 2026-01-07 at $40
+- **PSA 8**: 13 sales, newest 2026-11-12 at $16
+- **PSA 7**: 2 sales, newest 2026-02-20 at $12
+- **PSA 6**: 1 sale, newest 2026-07-14 at $17
+- **CGC 10**: 3 sales, newest 2026-01-26 at $35
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $24
+- **CGC 9**: 3 sales, newest 2026-04-07 at $29
+- **CGC 8.5**: 1 sale, newest 2025-11-12 at $25
+- **CGC 8**: 2 sales, newest 2026-11-24 at $30
+- **BGS 9.5**: 1 sale, newest 2023-03-26 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-05-11 at $117
 
 ## 2019 Pokémon Sun and Moon Unified Minds Latios Gx #223
 `latios-gx-unified-minds-223` · checked 2026-12-25 · https://alt.xyz/itm/e1d393d7-6fdd-411f-93db-788dcbd1ce0f/sold, https://alt.xyz/itm/61eebd91-abcc-41e7-aebd-d5fb391fa77e/sold
