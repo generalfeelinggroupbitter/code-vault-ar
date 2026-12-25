@@ -14747,3 +14747,5 @@ latios-gx-unified-minds-243 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (las
 piplup-cosmic-eclipse-239 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 212 from Alt; pop 33 grades
 mimikyu-cosmic-eclipse-245 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 35 grades
 arceus-dialga-palkia-gx-japanese-alter-genesis-100 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 24 grades
+psyduck-slowpoke-gx-unified-minds-217 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 26 grades
+reshiram-zekrom-gx-cosmic-eclipse-259 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 32 grades
