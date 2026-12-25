@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590203 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122541,10 +122541,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-11-10 at $52
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Red's Pikachu P/(Th Anniversary Pokémon Center Purchase Campaign) #270SMP
-`reds-pikachu-jp-20th-anniversary-pokemon-center-promo-270` · checked 2026-12-24 · https://alt.xyz/itm/492f9ecd-2269-496e-a069-162d50866b99/sold
+`reds-pikachu-jp-20th-anniversary-pokemon-center-promo-270` · checked 2026-12-25 · https://alt.xyz/itm/492f9ecd-2269-496e-a069-162d50866b99/sold, https://alt.xyz/itm/7d17c998-4518-45b0-934f-fed8dcd60e2a/sold
 
-- **BGS 9.5**: 1 sale, newest 2026-12-20 at $564
-- **BGS 9**: 1 sale, newest 2026-12-20 at $422
+- **PSA 10**: 15 sales, newest 2026-12-24 at $860
+- **PSA 9**: 15 sales, newest 2026-12-20 at $459
+- **PSA 8**: 15 sales, newest 2026-12-23 at $331
+- **PSA 7**: 13 sales, newest 2026-12-19 at $316
+- **PSA 6**: 15 sales, newest 2026-09-08 at $856
+- **PSA 5**: 12 sales, newest 2026-10-26 at $430
+- **PSA 4**: 4 sales, newest 2026-07-20 at $350
+- **PSA 3**: 1 sale, newest 2026-07-10 at $349
+- **PSA 1**: 1 sale, newest 2026-11-19 at $450
+- **CGC 10**: 14 sales, newest 2026-11-30 at $466
+- **CGC 9.5**: 6 sales, newest 2025-10-12 at $240
+- **CGC 9**: 15 sales, newest 2026-12-06 at $396
+- **CGC 8.5**: 14 sales, newest 2026-12-14 at $375
+- **CGC 8**: 7 sales, newest 2026-09-17 at $456
+- **CGC 7**: 5 sales, newest 2026-07-12 at $372
+- **BGS 10**: 16 sales, newest 2026-10-18 at $1,086
+- **BGS 9.5**: 16 sales, newest 2026-10-04 at $580
+- **BGS 9**: 7 sales, newest 2026-12-17 at $336
+- **BGS 8.5**: 5 sales, newest 2025-09-25 at $270
+- **BGS 7**: 1 sale, newest 2025-04-13 at $72
+- **BGS Black Label 10**: 14 sales, newest 2026-12-18 at $5,640
+- **CGC 4.5**: 1 sale, newest 2025-04-20 at $41
+- **CGC 6.5**: 1 sale, newest 2025-10-12 at $198
+- **CGC 7.5**: 3 sales, newest 2026-07-15 at $500
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $396
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $982
+- **PSA Authentic**: 6 sales, newest 2026-10-21 at $510
+- **SGC 10**: 2 sales, newest 2025-10-18 at $525
+- **SGC 9.5**: 1 sale, newest 2024-03-13 at $65
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Rowlet/(Munch: Retrospective Exhibit Collaboration X Tokyo Metropolitan Art Museum) #290SMP
 `rowlet-jp-munch-retrospective-promo-290` · checked 2026-12-25 · https://alt.xyz/itm/9a6e911f-7293-4495-b25e-1bc92c439239/sold, https://alt.xyz/itm/6804d0ba-fe2e-473c-a659-256fe64abb27/sold
