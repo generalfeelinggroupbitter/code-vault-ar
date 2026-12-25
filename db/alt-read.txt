@@ -14497,3 +14497,4 @@ lusamine-ultra-136 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 month
 charizard-japanese-tag-bolt-holo-13 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 190 from Alt; pop 26 grades
 champions-festival-star-french-promo-sm148 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
 charizard-gx-japanese-card-game-starter-decks-13 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 24 grades
+eevee-gx-japanese-start-battle-promo-245 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 16 grades

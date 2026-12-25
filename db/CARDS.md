@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599001 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599079 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125975,10 +125975,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 8 sales, newest 2026-05-14 at $200
 
 ## 2018 Pokémon Sun and Moon Promo Gx Start Battle Japanese Eevee Gx #245SMP
-`eevee-gx-japanese-start-battle-promo-245` · checked 2026-12-24 · https://alt.xyz/itm/249d235d-d446-4bfc-872d-7afc014b63eb/sold
+`eevee-gx-japanese-start-battle-promo-245` · checked 2026-12-25 · https://alt.xyz/itm/249d235d-d446-4bfc-872d-7afc014b63eb/sold, https://alt.xyz/itm/2a724dd7-e2a6-4ac9-a75e-706efec86e08/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-22 at $125
-- **PSA 9**: 1 sale, newest 2026-12-06 at $60
+- **PSA 10**: 15 sales, newest 2026-12-22 at $125
+- **PSA 9**: 16 sales, newest 2026-12-06 at $60
+- **PSA 8**: 4 sales, newest 2026-07-24 at $22
+- **PSA 7**: 3 sales, newest 2026-08-28 at $39
+- **CGC 10**: 16 sales, newest 2026-08-20 at $18
+- **CGC 9.5**: 1 sale, newest 2026-08-30 at $26
+- **CGC 9**: 7 sales, newest 2026-10-31 at $12
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $7
+- **CGC 8**: 1 sale, newest 2026-08-02 at $7
+- **BGS 10**: 1 sale, newest 2023-02-12 at $62
+- **BGS 9.5**: 1 sale, newest 2026-04-24 at $27
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-11-13 at $100
+- **PSA Authentic**: 1 sale, newest 2024-06-09 at $312
 
 ## 2018 Pokémon Sun and Moon Promo Holo Tag Bolt Release Commemoration Aeon Limited Special Pack Japanese Pikachu #307SMP
 `pikachu-jp-tag-bolt-aeon-special-pack-promo-holo-307` · checked 2026-12-25 · https://alt.xyz/itm/934632a1-5fd7-43b3-af38-35cf1e9eb2a1/sold, https://alt.xyz/itm/70e61028-fe7a-4a85-a516-d5976ba10fd9/sold
