@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641101 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641240 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134680,9 +134680,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-08-23 at $330
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Mew/Mewtwo Gx #029
-`mew-mewtwo-gx-japanese-miracle-twin-29` · checked 2026-12-24 · https://alt.xyz/itm/fb6122bf-bbdd-4eef-ae25-0f1214bb24d5/sold
+`mew-mewtwo-gx-japanese-miracle-twin-29` · checked 2026-12-25 · https://alt.xyz/itm/fb6122bf-bbdd-4eef-ae25-0f1214bb24d5/sold, https://alt.xyz/itm/55f78877-20ea-4b3d-80d2-e2543a0db883/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $135
+- **PSA 10**: 14 sales, newest 2026-12-22 at $135
+- **PSA 9**: 14 sales, newest 2026-12-24 at $49
+- **PSA 8**: 14 sales, newest 2026-11-29 at $40
+- **PSA 7**: 4 sales, newest 2026-06-03 at $42
+- **PSA 6**: 2 sales, newest 2026-10-09 at $30
+- **PSA 4**: 2 sales, newest 2025-09-12 at $39
+- **CGC 10**: 16 sales, newest 2026-12-19 at $45
+- **CGC 9.5**: 14 sales, newest 2026-11-25 at $55
+- **CGC 9**: 16 sales, newest 2026-11-29 at $26
+- **CGC 8.5**: 7 sales, newest 2026-10-04 at $25
+- **CGC 8**: 4 sales, newest 2026-11-11 at $45
+- **CGC 7**: 2 sales, newest 2026-11-25 at $46
+- **BGS 10**: 3 sales, newest 2024-08-20 at $31
+- **BGS 9.5**: 9 sales, newest 2026-12-20 at $43
+- **CGC 4.5**: 1 sale, newest 2025-12-14 at $12
+- **CGC 5**: 2 sales, newest 2026-01-06 at $51
+- **CGC 6**: 1 sale, newest 2026-02-08 at $14
+- **CGC 7.5**: 4 sales, newest 2026-08-12 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $110
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Misty's Favor #85
 `mistys-favor-japanese-miracle-twin-85` · checked 2026-12-24 · https://alt.xyz/itm/469d006b-014f-44b5-99b0-f2f1c225f057/sold
@@ -138665,10 +138683,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-12-14 at $125
 
 ## 2019 Pokémon Sword and Shield Black Star Promos Prerelease Staff Cinccino #SWSH009
-`cinccino-sword-shield-star-promo-staff-prerelease-swsh009` · checked 2026-12-24 · https://alt.xyz/itm/c82dfd58-5175-4181-b9ce-e1f5d2d594fb/sold
+`cinccino-sword-shield-star-promo-staff-prerelease-swsh009` · checked 2026-12-25 · https://alt.xyz/itm/c82dfd58-5175-4181-b9ce-e1f5d2d594fb/sold, https://alt.xyz/itm/9cb3ba77-029f-4ddf-894c-22d9dcac49cb/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-01 at $200
+- **PSA 10**: 1 sale, newest 2021-09-27 at $200
+- **PSA 9**: 2 sales, newest 2024-09-10 at $28
+- **PSA 8**: 2 sales, newest 2026-10-01 at $200
+- **PSA 7**: 1 sale, newest 2026-02-07 at $90
+- **PSA 6**: 2 sales, newest 2023-06-04 at $24
+- **PSA 5**: 2 sales, newest 2023-09-03 at $18
 - **CGC 7**: 1 sale, newest 2026-12-11 at $150
+- **BGS 9.5**: 1 sale, newest 2025-04-24 at $58
 
 ## 2019 Pokémon Sword and Shield Vivid Voltage Black Star Promo Prerelease Snorlax #SWSH068
 `snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068` · checked 2026-12-25 · https://alt.xyz/itm/c886c409-e766-45b3-b85f-11aa0f6b5658/sold, https://alt.xyz/itm/7f7a6f1c-d1d1-423e-996a-68259aee19e3/sold
