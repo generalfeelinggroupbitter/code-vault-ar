@@ -4249,3 +4249,5 @@ alolan-muk-muk-gx-unbroken-bonds-197 | BGS 9.5 | $18 | 2023-02-23 | Alt-reported
 magnemite-cosmic-eclipse-242 | BGS 9 | $3 | 2024-05-05 | Alt-reported eBay (auction) | grade median $14 | OPEN
 celebi-venusaur-gx-team-up-159 | CGC 10 | $12 | 2024-01-12 | Alt-reported eBay (auction) | grade median $89 | OPEN
 venusaur-snivy-gx-cosmic-eclipse-249 | CGC 10 | $12 | 2024-02-08 | Alt-reported eBay (auction) | grade median $57 | OPEN
+whimsicott-gx-unbroken-bonds-226 | PSA 8 | $6 | 2024-09-26 | Alt-reported eBay (auction) | grade median $25 | OPEN
+gardevoir-sylveon-gx-unbroken-bonds-130 | CGC 9 | $10 | 2023-12-14 | Alt-reported eBay (best offer) | grade median $48 | OPEN

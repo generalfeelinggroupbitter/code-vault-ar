@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627643 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627798 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135508,11 +135508,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-13 at $134
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Gardevoir/Sylveon Gx #130
-`gardevoir-sylveon-gx-unbroken-bonds-130` · checked 2026-12-24 · https://alt.xyz/itm/52bc90da-1865-43a4-ab1c-863910548624/sold
+`gardevoir-sylveon-gx-unbroken-bonds-130` · checked 2026-12-25 · https://alt.xyz/itm/52bc90da-1865-43a4-ab1c-863910548624/sold, https://alt.xyz/itm/e68dbe4a-927a-416d-8924-e58d19b78a3e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $300
-- **PSA 9**: 1 sale, newest 2026-11-02 at $150
-- **CGC 10**: 3 sales, newest 2026-11-04 at $135
+- **PSA 10**: 16 sales, newest 2026-12-23 at $345
+- **PSA 9**: 12 sales, newest 2026-12-18 at $82
+- **PSA 8**: 16 sales, newest 2026-10-08 at $29
+- **PSA 7**: 11 sales, newest 2026-09-27 at $61
+- **PSA 6**: 1 sale, newest 2024-05-26 at $10
+- **PSA 5**: 2 sales, newest 2026-05-20 at $24
+- **CGC 10**: 16 sales, newest 2026-11-15 at $113
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $55
+- **CGC 9**: 10 sales, newest 2026-10-04 at $72
+- **CGC 8.5**: 12 sales, newest 2026-11-22 at $54
+- **CGC 8**: 9 sales, newest 2026-10-04 at $70
+- **CGC 7**: 1 sale, newest 2026-04-26 at $43
+- **BGS 10**: 1 sale, newest 2023-02-26 at $74
+- **BGS 9.5**: 2 sales, newest 2026-03-24 at $100
+- **BGS 9**: 1 sale, newest 2025-08-17 at $65
+- **BGS 8.5**: 1 sale, newest 2026-12-21 at $90
+- **BGS 8**: 3 sales, newest 2026-11-07 at $47
+- **BGS 6.5**: 1 sale, newest 2023-11-14 at $10
+- **BGS 7**: 1 sale, newest 2025-11-24 at $40
+- **CGC 4**: 2 sales, newest 2026-12-06 at $29
+- **CGC 6**: 1 sale, newest 2025-01-27 at $15
+- **CGC Pristine 10**: 13 sales, newest 2026-11-18 at $204
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Gardevoir/Sylveon Gx #205
 `gardevoir-sylveon-gx-unbroken-bonds-205` · checked 2026-12-25 · https://alt.xyz/itm/0e76a667-7278-42aa-869a-3f3010d6bf3d/sold, https://alt.xyz/itm/2b01a6da-eadc-4b39-9881-a805ad16a1ad/sold
@@ -136004,9 +136023,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-22 at $150
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Whimsicott Gx #226
-`whimsicott-gx-unbroken-bonds-226` · checked 2026-12-24 · https://alt.xyz/itm/5dc30a9f-1a94-460a-9362-22805b858d8c/sold
+`whimsicott-gx-unbroken-bonds-226` · checked 2026-12-25 · https://alt.xyz/itm/5dc30a9f-1a94-460a-9362-22805b858d8c/sold, https://alt.xyz/itm/a1bbffdc-b131-411e-a5d3-95f2ed71c64e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $228
+- **PSA 10**: 16 sales, newest 2026-12-20 at $228
+- **PSA 9**: 13 sales, newest 2026-10-01 at $45
+- **PSA 8**: 6 sales, newest 2026-12-07 at $30
+- **PSA 7**: 1 sale, newest 2026-01-25 at $12
+- **CGC 10**: 2 sales, newest 2026-09-05 at $50
+- **CGC 9**: 1 sale, newest 2025-08-20 at $24
+- **CGC 8.5**: 1 sale, newest 2026-04-07 at $33
+- **BGS 9**: 1 sale, newest 2024-05-25 at $13
+- **CGC 6.5**: 1 sale, newest 2025-06-15 at $8
+- **CGC 7.5**: 1 sale, newest 2026-07-05 at $4
+- **CGC Authentic**: 3 sales, newest 2026-11-02 at $17
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Venomoth Gx #216
 `venomoth-gx-unbroken-bonds-216` · checked 2026-12-25 · https://alt.xyz/itm/3e8de7ad-c942-4461-a390-30ae4db02feb/sold, https://alt.xyz/itm/fcf6eba6-1a24-4700-88ba-b58d88489f54/sold
