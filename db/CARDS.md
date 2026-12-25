@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627027 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627138 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132322,10 +132322,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-27 at $675
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Flygon Gx #256
-`flygon-gx-cosmic-eclipse-256` · checked 2026-12-24 · https://alt.xyz/itm/41734db1-5f97-4724-bbc5-9e2d292bc7e1/sold
+`flygon-gx-cosmic-eclipse-256` · checked 2026-12-25 · https://alt.xyz/itm/41734db1-5f97-4724-bbc5-9e2d292bc7e1/sold, https://alt.xyz/itm/e321c1ba-f1a0-43a0-9191-df07c0743bf2/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $204
-- **CGC 10**: 1 sale, newest 2026-11-08 at $163
+- **PSA 9**: 16 sales, newest 2026-09-26 at $46
+- **PSA 8**: 13 sales, newest 2026-04-29 at $21
+- **PSA 7**: 1 sale, newest 2024-05-23 at $15
+- **PSA 6**: 1 sale, newest 2022-09-08 at $13
+- **CGC 10**: 6 sales, newest 2026-11-08 at $163
+- **CGC 9.5**: 2 sales, newest 2026-05-03 at $32
+- **CGC 9**: 2 sales, newest 2025-11-07 at $40
+- **CGC 8.5**: 1 sale, newest 2025-12-03 at $25
+- **BGS 10**: 1 sale, newest 2021-08-06 at $200
+- **BGS 9.5**: 1 sale, newest 2022-07-31 at $26
+- **BGS 7.5**: 1 sale, newest 2022-06-20 at $16
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Gallade #244
 `gallade-cosmic-eclipse-244` · checked 2026-12-24 · https://alt.xyz/itm/aece51af-158d-436a-b3a0-d9c079ae1a6c/sold
@@ -135286,10 +135296,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-06-30 at $66
 
 ## 2019 Pokémon Sun and Moon Team Up Team Up - Fa Celebi/Venusaur Gx #159
-`celebi-venusaur-gx-team-up-159` · checked 2026-12-24 · https://alt.xyz/itm/664682c8-c5e6-4dc5-9e0f-667b5e3eb3fd/sold
+`celebi-venusaur-gx-team-up-159` · checked 2026-12-25 · https://alt.xyz/itm/664682c8-c5e6-4dc5-9e0f-667b5e3eb3fd/sold, https://alt.xyz/itm/9f631d91-0db4-4ecc-a36a-b1446e2d7aea/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-02 at $350
-- **PSA 9**: 1 sale, newest 2026-10-18 at $132
+- **PSA 10**: 15 sales, newest 2026-12-02 at $350
+- **PSA 9**: 15 sales, newest 2026-12-19 at $99
+- **PSA 8**: 7 sales, newest 2025-10-23 at $34
+- **PSA 7**: 3 sales, newest 2024-06-23 at $18
+- **PSA 6**: 4 sales, newest 2026-11-26 at $47
+- **PSA 5**: 1 sale, newest 2026-01-21 at $23
+- **PSA 1**: 1 sale, newest 2026-08-16 at $160
+- **CGC 10**: 10 sales, newest 2026-08-05 at $170
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $74
+- **CGC 9**: 5 sales, newest 2026-04-12 at $38
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $61
+- **CGC 8**: 3 sales, newest 2026-11-27 at $51
+- **BGS 10**: 2 sales, newest 2024-03-24 at $86
+- **BGS 9.5**: 3 sales, newest 2025-12-10 at $66
+- **BGS 9**: 2 sales, newest 2026-05-03 at $47
+- **CGC 7.5**: 2 sales, newest 2026-04-13 at $20
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $55
+- **CGC Pristine 10**: 4 sales, newest 2026-11-02 at $440
+- **SGC 9**: 1 sale, newest 2026-05-11 at $39
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk Gx/Muk #220
 `alolan-muk-gx-muk-unbroken-bonds-220` · checked 2026-12-24 · https://alt.xyz/itm/8f49df07-b3b1-4414-88c3-f80df1b63709/sold

@@ -14919,3 +14919,5 @@ lillie-all-stars-collection-set-b-chinese-159 | ONEREAD-DONE | 2026-12-25 | repl
 rosa-japanese-dream-league-sm11b-67 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 29 grades
 alolan-muk-muk-gx-unbroken-bonds-197 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 29 grades
 magnemite-cosmic-eclipse-242 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 26 grades
+flygon-gx-cosmic-eclipse-256 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 25 grades
+celebi-venusaur-gx-team-up-159 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 25 grades
