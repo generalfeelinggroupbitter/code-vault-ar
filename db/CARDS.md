@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585949 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586033 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124023,10 +124023,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-09-07 at $50
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Palkia Gx #132
-`palkia-gx-forbidden-light-132` · checked 2026-12-24 · https://alt.xyz/itm/6ce8addc-8c9a-42f9-a306-e32116c267da/sold
+`palkia-gx-forbidden-light-132` · checked 2026-12-25 · https://alt.xyz/itm/6ce8addc-8c9a-42f9-a306-e32116c267da/sold, https://alt.xyz/itm/d3a5af61-5a38-4ea3-aedb-37f5bc581e0a/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-21 at $610
-- **PSA 9**: 4 sales, newest 2026-11-17 at $163
+- **PSA 10**: 16 sales, newest 2026-12-21 at $610
+- **PSA 9**: 16 sales, newest 2026-11-17 at $163
+- **PSA 8**: 12 sales, newest 2026-10-25 at $37
+- **PSA 7**: 2 sales, newest 2026-01-13 at $35
+- **PSA 6**: 1 sale, newest 2023-04-26 at $8
+- **CGC 10**: 5 sales, newest 2025-08-22 at $130
+- **CGC 9**: 3 sales, newest 2026-08-26 at $51
+- **CGC 8.5**: 1 sale, newest 2026-08-17 at $26
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Xerneas Gx #139
 `xerneas-gx-forbidden-light-139` · checked 2026-12-25 · https://alt.xyz/itm/814d5e34-bfb5-41d2-afe0-ff42e74fb339/sold, https://alt.xyz/itm/e5a17038-355e-45fe-942a-384165e39b26/sold
@@ -124063,11 +124069,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-11 at $63
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Yveltal Gx #137
-`yveltal-gx-forbidden-light-137` · checked 2026-12-24 · https://alt.xyz/itm/b0c2517f-8962-466d-9d60-9083a3ac96f6/sold
+`yveltal-gx-forbidden-light-137` · checked 2026-12-25 · https://alt.xyz/itm/b0c2517f-8962-466d-9d60-9083a3ac96f6/sold, https://alt.xyz/itm/09669491-f1d7-4c91-8191-b7a13c4393ef/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $810
-- **PSA 9**: 3 sales, newest 2026-12-01 at $120
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $50
+- **PSA 10**: 16 sales, newest 2026-12-20 at $810
+- **PSA 9**: 14 sales, newest 2026-12-01 at $120
+- **PSA 8**: 4 sales, newest 2025-10-16 at $12
+- **PSA 7**: 2 sales, newest 2026-09-03 at $50
+- **CGC 10**: 3 sales, newest 2025-12-20 at $218
+- **CGC 9**: 2 sales, newest 2026-06-29 at $34
+- **CGC 8.5**: 5 sales, newest 2026-11-02 at $50
+- **CGC 8**: 2 sales, newest 2025-04-27 at $40
+- **CGC 7**: 1 sale, newest 2025-01-14 at $24
+- **BGS 9.5**: 1 sale, newest 2023-06-04 at $19
+- **CGC 7.5**: 1 sale, newest 2025-01-08 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-12-23 at $385
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Yveltal Gx #79
 `yveltal-gx-forbidden-light-79` · checked 2026-12-24 · https://alt.xyz/itm/c6bae7c5-cac3-4910-8654-01222afdc122/sold
