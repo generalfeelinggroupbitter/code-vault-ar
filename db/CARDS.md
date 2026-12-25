@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598097 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598164 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122910,10 +122910,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-15 at $60
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Glaceon Gx #215
-`glaceon-gx-japanese-ultra-shiny-215` · checked 2026-12-24 · https://alt.xyz/itm/663211af-e169-4ec7-833b-e5a7d6970798/sold
+`glaceon-gx-japanese-ultra-shiny-215` · checked 2026-12-25 · https://alt.xyz/itm/663211af-e169-4ec7-833b-e5a7d6970798/sold, https://alt.xyz/itm/96276c25-8f36-4df6-9865-0a8e2ba8c10d/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-09 at $174
-- **PSA 9**: 1 sale, newest 2026-10-13 at $63
+- **PSA 10**: 16 sales, newest 2026-12-09 at $174
+- **PSA 9**: 15 sales, newest 2026-12-06 at $27
+- **PSA 8**: 3 sales, newest 2024-01-31 at $27
+- **PSA 7**: 1 sale, newest 2024-02-25 at $9
+- **CGC 10**: 12 sales, newest 2026-04-23 at $77
+- **CGC 9.5**: 5 sales, newest 2026-04-29 at $35
+- **CGC 9**: 1 sale, newest 2025-05-18 at $32
+- **BGS 10**: 2 sales, newest 2023-06-04 at $360
+- **BGS 9.5**: 6 sales, newest 2026-07-26 at $51
+- **BGS 9**: 1 sale, newest 2023-06-25 at $49
+- **BGS 8.5**: 2 sales, newest 2023-06-25 at $35
+- **CGC Pristine 10**: 11 sales, newest 2026-12-17 at $110
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Holo Blaziken #14
 `blaziken-japanese-gx-ultra-shiny-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/a9725687-ddd7-4335-967b-5869875e6cb1/sold
