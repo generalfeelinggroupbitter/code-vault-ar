@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632974 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 633189 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136451,9 +136451,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-22 at $32
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Promo Yellow A Alternate Art Trainer's Toolkit Dedenne Gx #195a
-`dedenne-gx-unbroken-bonds-promo-195` · checked 2026-12-24 · https://alt.xyz/itm/82654ba1-dd2a-4451-88d6-75e926627a73/sold
+`dedenne-gx-unbroken-bonds-promo-195` · checked 2026-12-25 · https://alt.xyz/itm/82654ba1-dd2a-4451-88d6-75e926627a73/sold, https://alt.xyz/itm/dd370be1-fffc-433c-8ace-149545b1ba18/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $153
+- **PSA 10**: 16 sales, newest 2026-12-24 at $200
+- **PSA 9**: 15 sales, newest 2026-12-20 at $31
+- **PSA 8**: 16 sales, newest 2026-12-15 at $25
+- **PSA 7**: 6 sales, newest 2026-12-20 at $30
+- **PSA 6**: 4 sales, newest 2026-07-21 at $27
+- **PSA 5**: 2 sales, newest 2026-12-20 at $17
+- **PSA 1**: 2 sales, newest 2026-06-03 at $120
+- **CGC 10**: 15 sales, newest 2026-12-20 at $37
+- **CGC 9.5**: 7 sales, newest 2026-10-11 at $18
+- **CGC 9**: 16 sales, newest 2026-12-20 at $17
+- **CGC 8.5**: 16 sales, newest 2026-10-04 at $18
+- **CGC 8**: 10 sales, newest 2026-11-29 at $28
+- **CGC 7**: 2 sales, newest 2026-11-26 at $13
+- **BGS 10**: 2 sales, newest 2023-08-13 at $30
+- **BGS 9.5**: 3 sales, newest 2026-08-25 at $120
+- **BGS 9**: 1 sale, newest 2025-11-13 at $38
+- **BGS Black Label 10**: 1 sale, newest 2023-07-09 at $264
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $13
+- **CGC 6.5**: 3 sales, newest 2026-02-26 at $13
+- **CGC 7.5**: 4 sales, newest 2026-11-26 at $13
+- **CGC Pristine 10**: 16 sales, newest 2026-12-18 at $149
+- **SGC 10**: 5 sales, newest 2025-10-06 at $56
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Raichu-Reverse #55
 `raichu-reverse-unbroken-bonds-reverse-holo-55` · checked 2026-12-25 · https://alt.xyz/itm/168152c1-e29f-41a0-b7dc-f1b63358500c/sold, https://alt.xyz/itm/f19015b7-e3e0-483a-8ffe-6f2da7e359a3/sold
@@ -137338,11 +137359,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-02-26 at $54
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Alolan Exeggutor Gx/Rowlet #237
-`alolan-exeggutor-gx-rowlet-unified-minds-237` · checked 2026-12-24 · https://alt.xyz/itm/07c1aead-90e5-4331-8a78-60dc8b1b9faa/sold
+`alolan-exeggutor-gx-rowlet-unified-minds-237` · checked 2026-12-25 · https://alt.xyz/itm/07c1aead-90e5-4331-8a78-60dc8b1b9faa/sold, https://alt.xyz/itm/5e007ef1-4f7d-435b-b90f-6c6c928c477e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $320
-- **PSA 9**: 1 sale, newest 2026-12-21 at $146
-- **CGC 10**: 1 sale, newest 2026-10-22 at $150
+- **PSA 10**: 16 sales, newest 2026-12-24 at $330
+- **PSA 9**: 16 sales, newest 2026-12-21 at $146
+- **PSA 8**: 16 sales, newest 2026-03-18 at $36
+- **PSA 7**: 4 sales, newest 2026-08-02 at $36
+- **CGC 10**: 7 sales, newest 2026-12-20 at $44
+- **CGC 9**: 7 sales, newest 2026-11-18 at $40
+- **CGC 8.5**: 2 sales, newest 2026-08-09 at $36
+- **CGC 8**: 1 sale, newest 2024-03-15 at $10
+- **BGS 9.5**: 2 sales, newest 2026-08-29 at $80
+- **BGS 8.5**: 1 sale, newest 2024-02-08 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $198
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Garchomp/Giratina Gx #247
 `garchomp-giratina-gx-unified-minds-247` · checked 2026-12-25 · https://alt.xyz/itm/2b30faeb-2b53-48c6-b8ac-b16c3bafec11/sold, https://alt.xyz/itm/5b430c0f-696b-40f6-8372-742dc5b57b28/sold
