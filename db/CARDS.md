@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616018 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616164 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132848,11 +132848,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-07 at $2,371
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Psyduck/Slowpoke Gx #096
-`psyduck-slowpoke-gx-japanese-miracle-twins-96` · checked 2026-12-24 · https://alt.xyz/itm/fbf43268-34b4-49be-bba7-d05457c1fd86/sold
+`psyduck-slowpoke-gx-japanese-miracle-twins-96` · checked 2026-12-25 · https://alt.xyz/itm/fbf43268-34b4-49be-bba7-d05457c1fd86/sold, https://alt.xyz/itm/3704d2da-6d8b-46a3-85f2-797311fe3b68/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-14 at $1,041
-- **PSA 9**: 7 sales, newest 2026-12-21 at $380
-- **CGC 10**: 3 sales, newest 2026-12-07 at $290
+- **PSA 10**: 14 sales, newest 2026-12-14 at $1,041
+- **PSA 9**: 15 sales, newest 2026-12-21 at $380
+- **PSA 8**: 16 sales, newest 2026-04-06 at $200
+- **PSA 7**: 1 sale, newest 2024-01-06 at $42
+- **PSA 6**: 1 sale, newest 2023-09-24 at $41
+- **CGC 10**: 10 sales, newest 2026-12-07 at $290
+- **CGC 9.5**: 1 sale, newest 2026-08-16 at $219
+- **CGC 9**: 9 sales, newest 2026-08-13 at $403
+- **CGC 8**: 1 sale, newest 2023-12-17 at $47
+- **BGS 10**: 2 sales, newest 2024-08-29 at $190
+- **BGS 9.5**: 7 sales, newest 2025-07-13 at $194
+- **BGS 9**: 1 sale, newest 2025-01-16 at $55
+- **BGS 8**: 1 sale, newest 2023-04-02 at $37
+- **CGC Pristine 10**: 3 sales, newest 2026-02-02 at $690
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Psyduck/Slowpoke Gx #11
 `psyduck-slowpoke-gx-japanese-miracle-twins-11` · checked 2026-12-24 · https://alt.xyz/itm/c2542d82-1517-4997-9d9f-e54db4c26937/sold
@@ -133292,14 +133303,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-12-12 at $219
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Erika's Hospitality #190
-`erikas-hospitality-japanese-tag-team-gx-all-stars-190` · checked 2026-12-24 · https://alt.xyz/itm/8c28873a-cea1-4614-b489-f42932c3c603/sold
+`erikas-hospitality-japanese-tag-team-gx-all-stars-190` · checked 2026-12-25 · https://alt.xyz/itm/8c28873a-cea1-4614-b489-f42932c3c603/sold, https://alt.xyz/itm/aa6bf720-cd45-4873-85e9-ca11d7a3fb41/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $846
-- **PSA 9**: 8 sales, newest 2026-12-18 at $365
-- **PSA 6**: 1 sale, newest 2026-11-01 at $300
-- **PSA 5**: 1 sale, newest 2026-11-06 at $212
-- **CGC 10**: 2 sales, newest 2026-11-22 at $408
-- **BGS 10**: 3 sales, newest 2026-12-21 at $736
+- **PSA 10**: 16 sales, newest 2026-12-13 at $846
+- **PSA 9**: 15 sales, newest 2026-12-18 at $365
+- **PSA 8**: 9 sales, newest 2026-09-22 at $333
+- **PSA 7**: 1 sale, newest 2026-09-08 at $280
+- **PSA 6**: 3 sales, newest 2026-11-01 at $300
+- **PSA 5**: 2 sales, newest 2026-11-06 at $212
+- **PSA 2**: 1 sale, newest 2025-02-19 at $190
+- **CGC 10**: 10 sales, newest 2026-11-22 at $408
+- **CGC 9.5**: 1 sale, newest 2024-08-11 at $228
+- **CGC 9**: 1 sale, newest 2026-02-10 at $449
+- **CGC 8.5**: 1 sale, newest 2024-01-31 at $650
+- **BGS 10**: 11 sales, newest 2026-12-21 at $810
+- **BGS 9.5**: 14 sales, newest 2026-05-03 at $1,100
+- **BGS 9**: 4 sales, newest 2025-09-29 at $178
+- **CGC Pristine 10**: 13 sales, newest 2026-11-24 at $1,000
+- **PSA 8.5**: 1 sale, newest 2025-07-23 at $328
+- **SGC 10**: 1 sale, newest 2022-06-30 at $359
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Garchomp/Giratina Gx #225
 `garchomp-giratina-gx-japanese-tag-team-all-stars-225` · checked 2026-12-24 · https://alt.xyz/itm/fb07bcdd-632b-4b2e-aca7-7007d89709fb/sold
