@@ -14677,3 +14677,5 @@ charizard-team-up-relentless-flame-cracked-ice-holo-14 | ONEREAD-DONE | 2026-12-
 eevee-gx-star-promo-sm176 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
 snorlax-unbroken-bonds-holo-158 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 25 grades
 blastoise-piplup-gx-cosmic-eclipse-215 | ONEREAD-DONE | 2026-12-25 | replaced 53 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 34 grades
+greninja-unbroken-bonds-holo-117 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 20 grades
+pikachu-star-unified-minds-single-pack-blisters-holo-sm206 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 31 grades
