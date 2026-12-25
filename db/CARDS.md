@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588970 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122233,13 +122233,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-23 at $330
 
 ## 2018 Forbidden Light English Ultra Rare Holo Xerneas #126
-`xerneas-forbidden-light-holo-126` · checked 2026-12-24 · https://alt.xyz/itm/83b1b37f-711b-4029-9d14-94d38add5d33/sold
+`xerneas-forbidden-light-holo-126` · checked 2026-12-25 · https://alt.xyz/itm/83b1b37f-711b-4029-9d14-94d38add5d33/sold, https://alt.xyz/itm/ecb98f09-edcf-431b-982b-6d74d3414feb/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-11 at $560
-- **PSA 9**: 4 sales, newest 2026-12-19 at $148
-- **PSA 8**: 1 sale, newest 2026-12-09 at $75
-- **CGC 10**: 2 sales, newest 2026-10-29 at $144
+- **PSA 10**: 15 sales, newest 2026-12-11 at $560
+- **PSA 9**: 14 sales, newest 2026-12-19 at $148
+- **PSA 8**: 8 sales, newest 2026-12-09 at $75
+- **PSA 7**: 4 sales, newest 2026-12-10 at $30
+- **CGC 10**: 6 sales, newest 2026-10-29 at $144
+- **CGC 9**: 3 sales, newest 2026-10-25 at $16
+- **CGC 8.5**: 1 sale, newest 2026-03-26 at $40
 - **BGS 9**: 1 sale, newest 2026-10-11 at $56
+- **CGC Authentic**: 2 sales, newest 2025-09-07 at $12
+- **CGC Pristine 10**: 1 sale, newest 2025-08-01 at $271
 
 ## 2018 Forbidden Light English Ultra Rare Holo Zygarde Gx #73
 `zygarde-gx-forbidden-light-holo-73` · checked 2026-12-24 · https://alt.xyz/itm/2e5a29ae-28a6-464f-a221-05b56f3f7e5d/sold
@@ -126385,11 +126390,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-12-05 at $50
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Palkia Gx #101
-`palkia-gx-101` · checked 2026-12-24 · https://alt.xyz/itm/e0977d2f-2ed1-4c1d-a433-d1250358a096/sold
+`palkia-gx-101` · checked 2026-12-25 · https://alt.xyz/itm/e0977d2f-2ed1-4c1d-a433-d1250358a096/sold, https://alt.xyz/itm/091ede9d-5112-44aa-845c-cf17536d6229/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-22 at $494
-- **PSA 9**: 2 sales, newest 2026-11-12 at $110
-- **CGC 10**: 1 sale, newest 2026-12-14 at $70
+- **PSA 10**: 16 sales, newest 2026-12-22 at $500
+- **PSA 9**: 14 sales, newest 2026-11-12 at $110
+- **PSA 8**: 10 sales, newest 2026-10-31 at $38
+- **PSA 7**: 2 sales, newest 2024-11-24 at $6
+- **PSA 5**: 1 sale, newest 2021-12-30 at $7
+- **CGC 10**: 5 sales, newest 2026-12-14 at $70
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $16
+- **CGC 9**: 2 sales, newest 2026-11-16 at $25
+- **CGC 8.5**: 6 sales, newest 2026-12-13 at $7
+- **BGS 9.5**: 1 sale, newest 2022-11-13 at $30
+- **CGC 6**: 1 sale, newest 2026-03-15 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-09-08 at $98
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Palkia Gx #147
 `palkia-gx-ultra-prism-147` · checked 2026-12-25 · https://alt.xyz/itm/c9bd084e-183e-420f-8a39-80dc7e4ae471/sold, https://alt.xyz/itm/e268d475-fe0b-4d53-9c74-60416106f505/sold
