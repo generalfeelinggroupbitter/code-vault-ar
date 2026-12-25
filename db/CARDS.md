@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623399 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623420 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134933,11 +134933,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-17 at $320
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Charizard Gx/Reshiram #194
-`charizard-gx-reshiram-unbroken-bonds-194` · checked 2026-12-24 · https://alt.xyz/itm/4224bbd5-be71-4b3e-9447-20888c9ba17c/sold
+`charizard-gx-reshiram-unbroken-bonds-194` · checked 2026-12-25 · https://alt.xyz/itm/4224bbd5-be71-4b3e-9447-20888c9ba17c/sold, https://alt.xyz/itm/a18b9a43-7133-4e67-afc9-7001acddfa45/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $455
-- **PSA 9**: 5 sales, newest 2026-12-06 at $157
-- **CGC 10**: 5 sales, newest 2026-12-23 at $220
+- **SGC 10**: 1 sale, newest 2025-07-26 at $200
+- **SGC 9.5**: 2 sales, newest 2026-04-25 at $82
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Charizard/Reshiram Gx #20
 `charizard-reshiram-gx-unbroken-bonds-20` · checked 2026-12-25 · https://alt.xyz/itm/95a87d4f-e16f-46de-b627-a416a5587545/sold, https://alt.xyz/itm/494ad566-8575-47e8-a65b-819be1a3f693/sold
@@ -135667,9 +135666,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-09-06 at $13
 
 ## 2019 Pokémon Sun and Moon Unified Minds Keldeo Gx #219
-`keldeo-gx-unified-minds-219` · checked 2026-12-24 · https://alt.xyz/itm/cda4eb34-2b8e-40e4-be3e-d19c5a03ca7b/sold
+`keldeo-gx-unified-minds-219` · checked 2026-12-25 · https://alt.xyz/itm/cda4eb34-2b8e-40e4-be3e-d19c5a03ca7b/sold, https://alt.xyz/itm/9d3b4c4c-5175-4e6c-9e86-65d8d0cefd95/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-15 at $413
+- **PSA 10**: 16 sales, newest 2026-11-15 at $413
+- **PSA 9**: 16 sales, newest 2026-11-29 at $30
+- **PSA 8**: 7 sales, newest 2025-10-19 at $15
+- **PSA 7**: 2 sales, newest 2026-12-12 at $22
+- **PSA 6**: 5 sales, newest 2026-11-11 at $35
+- **CGC 10**: 3 sales, newest 2026-12-16 at $75
+- **CGC 9**: 4 sales, newest 2026-05-23 at $19
+- **BGS 9.5**: 1 sale, newest 2021-11-26 at $48
 
 ## 2019 Pokémon Sun and Moon Unified Minds Keldeo Gx #240
 `keldeo-gx-unified-minds-240` · checked 2026-12-24 · https://alt.xyz/itm/0ff4a753-0a9e-4141-889c-c1c593d7f3fb/sold

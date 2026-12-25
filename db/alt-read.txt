@@ -14864,3 +14864,5 @@ garchomp-giratina-gx-japanese-gg-end-60 | ONEREAD-DONE | 2026-12-25 | replaced 1
 giratina-japanese-tag-team-gx-all-stars-58 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 15 grades
 machamp-marshadow-gx-unbroken-bonds-221 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 26 grades
 alolan-raichu-gx-raichu-unified-minds-241 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 1 from Alt
+keldeo-gx-unified-minds-219 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades
+charizard-gx-reshiram-unbroken-bonds-194 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 3 from Alt
