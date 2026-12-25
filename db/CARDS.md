@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599725 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599774 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127697,10 +127697,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-03-22 at $450
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Looker #152
-`looker-ultra-prism-152` · checked 2026-12-24 · https://alt.xyz/itm/8895f09a-fc83-40da-b0b3-55829d597e8e/sold
+`looker-ultra-prism-152` · checked 2026-12-25 · https://alt.xyz/itm/8895f09a-fc83-40da-b0b3-55829d597e8e/sold, https://alt.xyz/itm/4b645395-e55e-4c6e-9556-0dfeb5300cf6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $130
-- **PSA 9**: 1 sale, newest 2026-10-28 at $80
+- **PSA 10**: 16 sales, newest 2026-10-18 at $130
+- **PSA 9**: 16 sales, newest 2026-11-18 at $13
+- **PSA 8**: 7 sales, newest 2026-08-16 at $24
+- **PSA 7**: 1 sale, newest 2024-12-31 at $14
+- **CGC 10**: 5 sales, newest 2026-11-12 at $13
+- **CGC 9**: 3 sales, newest 2025-09-07 at $11
+- **CGC 8**: 1 sale, newest 2026-08-30 at $11
+- **BGS 8**: 1 sale, newest 2024-05-19 at $16
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $6
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Lusamine #153
 `lusamine-153` · checked 2026-12-25 · https://alt.xyz/itm/d610dae6-00b2-4695-b3fb-0348a4c28079/sold, https://alt.xyz/itm/49f92b23-b407-430a-a2cc-8702f48fe0d7/sold

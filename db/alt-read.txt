@@ -14515,3 +14515,4 @@ pokenav-japanese-strength-expansion-pack-champion-road-85 | ONEREAD-DONE | 2026-
 giratina-japanese-enhanced-expansion-pack-fairy-rise-17 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 13 grades
 stakataka-gx-celestial-storm-102 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 17 grades
 slowpoke-japanese-253 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades
+looker-ultra-prism-152 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 17 grades
