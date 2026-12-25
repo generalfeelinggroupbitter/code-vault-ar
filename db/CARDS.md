@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628676 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628933 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130539,9 +130539,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 16 sales, newest 2026-12-15 at $91
 
 ## 2019 Pokémon Old Maid Japanese Squirtle
-`squirtle-japanese-old-maid` · checked 2026-12-24 · https://alt.xyz/itm/b6aeecd5-a4d4-4417-8c37-74c0a2f1f568/sold
+`squirtle-japanese-old-maid` · checked 2026-12-25 · https://alt.xyz/itm/b6aeecd5-a4d4-4417-8c37-74c0a2f1f568/sold, https://alt.xyz/itm/7cea7935-f082-4158-827d-b2e54402db08/sold
 
-- **BBlack Label 10**: 2 sales, newest 2026-11-22 at $400
+- **PSA 10**: 13 sales, newest 2026-12-22 at $47
+- **PSA 9**: 16 sales, newest 2026-11-12 at $28
+- **PSA 8**: 5 sales, newest 2026-03-14 at $10
+- **CGC 10**: 16 sales, newest 2026-12-24 at $23
+- **CGC 9.5**: 16 sales, newest 2026-12-20 at $7
+- **CGC 9**: 16 sales, newest 2026-12-11 at $16
+- **CGC 8.5**: 15 sales, newest 2026-12-13 at $5
+- **CGC 8**: 5 sales, newest 2026-08-16 at $6
+- **CGC 7**: 1 sale, newest 2025-12-15 at $4
+- **BGS 10**: 16 sales, newest 2026-12-23 at $51
+- **BGS 9.5**: 15 sales, newest 2026-12-19 at $20
+- **BGS 9**: 4 sales, newest 2025-05-26 at $10
+- **BGS 8.5**: 1 sale, newest 2025-06-05 at $10
+- **BGS Black Label 10**: 5 sales, newest 2026-11-22 at $400
+- **CGC 6**: 1 sale, newest 2026-09-16 at $10
+- **CGC 7.5**: 12 sales, newest 2026-08-26 at $8
+- **CGC Authentic**: 16 sales, newest 2026-12-08 at $5
+- **CGC Pristine 10**: 10 sales, newest 2026-12-23 at $29
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Gengar
 `gengar-japanese-playing-cards-old-maid` · checked 2026-12-25 · https://alt.xyz/itm/5a8daf1c-10c4-4aa2-bf42-124cbbb52ff1/sold, https://alt.xyz/itm/b5c42636-0dc4-4414-b484-ab3fb0d676d1/sold
@@ -135525,9 +135542,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-15 at $299
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Buzzwole/Pheromosa Gx #192
-`buzzwole-pheromosa-gx-unbroken-bonds-192` · checked 2026-12-24 · https://alt.xyz/itm/a277b6ab-f47f-4238-9c8b-6beb636330fe/sold
+`buzzwole-pheromosa-gx-unbroken-bonds-192` · checked 2026-12-25 · https://alt.xyz/itm/a277b6ab-f47f-4238-9c8b-6beb636330fe/sold, https://alt.xyz/itm/3f774ef4-601f-4a41-abe0-dff96a915be8/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-20 at $261
+- **PSA 10**: 16 sales, newest 2026-12-20 at $320
+- **PSA 9**: 15 sales, newest 2026-12-13 at $57
+- **PSA 8**: 16 sales, newest 2026-11-04 at $55
+- **PSA 7**: 2 sales, newest 2026-03-21 at $58
+- **PSA 6**: 1 sale, newest 2024-03-10 at $6
+- **PSA 4**: 1 sale, newest 2025-02-09 at $28
+- **PSA 1**: 2 sales, newest 2026-08-23 at $46
+- **CGC 10**: 7 sales, newest 2026-09-23 at $115
+- **CGC 9.5**: 2 sales, newest 2026-10-02 at $64
+- **CGC 9**: 7 sales, newest 2026-09-27 at $67
+- **CGC 8.5**: 6 sales, newest 2026-09-27 at $74
+- **CGC 8**: 1 sale, newest 2024-08-17 at $20
+- **BGS 9.5**: 1 sale, newest 2024-06-30 at $49
+- **BGS 9**: 1 sale, newest 2026-05-03 at $62
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $84
+- **CGC Pristine 10**: 11 sales, newest 2026-12-12 at $340
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Celesteela Gx #208
 `celesteela-gx-unbroken-bonds-208` · checked 2026-12-24 · https://alt.xyz/itm/88cfda14-c455-4a4c-96dc-5a631373c85e/sold
