@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625737 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625839 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132482,9 +132482,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $204
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Steelix #247
-`steelix-cosmic-eclipse-247` · checked 2026-12-24 · https://alt.xyz/itm/147bcc2a-8d25-4d48-88f7-b3e77a07827e/sold
+`steelix-cosmic-eclipse-247` · checked 2026-12-25 · https://alt.xyz/itm/147bcc2a-8d25-4d48-88f7-b3e77a07827e/sold, https://alt.xyz/itm/11c5e770-a9d6-4701-98e2-91ea55001bd4/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $325
+- **PSA 9**: 13 sales, newest 2026-12-21 at $45
+- **PSA 8**: 15 sales, newest 2026-12-09 at $20
+- **PSA 7**: 8 sales, newest 2026-05-07 at $14
+- **PSA 6**: 2 sales, newest 2026-06-21 at $15
+- **PSA 5**: 1 sale, newest 2025-08-31 at $13
+- **PSA 3**: 1 sale, newest 2026-06-29 at $26
+- **CGC 10**: 10 sales, newest 2026-12-21 at $100
+- **CGC 9.5**: 7 sales, newest 2026-11-18 at $110
+- **CGC 9**: 15 sales, newest 2026-11-03 at $18
+- **CGC 8.5**: 6 sales, newest 2026-07-09 at $16
+- **CGC 8**: 1 sale, newest 2026-02-01 at $12
+- **BGS 9.5**: 3 sales, newest 2025-10-11 at $45
+- **BGS 9**: 6 sales, newest 2026-11-01 at $35
+- **BGS 8.5**: 1 sale, newest 2026-01-30 at $16
+- **CGC Authentic**: 3 sales, newest 2026-10-09 at $18
+- **CGC Pristine 10**: 4 sales, newest 2026-07-12 at $236
+- **PSA 8.5**: 4 sales, newest 2026-11-02 at $60
+- **SGC 10**: 2 sales, newest 2024-05-19 at $18
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Stoutland #248
 `stoutland-cosmic-eclipse-248` · checked 2026-12-24 · https://alt.xyz/itm/936acddc-ad84-45c2-a383-81d6c5d994f1/sold
