@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616511 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616626 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131410,9 +131410,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-31 at $76
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Holo Detective Pikachu #SM194
-`detective-pikachu-star-promo-holo-sm194` · checked 2026-12-24 · https://alt.xyz/itm/a9769fb4-1292-4632-8dfb-77b3c33729eb/sold
+`detective-pikachu-star-promo-holo-sm194` · checked 2026-12-25 · https://alt.xyz/itm/a9769fb4-1292-4632-8dfb-77b3c33729eb/sold, https://alt.xyz/itm/3494cb38-4e8e-4018-8afa-cd6c46df8108/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-14 at $631
+- **PSA 10**: 14 sales, newest 2026-12-14 at $631
+- **PSA 9**: 15 sales, newest 2026-11-23 at $81
+- **PSA 8**: 16 sales, newest 2026-12-19 at $17
+- **PSA 7**: 12 sales, newest 2026-11-14 at $15
+- **PSA 6**: 3 sales, newest 2026-10-11 at $18
+- **PSA 5**: 1 sale, newest 2026-09-23 at $20
+- **PSA 1**: 1 sale, newest 2024-07-09 at $7
+- **CGC 8**: 2 sales, newest 2026-10-04 at $19
+- **BGS 9.5**: 2 sales, newest 2023-06-16 at $25
+- **BGS 9**: 1 sale, newest 2023-04-03 at $13
+- **BGS 8.5**: 2 sales, newest 2023-04-02 at $8
+- **BGS 8**: 1 sale, newest 2023-04-02 at $6
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $10
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Mewtwo Gx #SM196
 `mewtwo-gx-star-promo-sm196` · checked 2026-12-24 · https://alt.xyz/itm/f129fe7e-d96b-4256-a7d0-e251ae7412f5/sold, https://alt.xyz/itm/949128f9-561e-49bf-92b3-632877b7ce1f/sold
@@ -134943,11 +134955,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-06 at $5
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Pikachu #56
-`pikachu-unified-minds-reverse-holo-56` · checked 2026-12-24 · https://alt.xyz/itm/a2864776-ea14-4723-811f-5d63f86225df/sold
+`pikachu-unified-minds-reverse-holo-56` · checked 2026-12-25 · https://alt.xyz/itm/a2864776-ea14-4723-811f-5d63f86225df/sold, https://alt.xyz/itm/1473556f-0e8c-4180-92c7-e8e20038fcb2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $1,100
-- **PSA 9**: 14 sales, newest 2026-12-19 at $275
-- **PSA 7**: 1 sale, newest 2026-10-08 at $500
+- **PSA 10**: 15 sales, newest 2026-11-10 at $1,100
+- **PSA 9**: 15 sales, newest 2026-12-19 at $275
+- **PSA 8**: 15 sales, newest 2026-10-18 at $75
+- **PSA 7**: 6 sales, newest 2026-10-08 at $500
+- **PSA 6**: 1 sale, newest 2025-02-26 at $7
+- **CGC 10**: 5 sales, newest 2026-05-17 at $106
+- **CGC 9.5**: 3 sales, newest 2025-07-22 at $19
+- **CGC 9**: 2 sales, newest 2026-11-05 at $52
+- **CGC 8.5**: 4 sales, newest 2026-12-20 at $8
+- **CGC 8**: 5 sales, newest 2026-12-16 at $15
+- **BGS 9**: 1 sale, newest 2023-09-18 at $28
+- **BGS 8.5**: 1 sale, newest 2026-10-20 at $78
+- **CGC 6**: 1 sale, newest 2026-12-06 at $19
+- **CGC Authentic**: 1 sale, newest 2026-03-28 at $250
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Aerodactyl Gx #244
 `aerodactyl-gx-unified-minds-244` · checked 2026-12-24 · https://alt.xyz/itm/dd115d69-2709-4944-bcf3-5eed747b1481/sold
