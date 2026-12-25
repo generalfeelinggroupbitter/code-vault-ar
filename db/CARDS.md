@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 607223 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 607480 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131819,11 +131819,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-29 at $456
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Mimikyu #058
-`mimikyu-japanese-dream-league-58` · checked 2026-12-24 · https://alt.xyz/itm/2af88ff3-65b5-4e17-a82a-eebb46496d5f/sold
+`mimikyu-japanese-dream-league-58` · checked 2026-12-25 · https://alt.xyz/itm/2af88ff3-65b5-4e17-a82a-eebb46496d5f/sold, https://alt.xyz/itm/852b5d8e-6026-415c-9b86-e5ae852b2696/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $150
-- **BGS 10**: 1 sale, newest 2026-09-29 at $175
-- **BBlack Label 10**: 3 sales, newest 2026-11-15 at $1,680
+- **PSA 9**: 16 sales, newest 2026-11-08 at $71
+- **PSA 8**: 7 sales, newest 2026-07-08 at $50
+- **PSA 7**: 2 sales, newest 2026-10-07 at $24
+- **PSA 6**: 1 sale, newest 2025-11-22 at $23
+- **PSA 5**: 1 sale, newest 2024-06-09 at $12
+- **PSA 4**: 2 sales, newest 2024-12-21 at $10
+- **CGC 10**: 16 sales, newest 2026-12-20 at $60
+- **CGC 9.5**: 6 sales, newest 2026-06-12 at $55
+- **CGC 9**: 9 sales, newest 2026-12-08 at $29
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $43
+- **BGS 10**: 12 sales, newest 2026-10-18 at $128
+- **BGS 9.5**: 12 sales, newest 2026-11-11 at $75
+- **BGS 9**: 1 sale, newest 2024-01-14 at $41
+- **BGS Black Label 10**: 15 sales, newest 2026-11-15 at $1,680
+- **CGC 6.5**: 1 sale, newest 2025-09-28 at $23
+- **CGC 7.5**: 1 sale, newest 2026-06-29 at $39
+- **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $154
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Reshiram/Zekrom Gx #036
 `reshiram-zekrom-gx-japanese-dream-league-36` · checked 2026-12-24 · https://alt.xyz/itm/c7cc898f-765d-403e-8faf-cd21afe01d2d/sold
@@ -133870,12 +133885,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-24 at $225
 
 ## 2019 Pokémon Sword and Shield Black Star Promos Fusion Strike Three Pack Blister Espeon #SWSH174
-`espeon-sword-shield-star-promo-swsh174` · checked 2026-12-24 · https://alt.xyz/itm/4fad3944-7cfd-407d-86f3-ef9b5e8f10ad/sold
+`espeon-sword-shield-star-promo-swsh174` · checked 2026-12-25 · https://alt.xyz/itm/4fad3944-7cfd-407d-86f3-ef9b5e8f10ad/sold, https://alt.xyz/itm/65869ae3-f48b-45eb-b218-cd3b7c681de9/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $3,050
-- **PSA 9**: 11 sales, newest 2026-11-22 at $133
-- **PSA 8**: 2 sales, newest 2026-12-11 at $149
+- **PSA 10**: 16 sales, newest 2026-11-29 at $3,050
+- **PSA 9**: 15 sales, newest 2026-12-14 at $120
+- **PSA 8**: 15 sales, newest 2026-12-11 at $149
+- **PSA 7**: 14 sales, newest 2026-11-26 at $25
+- **PSA 6**: 5 sales, newest 2026-10-26 at $26
+- **CGC 10**: 16 sales, newest 2026-10-01 at $124
+- **CGC 9.5**: 7 sales, newest 2026-08-23 at $27
+- **CGC 9**: 16 sales, newest 2026-11-12 at $21
+- **CGC 8.5**: 16 sales, newest 2026-11-04 at $20
+- **CGC 8**: 15 sales, newest 2026-11-11 at $19
+- **CGC 7**: 6 sales, newest 2026-11-29 at $17
 - **BGS 9**: 1 sale, newest 2026-11-03 at $145
+- **BGS 8.5**: 1 sale, newest 2025-10-22 at $25
+- **BGS 8**: 2 sales, newest 2026-09-22 at $11
+- **CGC 7.5**: 11 sales, newest 2026-11-22 at $13
+- **CGC Authentic**: 3 sales, newest 2026-05-15 at $16
+- **PSA 8.5**: 3 sales, newest 2026-12-14 at $125
 
 ## 2019 Pokémon Sword and Shield Black Star Promos Prerelease Staff Cinccino #SWSH009
 `cinccino-sword-shield-star-promo-staff-prerelease-swsh009` · checked 2026-12-24 · https://alt.xyz/itm/c82dfd58-5175-4181-b9ce-e1f5d2d594fb/sold

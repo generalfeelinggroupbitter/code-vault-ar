@@ -14659,3 +14659,5 @@ arceus-dialga-palkia-gx-cosmic-eclipse-221 | ONEREAD-DONE | 2026-12-25 | replace
 marshadow-cosmic-eclipse-reverse-holo-103 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades
 pikachu-cosmic-eclipse-241 | ONEREAD-DONE | 2026-12-25 | replaced 95 sales (last 12 months + Alt's span per grade) with 320 from Alt; pop 42 grades
 eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | ONEREAD-DONE | 2026-12-25 | replaced 84 sales (last 12 months + Alt's span per grade) with 237 from Alt; pop 42 grades
+mimikyu-japanese-dream-league-58 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 25 grades
+espeon-sword-shield-star-promo-swsh174 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 31 grades
