@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 644049 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 644226 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131230,10 +131230,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-03 at $175
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Jigglypuff/Mega Lopunny Gx #073
-`jigglypuff-mega-lopunny-gx-japanese-alter-genesis-73` · checked 2026-12-24 · https://alt.xyz/itm/9b8c79a3-1205-48e1-82a1-e856b588467d/sold
+`jigglypuff-mega-lopunny-gx-japanese-alter-genesis-73` · checked 2026-12-26 · https://alt.xyz/itm/9b8c79a3-1205-48e1-82a1-e856b588467d/sold, https://alt.xyz/itm/82304d2e-15d3-4b0f-92d0-7d2cdb6aeedc/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $139
-- **BGS 10**: 1 sale, newest 2026-10-28 at $140
+- **PSA 10**: 16 sales, newest 2026-12-16 at $79
+- **PSA 9**: 16 sales, newest 2026-10-17 at $15
+- **PSA 8**: 11 sales, newest 2026-12-06 at $20
+- **PSA 7**: 4 sales, newest 2026-07-19 at $18
+- **PSA 6**: 2 sales, newest 2024-06-21 at $11
+- **PSA 5**: 1 sale, newest 2026-05-10 at $6
+- **CGC 10**: 16 sales, newest 2026-12-03 at $30
+- **CGC 9.5**: 3 sales, newest 2026-10-04 at $16
+- **CGC 9**: 15 sales, newest 2026-12-07 at $25
+- **CGC 8.5**: 4 sales, newest 2026-11-29 at $12
+- **CGC 8**: 4 sales, newest 2026-09-08 at $9
+- **CGC 7**: 1 sale, newest 2026-05-01 at $12
+- **BGS 10**: 8 sales, newest 2026-10-28 at $140
+- **BGS 9.5**: 6 sales, newest 2025-09-15 at $16
+- **BGS 9**: 2 sales, newest 2026-02-16 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-12-22 at $29
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Lana/Mallow #107
 `lana-mallow-japanese-alter-genesis-107` · checked 2026-12-25 · https://alt.xyz/itm/0bbca4f3-9675-4176-872d-8494629ee9ad/sold, https://alt.xyz/itm/f90660ae-8e47-4d4e-b07c-dcd974d44469/sold
@@ -139614,9 +139628,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-11-04 at $463
 
 ## 2019 Tag Team Gx: Tag All Stars - Sm12a Japanese Mina #198
-`mina-japanese-tag-team-gx-tag-all-stars-sm12a-198` · checked 2026-12-24 · https://alt.xyz/itm/3bec9cae-a8bb-44cb-8191-03d5bba74dff/sold
+`mina-japanese-tag-team-gx-tag-all-stars-sm12a-198` · checked 2026-12-26 · https://alt.xyz/itm/3bec9cae-a8bb-44cb-8191-03d5bba74dff/sold, https://alt.xyz/itm/04fae83f-3d3d-43ad-a83d-b9e25ed873dd/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $135
+- **PSA 10**: 15 sales, newest 2026-11-23 at $135
+- **PSA 9**: 16 sales, newest 2026-08-14 at $39
+- **PSA 8**: 6 sales, newest 2026-05-24 at $49
+- **PSA 3**: 1 sale, newest 2022-02-24 at $14
+- **CGC 10**: 5 sales, newest 2026-06-08 at $85
+- **CGC 9**: 3 sales, newest 2026-09-11 at $26
+- **CGC 8**: 1 sale, newest 2024-06-16 at $37
+- **CGC 7**: 1 sale, newest 2026-11-08 at $23
+- **BGS 10**: 1 sale, newest 2025-03-13 at $144
+- **BGS 9.5**: 2 sales, newest 2025-08-01 at $90
+- **CGC Pristine 10**: 6 sales, newest 2026-10-25 at $77
 
 ## 2019 Team Up English Hoopa Gx #166
 `hoopa-gx-team-up-166` · checked 2026-12-25 · https://alt.xyz/itm/3e8b04dd-9a7f-4f84-a801-94371cd6a37e/sold, https://alt.xyz/itm/50a1493a-20ae-45b9-8566-08b050cacbdc/sold
