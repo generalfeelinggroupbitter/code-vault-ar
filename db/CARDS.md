@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 617902 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 618058 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132273,9 +132273,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-12-14 at $150
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Special Jumbo Card Pack Charizard-Gx Version Detective Pikachu #338SMP
-`detective-pikachu-special-jumbo-card-pack-charizard-gx-version-338` · checked 2026-12-24 · https://alt.xyz/itm/ec1b94ef-22d7-4c35-a7ab-cbe0ea100f0a/sold
+`detective-pikachu-special-jumbo-card-pack-charizard-gx-version-338` · checked 2026-12-25 · https://alt.xyz/itm/ec1b94ef-22d7-4c35-a7ab-cbe0ea100f0a/sold, https://alt.xyz/itm/f3ff715d-9dee-49ee-a9e3-c4d1045fb052/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-10 at $720
+- **PSA 10**: 15 sales, newest 2026-11-10 at $720
+- **PSA 9**: 5 sales, newest 2026-12-21 at $100
+- **PSA 7**: 1 sale, newest 2021-11-21 at $64
+- **PSA 6**: 1 sale, newest 2025-09-10 at $30
+- **BGS Black Label 10**: 1 sale, newest 2025-12-11 at $2,040
+- **CGC Pristine 10**: 1 sale, newest 2026-02-25 at $674
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Special Jumbo Card Pack Mewtwo-Gx Version Mewtwo Gx #SMP
 `mewtwo-gx-detective-pikachu-special-jumbo-card-pack-version-smp` · checked 2026-12-24 · https://alt.xyz/itm/ae0630b8-15dc-41a5-af86-e4cdbd1abf49/sold
@@ -134746,15 +134751,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-14 at $135
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Charizard/Reshiram Gx #217
-`charizard-reshiram-gx-unbroken-bonds-217` · checked 2026-12-24 · https://alt.xyz/itm/52310919-9058-4448-8019-6b4223dab2da/sold
+`charizard-reshiram-gx-unbroken-bonds-217` · checked 2026-12-25 · https://alt.xyz/itm/52310919-9058-4448-8019-6b4223dab2da/sold, https://alt.xyz/itm/f6c240df-7a14-4285-8bef-aaf5ba0c8fbb/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $595
-- **PSA 9**: 16 sales, newest 2026-12-12 at $180
-- **PSA 8**: 3 sales, newest 2026-12-06 at $150
-- **CGC 10**: 3 sales, newest 2026-11-27 at $220
-- **CGC 9**: 3 sales, newest 2026-12-20 at $160
-- **BGS 10**: 2 sales, newest 2026-12-09 at $560
-- **BGS 9.5**: 3 sales, newest 2026-11-16 at $265
+- **PSA 10**: 15 sales, newest 2026-12-20 at $960
+- **PSA 9**: 13 sales, newest 2026-12-12 at $180
+- **PSA 8**: 15 sales, newest 2026-12-06 at $150
+- **PSA 7**: 12 sales, newest 2026-08-17 at $120
+- **PSA 6**: 8 sales, newest 2026-03-24 at $80
+- **PSA 5**: 2 sales, newest 2026-05-03 at $52
+- **PSA 3**: 2 sales, newest 2025-08-13 at $105
+- **PSA 2**: 2 sales, newest 2022-05-26 at $53
+- **CGC 10**: 16 sales, newest 2026-12-04 at $120
+- **CGC 9.5**: 2 sales, newest 2025-11-02 at $148
+- **CGC 9**: 16 sales, newest 2026-12-20 at $160
+- **CGC 8.5**: 3 sales, newest 2026-08-30 at $103
+- **CGC 8**: 2 sales, newest 2026-06-28 at $126
+- **CGC 7**: 1 sale, newest 2024-12-01 at $98
+- **BGS 10**: 14 sales, newest 2026-12-09 at $560
+- **BGS 9.5**: 16 sales, newest 2026-11-16 at $265
+- **BGS 9**: 11 sales, newest 2025-10-10 at $200
+- **BGS 8.5**: 15 sales, newest 2024-10-22 at $95
+- **BGS 8**: 5 sales, newest 2023-12-17 at $67
+- **BGS 6.5**: 1 sale, newest 2026-11-12 at $130
+- **BGS 7.5**: 1 sale, newest 2022-01-21 at $135
+- **CGC 5**: 1 sale, newest 2024-05-21 at $59
+- **CGC 6**: 1 sale, newest 2025-04-24 at $48
+- **CGC 7.5**: 1 sale, newest 2023-12-16 at $70
+- **CGC Authentic**: 1 sale, newest 2025-06-08 at $115
+- **CGC Pristine 10**: 1 sale, newest 2025-12-31 at $525
+- **PSA 8.5**: 4 sales, newest 2024-05-10 at $115
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Gardevoir/Sylveon Gx #225
 `gardevoir-sylveon-gx-unbroken-bonds-225` · checked 2026-12-25 · https://alt.xyz/itm/75179e98-2ed8-4286-95a8-228a4c47ebc3/sold, https://alt.xyz/itm/58cfd728-1e23-4edd-8377-89375b39cd86/sold
