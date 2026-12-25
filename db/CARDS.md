@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600024 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600105 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122958,9 +122958,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-17 at $110
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Holo Blaziken #14
-`blaziken-japanese-gx-ultra-shiny-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/a9725687-ddd7-4335-967b-5869875e6cb1/sold
+`blaziken-japanese-gx-ultra-shiny-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/a9725687-ddd7-4335-967b-5869875e6cb1/sold, https://alt.xyz/itm/8cfdf5c9-9fba-4955-a4d6-96ad81b9967f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-05 at $125
+- **PSA 10**: 14 sales, newest 2026-10-05 at $125
+- **PSA 9**: 8 sales, newest 2026-11-18 at $14
+- **PSA 7**: 1 sale, newest 2026-12-06 at $13
+- **CGC 10**: 14 sales, newest 2026-11-09 at $10
+- **CGC 9**: 12 sales, newest 2026-10-06 at $10
+- **CGC 8.5**: 6 sales, newest 2026-10-04 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-11-20 at $18
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Lunala #047
 `lunala-japanese-gx-ultra-shiny-47` · checked 2026-12-25 · https://alt.xyz/itm/6cbfddf8-fce6-433c-92f0-2dd8edda3294/sold, https://alt.xyz/itm/87becca9-3c29-47c0-8734-40fdb298eb32/sold
@@ -123278,9 +123284,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-17 at $84
 
 ## 2018 Pokémon Japanese Sun & Moon Ultra Shiny Gx Cubone #53
-`cubone-japanese-ultra-shiny-gx-53` · checked 2026-12-24 · https://alt.xyz/itm/64b4fa39-ead6-4ec4-be72-c28530f85a91/sold
+`cubone-japanese-ultra-shiny-gx-53` · checked 2026-12-25 · https://alt.xyz/itm/64b4fa39-ead6-4ec4-be72-c28530f85a91/sold, https://alt.xyz/itm/e901528d-fb18-4ead-bf90-739935367735/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-02 at $125
+- **PSA 10**: 10 sales, newest 2026-10-02 at $125
+- **PSA 9**: 3 sales, newest 2026-09-12 at $28
+- **CGC 10**: 1 sale, newest 2026-09-11 at $15
 
 ## 2018 Pokémon Japanese Sun & Moon Ultra Shiny Gx Reshiram Gx #211
 `reshiram-gx-japanese-ultra-shiny-211` · checked 2026-12-25 · https://alt.xyz/itm/c913ce0b-38c0-45fd-a86b-b91923f49f1f/sold, https://alt.xyz/itm/25c76a6e-1ebe-4ce2-a733-6d169f3073d6/sold
