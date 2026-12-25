@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583800 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583829 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124278,10 +124278,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-08-24 at $19
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Espeon #89
-`espeon-lost-thunder-reverse-holo-89` · checked 2026-12-24 · https://alt.xyz/itm/2f421302-13d6-435a-98d2-2b7150dae8a0/sold
+`espeon-lost-thunder-reverse-holo-89` · checked 2026-12-25 · https://alt.xyz/itm/2f421302-13d6-435a-98d2-2b7150dae8a0/sold, https://alt.xyz/itm/b79b6f40-dadc-4598-8aaa-c64fef249bb0/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $2,160
+- **PSA 10**: 8 sales, newest 2026-12-13 at $2,160
+- **PSA 9**: 10 sales, newest 2026-03-20 at $57
+- **PSA 8**: 5 sales, newest 2026-05-03 at $15
 - **PSA 7**: 1 sale, newest 2026-11-19 at $85
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $40
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Giratina #97
 `giratina-lost-thunder-reverse-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/ccb1f22b-0f43-4085-81a0-62611c8e966c/sold, https://alt.xyz/itm/5e912638-6326-4054-b079-0a4622cba0dd/sold
@@ -124293,9 +124296,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-08-02 at $11
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Quilava #41
-`quilava-lost-thunder-reverse-holo-41` · checked 2026-12-24 · https://alt.xyz/itm/917e63a1-3460-4962-b655-fbfad0732f69/sold
+`quilava-lost-thunder-reverse-holo-41` · checked 2026-12-25 · https://alt.xyz/itm/917e63a1-3460-4962-b655-fbfad0732f69/sold, https://alt.xyz/itm/8f4b9b19-aa0e-40ba-9d1c-ca3bab01d79d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $2,200
+- **PSA 10**: 4 sales, newest 2026-11-10 at $2,200
+- **PSA 8**: 3 sales, newest 2026-03-23 at $30
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Slowking #55
 `slowking-lost-thunder-reverse-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/7e105c31-867d-4065-bdb6-4feb62a0d122/sold

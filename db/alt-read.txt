@@ -14145,3 +14145,5 @@ hakama-pikachu-japanese-promo-208 | ONEREAD-DONE | 2026-12-25 | replaced 28 sale
 eevee-jp-munch-retrospective-promo-287 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 198 from Alt; pop 37 grades
 dialga-gx-forbidden-light-125 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 24 grades
 lucario-gx-forbidden-light-122 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
+quilava-lost-thunder-reverse-holo-41 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
+espeon-lost-thunder-reverse-holo-89 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 14 grades
