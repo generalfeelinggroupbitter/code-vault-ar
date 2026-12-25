@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594950 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595034 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122331,10 +122331,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-03-18 at $22
 
 ## 2018 Gx Ultra Shiny Japanese Darkrai Gx #230
-`darkrai-gx-japanese-ultra-shiny-230` · checked 2026-12-24 · https://alt.xyz/itm/cbe3041f-5f9f-45fd-92a3-d479119ac86e/sold
+`darkrai-gx-japanese-ultra-shiny-230` · checked 2026-12-25 · https://alt.xyz/itm/cbe3041f-5f9f-45fd-92a3-d479119ac86e/sold, https://alt.xyz/itm/accc6cf5-0854-41bb-a75c-1c6045c3f1b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $194
-- **PSA 9**: 1 sale, newest 2026-12-02 at $73
+- **PSA 10**: 15 sales, newest 2026-12-09 at $194
+- **PSA 9**: 14 sales, newest 2026-12-02 at $73
+- **PSA 8**: 10 sales, newest 2026-06-01 at $32
+- **CGC 10**: 1 sale, newest 2026-02-15 at $73
+- **CGC 9**: 1 sale, newest 2024-09-22 at $16
+- **BGS 9.5**: 1 sale, newest 2022-08-27 at $47
+- **CGC Pristine 10**: 1 sale, newest 2026-09-04 at $299
 
 ## 2018 Impact Pokémon Sun and Moon Super-Burst Shuckle Gx #96
 `shuckle-gx-impact-96` · checked 2026-12-24 · https://alt.xyz/itm/f8c912c4-4ef2-45d1-b970-390acdd845d6/sold
@@ -122773,10 +122778,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-23 at $56
 
 ## 2018 Pokémon Dragon Storm Japanese Holo Victini #4
-`victini-japanese-dragon-storm-holo-4` · checked 2026-12-24 · https://alt.xyz/itm/31ae6743-87ea-4ccb-8cb6-09ce906c036d/sold
+`victini-japanese-dragon-storm-holo-4` · checked 2026-12-25 · https://alt.xyz/itm/31ae6743-87ea-4ccb-8cb6-09ce906c036d/sold, https://alt.xyz/itm/27b40072-0f3c-4cac-90f0-b7f08e8daf86/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-11 at $259
-- **PSA 9**: 2 sales, newest 2026-12-08 at $51
+- **PSA 10**: 14 sales, newest 2026-11-11 at $259
+- **PSA 9**: 7 sales, newest 2026-12-14 at $50
+- **CGC 10**: 8 sales, newest 2026-12-13 at $31
+- **CGC 9.5**: 4 sales, newest 2026-09-29 at $28
+- **CGC 9**: 2 sales, newest 2025-06-24 at $12
+- **BGS 9.5**: 1 sale, newest 2026-04-30 at $30
+- **CGC Pristine 10**: 13 sales, newest 2026-10-26 at $61
 
 ## 2018 Pokémon Dragon Storm Japanese Lance #50
 `lance-japanese-dragon-storm-50` · checked 2026-12-24 · https://alt.xyz/itm/322c0103-c1e0-4227-aa99-f0c0b5d7c89d/sold

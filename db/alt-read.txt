@@ -14403,3 +14403,5 @@ sableye-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-67 | ONEREAD-DONE 
 xerneas-gx-forbidden-light-90 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
 dragonite-gx-japanese-dragon-storm-28 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 17 grades
 eevee-snorlax-gx-jp-tag-bolt-gym-box-campaign-promo-297 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Pokemon Card Game Sun & Moon Sm-P Promos Japanese Eevee & Snorlax Gx Stamp [Set Logo]/(Pokemon Card Gym Tag Bolt Booster Box Purchase Campaig) #297SMP
+darkrai-gx-japanese-ultra-shiny-230 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
+victini-japanese-dragon-storm-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 13 grades
