@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 614196 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 614390 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130420,10 +130420,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 2 sales, newest 2026-11-22 at $400
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Gengar
-`gengar-japanese-playing-cards-old-maid` · checked 2026-12-24 · https://alt.xyz/itm/5a8daf1c-10c4-4aa2-bf42-124cbbb52ff1/sold
+`gengar-japanese-playing-cards-old-maid` · checked 2026-12-25 · https://alt.xyz/itm/5a8daf1c-10c4-4aa2-bf42-124cbbb52ff1/sold, https://alt.xyz/itm/b5c42636-0dc4-4414-b484-ab3fb0d676d1/sold
 
-- **BGS 10**: 1 sale, newest 2026-10-13 at $153
-- **BBlack Label 10**: 6 sales, newest 2026-11-22 at $1,020
+- **PSA 10**: 16 sales, newest 2026-12-24 at $69
+- **PSA 9**: 16 sales, newest 2026-12-22 at $15
+- **PSA 8**: 2 sales, newest 2023-11-07 at $12
+- **PSA 7**: 1 sale, newest 2023-04-18 at $16
+- **CGC 10**: 16 sales, newest 2026-12-21 at $13
+- **CGC 9.5**: 16 sales, newest 2026-10-18 at $13
+- **CGC 9**: 15 sales, newest 2026-12-21 at $15
+- **CGC 8.5**: 5 sales, newest 2026-08-19 at $14
+- **CGC 8**: 1 sale, newest 2026-11-08 at $8
+- **BGS 10**: 16 sales, newest 2026-12-18 at $76
+- **BGS 9.5**: 16 sales, newest 2026-12-17 at $33
+- **BGS 9**: 10 sales, newest 2025-12-17 at $38
+- **BGS 8.5**: 4 sales, newest 2025-05-22 at $17
+- **BGS Black Label 10**: 13 sales, newest 2026-11-22 at $1,020
+- **CGC 7.5**: 3 sales, newest 2026-07-27 at $19
+- **CGC Pristine 10**: 16 sales, newest 2026-12-24 at $52
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Mew
 `mew-japanese-playing-cards-old-maid` · checked 2026-12-24 · https://alt.xyz/itm/c5d8c8ad-5667-48b2-ac05-3c929ae444f6/sold
@@ -131764,9 +131778,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-12 at $150
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Sylveon #155
-`sylveon-cosmic-eclipse-reverse-holo-155` · checked 2026-12-24 · https://alt.xyz/itm/44fd58b1-db07-4efd-b1e3-eddb64a59f80/sold
+`sylveon-cosmic-eclipse-reverse-holo-155` · checked 2026-12-25 · https://alt.xyz/itm/44fd58b1-db07-4efd-b1e3-eddb64a59f80/sold, https://alt.xyz/itm/f340f502-e176-4020-b17b-55eebeb4815f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $1,470
+- **PSA 10**: 12 sales, newest 2026-12-13 at $1,470
+- **PSA 9**: 15 sales, newest 2026-10-07 at $70
+- **PSA 8**: 3 sales, newest 2026-12-14 at $38
+- **CGC 10**: 2 sales, newest 2025-09-18 at $73
+- **CGC 9**: 4 sales, newest 2026-11-21 at $22
+- **CGC 8.5**: 2 sales, newest 2025-09-16 at $16
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Excadrill #246
 `excadrill-cosmic-eclipse-246` · checked 2026-12-24 · https://alt.xyz/itm/6d17796c-b9ac-41bc-9ca6-99681198813c/sold
