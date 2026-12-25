@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637959 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 638131 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133579,9 +133579,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $158
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Snorlax #076
-`snorlax-japanese-double-blaze-holo-76` · checked 2026-12-24 · https://alt.xyz/itm/3ca50c32-356b-4692-b56c-91bb9bb400ec/sold
+`snorlax-japanese-double-blaze-holo-76` · checked 2026-12-25 · https://alt.xyz/itm/3ca50c32-356b-4692-b56c-91bb9bb400ec/sold, https://alt.xyz/itm/5e76a684-9de1-41f0-b457-86b998162284/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $137
+- **PSA 10**: 16 sales, newest 2026-12-24 at $120
+- **PSA 9**: 15 sales, newest 2026-12-21 at $36
+- **PSA 8**: 15 sales, newest 2026-12-22 at $31
+- **PSA 7**: 9 sales, newest 2026-12-13 at $27
+- **PSA 6**: 1 sale, newest 2025-03-19 at $15
+- **PSA 5**: 1 sale, newest 2023-10-18 at $7
+- **CGC 10**: 16 sales, newest 2026-12-22 at $65
+- **CGC 9.5**: 16 sales, newest 2026-12-20 at $30
+- **CGC 9**: 16 sales, newest 2026-12-20 at $22
+- **CGC 8.5**: 12 sales, newest 2026-10-04 at $17
+- **CGC 8**: 10 sales, newest 2026-12-17 at $35
+- **CGC 7**: 1 sale, newest 2025-11-09 at $12
+- **BGS 10**: 4 sales, newest 2026-04-25 at $175
+- **BGS 9.5**: 11 sales, newest 2026-11-04 at $46
+- **BGS 9**: 6 sales, newest 2026-08-30 at $26
+- **BGS 8.5**: 1 sale, newest 2025-03-29 at $28
+- **BGS Black Label 10**: 1 sale, newest 2025-02-14 at $385
+- **CGC 6**: 1 sale, newest 2026-11-15 at $14
+- **CGC 6.5**: 1 sale, newest 2026-02-22 at $10
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $20
+- **CGC Authentic**: 5 sales, newest 2026-11-04 at $14
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $73
+- **PSA 8.5**: 3 sales, newest 2026-09-02 at $42
+- **SGC 9**: 1 sale, newest 2026-08-17 at $50
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Machamp/Marshadow Gx #101
 `machamp-marshadow-gx-japanese-double-blaze-101` · checked 2026-12-25 · https://alt.xyz/itm/0d3dc3da-9f9e-454d-83c9-ed2642845da6/sold, https://alt.xyz/itm/4cc11544-2fe7-4f46-b47a-5b19d3fe3531/sold
@@ -137994,10 +138017,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-12-10 at $350
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Munna #88
-`munna-unified-minds-reverse-holo-88` · checked 2026-12-24 · https://alt.xyz/itm/a5327655-df41-4ed3-9713-0808d6496626/sold
+`munna-unified-minds-reverse-holo-88` · checked 2026-12-25 · https://alt.xyz/itm/a5327655-df41-4ed3-9713-0808d6496626/sold, https://alt.xyz/itm/3cbec859-8978-4a41-a47e-18c2e21974de/sold
 
+- **PSA 10**: 1 sale, newest 2022-08-04 at $35
+- **PSA 9**: 2 sales, newest 2026-07-29 at $104
 - **PSA 8**: 1 sale, newest 2026-11-10 at $238
 - **CGC 10**: 1 sale, newest 2026-11-09 at $153
+- **CGC 9.5**: 1 sale, newest 2026-06-07 at $12
+- **CGC 9**: 2 sales, newest 2026-09-24 at $95
+- **BGS 8.5**: 3 sales, newest 2026-10-25 at $16
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Pikachu #55
 `pikachu-unified-minds-reverse-holo-55` · checked 2026-12-25 · https://alt.xyz/itm/8e89893c-7efe-4228-a0ba-1b84fd724e78/sold, https://alt.xyz/itm/27393b65-86a9-4e1a-86f3-c763bfcb2d7a/sold
