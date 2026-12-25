@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583179 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583292 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123953,14 +123953,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2025-07-27 at $3,880
 
 ## 2018 Pokémon Sun and Moon Japanese Team Flare Team Rainbow Rocket's Ambition Pretend Boss Pikachu #196
-`pretend-boss-pikachu-japanese-196` · checked 2026-12-24 · https://alt.xyz/itm/af8ad34a-2bbd-4cc4-a398-ddfa767b56a1/sold
+`pretend-boss-pikachu-japanese-196` · checked 2026-12-25 · https://alt.xyz/itm/af8ad34a-2bbd-4cc4-a398-ddfa767b56a1/sold, https://alt.xyz/itm/84ebe3b2-20a4-414c-b506-9d1c0419157b/sold
 
 - **PSA 10**: 14 sales, newest 2026-12-19 at $2,348
-- **PSA 9**: 2 sales, newest 2026-12-17 at $810
-- **PSA 6**: 1 sale, newest 2026-11-15 at $332
-- **CGC 10**: 1 sale, newest 2026-12-13 at $1,380
+- **PSA 9**: 16 sales, newest 2026-12-17 at $810
+- **PSA 8**: 8 sales, newest 2026-03-29 at $685
+- **PSA 7**: 4 sales, newest 2024-09-08 at $96
+- **PSA 6**: 2 sales, newest 2026-11-15 at $332
+- **PSA 4**: 1 sale, newest 2023-04-05 at $90
+- **PSA 1**: 2 sales, newest 2026-08-16 at $393
+- **CGC 10**: 3 sales, newest 2026-12-13 at $1,380
 - **CGC 8**: 1 sale, newest 2026-10-18 at $384
-- **CGC 6.5**: 1 sale, newest 2026-10-21 at $433
+- **BGS 10**: 1 sale, newest 2025-08-31 at $1,320
+- **BGS 9.5**: 2 sales, newest 2025-10-26 at $1,110
+- **BGS 9**: 1 sale, newest 2023-12-10 at $126
+- **CGC 6.5**: 2 sales, newest 2026-10-21 at $433
+- **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $1,620
 
 ## 2018 Pokémon Sun and Moon Japanese Team Rainbow Rocket's Ambition Pretend Boss Pikachu Team Galactic #194
 `pretend-boss-pikachu-team-galactic-japanese-194` · checked 2026-12-25 · https://alt.xyz/itm/b29e6a2e-d00a-40d3-9c95-d9344a92cd73/sold, https://alt.xyz/itm/3566c2c8-0c37-4b20-87ae-a9f738f1cd44/sold
@@ -124076,11 +124084,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-28 at $21
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Gardevoir #141
-`gardevoir-lost-thunder-holo-141` · checked 2026-12-24 · https://alt.xyz/itm/754925fb-4a4c-4954-8bac-1feca069dbed/sold
+`gardevoir-lost-thunder-holo-141` · checked 2026-12-25 · https://alt.xyz/itm/754925fb-4a4c-4954-8bac-1feca069dbed/sold, https://alt.xyz/itm/7d61ac4e-5765-4bd8-9591-b09ec5cf1eb8/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-17 at $1,920
-- **PSA 8**: 1 sale, newest 2026-12-06 at $50
-- **CGC 10**: 2 sales, newest 2026-10-04 at $99
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,920
+- **PSA 9**: 15 sales, newest 2026-09-17 at $48
+- **PSA 8**: 16 sales, newest 2026-12-18 at $30
+- **PSA 7**: 6 sales, newest 2026-12-23 at $16
+- **PSA 6**: 1 sale, newest 2022-05-23 at $4
+- **CGC 10**: 9 sales, newest 2026-10-04 at $99
+- **CGC 9.5**: 2 sales, newest 2025-10-03 at $31
+- **CGC 9**: 9 sales, newest 2026-10-15 at $14
+- **CGC 8.5**: 2 sales, newest 2026-05-10 at $7
+- **CGC 8**: 2 sales, newest 2026-09-13 at $10
+- **BGS 8**: 1 sale, newest 2025-07-10 at $7
+- **CGC 6**: 1 sale, newest 2025-02-02 at $7
+- **CGC 7.5**: 1 sale, newest 2025-01-26 at $5
+- **CGC Authentic**: 1 sale, newest 2026-01-25 at $13
+- **CGC Pristine 10**: 4 sales, newest 2026-12-17 at $810
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Giratina #97
 `giratina-lost-thunder-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/a1296590-5e41-4ff8-9275-7a2d86012c83/sold, https://alt.xyz/itm/ffa7c986-bd09-4f5f-8957-760a63dbabcf/sold

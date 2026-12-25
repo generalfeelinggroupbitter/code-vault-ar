@@ -14135,3 +14135,5 @@ delcatty-star-promo-staff-prerelease-sm132 | ONEREAD-DONE | 2026-12-25 | replace
 lucario-ultra-67 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 13 grades
 pretend-boss-pikachu-team-magma-japanese-promo-193 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 28 grades
 victini-dragon-majesty-holo-7 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades
+pretend-boss-pikachu-japanese-196 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 25 grades
+gardevoir-lost-thunder-holo-141 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 17 grades
