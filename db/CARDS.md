@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 643555 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 643769 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136052,9 +136052,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-10-29 at $120
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Mew #055
-`mew-japanese-tag-team-gx-all-stars-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/9aedc873-c3bb-417d-9dfa-8d9000f32b9d/sold
+`mew-japanese-tag-team-gx-all-stars-holo-55` · checked 2026-12-26 · https://alt.xyz/itm/9aedc873-c3bb-417d-9dfa-8d9000f32b9d/sold, https://alt.xyz/itm/04c774b5-1398-412a-b981-103dde596393/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-11 at $145
+- **PSA 10**: 16 sales, newest 2026-12-20 at $93
+- **PSA 9**: 15 sales, newest 2026-11-05 at $45
+- **PSA 8**: 4 sales, newest 2026-10-21 at $21
+- **PSA 7**: 4 sales, newest 2026-11-19 at $19
+- **CGC 10**: 16 sales, newest 2026-12-13 at $18
+- **CGC 9.5**: 6 sales, newest 2026-12-06 at $14
+- **CGC 9**: 15 sales, newest 2026-12-13 at $10
+- **CGC 8.5**: 5 sales, newest 2026-11-10 at $11
+- **CGC 8**: 3 sales, newest 2026-09-06 at $6
+- **BGS 10**: 1 sale, newest 2024-04-17 at $26
+- **BGS 9.5**: 7 sales, newest 2025-03-18 at $15
+- **BGS 9**: 1 sale, newest 2022-11-09 at $23
+- **CGC Authentic**: 5 sales, newest 2026-11-29 at $40
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $34
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Hyper Rare Cleffa/Igglybuff/Togepi Gx #218
 `cleffa-igglybuff-togepi-gx-japanese-tag-team-all-stars-218` · checked 2026-12-25 · https://alt.xyz/itm/09621495-12c1-41b7-bb0f-1a51adef7e86/sold, https://alt.xyz/itm/9163ae08-ec84-48ea-b267-33c103796484/sold
@@ -138923,9 +138936,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-10-16 at $150
 
 ## 2019 Pokémon Sword & Shield Sword Japanese Sword Gengar #25
-`gengar-japanese-sword-shield-sword-25` · checked 2026-12-24 · https://alt.xyz/itm/a240c124-2d92-4e9d-867d-6be7d99b436d/sold
+`gengar-japanese-sword-shield-sword-25` · checked 2026-12-26 · https://alt.xyz/itm/a240c124-2d92-4e9d-867d-6be7d99b436d/sold, https://alt.xyz/itm/398e2672-45b1-4170-95ae-b225bcadfa90/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $150
+- **PSA 10**: 14 sales, newest 2026-12-23 at $103
+- **PSA 9**: 16 sales, newest 2026-12-24 at $23
+- **PSA 8**: 5 sales, newest 2026-05-11 at $35
+- **CGC 10**: 15 sales, newest 2026-12-20 at $17
+- **CGC 9.5**: 6 sales, newest 2026-07-01 at $24
+- **CGC 9**: 16 sales, newest 2026-12-15 at $28
+- **CGC 8.5**: 4 sales, newest 2026-12-13 at $6
+- **CGC 8**: 2 sales, newest 2025-11-09 at $11
+- **BGS 10**: 1 sale, newest 2024-07-25 at $26
+- **CGC 6.5**: 3 sales, newest 2026-09-13 at $14
+- **CGC 7.5**: 6 sales, newest 2026-05-03 at $8
+- **CGC Authentic**: 2 sales, newest 2026-09-03 at $150
+- **CGC Pristine 10**: 16 sales, newest 2026-12-22 at $70
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Celebrations Prime Collection 25th Anniversary Jumbo Hydreigon C #SWSH138
 `hydreigon-c-sword-shield-star-celebrations-prime-collection-promo-swsh138` · checked 2026-12-26 · https://alt.xyz/itm/34487b3f-d618-4119-953c-1b4c16fc416f/sold, https://alt.xyz/itm/ee3ea3cd-f66a-4ca1-878f-45ba9041028f/sold
