@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602629 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602704 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125714,9 +125714,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-09-27 at $5
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Suicune #59
-`suicune-lost-thunder-holo-59` · checked 2026-12-24 · https://alt.xyz/itm/b0cf4b77-90c8-496c-8663-1ce68f300904/sold
+`suicune-lost-thunder-holo-59` · checked 2026-12-25 · https://alt.xyz/itm/b0cf4b77-90c8-496c-8663-1ce68f300904/sold, https://alt.xyz/itm/ea5a5b97-ab7c-4f61-b0b0-847b70c4e03c/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-21 at $70
+- **PSA 10**: 10 sales, newest 2026-08-17 at $700
+- **PSA 9**: 14 sales, newest 2026-12-21 at $70
+- **PSA 8**: 5 sales, newest 2026-08-09 at $12
+- **PSA 7**: 2 sales, newest 2026-10-24 at $14
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Typhlosion #42
 `typhlosion-lost-thunder-holo-42` · checked 2026-12-25 · https://alt.xyz/itm/86dcf15d-5aa6-401d-858d-a14a463d2190/sold, https://alt.xyz/itm/c01b36be-ac5d-4c13-ac6f-a7049c717591/sold
@@ -128236,10 +128239,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-08-14 at $51
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Unit Energy #170
-`unit-energy-170` · checked 2026-12-24 · https://alt.xyz/itm/7119ae5e-cd0d-4d59-b094-a1efd5e6f46e/sold
+`unit-energy-170` · checked 2026-12-25 · https://alt.xyz/itm/7119ae5e-cd0d-4d59-b094-a1efd5e6f46e/sold, https://alt.xyz/itm/8718cdd1-a82b-43b8-ada4-d3d78259b436/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $79
-- **BGS 9.5**: 1 sale, newest 2026-10-01 at $65
+- **PSA 10**: 16 sales, newest 2026-10-13 at $79
+- **PSA 9**: 15 sales, newest 2026-03-10 at $40
+- **PSA 8**: 6 sales, newest 2026-12-20 at $15
+- **PSA 6**: 1 sale, newest 2024-09-28 at $6
+- **PSA 2**: 2 sales, newest 2025-01-19 at $7
+- **CGC 10**: 1 sale, newest 2026-07-19 at $19
+- **CGC 9**: 2 sales, newest 2026-08-09 at $16
+- **BGS 9.5**: 2 sales, newest 2026-10-01 at $65
+- **BGS 8.5**: 1 sale, newest 2026-06-08 at $30
+- **CGC Pristine 10**: 2 sales, newest 2025-11-14 at $70
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Silvally Gx #116
 `silvally-gx-ultra-prism-116` · checked 2026-12-25 · https://alt.xyz/itm/15ae48a7-f812-4fd1-82d1-83ac17d11917/sold, https://alt.xyz/itm/2b58adec-0cd4-4165-88ef-26eab013c18b/sold

@@ -14588,3 +14588,5 @@ eevee-japanese-gx-starter-sets-16 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales
 rowlet-daiichi-pan-december-2018-promotion-292 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 8 grades
 zygarde-gx-225 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 15 grades
 dragonite-japanese-tag-bolt-holo-65 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 16 grades
+suicune-lost-thunder-holo-59 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades
+unit-energy-170 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
