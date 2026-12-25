@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 638131 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 638260 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -137498,9 +137498,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2022-10-02 at $42
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Exeggutor Gx/Rowlet #1
-`alolan-exeggutor-gx-rowlet-unified-minds-1` · checked 2026-12-24 · https://alt.xyz/itm/d0ed3272-6e43-47de-9635-62546093ed32/sold
+`alolan-exeggutor-gx-rowlet-unified-minds-1` · checked 2026-12-25 · https://alt.xyz/itm/d0ed3272-6e43-47de-9635-62546093ed32/sold, https://alt.xyz/itm/0edf96c8-68d5-4204-9f84-e80eb27dfe8a/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-16 at $157
+- **PSA 10**: 15 sales, newest 2026-12-17 at $120
+- **PSA 9**: 16 sales, newest 2026-12-22 at $30
+- **PSA 8**: 16 sales, newest 2026-12-04 at $26
+- **PSA 7**: 3 sales, newest 2026-12-11 at $10
+- **PSA 5**: 2 sales, newest 2026-12-05 at $17
+- **CGC 10**: 16 sales, newest 2026-12-13 at $43
+- **CGC 9.5**: 1 sale, newest 2024-01-11 at $14
+- **CGC 9**: 15 sales, newest 2026-11-24 at $30
+- **CGC 8.5**: 2 sales, newest 2026-07-12 at $15
+- **CGC 8**: 1 sale, newest 2025-11-09 at $16
+- **BGS 9.5**: 2 sales, newest 2023-06-18 at $10
+- **BGS 9**: 2 sales, newest 2026-03-02 at $20
+- **BGS 8.5**: 1 sale, newest 2022-07-24 at $15
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $18
+- **CGC Authentic**: 2 sales, newest 2025-09-07 at $14
+- **CGC Pristine 10**: 5 sales, newest 2026-10-30 at $200
+- **TAG 10**: 1 sale, newest 2026-03-12 at $50
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Exeggutor Gx/Rowlet #215
 `alolan-exeggutor-gx-rowlet-unified-minds-215` · checked 2026-12-25 · https://alt.xyz/itm/6877a8ef-dd84-465b-a08b-b17ea9c93904/sold, https://alt.xyz/itm/7176f645-bcb9-4c0a-a516-4708698f5ad4/sold
@@ -137951,9 +137967,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $200
 
 ## 2019 Pokémon Sun and Moon Unified Minds Naganadel Gx #249
-`naganadel-gx-unified-minds-249` · checked 2026-12-24 · https://alt.xyz/itm/102affdb-184f-4abe-b854-a97105ef139f/sold
+`naganadel-gx-unified-minds-249` · checked 2026-12-25 · https://alt.xyz/itm/102affdb-184f-4abe-b854-a97105ef139f/sold, https://alt.xyz/itm/a3d39571-7094-4c0f-ad07-de480a7fef6a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-07 at $160
+- **PSA 10**: 16 sales, newest 2026-12-07 at $160
+- **PSA 9**: 16 sales, newest 2026-11-09 at $30
+- **PSA 8**: 4 sales, newest 2025-05-12 at $5
+- **PSA 6**: 1 sale, newest 2022-11-14 at $7
+- **CGC 10**: 3 sales, newest 2026-11-12 at $39
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $18
+- **BGS 10**: 1 sale, newest 2021-05-29 at $90
+- **CGC Authentic**: 1 sale, newest 2025-12-21 at $7
 
 ## 2019 Pokémon Sun and Moon Unified Minds Psyduck/Slowpoke Gx #35
 `psyduck-slowpoke-gx-unified-minds-35` · checked 2026-12-25 · https://alt.xyz/itm/2395b541-a461-477a-a537-6d0377b87cd4/sold, https://alt.xyz/itm/68ecc8e2-8d0f-45c2-9d2b-09643ec496a2/sold

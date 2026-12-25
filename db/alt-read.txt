@@ -15083,3 +15083,5 @@ mewtwo-unbroken-bonds-reverse-holo-75 | ONEREAD-DONE | 2026-12-25 | replaced 3 s
 buzzwole-pheromosa-gx-unbroken-bonds-1 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 29 grades
 munna-unified-minds-reverse-holo-88 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
 snorlax-japanese-double-blaze-holo-76 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 27 grades
+alolan-exeggutor-gx-rowlet-unified-minds-1 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 25 grades
+naganadel-gx-unified-minds-249 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 19 grades
