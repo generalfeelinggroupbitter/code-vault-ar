@@ -15011,3 +15011,5 @@ nidoqueen-star-promo-staff-prerelease-sm160 | ONEREAD-DONE | 2026-12-25 | replac
 garchomp-giratina-gx-japanese-tag-team-all-stars-225 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 21 grades
 alolan-exeggutor-gx-rowlet-unified-minds-237 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 22 grades
 dedenne-gx-unbroken-bonds-promo-195 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 27 grades
+venusaur-snivy-gx-japanese-remix-bout-66 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 19 grades
+incineroar-gx-team-up-188 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades

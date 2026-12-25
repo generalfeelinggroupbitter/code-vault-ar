@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 633189 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 633318 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134513,10 +134513,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-18 at $191
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Venusaur/Snivy Gx #066
-`venusaur-snivy-gx-japanese-remix-bout-66` · checked 2026-12-24 · https://alt.xyz/itm/c05a32e6-0d1d-40b3-b505-4723e4e19c3d/sold
+`venusaur-snivy-gx-japanese-remix-bout-66` · checked 2026-12-25 · https://alt.xyz/itm/c05a32e6-0d1d-40b3-b505-4723e4e19c3d/sold, https://alt.xyz/itm/b201b22a-5b73-4b9a-96ea-98194eb10d65/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-17 at $319
-- **CGC 10**: 1 sale, newest 2026-10-09 at $150
+- **PSA 10**: 16 sales, newest 2026-12-17 at $319
+- **PSA 9**: 15 sales, newest 2026-11-05 at $82
+- **PSA 8**: 4 sales, newest 2024-03-13 at $15
+- **CGC 10**: 15 sales, newest 2026-12-12 at $129
+- **CGC 9.5**: 1 sale, newest 2025-05-03 at $45
+- **CGC 9**: 9 sales, newest 2026-11-15 at $82
+- **CGC 8.5**: 1 sale, newest 2025-10-29 at $72
+- **CGC 8**: 2 sales, newest 2026-10-29 at $100
+- **BGS 10**: 8 sales, newest 2026-09-24 at $350
+- **BGS 9.5**: 8 sales, newest 2026-04-05 at $98
+- **BGS 8.5**: 1 sale, newest 2026-02-01 at $41
+- **CGC Pristine 10**: 10 sales, newest 2026-12-08 at $249
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Victini #12
 `victini-japanese-remix-bout-12` · checked 2026-12-24 · https://alt.xyz/itm/0fb22bb3-76f7-4dc4-bc61-a0b2970b76de/sold
@@ -135828,9 +135838,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-07-12 at $600
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Incineroar Gx #188
-`incineroar-gx-team-up-188` · checked 2026-12-24 · https://alt.xyz/itm/e085b2be-638e-4afb-8bea-8ba355e8cb11/sold
+`incineroar-gx-team-up-188` · checked 2026-12-25 · https://alt.xyz/itm/e085b2be-638e-4afb-8bea-8ba355e8cb11/sold, https://alt.xyz/itm/2cde83de-efe0-4536-9862-2f1614882088/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $216
+- **PSA 10**: 16 sales, newest 2026-12-20 at $216
+- **PSA 9**: 15 sales, newest 2026-12-08 at $50
+- **PSA 8**: 9 sales, newest 2026-07-28 at $13
+- **PSA 5**: 1 sale, newest 2026-01-06 at $26
+- **CGC 10**: 2 sales, newest 2026-10-20 at $92
+- **CGC 9.5**: 1 sale, newest 2025-11-02 at $18
+- **CGC 9**: 4 sales, newest 2026-12-13 at $18
+- **CGC 8.5**: 2 sales, newest 2025-12-09 at $30
+- **CGC 8**: 2 sales, newest 2026-01-21 at $16
+- **BGS 9.5**: 2 sales, newest 2026-12-21 at $51
+- **CGC Pristine 10**: 2 sales, newest 2025-03-12 at $200
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Latias/Latios Gx #190
 `latias-latios-gx-team-up-190` · checked 2026-12-25 · https://alt.xyz/itm/7f2963bc-a85b-4636-900e-6cd03437a32c/sold, https://alt.xyz/itm/8613773e-0110-47e6-9de8-e3f1f783361c/sold
