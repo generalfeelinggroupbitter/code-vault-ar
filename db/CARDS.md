@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589977 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590003 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123113,10 +123113,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-04-27 at $7
 
 ## 2018 Pokémon Sm Black Star Promo Forces of Nature Gx Premium Collection Thundurus Gx #SM133
-`thundurus-gx-star-promo-sm133` · checked 2026-12-24 · https://alt.xyz/itm/0934ee50-10f3-47f0-84f7-a12418db98eb/sold
+`thundurus-gx-star-promo-sm133` · checked 2026-12-25 · https://alt.xyz/itm/0934ee50-10f3-47f0-84f7-a12418db98eb/sold, https://alt.xyz/itm/9d919158-f455-43a3-b30d-1816dda529ee/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $575
-- **PSA 5**: 1 sale, newest 2026-10-22 at $50
+- **PSA 10**: 14 sales, newest 2026-11-02 at $575
+- **PSA 9**: 9 sales, newest 2026-07-22 at $23
+- **PSA 8**: 3 sales, newest 2026-02-06 at $4
+- **PSA 5**: 2 sales, newest 2026-10-22 at $50
+- **PSA 3**: 1 sale, newest 2024-01-10 at $5
+- **CGC 9**: 2 sales, newest 2026-07-25 at $11
 
 ## 2018 Pokémon Sm Black Star Promo Forces of Nature Gx Premium Collection Tornadus Gx #SM134
 `tornadus-gx-star-promo-sm134` · checked 2026-12-25 · https://alt.xyz/itm/827c268d-853a-46e4-bab2-e61f5b7fbaca/sold, https://alt.xyz/itm/37ca95c6-7ea4-4d4d-aa1a-35189b1a775f/sold
@@ -123322,11 +123326,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-07 at $55
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Dragon Majesty Special Collection White Kyurem Gx #SM141
-`white-kyurem-gx-star-promo-sm141` · checked 2026-12-24 · https://alt.xyz/itm/c60ae28a-158d-404b-82f7-e7d07ce0f16b/sold
+`white-kyurem-gx-star-promo-sm141` · checked 2026-12-25 · https://alt.xyz/itm/c60ae28a-158d-404b-82f7-e7d07ce0f16b/sold, https://alt.xyz/itm/dc7efc14-edbb-4a0c-ba90-38dbdbfc7e32/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-07 at $500
-- **PSA 9**: 1 sale, newest 2026-10-10 at $60
-- **CGC 10**: 1 sale, newest 2026-10-18 at $200
+- **PSA 10**: 7 sales, newest 2026-12-23 at $510
+- **PSA 9**: 3 sales, newest 2026-06-10 at $30
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Evolution Celebration Tins Glaceon Gx #SM147
 `glaceon-gx-star-evolution-celebration-tins-promo-sm147` · checked 2026-12-24 · https://alt.xyz/itm/41230ad4-f928-4fd5-9d12-96003decbc1d/sold

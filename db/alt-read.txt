@@ -14283,3 +14283,5 @@ lucario-star-promo-prerelease-sm95 | ONEREAD-DONE | 2026-12-25 | replaced 4 sale
 tyranitar-celestial-storm-reverse-holo-87 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 12 grades
 ultra-necrozma-gx-forbidden-light-95 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
 eevee-daiichi-pan-december-2018-promotion-295 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 17 grades
+thundurus-gx-star-promo-sm133 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 17 grades
+white-kyurem-gx-star-promo-sm141 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 3 grades
