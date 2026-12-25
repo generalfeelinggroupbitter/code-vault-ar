@@ -1,0 +1,51 @@
+{
+ "id": "wigglytuff-gx-hidden-fates-42",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Wigglytuff Gx #42",
+ "game": "pokemon",
+ "match": [
+  "WIGGLYTUFF GX",
+  "HIDDEN FATES",
+  "42"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7cfb280f-4ce6-4497-9b1e-a081afe4c94d/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

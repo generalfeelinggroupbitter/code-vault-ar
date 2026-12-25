@@ -1,0 +1,85 @@
+{
+ "id": "pikachu-v-japanese-sword-shield-promo-121",
+ "name": "2019 Pokémon XY Sword and Shield Japanese Promos Pikachu V #121SP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU V",
+  "SWORD SHIELD",
+  "121SP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-22",
+   "g": "PSA 10",
+   "usd": 88,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 84,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 94,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 97,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 96,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 131,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 131,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/efdbc340-20d1-4442-bea0-3425358ad565/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

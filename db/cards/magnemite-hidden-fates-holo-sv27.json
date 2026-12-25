@@ -1,0 +1,40 @@
+{
+ "id": "magnemite-hidden-fates-holo-sv27",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Magnemite #SV27",
+ "game": "pokemon",
+ "match": [
+  "MAGNEMITE",
+  "HIDDEN FATES",
+  "SV27"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4a038392-4c64-4df9-8915-3ccc5dcecdb0/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

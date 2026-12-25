@@ -1,0 +1,43 @@
+{
+ "id": "gyarados-gx-japanese-card-game-family-card-game-15",
+ "name": "2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Gyarados Gx #015",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS GX",
+  "CARD GAME FAMILY CARD GAME",
+  "15"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/edfb764d-b22e-4e99-a3e2-bd55af4bf402/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

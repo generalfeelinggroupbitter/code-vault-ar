@@ -1,0 +1,39 @@
+{
+ "id": "power-plant-cosmic-eclipse-269",
+ "name": "2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Power Plant #269",
+ "game": "pokemon",
+ "match": [
+  "POWER PLANT",
+  "COSMIC ECLIPSE",
+  "269"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b7461f97-b1a7-4937-9807-266338c3ff32/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

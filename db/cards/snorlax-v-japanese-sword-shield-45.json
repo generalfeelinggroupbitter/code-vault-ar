@@ -1,0 +1,37 @@
+{
+ "id": "snorlax-v-japanese-sword-shield-45",
+ "name": "2019 Pokémon Sword and Shield Japanese Snorlax V #45",
+ "game": "pokemon",
+ "match": [
+  "SNORLAX V",
+  "SWORD SHIELD",
+  "45"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 89,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 82,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9cc42a55-4775-4412-8461-bd821339661e/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

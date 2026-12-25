@@ -1,0 +1,37 @@
+{
+ "id": "bellelba-brycen-man-japanese-tag-team-gx-all-stars-194",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Bellelba/Brycen-Man #194",
+ "game": "pokemon",
+ "match": [
+  "BELLELBA BRYCEN MAN",
+  "TAG TEAM GX ALL STARS",
+  "194"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 107,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d3c9582b-62bd-4ea9-9df1-0b583722422f/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

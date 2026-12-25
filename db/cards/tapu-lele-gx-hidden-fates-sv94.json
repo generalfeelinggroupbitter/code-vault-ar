@@ -1,0 +1,45 @@
+{
+ "id": "tapu-lele-gx-hidden-fates-sv94",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Tapu Lele Gx #SV94",
+ "game": "pokemon",
+ "match": [
+  "TAPU LELE GX",
+  "HIDDEN FATES",
+  "SV94"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 93,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8eab9601-f03c-4730-8389-7b7fe4b7b2bf/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

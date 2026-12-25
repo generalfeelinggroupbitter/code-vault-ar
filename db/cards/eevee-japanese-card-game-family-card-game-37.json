@@ -1,0 +1,37 @@
+{
+ "id": "eevee-japanese-card-game-family-card-game-37",
+ "name": "2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Eevee #037",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "CARD GAME FAMILY CARD GAME",
+  "37"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 118,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fa80d1d0-2392-4fed-878a-f35b39b12bb3/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

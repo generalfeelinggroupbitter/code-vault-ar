@@ -1,0 +1,39 @@
+{
+ "id": "meowth-v-sword-shield-promo-swsh004",
+ "name": "2019 Pokémon Sword and Shield Promo Meowth Special Collection Meowth V #SWSH004",
+ "game": "pokemon",
+ "match": [
+  "MEOWTH V",
+  "SWORD SHIELD",
+  "SWSH004"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/970ca221-656a-468a-a27e-2c034ec62b6d/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

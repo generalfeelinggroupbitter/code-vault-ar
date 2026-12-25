@@ -1,0 +1,37 @@
+{
+ "id": "poke-maniac-japanese-sky-legend-61",
+ "name": "2019 Pokémon Japanese Sun & Moon Sky Legend Poke Maniac #61",
+ "game": "pokemon",
+ "match": [
+  "POKE MANIAC",
+  "SKY LEGEND",
+  "61"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 87,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 123,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7da9882a-966d-4e9a-a584-5e3240332730/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

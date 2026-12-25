@@ -1,0 +1,37 @@
+{
+ "id": "m-gardevoir-ex-japanese-extra-regulation-box-16",
+ "name": "2019 Extra Regulation Box Japanese M Gardevoir Ex #16",
+ "game": "pokemon",
+ "match": [
+  "M GARDEVOIR EX",
+  "EXTRA REGULATION BOX",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4ce7e808-b2e5-4d9d-b494-95a05ab3951f/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

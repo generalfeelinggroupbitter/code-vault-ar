@@ -1,0 +1,49 @@
+{
+ "id": "alolan-exeggutor-rowlet-gx-japanese-sky-legend-1",
+ "name": "2019 Pokémon Sun and Moon Sky Legend Japanese Alolan Exeggutor/Rowlet Gx #001",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN EXEGGUTOR ROWLET GX",
+  "SKY LEGEND",
+  "1"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 87,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 84,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 87,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/86ad0309-e07c-4b66-9ac6-1660a8e349d3/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

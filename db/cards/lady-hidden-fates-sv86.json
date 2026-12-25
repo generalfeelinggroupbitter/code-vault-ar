@@ -1,0 +1,39 @@
+{
+ "id": "lady-hidden-fates-sv86",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Lady #SV86",
+ "game": "pokemon",
+ "match": [
+  "LADY",
+  "HIDDEN FATES",
+  "SV86"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 84,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7fcefb21-97fb-4937-a0cb-88d16f112171/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 645778 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8893 cards, 646285 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129620,6 +129620,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-15 at $32
 - **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $239
 
+## 2019 Cosmic Eclipse English Silvally Gx #184
+`silvally-gx-cosmic-eclipse-184` · checked 2026-12-26 · https://alt.xyz/itm/5a692974-cc9e-48aa-8c2c-55950e10a509/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $80
+
 ## 2019 Cosmic Eclipse English Venusaur/Snivy Gx #249
 `venusaur-snivy-gx-cosmic-eclipse-249` · checked 2026-12-25 · https://alt.xyz/itm/1b9c5ad5-31f9-4fa5-8ec3-74196ebb46df/sold, https://alt.xyz/itm/abb33e28-b23a-4f01-95d1-c58fbff970db/sold
 
@@ -129688,6 +129693,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 16 sales, newest 2026-09-03 at $4,400
 - **CGC Pristine 10**: 16 sales, newest 2026-10-18 at $312
 
+## 2019 Extra Regulation Box Japanese M Gardevoir Ex #16
+`m-gardevoir-ex-japanese-extra-regulation-box-16` · checked 2026-12-26 · https://alt.xyz/itm/4ce7e808-b2e5-4d9d-b494-95a05ab3951f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $90
+
 ## 2019 Extra Regulation Box Japanese M Rayquaza Ex #20
 `m-rayquaza-ex-japanese-extra-regulation-box-20` · checked 2026-12-25 · https://alt.xyz/itm/16359748-ec19-4666-94b7-8d187db6ae0e/sold, https://alt.xyz/itm/6ebdede9-18cf-4d41-9158-f1e727178955/sold
 
@@ -129730,6 +129740,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-07-19 at $11
 - **CGC Pristine 10**: 15 sales, newest 2026-09-06 at $38
 
+## 2019 Hidden Fates English Holo Ralts #SV34
+`ralts-hidden-fates-holo-sv34` · checked 2026-12-26 · https://alt.xyz/itm/430906ed-564d-4659-b484-2d248663463a/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-10 at $81
+
 ## 2019 Hidden Fates English Holo Wooper #SV9
 `wooper-hidden-fates-holo-sv9` · checked 2026-12-25 · https://alt.xyz/itm/d75252db-732d-4f0a-9781-77ec8d28740c/sold, https://alt.xyz/itm/21b7dcee-b155-4715-99c5-5372108c0b92/sold
 
@@ -129763,6 +129778,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-10-28 at $50
 - **BGS 9.5**: 3 sales, newest 2022-09-05 at $18
 - **CGC 7.5**: 2 sales, newest 2026-09-13 at $10
+
+## 2019 Miracle Twin - Sm11 Japanese Aerodactyl Gx #110
+`aerodactyl-gx-japanese-miracle-twin-sm11-110` · checked 2026-12-26 · https://alt.xyz/itm/052476dc-fad9-4b14-9f7c-2bcfe7d79b8b/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $122
 
 ## 2019 Miracle Twin - Sm11 Japanese Psyduck Gx/Slowpoke #95
 `psyduck-gx-slowpoke-japanese-miracle-twin-sm11-95` · checked 2026-12-25 · https://alt.xyz/itm/64645d20-4627-4985-9317-8c1af4d34355/sold, https://alt.xyz/itm/7ce943da-b9c7-494c-aa58-c5e0c3358ca1/sold
@@ -129845,6 +129865,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-08-20 at $30
 - **PSA 2**: 1 sale, newest 2026-10-30 at $28
 - **PSA 1**: 1 sale, newest 2026-10-17 at $84
+
+## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Dedenne Gx #57
+`dedenne-gx-2019-world-championships-deck-pikarom-judge-57` · checked 2026-12-26 · https://alt.xyz/itm/2c0ca242-512e-441b-bb61-77cc8516657a/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $91
 
 ## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Mew #76
 `mew-2019-world-championships-deck-pikarom-judge-76` · checked 2026-12-25 · https://alt.xyz/itm/f9a66b5f-2c5d-4c38-bf9f-a8aa615d569e/sold, https://alt.xyz/itm/a1cf9a55-8e9d-442e-a986-4e06c62975c6/sold
@@ -129961,6 +129986,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-06-18 at $440
 - **SGC 8**: 1 sale, newest 2023-09-15 at $250
 
+## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Eevee #037
+`eevee-japanese-card-game-family-card-game-37` · checked 2026-12-26 · https://alt.xyz/itm/fa80d1d0-2392-4fed-878a-f35b39b12bb3/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $118
+
+## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Gyarados Gx #015
+`gyarados-gx-japanese-card-game-family-card-game-15` · checked 2026-12-26 · https://alt.xyz/itm/edfb764d-b22e-4e99-a3e2-bd55af4bf402/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-24 at $86
+
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Psyduck #013
 `psyduck-japanese-card-game-family-card-game-13` · checked 2026-12-25 · https://alt.xyz/itm/2e4a04e7-b2c8-4cb2-8e27-ba3c08ccf761/sold, https://alt.xyz/itm/ce3c08f9-46af-48d0-a3cc-61a0a6399b0f/sold
 
@@ -129968,6 +130003,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2023-09-19 at $10
 - **PSA 8**: 1 sale, newest 2026-07-12 at $16
 - **PSA 7**: 1 sale, newest 2026-11-15 at $11
+
+## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Snorlax #038
+`snorlax-japanese-card-game-family-card-game-38` · checked 2026-12-26 · https://alt.xyz/itm/d5038b8c-0859-4b4d-8422-832a65baf729/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-28 at $106
+
+## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Articuno #006
+`articuno-japanese-card-game-extra-regulation-box-6` · checked 2026-12-26 · https://alt.xyz/itm/a7b95af5-8469-4bec-a4c0-94855f2779f5/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $108
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Darkrai #012
 `darkrai-japanese-card-game-extra-regulation-box-12` · checked 2026-12-26 · https://alt.xyz/itm/fdbac7db-70d6-4805-861a-b39f170fd137/sold, https://alt.xyz/itm/d2e94143-836b-452d-84c5-15de86d8e7b5/sold
@@ -129979,6 +130024,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-04-19 at $91
 - **CGC Authentic**: 2 sales, newest 2026-08-02 at $10
 - **CGC Pristine 10**: 7 sales, newest 2026-10-27 at $225
+
+## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Rayquaza Spirit Link #034
+`rayquaza-spirit-link-japanese-card-game-extra-regulation-box-34` · checked 2026-12-26 · https://alt.xyz/itm/021524dd-a2b2-4363-94f6-f77d4df647f3/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-20 at $93
 
 ## 2019 Pokémon Card Game XY Promos Japanese Mew #009
 `mew-japanese-card-game-promo-9` · checked 2026-12-25 · https://alt.xyz/itm/750b04dd-9773-4718-b747-3b16c1017e93/sold, https://alt.xyz/itm/52b5d3dc-6cbe-4e18-9e70-1af283bbc24b/sold
@@ -130007,6 +130057,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-18 at $30
 - **CGC Authentic**: 1 sale, newest 2025-11-06 at $9
 - **CGC Pristine 10**: 8 sales, newest 2026-11-01 at $210
+
+## 2019 Pokémon Chinese Sun & Moon Dreams Come True Collection Ac2b-Set B-Incorrect Holo Zapdos #63
+`zapdos-chinese-dreams-come-true-collection-holo-63` · checked 2026-12-26 · https://alt.xyz/itm/e4002b67-9409-453c-bedb-9d97e1cff4d5/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-30 at $100
+- **CGC 9**: 1 sale, newest 2026-10-30 at $85
 
 ## 2019 Pokémon Cosmic Eclipse Secret Rare Braixen Gx/Charizard #251
 `braixen-gx-charizard-cosmic-eclipse-251` · checked 2026-12-25 · https://alt.xyz/itm/45c94a75-9988-4c17-a754-c9e567e88f8a/sold, https://alt.xyz/itm/669e8a63-dad6-491b-bf72-48228bd418c2/sold
@@ -130079,6 +130135,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-11 at $16
 - **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $39
 - **PSA Authentic**: 1 sale, newest 2023-10-21 at $750
+
+## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Giratina #16
+`giratina-japanese-enhanced-expansion-pack-gg-end-16` · checked 2026-12-26 · https://alt.xyz/itm/21ffa563-fbaa-4fb2-a97e-09b06d619493/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-19 at $101
+
+## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Holo Garchomp/Giratina Gx #032
+`garchomp-giratina-gx-japanese-enhanced-expansion-pack-gg-end-holo-32` · checked 2026-12-26 · https://alt.xyz/itm/ec4b2eb5-c86f-4238-ae11-2bb67fcf653b/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-12 at $112
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Munchlax #40
 `munchlax-japanese-enhanced-expansion-pack-gg-end-40` · checked 2026-12-26 · https://alt.xyz/itm/6472f741-37ca-4a56-a7ab-7196b5655bd7/sold, https://alt.xyz/itm/da8ed093-58b3-4611-88aa-bda6b3555fc8/sold
@@ -130395,6 +130461,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-11-15 at $36
 - **BGS 9**: 2 sales, newest 2026-02-02 at $38
 - **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $155
+
+## 2019 Pokémon Hidden Fates Holo Voltorb #SV13
+`voltorb-hidden-fates-holo-sv13` · checked 2026-12-26 · https://alt.xyz/itm/c915164d-884e-442d-ace9-62f053ae185a/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-18 at $90
 
 ## 2019 Pokémon Hidden Fates Leafeon GX #SV46/SV94 Shiny Vault Holo
 `leafeon-gx-hidden-fates-shiny-vault-sv46` · checked 2026-12-16 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/41470d61-bdc9-4582-b0be-01812a40086b/sold
@@ -130789,6 +130860,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-11-02 at $255
 - **BGS Black Label 10**: 1 sale, newest 2025-12-14 at $5,000
 - **PSA 8.5**: 1 sale, newest 2026-09-20 at $183
+
+## 2019 Pokémon Japanese Sun & Moon Sky Legend Poke Maniac #61
+`poke-maniac-japanese-sky-legend-61` · checked 2026-12-26 · https://alt.xyz/itm/7da9882a-966d-4e9a-a584-5e3240332730/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-04 at $87
 
 ## 2019 Pokémon Japanese Sun & Moon Strength Expansion Pack Night Unison Gardevoir/Sylveon Gx #67
 `gardevoir-sylveon-gx-japanese-strength-expansion-pack-night-unison-67` · checked 2026-12-25 · https://alt.xyz/itm/61de6494-75be-4ed3-a5d7-f84f023e7c62/sold, https://alt.xyz/itm/1acbd5e4-246e-4ea4-900a-24364f653a31/sold
@@ -131233,6 +131309,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-23 at $8
 - **CGC Authentic**: 3 sales, newest 2026-08-21 at $5
 
+## 2019 Pokémon Sun & Moon Unbroken Bonds Cosmic Eclipse Stage 1 Blisters Arcanine-Holo #22
+`arcanine-holo-unbroken-bonds-holo-22` · checked 2026-12-26 · https://alt.xyz/itm/9c1c72dd-d140-4855-9d8b-78efe7f85c11/sold
+
+- **PSA 8**: 2 sales, newest 2026-12-12 at $130
+
 ## 2019 Pokémon Sun & Moon Unbroken Bonds League Battle Deck Volcanion Holo #25
 `volcanion-holo-unbroken-bonds-holo-25` · checked 2026-12-25 · https://alt.xyz/itm/ec36a433-4028-49a6-ac9c-c05593462ed4/sold, https://alt.xyz/itm/fb652863-6b34-4e78-8b88-2d8c221a4749/sold
 
@@ -131318,6 +131399,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2024-06-18 at $76
 - **BGS Black Label 10**: 1 sale, newest 2025-12-12 at $790
 - **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $77
+
+## 2019 Pokémon Sun and Moon Alter Genesis Guzma/Hala #105
+`guzma-hala-alter-genesis-105` · checked 2026-12-26 · https://alt.xyz/itm/788e751e-f7a4-4bb8-9dce-d93a63ebf2ff/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $81
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Arceus/Dialga/Palkia Gx #100
 `arceus-dialga-palkia-gx-japanese-alter-genesis-100` · checked 2026-12-25 · https://alt.xyz/itm/4acb3955-d30b-43df-9047-575c4d82640f/sold, https://alt.xyz/itm/f78c7384-9f9d-4bf1-8566-87823a9922ea/sold
@@ -131672,6 +131758,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 10 sales, newest 2025-10-24 at $85
 - **SGC 9.5**: 16 sales, newest 2025-05-31 at $70
 
+## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Premium Collection Solgaleo Gx #SM104a
+`solgaleo-gx-star-promo-sm104a` · checked 2026-12-26 · https://alt.xyz/itm/39a7e0b3-6cbd-456c-825d-9cbcecf56dcb/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-29 at $99
+
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Tins Charizard Gx #SM211
 `charizard-gx-star-promo-sm211` · checked 2026-12-25 · https://alt.xyz/itm/ed8fa96c-c98a-4579-8213-443b3e59921f/sold, https://alt.xyz/itm/1a44e1b6-4aa3-4af6-8d31-913834b2ed32/sold
 
@@ -131750,6 +131841,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 9 sales, newest 2026-10-25 at $7
 - **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $69
 - **SGC 9.5**: 1 sale, newest 2022-06-22 at $17
+
+## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Tins Raichu Gx #SM213
+`raichu-gx-star-hidden-fates-tins-promo-sm213` · checked 2026-12-26 · https://alt.xyz/itm/f34e8b62-2baf-44a3-8cb3-7b9fe45e139c/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-14 at $80
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Holo Fall Collector Chest Charizard #SM226
 `charizard-star-promo-holo-sm226` · checked 2026-12-25 · https://alt.xyz/itm/5155fdcf-c23f-4a9f-b4db-d1b40b335627/sold, https://alt.xyz/itm/d1a640d5-13f7-47be-89a8-cff9b57ce0a5/sold
@@ -132309,6 +132405,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-04-17 at $34
 - **CGC Pristine 10**: 1 sale, newest 2025-11-22 at $153
 - **PSA 8.5**: 1 sale, newest 2026-10-31 at $76
+
+## 2019 Pokémon Sun and Moon Black Star Promos Hidden Fates Ultra Premium Collection Lunala Gx #SM103a
+`lunala-gx-star-promo-sm103a` · checked 2026-12-26 · https://alt.xyz/itm/9e3bcc4f-bca7-44bf-84b7-b1d3449a81da/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-24 at $89
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Holo Detective Pikachu #SM194
 `detective-pikachu-star-promo-holo-sm194` · checked 2026-12-25 · https://alt.xyz/itm/a9769fb4-1292-4632-8dfb-77b3c33729eb/sold, https://alt.xyz/itm/3494cb38-4e8e-4018-8afa-cd6c46df8108/sold
@@ -133323,6 +133424,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 5 sales, newest 2025-01-24 at $40
 - **TAG 9**: 2 sales, newest 2026-12-03 at $62
 
+## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Power Plant #269
+`power-plant-cosmic-eclipse-269` · checked 2026-12-26 · https://alt.xyz/itm/b7461f97-b1a7-4937-9807-266338c3ff32/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-20 at $130
+
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Reshiram/Zekrom Gx #259
 `reshiram-zekrom-gx-cosmic-eclipse-259` · checked 2026-12-25 · https://alt.xyz/itm/7be8399b-3f2b-4cda-a08f-2facdaeac52a/sold, https://alt.xyz/itm/ccd6f484-cc74-452c-80a1-26d1741fbedf/sold
 
@@ -133822,6 +133928,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-09 at $50
 - **PSA 8.5**: 1 sale, newest 2022-03-28 at $11
 
+## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Charizard #6
+`charizard-japanese-detective-pikachu-6` · checked 2026-12-26 · https://alt.xyz/itm/228d0a0d-fa62-4293-b865-1132c7e9faee/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-22 at $95
+
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Charizard Gx #7
 `charizard-gx-japanese-detective-pikachu-7` · checked 2026-12-26 · https://alt.xyz/itm/3b6a5bb5-5953-421a-8d06-c1b5a7475898/sold, https://alt.xyz/itm/f9befbc4-8d1c-4b4e-95d7-927901d83006/sold
 
@@ -133864,6 +133975,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-20 at $11
 - **CGC Authentic**: 2 sales, newest 2026-04-19 at $24
 - **CGC Pristine 10**: 12 sales, newest 2026-11-04 at $178
+
+## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Ditto #23
+`ditto-japanese-detective-pikachu-23` · checked 2026-12-26 · https://alt.xyz/itm/0722e662-ef7e-46b2-9681-1c44dc79e575/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-02 at $86
+
+## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Greninja Gx #13
+`greninja-gx-japanese-detective-pikachu-13` · checked 2026-12-26 · https://alt.xyz/itm/6ca0c98f-623f-4996-8679-8c1e1b6bfb2f/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-03 at $105
+
+## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Mewtwo #16
+`mewtwo-japanese-detective-pikachu-16` · checked 2026-12-26 · https://alt.xyz/itm/a1e85907-8b5a-4b79-a06d-acd3e170e43a/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-24 at $103
+
+## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Mewtwo Gx #017
+`mewtwo-gx-japanese-detective-pikachu-17` · checked 2026-12-26 · https://alt.xyz/itm/0cf2ebf9-2bc9-418f-8c60-1385f3a3ee09/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-21 at $130
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Reverse Holo Detective Pikachu #14
 `detective-pikachu-japanese-reverse-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/4a9b9955-7f33-4da0-8f31-6bb4ae39d544/sold, https://alt.xyz/itm/c1d6432f-aa77-4ed0-a7b0-4ed39059f6d1/sold
@@ -134015,6 +134146,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-11-04 at $6
 - **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $100
 
+## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Mewtwo #36
+`mewtwo-japanese-double-blaze-holo-36` · checked 2026-12-26 · https://alt.xyz/itm/21beebe2-0d25-4ca7-a11f-e2143de2efc1/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $100
+
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Snorlax #076
 `snorlax-japanese-double-blaze-holo-76` · checked 2026-12-25 · https://alt.xyz/itm/3ca50c32-356b-4692-b56c-91bb9bb400ec/sold, https://alt.xyz/itm/5e76a684-9de1-41f0-b457-86b998162284/sold
 
@@ -134159,6 +134295,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 4 sales, newest 2026-10-09 at $2,200
 - **CGC Pristine 10**: 15 sales, newest 2026-10-18 at $199
 
+## 2019 Pokémon Sun and Moon Dream League Japanese Koffing #056
+`koffing-japanese-dream-league-56` · checked 2026-12-26 · https://alt.xyz/itm/2c202263-1bb9-482d-9e64-5730b4b3d10f/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-14 at $85
+- **BGS 10**: 1 sale, newest 2026-10-28 at $106
+
 ## 2019 Pokémon Sun and Moon Dream League Japanese Lillie's Full Force #068
 `lillies-full-force-japanese-dream-league-68` · checked 2026-12-25 · https://alt.xyz/itm/e8ef0b64-a9c7-4b47-bf90-fcb9750b29a2/sold, https://alt.xyz/itm/ee5810b3-75cf-4c83-bc05-78fafa796790/sold
 
@@ -134181,6 +134323,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-11-23 at $511
 - **SGC 9.5**: 1 sale, newest 2022-07-30 at $160
 - **TAG 10**: 1 sale, newest 2026-11-05 at $482
+
+## 2019 Pokémon Sun and Moon Dream League Japanese Lunala/Solgaleo Gx #020
+`lunala-solgaleo-gx-japanese-dream-league-20` · checked 2026-12-26 · https://alt.xyz/itm/582bce69-3c56-4c91-9c38-c11aa3e1f554/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-22 at $83
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Lunala/Solgaleo Gx #063
 `lunala-solgaleo-gx-japanese-dream-league-63` · checked 2026-12-25 · https://alt.xyz/itm/6d1a1ad9-84f2-4905-8f0f-1867b959c9b4/sold, https://alt.xyz/itm/c6535f36-0e29-4aad-9a84-ca1664623832/sold
@@ -134226,6 +134373,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-29 at $39
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $154
 
+## 2019 Pokémon Sun and Moon Dream League Japanese Mimikyu #28
+`mimikyu-japanese-dream-league-28` · checked 2026-12-26 · https://alt.xyz/itm/f9c5c8d6-1726-4202-9835-5596a52d5ed1/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-20 at $82
+
+## 2019 Pokémon Sun and Moon Dream League Japanese Pikachu #16
+`pikachu-japanese-dream-league-16` · checked 2026-12-26 · https://alt.xyz/itm/97c0cc68-6c31-4e72-92d4-032386fb55aa/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-03 at $79
+
 ## 2019 Pokémon Sun and Moon Dream League Japanese Reshiram/Zekrom Gx #036
 `reshiram-zekrom-gx-japanese-dream-league-36` · checked 2026-12-26 · https://alt.xyz/itm/c7cc898f-765d-403e-8faf-cd21afe01d2d/sold, https://alt.xyz/itm/2834d06e-c96d-4485-80b8-85a2da4d5c83/sold
 
@@ -134268,6 +134425,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-12 at $220
 - **CGC Pristine 10**: 16 sales, newest 2026-12-23 at $350
 
+## 2019 Pokémon Sun and Moon Dream League Japanese Vileplume Gx #062
+`vileplume-gx-japanese-dream-league-62` · checked 2026-12-26 · https://alt.xyz/itm/fa35484a-76cd-4257-b181-9ee64f07e65f/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-03 at $130
+- **BGS 10**: 1 sale, newest 2026-11-29 at $120
+
 ## 2019 Pokémon Sun and Moon Enhanced Expansion Pack Gg End Japanese Tag Team Alolan Raichu Gx/Raichu #57
 `alolan-raichu-gx-raichu-japanese-enhanced-expansion-pack-gg-end-57` · checked 2026-12-25 · https://alt.xyz/itm/1efc9b3f-d0fa-4d4f-91b0-a43eb7806cd8/sold, https://alt.xyz/itm/c511fcb4-8900-4008-819f-a43742050c07/sold
 
@@ -134284,6 +134447,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 5 sales, newest 2026-05-03 at $350
 - **BGS 9**: 2 sales, newest 2026-01-20 at $204
 - **CGC Pristine 10**: 3 sales, newest 2026-12-22 at $792
+
+## 2019 Pokémon Sun and Moon Family Card Game Japanese Charizard Gx #009
+`charizard-gx-japanese-family-card-game-9` · checked 2026-12-26 · https://alt.xyz/itm/c8055c52-5efe-40ee-b5c1-e9a331493707/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-05 at $79
+
+## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Blastoise Gx #10
+`blastoise-gx-japanese-full-metal-wall-10` · checked 2026-12-26 · https://alt.xyz/itm/df81ccdb-ddfe-4ff8-b668-b6d5163b102a/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-04 at $100
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Green's Exploration #61
 `greens-exploration-japanese-full-metal-wall-61` · checked 2026-12-25 · https://alt.xyz/itm/e4d086b8-34bf-4a70-b7c6-1f094c234956/sold, https://alt.xyz/itm/da696cac-caf7-454f-bb94-7fd62f556e05/sold
@@ -134394,6 +134567,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-04-04 at $35
 - **CGC Authentic**: 3 sales, newest 2026-06-28 at $62
 - **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $108
+
+## 2019 Pokémon Sun and Moon Hidden Fates Buzzwole Gx #SV68
+`buzzwole-gx-hidden-fates-sv68` · checked 2026-12-26 · https://alt.xyz/itm/77d3a9b7-2972-4bec-a822-19e759d9b98e/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-19 at $91
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Charizard Gx #9
 `charizard-gx-hidden-fates-9` · checked 2026-12-25 · https://alt.xyz/itm/3018476e-cd2e-4e92-af03-98f063c94db7/sold, https://alt.xyz/itm/4e77e630-5d54-4bca-97d5-dd79a088d04c/sold
@@ -134543,6 +134721,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-10-18 at $11
 - **CGC Pristine 10**: 11 sales, newest 2026-10-05 at $250
 
+## 2019 Pokémon Sun and Moon Hidden Fates Holo Riolu #SV21
+`riolu-hidden-fates-holo-sv21` · checked 2026-12-26 · https://alt.xyz/itm/8a14b2d9-74c5-402a-9c60-af844defed8a/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-21 at $80
+
+## 2019 Pokémon Sun and Moon Hidden Fates Holo Rowlet #SV2
+`rowlet-hidden-fates-holo-sv2` · checked 2026-12-26 · https://alt.xyz/itm/a3566ef0-017f-4967-9b80-dd7798bfc0d9/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-14 at $91
+
+## 2019 Pokémon Sun and Moon Hidden Fates Holo Scyther #SV1
+`scyther-hidden-fates-holo-sv1` · checked 2026-12-26 · https://alt.xyz/itm/c673bedb-e785-4812-8b7a-65c69d2cda94/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $128
+
+## 2019 Pokémon Sun and Moon Hidden Fates Holo Sudowoodo #SV20
+`sudowoodo-hidden-fates-holo-sv20` · checked 2026-12-26 · https://alt.xyz/itm/838ae3b1-dc6c-456d-818b-2ea803289a2f/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-20 at $80
+
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Vaporeon #18
 `vaporeon-hidden-fates-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/8997e54b-f304-4670-80b3-85eb49d1407f/sold, https://alt.xyz/itm/b34d0ffa-e86a-4a32-b78a-78d95d561105/sold
 
@@ -134598,6 +134796,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2024-07-07 at $10
 - **CGC 6**: 1 sale, newest 2026-08-09 at $7
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $12
+
+## 2019 Pokémon Sun and Moon Hidden Fates Onix Gx #36
+`onix-gx-hidden-fates-36` · checked 2026-12-26 · https://alt.xyz/itm/da21b7e4-e104-4583-a503-cc4a40005842/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $90
+
+## 2019 Pokémon Sun and Moon Hidden Fates Raichu Gx #20
+`raichu-gx-hidden-fates-20` · checked 2026-12-26 · https://alt.xyz/itm/d8a938b1-0378-46e6-b666-ecd5075ed5e9/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $103
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Foil Pikachu #19
 `pikachu-hidden-fates-reverse-holo-19` · checked 2026-12-25 · https://alt.xyz/itm/f2f1ef66-8ae6-4084-9e1e-1cf49f7367c5/sold, https://alt.xyz/itm/a32b18d3-b9db-49e1-bc72-f5a11ca90df3/sold
@@ -134792,6 +135000,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2023-03-14 at $23
 - **SGC 9.5**: 2 sales, newest 2022-02-25 at $20
 
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Brooklet Hill #SV88
+`brooklet-hill-hidden-fates-sv88` · checked 2026-12-26 · https://alt.xyz/itm/4e67ac4d-f430-4024-8e55-643c97078d85/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-21 at $130
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Decidueye Gx #SV47
+`decidueye-gx-hidden-fates-sv47` · checked 2026-12-26 · https://alt.xyz/itm/dc6190ae-73e7-41ba-ac8c-75e6c8bbe1e1/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-23 at $100
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Drampa Gx #SV80
+`drampa-gx-hidden-fates-sv80` · checked 2026-12-26 · https://alt.xyz/itm/5be0cc82-6f11-4795-8fdc-a8b603f17fff/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-30 at $84
+
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Electrode Gx #SV57
 `electrode-gx-hidden-fates-sv57` · checked 2026-12-26 · https://alt.xyz/itm/0b4bb4ee-fdad-496b-8ba0-046b0999effd/sold, https://alt.xyz/itm/770b4644-9b07-47b8-b70f-0a65f7f7594f/sold
 
@@ -134810,6 +135033,77 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2021-07-18 at $575
 - **CGC Pristine 10**: 5 sales, newest 2026-12-13 at $64
 - **SGC 10**: 2 sales, newest 2026-09-30 at $23
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Golisopod Gx #SV48
+`golisopod-gx-hidden-fates-sv48` · checked 2026-12-26 · https://alt.xyz/itm/217d932d-e6ac-4874-bf95-023419571dd3/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-17 at $122
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Guzzlord Gx #SV71
+`guzzlord-gx-hidden-fates-sv71` · checked 2026-12-26 · https://alt.xyz/itm/32790597-8e50-4380-8a16-0861a5050a7f/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-08 at $90
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Charmeleon #SV7
+`charmeleon-hidden-fates-holo-sv7` · checked 2026-12-26 · https://alt.xyz/itm/3961a988-a1f2-41d3-8b61-ca98710ee265/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $80
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Froakie #SV11
+`froakie-hidden-fates-holo-sv11` · checked 2026-12-26 · https://alt.xyz/itm/c56d8f54-a876-4d16-b2ad-41b48eae1741/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-27 at $90
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Magnemite #SV27
+`magnemite-hidden-fates-holo-sv27` · checked 2026-12-26 · https://alt.xyz/itm/4a038392-4c64-4df9-8915-3ccc5dcecdb0/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $100
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Swablu #SV42
+`swablu-hidden-fates-holo-sv42` · checked 2026-12-26 · https://alt.xyz/itm/9762db8a-c1aa-4ee4-a1b7-41e1433cfda1/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $103
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Zorua #SV25
+`zorua-hidden-fates-holo-sv25` · checked 2026-12-26 · https://alt.xyz/itm/528e40f1-7840-4056-88d4-78d14c21e1fe/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-22 at $88
+- **CGC 10**: 1 sale, newest 2026-12-12 at $100
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Lady #SV86
+`lady-hidden-fates-sv86` · checked 2026-12-26 · https://alt.xyz/itm/7fcefb21-97fb-4937-a0cb-88d16f112171/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-13 at $80
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Naganadel Gx #SV63
+`naganadel-gx-hidden-fates-sv63` · checked 2026-12-26 · https://alt.xyz/itm/c90ca3d9-8bd4-4648-9309-476a443d9147/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-20 at $105
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Nihilego Gx #SV62
+`nihilego-gx-hidden-fates-sv62` · checked 2026-12-26 · https://alt.xyz/itm/dc4dc2b2-1755-4182-9cdf-dbc1b5522a79/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-16 at $105
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Silvally Gx #SV79
+`silvally-gx-hidden-fates-sv79` · checked 2026-12-26 · https://alt.xyz/itm/01300c7a-a2c1-4087-a8cc-2defdac3460d/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-22 at $119
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Tapu Fini Gx #SV92
+`tapu-fini-gx-hidden-fates-sv92` · checked 2026-12-26 · https://alt.xyz/itm/f4fb7cb6-77f7-415e-9109-b991fde40439/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-15 at $95
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Tapu Lele Gx #SV94
+`tapu-lele-gx-hidden-fates-sv94` · checked 2026-12-26 · https://alt.xyz/itm/8eab9601-f03c-4730-8389-7b7fe4b7b2bf/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $93
+
+## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Xurkitree Gx #SV58
+`xurkitree-gx-hidden-fates-sv58` · checked 2026-12-26 · https://alt.xyz/itm/0a7433e6-d061-4606-a652-c65d10e8736f/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-29 at $81
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Tag Team Articuno/Moltres/Zapdos Gx #66
 `articuno-moltres-zapdos-gx-hidden-fates-tag-team-66` · checked 2026-12-25 · https://alt.xyz/itm/cd9f70a4-2190-4243-9c8b-59c19b160f0e/sold, https://alt.xyz/itm/73c37d08-0d9f-4796-b425-cd2defebfd07/sold
@@ -134843,6 +135137,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2024-06-30 at $11
 - **SGC 9**: 1 sale, newest 2024-10-03 at $37
 - **SGC 9.5**: 2 sales, newest 2024-10-20 at $24
+
+## 2019 Pokémon Sun and Moon Hidden Fates Tapu Koko Gx #SV93
+`tapu-koko-gx-hidden-fates-sv93` · checked 2026-12-26 · https://alt.xyz/itm/863b23f7-f446-4112-934b-356d3588a98c/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-18 at $90
+
+## 2019 Pokémon Sun and Moon Hidden Fates Turtonator Gx #SV52
+`turtonator-gx-hidden-fates-sv52` · checked 2026-12-26 · https://alt.xyz/itm/5d3a57e8-49d8-4e65-ad24-fee9d0c89a9c/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-16 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Ultra Premium Collection Rayquaza Gx #177A
 `rayquaza-gx-hidden-fates-ultra-premium-collection-177` · checked 2026-12-25 · https://alt.xyz/itm/b60db31c-5b21-48a8-97c8-2dfa97a29071/sold, https://alt.xyz/itm/f598fab0-6da5-48fd-9090-7fea27c15772/sold
@@ -134882,6 +135186,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-13 at $47
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $130
 - **PSA Authentic**: 12 sales, newest 2026-05-16 at $1,750
+
+## 2019 Pokémon Sun and Moon Hidden Fates Wigglytuff Gx #42
+`wigglytuff-gx-hidden-fates-42` · checked 2026-12-26 · https://alt.xyz/itm/7cfb280f-4ce6-4497-9b1e-a081afe4c94d/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-01 at $90
 
 ## 2019 Pokémon Sun and Moon High Class Pack Tag Team Gx All Stars Japanese Darkrai/Umbreon Gx #182
 `darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182` · checked 2026-12-25 · https://alt.xyz/itm/36e5341e-59fd-4829-b073-6401982ef8d0/sold, https://alt.xyz/itm/3fa56401-0dfc-498c-a8d4-534fd2ffe1dc/sold
@@ -135054,6 +135363,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2023-11-09 at $30
 - **CGC Pristine 10**: 13 sales, newest 2026-10-26 at $199
 
+## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite Gx #69
+`dragonite-gx-japanese-miracle-twin-69` · checked 2026-12-26 · https://alt.xyz/itm/a777546d-99e1-43f2-b1f9-537999a416ae/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-04 at $104
+
+## 2019 Pokémon Sun and Moon Miracle Twin Japanese Lapras #12
+`lapras-japanese-miracle-twin-12` · checked 2026-12-26 · https://alt.xyz/itm/68c0eb46-de3d-47a4-a812-4eb84612f41c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $123
+
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Latios Gx #034
 `latios-gx-japanese-miracle-twin-34` · checked 2026-12-25 · https://alt.xyz/itm/e82a901f-c536-4a26-b9b0-e28d881a16d7/sold, https://alt.xyz/itm/74ebfc0f-b2fd-418c-bb04-289cf026b626/sold
 
@@ -135119,6 +135438,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 7 sales, newest 2026-10-25 at $7
 - **CGC 8**: 1 sale, newest 2026-07-05 at $10
 - **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $62
+
+## 2019 Pokémon Sun and Moon Miracle Twin Japanese Super Rare Latios Gx #099
+`latios-gx-japanese-miracle-twin-99` · checked 2026-12-26 · https://alt.xyz/itm/9ac45edc-c3f0-416c-b4ce-23444e75f622/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-23 at $130
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Hyper Rare Latios Gx #109
 `latios-gx-japanese-miracle-twins-109` · checked 2026-12-25 · https://alt.xyz/itm/dd68ae7a-2953-4063-be1f-455f7ea213d0/sold, https://alt.xyz/itm/337a29ae-7c12-4ce6-a4fa-42205af7dda0/sold
@@ -135388,6 +135712,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-09-13 at $170
 - **BGS 10**: 1 sale, newest 2024-09-14 at $335
 - **BGS 9.5**: 2 sales, newest 2026-02-22 at $180
+
+## 2019 Pokémon Sun and Moon Promo Japanese Alter Genesis Booster Box Holo Alolan Ninetales #389
+`alolan-ninetales-japanese-promo-holo-389` · checked 2026-12-26 · https://alt.xyz/itm/53a404fb-e6aa-4be3-8e12-908abc36bf18/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-22 at $85
+- **PSA 9**: 1 sale, newest 2026-11-24 at $115
+- **CGC 10**: 1 sale, newest 2026-11-18 at $80
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Beams Exclusive Pikachu Gx #393SMP
 `pikachu-gx-japanese-promo-393` · checked 2026-12-25 · https://alt.xyz/itm/45f36570-e203-456c-8fa4-5cf347662012/sold, https://alt.xyz/itm/e8570217-b3f6-4a08-b74b-f83780514a2b/sold
@@ -135780,6 +136111,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 3 sales, newest 2026-07-05 at $54
 - **CGC Pristine 10**: 10 sales, newest 2026-10-25 at $156
 
+## 2019 Pokémon Sun and Moon Remix Bout Japanese Holo Braixen/Charizard Gx #008
+`braixen-charizard-gx-japanese-remix-bout-holo-8` · checked 2026-12-26 · https://alt.xyz/itm/3b97d01e-b5e7-4460-9dbf-287d4308d787/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-06 at $91
+- **BGS 10**: 1 sale, newest 2026-10-24 at $82
+
+## 2019 Pokémon Sun and Moon Remix Bout Japanese Hyper Venusaur/Snivy Gx #74
+`venusaur-snivy-gx-japanese-remix-bout-74` · checked 2026-12-26 · https://alt.xyz/itm/37fb27e4-06d6-4548-8ab8-97fceb41d559/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $89
+
+## 2019 Pokémon Sun and Moon Remix Bout Japanese Psyduck #17
+`psyduck-japanese-remix-bout-17` · checked 2026-12-26 · https://alt.xyz/itm/e680e84a-6722-4778-9545-0a549f722de1/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-20 at $112
+
+## 2019 Pokémon Sun and Moon Remix Bout Japanese Snivy/Venusaur Gx #001
+`snivy-venusaur-gx-japanese-remix-bout-1` · checked 2026-12-26 · https://alt.xyz/itm/2859478b-b508-4ec7-ae40-e7d938c2f096/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $94
+
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Venusaur/Snivy Gx #066
 `venusaur-snivy-gx-japanese-remix-bout-66` · checked 2026-12-25 · https://alt.xyz/itm/c05a32e6-0d1d-40b3-b505-4723e4e19c3d/sold, https://alt.xyz/itm/b201b22a-5b73-4b9a-96ea-98194eb10d65/sold
 
@@ -135796,6 +136148,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-02-01 at $41
 - **CGC Pristine 10**: 10 sales, newest 2026-12-08 at $249
 
+## 2019 Pokémon Sun and Moon Remix Bout Japanese Venusaur/Snivy Gx #65
+`venusaur-snivy-gx-japanese-remix-bout-65` · checked 2026-12-26 · https://alt.xyz/itm/76f27ac5-b574-479e-b849-afa0bf40e496/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $125
+
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Victini #12
 `victini-japanese-remix-bout-12` · checked 2026-12-25 · https://alt.xyz/itm/0fb22bb3-76f7-4dc4-bc61-a0b2970b76de/sold, https://alt.xyz/itm/19062227-2c82-4281-8e38-ec8a82cfbb6f/sold
 
@@ -135805,6 +136162,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2024-11-24 at $3
 - **CGC Authentic**: 1 sale, newest 2026-08-23 at $99
 - **CGC Pristine 10**: 12 sales, newest 2026-11-24 at $55
+
+## 2019 Pokémon Sun and Moon Remix Bout Japanese Wailmer #19
+`wailmer-japanese-remix-bout-19` · checked 2026-12-26 · https://alt.xyz/itm/3aa2db21-9ce4-448e-84da-62109f3bc358/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-21 at $103
 
 ## 2019 Pokémon Sun and Moon Sky Legend Booster Box Purchase Campaign Victini #340SMP
 `victini-sky-legend-booster-box-purchase-campaign-340` · checked 2026-12-25 · https://alt.xyz/itm/8392cd7d-8ef6-42aa-b2ed-868968c61755/sold, https://alt.xyz/itm/570e02ca-8ffb-4987-91b0-f28aea8c1b44/sold
@@ -135817,6 +136179,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 5 sales, newest 2026-09-13 at $10
 - **CGC 8.5**: 2 sales, newest 2026-09-06 at $8
 - **CGC Pristine 10**: 15 sales, newest 2026-10-10 at $175
+
+## 2019 Pokémon Sun and Moon Sky Legend Japanese Alolan Exeggutor/Rowlet Gx #001
+`alolan-exeggutor-rowlet-gx-japanese-sky-legend-1` · checked 2026-12-26 · https://alt.xyz/itm/86ad0309-e07c-4b66-9ac6-1660a8e349d3/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-15 at $80
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Alolan Exeggutor/Rowlet Gx #56
 `alolan-exeggutor-rowlet-gx-japanese-sky-legend-56` · checked 2026-12-25 · https://alt.xyz/itm/28a452b4-7878-410b-a800-e31b38927687/sold, https://alt.xyz/itm/6a14faa9-d097-4e36-ab34-caec924fcdc6/sold
@@ -135836,6 +136203,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-06 at $35
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $49
 - **CGC Pristine 10**: 8 sales, newest 2026-12-17 at $455
+
+## 2019 Pokémon Sun and Moon Sky Legend Japanese Articuno/Moltres/Zapdos Gx #035
+`articuno-moltres-zapdos-gx-japanese-sky-legend-35` · checked 2026-12-26 · https://alt.xyz/itm/4e3d2833-45b3-434e-9f7c-c3322be55164/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-23 at $89
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Articuno/Moltres/Zapdos Gx #59
 `articuno-moltres-zapdos-gx-japanese-sky-legend-59` · checked 2026-12-25 · https://alt.xyz/itm/2114df3a-df3f-4f21-ba17-3843b66e1856/sold, https://alt.xyz/itm/92624f80-3c07-4b3e-81a0-f2c7f5819bdf/sold
@@ -135960,6 +136332,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $66
 - **PSA Authentic**: 1 sale, newest 2024-09-08 at $348
 
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Bellelba/Brycen-Man #194
+`bellelba-brycen-man-japanese-tag-team-gx-all-stars-194` · checked 2026-12-26 · https://alt.xyz/itm/d3c9582b-62bd-4ea9-9df1-0b583722422f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-02 at $100
+
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Blue's Tactics #193
 `blues-tactics-japanese-tag-team-gx-all-stars-193` · checked 2026-12-25 · https://alt.xyz/itm/728b5284-1925-443a-9257-1e562113d25c/sold, https://alt.xyz/itm/02cce083-11f6-43b9-a10c-c83e7c88bf7f/sold
 
@@ -136048,6 +136425,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-17 at $355
 - **PSA Authentic**: 1 sale, newest 2024-06-12 at $76
 
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Cleffa/Igglybuff/Togepi Gx #94
+`cleffa-igglybuff-togepi-gx-japanese-tag-team-all-stars-94` · checked 2026-12-26 · https://alt.xyz/itm/9b88e1ec-0085-4bb7-bdc6-b34b5a000385/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-24 at $98
+
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Darkrai #77
 `darkrai-japanese-tag-team-gx-all-stars-77` · checked 2026-12-25 · https://alt.xyz/itm/456756ba-cf5f-4257-b46c-160c87603656/sold, https://alt.xyz/itm/ac774403-1d0e-4ac1-84be-a5747fe48ae6/sold
 
@@ -136108,6 +136490,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-20 at $40
 - **CGC Pristine 10**: 7 sales, newest 2026-12-10 at $128
 
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Eevee Gx #187
+`eevee-gx-japanese-tag-team-all-stars-187` · checked 2026-12-26 · https://alt.xyz/itm/2e825ec6-ce42-43e3-a998-bb38c24e052f/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-23 at $125
+
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Eevee Gx #188
 `eevee-gx-japanese-tag-team-all-stars-188` · checked 2026-12-25 · https://alt.xyz/itm/6c9eb0be-0c94-4b0d-8eda-aa9ee01201aa/sold, https://alt.xyz/itm/6da784db-376f-472b-9137-9cdf99ac6452/sold
 
@@ -136149,6 +136536,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-11-24 at $1,000
 - **PSA 8.5**: 1 sale, newest 2025-07-23 at $328
 - **SGC 10**: 1 sale, newest 2022-06-30 at $359
+
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Garchomp/Giratina Gx #099
+`garchomp-giratina-gx-japanese-tag-team-all-stars-99` · checked 2026-12-26 · https://alt.xyz/itm/31a56c4b-1ccd-4cb3-88b0-1f2570e8c6d3/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-13 at $90
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Garchomp/Giratina Gx #225
 `garchomp-giratina-gx-japanese-tag-team-all-stars-225` · checked 2026-12-25 · https://alt.xyz/itm/fb07bcdd-632b-4b2e-aca7-7007d89709fb/sold, https://alt.xyz/itm/705598a1-2381-4606-97ff-de1d27cf53b0/sold
@@ -136203,6 +136595,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-10-31 at $1,000
 - **SGC 9.5**: 1 sale, newest 2022-07-22 at $277
 
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Greninja/Zoroark Gx #072
+`greninja-zoroark-gx-japanese-tag-team-all-stars-72` · checked 2026-12-26 · https://alt.xyz/itm/a91b147f-6fe8-40f0-bad4-286d1c2e32bd/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-20 at $81
+
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Greninja/Zoroark Gx #223
 `greninja-zoroark-gx-japanese-tag-team-all-stars-223` · checked 2026-12-25 · https://alt.xyz/itm/75585ab4-a1b6-40cf-a180-5234258fa2aa/sold, https://alt.xyz/itm/d6692a56-b457-49f2-a84a-19e74020da13/sold
 
@@ -136219,6 +136616,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-08 at $198
 - **SGC 10**: 1 sale, newest 2022-07-05 at $61
 - **SGC 9**: 1 sale, newest 2022-06-18 at $32
+
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Jirachi #90
+`jirachi-japanese-tag-team-gx-all-stars-holo-90` · checked 2026-12-26 · https://alt.xyz/itm/5b3ef296-d345-4e00-8440-45d85134a5da/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $103
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Jirachi #91
 `jirachi-japanese-tag-team-gx-all-stars-holo-91` · checked 2026-12-25 · https://alt.xyz/itm/760b04b2-5a68-4bab-a8f9-48d66c88906d/sold, https://alt.xyz/itm/1a51e950-7fc1-4499-98f7-66ea9e30723e/sold
@@ -136332,6 +136734,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2025-12-07 at $2,857
 - **CGC Pristine 10**: 16 sales, newest 2026-11-13 at $600
 
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Lucario/Melmetal Gx #083
+`lucario-melmetal-gx-japanese-tag-team-all-stars-83` · checked 2026-12-26 · https://alt.xyz/itm/2749422b-139f-427c-949e-7c050ab03877/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-26 at $83
+
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mew/Mewtwo Gx #052
 `mew-mewtwo-gx-japanese-tag-team-all-stars-52` · checked 2026-12-25 · https://alt.xyz/itm/f5327e69-3608-43e9-bd2b-179bec21c811/sold, https://alt.xyz/itm/04e6ced0-bb60-4d22-aca5-da9296084e55/sold
 
@@ -136419,6 +136826,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 12 sales, newest 2026-04-27 at $221
 - **BGS 9**: 2 sales, newest 2026-04-09 at $240
 - **CGC Pristine 10**: 6 sales, newest 2026-05-07 at $611
+
+## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Rayquaza Gx #100
+`rayquaza-gx-japanese-tag-team-all-stars-100` · checked 2026-12-26 · https://alt.xyz/itm/8719a3b4-4998-407e-a0d8-08630fd25f6d/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-21 at $111
+- **CGC 10**: 1 sale, newest 2026-10-14 at $79
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Sightseer #192
 `sightseer-japanese-tag-team-gx-all-stars-192` · checked 2026-12-25 · https://alt.xyz/itm/7c371628-99f9-42a8-8eb8-4c37011692e0/sold, https://alt.xyz/itm/4f543694-1067-47f1-be62-391dcf6f56be/sold
@@ -139250,6 +139663,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-11 at $150
 - **BGS 9.5**: 1 sale, newest 2025-04-24 at $58
 
+## 2019 Pokémon Sword and Shield Japanese Snorlax V #45
+`snorlax-v-japanese-sword-shield-45` · checked 2026-12-26 · https://alt.xyz/itm/9cc42a55-4775-4412-8461-bd821339661e/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-14 at $89
+
+## 2019 Pokémon Sword and Shield Japanese Snorlax Vmax #046
+`snorlax-vmax-japanese-sword-shield-46` · checked 2026-12-26 · https://alt.xyz/itm/7cb051c8-40cf-41ec-94b8-7b791442036d/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-23 at $108
+- **PSA 8**: 1 sale, newest 2026-10-14 at $85
+
+## 2019 Pokémon Sword and Shield Promo Japanese Dragon V Campaign Rayquaza V #210SP
+`rayquaza-v-japanese-sword-shield-promo-210` · checked 2026-12-26 · https://alt.xyz/itm/ed84d369-6474-4de5-adeb-67f027fdb2ad/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-20 at $102
+
+## 2019 Pokémon Sword and Shield Promo Meowth Special Collection Meowth V #SWSH004
+`meowth-v-sword-shield-promo-swsh004` · checked 2026-12-26 · https://alt.xyz/itm/970ca221-656a-468a-a27e-2c034ec62b6d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-19 at $81
+
 ## 2019 Pokémon Sword and Shield Vivid Voltage Black Star Promo Prerelease Snorlax #SWSH068
 `snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068` · checked 2026-12-25 · https://alt.xyz/itm/c886c409-e766-45b3-b85f-11aa0f6b5658/sold, https://alt.xyz/itm/7f7a6f1c-d1d1-423e-996a-68259aee19e3/sold
 
@@ -139311,6 +139745,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2025-12-10 at $10
 - **CGC 6**: 1 sale, newest 2023-12-10 at $12
 - **CGC Pristine 10**: 11 sales, newest 2026-10-11 at $169
+
+## 2019 Pokémon Tag Team Gx Starter Set Japanese Deoxys/Espeon Gx #001
+`deoxys-espeon-gx-japanese-tag-team-starter-set-1` · checked 2026-12-26 · https://alt.xyz/itm/8c4bd5ba-8bd7-4c7e-98bf-c93efa46de2c/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-23 at $85
+
+## 2019 Pokémon Tag Team Gx Tag All Stars Japanese Darkrai/Umbreon Gx #215
+`darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-215` · checked 2026-12-26 · https://alt.xyz/itm/e8ecad90-c77f-48ab-84d0-4bbfc05599eb/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-24 at $128
+- **CGC 7**: 1 sale, newest 2026-10-11 at $132
 
 ## 2019 Pokémon Tag Team Gx: Tag All Stars Japanese Articuno/Moltres/Zapdos Gx #226
 `articuno-moltres-zapdos-gx-japanese-tag-team-tag-all-stars-226` · checked 2026-12-25 · https://alt.xyz/itm/b1916726-4503-4531-946a-5602c70bf0f4/sold, https://alt.xyz/itm/657cf413-edcf-454c-a1d9-2797e592b662/sold
@@ -139622,6 +140067,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2025-07-07 at $335
 - **CGC Pristine 10**: 2 sales, newest 2026-03-18 at $499
 
+## 2019 Pokémon XY Sword and Shield Japanese Promos Pikachu V #121SP
+`pikachu-v-japanese-sword-shield-promo-121` · checked 2026-12-26 · https://alt.xyz/itm/efdbc340-20d1-4442-bea0-3425358ad565/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-22 at $88
+
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Pokémon Center Lady #069SP
 `pokemon-center-lady-japanese-sword-shield-promo-69` · checked 2026-12-25 · https://alt.xyz/itm/300c77e5-45e4-4b94-a340-ed7767f1fc4b/sold, https://alt.xyz/itm/79a6bb74-4a52-49de-9918-a7552236b967/sold
 
@@ -139656,6 +140106,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-20 at $19
 - **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $108
 - **SGC 10**: 2 sales, newest 2026-03-15 at $55
+
+## 2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Center Shibuya Opening Shibuya's Pikachu #002SP
+`shibuyas-pikachu-japanese-sword-shield-promo-2` · checked 2026-12-26 · https://alt.xyz/itm/1ccba86b-252c-4b87-94f4-c21c83b0c53b/sold
+
+- **PSA 8**: 6 sales, newest 2026-12-10 at $111
+- **PSA 7**: 1 sale, newest 2026-11-08 at $89
+- **PSA 6**: 1 sale, newest 2026-11-15 at $98
+- **PSA 5**: 1 sale, newest 2026-10-28 at $113
+- **PSA 2**: 2 sales, newest 2026-12-18 at $80
+- **PSA 1**: 9 sales, newest 2026-12-05 at $86
+- **CGC 9**: 2 sales, newest 2026-12-14 at $126
+- **BGS 6**: 1 sale, newest 2026-10-27 at $130
+
+## 2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Goi Special Mewtwo V #273SP
+`mewtwo-v-japanese-sword-shield-promo-273` · checked 2026-12-26 · https://alt.xyz/itm/8d43eaa1-0a7a-4208-be97-02c428e119d3/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-31 at $88
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pre-Order Pikachu #001
 `pikachu-japanese-sword-shield-promo-1` · checked 2026-12-25 · https://alt.xyz/itm/6b92ab46-055c-49b1-8421-d75339286c2a/sold, https://alt.xyz/itm/340c2071-fb88-4815-84da-f8d38b3259ab/sold

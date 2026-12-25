@@ -1,0 +1,40 @@
+{
+ "id": "zapdos-chinese-dreams-come-true-collection-holo-63",
+ "name": "2019 Pokémon Chinese Sun & Moon Dreams Come True Collection Ac2b-Set B-Incorrect Holo Zapdos #63",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "CHINESE DREAMS COME TRUE COLLECTION",
+  "63"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "CGC 9",
+   "usd": 85,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e4002b67-9409-453c-bedb-9d97e1cff4d5/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

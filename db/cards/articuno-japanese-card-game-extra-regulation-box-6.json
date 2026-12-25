@@ -1,0 +1,37 @@
+{
+ "id": "articuno-japanese-card-game-extra-regulation-box-6",
+ "name": "2019 Pokémon Card Game XY Extra Regulation Box Japanese Articuno #006",
+ "game": "pokemon",
+ "match": [
+  "ARTICUNO",
+  "CARD GAME EXTRA REGULATION BOX",
+  "6"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 108,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a7b95af5-8469-4bec-a4c0-94855f2779f5/sold"
+ ],
+ "note": "Era sweep 2019 part 2 ($79-132): new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}
