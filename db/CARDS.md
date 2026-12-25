@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584866 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584968 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122868,11 +122868,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-03-02 at $24
 
 ## 2018 Pokémon Lost Thunder Cracked Ice Holo Let's Play Moltres #38
-`moltres-lost-thunder-cracked-ice-holo-38` · checked 2026-12-24 · https://alt.xyz/itm/957ac6e4-06af-46d8-9c86-0a0418991d55/sold
+`moltres-lost-thunder-cracked-ice-holo-38` · checked 2026-12-25 · https://alt.xyz/itm/957ac6e4-06af-46d8-9c86-0a0418991d55/sold, https://alt.xyz/itm/c5e36e29-9d9a-4907-96f6-607896959a3a/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-05 at $910
-- **PSA 9**: 1 sale, newest 2026-12-17 at $200
-- **PSA 8**: 2 sales, newest 2026-12-20 at $81
+- **PSA 10**: 14 sales, newest 2026-11-05 at $910
+- **PSA 9**: 16 sales, newest 2026-12-17 at $200
+- **PSA 8**: 7 sales, newest 2026-12-20 at $81
+- **PSA 7**: 2 sales, newest 2026-10-15 at $30
+- **PSA 6**: 1 sale, newest 2022-06-03 at $6
+- **CGC 10**: 6 sales, newest 2026-05-15 at $40
+- **CGC 9.5**: 2 sales, newest 2026-11-15 at $8
+- **CGC 9**: 10 sales, newest 2026-11-05 at $26
+- **CGC 8.5**: 4 sales, newest 2026-09-16 at $6
+- **BGS 9**: 1 sale, newest 2022-07-24 at $20
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $8
 
 ## 2018 Pokémon Mcdonald's Collection Holo Pikachu #4
 `pikachu-mcdonalds-collection-holo-4` · checked 2026-12-25 · https://alt.xyz/itm/377248f3-7ecc-485b-845f-b7da66669423/sold, https://alt.xyz/itm/6e85a911-af6e-4b15-a6f6-43b7894768a5/sold
@@ -124340,14 +124348,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-07-01 at $21
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Mimikyu Gx #149
-`mimikyu-gx-lost-thunder-149` · checked 2026-12-24 · https://alt.xyz/itm/5bf2b4eb-5947-436d-b4e9-bc2e6e7bd725/sold
+`mimikyu-gx-lost-thunder-149` · checked 2026-12-25 · https://alt.xyz/itm/5bf2b4eb-5947-436d-b4e9-bc2e6e7bd725/sold, https://alt.xyz/itm/9d4e08d6-0d80-427f-a494-072ca16cccd0/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $809
-- **PSA 9**: 6 sales, newest 2026-12-19 at $110
-- **PSA 8**: 2 sales, newest 2026-12-17 at $50
-- **CGC 10**: 3 sales, newest 2026-12-16 at $120
-- **CGC 9**: 1 sale, newest 2026-11-07 at $100
-- **CGC 8.5**: 1 sale, newest 2026-12-20 at $59
+- **PSA 10**: 13 sales, newest 2026-11-28 at $600
+- **PSA 9**: 14 sales, newest 2026-12-19 at $110
+- **PSA 8**: 10 sales, newest 2026-12-17 at $50
+- **PSA 6**: 1 sale, newest 2026-01-19 at $11
+- **CGC 10**: 12 sales, newest 2026-12-16 at $120
+- **CGC 9.5**: 2 sales, newest 2026-03-29 at $12
+- **CGC 9**: 11 sales, newest 2026-11-29 at $41
+- **CGC 8.5**: 5 sales, newest 2026-12-20 at $59
+- **CGC Authentic**: 1 sale, newest 2025-09-21 at $14
+- **SGC 10**: 1 sale, newest 2022-07-08 at $25
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Mimikyu Gx #206
 `mimikyu-gx-lost-thunder-206` · checked 2026-12-25 · https://alt.xyz/itm/c693143a-d353-418a-841b-e704c7ea4e41/sold, https://alt.xyz/itm/6ee57955-f2c5-4c9a-8eaa-892172d5050c/sold

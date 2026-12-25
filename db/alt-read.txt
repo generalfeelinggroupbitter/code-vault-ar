@@ -14167,3 +14167,5 @@ rayquaza-gx-japanese-ultra-shiny-240 | ONEREAD-DONE | 2026-12-25 | replaced 22 s
 dragonite-gx-dragon-majesty-67 | ONEREAD-DONE | 2026-12-25 | replaced 43 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 26 grades
 wooper-ultra-shiny-gx-reverse-holo-23 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 7 grades
 glaceon-gx-ultra-prism-141 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 28 grades
+moltres-lost-thunder-cracked-ice-holo-38 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 16 grades
+mimikyu-gx-lost-thunder-149 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
