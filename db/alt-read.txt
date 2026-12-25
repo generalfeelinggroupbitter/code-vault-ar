@@ -15001,3 +15001,5 @@ psyduck-gx-slowpoke-japanese-miracle-twin-sm11-95 | ONEREAD-DONE | 2026-12-25 | 
 machamp-marshadow-gx-unbroken-bonds-198 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 27 grades
 honchkrow-gx-unbroken-bonds-223 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 22 grades
 charizard-gx-hidden-fates-9 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 258 from Alt; pop 41 grades
+victini-japanese-tag-team-gx-all-stars-21 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 14 grades
+guzma-hala-cosmic-eclipse-229 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 23 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632579 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 632685 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132198,9 +132198,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2025-11-27 at $11
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzma/Hala #229
-`guzma-hala-cosmic-eclipse-229` · checked 2026-12-24 · https://alt.xyz/itm/e92fb254-a9ac-434e-8d50-a3e79c121a1a/sold
+`guzma-hala-cosmic-eclipse-229` · checked 2026-12-25 · https://alt.xyz/itm/e92fb254-a9ac-434e-8d50-a3e79c121a1a/sold, https://alt.xyz/itm/ebf81073-e490-44e1-afbd-dbab79d31b3e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-23 at $220
+- **PSA 10**: 15 sales, newest 2026-12-23 at $220
+- **PSA 9**: 15 sales, newest 2026-11-01 at $36
+- **PSA 8**: 14 sales, newest 2026-08-23 at $36
+- **PSA 7**: 1 sale, newest 2026-02-02 at $26
+- **CGC 10**: 4 sales, newest 2026-11-05 at $43
+- **CGC 9.5**: 2 sales, newest 2026-02-15 at $31
+- **CGC 9**: 5 sales, newest 2026-08-24 at $25
+- **CGC 8.5**: 2 sales, newest 2025-11-02 at $16
+- **CGC 8**: 1 sale, newest 2026-12-13 at $34
+- **BGS 9.5**: 1 sale, newest 2024-11-24 at $15
+- **CGC Pristine 10**: 5 sales, newest 2026-11-04 at $51
+- **SGC 10**: 1 sale, newest 2024-08-14 at $43
+- **SGC 7**: 1 sale, newest 2024-04-28 at $19
+- **SGC 9.5**: 1 sale, newest 2023-07-26 at $24
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzzlord Gx/Naganadel #158
 `guzzlord-gx-naganadel-cosmic-eclipse-158` · checked 2026-12-24 · https://alt.xyz/itm/322c22cd-8ca4-428a-a88c-7eacb2dce8be/sold
@@ -134999,9 +135012,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-07-24 at $550
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Victini #21
-`victini-japanese-tag-team-gx-all-stars-21` · checked 2026-12-24 · https://alt.xyz/itm/5006de99-c653-4e00-b71e-5333e6fb4bb2/sold
+`victini-japanese-tag-team-gx-all-stars-21` · checked 2026-12-25 · https://alt.xyz/itm/5006de99-c653-4e00-b71e-5333e6fb4bb2/sold, https://alt.xyz/itm/85e5f6bc-2cc4-4964-8d1f-b87e6db03992/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $260
+- **PSA 10**: 14 sales, newest 2026-12-10 at $260
+- **PSA 9**: 7 sales, newest 2026-10-09 at $90
+- **CGC 10**: 14 sales, newest 2026-12-16 at $97
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $14
+- **CGC 9**: 4 sales, newest 2026-10-04 at $25
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $39
+- **CGC Pristine 10**: 6 sales, newest 2026-12-20 at $138
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Deluxe Starter Set Mew #342SMP
 `mew-tag-team-gx-deluxe-starter-set-342` · checked 2026-12-24 · https://alt.xyz/itm/83a978c4-9129-4195-92e4-c7b1b57b543b/sold
