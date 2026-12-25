@@ -14386,3 +14386,5 @@ latias-latios-gx-japanese-tag-bolt-sm9-104 | ONEREAD-DONE | 2026-12-25 | replace
 whitney-japanese-super-burst-impact-101 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 21 grades
 altaria-gx-dragon-majesty-41 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 18 grades
 heatran-star-promo-staff-prerelease-sm96 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 14 grades
+missing-clover-168 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 17 grades
+zygarde-gx-forbidden-light-holo-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 21 grades

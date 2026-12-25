@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594375 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122293,9 +122293,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-01 at $271
 
 ## 2018 Forbidden Light English Ultra Rare Holo Zygarde Gx #73
-`zygarde-gx-forbidden-light-holo-73` · checked 2026-12-24 · https://alt.xyz/itm/2e5a29ae-28a6-464f-a221-05b56f3f7e5d/sold
+`zygarde-gx-forbidden-light-holo-73` · checked 2026-12-25 · https://alt.xyz/itm/2e5a29ae-28a6-464f-a221-05b56f3f7e5d/sold, https://alt.xyz/itm/f834ae8d-0b23-46f2-a0d7-9d8e024dac15/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $191
+- **PSA 10**: 15 sales, newest 2026-12-23 at $147
+- **PSA 9**: 12 sales, newest 2026-11-26 at $19
+- **PSA 8**: 4 sales, newest 2026-11-26 at $14
+- **PSA 7**: 2 sales, newest 2026-01-28 at $8
+- **PSA 5**: 1 sale, newest 2022-09-11 at $6
+- **CGC 10**: 1 sale, newest 2025-06-07 at $55
+- **CGC 9**: 2 sales, newest 2025-12-18 at $12
+- **CGC 8.5**: 3 sales, newest 2025-03-18 at $9
+- **CGC 8**: 4 sales, newest 2026-10-13 at $10
+- **BGS 9**: 1 sale, newest 2023-08-13 at $15
 
 ## 2018 Gx Ultra Shiny - Sm8b Japanese Cracked Ice Reverse Holo Eevee #105
 `eevee-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-105` · checked 2026-12-25 · https://alt.xyz/itm/8aa02f3b-5c62-4282-8fb8-cd23fe0d575e/sold, https://alt.xyz/itm/6c29e9c4-bd45-414e-be77-91285ffc87bb/sold
@@ -123461,9 +123470,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2024-01-29 at $16
 
 ## 2018 Pokémon Sun & Moon Ultra Prism Secret Missing Clover #168
-`missing-clover-168` · checked 2026-12-24 · https://alt.xyz/itm/de7e5320-6cf6-41cd-bb89-4c1aeb550957/sold
+`missing-clover-168` · checked 2026-12-25 · https://alt.xyz/itm/de7e5320-6cf6-41cd-bb89-4c1aeb550957/sold, https://alt.xyz/itm/b46cdf7a-b188-4f2b-8e3c-a90004627b70/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-07 at $85
+- **PSA 10**: 16 sales, newest 2026-11-07 at $85
+- **PSA 9**: 10 sales, newest 2026-10-06 at $46
+- **PSA 8**: 3 sales, newest 2025-08-06 at $16
+- **BGS 8.5**: 1 sale, newest 2026-01-25 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-08-16 at $62
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Dragon Majesty Elite Trainer Naganadel Gx #SM125
 `naganadel-gx-star-promo-sm125` · checked 2026-12-25 · https://alt.xyz/itm/2dcd5bbd-b83c-48af-8c44-9b7b543d98c4/sold, https://alt.xyz/itm/dbbe56a3-a58c-4b97-9b1c-2dae5a7fa6f7/sold
