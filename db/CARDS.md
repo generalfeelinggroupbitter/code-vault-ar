@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583430 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583487 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122313,10 +122313,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-20 at $86
 
 ## 2018 Pokémon Bandai Carddass Quest Collection Stickers Japanese Mewtwo #150
-`mewtwo-japanese-bandai-carddass-quest-collection-stickers-150` · checked 2026-12-24 · https://alt.xyz/itm/5fd24e8a-84b0-4e41-8b6d-4d51cee06f42/sold
+`mewtwo-japanese-bandai-carddass-quest-collection-stickers-150` · checked 2026-12-25 · https://alt.xyz/itm/5fd24e8a-84b0-4e41-8b6d-4d51cee06f42/sold, https://alt.xyz/itm/62b7c0cd-a151-4e46-a8f5-5e0f1b17e0a9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $2,350
+- **PSA 10**: 8 sales, newest 2026-11-18 at $2,350
+- **PSA 9**: 2 sales, newest 2026-09-25 at $610
 - **PSA 8**: 1 sale, newest 2026-10-20 at $491
+- **PSA 6**: 1 sale, newest 2023-12-30 at $20
 
 ## 2018 Pokémon Black Star Promos Sun and Moon Dragon Majesty Super Premium Collection Dragonite Gx #SM156
 `dragonite-gx-star-promo-sm156` · checked 2026-12-24 · https://alt.xyz/itm/cedda802-26b3-4a4b-88d3-a10d968c8b16/sold
@@ -124135,12 +124137,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-21 at $70
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Typhlosion #42
-`typhlosion-lost-thunder-holo-42` · checked 2026-12-24 · https://alt.xyz/itm/86dcf15d-5aa6-401d-858d-a14a463d2190/sold
+`typhlosion-lost-thunder-holo-42` · checked 2026-12-25 · https://alt.xyz/itm/86dcf15d-5aa6-401d-858d-a14a463d2190/sold, https://alt.xyz/itm/c01b36be-ac5d-4c13-ac6f-a7049c717591/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $2,400
-- **PSA 9**: 1 sale, newest 2026-11-08 at $58
+- **PSA 10**: 14 sales, newest 2026-11-22 at $2,400
+- **PSA 9**: 15 sales, newest 2026-11-08 at $58
+- **PSA 8**: 13 sales, newest 2026-11-08 at $34
+- **PSA 7**: 2 sales, newest 2026-10-07 at $15
 - **CGC 10**: 1 sale, newest 2026-11-18 at $60
 - **CGC 9**: 1 sale, newest 2026-11-13 at $71
+- **CGC 8.5**: 2 sales, newest 2026-06-01 at $63
+- **CGC 8**: 1 sale, newest 2026-11-05 at $16
+- **CGC 6.5**: 1 sale, newest 2025-01-10 at $7
+- **CGC 7.5**: 1 sale, newest 2025-07-27 at $8
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $12
+- **PSA 8.5**: 1 sale, newest 2025-07-27 at $7
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Lugia Gx #159
 `lugia-gx-lost-thunder-159` · checked 2026-12-25 · https://alt.xyz/itm/fbe019cf-58e5-4e3e-accf-8bb7c5f5ee3a/sold, https://alt.xyz/itm/00fcce7f-4a3b-4231-b155-89c7c2682931/sold

@@ -14139,3 +14139,5 @@ pretend-boss-pikachu-japanese-196 | ONEREAD-DONE | 2026-12-25 | replaced 20 sale
 gardevoir-lost-thunder-holo-141 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 17 grades
 lugia-gx-lost-thunder-159 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 28 grades
 suicune-star-promo-prerelease-sm149 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades
+typhlosion-lost-thunder-holo-42 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 22 grades
+mewtwo-japanese-bandai-carddass-quest-collection-stickers-150 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 7 grades
