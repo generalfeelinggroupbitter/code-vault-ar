@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 608421 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 608608 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131278,19 +131278,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-06 at $184
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Blastoise/Piplup Gx #215
-`blastoise-piplup-gx-cosmic-eclipse-215` · checked 2026-12-24 · https://alt.xyz/itm/693c3b90-2712-4cac-9271-19696c4560c1/sold
+`blastoise-piplup-gx-cosmic-eclipse-215` · checked 2026-12-25 · https://alt.xyz/itm/693c3b90-2712-4cac-9271-19696c4560c1/sold, https://alt.xyz/itm/cd26a351-7d5b-4c2d-8c30-dae0889f6a01/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $2,300
-- **PSA 9**: 16 sales, newest 2026-12-22 at $500
-- **PSA 8**: 6 sales, newest 2026-11-25 at $410
-- **PSA 7**: 2 sales, newest 2026-12-08 at $420
-- **PSA 6**: 2 sales, newest 2026-12-19 at $281
-- **PSA 5**: 1 sale, newest 2026-10-17 at $305
-- **PSA 1**: 1 sale, newest 2026-12-23 at $310
-- **CGC 9.5**: 2 sales, newest 2026-10-11 at $456
-- **CGC 9**: 4 sales, newest 2026-11-27 at $380
-- **CGC 8.5**: 2 sales, newest 2026-12-20 at $348
-- **CGC 8**: 1 sale, newest 2026-11-08 at $276
+- **PSA 10**: 15 sales, newest 2026-12-23 at $3,000
+- **PSA 9**: 14 sales, newest 2026-12-22 at $520
+- **PSA 8**: 15 sales, newest 2026-11-25 at $410
+- **PSA 7**: 14 sales, newest 2026-12-08 at $420
+- **PSA 6**: 3 sales, newest 2026-12-19 at $281
+- **PSA 5**: 7 sales, newest 2026-10-17 at $305
+- **PSA 2**: 2 sales, newest 2026-06-23 at $225
+- **PSA 1**: 3 sales, newest 2026-12-23 at $310
+- **CGC 10**: 14 sales, newest 2026-08-04 at $900
+- **CGC 9.5**: 12 sales, newest 2026-10-11 at $456
+- **CGC 9**: 15 sales, newest 2026-11-27 at $380
+- **CGC 8.5**: 12 sales, newest 2026-12-20 at $348
+- **CGC 8**: 5 sales, newest 2026-11-08 at $276
+- **CGC 7**: 1 sale, newest 2025-06-14 at $160
+- **BGS 9.5**: 10 sales, newest 2026-06-03 at $576
+- **BGS 9**: 7 sales, newest 2026-08-01 at $450
+- **BGS 8.5**: 4 sales, newest 2025-07-18 at $320
+- **BGS 8**: 1 sale, newest 2024-04-16 at $77
+- **CGC 5**: 2 sales, newest 2026-05-30 at $220
+- **CGC 6.5**: 2 sales, newest 2026-06-02 at $137
+- **CGC 7.5**: 3 sales, newest 2026-04-12 at $360
+- **CGC Authentic**: 1 sale, newest 2025-07-20 at $396
+- **CGC Pristine 10**: 2 sales, newest 2025-10-26 at $1,481
+- **PSA 8.5**: 1 sale, newest 2026-01-10 at $257
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Blastoise/Piplup Gx #38
 `blastoise-piplup-gx-cosmic-eclipse-38` · checked 2026-12-24 · https://alt.xyz/itm/aff6061e-f79d-4dff-b958-5431615ce1c4/sold
@@ -133410,17 +133423,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-15 at $153
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Holo Snorlax #158
-`snorlax-unbroken-bonds-holo-158` · checked 2026-12-24 · https://alt.xyz/itm/04ff1a95-bb9a-487f-b80e-dc31d1a4d6f9/sold
+`snorlax-unbroken-bonds-holo-158` · checked 2026-12-25 · https://alt.xyz/itm/04ff1a95-bb9a-487f-b80e-dc31d1a4d6f9/sold, https://alt.xyz/itm/684e6dd2-c749-4f26-a4f5-0af1a2eeb3ae/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $3,450
-- **PSA 9**: 6 sales, newest 2026-11-20 at $338
-- **PSA 8**: 5 sales, newest 2026-11-25 at $145
-- **PSA 6**: 1 sale, newest 2026-10-23 at $166
-- **CGC 10**: 1 sale, newest 2026-10-09 at $525
-- **CGC 9.5**: 2 sales, newest 2026-12-20 at $168
-- **CGC 8.5**: 3 sales, newest 2026-12-13 at $138
+- **PSA 10**: 16 sales, newest 2026-11-01 at $3,450
+- **PSA 9**: 15 sales, newest 2026-11-20 at $338
+- **PSA 8**: 16 sales, newest 2026-11-25 at $145
+- **PSA 7**: 5 sales, newest 2026-11-21 at $112
+- **PSA 6**: 2 sales, newest 2026-10-23 at $166
+- **PSA 1**: 2 sales, newest 2026-07-23 at $160
+- **CGC 10**: 7 sales, newest 2026-10-09 at $525
+- **CGC 9.5**: 6 sales, newest 2026-12-20 at $168
+- **CGC 9**: 12 sales, newest 2026-10-05 at $122
+- **CGC 8.5**: 5 sales, newest 2026-12-13 at $141
 - **CGC 8**: 1 sale, newest 2026-10-16 at $150
-- **BGS 9**: 3 sales, newest 2026-12-17 at $255
+- **CGC 7**: 1 sale, newest 2026-11-10 at $86
+- **BGS 9.5**: 1 sale, newest 2026-08-13 at $1,000
+- **BGS 9**: 5 sales, newest 2026-12-17 at $255
+- **BGS 8.5**: 1 sale, newest 2026-01-29 at $35
+- **BGS 8**: 1 sale, newest 2026-12-14 at $91
+- **CGC 7.5**: 1 sale, newest 2026-08-25 at $80
+- **SGC 9**: 1 sale, newest 2024-08-14 at $3
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Holo Volcanion #25
 `volcanion-unbroken-bonds-holo-25` · checked 2026-12-24 · https://alt.xyz/itm/8efc0d3d-cf03-4bf8-8283-6f2eadc8199d/sold

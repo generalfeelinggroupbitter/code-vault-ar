@@ -14675,3 +14675,5 @@ pikachu-japanese-together-with-wind-promo-holo-369 | ONEREAD-DONE | 2026-12-25 |
 squirtle-team-up-reverse-holo-22 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
 charizard-team-up-relentless-flame-cracked-ice-holo-14 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 28 grades
 eevee-gx-star-promo-sm176 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
+snorlax-unbroken-bonds-holo-158 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 25 grades
+blastoise-piplup-gx-cosmic-eclipse-215 | ONEREAD-DONE | 2026-12-25 | replaced 53 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 34 grades
