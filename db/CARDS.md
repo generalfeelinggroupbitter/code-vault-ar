@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642408 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642508 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134660,9 +134660,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2023-06-08 at $8
 
 ## 2019 Pokémon Sun and Moon Japanese Alter Genesis Guzzlord/Naganadel Gx #102
-`guzzlord-naganadel-gx-japanese-102` · checked 2026-12-24 · https://alt.xyz/itm/eed394a9-5492-4d42-8d7a-942d05caf422/sold
+`guzzlord-naganadel-gx-japanese-102` · checked 2026-12-26 · https://alt.xyz/itm/eed394a9-5492-4d42-8d7a-942d05caf422/sold, https://alt.xyz/itm/62e0d1f2-966b-431c-8246-4027295abf93/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-04 at $174
+- **PSA 10**: 16 sales, newest 2026-12-04 at $174
+- **PSA 9**: 7 sales, newest 2026-11-03 at $87
+- **PSA 7**: 1 sale, newest 2026-05-27 at $47
+- **PSA 6**: 2 sales, newest 2026-05-17 at $35
+- **CGC 10**: 3 sales, newest 2025-04-06 at $28
+- **CGC 9**: 3 sales, newest 2026-06-16 at $66
+- **BGS 10**: 6 sales, newest 2025-12-28 at $161
+- **BGS 9.5**: 3 sales, newest 2023-06-25 at $60
+- **BGS 9**: 1 sale, newest 2026-04-12 at $51
+- **BGS Black Label 10**: 2 sales, newest 2025-03-27 at $550
+- **CGC Pristine 10**: 9 sales, newest 2026-08-09 at $160
 
 ## 2019 Pokémon Sun and Moon Japanese Dream League Booster Box Purchase Campaign Clefairy #381SMP
 `clefairy-japanese-381` · checked 2026-12-25 · https://alt.xyz/itm/9620c84a-807b-4471-a9d1-cdbe5d7041b4/sold, https://alt.xyz/itm/b103290b-be11-4949-8876-3f09748008ee/sold
@@ -136671,9 +136681,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2025-06-04 at $380
 
 ## 2019 Pokémon Sun and Moon Team Up Mr. Mime Gx #67
-`mr-mime-gx-team-up-67` · checked 2026-12-24 · https://alt.xyz/itm/89481f57-3d2a-4b93-bce9-fcf13e92124f/sold
+`mr-mime-gx-team-up-67` · checked 2026-12-26 · https://alt.xyz/itm/89481f57-3d2a-4b93-bce9-fcf13e92124f/sold, https://alt.xyz/itm/0cbb0029-18a2-4347-9bb7-926da6532b73/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $140
+- **PSA 10**: 15 sales, newest 2026-12-17 at $116
+- **PSA 9**: 16 sales, newest 2026-10-21 at $31
+- **PSA 8**: 14 sales, newest 2026-03-13 at $20
+- **CGC 10**: 2 sales, newest 2025-12-18 at $28
+- **CGC 9**: 4 sales, newest 2026-12-20 at $19
+- **CGC 8.5**: 1 sale, newest 2026-05-31 at $10
+- **BGS 9.5**: 1 sale, newest 2022-10-02 at $76
+- **CGC 7.5**: 1 sale, newest 2025-06-13 at $12
 
 ## 2019 Pokémon Sun and Moon Team Up Pikachu/Zekrom Gx #162
 `pikachu-zekrom-gx-team-up-162` · checked 2026-12-25 · https://alt.xyz/itm/e5111d35-7ca2-47e4-bc6f-c7c0641e692e/sold, https://alt.xyz/itm/22bebb02-36bc-4381-9421-5167574846bc/sold
