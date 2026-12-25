@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 604155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 604530 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130633,12 +130633,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-18 at $136
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Elite Trainer Box Articuno/Moltres/Zapdos Gx
-`articuno-moltres-zapdos-gx-star-hidden-fates-promo` · checked 2026-12-24 · https://alt.xyz/itm/e7fea0e1-6c44-433a-9225-1d0c126d20e4/sold
+`articuno-moltres-zapdos-gx-star-hidden-fates-promo` · checked 2026-12-25 · https://alt.xyz/itm/e7fea0e1-6c44-433a-9225-1d0c126d20e4/sold, https://alt.xyz/itm/fb1fbe9e-d397-4bfa-8b8e-b9e7f481c767/sold
 
-- **BGS 10**: 1 sale, newest 2026-11-09 at $760
-- **BGS 9.5**: 2 sales, newest 2026-11-08 at $210
-- **BGS 9**: 1 sale, newest 2026-11-23 at $140
-- **BBlack Label 10**: 1 sale, newest 2026-11-12 at $27,132
+- **PSA 10**: 15 sales, newest 2026-12-23 at $376
+- **PSA 9**: 14 sales, newest 2026-12-24 at $123
+- **PSA 8**: 16 sales, newest 2026-12-20 at $99
+- **PSA 7**: 16 sales, newest 2026-11-21 at $92
+- **PSA 6**: 15 sales, newest 2026-12-13 at $95
+- **PSA 5**: 15 sales, newest 2026-09-04 at $143
+- **PSA 4**: 15 sales, newest 2026-12-03 at $90
+- **PSA 3**: 4 sales, newest 2026-05-23 at $131
+- **PSA 1**: 4 sales, newest 2026-05-10 at $171
+- **CGC 10**: 10 sales, newest 2026-12-23 at $219
+- **CGC 9.5**: 14 sales, newest 2026-12-09 at $136
+- **CGC 9**: 16 sales, newest 2026-12-20 at $125
+- **CGC 8.5**: 16 sales, newest 2026-12-20 at $94
+- **CGC 8**: 16 sales, newest 2026-12-11 at $121
+- **CGC 7**: 7 sales, newest 2026-09-13 at $126
+- **BGS 10**: 15 sales, newest 2026-11-19 at $504
+- **BGS 9.5**: 16 sales, newest 2026-12-05 at $205
+- **BGS 9**: 16 sales, newest 2026-12-17 at $118
+- **BGS 8.5**: 11 sales, newest 2025-12-28 at $85
+- **BGS 8**: 4 sales, newest 2024-04-05 at $20
+- **BGS 7**: 2 sales, newest 2024-02-16 at $7
+- **BGS Authentic**: 1 sale, newest 2026-06-06 at $149
+- **CGC 4.5**: 3 sales, newest 2026-05-31 at $91
+- **CGC 5**: 3 sales, newest 2026-04-02 at $60
+- **CGC 5.5**: 4 sales, newest 2026-04-06 at $70
+- **CGC 6**: 4 sales, newest 2026-02-09 at $58
+- **CGC 6.5**: 6 sales, newest 2026-08-17 at $150
+- **CGC 7.5**: 14 sales, newest 2026-11-08 at $98
+- **CGC Authentic**: 8 sales, newest 2026-12-06 at $138
+- **CGC Pristine 10**: 15 sales, newest 2026-12-21 at $338
+- **Factory Sealed**: 11 sales, newest 2026-12-05 at $115
+- **PSA Authentic**: 2 sales, newest 2026-09-09 at $190
+- **SGC 10**: 16 sales, newest 2025-09-17 at $235
+- **SGC 8.5**: 4 sales, newest 2025-12-05 at $70
+- **SGC 9**: 10 sales, newest 2025-10-24 at $85
+- **SGC 9.5**: 16 sales, newest 2025-05-31 at $70
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Elite Trainer Box Articuno/Moltres/Zapdos Gx #SM210
 `articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210` · checked 2026-12-24 · https://alt.xyz/itm/87f9174a-28fd-4fec-bf90-b64207ab7546/sold
@@ -131990,9 +132022,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-22 at $169
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Mewtwo Hr Competition Mewtwo Gx #364/SM-P
-`mewtwo-gx-japanese-promo-364` · checked 2026-12-24 · https://alt.xyz/itm/4ebf2748-1c59-4dca-81c6-302a4d3bde47/sold
+`mewtwo-gx-japanese-promo-364` · checked 2026-12-25 · https://alt.xyz/itm/4ebf2748-1c59-4dca-81c6-302a4d3bde47/sold, https://alt.xyz/itm/edda7411-e5ea-4168-8c25-6018b405c320/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-26 at $30,600
+- **PSA 10**: 9 sales, newest 2026-11-26 at $30,600
+- **PSA 9**: 1 sale, newest 2026-08-27 at $9,120
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Mewtwo Strikes Back Evolution Armored Mewtwo #365
 `armored-mewtwo-japanese-promo-365` · checked 2026-12-24 · https://alt.xyz/itm/6e4a4b4d-e274-403c-a69c-7098eb09901e/sold

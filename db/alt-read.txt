@@ -14620,3 +14620,5 @@ latias-latios-gx-team-up-170 | ONEREAD-DONE | 2026-12-25 | replaced 92 sales (la
 mew-mewtwo-gx-star-promo-sm191 | ONEREAD-DONE | 2026-12-25 | replaced 97 sales (last 12 months + Alt's span per grade) with 285 from Alt; pop 48 grades
 magikarp-wailord-gx-star-promo-sm166 | ONEREAD-DONE | 2026-12-25 | replaced 43 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 37 grades
 lillie-japanese-promo-397 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 10 grades
+mewtwo-gx-japanese-promo-364 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 6 grades
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 374 from Alt; pop 40 grades

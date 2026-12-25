@@ -3957,3 +3957,12 @@ magikarp-wailord-gx-star-promo-sm166 | BGS 9 | $20 | 2023-04-30 | Alt-reported P
 magikarp-wailord-gx-star-promo-sm166 | BGS 9 | $19 | 2023-04-30 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $990 | OPEN
 magikarp-wailord-gx-star-promo-sm166 | PSA 10 | $288 | 2022-08-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $37,210 | OPEN
 lillie-japanese-promo-397 | PSA 9 | $750 | 2023-06-08 | Alt-reported eBay (auction) | grade median $7,877 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | PSA 1 | $35 | 2025-05-04 | Alt-reported eBay (auction) | grade median $160 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | CGC 7 | $15 | 2024-09-30 | Alt-reported eBay (best offer) | grade median $67 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | CGC 6.5 | $8 | 2024-07-27 | Alt-reported eBay (auction) | grade median $46 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | CGC 7 | $15 | 2024-06-03 | Alt-reported eBay (auction) | grade median $67 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | CGC 6.5 | $8 | 2024-06-03 | Alt-reported eBay (auction) | grade median $46 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | BGS 10 | $81 | 2024-02-16 | Alt-reported eBay (auction) | grade median $330 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | SGC 8.5 | $7 | 2024-02-16 | Alt-reported eBay (auction) | grade median $42 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | BGS 10 | $80 | 2024-01-31 | Alt-reported eBay (best offer) | grade median $330 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo | BGS 8.5 | $1 | 2022-06-19 | Alt-reported eBay (auction) | grade median $25 | OPEN
