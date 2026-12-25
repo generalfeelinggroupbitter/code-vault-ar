@@ -14969,3 +14969,5 @@ arceus-dialga-palkia-gx-cosmic-eclipse-156 | ONEREAD-DONE | 2026-12-25 | replace
 sylveon-gx-panini-certified-323 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 9 grades
 lucario-v-japanese-sword-shield-promo-304 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 13 grades
 charizard-gx-reshiram-japanese-double-blaze-hyper-108 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 18 grades
+greens-exploration-japanese-full-metal-wall-61 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 25 grades
+volcarona-gx-cosmic-eclipse-252 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 20 grades

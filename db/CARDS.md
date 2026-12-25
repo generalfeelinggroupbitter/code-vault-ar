@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 630132 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 630230 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132747,9 +132747,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 15 sales, newest 2026-12-18 at $300
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Volcarona Gx #252
-`volcarona-gx-cosmic-eclipse-252` · checked 2026-12-24 · https://alt.xyz/itm/f26d71c3-7918-4986-94c8-a3c96be7eaac/sold
+`volcarona-gx-cosmic-eclipse-252` · checked 2026-12-25 · https://alt.xyz/itm/f26d71c3-7918-4986-94c8-a3c96be7eaac/sold, https://alt.xyz/itm/7bf3c36b-a92c-4108-9c2a-e51d101311c9/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $198
+- **PSA 10**: 16 sales, newest 2026-12-20 at $198
+- **PSA 9**: 15 sales, newest 2026-10-12 at $53
+- **PSA 8**: 13 sales, newest 2026-06-24 at $17
+- **PSA 7**: 1 sale, newest 2026-04-16 at $25
+- **PSA 6**: 1 sale, newest 2024-04-17 at $23
+- **CGC 10**: 1 sale, newest 2024-09-28 at $41
+- **CGC 9.5**: 1 sale, newest 2025-09-04 at $34
+- **CGC 9**: 3 sales, newest 2025-10-25 at $14
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $10
+- **BGS 9**: 1 sale, newest 2021-11-07 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $62
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Weavile #238
 `weavile-cosmic-eclipse-238` · checked 2026-12-24 · https://alt.xyz/itm/21823c80-1aa6-4111-8956-ba56748478cb/sold
@@ -133305,9 +133315,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-22 at $792
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Green's Exploration #61
-`greens-exploration-japanese-full-metal-wall-61` · checked 2026-12-24 · https://alt.xyz/itm/e4d086b8-34bf-4a70-b7c6-1f094c234956/sold
+`greens-exploration-japanese-full-metal-wall-61` · checked 2026-12-25 · https://alt.xyz/itm/e4d086b8-34bf-4a70-b7c6-1f094c234956/sold, https://alt.xyz/itm/da696cac-caf7-454f-bb94-7fd62f556e05/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $285
+- **PSA 10**: 13 sales, newest 2026-12-16 at $285
+- **PSA 9**: 16 sales, newest 2026-12-16 at $76
+- **PSA 8**: 11 sales, newest 2026-11-14 at $62
+- **PSA 7**: 1 sale, newest 2024-01-24 at $82
+- **CGC 10**: 3 sales, newest 2026-07-21 at $210
+- **CGC 9.5**: 1 sale, newest 2026-07-16 at $50
+- **CGC 9**: 1 sale, newest 2024-12-19 at $73
+- **BGS 10**: 3 sales, newest 2025-08-03 at $385
+- **BGS 9.5**: 1 sale, newest 2023-08-28 at $270
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $49
+- **CGC Pristine 10**: 2 sales, newest 2026-12-17 at $225
+- **SGC 10**: 1 sale, newest 2023-12-13 at $205
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Lucario/Melmetal Gx #59
 `lucario-melmetal-gx-japanese-full-metal-wall-59` · checked 2026-12-24 · https://alt.xyz/itm/40e5ff66-060b-4210-acf8-973a55950a8c/sold
