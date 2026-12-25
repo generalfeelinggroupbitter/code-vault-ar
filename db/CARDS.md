@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590943 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591037 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124795,10 +124795,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-31 at $715
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Genesect Gx #204
-`genesect-gx-lost-thunder-204` · checked 2026-12-24 · https://alt.xyz/itm/287ee447-b965-4465-94cb-932563b3073f/sold
+`genesect-gx-lost-thunder-204` · checked 2026-12-25 · https://alt.xyz/itm/287ee447-b965-4465-94cb-932563b3073f/sold, https://alt.xyz/itm/1e6ca0cf-3451-490d-acfb-d0908ffa2481/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-07 at $420
-- **PSA 9**: 2 sales, newest 2026-10-25 at $200
+- **PSA 10**: 16 sales, newest 2026-12-07 at $420
+- **PSA 9**: 15 sales, newest 2026-10-25 at $200
+- **PSA 8**: 10 sales, newest 2026-11-13 at $25
+- **PSA 7**: 1 sale, newest 2022-05-17 at $17
+- **PSA 6**: 1 sale, newest 2026-07-14 at $12
+- **CGC 10**: 2 sales, newest 2023-12-24 at $19
+- **CGC 9**: 1 sale, newest 2026-02-22 at $11
+- **CGC 8.5**: 1 sale, newest 2025-04-11 at $5
+- **CGC Pristine 10**: 3 sales, newest 2025-12-06 at $100
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Genesect Gx #224
 `genesect-gx-lost-thunder-224` · checked 2026-12-24 · https://alt.xyz/itm/f1c70f12-a63e-4203-a87f-a1de95acb804/sold
@@ -125306,11 +125313,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-04 at $264
 
 ## 2018 Pokémon Sun and Moon Prism Ultra Rare Dialga Gx #146
-`dialga-gx-prism-146` · checked 2026-12-24 · https://alt.xyz/itm/cd2eb53c-038d-434c-8bdd-c3cd3f3d24f3/sold
+`dialga-gx-prism-146` · checked 2026-12-25 · https://alt.xyz/itm/cd2eb53c-038d-434c-8bdd-c3cd3f3d24f3/sold, https://alt.xyz/itm/1a3855d0-194a-4df1-a5f9-f89c082172c6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-28 at $500
-- **PSA 9**: 6 sales, newest 2026-11-22 at $140
-- **CGC 10**: 4 sales, newest 2026-12-12 at $140
+- **PSA 10**: 15 sales, newest 2026-12-23 at $558
+- **PSA 9**: 16 sales, newest 2026-11-22 at $143
+- **PSA 8**: 8 sales, newest 2026-05-11 at $30
+- **PSA 7**: 3 sales, newest 2026-09-14 at $10
+- **CGC 10**: 8 sales, newest 2026-12-12 at $140
+- **CGC 9.5**: 2 sales, newest 2025-08-16 at $19
+- **CGC 9**: 7 sales, newest 2026-08-09 at $17
+- **CGC 8.5**: 3 sales, newest 2026-10-15 at $20
+- **CGC 7**: 2 sales, newest 2026-10-19 at $22
+- **BGS 9.5**: 1 sale, newest 2024-10-13 at $22
+- **BGS 7**: 1 sale, newest 2024-05-19 at $12
 
 ## 2018 Pokémon Sun and Moon Promo '19 Yellow A Hidden Fates Premium Collection Rayquaza Gx #177A
 `rayquaza-gx-promo-177` · checked 2026-12-25 · https://alt.xyz/itm/b06cb342-763e-485c-b312-5eabd6fc6f53/sold, https://alt.xyz/itm/f7417d70-e1ba-46fa-939f-4284a5164172/sold

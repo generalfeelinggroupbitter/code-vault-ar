@@ -14308,3 +14308,5 @@ lunala-gx-ultra-prism-172 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 
 lugia-gx-japanese-super-burst-impact-100 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 21 grades
 cubone-forbidden-light-holo-57 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 19 grades
 magcargo-gx-lost-thunder-218 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 19 grades
+dialga-gx-prism-146 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades
+genesect-gx-lost-thunder-204 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 17 grades
