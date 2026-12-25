@@ -15089,3 +15089,4 @@ detective-pikachu-japanese-reverse-holo-14 | ONEREAD-DONE | 2026-12-25 | replace
 articuno-moltres-zapdos-gx-japanese-tag-team-all-stars-102 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 206 from Alt; pop 30 grades
 rayquaza-japanese-sword-shield-v-starter-sets-purchase-campaign-promo-holo-3 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 25 grades
 rayquaza-ex-japanese-card-game-promo-19 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 16 grades
+hoopa-gx-team-up-96 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 24 grades

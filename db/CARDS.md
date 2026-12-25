@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 638721 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 638769 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -138883,9 +138883,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-02-08 at $84
 
 ## 2019 Team Up English Hoopa Gx #96
-`hoopa-gx-team-up-96` · checked 2026-12-24 · https://alt.xyz/itm/f445946a-4406-4d0d-8b61-6487baef6c14/sold
+`hoopa-gx-team-up-96` · checked 2026-12-25 · https://alt.xyz/itm/f445946a-4406-4d0d-8b61-6487baef6c14/sold, https://alt.xyz/itm/80e373a3-808c-4514-8b40-06c18d588cce/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-02 at $230
+- **PSA 10**: 16 sales, newest 2026-11-02 at $230
+- **PSA 9**: 16 sales, newest 2026-11-07 at $35
+- **PSA 8**: 7 sales, newest 2026-08-02 at $14
+- **PSA 7**: 1 sale, newest 2023-10-26 at $7
+- **PSA 5**: 1 sale, newest 2026-04-11 at $16
+- **CGC 10**: 5 sales, newest 2026-09-06 at $8
+- **CGC 9.5**: 2 sales, newest 2026-09-12 at $9
+- **CGC 8.5**: 2 sales, newest 2025-11-12 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-06-05 at $55
 
 ## 2019 Team Up English Incineroar Gx #167
 `incineroar-gx-team-up-167` · checked 2026-12-25 · https://alt.xyz/itm/180156b6-1679-4e93-9f28-5e6a0bc77dbc/sold, https://alt.xyz/itm/14d7833f-1b76-4237-89f0-c50e8bbc2b62/sold
