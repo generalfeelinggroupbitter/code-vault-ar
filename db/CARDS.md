@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586655 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586721 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123265,12 +123265,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-04 at $94
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Banette Gx #157
-`banette-gx-celestial-storm-157` · checked 2026-12-24 · https://alt.xyz/itm/f71f282f-aa3c-46cf-959a-0bba7139fbe2/sold
+`banette-gx-celestial-storm-157` · checked 2026-12-25 · https://alt.xyz/itm/f71f282f-aa3c-46cf-959a-0bba7139fbe2/sold, https://alt.xyz/itm/2e14108b-7e18-4f78-b365-1e9216ce6e3f/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-18 at $510
-- **PSA 9**: 2 sales, newest 2026-11-03 at $56
-- **PSA 8**: 1 sale, newest 2026-10-18 at $51
-- **CGC 10**: 2 sales, newest 2026-12-07 at $142
+- **PSA 10**: 15 sales, newest 2026-12-18 at $510
+- **PSA 9**: 15 sales, newest 2026-11-03 at $56
+- **PSA 8**: 4 sales, newest 2026-10-18 at $51
+- **CGC 10**: 4 sales, newest 2026-12-07 at $142
+- **CGC 8.5**: 1 sale, newest 2025-07-11 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-03-22 at $53
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Banette Gx #174
 `banette-gx-celestial-storm-174` · checked 2026-12-25 · https://alt.xyz/itm/d21667f4-2149-499c-9366-ebf0b895b588/sold, https://alt.xyz/itm/fe45f818-3e35-4a2e-82f2-e850f9e65204/sold
@@ -124738,11 +124740,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-25 at $165
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Shuckle Gx #195
-`shuckle-gx-lost-thunder-195` · checked 2026-12-24 · https://alt.xyz/itm/7b34dbfb-2977-4ccc-ad5c-cc62bb96448c/sold
+`shuckle-gx-lost-thunder-195` · checked 2026-12-25 · https://alt.xyz/itm/7b34dbfb-2977-4ccc-ad5c-cc62bb96448c/sold, https://alt.xyz/itm/0b4e77b4-0145-49c2-a5f9-845101ec104c/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $900
-- **PSA 9**: 3 sales, newest 2026-11-29 at $56
+- **PSA 10**: 16 sales, newest 2026-10-25 at $900
+- **PSA 9**: 16 sales, newest 2026-11-29 at $56
+- **PSA 8**: 5 sales, newest 2024-11-26 at $29
+- **PSA 6**: 1 sale, newest 2026-07-14 at $18
+- **CGC 10**: 4 sales, newest 2026-03-01 at $26
 - **CGC 9.5**: 1 sale, newest 2026-12-02 at $75
+- **CGC 8**: 1 sale, newest 2024-07-12 at $10
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Shuckle Gx #215
 `shuckle-gx-lost-thunder-215` · checked 2026-12-24 · https://alt.xyz/itm/f9fa4ea1-12d5-446a-a108-3b32a36ea88f/sold

@@ -14209,3 +14209,5 @@ dragonite-gx-dragon-majesty-37 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (
 cynthia-ultra-prism-148 | ONEREAD-DONE | 2026-12-25 | replaced 38 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 30 grades
 sigilyph-gx-lost-thunder-222 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 17 grades
 ultra-necrozma-gx-dragon-majesty-holo-78 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
+shuckle-gx-lost-thunder-195 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 15 grades
+banette-gx-celestial-storm-157 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
