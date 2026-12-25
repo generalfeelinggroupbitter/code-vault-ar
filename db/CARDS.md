@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602168 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602273 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125329,9 +125329,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-04 at $110
 
 ## 2018 Pokémon Sun and Moon Japanese Eevee Gx Starter Set Vaporeon Gx #7
-`vaporeon-gx-japanese-7` · checked 2026-12-24 · https://alt.xyz/itm/8b66c8eb-af26-4ac3-b532-50af5e5cdc77/sold
+`vaporeon-gx-japanese-7` · checked 2026-12-25 · https://alt.xyz/itm/8b66c8eb-af26-4ac3-b532-50af5e5cdc77/sold, https://alt.xyz/itm/3e6ea01b-c589-44c1-bfca-67950ae460bc/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-14 at $80
+- **PSA 10**: 14 sales, newest 2026-12-14 at $80
+- **PSA 9**: 16 sales, newest 2026-12-19 at $14
+- **PSA 8**: 7 sales, newest 2026-03-26 at $11
+- **PSA 7**: 3 sales, newest 2026-04-23 at $10
+- **PSA 6**: 1 sale, newest 2025-10-07 at $20
+- **CGC 10**: 16 sales, newest 2026-10-25 at $14
+- **CGC 9.5**: 4 sales, newest 2026-05-24 at $17
+- **CGC 9**: 8 sales, newest 2026-11-06 at $18
+- **BGS 10**: 2 sales, newest 2023-02-26 at $37
+- **BGS 9.5**: 6 sales, newest 2023-08-06 at $5
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $7
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-23 at $39
 
 ## 2018 Pokémon Sun and Moon Japanese Pokémon Card Friendly Shop Purchase Campaign Pikachu #249
 `pikachu-japanese-249` · checked 2026-12-25 · https://alt.xyz/itm/de958e28-b161-437d-85cb-752069f44125/sold, https://alt.xyz/itm/06857490-0c24-474d-ab55-074621227a0e/sold
@@ -129006,9 +129018,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-11 at $21
 
 ## 2018 Ultra Pokémon Gx Shiny Ralts #194
-`ralts-ultra-194` · checked 2026-12-24 · https://alt.xyz/itm/f6e6bc6d-88b9-4c3c-a836-b34033e093ee/sold
+`ralts-ultra-194` · checked 2026-12-25 · https://alt.xyz/itm/f6e6bc6d-88b9-4c3c-a836-b34033e093ee/sold, https://alt.xyz/itm/f5c75b33-31b8-4297-bd88-6604923c04cd/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-23 at $89
+- **PSA 10**: 14 sales, newest 2026-12-18 at $90
+- **PSA 9**: 3 sales, newest 2026-03-01 at $27
+- **CGC 10**: 1 sale, newest 2026-09-11 at $63
+- **CGC 9.5**: 1 sale, newest 2024-12-28 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $38
 
 ## 2018 Ultra Pokémon Gx Shiny Reshiram #17
 `reshiram-ultra-17` · checked 2026-12-25 · https://alt.xyz/itm/e6184b90-0d49-4911-b886-fd294de7a214/sold, https://alt.xyz/itm/609d47cd-7267-497d-97a2-03ca6db782c1/sold, https://alt.xyz/itm/8e14cfaf-5458-4c05-9a53-a91cc0d879a2/sold
