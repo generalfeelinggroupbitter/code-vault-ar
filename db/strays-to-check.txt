@@ -4274,3 +4274,8 @@ alolan-raichu-raichu-gx-unified-minds-54 | BGS 9.5 | $16 | 2023-01-15 | Alt-repo
 weavile-cosmic-eclipse-238 | CGC 9 | $2 | 2024-10-06 | Alt-reported eBay (auction) | grade median $14 | OPEN
 weavile-cosmic-eclipse-238 | BGS 9.5 | $6 | 2022-06-14 | Alt-reported eBay (auction) | grade median $30 | OPEN
 lucario-melmetal-gx-unbroken-bonds-224 | CGC 9 | $11 | 2023-10-24 | Alt-reported eBay (auction) | grade median $45 | OPEN
+charizard-gx-star-promo-sm211 | PSA 3 | $8 | 2022-08-02 | Alt-reported eBay (auction) | grade median $42 | OPEN
+charizard-gx-star-promo-sm211 | PSA 4 | $1 | 2022-05-17 | Alt-reported eBay (auction) | grade median $14 | OPEN
+treecko-japanese-tag-team-gx-all-stars-holo-8 | PSA 10 | $19 | 2025-03-06 | Alt-reported eBay (auction) | grade median $86 | OPEN
+treecko-japanese-tag-team-gx-all-stars-holo-8 | PSA 10 | $19 | 2024-07-16 | Alt-reported eBay (auction) | grade median $86 | OPEN
+treecko-japanese-tag-team-gx-all-stars-holo-8 | PSA 10 | $8 | 2024-06-09 | Alt-reported eBay (auction) | grade median $86 | OPEN

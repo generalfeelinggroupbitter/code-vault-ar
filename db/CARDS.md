@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 631062 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 631492 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131223,9 +131223,52 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 16 sales, newest 2025-05-31 at $70
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Tins Charizard Gx #SM211
-`charizard-gx-star-promo-sm211` · checked 2026-12-24 · https://alt.xyz/itm/ed8fa96c-c98a-4579-8213-443b3e59921f/sold
+`charizard-gx-star-promo-sm211` · checked 2026-12-25 · https://alt.xyz/itm/ed8fa96c-c98a-4579-8213-443b3e59921f/sold, https://alt.xyz/itm/1a44e1b6-4aa3-4af6-8d31-913834b2ed32/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $138
+- **PSA 10**: 16 sales, newest 2026-12-24 at $95
+- **PSA 9**: 15 sales, newest 2026-12-24 at $29
+- **PSA 8**: 14 sales, newest 2026-12-24 at $30
+- **PSA 7**: 15 sales, newest 2026-12-24 at $16
+- **PSA 6**: 15 sales, newest 2026-12-19 at $21
+- **PSA 5**: 15 sales, newest 2026-11-11 at $16
+- **PSA 4**: 16 sales, newest 2026-08-16 at $15
+- **PSA 3**: 3 sales, newest 2026-10-22 at $42
+- **PSA 2**: 1 sale, newest 2025-11-11 at $37
+- **PSA 1**: 1 sale, newest 2026-10-23 at $88
+- **CGC 10**: 12 sales, newest 2026-12-20 at $29
+- **CGC 9.5**: 16 sales, newest 2026-11-27 at $34
+- **CGC 9**: 16 sales, newest 2026-12-20 at $13
+- **CGC 8.5**: 16 sales, newest 2026-12-22 at $11
+- **CGC 8**: 16 sales, newest 2026-12-22 at $39
+- **CGC 7**: 15 sales, newest 2026-12-20 at $8
+- **BGS 10**: 16 sales, newest 2026-06-30 at $180
+- **BGS 9.5**: 15 sales, newest 2026-12-17 at $38
+- **BGS 9**: 15 sales, newest 2026-08-17 at $25
+- **BGS 8.5**: 16 sales, newest 2026-06-05 at $25
+- **BGS 8**: 12 sales, newest 2025-01-30 at $15
+- **BGS 4**: 1 sale, newest 2022-01-01 at $16
+- **BGS 6**: 3 sales, newest 2022-10-31 at $15
+- **BGS 6.5**: 1 sale, newest 2022-09-28 at $12
+- **BGS 7**: 1 sale, newest 2022-10-18 at $15
+- **BGS 7.5**: 6 sales, newest 2026-07-12 at $14
+- **BGS Authentic**: 2 sales, newest 2023-03-12 at $12
+- **BGS Black Label 10**: 3 sales, newest 2025-08-05 at $885
+- **CGC 3.5**: 1 sale, newest 2025-05-01 at $10
+- **CGC 5**: 5 sales, newest 2026-12-10 at $10
+- **CGC 5.5**: 1 sale, newest 2026-12-16 at $15
+- **CGC 6**: 8 sales, newest 2026-12-14 at $19
+- **CGC 6.5**: 12 sales, newest 2026-12-13 at $20
+- **CGC 7.5**: 15 sales, newest 2026-12-03 at $14
+- **CGC Authentic**: 4 sales, newest 2026-06-29 at $28
+- **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $107
+- **PSA 7.5**: 3 sales, newest 2025-09-26 at $39
+- **PSA 8.5**: 2 sales, newest 2025-07-16 at $20
+- **PSA Authentic**: 5 sales, newest 2026-04-03 at $250
+- **SGC 10**: 15 sales, newest 2026-11-15 at $70
+- **SGC 8**: 6 sales, newest 2025-07-01 at $11
+- **SGC 8.5**: 4 sales, newest 2026-01-29 at $20
+- **SGC 9**: 16 sales, newest 2026-01-27 at $15
+- **SGC 9.5**: 16 sales, newest 2026-12-23 at $54
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Tins Gyarados Gx #SM212
 `gyarados-gx-star-hidden-fates-tins-promo-sm212` · checked 2026-12-24 · https://alt.xyz/itm/23b8e0a6-1e9c-4a8e-b833-7e3108520e29/sold
@@ -134776,9 +134819,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-31 at $138
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mirror Holo Treecko #8
-`treecko-japanese-tag-team-gx-all-stars-holo-8` · checked 2026-12-24 · https://alt.xyz/itm/69f33214-2ae6-45f8-91a6-0ced73c38478/sold
+`treecko-japanese-tag-team-gx-all-stars-holo-8` · checked 2026-12-25 · https://alt.xyz/itm/69f33214-2ae6-45f8-91a6-0ced73c38478/sold, https://alt.xyz/itm/8b088594-b2ca-4353-b713-75ca9d1316f5/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $191
+- **PSA 10**: 16 sales, newest 2026-12-24 at $143
+- **PSA 9**: 1 sale, newest 2026-10-15 at $50
+- **CGC 10**: 7 sales, newest 2026-12-04 at $12
+- **CGC 9**: 1 sale, newest 2026-05-24 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $62
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Munchlax #114
 `munchlax-japanese-tag-team-gx-all-stars-114` · checked 2026-12-25 · https://alt.xyz/itm/96d1352d-0cb3-414c-9a0f-28df63dcc586/sold, https://alt.xyz/itm/3c082b32-79ed-4192-9b02-977e05b92309/sold

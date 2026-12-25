@@ -14983,3 +14983,5 @@ weavile-cosmic-eclipse-238 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last
 lucario-melmetal-gx-unbroken-bonds-224 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 23 grades
 alolan-exeggutor-rowlet-gx-japanese-sky-legend-56 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 21 grades
 machamp-marshadow-gx-japanese-double-blaze-101 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 18 grades
+charizard-gx-star-promo-sm211 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 422 from Alt; pop 48 grades
+treecko-japanese-tag-team-gx-all-stars-holo-8 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
