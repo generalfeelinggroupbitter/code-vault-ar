@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625579 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625638 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135821,10 +135821,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-07-30 at $75
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Raichu/Raichu Gx #220
-`alolan-raichu-raichu-gx-unified-minds-220` · checked 2026-12-24 · https://alt.xyz/itm/ebc589d7-45b9-4ce9-8dc5-ce1ab994859f/sold
+`alolan-raichu-raichu-gx-unified-minds-220` · checked 2026-12-25 · https://alt.xyz/itm/ebc589d7-45b9-4ce9-8dc5-ce1ab994859f/sold, https://alt.xyz/itm/f367b412-02e6-43a9-85a5-ceed4c1c56fb/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-23 at $405
-- **BGS 9.5**: 1 sale, newest 2026-10-30 at $175
+- **PSA 10**: 16 sales, newest 2026-12-23 at $405
+- **PSA 9**: 16 sales, newest 2026-12-22 at $95
+- **PSA 8**: 16 sales, newest 2026-08-18 at $43
+- **PSA 7**: 1 sale, newest 2026-06-15 at $40
+- **PSA 6**: 1 sale, newest 2025-12-10 at $30
+- **CGC 10**: 3 sales, newest 2026-07-29 at $110
+- **CGC 9.5**: 2 sales, newest 2025-11-23 at $32
+- **CGC 9**: 5 sales, newest 2026-10-01 at $74
+- **CGC 8.5**: 2 sales, newest 2026-06-08 at $70
+- **CGC 8**: 1 sale, newest 2026-10-04 at $40
+- **BGS 9.5**: 5 sales, newest 2026-11-22 at $79
+- **BGS 8.5**: 1 sale, newest 2025-08-30 at $46
+- **CGC Authentic**: 1 sale, newest 2025-07-27 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $252
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Raichu/Raichu Gx #54
 `alolan-raichu-raichu-gx-unified-minds-54` · checked 2026-12-24 · https://alt.xyz/itm/8bb236e0-7fd8-407e-b04e-5722b15c62eb/sold

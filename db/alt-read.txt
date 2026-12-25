@@ -14900,3 +14900,4 @@ garchomp-giratina-gx-unified-minds-228 | ONEREAD-DONE | 2026-12-25 | replaced 13
 venusaur-snivy-gx-cosmic-eclipse-210 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 24 grades
 jigglypuff-gx-mega-lopunny-cosmic-eclipse-165 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 2 from Alt
 mew-2019-world-championships-deck-mind-blown-76 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 4 grades
+alolan-raichu-raichu-gx-unified-minds-220 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 30 grades
