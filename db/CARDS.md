@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 617459 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 617575 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132585,9 +132585,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-22 at $450
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Arbok #27
-`arbok-hidden-fates-reverse-holo-27` · checked 2026-12-24 · https://alt.xyz/itm/db1138e3-3a41-4713-a5e6-b8ac303fb429/sold
+`arbok-hidden-fates-reverse-holo-27` · checked 2026-12-25 · https://alt.xyz/itm/db1138e3-3a41-4713-a5e6-b8ac303fb429/sold, https://alt.xyz/itm/4d6b83e2-83cc-4088-a746-7b96fcd08eaa/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $731
+- **PSA 10**: 16 sales, newest 2026-12-17 at $731
+- **PSA 9**: 15 sales, newest 2026-11-08 at $12
+- **PSA 8**: 4 sales, newest 2026-11-11 at $16
+- **PSA 7**: 1 sale, newest 2026-08-13 at $21
+- **CGC 10**: 4 sales, newest 2026-08-16 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-08-05 at $500
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Butterfree #3
 `butterfree-hidden-fates-reverse-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/34a6919c-235e-4edb-bfe7-7e36886afd2a/sold
@@ -132654,10 +132659,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-29 at $159
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Mew #32
-`mew-hidden-fates-reverse-holo-32` · checked 2026-12-24 · https://alt.xyz/itm/03db4672-951a-4956-8cea-75ed81903a07/sold
+`mew-hidden-fates-reverse-holo-32` · checked 2026-12-25 · https://alt.xyz/itm/03db4672-951a-4956-8cea-75ed81903a07/sold, https://alt.xyz/itm/3964565f-0ad0-4b7a-9b56-ffc79c9d73b5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $501
-- **PSA 9**: 2 sales, newest 2026-10-24 at $150
+- **PSA 10**: 15 sales, newest 2026-12-20 at $545
+- **PSA 9**: 15 sales, newest 2026-11-08 at $81
+- **PSA 8**: 16 sales, newest 2026-12-24 at $41
+- **PSA 7**: 3 sales, newest 2026-09-27 at $40
+- **PSA 6**: 1 sale, newest 2021-09-23 at $11
+- **CGC 10**: 12 sales, newest 2026-11-25 at $35
+- **CGC 9.5**: 5 sales, newest 2026-08-16 at $22
+- **CGC 9**: 14 sales, newest 2026-12-23 at $30
+- **CGC 8.5**: 5 sales, newest 2026-12-16 at $15
+- **CGC 8**: 1 sale, newest 2026-09-14 at $19
+- **BGS 10**: 3 sales, newest 2026-04-12 at $214
+- **BGS 9.5**: 1 sale, newest 2022-06-19 at $13
+- **BGS 9**: 1 sale, newest 2023-11-26 at $6
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $7
+- **CGC Pristine 10**: 1 sale, newest 2025-03-07 at $120
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Zapdos #24
 `zapdos-hidden-fates-reverse-holo-24` · checked 2026-12-24 · https://alt.xyz/itm/39af257b-1f5c-4a90-8277-70c6d3f9a40e/sold
