@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642508 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642622 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134764,9 +134764,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-04 at $2,325
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite Gx #103
-`dragonite-gx-japanese-miracle-twin-103` · checked 2026-12-24 · https://alt.xyz/itm/0cb8696b-ec69-4840-a591-639d94d5da07/sold
+`dragonite-gx-japanese-miracle-twin-103` · checked 2026-12-26 · https://alt.xyz/itm/0cb8696b-ec69-4840-a591-639d94d5da07/sold, https://alt.xyz/itm/297920a5-f3d2-43e5-965a-d1063ea1e440/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $150
+- **PSA 10**: 15 sales, newest 2026-12-12 at $128
+- **PSA 9**: 14 sales, newest 2026-12-17 at $48
+- **PSA 8**: 13 sales, newest 2026-08-07 at $15
+- **PSA 7**: 1 sale, newest 2021-12-28 at $21
+- **CGC 10**: 15 sales, newest 2026-12-11 at $38
+- **CGC 9.5**: 1 sale, newest 2024-11-03 at $40
+- **CGC 9**: 12 sales, newest 2026-10-04 at $14
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $22
+- **CGC 8**: 1 sale, newest 2026-12-06 at $14
+- **BGS 9.5**: 4 sales, newest 2025-05-02 at $20
+- **BGS 9**: 3 sales, newest 2026-05-03 at $32
+- **BGS 8**: 1 sale, newest 2025-05-18 at $13
+- **CGC Authentic**: 4 sales, newest 2026-11-22 at $14
+- **CGC Pristine 10**: 16 sales, newest 2026-07-25 at $142
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite Gx #112
 `dragonite-gx-japanese-miracle-twin-112` · checked 2026-12-25 · https://alt.xyz/itm/1649ccd3-6851-4123-81c6-71f765c34a1a/sold, https://alt.xyz/itm/c73d01b2-76be-4e89-ad20-62c36508714c/sold
@@ -138791,9 +138804,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-09 at $150
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Celebrations Prime Collection 25th Anniversary Jumbo Hydreigon C #SWSH138
-`hydreigon-c-sword-shield-star-celebrations-prime-collection-promo-swsh138` · checked 2026-12-24 · https://alt.xyz/itm/34487b3f-d618-4119-953c-1b4c16fc416f/sold
+`hydreigon-c-sword-shield-star-celebrations-prime-collection-promo-swsh138` · checked 2026-12-26 · https://alt.xyz/itm/34487b3f-d618-4119-953c-1b4c16fc416f/sold, https://alt.xyz/itm/ee3ea3cd-f66a-4ca1-878f-45ba9041028f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $170
+- **PSA 10**: 12 sales, newest 2026-11-29 at $170
+- **PSA 9**: 5 sales, newest 2026-11-26 at $35
+- **CGC 9.5**: 1 sale, newest 2026-02-08 at $25
+- **BGS 9.5**: 1 sale, newest 2024-08-14 at $30
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Darkness Ablaze Prerelease Kangaskhan #SWSH038
 `kangaskhan-sword-shield-star-darkness-ablaze-promo-prerelease-swsh038` · checked 2026-12-25 · https://alt.xyz/itm/75505747-5e68-4dd0-bdea-9c7d7c32fbea/sold, https://alt.xyz/itm/2383fd3c-172e-48ef-9183-39aa8c917253/sold

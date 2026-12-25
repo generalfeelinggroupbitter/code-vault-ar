@@ -15150,3 +15150,5 @@ jigglypuff-unbroken-bonds-reverse-holo-134 | ONEREAD-DONE | 2026-12-26 | replace
 snorlax-japanese-sword-shield-v-starter-set-grass-10 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
 mr-mime-gx-team-up-67 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
 guzzlord-naganadel-gx-japanese-102 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades
+dragonite-gx-japanese-miracle-twin-103 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 22 grades
+hydreigon-c-sword-shield-star-celebrations-prime-collection-promo-swsh138 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 9 grades
