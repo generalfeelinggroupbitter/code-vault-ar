@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595532 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595620 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123316,10 +123316,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 2 sales, newest 2023-01-15 at $40
 
 ## 2018 Pokémon Sm Black Star Promo Lost Thunder Prerelease-Staff Tapu Lele #SM152
-`tapu-lele-star-promo-staff-prerelease-sm152` · checked 2026-12-24 · https://alt.xyz/itm/cca36388-ac0f-4878-a789-1aa9896a14a8/sold
+`tapu-lele-star-promo-staff-prerelease-sm152` · checked 2026-12-25 · https://alt.xyz/itm/cca36388-ac0f-4878-a789-1aa9896a14a8/sold, https://alt.xyz/itm/037c50bd-6fff-49be-9bf7-bb9015c3700a/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-18 at $143
-- **PSA 8**: 1 sale, newest 2026-10-31 at $90
+- **PSA 9**: 12 sales, newest 2026-11-18 at $143
+- **PSA 8**: 8 sales, newest 2026-10-31 at $90
+- **PSA 7**: 2 sales, newest 2026-05-13 at $36
+- **CGC 9.5**: 1 sale, newest 2025-08-17 at $34
+- **CGC 9**: 1 sale, newest 2025-08-17 at $25
+- **CGC 8.5**: 3 sales, newest 2026-04-12 at $45
+- **CGC 8**: 2 sales, newest 2026-07-12 at $32
+- **CGC 7**: 1 sale, newest 2026-07-12 at $24
 
 ## 2018 Pokémon Sm Black Star Promo Ultra Prism Prerelease Lucario #SM95
 `lucario-star-promo-prerelease-sm95` · checked 2026-12-25 · https://alt.xyz/itm/72aa72d3-af1e-4055-bcc1-e7d032de0cff/sold, https://alt.xyz/itm/85674a42-e59a-462b-b516-c5ef05d3b748/sold
@@ -125013,9 +125019,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-07-02 at $408
 
 ## 2018 Pokémon Sun and Moon Japanese Ultra Shiny Gx Zekrom #37
-`zekrom-japanese-37` · checked 2026-12-24 · https://alt.xyz/itm/6a4ff6e3-9f18-42f1-85a1-6994075cdca9/sold
+`zekrom-japanese-37` · checked 2026-12-25 · https://alt.xyz/itm/6a4ff6e3-9f18-42f1-85a1-6994075cdca9/sold, https://alt.xyz/itm/d113d98b-11ae-415d-b718-33509375ec65/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $250
+- **PSA 10**: 13 sales, newest 2026-10-23 at $51
+- **PSA 9**: 1 sale, newest 2026-04-11 at $9
+- **PSA 8**: 3 sales, newest 2026-08-22 at $10
+- **CGC 10**: 16 sales, newest 2026-09-24 at $11
+- **CGC 9.5**: 1 sale, newest 2026-07-31 at $15
+- **CGC 9**: 9 sales, newest 2026-08-20 at $6
+- **CGC 8.5**: 3 sales, newest 2025-09-18 at $12
+- **CGC 8**: 1 sale, newest 2025-08-10 at $12
+- **CGC 7**: 1 sale, newest 2026-08-04 at $1
+- **BGS 9.5**: 2 sales, newest 2026-02-26 at $19
+- **CGC 7.5**: 1 sale, newest 2026-12-08 at $4
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $7
+- **CGC Pristine 10**: 13 sales, newest 2026-12-06 at $35
 
 ## 2018 Pokémon Sun and Moon Japanese Zekrom Sr Competition Zekrom Gx #239SMP
 `zekrom-gx-japanese-239` · checked 2026-12-25 · https://alt.xyz/itm/417da34b-1df2-475e-95a6-d47b92093081/sold, https://alt.xyz/itm/e532003b-c3d5-46f5-8de1-9af2c43246f0/sold

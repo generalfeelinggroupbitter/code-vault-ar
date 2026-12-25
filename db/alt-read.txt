@@ -14413,3 +14413,5 @@ alolan-vulpix-ultra-22 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 m
 magikarp-wailord-gx-japanese-tag-bolt-19 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 27 grades
 xurkitree-gx-ultra-prism-160 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 17 grades
 dusk-mane-necrozma-gx-japanese-ultra-shiny-86 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 24 grades
+zekrom-japanese-37 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 17 grades
+tapu-lele-star-promo-staff-prerelease-sm152 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
