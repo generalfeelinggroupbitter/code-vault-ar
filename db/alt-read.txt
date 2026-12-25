@@ -14743,3 +14743,5 @@ amoonguss-star-promo-staff-prerelease-sm202 | ONEREAD-DONE | 2026-12-25 | replac
 celebi-venusaur-gx-star-tag-team-tins-promo-sm167 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + Alt's span per grade) with 202 from Alt; pop 42 grades
 sylveon-cosmic-eclipse-reverse-holo-155 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
 gengar-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 166 from Alt; pop 23 grades
+latios-gx-unified-minds-243 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 29 grades
+piplup-cosmic-eclipse-239 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 212 from Alt; pop 33 grades

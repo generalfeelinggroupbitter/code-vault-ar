@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 614390 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 614625 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131905,13 +131905,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 14 sales, newest 2026-03-06 at $163
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Piplup #239
-`piplup-cosmic-eclipse-239` · checked 2026-12-24 · https://alt.xyz/itm/f4b18e41-df06-4bb6-85c5-e5dca8ab369a/sold
+`piplup-cosmic-eclipse-239` · checked 2026-12-25 · https://alt.xyz/itm/f4b18e41-df06-4bb6-85c5-e5dca8ab369a/sold, https://alt.xyz/itm/16ee7fda-6711-4b71-8199-410e68d5296b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $690
-- **PSA 9**: 1 sale, newest 2026-10-26 at $139
-- **CGC 10**: 6 sales, newest 2026-12-16 at $175
-- **CGC 9.5**: 1 sale, newest 2026-11-09 at $146
-- **BGS 9.5**: 1 sale, newest 2026-11-03 at $250
+- **PSA 10**: 14 sales, newest 2026-12-21 at $690
+- **PSA 9**: 13 sales, newest 2026-12-21 at $100
+- **PSA 8**: 16 sales, newest 2026-12-16 at $48
+- **PSA 7**: 16 sales, newest 2026-10-03 at $60
+- **PSA 6**: 9 sales, newest 2026-11-08 at $55
+- **PSA 5**: 4 sales, newest 2026-10-03 at $17
+- **PSA 4**: 1 sale, newest 2026-01-15 at $35
+- **PSA 1**: 3 sales, newest 2026-10-03 at $100
+- **CGC 10**: 16 sales, newest 2026-12-16 at $175
+- **CGC 9.5**: 13 sales, newest 2026-12-11 at $70
+- **CGC 9**: 15 sales, newest 2026-12-17 at $59
+- **CGC 8.5**: 15 sales, newest 2026-10-18 at $34
+- **CGC 8**: 4 sales, newest 2026-05-08 at $34
+- **CGC 7**: 1 sale, newest 2025-11-02 at $31
+- **BGS 9.5**: 7 sales, newest 2026-11-03 at $250
+- **BGS 9**: 8 sales, newest 2026-02-11 at $111
+- **BGS 8.5**: 4 sales, newest 2025-11-23 at $39
+- **CGC 6.5**: 1 sale, newest 2026-09-11 at $50
+- **CGC Authentic**: 10 sales, newest 2026-12-13 at $200
+- **CGC Pristine 10**: 10 sales, newest 2026-11-09 at $1,000
+- **PSA 7.5**: 1 sale, newest 2026-07-12 at $70
+- **PSA 8.5**: 5 sales, newest 2025-09-09 at $44
+- **PSA Authentic**: 13 sales, newest 2026-10-19 at $150
+- **SGC 10**: 5 sales, newest 2026-11-01 at $41
+- **SGC 9**: 1 sale, newest 2025-11-10 at $50
+- **SGC 9.5**: 5 sales, newest 2025-01-24 at $40
+- **TAG 9**: 2 sales, newest 2026-12-03 at $62
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Reshiram/Zekrom Gx #259
 `reshiram-zekrom-gx-cosmic-eclipse-259` · checked 2026-12-24 · https://alt.xyz/itm/7be8399b-3f2b-4cda-a08f-2facdaeac52a/sold
@@ -134674,12 +134696,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-20 at $300
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Latios Gx #243
-`latios-gx-unified-minds-243` · checked 2026-12-24 · https://alt.xyz/itm/17cd5657-64d0-4d48-a9aa-fe40fb1e43f8/sold
+`latios-gx-unified-minds-243` · checked 2026-12-25 · https://alt.xyz/itm/17cd5657-64d0-4d48-a9aa-fe40fb1e43f8/sold, https://alt.xyz/itm/7e117813-42ca-477e-ac0b-4e718f24bde0/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-18 at $701
-- **PSA 9**: 4 sales, newest 2026-12-09 at $300
-- **CGC 10**: 1 sale, newest 2026-10-13 at $320
+- **PSA 10**: 16 sales, newest 2026-12-18 at $701
+- **PSA 9**: 15 sales, newest 2026-12-09 at $300
+- **PSA 8**: 15 sales, newest 2026-10-16 at $60
+- **PSA 7**: 3 sales, newest 2026-08-01 at $43
+- **PSA 5**: 1 sale, newest 2022-03-28 at $12
+- **CGC 10**: 4 sales, newest 2026-10-13 at $320
+- **CGC 9**: 6 sales, newest 2026-10-13 at $130
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $49
+- **CGC 8**: 1 sale, newest 2026-10-06 at $46
 - **BGS 10**: 1 sale, newest 2026-11-04 at $1,425
+- **CGC 7.5**: 1 sale, newest 2026-12-13 at $37
+- **CGC Authentic**: 3 sales, newest 2025-06-29 at $22
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Mew/Mewtwo Gx #242
 `mew-mewtwo-gx-unified-minds-242` · checked 2026-12-25 · https://alt.xyz/itm/9ad1f9fe-9c8d-4b65-9320-d859395e61f5/sold, https://alt.xyz/itm/78da726b-f689-4eaf-8b1f-3c419c48a6ea/sold
