@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592068 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592154 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124385,9 +124385,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-27 at $120
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Volcanion #27
-`volcanion-japanese-forbidden-light-27` · checked 2026-12-24 · https://alt.xyz/itm/2dc6552b-763c-4216-a891-18d359a02b24/sold
+`volcanion-japanese-forbidden-light-27` · checked 2026-12-25 · https://alt.xyz/itm/2dc6552b-763c-4216-a891-18d359a02b24/sold, https://alt.xyz/itm/e07826e3-f552-4a2f-86b7-1d3921e95571/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $385
+- **PSA 10**: 9 sales, newest 2026-11-29 at $385
+- **CGC 10**: 2 sales, newest 2026-10-09 at $45
+- **CGC 9**: 1 sale, newest 2026-01-11 at $7
+- **BGS 9.5**: 1 sale, newest 2026-07-18 at $30
+- **CGC Pristine 10**: 4 sales, newest 2026-07-16 at $33
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Lucario Gx #122
 `lucario-gx-forbidden-light-122` · checked 2026-12-25 · https://alt.xyz/itm/7adf8ecd-8069-482f-a63c-bd409d18d39a/sold, https://alt.xyz/itm/c9de58ca-b470-4930-977f-f9944a2d7e41/sold
@@ -126998,14 +127002,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-14 at $100
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Espeon Gx #220
-`espeon-gx-japanese-ultra-shiny-220` · checked 2026-12-24 · https://alt.xyz/itm/6aa68f27-cc84-42ba-b915-5a299d236f0b/sold
+`espeon-gx-japanese-ultra-shiny-220` · checked 2026-12-25 · https://alt.xyz/itm/6aa68f27-cc84-42ba-b915-5a299d236f0b/sold, https://alt.xyz/itm/6d96502c-eb06-43d1-912b-72e131e90c14/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $230
-- **PSA 9**: 2 sales, newest 2026-11-18 at $71
-- **PSA 8**: 1 sale, newest 2026-11-04 at $89
-- **CGC 10**: 1 sale, newest 2026-12-12 at $82
-- **CGC 9.5**: 1 sale, newest 2026-11-05 at $133
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $58
+- **PSA 10**: 15 sales, newest 2026-12-23 at $280
+- **PSA 9**: 16 sales, newest 2026-11-21 at $48
+- **PSA 8**: 6 sales, newest 2026-11-04 at $89
+- **PSA 5**: 1 sale, newest 2024-11-15 at $13
+- **CGC 10**: 16 sales, newest 2026-12-12 at $82
+- **CGC 9.5**: 9 sales, newest 2026-11-05 at $133
+- **CGC 9**: 5 sales, newest 2025-04-27 at $46
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $58
+- **CGC 8**: 1 sale, newest 2025-02-17 at $33
+- **CGC 7**: 1 sale, newest 2025-02-18 at $39
+- **BGS 10**: 2 sales, newest 2025-08-10 at $238
+- **BGS 9.5**: 7 sales, newest 2026-05-30 at $91
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $62
+- **CGC Pristine 10**: 7 sales, newest 2026-05-29 at $950
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Gardevoir Gx #237
 `gardevoir-gx-japanese-ultra-shiny-237` · checked 2026-12-24 · https://alt.xyz/itm/bb87c36d-b313-4ca9-abd0-8cc6431270a3/sold
