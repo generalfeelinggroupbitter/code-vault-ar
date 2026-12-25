@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 612939 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 613115 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134343,15 +134343,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-07-29 at $330
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mew/Mewtwo Gx #222
-`mew-mewtwo-gx-unified-minds-222` · checked 2026-12-24 · https://alt.xyz/itm/d410ed5a-8f51-468a-a8db-4e4320d0c5d2/sold
+`mew-mewtwo-gx-unified-minds-222` · checked 2026-12-25 · https://alt.xyz/itm/d410ed5a-8f51-468a-a8db-4e4320d0c5d2/sold, https://alt.xyz/itm/75573a2e-6989-4405-82e9-6bfc1b327366/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-10 at $1,461
-- **PSA 9**: 15 sales, newest 2026-12-20 at $203
-- **PSA 7**: 1 sale, newest 2026-10-17 at $186
-- **CGC 10**: 2 sales, newest 2026-12-22 at $600
-- **CGC 9.5**: 2 sales, newest 2026-10-26 at $255
-- **CGC 9**: 1 sale, newest 2026-10-16 at $200
-- **CGC 8.5**: 2 sales, newest 2026-10-25 at $144
+- **PSA 10**: 16 sales, newest 2026-12-23 at $1,425
+- **PSA 9**: 14 sales, newest 2026-12-20 at $250
+- **PSA 8**: 16 sales, newest 2026-09-20 at $138
+- **PSA 7**: 5 sales, newest 2026-10-17 at $186
+- **PSA 6**: 3 sales, newest 2026-12-22 at $104
+- **PSA 4**: 1 sale, newest 2026-02-08 at $70
+- **PSA 3**: 1 sale, newest 2025-08-09 at $36
+- **CGC 10**: 13 sales, newest 2026-12-22 at $600
+- **CGC 9.5**: 6 sales, newest 2026-10-26 at $255
+- **CGC 9**: 12 sales, newest 2026-10-16 at $200
+- **CGC 8.5**: 9 sales, newest 2026-10-25 at $144
+- **CGC 8**: 3 sales, newest 2026-09-20 at $150
+- **CGC 7**: 2 sales, newest 2026-03-08 at $120
+- **BGS 9.5**: 2 sales, newest 2025-08-16 at $200
+- **BGS 9**: 4 sales, newest 2026-06-09 at $160
+- **BGS 8.5**: 3 sales, newest 2026-05-10 at $123
+- **CGC 7.5**: 1 sale, newest 2026-05-17 at $96
+- **CGC Pristine 10**: 1 sale, newest 2025-12-05 at $700
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mew/Mewtwo Gx #71
 `mew-mewtwo-gx-unified-minds-71` · checked 2026-12-24 · https://alt.xyz/itm/389e8e18-743f-47f6-bbb1-021de6663f7f/sold
@@ -134469,16 +134480,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-04 at $1,425
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Mew/Mewtwo Gx #242
-`mew-mewtwo-gx-unified-minds-242` · checked 2026-12-24 · https://alt.xyz/itm/9ad1f9fe-9c8d-4b65-9320-d859395e61f5/sold
+`mew-mewtwo-gx-unified-minds-242` · checked 2026-12-25 · https://alt.xyz/itm/9ad1f9fe-9c8d-4b65-9320-d859395e61f5/sold, https://alt.xyz/itm/78da726b-f689-4eaf-8b1f-3c419c48a6ea/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $1,227
-- **PSA 9**: 16 sales, newest 2026-12-18 at $400
-- **PSA 8**: 3 sales, newest 2026-11-09 at $285
-- **PSA 7**: 2 sales, newest 2026-11-13 at $283
-- **CGC 10**: 1 sale, newest 2026-09-26 at $625
-- **CGC 9**: 1 sale, newest 2026-12-05 at $323
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $310
-- **BGS 9.5**: 1 sale, newest 2026-11-29 at $652
+- **PSA 10**: 14 sales, newest 2026-12-21 at $1,227
+- **PSA 9**: 16 sales, newest 2026-12-24 at $470
+- **PSA 8**: 16 sales, newest 2026-11-09 at $350
+- **PSA 7**: 5 sales, newest 2026-11-13 at $293
+- **PSA 6**: 3 sales, newest 2025-02-02 at $119
+- **PSA 5**: 1 sale, newest 2022-02-01 at $60
+- **PSA 4**: 3 sales, newest 2026-05-11 at $173
+- **PSA 1**: 4 sales, newest 2026-09-17 at $339
+- **CGC 10**: 14 sales, newest 2026-09-26 at $625
+- **CGC 9.5**: 1 sale, newest 2023-11-12 at $130
+- **CGC 9**: 14 sales, newest 2026-12-05 at $323
+- **CGC 8.5**: 6 sales, newest 2026-11-02 at $310
+- **CGC 8**: 2 sales, newest 2025-10-19 at $250
+- **BGS 10**: 8 sales, newest 2026-08-27 at $1,741
+- **BGS 9.5**: 14 sales, newest 2026-11-29 at $652
+- **BGS 9**: 8 sales, newest 2026-07-02 at $271
+- **BGS 7.5**: 2 sales, newest 2021-10-04 at $95
+- **CGC 5.5**: 1 sale, newest 2025-11-08 at $125
+- **CGC 7.5**: 1 sale, newest 2025-08-17 at $128
+- **CGC Pristine 10**: 1 sale, newest 2025-11-02 at $725
+- **PSA 8.5**: 2 sales, newest 2026-05-27 at $280
+- **SGC 10**: 2 sales, newest 2022-04-24 at $164
+- **SGC 9**: 1 sale, newest 2025-03-16 at $180
 
 ## 2019 Pokémon Sun and Moon Unified Minds Ultra Rare Alolan Raichu Gx/Raichu #221
 `alolan-raichu-gx-raichu-unified-minds-221` · checked 2026-12-25 · https://alt.xyz/itm/0d237c26-7d87-494f-a794-57ec034342e2/sold, https://alt.xyz/itm/be08f365-5d66-4a00-b1ba-016517ad32e9/sold

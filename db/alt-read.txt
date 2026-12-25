@@ -14723,3 +14723,5 @@ charizard-reshiram-gx-japanese-tag-team-all-stars-16 | ONEREAD-DONE | 2026-12-25
 pikachu-star-eevee-gx-special-collection-promo-holo-sm234 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 29 grades
 pikachu-unbroken-bonds-reverse-holo-54 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 15 grades
 spare-card-japanese-old-maid | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 29 grades
+mew-mewtwo-gx-unified-minds-242 | ONEREAD-DONE | 2026-12-25 | replaced 41 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 33 grades
+mew-mewtwo-gx-unified-minds-222 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 32 grades

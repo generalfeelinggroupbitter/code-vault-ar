@@ -4135,3 +4135,5 @@ spare-card-japanese-old-maid | PSA 9 | $12 | 2026-10-25 | Alt-reported eBay (auc
 spare-card-japanese-old-maid | PSA 9 | $22 | 2026-10-21 | Alt-reported eBay (best offer) | grade median $128 | OPEN
 spare-card-japanese-old-maid | PSA 9 | $15 | 2026-09-04 | Alt-reported eBay (best offer) | grade median $128 | OPEN
 spare-card-japanese-old-maid | PSA 9 | $20 | 2026-05-06 | Alt-reported eBay (auction) | grade median $128 | OPEN
+mew-mewtwo-gx-unified-minds-242 | PSA 1 | $51 | 2025-11-01 | Alt-reported eBay (auction) | grade median $230 | OPEN
+mew-mewtwo-gx-unified-minds-242 | PSA 4 | $25 | 2023-02-18 | Alt-reported eBay (auction) | grade median $125 | OPEN
