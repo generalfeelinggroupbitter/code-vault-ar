@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598431 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598457 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127906,11 +127906,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-21 at $67
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Solgaleo Gx #249
-`solgaleo-gx-japanese-ultra-shiny-249` · checked 2026-12-24 · https://alt.xyz/itm/f670d8eb-e048-4b83-a890-8fb096a9dcb2/sold
+`solgaleo-gx-japanese-ultra-shiny-249` · checked 2026-12-25 · https://alt.xyz/itm/f670d8eb-e048-4b83-a890-8fb096a9dcb2/sold, https://alt.xyz/itm/49924f2f-c974-4400-a110-e3378f7c8e49/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-31 at $81
-- **PSA 9**: 1 sale, newest 2026-12-02 at $60
+- **PSA 10**: 14 sales, newest 2026-10-31 at $81
+- **PSA 9**: 12 sales, newest 2026-12-22 at $4
+- **CGC 9.5**: 2 sales, newest 2024-09-22 at $17
 - **BGS 10**: 1 sale, newest 2026-10-22 at $127
+- **BGS Black Label 10**: 1 sale, newest 2025-10-19 at $500
+- **CGC Pristine 10**: 1 sale, newest 2024-08-16 at $100
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Sylveon Gx #238
 `sylveon-gx-japanese-ultra-shiny-238` · checked 2026-12-25 · https://alt.xyz/itm/cfd4f360-af3d-4d73-b4b2-0ac1373296b1/sold, https://alt.xyz/itm/27172eef-98cc-4f13-acb4-0ae1ac941fd6/sold
