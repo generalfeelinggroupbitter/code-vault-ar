@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636427 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636464 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134484,9 +134484,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 4 sales, newest 2025-09-22 at $60
 
 ## 2019 Pokémon Sun and Moon Promo Indonesian Kfc Chaki Kids Meal Holo Mewtwo #184SMP
-`mewtwo-indonesian-promo-holo-184` · checked 2026-12-24 · https://alt.xyz/itm/2033028b-b3bd-4b41-b581-b87d8b6e5169/sold
+`mewtwo-indonesian-promo-holo-184` · checked 2026-12-25 · https://alt.xyz/itm/2033028b-b3bd-4b41-b581-b87d8b6e5169/sold, https://alt.xyz/itm/19ca2fb9-2226-44bc-8f40-3b9356c87b4f/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-16 at $188
+- **PSA 9**: 12 sales, newest 2026-12-16 at $58
+- **PSA 8**: 5 sales, newest 2026-09-20 at $65
+- **PSA 7**: 5 sales, newest 2026-10-29 at $32
+- **PSA 6**: 1 sale, newest 2026-10-07 at $35
+- **PSA 5**: 2 sales, newest 2026-11-01 at $30
+- **BGS 9.5**: 12 sales, newest 2026-11-30 at $38
 
 ## 2019 Pokémon Sun and Moon Promo Indonesian Tag Team Collection Set Booster Box Purchase Campaign Clefairy #178SMP
 `clefairy-indonesian-promo-178` · checked 2026-12-24 · https://alt.xyz/itm/76d03ba8-82f7-47af-b2e9-b021201b802c/sold

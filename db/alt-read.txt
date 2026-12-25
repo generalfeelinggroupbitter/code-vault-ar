@@ -15059,3 +15059,4 @@ detective-pikachu-japanese-promo-339 | ONEREAD-DONE | 2026-12-25 | replaced 16 s
 alolan-raichu-raichu-gx-japanese-enhanced-expansion-pack-gg-end-8 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 26 grades
 keldeo-gx-unified-minds-47 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
 zapdos-hidden-fates-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 21 grades
+mewtwo-indonesian-promo-holo-184 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 14 grades
