@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 624962 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625103 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134333,9 +134333,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-10 at $266
 
 ## 2019 Pokémon Sun and Moon Team Up Celebi/Venusaur Gx #1
-`celebi-venusaur-gx-team-up-1` · checked 2026-12-24 · https://alt.xyz/itm/9782042c-e36e-4362-b45e-b4d20d8642da/sold
+`celebi-venusaur-gx-team-up-1` · checked 2026-12-25 · https://alt.xyz/itm/9782042c-e36e-4362-b45e-b4d20d8642da/sold, https://alt.xyz/itm/f3f959a6-0c33-438a-8746-dbe110f85af4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $420
+- **PSA 10**: 15 sales, newest 2026-12-23 at $420
+- **PSA 9**: 13 sales, newest 2026-12-22 at $100
+- **PSA 8**: 16 sales, newest 2026-12-22 at $53
+- **PSA 7**: 5 sales, newest 2026-05-29 at $34
+- **PSA 6**: 7 sales, newest 2026-09-27 at $73
+- **PSA 5**: 2 sales, newest 2026-05-21 at $31
+- **CGC 10**: 15 sales, newest 2026-10-25 at $77
+- **CGC 9.5**: 8 sales, newest 2026-11-29 at $41
+- **CGC 9**: 16 sales, newest 2026-09-24 at $80
+- **CGC 8.5**: 6 sales, newest 2026-05-08 at $59
+- **CGC 8**: 3 sales, newest 2026-11-22 at $34
+- **CGC 7**: 1 sale, newest 2026-02-24 at $32
+- **BGS 9.5**: 3 sales, newest 2024-01-21 at $25
+- **BGS 9**: 4 sales, newest 2026-12-21 at $74
+- **BGS Authentic**: 1 sale, newest 2026-10-30 at $53
+- **CGC 6.5**: 2 sales, newest 2026-05-31 at $24
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $23
+- **CGC Authentic**: 1 sale, newest 2025-03-30 at $43
+- **CGC Pristine 10**: 8 sales, newest 2026-08-24 at $250
+- **PSA Authentic**: 2 sales, newest 2023-05-29 at $20
 
 ## 2019 Pokémon Sun and Moon Team Up Cobalion Gx #106
 `cobalion-gx-team-up-106` · checked 2026-12-24 · https://alt.xyz/itm/dfa274ba-d575-4689-9788-7e9edfbf04a2/sold
@@ -136678,9 +136697,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-02 at $230
 
 ## 2019 Team Up English Incineroar Gx #167
-`incineroar-gx-team-up-167` · checked 2026-12-24 · https://alt.xyz/itm/180156b6-1679-4e93-9f28-5e6a0bc77dbc/sold
+`incineroar-gx-team-up-167` · checked 2026-12-25 · https://alt.xyz/itm/180156b6-1679-4e93-9f28-5e6a0bc77dbc/sold, https://alt.xyz/itm/14d7833f-1b76-4237-89f0-c50e8bbc2b62/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-22 at $255
+- **PSA 10**: 16 sales, newest 2026-11-22 at $255
+- **PSA 9**: 12 sales, newest 2026-04-19 at $28
+- **PSA 8**: 3 sales, newest 2026-05-23 at $25
+- **PSA 7**: 1 sale, newest 2024-03-25 at $20
+- **CGC 10**: 1 sale, newest 2026-03-17 at $11
+- **CGC 9**: 1 sale, newest 2023-08-21 at $17
+- **CGC 8.5**: 1 sale, newest 2025-06-18 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-09-13 at $88
 
 ## 2019 Team Up English Incineroar Gx #97
 `incineroar-gx-team-up-97` · checked 2026-12-24 · https://alt.xyz/itm/32ab1958-2f17-4fdd-9e0c-6ed8980bc8b9/sold
