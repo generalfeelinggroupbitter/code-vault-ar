@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639297 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639353 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129807,9 +129807,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2023-09-15 at $250
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Psyduck #013
-`psyduck-japanese-card-game-family-card-game-13` · checked 2026-12-24 · https://alt.xyz/itm/2e4a04e7-b2c8-4cb2-8e27-ba3c08ccf761/sold
+`psyduck-japanese-card-game-family-card-game-13` · checked 2026-12-25 · https://alt.xyz/itm/2e4a04e7-b2c8-4cb2-8e27-ba3c08ccf761/sold, https://alt.xyz/itm/ce3c08f9-46af-48d0-a3cc-61a0a6399b0f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-28 at $180
+- **PSA 10**: 16 sales, newest 2026-12-20 at $115
+- **PSA 9**: 1 sale, newest 2023-09-19 at $10
+- **PSA 8**: 1 sale, newest 2026-07-12 at $16
+- **PSA 7**: 1 sale, newest 2026-11-15 at $11
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Darkrai #012
 `darkrai-japanese-card-game-extra-regulation-box-12` · checked 2026-12-24 · https://alt.xyz/itm/fdbac7db-70d6-4805-861a-b39f170fd137/sold
@@ -134838,9 +134841,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 5 sales, newest 2026-07-27 at $200
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Pokémon Card Friendly Shop Eevee #306SMP
-`eevee-japanese-promo-306` · checked 2026-12-24 · https://alt.xyz/itm/51037c5f-78f5-4aa3-b840-16bbb26b60b3/sold
+`eevee-japanese-promo-306` · checked 2026-12-25 · https://alt.xyz/itm/51037c5f-78f5-4aa3-b840-16bbb26b60b3/sold, https://alt.xyz/itm/a954db99-2df5-4fd6-a72e-f4040897fee7/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $138
+- **PSA 10**: 16 sales, newest 2026-12-22 at $100
+- **PSA 9**: 15 sales, newest 2026-12-03 at $36
+- **PSA 8**: 1 sale, newest 2021-10-16 at $10
+- **PSA 6**: 1 sale, newest 2023-09-03 at $10
+- **PSA 5**: 1 sale, newest 2025-05-04 at $10
+- **PSA 4**: 1 sale, newest 2026-07-16 at $34
+- **CGC 10**: 3 sales, newest 2026-07-03 at $76
+- **CGC 9**: 1 sale, newest 2023-11-25 at $12
+- **CGC 8**: 1 sale, newest 2026-07-12 at $14
+- **CGC 6.5**: 1 sale, newest 2024-02-18 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-02-23 at $135
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Pokémon Center Gardevoir #408SMP
 `gardevoir-japanese-promo-408` · checked 2026-12-25 · https://alt.xyz/itm/00147e68-0b7e-48a4-9206-25c56a3910ff/sold, https://alt.xyz/itm/7426ca2a-5491-47c0-ab48-c39837964329/sold

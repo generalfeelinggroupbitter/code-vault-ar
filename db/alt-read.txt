@@ -15098,3 +15098,5 @@ cobalion-gx-team-up-106 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 
 red-and-blue-japanese-alter-genesis-108 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 22 grades
 piplup-japanese-dream-league-52 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 25 grades
 eevee-japanese-371 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 10 grades
+eevee-japanese-promo-306 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
+psyduck-japanese-card-game-family-card-game-13 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
