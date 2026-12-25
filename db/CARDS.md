@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589619 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589697 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124363,11 +124363,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-09 at $100
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Yveltal Gx #124
-`yveltal-gx-forbidden-light-124` · checked 2026-12-24 · https://alt.xyz/itm/c9cf6017-c526-46f2-9a02-203bc947cf6f/sold
+`yveltal-gx-forbidden-light-124` · checked 2026-12-25 · https://alt.xyz/itm/c9cf6017-c526-46f2-9a02-203bc947cf6f/sold, https://alt.xyz/itm/9798a059-e63f-4391-a170-2ffb623cb187/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $641
-- **PSA 9**: 3 sales, newest 2026-11-25 at $76
+- **PSA 10**: 15 sales, newest 2026-11-08 at $641
+- **PSA 9**: 15 sales, newest 2026-11-25 at $76
+- **PSA 8**: 5 sales, newest 2026-10-30 at $40
+- **PSA 6**: 3 sales, newest 2025-03-07 at $11
+- **CGC 10**: 3 sales, newest 2026-07-19 at $90
+- **CGC 9**: 1 sale, newest 2025-05-15 at $28
+- **CGC 8.5**: 1 sale, newest 2025-03-15 at $30
+- **CGC 8**: 1 sale, newest 2026-06-28 at $13
 - **BGS 9**: 1 sale, newest 2026-10-11 at $63
+- **CGC Authentic**: 2 sales, newest 2026-07-26 at $14
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Yveltal Gx #137
 `yveltal-gx-forbidden-light-137` · checked 2026-12-25 · https://alt.xyz/itm/b0c2517f-8962-466d-9d60-9083a3ac96f6/sold, https://alt.xyz/itm/09669491-f1d7-4c91-8191-b7a13c4393ef/sold
@@ -127204,12 +127211,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-16 at $175
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Lillie #125a
-`lillie-ultra-125` · checked 2026-12-24 · https://alt.xyz/itm/95554dcb-1bbd-48c2-a45c-756aca27b3ba/sold, https://alt.xyz/itm/b48de771-2e25-4c21-8813-470787997bbe/sold
+`lillie-ultra-125` · checked 2026-12-25 · https://alt.xyz/itm/95554dcb-1bbd-48c2-a45c-756aca27b3ba/sold, https://alt.xyz/itm/b48de771-2e25-4c21-8813-470787997bbe/sold, https://alt.xyz/itm/5e1735af-67ff-4bad-89cf-d39cb047c1bd/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-27 at $640
-- **PSA 9**: 2 sales, newest 2026-10-04 at $156
+- **PSA 9**: 16 sales, newest 2026-10-04 at $156
+- **PSA 8**: 7 sales, newest 2026-06-28 at $80
+- **PSA 7**: 2 sales, newest 2025-03-31 at $60
 - **PSA 3**: 1 sale, newest 2026-11-14 at $95
-- **CGC 10**: 1 sale, newest 2026-11-01 at $350
+- **CGC 10**: 2 sales, newest 2026-11-01 at $350
+- **CGC 9**: 1 sale, newest 2025-09-29 at $44
+- **CGC 8.5**: 9 sales, newest 2026-06-21 at $75
+- **CGC 8**: 1 sale, newest 2024-02-27 at $14
+- **CGC Authentic**: 4 sales, newest 2026-10-21 at $75
+- **Factory Sealed**: 1 sale, newest 2026-10-19 at $800
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Lucario #67
 `lucario-ultra-67` · checked 2026-12-25 · https://alt.xyz/itm/104566ea-ed08-4d4d-b2c4-0b3e3974f279/sold, https://alt.xyz/itm/4b285d50-e54d-4880-8ecb-de11d07828ed/sold
