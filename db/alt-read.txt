@@ -14394,3 +14394,5 @@ alolan-vulpix-daiichi-pan-december-2018-promotion-293 | ONEREAD-DONE | 2026-12-2
 zekrom-gx-japanese-promo-238 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 16 grades
 underground-expedition-japanese-strength-expansion-pack-champion-road-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 12 grades
 articuno-gx-japanese-champion-road-14 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 15 grades
+torchic-japanese-champion-road-11 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 2 grades
+erikas-hospitality-japanese-tag-bolt-107 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 28 grades

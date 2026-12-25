@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594644 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594722 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123961,9 +123961,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-14 at $105
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Torchic #011
-`torchic-japanese-champion-road-11` · checked 2026-12-24 · https://alt.xyz/itm/5dba8067-5fd6-4b33-8d25-d12ba91c6a36/sold
+`torchic-japanese-champion-road-11` · checked 2026-12-25 · https://alt.xyz/itm/5dba8067-5fd6-4b33-8d25-d12ba91c6a36/sold, https://alt.xyz/itm/0c13e7c3-c88a-48a9-9ebb-9ab5eeda098b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $179
+- **PSA 10**: 9 sales, newest 2026-11-22 at $179
+- **PSA 9**: 4 sales, newest 2026-09-08 at $21
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Totodile #015
 `totodile-japanese-champion-road-15` · checked 2026-12-24 · https://alt.xyz/itm/b0eaab63-9062-42bd-997d-93867ddc3621/sold
@@ -126495,11 +126496,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-28 at $135
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Erika's Hospitality #107
-`erikas-hospitality-japanese-tag-bolt-107` · checked 2026-12-24 · https://alt.xyz/itm/e6909787-ed24-41af-9db8-9c1e6dc57a27/sold
+`erikas-hospitality-japanese-tag-bolt-107` · checked 2026-12-25 · https://alt.xyz/itm/e6909787-ed24-41af-9db8-9c1e6dc57a27/sold, https://alt.xyz/itm/feb3daca-5f18-4dbf-8c30-c4608f2339d5/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-23 at $260
-- **PSA 9**: 2 sales, newest 2026-10-22 at $71
-- **CGC 10**: 1 sale, newest 2026-10-04 at $74
+- **PSA 10**: 13 sales, newest 2026-12-23 at $260
+- **PSA 9**: 16 sales, newest 2026-10-22 at $71
+- **PSA 8**: 6 sales, newest 2026-06-06 at $58
+- **PSA 7**: 4 sales, newest 2026-01-20 at $45
+- **PSA 6**: 1 sale, newest 2023-12-13 at $82
+- **PSA 5**: 1 sale, newest 2023-09-24 at $100
+- **CGC 10**: 7 sales, newest 2026-10-04 at $74
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $165
+- **CGC 9**: 3 sales, newest 2025-05-28 at $59
+- **BGS 10**: 3 sales, newest 2025-06-30 at $330
+- **BGS 9.5**: 11 sales, newest 2026-02-08 at $135
+- **CGC Authentic**: 2 sales, newest 2025-11-16 at $74
+- **CGC Pristine 10**: 11 sales, newest 2026-11-29 at $154
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Gengar/Mimikyu Gx #038
 `gengar-mimikyu-gx-japanese-tag-bolt-38` · checked 2026-12-25 · https://alt.xyz/itm/ca942e0b-1f05-4172-8772-4ed3d469ec19/sold, https://alt.xyz/itm/8947a62a-2c09-467a-9c1e-b8daec1894bd/sold
