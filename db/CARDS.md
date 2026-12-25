@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588792 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124289,11 +124289,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-04-26 at $18
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Zygarde Gx #136
-`zygarde-gx-forbidden-light-136` · checked 2026-12-24 · https://alt.xyz/itm/9b261a47-3b14-480e-98d3-a73a58761e7d/sold
+`zygarde-gx-forbidden-light-136` · checked 2026-12-25 · https://alt.xyz/itm/9b261a47-3b14-480e-98d3-a73a58761e7d/sold, https://alt.xyz/itm/86222889-2838-4af4-b914-14ad81b741ee/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $576
-- **PSA 9**: 1 sale, newest 2026-12-08 at $50
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $52
+- **PSA 10**: 16 sales, newest 2026-11-19 at $576
+- **PSA 9**: 16 sales, newest 2026-12-08 at $50
+- **PSA 8**: 7 sales, newest 2026-10-19 at $33
+- **PSA 7**: 1 sale, newest 2026-09-05 at $26
+- **CGC 10**: 2 sales, newest 2025-04-02 at $140
+- **CGC 9**: 2 sales, newest 2026-12-08 at $26
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $52
+- **CGC 8**: 2 sales, newest 2026-11-18 at $33
+- **CGC 5**: 2 sales, newest 2025-01-14 at $10
+- **CGC 6**: 1 sale, newest 2026-02-26 at $15
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Ultra Necrozma Gx #95
 `ultra-necrozma-gx-forbidden-light-95` · checked 2026-12-24 · https://alt.xyz/itm/f1fb1b8f-d107-4cfb-90c5-f41f1226a70d/sold
@@ -124555,10 +124562,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $7
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Blacephalon Gx #219
-`blacephalon-gx-lost-thunder-219` · checked 2026-12-24 · https://alt.xyz/itm/bc75c49b-750a-49f5-9151-9a17848bf47c/sold
+`blacephalon-gx-lost-thunder-219` · checked 2026-12-25 · https://alt.xyz/itm/bc75c49b-750a-49f5-9151-9a17848bf47c/sold, https://alt.xyz/itm/fa45f763-a70a-48a4-aabc-3557b13eb728/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $702
-- **PSA 9**: 1 sale, newest 2026-10-17 at $61
+- **PSA 10**: 16 sales, newest 2026-10-23 at $702
+- **PSA 9**: 15 sales, newest 2026-12-17 at $31
+- **PSA 8**: 14 sales, newest 2026-06-24 at $97
+- **PSA 7**: 1 sale, newest 2025-07-14 at $30
+- **PSA 6**: 2 sales, newest 2025-10-25 at $20
+- **PSA 5**: 2 sales, newest 2026-10-17 at $23
+- **CGC 9.5**: 1 sale, newest 2025-03-28 at $69
+- **CGC 9**: 4 sales, newest 2026-12-03 at $16
+- **BGS 9.5**: 2 sales, newest 2026-05-17 at $65
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Cosmos Holo Umbreon #120
 `umbreon-lost-thunder-cosmos-holo-120` · checked 2026-12-25 · https://alt.xyz/itm/b6daf09e-1a9a-458c-927a-302a1616fa8b/sold, https://alt.xyz/itm/a10eec2f-cca3-4eca-ab6c-b4b3221376a7/sold
