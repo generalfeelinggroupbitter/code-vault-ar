@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636339 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636427 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133836,9 +133836,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-11 at $161
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Zapdos #24
-`zapdos-hidden-fates-holo-24` · checked 2026-12-24 · https://alt.xyz/itm/2b59aba2-b259-41f0-8a9e-1ca56835f6bd/sold
+`zapdos-hidden-fates-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/2b59aba2-b259-41f0-8a9e-1ca56835f6bd/sold, https://alt.xyz/itm/658629fd-d18e-4209-a5a2-b16f198a06f8/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-21 at $140
+- **PSA 10**: 16 sales, newest 2026-12-21 at $140
+- **PSA 9**: 13 sales, newest 2026-11-02 at $25
+- **PSA 8**: 16 sales, newest 2026-10-18 at $43
+- **PSA 7**: 5 sales, newest 2026-05-21 at $9
+- **CGC 10**: 7 sales, newest 2026-12-10 at $22
+- **CGC 9.5**: 2 sales, newest 2026-03-29 at $24
+- **CGC 9**: 13 sales, newest 2026-10-31 at $12
+- **CGC 8.5**: 4 sales, newest 2026-09-22 at $15
+- **CGC 8**: 1 sale, newest 2025-10-01 at $7
+- **BGS 9.5**: 6 sales, newest 2026-06-21 at $22
+- **BGS 9**: 4 sales, newest 2023-03-19 at $8
+- **BGS Authentic**: 1 sale, newest 2024-02-28 at $59
+- **CGC Authentic**: 3 sales, newest 2026-10-05 at $25
+- **SGC 10**: 1 sale, newest 2023-06-18 at $10
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Mewtwo Gx #31
 `mewtwo-gx-hidden-fates-31` · checked 2026-12-24 · https://alt.xyz/itm/962bf1ac-e0c3-48c4-bd3e-97785c22ea93/sold

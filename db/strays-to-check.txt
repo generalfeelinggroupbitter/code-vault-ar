@@ -4304,3 +4304,4 @@ vileplume-gx-cosmic-eclipse-4 | CGC 9 | $4 | 2024-05-28 | Alt-reported eBay (auc
 bulbasaur-detective-pikachu-holo-1 | CGC 10 | $1 | 2026-05-08 | Alt-reported Alt (auction) | grade median $20 | OPEN
 greninja-zoroark-gx-japanese-tag-team-all-stars-223 | CGC 9 | $10 | 2024-09-08 | Alt-reported eBay (auction) | grade median $50 | OPEN
 greninja-zoroark-gx-japanese-tag-team-all-stars-223 | CGC 10 | $9 | 2024-03-28 | Alt-reported eBay (auction) | grade median $78 | OPEN
+zapdos-hidden-fates-holo-24 | BGS 9.5 | $2 | 2023-10-08 | Alt-reported eBay (auction) | grade median $13 | OPEN
