@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 614954 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 615072 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133562,13 +133562,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-30 at $10
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Lugia #131
-`lugia-team-up-holo-131` · checked 2026-12-24 · https://alt.xyz/itm/cb41ec5e-15ab-4c0a-b2a7-8ebc1a4bcaf3/sold
+`lugia-team-up-holo-131` · checked 2026-12-25 · https://alt.xyz/itm/cb41ec5e-15ab-4c0a-b2a7-8ebc1a4bcaf3/sold, https://alt.xyz/itm/85af7a04-5165-4c8c-aa58-4c06b872ce7f/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $1,980
-- **PSA 9**: 10 sales, newest 2026-12-19 at $420
-- **CGC 10**: 2 sales, newest 2026-10-08 at $597
-- **CGC 9**: 1 sale, newest 2026-11-08 at $225
+- **PSA 10**: 15 sales, newest 2026-11-29 at $2,450
+- **PSA 9**: 14 sales, newest 2026-12-19 at $420
+- **PSA 8**: 14 sales, newest 2026-10-16 at $126
+- **PSA 7**: 5 sales, newest 2026-10-23 at $100
+- **PSA 6**: 1 sale, newest 2026-12-08 at $37
+- **PSA 2**: 1 sale, newest 2021-07-07 at $26
+- **PSA 1**: 1 sale, newest 2026-12-13 at $100
+- **CGC 10**: 10 sales, newest 2026-10-08 at $597
+- **CGC 9**: 5 sales, newest 2026-11-08 at $225
 - **CGC 8.5**: 1 sale, newest 2026-10-18 at $174
+- **CGC 8**: 2 sales, newest 2026-12-21 at $36
+- **BGS 9.5**: 1 sale, newest 2022-10-02 at $108
+- **BGS 9**: 1 sale, newest 2025-08-12 at $47
+- **CGC 7.5**: 2 sales, newest 2025-09-02 at $20
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Tapu Koko #51
 `tapu-koko-team-up-holo-51` · checked 2026-12-25 · https://alt.xyz/itm/71e612ca-350b-499f-b1bf-c306a6e51400/sold, https://alt.xyz/itm/d863498c-f5d1-4f17-bfb6-0747ebe9e4d3/sold
@@ -135033,12 +135042,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-03-19 at $75
 
 ## 2019 Pokémon Unified Minds Secret Rare Psyduck/Slowpoke Gx #239
-`psyduck-slowpoke-gx-unified-minds-239` · checked 2026-12-24 · https://alt.xyz/itm/38a00c87-0199-4950-b9db-e93b4ec93207/sold
+`psyduck-slowpoke-gx-unified-minds-239` · checked 2026-12-25 · https://alt.xyz/itm/38a00c87-0199-4950-b9db-e93b4ec93207/sold, https://alt.xyz/itm/debe22eb-31e2-425d-a380-4cb9393f3977/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-28 at $1,280
-- **PSA 9**: 7 sales, newest 2026-12-19 at $301
-- **PSA 8**: 1 sale, newest 2026-10-01 at $174
+- **PSA 10**: 13 sales, newest 2026-11-28 at $1,280
+- **PSA 9**: 16 sales, newest 2026-12-19 at $301
+- **PSA 8**: 16 sales, newest 2026-10-01 at $174
+- **PSA 7**: 1 sale, newest 2026-06-29 at $100
+- **PSA 6**: 1 sale, newest 2026-08-09 at $138
+- **PSA 5**: 1 sale, newest 2024-03-09 at $15
+- **PSA 3**: 1 sale, newest 2026-11-17 at $92
+- **PSA 1**: 1 sale, newest 2025-04-04 at $90
+- **CGC 10**: 6 sales, newest 2026-09-23 at $295
+- **CGC 9.5**: 5 sales, newest 2026-09-06 at $216
+- **CGC 9**: 9 sales, newest 2026-04-11 at $165
+- **CGC 8**: 1 sale, newest 2026-08-23 at $146
+- **BGS 10**: 2 sales, newest 2024-08-12 at $550
 - **BGS 9**: 1 sale, newest 2026-10-12 at $246
+- **BGS 8**: 1 sale, newest 2026-05-03 at $138
+- **CGC 7.5**: 1 sale, newest 2026-03-19 at $150
+- **CGC Pristine 10**: 4 sales, newest 2026-11-05 at $801
+- **SGC 9**: 1 sale, newest 2026-04-12 at $115
 
 ## 2019 Pokémon World Championships Decks Perfection Jirachi Gx #79
 `jirachi-gx-world-championships-decks-perfection-79` · checked 2026-12-24 · https://alt.xyz/itm/7eafdfc4-53dc-4364-a1e8-28c6ca1bd2da/sold
