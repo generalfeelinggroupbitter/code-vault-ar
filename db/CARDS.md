@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597798 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597853 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123113,9 +123113,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-03-15 at $970
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Articuno Gx #67
-`articuno-gx-japanese-strength-expansion-pack-champion-road-67` · checked 2026-12-24 · https://alt.xyz/itm/f876a73c-730f-408f-8175-1cc54d5eb275/sold
+`articuno-gx-japanese-strength-expansion-pack-champion-road-67` · checked 2026-12-25 · https://alt.xyz/itm/f876a73c-730f-408f-8175-1cc54d5eb275/sold, https://alt.xyz/itm/7f4623fc-6274-40f7-a9b4-3625e027d24b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $180
+- **PSA 10**: 12 sales, newest 2026-10-18 at $180
+- **PSA 9**: 13 sales, newest 2026-04-03 at $35
+- **PSA 8**: 4 sales, newest 2026-11-22 at $30
+- **CGC 10**: 4 sales, newest 2026-08-08 at $49
+- **CGC 6.5**: 2 sales, newest 2026-09-11 at $10
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Pokenav #85
 `pokenav-japanese-strength-expansion-pack-champion-road-85` · checked 2026-12-24 · https://alt.xyz/itm/1b219019-14b6-478e-a289-ec2ccd4a92b9/sold
@@ -123913,10 +123917,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-04-23 at $137
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Reverse Holo Jirachi #97
-`jirachi-celestial-storm-reverse-holo-97` · checked 2026-12-24 · https://alt.xyz/itm/91a164b7-3924-490a-9d7a-65c61608fb58/sold
+`jirachi-celestial-storm-reverse-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/91a164b7-3924-490a-9d7a-65c61608fb58/sold, https://alt.xyz/itm/59a90b3c-11ca-496e-8ed2-ba455f06db94/sold
 
-- **CGC 9**: 1 sale, newest 2026-10-22 at $163
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $180
+- **CGC 10**: 6 sales, newest 2026-04-21 at $57
+- **CGC 9.5**: 3 sales, newest 2025-10-26 at $40
+- **CGC 9**: 7 sales, newest 2026-10-22 at $163
+- **CGC 8.5**: 5 sales, newest 2026-11-16 at $180
+- **BGS 9**: 1 sale, newest 2022-06-12 at $22
+- **CGC 7.5**: 1 sale, newest 2023-12-04 at $4
+- **CGC Authentic**: 1 sale, newest 2026-09-03 at $102
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Reverse Holo Tyranitar #87
 `tyranitar-celestial-storm-reverse-holo-87` · checked 2026-12-25 · https://alt.xyz/itm/afa4b00e-8242-4ee5-8fcc-e7c5c710692e/sold, https://alt.xyz/itm/43ede77a-3e9c-4743-90cc-d94d1c34c3e5/sold
