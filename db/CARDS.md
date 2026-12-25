@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625927 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625994 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132219,10 +132219,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-06-01 at $7
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Psyduck #40
-`psyduck-cosmic-eclipse-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/05f41b64-346a-43a0-8826-96eca918e931/sold
+`psyduck-cosmic-eclipse-reverse-holo-40` · checked 2026-12-25 · https://alt.xyz/itm/05f41b64-346a-43a0-8826-96eca918e931/sold, https://alt.xyz/itm/a2ad1684-2f5b-4bff-ac20-145a40d46fc1/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-03 at $440
+- **PSA 9**: 7 sales, newest 2026-11-03 at $440
+- **PSA 8**: 3 sales, newest 2026-10-27 at $72
+- **PSA 7**: 1 sale, newest 2026-12-01 at $85
 - **CGC 9**: 1 sale, newest 2026-11-12 at $150
+- **BGS 8.5**: 2 sales, newest 2026-12-13 at $23
+- **BGS 7**: 1 sale, newest 2026-10-18 at $12
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Sylveon #155
 `sylveon-cosmic-eclipse-reverse-holo-155` · checked 2026-12-25 · https://alt.xyz/itm/44fd58b1-db07-4efd-b1e3-eddb64a59f80/sold, https://alt.xyz/itm/f340f502-e176-4020-b17b-55eebeb4815f/sold
@@ -136493,11 +136497,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-16 at $185
 
 ## 2019 Pokémon Tag All Stars Japanese Hyper Rare Eevee Gx #219
-`eevee-gx-japanese-tag-all-stars-219` · checked 2026-12-24 · https://alt.xyz/itm/58298c76-c82b-4d37-b4d4-79996ac5213f/sold
+`eevee-gx-japanese-tag-all-stars-219` · checked 2026-12-25 · https://alt.xyz/itm/58298c76-c82b-4d37-b4d4-79996ac5213f/sold, https://alt.xyz/itm/38b77f45-6e28-4813-92a1-f80709ca84fe/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-15 at $425
-- **PSA 9**: 3 sales, newest 2026-12-20 at $155
-- **CGC 10**: 1 sale, newest 2026-10-25 at $210
+- **PSA 10**: 16 sales, newest 2026-12-15 at $425
+- **PSA 9**: 16 sales, newest 2026-12-20 at $158
+- **PSA 8**: 4 sales, newest 2025-01-20 at $82
+- **PSA 7**: 2 sales, newest 2025-01-19 at $48
+- **CGC 10**: 9 sales, newest 2026-10-25 at $210
+- **CGC 9.5**: 1 sale, newest 2024-12-01 at $62
+- **CGC 9**: 3 sales, newest 2026-03-15 at $108
+- **CGC 8**: 1 sale, newest 2026-03-01 at $98
+- **BGS 10**: 1 sale, newest 2025-03-27 at $287
+- **BGS 9.5**: 13 sales, newest 2026-04-19 at $133
+- **BGS 8.5**: 1 sale, newest 2023-12-30 at $77
+- **BGS Black Label 10**: 1 sale, newest 2025-06-15 at $1,650
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $94
+- **CGC Pristine 10**: 5 sales, newest 2026-06-19 at $800
 
 ## 2019 Pokémon Tag Team All Stars Japanese Cleffa/Igglybuff Gx/Togepi #185
 `cleffa-igglybuff-gx-togepi-japanese-tag-team-all-stars-185` · checked 2026-12-25 · https://alt.xyz/itm/3f84f745-2fec-4e49-b23d-9fd50f30fec3/sold, https://alt.xyz/itm/1f69ed75-b6fd-4f50-95e9-5d9c42978cd7/sold
