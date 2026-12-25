@@ -14768,3 +14768,5 @@ pikachu-japanese-sword-shield-promo-1 | ONEREAD-DONE | 2026-12-25 | replaced 24 
 blastoise-piplup-gx-cosmic-eclipse-38 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 35 grades
 erikas-hospitality-japanese-tag-team-gx-all-stars-190 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 30 grades
 psyduck-slowpoke-gx-japanese-miracle-twins-96 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 24 grades
+charizard-gx-all-stars-collection-set-a-traditional-chinese-170 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 18 grades
+dedenne-gx-chinese-gym-restart-participation-promo-92 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 4 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616164 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616230 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130672,12 +130672,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-01-09 at $2
 
 ## 2019 Pokémon Sun and Moon All Stars Collection Set A Traditional Chinese Charizard Gx #170
-`charizard-gx-all-stars-collection-set-a-traditional-chinese-170` · checked 2026-12-24 · https://alt.xyz/itm/2dd8f1f5-3af7-4964-870f-4f0f3ca5a4ea/sold
+`charizard-gx-all-stars-collection-set-a-traditional-chinese-170` · checked 2026-12-25 · https://alt.xyz/itm/2dd8f1f5-3af7-4964-870f-4f0f3ca5a4ea/sold, https://alt.xyz/itm/07c283a4-a370-49ae-95c1-15926478ccca/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $372
-- **BGS 10**: 1 sale, newest 2026-11-19 at $400
-- **BGS 9.5**: 1 sale, newest 2026-10-09 at $161
-- **BBlack Label 10**: 1 sale, newest 2026-11-15 at $1,158
+- **PSA 10**: 16 sales, newest 2026-12-20 at $372
+- **PSA 9**: 6 sales, newest 2025-05-15 at $153
+- **CGC 10**: 4 sales, newest 2026-11-22 at $76
+- **CGC 9.5**: 1 sale, newest 2024-05-13 at $108
+- **BGS 10**: 13 sales, newest 2026-11-19 at $400
+- **BGS 9.5**: 14 sales, newest 2026-10-09 at $161
+- **BGS 9**: 2 sales, newest 2026-10-15 at $88
+- **BGS 8.5**: 3 sales, newest 2026-08-09 at $103
+- **BGS Black Label 10**: 12 sales, newest 2026-11-15 at $1,158
+- **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $299
 
 ## 2019 Pokémon Sun and Moon All Stars Collection Set B Chinese Lillie #159
 `lillie-all-stars-collection-set-b-chinese-159` · checked 2026-12-24 · https://alt.xyz/itm/56a0dfe3-e57b-496e-b134-b3ad6bc4c684/sold
@@ -131518,9 +131524,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-12 at $238
 
 ## 2019 Pokémon Sun and Moon Chinese Promos Dedenne Gx/(Gym Restart Commemoration Participation Prize July 3-16, 2020) #92SMP
-`dedenne-gx-chinese-gym-restart-participation-promo-92` · checked 2026-12-24 · https://alt.xyz/itm/5d0211e0-44f9-40ea-a08d-49781a023307/sold
+`dedenne-gx-chinese-gym-restart-participation-promo-92` · checked 2026-12-25 · https://alt.xyz/itm/5d0211e0-44f9-40ea-a08d-49781a023307/sold, https://alt.xyz/itm/3c0d22dc-9da0-4861-808f-1fc70a623ea0/sold
 
-- **BBlack Label 10**: 2 sales, newest 2026-10-31 at $910
+- **BGS Black Label 10**: 2 sales, newest 2026-10-31 at $910
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Alolan Persian Gx #129
 `alolan-persian-gx-cosmic-eclipse-129` · checked 2026-12-24 · https://alt.xyz/itm/a3fbdc24-71d5-4850-a337-49612897506e/sold
