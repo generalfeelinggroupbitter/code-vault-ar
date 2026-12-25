@@ -130961,7 +130961,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-11 at $215
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds Unb-'20 Yaaa-Trnr's.Tlkt-Ger. Fa/Dedenne Gx #195A
-`fa-dedenne-gx-unbroken-bonds-195` · checked 2026-12-24 · https://alt.xyz/itm/1f5b1a70-6810-42bb-85b7-559cd065ced3/sold
+`fa-dedenne-gx-unbroken-bonds-195` · checked 2026-12-25 · https://alt.xyz/itm/1f5b1a70-6810-42bb-85b7-559cd065ced3/sold, https://alt.xyz/itm/5f4793b1-d396-4eb6-b63d-45f66692ccdf/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-29 at $162
 

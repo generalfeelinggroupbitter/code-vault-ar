@@ -38,8 +38,23 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/1f5b1a70-6810-42bb-85b7-559cd065ced3/sold"
+  "https://alt.xyz/itm/1f5b1a70-6810-42bb-85b7-559cd065ced3/sold",
+  "https://alt.xyz/itm/5f4793b1-d396-4eb6-b63d-45f66692ccdf/sold"
  ],
  "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   13
+  ],
+  [
+   "PSA 9",
+   15
+  ],
+  [
+   "PSA 7",
+   1
+  ]
+ ]
 }

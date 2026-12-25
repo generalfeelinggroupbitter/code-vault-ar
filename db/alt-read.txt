@@ -15062,3 +15062,4 @@ zapdos-hidden-fates-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last
 mewtwo-indonesian-promo-holo-184 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 14 grades
 clefairy-indonesian-promo-178 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
 vaporeon-hidden-fates-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 21 grades
+fa-dedenne-gx-unbroken-bonds-195 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
