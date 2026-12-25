@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586033 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586102 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122955,12 +122955,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-09-14 at $25
 
 ## 2018 Pokémon Sm Black Star Promo Dragon Majesty Special Collection-Jumbo Salamence Gx #SM139
-`salamence-gx-star-promo-sm139` · checked 2026-12-24 · https://alt.xyz/itm/824ef250-e543-4579-9496-4307f7b876b8/sold, https://alt.xyz/itm/97f66790-df26-48c6-8ffd-584727f1afde/sold
+`salamence-gx-star-promo-sm139` · checked 2026-12-25 · https://alt.xyz/itm/824ef250-e543-4579-9496-4307f7b876b8/sold, https://alt.xyz/itm/97f66790-df26-48c6-8ffd-584727f1afde/sold, https://alt.xyz/itm/387fa822-99a2-491b-bace-0f664e8f450f/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-22 at $460
-- **PSA 9**: 9 sales, newest 2026-12-19 at $55
-- **PSA 8**: 1 sale, newest 2026-12-01 at $110
-- **CGC 10**: 2 sales, newest 2026-10-31 at $150
+- **PSA 9**: 14 sales, newest 2026-12-21 at $46
+- **PSA 8**: 7 sales, newest 2026-12-19 at $39
+- **PSA 7**: 2 sales, newest 2026-03-11 at $18
+- **PSA 5**: 3 sales, newest 2026-01-31 at $12
+- **CGC 10**: 6 sales, newest 2026-10-31 at $150
+- **CGC 9**: 7 sales, newest 2026-12-07 at $40
+- **CGC 8.5**: 1 sale, newest 2025-11-27 at $24
+- **CGC 8**: 3 sales, newest 2026-11-08 at $18
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-03-02 at $102
 
 ## 2018 Pokémon Sm Black Star Promo Fall 2018 Collector Chest Articuno #SM144
 `articuno-star-promo-sm144` · checked 2026-12-24 · https://alt.xyz/itm/4d879cee-fb22-4b0d-a2a7-966d9aa35c75/sold
@@ -123753,13 +123760,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-29 at $113
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Ultra Rare Reshiram Gx #65
-`reshiram-gx-dragon-majesty-65` · checked 2026-12-24 · https://alt.xyz/itm/dff1e6b6-c93a-4ad4-b5c1-1776754c6c24/sold
+`reshiram-gx-dragon-majesty-65` · checked 2026-12-25 · https://alt.xyz/itm/dff1e6b6-c93a-4ad4-b5c1-1776754c6c24/sold, https://alt.xyz/itm/8b42f727-d787-4359-ba70-0563c12d44af/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $384
-- **PSA 9**: 9 sales, newest 2026-12-13 at $64
-- **PSA 8**: 3 sales, newest 2026-12-16 at $71
-- **CGC 10**: 6 sales, newest 2026-11-15 at $250
-- **CGC 9**: 1 sale, newest 2026-10-29 at $52
+- **PSA 9**: 14 sales, newest 2026-12-13 at $64
+- **PSA 8**: 5 sales, newest 2026-12-16 at $71
+- **PSA 7**: 2 sales, newest 2026-06-28 at $38
+- **CGC 10**: 14 sales, newest 2026-11-15 at $250
+- **CGC 9.5**: 2 sales, newest 2025-09-14 at $25
+- **CGC 9**: 6 sales, newest 2026-10-29 at $52
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $24
+- **CGC 8**: 1 sale, newest 2026-07-19 at $22
+- **BGS 9.5**: 2 sales, newest 2022-08-08 at $25
+- **BGS 9**: 2 sales, newest 2025-09-23 at $43
+- **CGC 6**: 1 sale, newest 2025-09-07 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-10-15 at $244
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty White Kyurem Gx #48
 `white-kyurem-gx-dragon-majesty-48` · checked 2026-12-24 · https://alt.xyz/itm/8d8c3bfc-3ca3-4ba7-8b1d-e2343b953494/sold

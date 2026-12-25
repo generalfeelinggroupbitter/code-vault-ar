@@ -14197,3 +14197,5 @@ gyarados-dragon-majesty-holo-20 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (
 players-ceremony-championship-point-reward-398 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 17 grades
 yveltal-gx-forbidden-light-137 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 21 grades
 palkia-gx-forbidden-light-132 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 25 grades
+salamence-gx-star-promo-sm139 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades
+reshiram-gx-dragon-majesty-65 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades
