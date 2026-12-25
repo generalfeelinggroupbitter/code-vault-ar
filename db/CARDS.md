@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598571 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598644 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126556,9 +126556,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2025-03-06 at $111
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Dark Order Japanese Holo Jirachi #34
-`jirachi-japanese-strength-expansion-pack-dark-order-holo-34` · checked 2026-12-24 · https://alt.xyz/itm/9d2e9ffb-aaea-4f38-a034-0e846189200d/sold
+`jirachi-japanese-strength-expansion-pack-dark-order-holo-34` · checked 2026-12-25 · https://alt.xyz/itm/9d2e9ffb-aaea-4f38-a034-0e846189200d/sold, https://alt.xyz/itm/3c1b9a6b-03cf-44e8-987d-6b7ebc22f2a5/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-15 at $81
+- **PSA 10**: 14 sales, newest 2026-12-15 at $81
+- **PSA 9**: 12 sales, newest 2026-12-15 at $32
+- **CGC 10**: 16 sales, newest 2026-11-25 at $24
+- **CGC 9.5**: 6 sales, newest 2026-09-12 at $17
+- **CGC 9**: 10 sales, newest 2026-11-19 at $14
+- **CGC 8.5**: 1 sale, newest 2025-10-05 at $6
+- **CGC 8**: 2 sales, newest 2026-05-24 at $10
+- **BGS 10**: 1 sale, newest 2024-12-30 at $40
+- **CGC 7.5**: 2 sales, newest 2026-05-24 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-10-05 at $49
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Ultra Force Japanese Hyper Rare Lucario Gx #59
 `lucario-gx-japanese-strength-expansion-pack-ultra-force-59` · checked 2026-12-25 · https://alt.xyz/itm/b88c533b-f2ec-412f-ad50-c69ee88be2f2/sold, https://alt.xyz/itm/be7c9056-a52e-4173-a673-2be0ff9fad9f/sold

@@ -14490,3 +14490,4 @@ blaziken-japanese-ultra-shiny-gx-high-class-expansion-reverse-holo-14 | ONEREAD-
 cobalion-gx-japanese-strength-expansion-pack-dark-order-62 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 9 grades
 solgaleo-gx-japanese-ultra-shiny-249 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 16 grades
 rayquaza-gx-japanese-high-class-pack-ultra-shiny-98 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 21 grades
+jirachi-japanese-strength-expansion-pack-dark-order-holo-34 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 17 grades
