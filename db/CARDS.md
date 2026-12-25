@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 613965 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 614028 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133438,9 +133438,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2025-05-22 at $225
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Jirachi #99
-`jirachi-team-up-holo-99` · checked 2026-12-24 · https://alt.xyz/itm/8fe030ad-7f03-497c-847e-64559314f3b8/sold
+`jirachi-team-up-holo-99` · checked 2026-12-25 · https://alt.xyz/itm/8fe030ad-7f03-497c-847e-64559314f3b8/sold, https://alt.xyz/itm/bceaecfb-f7b4-43f4-85b0-be2f642667af/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-27 at $710
+- **PSA 10**: 16 sales, newest 2026-12-24 at $980
+- **PSA 9**: 15 sales, newest 2026-12-20 at $105
+- **PSA 8**: 15 sales, newest 2026-10-27 at $60
+- **PSA 7**: 6 sales, newest 2026-11-02 at $20
+- **CGC 10**: 1 sale, newest 2026-09-27 at $110
+- **CGC 9**: 3 sales, newest 2026-07-12 at $13
+- **CGC 8.5**: 1 sale, newest 2025-01-23 at $11
+- **CGC 7.5**: 1 sale, newest 2026-04-30 at $10
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Lugia #131
 `lugia-team-up-holo-131` · checked 2026-12-24 · https://alt.xyz/itm/cb41ec5e-15ab-4c0a-b2a7-8ebc1a4bcaf3/sold
@@ -134119,9 +134126,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-04-07 at $5
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Promo Towering Heights Theme Deck Mew #76
-`mew-unbroken-bonds-promo-76` · checked 2026-12-24 · https://alt.xyz/itm/42ad7dd9-957b-45ad-a439-2d31bf90557a/sold
+`mew-unbroken-bonds-promo-76` · checked 2026-12-25 · https://alt.xyz/itm/42ad7dd9-957b-45ad-a439-2d31bf90557a/sold, https://alt.xyz/itm/f2a7cce4-f4fc-42da-9a34-a8bdc1e7d7eb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $1,400
+- **PSA 10**: 4 sales, newest 2026-11-10 at $1,400
+- **PSA 9**: 1 sale, newest 2025-08-05 at $9
+- **PSA 8**: 4 sales, newest 2026-05-08 at $19
+- **PSA 7**: 1 sale, newest 2026-08-20 at $14
+- **PSA 6**: 1 sale, newest 2026-10-22 at $32
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Promo Yellow A Alternate Art Trainer's Toolkit Dedenne Gx #195a
 `dedenne-gx-unbroken-bonds-promo-195` · checked 2026-12-24 · https://alt.xyz/itm/82654ba1-dd2a-4451-88d6-75e926627a73/sold
