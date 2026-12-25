@@ -14356,3 +14356,5 @@ zinnia-japanese-dragon-storm-59 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (
 scizor-gx-japanese-strength-expansion-pack-champion-road-71 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
 diancie-forbidden-light-74 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
 gardenia-ultra-prism-149 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 23 grades
+copycat-japanese-77 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+lucario-gx-ultra-224 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 23 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593073 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593170 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124759,9 +124759,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-10 at $72
 
 ## 2018 Pokémon Sun and Moon Japanese Strength Expansion Pack Champion Road Copycat #077
-`copycat-japanese-77` · checked 2026-12-24 · https://alt.xyz/itm/056277d0-f5f9-45cb-a5ff-1f6b92faf03e/sold
+`copycat-japanese-77` · checked 2026-12-25 · https://alt.xyz/itm/056277d0-f5f9-45cb-a5ff-1f6b92faf03e/sold, https://alt.xyz/itm/240b0079-ca79-4be2-bd5e-09858f65a805/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-26 at $166
+- **PSA 10**: 16 sales, newest 2026-11-26 at $166
+- **PSA 9**: 11 sales, newest 2026-05-31 at $108
+- **PSA 8**: 1 sale, newest 2024-01-14 at $156
+- **CGC 10**: 1 sale, newest 2025-07-06 at $49
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $91
 
 ## 2018 Pokémon Sun and Moon Japanese Strength Expansion Pack Dark Order Jasmine #058
 `jasmine-japanese-58` · checked 2026-12-24 · https://alt.xyz/itm/5bace8fd-8008-478d-a16b-eeaaa36b9105/sold
@@ -127571,9 +127575,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-10 at $275
 
 ## 2018 Ultra Pokémon Gx Shiny Lucario Gx #224
-`lucario-gx-ultra-224` · checked 2026-12-24 · https://alt.xyz/itm/a2f9bd67-0d2a-4df6-bf38-ade26ba5a9c6/sold
+`lucario-gx-ultra-224` · checked 2026-12-25 · https://alt.xyz/itm/a2f9bd67-0d2a-4df6-bf38-ade26ba5a9c6/sold, https://alt.xyz/itm/162961bd-23e1-4bad-9d1e-773c0c4904bd/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $340
+- **PSA 10**: 15 sales, newest 2026-12-19 at $329
+- **PSA 9**: 16 sales, newest 2026-12-09 at $70
+- **PSA 8**: 13 sales, newest 2026-12-19 at $46
+- **PSA 7**: 1 sale, newest 2026-11-28 at $36
+- **CGC 10**: 10 sales, newest 2026-11-09 at $190
+- **CGC 9.5**: 3 sales, newest 2026-11-17 at $78
+- **CGC 9**: 7 sales, newest 2026-10-26 at $50
+- **CGC 8.5**: 1 sale, newest 2024-12-01 at $17
+- **BGS 9.5**: 3 sales, newest 2025-12-07 at $61
+- **CGC Pristine 10**: 2 sales, newest 2025-04-18 at $81
+- **SGC 10**: 2 sales, newest 2026-10-18 at $103
+- **SGC 9**: 1 sale, newest 2025-06-30 at $50
 
 ## 2018 Ultra Pokémon Gx Shiny Lusamine #136
 `lusamine-ultra-136` · checked 2026-12-24 · https://alt.xyz/itm/892b7d8d-4dbb-4467-a02b-8c68f19d198f/sold
