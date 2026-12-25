@@ -15140,3 +15140,5 @@ lillies-poke-doll-japanese-dream-league-sm11b-74 | ONEREAD-DONE | 2026-12-26 | r
 lucario-hidden-fates-holo-sv22 | ONEREAD-DONE | 2026-12-26 | replaced 8 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 24 grades
 arceus-dialga-palkia-gx-alter-genesis-112 | ONEREAD-DONE | 2026-12-26 | replaced 7 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 21 grades
 mistys-favor-japanese-miracle-twin-85 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 9 grades
+gardevoir-gx-hidden-fates-sv75 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 27 grades
+snorlax-japanese-corocoro-ichiban-promo-holo-156 | ONEREAD-DONE | 2026-12-26 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 9 grades

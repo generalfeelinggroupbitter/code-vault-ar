@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642099 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642267 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130778,10 +130778,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-24 at $25
 
 ## 2019 Pokémon Promo Corocoro Ichiban Japanese Holo Snorlax #156SP
-`snorlax-japanese-corocoro-ichiban-promo-holo-156` · checked 2026-12-24 · https://alt.xyz/itm/4ede3b7c-969f-4376-ba25-faab98699671/sold
+`snorlax-japanese-corocoro-ichiban-promo-holo-156` · checked 2026-12-26 · https://alt.xyz/itm/4ede3b7c-969f-4376-ba25-faab98699671/sold, https://alt.xyz/itm/04f6f598-7ead-4f4e-bcd1-cf7892cad4eb/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-11 at $140
-- **BGS 10**: 1 sale, newest 2026-12-17 at $144
+- **CGC 10**: 16 sales, newest 2026-10-25 at $23
+- **CGC 9.5**: 2 sales, newest 2026-04-05 at $45
+- **CGC 9**: 6 sales, newest 2026-03-06 at $34
+- **BGS 10**: 1 sale, newest 2025-02-21 at $100
+- **BGS 9.5**: 6 sales, newest 2025-09-22 at $35
+- **CGC Pristine 10**: 12 sales, newest 2026-04-12 at $156
 
 ## 2019 Pokémon Promo Detective Pikachu Movie Blu-Ray & Dvd Release Detective Pikachu #SM190
 `detective-pikachu-promo-sm190` · checked 2026-12-25 · https://alt.xyz/itm/c80e1332-7f94-4a77-9f83-e885581b8bf0/sold, https://alt.xyz/itm/272ce63b-868c-46d1-b15b-6d49ce349b1c/sold
@@ -134181,9 +134185,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 3 sales, newest 2026-12-24 at $123
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Gardevoir Gx #SV75
-`gardevoir-gx-hidden-fates-sv75` · checked 2026-12-24 · https://alt.xyz/itm/42af9ea6-59ca-4ec8-8162-a322a1e0a8ba/sold
+`gardevoir-gx-hidden-fates-sv75` · checked 2026-12-26 · https://alt.xyz/itm/42af9ea6-59ca-4ec8-8162-a322a1e0a8ba/sold, https://alt.xyz/itm/9d769d2a-57f4-4bcc-8c6a-775c7d578cc0/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $135
+- **PSA 10**: 16 sales, newest 2026-12-21 at $130
+- **PSA 9**: 16 sales, newest 2026-12-14 at $48
+- **PSA 8**: 16 sales, newest 2026-11-15 at $37
+- **PSA 7**: 2 sales, newest 2022-02-04 at $7
+- **PSA 6**: 1 sale, newest 2022-12-17 at $23
+- **PSA 5**: 2 sales, newest 2025-12-26 at $42
+- **CGC 10**: 16 sales, newest 2026-12-06 at $47
+- **CGC 9.5**: 6 sales, newest 2026-07-21 at $69
+- **CGC 9**: 16 sales, newest 2026-12-05 at $54
+- **CGC 8.5**: 3 sales, newest 2026-11-25 at $65
+- **CGC 8**: 3 sales, newest 2026-11-15 at $63
+- **BGS 10**: 9 sales, newest 2026-03-06 at $260
+- **BGS 9.5**: 15 sales, newest 2026-05-28 at $75
+- **BGS 9**: 8 sales, newest 2026-05-14 at $55
+- **BGS 8.5**: 3 sales, newest 2026-06-08 at $40
+- **BGS 8**: 2 sales, newest 2025-03-02 at $16
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $110
+- **SGC 10**: 2 sales, newest 2023-03-05 at $22
+- **SGC 9**: 1 sale, newest 2026-12-01 at $51
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Gyarados Gx #16
 `gyarados-gx-hidden-fates-16` · checked 2026-12-25 · https://alt.xyz/itm/0b471b52-ee47-40d5-b11c-02f535b273ac/sold, https://alt.xyz/itm/a0d09273-7a79-4d47-bbf9-3c6f09c7cacc/sold
