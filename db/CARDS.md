@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587291 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587343 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122366,9 +122366,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-13 at $50
 
 ## 2018 Pokémon Bandai Carddass Quest Collection Stickers Japanese Flareon #136
-`flareon-japanese-bandai-carddass-quest-collection-stickers-136` · checked 2026-12-24 · https://alt.xyz/itm/d2f5ceb1-bbb6-48da-8999-e4e9e1753b3c/sold
+`flareon-japanese-bandai-carddass-quest-collection-stickers-136` · checked 2026-12-25 · https://alt.xyz/itm/d2f5ceb1-bbb6-48da-8999-e4e9e1753b3c/sold, https://alt.xyz/itm/c6305dfb-403d-4e37-9870-5836536d8f24/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-17 at $874
+- **PSA 10**: 5 sales, newest 2026-12-17 at $874
 - **PSA 8**: 1 sale, newest 2026-10-10 at $200
 - **CGC 8**: 1 sale, newest 2026-12-20 at $86
 
@@ -124678,12 +124678,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-02 at $700
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Sceptile Gx #216
-`sceptile-gx-lost-thunder-216` · checked 2026-12-24 · https://alt.xyz/itm/c8358869-1efd-4f08-96bb-c8f3baf94113/sold
+`sceptile-gx-lost-thunder-216` · checked 2026-12-25 · https://alt.xyz/itm/c8358869-1efd-4f08-96bb-c8f3baf94113/sold, https://alt.xyz/itm/41766fda-d4d7-4146-85d4-909fa4a0dfae/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-15 at $700
-- **PSA 9**: 4 sales, newest 2026-11-30 at $69
-- **CGC 10**: 1 sale, newest 2026-10-04 at $180
-- **CGC 8.5**: 1 sale, newest 2026-11-28 at $70
+- **PSA 10**: 15 sales, newest 2026-11-15 at $700
+- **PSA 9**: 16 sales, newest 2026-11-30 at $69
+- **PSA 8**: 13 sales, newest 2026-07-08 at $36
+- **PSA 7**: 2 sales, newest 2023-01-13 at $30
+- **PSA 6**: 1 sale, newest 2023-02-18 at $16
+- **PSA 1**: 1 sale, newest 2026-06-23 at $80
+- **CGC 10**: 2 sales, newest 2026-10-04 at $180
+- **CGC 9.5**: 1 sale, newest 2026-11-12 at $45
+- **CGC 9**: 2 sales, newest 2026-09-11 at $35
+- **CGC 8.5**: 2 sales, newest 2026-11-28 at $70
+- **CGC 7**: 1 sale, newest 2026-08-09 at $11
+- **BGS 9**: 1 sale, newest 2023-12-17 at $25
+- **CGC Authentic**: 1 sale, newest 2025-09-28 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-03 at $400
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Sceptile Gx #22
 `sceptile-gx-lost-thunder-22` · checked 2026-12-24 · https://alt.xyz/itm/2ba5757e-e83a-49ac-8779-a3ade57a3137/sold
