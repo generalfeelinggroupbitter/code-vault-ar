@@ -14261,3 +14261,5 @@ tyranitar-gx-lost-thunder-121 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (l
 entei-raikou-suicune-star-promo | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 9 grades
 rayquaza-gx-japanese-sky-splitting-charisma-sm7-101 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 19 grades
 pikachu-panini-limited-276 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 15 grades
+altaria-gx-dragon-majesty-72 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 22 grades
+mudkip-japanese-sky-splitting-charisma-21 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 4 grades

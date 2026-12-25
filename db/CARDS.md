@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589120 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589161 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123959,11 +123959,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $420
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Secret Rare Altaria Gx #72
-`altaria-gx-dragon-majesty-72` · checked 2026-12-24 · https://alt.xyz/itm/8b0d5fcf-1a20-4c88-b640-2c2e4436ce88/sold
+`altaria-gx-dragon-majesty-72` · checked 2026-12-25 · https://alt.xyz/itm/8b0d5fcf-1a20-4c88-b640-2c2e4436ce88/sold, https://alt.xyz/itm/235a137d-2e5b-4b54-a1d9-b3bcfa165af2/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-16 at $450
-- **PSA 9**: 1 sale, newest 2026-10-15 at $120
-- **CGC 10**: 1 sale, newest 2026-12-15 at $52
+- **PSA 10**: 15 sales, newest 2026-11-15 at $440
+- **PSA 9**: 16 sales, newest 2026-10-15 at $120
+- **PSA 8**: 10 sales, newest 2026-11-18 at $25
+- **PSA 7**: 1 sale, newest 2025-05-15 at $9
+- **CGC 10**: 5 sales, newest 2026-12-15 at $52
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $41
+- **CGC 9**: 1 sale, newest 2025-06-21 at $29
+- **BGS 9.5**: 1 sale, newest 2025-12-19 at $180
+- **BGS 8**: 1 sale, newest 2022-08-16 at $11
+- **CGC Authentic**: 1 sale, newest 2026-07-09 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $276
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Secret Rare Reshiram Gx #71
 `reshiram-gx-dragon-majesty-71` · checked 2026-12-24 · https://alt.xyz/itm/e42e1f6c-c8f2-4884-82ec-5c7aa0c386e4/sold
@@ -125677,9 +125685,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-23 at $50
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Mudkip #021
-`mudkip-japanese-sky-splitting-charisma-21` · checked 2026-12-24 · https://alt.xyz/itm/0dcea1c4-49c0-4204-bf49-80f83bd4a51b/sold
+`mudkip-japanese-sky-splitting-charisma-21` · checked 2026-12-25 · https://alt.xyz/itm/0dcea1c4-49c0-4204-bf49-80f83bd4a51b/sold, https://alt.xyz/itm/d325dd82-98ef-45ab-a433-b15bf64618ef/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $471
+- **PSA 10**: 4 sales, newest 2026-10-23 at $471
+- **PSA 9**: 1 sale, newest 2026-09-04 at $22
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Mudkip #022
 `mudkip-japanese-sky-splitting-charisma-22` · checked 2026-12-24 · https://alt.xyz/itm/2a7888a1-50db-4201-99ef-d5cc072885fb/sold

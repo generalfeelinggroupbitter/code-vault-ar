@@ -24,14 +24,51 @@
    "g": "PSA 10",
    "usd": 680,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 9",
+   "usd": 22,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 10",
+   "usd": 455,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/0dcea1c4-49c0-4204-bf49-80f83bd4a51b/sold"
+  "https://alt.xyz/itm/0dcea1c4-49c0-4204-bf49-80f83bd4a51b/sold",
+  "https://alt.xyz/itm/d325dd82-98ef-45ab-a433-b15bf64618ef/sold"
  ],
  "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   10
+  ],
+  [
+   "PSA 9",
+   4
+  ],
+  [
+   "PSA 8",
+   1
+  ],
+  [
+   "BGS 8.5",
+   1
+  ]
+ ]
 }
