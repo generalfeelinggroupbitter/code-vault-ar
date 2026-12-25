@@ -14229,3 +14229,5 @@ gengar-mimikyu-gx-japanese-tag-bolt-102 | ONEREAD-DONE | 2026-12-25 | replaced 3
 electrode-gx-celestial-storm-172 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 22 grades
 eevee-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-105 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 13 grades
 rowlet-jp-munch-retrospective-promo-290 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 174 from Alt; pop 38 grades
+zeraora-gx-lost-thunder-221 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 25 grades
+pikachu-daiichi-pan-december-2018-promotion-291 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades

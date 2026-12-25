@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587635 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587712 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123657,13 +123657,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-10-12 at $12
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Pikachu #291SMP
-`pikachu-daiichi-pan-december-2018-promotion-291` · checked 2026-12-24 · https://alt.xyz/itm/0491260b-8148-4844-82f4-3f60f9ec5ac9/sold
+`pikachu-daiichi-pan-december-2018-promotion-291` · checked 2026-12-25 · https://alt.xyz/itm/0491260b-8148-4844-82f4-3f60f9ec5ac9/sold, https://alt.xyz/itm/32f25469-7141-4336-9556-85c982b80702/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $675
-- **PSA 9**: 7 sales, newest 2026-12-13 at $79
-- **PSA 8**: 2 sales, newest 2026-12-13 at $74
-- **PSA 6**: 1 sale, newest 2026-10-26 at $66
-- **CGC 9**: 1 sale, newest 2026-10-23 at $699
+- **PSA 10**: 16 sales, newest 2026-12-10 at $675
+- **PSA 9**: 14 sales, newest 2026-12-13 at $79
+- **PSA 8**: 13 sales, newest 2026-12-13 at $74
+- **PSA 7**: 1 sale, newest 2023-12-28 at $20
+- **PSA 6**: 3 sales, newest 2026-10-26 at $66
+- **PSA 2**: 1 sale, newest 2026-07-07 at $60
+- **PSA 1**: 2 sales, newest 2026-05-27 at $150
+- **CGC 10**: 1 sale, newest 2025-04-02 at $100
+- **CGC 9**: 3 sales, newest 2026-10-23 at $699
+- **CGC 7.5**: 1 sale, newest 2025-06-08 at $14
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Rowlet #292SMP
 `rowlet-daiichi-pan-december-2018-promotion-292` · checked 2026-12-24 · https://alt.xyz/itm/d23fb314-12c3-4b16-ab0b-336faaa7d549/sold
@@ -124843,10 +124848,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-21 at $60
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Zeraora Gx #221
-`zeraora-gx-lost-thunder-221` · checked 2026-12-24 · https://alt.xyz/itm/a42a9626-dc5d-4f2b-8a5e-246184ed7d6d/sold
+`zeraora-gx-lost-thunder-221` · checked 2026-12-25 · https://alt.xyz/itm/a42a9626-dc5d-4f2b-8a5e-246184ed7d6d/sold, https://alt.xyz/itm/c9512ed4-6980-4d6a-8256-44eb3c5f9059/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $810
-- **PSA 9**: 4 sales, newest 2026-11-25 at $165
+- **PSA 10**: 15 sales, newest 2026-12-20 at $810
+- **PSA 9**: 16 sales, newest 2026-11-25 at $165
+- **PSA 8**: 3 sales, newest 2024-01-19 at $13
+- **PSA 7**: 2 sales, newest 2026-05-16 at $75
+- **CGC 10**: 3 sales, newest 2025-07-11 at $95
+- **CGC 9.5**: 1 sale, newest 2025-06-01 at $16
+- **CGC 9**: 2 sales, newest 2026-06-20 at $40
+- **CGC 8.5**: 2 sales, newest 2026-01-22 at $30
+- **BGS 9.5**: 2 sales, newest 2023-02-16 at $65
+- **BGS 9**: 1 sale, newest 2021-09-06 at $60
+- **BGS 7.5**: 1 sale, newest 2023-03-18 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-02-27 at $225
+- **SGC 9**: 1 sale, newest 2024-04-27 at $41
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Shuckle Gx #195
 `shuckle-gx-lost-thunder-195` · checked 2026-12-25 · https://alt.xyz/itm/7b34dbfb-2977-4ccc-ad5c-cc62bb96448c/sold, https://alt.xyz/itm/0b4e77b4-0145-49c2-a5f9-845101ec104c/sold
