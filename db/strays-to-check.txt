@@ -3942,3 +3942,12 @@ squirtle-japanese-tag-bolt-20 | PSA 9 | $1 | 2022-11-05 | Alt-reported eBay (auc
 suicune-lost-thunder-holo-59 | PSA 9 | $3 | 2024-07-09 | Alt-reported eBay (auction) | grade median $25 | OPEN
 gardevoir-gx-japanese-ultra-shiny-92 | PSA 9 | $3 | 2023-06-10 | Alt-reported eBay (auction) | grade median $14 | OPEN
 dawn-wings-necrozma-gx-star-promo-sm101 | PSA 9 | $4 | 2023-09-01 | Alt-reported eBay (auction) | grade median $35 | OPEN
+latias-latios-gx-team-up-170 | BGS 8.5 | $439 | 2023-08-17 | Alt-reported eBay (auction) | grade median $2,010 | OPEN
+latias-latios-gx-team-up-170 | PSA 5 | $265 | 2022-06-26 | Alt-reported eBay (auction) | grade median $1,525 | OPEN
+mew-mewtwo-gx-star-promo-sm191 | CGC 6.5 | $30 | 2024-10-13 | Alt-reported eBay (auction) | grade median $150 | OPEN
+mew-mewtwo-gx-star-promo-sm191 | CGC 7 | $25 | 2024-06-06 | Alt-reported eBay (best offer) | grade median $103 | OPEN
+mew-mewtwo-gx-star-promo-sm191 | PSA 5 | $30 | 2024-06-02 | Alt-reported eBay (auction) | grade median $203 | OPEN
+mew-mewtwo-gx-star-promo-sm191 | PSA 1 | $50 | 2024-06-01 | Alt-reported eBay (best offer) | grade median $230 | OPEN
+mew-mewtwo-gx-star-promo-sm191 | PSA 5 | $21 | 2023-09-29 | Alt-reported eBay (auction) | grade median $203 | OPEN
+mew-mewtwo-gx-star-promo-sm191 | PSA 5 | $17 | 2023-05-29 | Alt-reported eBay (auction) | grade median $203 | OPEN
+mew-mewtwo-gx-star-promo-sm191 | PSA 6 | $20 | 2022-10-27 | Alt-reported eBay (auction) | grade median $185 | OPEN

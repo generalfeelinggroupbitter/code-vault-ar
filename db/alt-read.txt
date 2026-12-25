@@ -14616,3 +14616,5 @@ dawn-wings-necrozma-gx-star-promo-sm101 | ONEREAD-DONE | 2026-12-25 | replaced 2
 guzma-ultra-152 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
 liza-tate-japanese-sky-splitting-charisma-103 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 12 grades
 tapu-bulu-gx-ultra-244 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 14 grades
+latias-latios-gx-team-up-170 | ONEREAD-DONE | 2026-12-25 | replaced 92 sales (last 12 months + Alt's span per grade) with 323 from Alt; pop 51 grades
+mew-mewtwo-gx-star-promo-sm191 | ONEREAD-DONE | 2026-12-25 | replaced 97 sales (last 12 months + Alt's span per grade) with 285 from Alt; pop 48 grades

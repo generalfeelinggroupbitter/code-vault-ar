@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603652 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 604071 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130725,25 +130725,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-08 at $140
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Power Partnership Tins Mew/Mewtwo Gx #SM191
-`mew-mewtwo-gx-star-promo-sm191` · checked 2026-12-24 · https://alt.xyz/itm/712df551-2987-42dd-ab50-906887cf53d4/sold
+`mew-mewtwo-gx-star-promo-sm191` · checked 2026-12-25 · https://alt.xyz/itm/712df551-2987-42dd-ab50-906887cf53d4/sold, https://alt.xyz/itm/49473121-4ef8-486f-8aad-95cf117d8730/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,135
-- **PSA 9**: 16 sales, newest 2026-12-23 at $380
+- **PSA 10**: 14 sales, newest 2026-12-24 at $1,275
+- **PSA 9**: 12 sales, newest 2026-12-23 at $380
 - **PSA 8**: 16 sales, newest 2026-12-22 at $290
-- **PSA 7**: 1 sale, newest 2026-10-09 at $330
-- **PSA 6**: 1 sale, newest 2026-11-28 at $260
-- **PSA 1**: 1 sale, newest 2026-09-28 at $300
+- **PSA 7**: 15 sales, newest 2026-10-09 at $330
+- **PSA 6**: 9 sales, newest 2026-11-28 at $260
+- **PSA 5**: 7 sales, newest 2026-06-27 at $220
+- **PSA 4**: 10 sales, newest 2026-07-28 at $200
+- **PSA 3**: 4 sales, newest 2026-02-23 at $190
+- **PSA 2**: 3 sales, newest 2026-08-14 at $270
+- **PSA 1**: 15 sales, newest 2026-09-28 at $300
 - **CGC 10**: 16 sales, newest 2026-12-16 at $600
-- **CGC 9.5**: 2 sales, newest 2026-11-22 at $312
-- **CGC 9**: 8 sales, newest 2026-12-13 at $373
-- **CGC 8.5**: 4 sales, newest 2026-12-13 at $288
-- **CGC 8**: 1 sale, newest 2026-10-04 at $312
-- **BGS 10**: 3 sales, newest 2026-11-08 at $1,920
-- **BGS 9.5**: 4 sales, newest 2026-12-05 at $800
-- **BGS 9**: 4 sales, newest 2026-11-22 at $405
-- **BGS 8.5**: 2 sales, newest 2026-12-17 at $280
-- **BBlack Label 10**: 1 sale, newest 2026-11-12 at $107,524
-- **CGC 7.5**: 1 sale, newest 2026-10-28 at $400
+- **CGC 9.5**: 15 sales, newest 2026-11-22 at $312
+- **CGC 9**: 14 sales, newest 2026-12-13 at $373
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $288
+- **CGC 8**: 15 sales, newest 2026-10-04 at $312
+- **CGC 7**: 3 sales, newest 2025-12-28 at $162
+- **BGS 10**: 8 sales, newest 2026-11-08 at $1,920
+- **BGS 9.5**: 13 sales, newest 2026-12-05 at $800
+- **BGS 9**: 15 sales, newest 2026-11-22 at $405
+- **BGS 8.5**: 5 sales, newest 2026-12-17 at $280
+- **BGS 8**: 2 sales, newest 2025-07-05 at $300
+- **BGS 7**: 1 sale, newest 2024-03-19 at $29
+- **BGS Black Label 10**: 1 sale, newest 2026-11-12 at $107,524
+- **CGC 2.5**: 1 sale, newest 2025-09-16 at $77
+- **CGC 3**: 1 sale, newest 2025-12-11 at $70
+- **CGC 4**: 1 sale, newest 2026-11-30 at $66
+- **CGC 5.5**: 1 sale, newest 2025-06-22 at $99
+- **CGC 6**: 1 sale, newest 2025-05-01 at $85
+- **CGC 6.5**: 4 sales, newest 2026-04-12 at $276
+- **CGC 7.5**: 4 sales, newest 2026-10-28 at $400
+- **CGC Authentic**: 6 sales, newest 2026-11-29 at $234
+- **CGC Pristine 10**: 12 sales, newest 2026-12-01 at $1,850
+- **PSA 8.5**: 1 sale, newest 2025-08-19 at $278
+- **PSA Authentic**: 1 sale, newest 2026-07-27 at $1,555
+- **SGC 10**: 14 sales, newest 2025-11-06 at $400
+- **SGC 9**: 3 sales, newest 2023-07-16 at $70
+- **SGC 9.5**: 6 sales, newest 2025-01-13 at $99
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Tag Team Generations Premium Collection Venusaur/Snivy Gx #SM229
 `venusaur-snivy-gx-star-tag-team-generations-promo-sm229` · checked 2026-12-24 · https://alt.xyz/itm/18ff89f5-5777-443e-b37e-5465a31ef65a/sold
@@ -132537,31 +132557,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-12-13 at $331
 
 ## 2019 Pokémon Sun and Moon Team Up Latias/Latios Gx #170
-`latias-latios-gx-team-up-170` · checked 2026-12-24 · https://alt.xyz/itm/de092e21-1f9b-449c-b338-89511a1d49f7/sold
+`latias-latios-gx-team-up-170` · checked 2026-12-25 · https://alt.xyz/itm/de092e21-1f9b-449c-b338-89511a1d49f7/sold, https://alt.xyz/itm/813662a3-52de-4ddd-a7b5-c5263e184071/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $11,975
-- **PSA 9**: 16 sales, newest 2026-12-22 at $3,750
-- **PSA 8**: 13 sales, newest 2026-12-13 at $3,200
-- **PSA 7**: 3 sales, newest 2026-12-06 at $2,750
-- **PSA 6**: 4 sales, newest 2026-12-10 at $1,800
-- **PSA 5**: 2 sales, newest 2026-12-09 at $1,525
-- **PSA 4**: 1 sale, newest 2026-11-19 at $2,500
-- **PSA 3**: 4 sales, newest 2026-12-21 at $1,800
-- **PSA 1**: 2 sales, newest 2026-12-21 at $1,400
-- **CGC 10**: 2 sales, newest 2026-11-15 at $5,165
-- **CGC 8.5**: 1 sale, newest 2026-11-01 at $3,000
-- **BGS 10**: 2 sales, newest 2026-11-12 at $18,108
-- **BGS 9.5**: 7 sales, newest 2026-12-04 at $4,900
-- **BGS 9**: 6 sales, newest 2026-12-15 at $2,877
-- **BGS 8.5**: 1 sale, newest 2026-11-08 at $2,760
-- **BBlack Label 10**: 2 sales, newest 2026-10-18 at $76,200
-- **CGC 3**: 1 sale, newest 2026-11-14 at $1,299
+- **PSA 10**: 16 sales, newest 2026-12-23 at $12,701
+- **PSA 9**: 15 sales, newest 2026-12-22 at $3,750
+- **PSA 8**: 14 sales, newest 2026-12-13 at $3,600
+- **PSA 7**: 14 sales, newest 2026-12-23 at $2,551
+- **PSA 6**: 14 sales, newest 2026-12-10 at $1,800
+- **PSA 5**: 11 sales, newest 2026-12-09 at $1,525
+- **PSA 4**: 8 sales, newest 2026-11-19 at $2,500
+- **PSA 3**: 16 sales, newest 2026-12-21 at $1,800
+- **PSA 2**: 6 sales, newest 2026-07-27 at $1,888
+- **PSA 1**: 12 sales, newest 2026-12-21 at $1,400
+- **CGC 10**: 15 sales, newest 2026-11-15 at $5,165
+- **CGC 9.5**: 4 sales, newest 2026-04-06 at $5,000
+- **CGC 9**: 16 sales, newest 2026-09-06 at $3,575
+- **CGC 8.5**: 15 sales, newest 2026-11-01 at $3,000
+- **CGC 8**: 7 sales, newest 2026-09-05 at $3,500
+- **CGC 7**: 5 sales, newest 2026-08-24 at $2,659
+- **BGS 10**: 15 sales, newest 2026-11-12 at $18,108
+- **BGS 9.5**: 12 sales, newest 2026-12-04 at $4,900
+- **BGS 9**: 15 sales, newest 2026-12-15 at $2,877
+- **BGS 8.5**: 13 sales, newest 2026-11-08 at $2,760
+- **BGS 8**: 2 sales, newest 2023-09-04 at $788
+- **BGS 4**: 1 sale, newest 2026-03-29 at $1,325
+- **BGS 6**: 4 sales, newest 2026-08-09 at $2,200
+- **BGS 7**: 2 sales, newest 2025-04-06 at $1,320
+- **BGS 7.5**: 1 sale, newest 2026-07-07 at $3,025
+- **BGS Black Label 10**: 10 sales, newest 2026-10-18 at $76,200
+- **CGC 2.5**: 1 sale, newest 2025-04-07 at $700
+- **CGC 3**: 2 sales, newest 2026-11-14 at $1,299
+- **CGC 3.5**: 1 sale, newest 2026-04-13 at $1,400
 - **CGC 4**: 2 sales, newest 2026-12-06 at $1,470
 - **CGC 4.5**: 2 sales, newest 2026-11-08 at $2,520
 - **CGC 5**: 2 sales, newest 2026-12-07 at $2,200
-- **CGC 6**: 1 sale, newest 2026-12-06 at $1,835
+- **CGC 5.5**: 3 sales, newest 2026-05-24 at $2,025
+- **CGC 6**: 4 sales, newest 2026-12-06 at $1,835
+- **CGC 6.5**: 1 sale, newest 2026-09-25 at $2,564
+- **CGC Authentic**: 4 sales, newest 2026-01-18 at $2,190
+- **CGC Pristine 10**: 14 sales, newest 2026-11-14 at $10,100
 - **PSA 1.5**: 1 sale, newest 2026-10-10 at $2,500
-- **PSA 8.5**: 1 sale, newest 2026-11-29 at $3,500
+- **PSA 7.5**: 1 sale, newest 2026-01-05 at $1,850
+- **PSA 8.5**: 8 sales, newest 2026-11-29 at $3,500
+- **PSA Authentic**: 2 sales, newest 2025-10-25 at $1,499
+- **SGC 10**: 2 sales, newest 2024-04-02 at $1,226
+- **SGC 6**: 2 sales, newest 2023-05-23 at $550
+- **SGC 7**: 1 sale, newest 2023-05-18 at $440
+- **SGC 9**: 5 sales, newest 2023-12-12 at $700
+- **SGC 9.5**: 1 sale, newest 2024-04-25 at $700
+- **TAG 9**: 1 sale, newest 2026-09-04 at $4,604
 
 ## 2019 Pokémon Sun and Moon Team Up Magikarp/Wailord Gx #160
 `magikarp-wailord-gx-team-up-160` · checked 2026-12-24 · https://alt.xyz/itm/0e315d6e-dd98-4324-880a-1b97a0399436/sold
