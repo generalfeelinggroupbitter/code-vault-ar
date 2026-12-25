@@ -14251,3 +14251,5 @@ greninja-gx-forbidden-light-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 18 sa
 latias-japanese-sky-splitting-charisma-66 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 16 grades
 mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-60 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 12 grades
 palkia-gx-ultra-prism-165 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 28 grades
+pikachu-zekrom-gx-japanese-tag-bolt-31 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 149 from Alt; pop 25 grades
+latios-japanese-sky-splitting-charisma-holo-67 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 15 grades

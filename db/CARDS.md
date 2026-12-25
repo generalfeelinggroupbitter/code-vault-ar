@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588629 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588792 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125602,11 +125602,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-09 at $185
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Japanese Holo Latios #067
-`latios-japanese-sky-splitting-charisma-holo-67` · checked 2026-12-24 · https://alt.xyz/itm/bacc65c6-2bb2-44dd-a225-2e6ec4c9b4c5/sold
+`latios-japanese-sky-splitting-charisma-holo-67` · checked 2026-12-25 · https://alt.xyz/itm/bacc65c6-2bb2-44dd-a225-2e6ec4c9b4c5/sold, https://alt.xyz/itm/fd823dc1-82e3-4b98-9f42-3692898897df/sold
 
 - **PSA 10**: 14 sales, newest 2026-12-18 at $306
-- **PSA 9**: 1 sale, newest 2026-10-01 at $56
-- **CGC 10**: 2 sales, newest 2026-10-11 at $77
+- **PSA 9**: 11 sales, newest 2026-10-03 at $43
+- **PSA 8**: 1 sale, newest 2025-12-28 at $21
+- **CGC 10**: 15 sales, newest 2026-11-08 at $41
+- **CGC 9**: 5 sales, newest 2026-10-16 at $35
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $24
+- **CGC 8**: 1 sale, newest 2026-04-19 at $8
+- **CGC Pristine 10**: 11 sales, newest 2026-10-29 at $250
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Japanese Rayquaza Gx #068
 `rayquaza-gx-japanese-sky-splitting-charisma-68` · checked 2026-12-24 · https://alt.xyz/itm/b7f52298-52c6-41b9-9f0f-6c0ae1dc6f01/sold
@@ -126085,12 +126090,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-20 at $1,350
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Pikachu/Zekrom Gx #031
-`pikachu-zekrom-gx-japanese-tag-bolt-31` · checked 2026-12-24 · https://alt.xyz/itm/9cb11f3f-b7f2-4611-bfb0-73579f918153/sold
+`pikachu-zekrom-gx-japanese-tag-bolt-31` · checked 2026-12-25 · https://alt.xyz/itm/9cb11f3f-b7f2-4611-bfb0-73579f918153/sold, https://alt.xyz/itm/a51acde6-52fe-4a6a-bd5d-5b5d340c11c2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $106
-- **PSA 9**: 5 sales, newest 2026-12-17 at $181
-- **CGC 10**: 5 sales, newest 2026-12-21 at $75
-- **BGS 9.5**: 2 sales, newest 2026-10-18 at $53
+- **PSA 10**: 13 sales, newest 2026-12-18 at $100
+- **PSA 9**: 11 sales, newest 2026-12-18 at $44
+- **PSA 8**: 14 sales, newest 2026-09-30 at $38
+- **PSA 7**: 3 sales, newest 2025-12-11 at $12
+- **PSA 6**: 2 sales, newest 2026-08-09 at $21
+- **PSA 5**: 1 sale, newest 2026-10-09 at $13
+- **CGC 10**: 15 sales, newest 2026-12-21 at $75
+- **CGC 9.5**: 12 sales, newest 2026-11-22 at $17
+- **CGC 9**: 16 sales, newest 2026-12-19 at $14
+- **CGC 8.5**: 11 sales, newest 2026-10-28 at $33
+- **CGC 8**: 4 sales, newest 2026-08-13 at $25
+- **CGC 7**: 3 sales, newest 2026-02-08 at $14
+- **BGS 10**: 8 sales, newest 2026-09-14 at $191
+- **BGS 9.5**: 12 sales, newest 2026-12-17 at $33
+- **BGS 9**: 4 sales, newest 2026-12-23 at $30
+- **CGC 5.5**: 1 sale, newest 2026-09-27 at $22
+- **CGC 6.5**: 1 sale, newest 2026-12-04 at $32
+- **CGC 7.5**: 2 sales, newest 2026-10-24 at $22
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $25
+- **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $49
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Pikachu/Zekrom Gx #100
 `pikachu-zekrom-gx-japanese-tag-bolt-100` · checked 2026-12-24 · https://alt.xyz/itm/d34c3f53-98f6-40e5-b976-7623a64e5c30/sold
