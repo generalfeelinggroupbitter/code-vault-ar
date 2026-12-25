@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 629840 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 630042 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129593,10 +129593,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-12 at $464
 
 ## 2019 Panini Certified Pokémon Sun and Moon Champion's League 2019 Tournament 8 Play Point Prize Sylveon Gx #323SMP
-`sylveon-gx-panini-certified-323` · checked 2026-12-24 · https://alt.xyz/itm/11c11a84-d1da-49c2-97dd-00592afe49d7/sold
+`sylveon-gx-panini-certified-323` · checked 2026-12-25 · https://alt.xyz/itm/11c11a84-d1da-49c2-97dd-00592afe49d7/sold, https://alt.xyz/itm/e14d1c85-b972-40e9-bbfa-1cbc358192a5/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-07 at $274
-- **PSA 9**: 1 sale, newest 2026-11-08 at $153
+- **PSA 10**: 16 sales, newest 2026-12-07 at $274
+- **PSA 9**: 7 sales, newest 2026-11-08 at $153
+- **PSA 8**: 3 sales, newest 2025-11-03 at $106
+- **PSA 6**: 1 sale, newest 2023-01-29 at $35
 
 ## 2019 Pokémon 2019 World Championships Deck: Fire Box Jirachi #99
 `jirachi-2019-world-championships-deck-fire-box-99` · checked 2026-12-25 · https://alt.xyz/itm/652d2552-a415-448b-bbd3-6e7f5c2775c6/sold, https://alt.xyz/itm/e59e7402-9730-48c0-a9b4-ec718933540c/sold
@@ -131921,9 +131923,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-17 at $200
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Arceus/Dialga/Palkia Gx #156
-`arceus-dialga-palkia-gx-cosmic-eclipse-156` · checked 2026-12-24 · https://alt.xyz/itm/0f2be952-9393-486d-b9cb-a3e36cfc7036/sold
+`arceus-dialga-palkia-gx-cosmic-eclipse-156` · checked 2026-12-25 · https://alt.xyz/itm/0f2be952-9393-486d-b9cb-a3e36cfc7036/sold, https://alt.xyz/itm/404497c3-b187-49a1-b116-1f7fc6c87f2c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $224
+- **PSA 10**: 16 sales, newest 2026-12-24 at $245
+- **PSA 9**: 14 sales, newest 2026-12-18 at $55
+- **PSA 8**: 15 sales, newest 2026-12-13 at $32
+- **PSA 7**: 12 sales, newest 2026-03-21 at $25
+- **PSA 6**: 12 sales, newest 2026-12-05 at $22
+- **PSA 5**: 5 sales, newest 2026-03-26 at $21
+- **PSA 3**: 1 sale, newest 2025-12-14 at $22
+- **PSA 1**: 3 sales, newest 2026-09-03 at $49
+- **CGC 10**: 15 sales, newest 2026-12-20 at $47
+- **CGC 9.5**: 16 sales, newest 2026-10-25 at $25
+- **CGC 9**: 16 sales, newest 2026-12-20 at $19
+- **CGC 8.5**: 15 sales, newest 2026-12-12 at $35
+- **CGC 8**: 9 sales, newest 2026-12-18 at $25
+- **CGC 7**: 3 sales, newest 2026-10-07 at $24
+- **BGS 9.5**: 3 sales, newest 2026-02-22 at $27
+- **BGS 9**: 4 sales, newest 2026-11-08 at $41
+- **BGS 8.5**: 1 sale, newest 2025-10-23 at $21
+- **BGS 7.5**: 1 sale, newest 2025-07-14 at $12
+- **CGC 5**: 1 sale, newest 2025-01-20 at $6
+- **CGC 6**: 1 sale, newest 2026-08-30 at $19
+- **CGC 6.5**: 3 sales, newest 2026-11-15 at $12
+- **CGC 7.5**: 8 sales, newest 2026-12-13 at $22
+- **CGC Authentic**: 1 sale, newest 2025-07-27 at $34
+- **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $200
+- **SGC 8**: 1 sale, newest 2023-07-12 at $10
+- **SGC 9**: 2 sales, newest 2026-07-21 at $35
+- **SGC 9.5**: 3 sales, newest 2025-07-31 at $49
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Arceus/Dialga/Palkia Gx #220
 `arceus-dialga-palkia-gx-cosmic-eclipse-220` · checked 2026-12-25 · https://alt.xyz/itm/f8099690-da30-4496-b5e7-92a2a83cd2d9/sold, https://alt.xyz/itm/ddc0f183-de34-4a29-8f20-d3eb990e10ff/sold

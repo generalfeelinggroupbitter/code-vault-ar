@@ -14965,3 +14965,5 @@ excadrill-cosmic-eclipse-246 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (la
 persian-gx-unbroken-bonds-227 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 17 grades
 munchlax-japanese-tag-team-gx-all-stars-114 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades
 lunala-solgaleo-gx-cosmic-eclipse-254 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 32 grades
+arceus-dialga-palkia-gx-cosmic-eclipse-156 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 197 from Alt; pop 36 grades
+sylveon-gx-panini-certified-323 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 9 grades
