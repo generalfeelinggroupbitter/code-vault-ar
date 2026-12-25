@@ -14691,3 +14691,5 @@ mew-star-hidden-fates-pin-collection-promo-holo-sm215 | ONEREAD-DONE | 2026-12-2
 blastoise-team-up-cracked-ice-holo-25 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 10 grades
 squirtle-unbroken-bonds-reverse-holo-33 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 12 grades
 cosmog-cosmic-eclipse-reverse-holo-99 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 3 grades
+rayquaza-gx-hidden-fates-ultra-premium-collection-177 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 19 grades
+armored-mewtwo-fall-collector-chest-star-promo-sm228 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 11 grades

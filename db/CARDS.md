@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 609738 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 609786 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132165,11 +132165,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-22 at $400
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Ultra Premium Collection Rayquaza Gx #177A
-`rayquaza-gx-hidden-fates-ultra-premium-collection-177` · checked 2026-12-24 · https://alt.xyz/itm/b60db31c-5b21-48a8-97c8-2dfa97a29071/sold
+`rayquaza-gx-hidden-fates-ultra-premium-collection-177` · checked 2026-12-25 · https://alt.xyz/itm/b60db31c-5b21-48a8-97c8-2dfa97a29071/sold, https://alt.xyz/itm/f598fab0-6da5-48fd-9090-7fea27c15772/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $456
-- **PSA 9**: 2 sales, newest 2026-12-13 at $148
-- **BGS 10**: 2 sales, newest 2026-12-14 at $2,800
+- **PSA 10**: 15 sales, newest 2026-12-23 at $810
+- **PSA 9**: 16 sales, newest 2026-12-10 at $300
+- **PSA 8**: 16 sales, newest 2026-12-23 at $90
+- **PSA 7**: 1 sale, newest 2026-02-06 at $60
+- **PSA 4**: 1 sale, newest 2026-05-01 at $100
+- **CGC 9**: 1 sale, newest 2026-12-13 at $56
+- **CGC 8**: 1 sale, newest 2025-12-27 at $54
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Ultra Rare James/Jessie #68
 `james-jessie-hidden-fates-68` · checked 2026-12-24 · https://alt.xyz/itm/d6cc01f8-59a3-4885-bafa-5c9a73333754/sold
@@ -134405,10 +134409,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-20 at $250
 
 ## 2019 Star Pokémon TCG Sun & Moon Black Promos Armored Mewtwo/(Fall Collector Chest) #SM228
-`armored-mewtwo-fall-collector-chest-star-promo-sm228` · checked 2026-12-24 · https://alt.xyz/itm/1812aab9-9454-4bc2-b296-39e8eb96be2c/sold
+`armored-mewtwo-fall-collector-chest-star-promo-sm228` · checked 2026-12-25 · https://alt.xyz/itm/1812aab9-9454-4bc2-b296-39e8eb96be2c/sold, https://alt.xyz/itm/98973aa6-d682-47d7-a183-036d4ce0be8d/sold
 
-- **BGS 9.5**: 3 sales, newest 2026-12-21 at $2,763
+- **BGS 9.5**: 4 sales, newest 2026-12-21 at $2,763
 - **BGS 9**: 2 sales, newest 2026-11-26 at $700
+- **BGS 6**: 1 sale, newest 2026-12-24 at $183
 
 ## 2019 Sun & Moon Promos Japanese Corocoro Ichiban! August 2019 Celebi #361
 `celebi-japanese-promo-361` · checked 2026-12-24 · https://alt.xyz/itm/1d44ef4a-be18-4241-a4b7-f8894f5cd197/sold

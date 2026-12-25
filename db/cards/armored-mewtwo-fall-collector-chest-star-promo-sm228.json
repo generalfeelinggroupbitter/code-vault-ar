@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-24",
+   "g": "BGS 6",
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-21",
    "g": "BGS 9.5",
    "usd": 2763,
@@ -44,14 +50,67 @@
    "g": "BGS 9",
    "usd": 365,
    "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "BGS 9.5",
+   "usd": 2025,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/1812aab9-9454-4bc2-b296-39e8eb96be2c/sold"
+  "https://alt.xyz/itm/1812aab9-9454-4bc2-b296-39e8eb96be2c/sold",
+  "https://alt.xyz/itm/98973aa6-d682-47d7-a183-036d4ce0be8d/sold"
  ],
  "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "BGS 9.5",
+   18
+  ],
+  [
+   "BGS 9",
+   84
+  ],
+  [
+   "BGS 8.5",
+   78
+  ],
+  [
+   "BGS 8",
+   34
+  ],
+  [
+   "BGS 7.5",
+   12
+  ],
+  [
+   "BGS 7",
+   6
+  ],
+  [
+   "BGS 6.5",
+   9
+  ],
+  [
+   "BGS 6",
+   5
+  ],
+  [
+   "BGS 5.5",
+   5
+  ],
+  [
+   "BGS 5",
+   2
+  ],
+  [
+   "BGS 4",
+   1
+  ]
+ ]
 }
