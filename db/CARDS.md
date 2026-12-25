@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639499 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639580 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130997,9 +130997,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-08-21 at $5
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds League Battle Deck Volcanion Holo #25
-`volcanion-holo-unbroken-bonds-holo-25` · checked 2026-12-24 · https://alt.xyz/itm/ec36a433-4028-49a6-ac9c-c05593462ed4/sold
+`volcanion-holo-unbroken-bonds-holo-25` · checked 2026-12-25 · https://alt.xyz/itm/ec36a433-4028-49a6-ac9c-c05593462ed4/sold, https://alt.xyz/itm/fb652863-6b34-4e78-8b88-2d8c221a4749/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $215
+- **PSA 10**: 16 sales, newest 2026-12-17 at $167
+- **PSA 9**: 16 sales, newest 2025-04-03 at $10
+- **CGC 10**: 3 sales, newest 2026-11-08 at $22
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $8
+- **CGC 9**: 1 sale, newest 2026-10-18 at $8
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $8
+- **BGS 9.5**: 1 sale, newest 2022-12-25 at $11
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds Unb-'20 Yaaa-Trnr's.Tlkt-Ger. Fa/Dedenne Gx #195A
 `fa-dedenne-gx-unbroken-bonds-195` · checked 2026-12-25 · https://alt.xyz/itm/1f5b1a70-6810-42bb-85b7-559cd065ced3/sold, https://alt.xyz/itm/5f4793b1-d396-4eb6-b63d-45f66692ccdf/sold
@@ -139013,9 +139019,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-13 at $88
 
 ## 2019 Team Up English Incineroar Gx #97
-`incineroar-gx-team-up-97` · checked 2026-12-24 · https://alt.xyz/itm/32ab1958-2f17-4fdd-9e0c-6ed8980bc8b9/sold
+`incineroar-gx-team-up-97` · checked 2026-12-25 · https://alt.xyz/itm/32ab1958-2f17-4fdd-9e0c-6ed8980bc8b9/sold, https://alt.xyz/itm/a7d68865-3d9b-4f6d-bdd2-108c3f16ef27/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-17 at $183
+- **PSA 10**: 15 sales, newest 2026-11-17 at $183
+- **PSA 9**: 15 sales, newest 2026-12-02 at $41
+- **PSA 8**: 3 sales, newest 2026-02-15 at $20
+- **PSA 7**: 1 sale, newest 2021-12-16 at $12
+- **CGC 10**: 2 sales, newest 2026-12-21 at $61
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $11
+- **CGC 9**: 5 sales, newest 2026-11-10 at $11
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $6
+- **BGS 9**: 1 sale, newest 2023-10-23 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-10-07 at $150
 
 ## 2019 Unbroken Bonds English Cr. Ice Holo Battle Mind Theme Deck Mewtwo #75
 `mewtwo-unbroken-bonds-holo-75` · checked 2026-12-25 · https://alt.xyz/itm/8ce55e86-496e-4794-89c9-ac2a30771f67/sold, https://alt.xyz/itm/d3d8de79-4a6d-480d-a6d1-4537624d9763/sold
