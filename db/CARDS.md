@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603304 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603414 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127752,9 +127752,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-04 at $4,000
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Psyduck #24
-`psyduck-japanese-tag-bolt-24` · checked 2026-12-24 · https://alt.xyz/itm/9d6afd78-88ef-42fa-afdb-96edfaa5b989/sold
+`psyduck-japanese-tag-bolt-24` · checked 2026-12-25 · https://alt.xyz/itm/9d6afd78-88ef-42fa-afdb-96edfaa5b989/sold, https://alt.xyz/itm/c4d8c0a3-db58-42b8-937e-282924de6bb7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-17 at $60
+- **PSA 10**: 16 sales, newest 2026-12-17 at $60
+- **PSA 9**: 5 sales, newest 2026-11-08 at $40
+- **PSA 8**: 3 sales, newest 2026-11-15 at $14
+- **CGC 10**: 16 sales, newest 2026-12-23 at $16
+- **CGC 9.5**: 3 sales, newest 2026-09-02 at $33
+- **CGC 9**: 11 sales, newest 2026-08-31 at $10
+- **CGC 8.5**: 1 sale, newest 2026-02-27 at $17
+- **BGS 10**: 1 sale, newest 2026-03-28 at $61
+- **BGS 9.5**: 1 sale, newest 2026-03-28 at $20
+- **CGC Pristine 10**: 15 sales, newest 2026-12-21 at $31
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Sabrina's Suggestion #109
 `sabrinas-suggestion-japanese-tag-bolt-109` · checked 2026-12-25 · https://alt.xyz/itm/da58cf9b-605b-4617-a507-f3f37c5d5451/sold, https://alt.xyz/itm/98bfaab0-8099-41b6-9191-8b165bf3c24a/sold
@@ -129225,9 +129234,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-31 at $150
 
 ## 2018 Ultra Pokémon Gx Shiny Zoroark Gx #231
-`zoroark-gx-ultra-231` · checked 2026-12-24 · https://alt.xyz/itm/abfe5972-257d-4d74-937a-5d6dbf2c9ce0/sold
+`zoroark-gx-ultra-231` · checked 2026-12-25 · https://alt.xyz/itm/abfe5972-257d-4d74-937a-5d6dbf2c9ce0/sold, https://alt.xyz/itm/4275502f-1622-452c-b4de-88784a051511/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $67
+- **PSA 10**: 15 sales, newest 2026-12-24 at $128
+- **PSA 9**: 14 sales, newest 2026-12-19 at $40
+- **PSA 8**: 3 sales, newest 2025-10-14 at $18
+- **PSA 7**: 1 sale, newest 2023-10-08 at $9
+- **CGC 10**: 4 sales, newest 2026-09-03 at $48
+- **CGC 9**: 5 sales, newest 2026-08-20 at $30
+- **CGC 8.5**: 1 sale, newest 2026-03-26 at $25
+- **BGS 10**: 1 sale, newest 2026-07-20 at $100
+- **CGC Pristine 10**: 3 sales, newest 2026-10-16 at $125
 
 ## 2018 Ultra Pokémon Gx Shiny Zweilous-Rev.Foil #72
 `zweilous-rev-foil-ultra-72` · checked 2026-12-25 · https://alt.xyz/itm/01f15678-03b6-4043-b47a-2214a22217d1/sold, https://alt.xyz/itm/4cb69908-1f3f-4fa1-96db-d38086f7eab2/sold
