@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597669 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597722 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123231,9 +123231,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-21 at $98
 
 ## 2018 Pokémon Japanese Sun and Moon Strength Expansion Pack Ultra Force Garchomp #28
-`garchomp-japanese-strength-expansion-pack-ultra-force-28` · checked 2026-12-24 · https://alt.xyz/itm/18c36c59-b8e0-4117-b657-38086f662230/sold
+`garchomp-japanese-strength-expansion-pack-ultra-force-28` · checked 2026-12-25 · https://alt.xyz/itm/18c36c59-b8e0-4117-b657-38086f662230/sold, https://alt.xyz/itm/13f97635-37ea-44a0-a857-4b726022912f/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-30 at $100
+- **PSA 10**: 9 sales, newest 2026-11-30 at $100
+- **PSA 9**: 4 sales, newest 2026-10-29 at $18
+- **CGC 10**: 1 sale, newest 2026-09-11 at $19
+- **CGC 9.5**: 1 sale, newest 2026-09-17 at $14
+- **CGC Pristine 10**: 8 sales, newest 2026-09-29 at $35
 
 ## 2018 Pokémon Lost Thunder Cosmos Holo '19 Strong Bond Tin Blissey #153
 `blissey-lost-thunder-cosmos-holo-153` · checked 2026-12-25 · https://alt.xyz/itm/d22259da-c681-44e9-bbe5-8d0b328420cf/sold, https://alt.xyz/itm/19ca9216-e269-407d-8a2f-ca0f0b6595e1/sold
@@ -128417,10 +128421,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-01 at $165
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Celesteela Gx #162
-`celesteela-gx-ultra-162` · checked 2026-12-24 · https://alt.xyz/itm/7a4977d9-48aa-4436-8edb-e26aaf42e54a/sold
+`celesteela-gx-ultra-162` · checked 2026-12-25 · https://alt.xyz/itm/7a4977d9-48aa-4436-8edb-e26aaf42e54a/sold, https://alt.xyz/itm/25ae9a6f-d88a-4ff1-85fb-56ce80cf04eb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $184
-- **PSA 9**: 1 sale, newest 2026-10-25 at $100
+- **PSA 10**: 13 sales, newest 2026-11-15 at $184
+- **PSA 9**: 15 sales, newest 2026-11-04 at $38
+- **PSA 8**: 7 sales, newest 2024-12-12 at $8
+- **CGC 10**: 1 sale, newest 2024-08-19 at $17
+- **CGC 9**: 2 sales, newest 2026-11-12 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-10-12 at $250
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Cyrus #120
 `cyrus-ultra-120` · checked 2026-12-25 · https://alt.xyz/itm/22cd7be6-f177-4108-b03b-68b51be8d535/sold, https://alt.xyz/itm/b21df929-0243-4542-93c3-2abeac4ded80/sold
