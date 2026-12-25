@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598240 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598271 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128494,9 +128494,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-23 at $100
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Celesteela Gx #144
-`celesteela-gx-ultra-144` · checked 2026-12-24 · https://alt.xyz/itm/b8a966a7-4eb2-4496-80d4-8c7cc9755807/sold
+`celesteela-gx-ultra-144` · checked 2026-12-25 · https://alt.xyz/itm/b8a966a7-4eb2-4496-80d4-8c7cc9755807/sold, https://alt.xyz/itm/9477adc0-87b0-46e9-a21b-3d2ed301f2d3/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $165
+- **PSA 10**: 15 sales, newest 2026-12-01 at $165
+- **PSA 9**: 16 sales, newest 2026-12-06 at $35
+- **PSA 8**: 1 sale, newest 2026-11-09 at $10
+- **CGC 9**: 1 sale, newest 2024-11-05 at $10
+- **CGC 8.5**: 1 sale, newest 2025-09-30 at $9
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Celesteela Gx #162
 `celesteela-gx-ultra-162` · checked 2026-12-25 · https://alt.xyz/itm/7a4977d9-48aa-4436-8edb-e26aaf42e54a/sold, https://alt.xyz/itm/25ae9a6f-d88a-4ff1-85fb-56ce80cf04eb/sold
