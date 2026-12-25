@@ -14324,3 +14324,5 @@ kingdra-gx-dragon-majesty-66 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (la
 dialga-gx-forbidden-light-82 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 19 grades
 blaines-last-stand-japanese-dragon-storm-58 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
 leafeon-gx-ultra-prism-13 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
+dusk-mane-necrozma-gx-ultra-prism-163 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 21 grades
+escape-board-ultra-prism-staff-122 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 10 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591666 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591713 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126677,10 +126677,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-17 at $399
 
 ## 2018 Pokémon Sun and Moon Ultra Prism League Cup Staff Escape Board #122
-`escape-board-ultra-prism-staff-122` · checked 2026-12-24 · https://alt.xyz/itm/8b884675-758a-4c62-8cfd-df35f048a2a2/sold
+`escape-board-ultra-prism-staff-122` · checked 2026-12-25 · https://alt.xyz/itm/8b884675-758a-4c62-8cfd-df35f048a2a2/sold, https://alt.xyz/itm/25729a81-bdac-47b8-9c6e-288158b6ccdb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $420
-- **PSA 9**: 1 sale, newest 2026-12-02 at $55
+- **PSA 10**: 2 sales, newest 2026-11-15 at $420
+- **PSA 9**: 5 sales, newest 2026-12-02 at $55
+- **PSA 8**: 3 sales, newest 2026-04-30 at $28
+- **CGC 8**: 1 sale, newest 2026-07-12 at $11
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Lillie #151
 `lillie-151` · checked 2026-12-25 · https://alt.xyz/itm/b46cf5f3-087d-4e60-b865-c2f0a506d936/sold, https://alt.xyz/itm/6dd69667-734e-4478-9f51-ac3404d4e557/sold
@@ -126793,11 +126795,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2025-06-08 at $37
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Dusk Mane Necrozma Gx #163
-`dusk-mane-necrozma-gx-ultra-prism-163` · checked 2026-12-24 · https://alt.xyz/itm/d51dd4ff-ab69-40f6-bd36-1cca045bdf98/sold
+`dusk-mane-necrozma-gx-ultra-prism-163` · checked 2026-12-25 · https://alt.xyz/itm/d51dd4ff-ab69-40f6-bd36-1cca045bdf98/sold, https://alt.xyz/itm/31b72fc7-56b9-4a9f-93d5-8786643e28cc/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $265
-- **PSA 9**: 2 sales, newest 2026-11-27 at $55
-- **CGC 10**: 1 sale, newest 2026-12-11 at $76
+- **PSA 10**: 16 sales, newest 2026-12-13 at $265
+- **PSA 9**: 15 sales, newest 2026-11-27 at $55
+- **PSA 8**: 14 sales, newest 2026-12-13 at $23
+- **PSA 7**: 1 sale, newest 2025-11-23 at $26
+- **PSA 5**: 1 sale, newest 2021-09-26 at $22
+- **CGC 10**: 2 sales, newest 2026-12-11 at $76
+- **CGC 9**: 1 sale, newest 2025-03-02 at $20
+- **CGC 8**: 1 sale, newest 2026-02-09 at $15
+- **BGS 7.5**: 1 sale, newest 2025-09-28 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $169
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Glaceon Gx #159
 `glaceon-gx-ultra-prism-159` · checked 2026-12-25 · https://alt.xyz/itm/b9354b53-e1b8-4d4d-9774-124a5695525a/sold, https://alt.xyz/itm/2e43fab4-2802-4133-aa0e-7f56160d1f77/sold
