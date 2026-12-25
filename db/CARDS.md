@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632110 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 632156 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129458,10 +129458,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $203
 
 ## 2019 Card Game Sun and Moon Family Pokémon Card Game Japanese Mew #026
-`mew-japanese-card-game-family-card-game-26` · checked 2026-12-24 · https://alt.xyz/itm/fdf9a5da-94a9-4975-bebc-2db419f2adf0/sold
+`mew-japanese-card-game-family-card-game-26` · checked 2026-12-25 · https://alt.xyz/itm/fdf9a5da-94a9-4975-bebc-2db419f2adf0/sold, https://alt.xyz/itm/1a3032af-6565-4538-adc2-c3fe3e68534b/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-28 at $310
-- **CGC 10**: 2 sales, newest 2026-10-22 at $200
+- **PSA 10**: 16 sales, newest 2026-11-28 at $310
+- **PSA 9**: 6 sales, newest 2026-06-04 at $315
+- **PSA 8**: 4 sales, newest 2026-11-15 at $51
+- **PSA 6**: 1 sale, newest 2023-08-20 at $16
+- **CGC 10**: 4 sales, newest 2026-10-22 at $200
+- **CGC 8.5**: 1 sale, newest 2025-08-26 at $15
+- **CGC 7.5**: 1 sale, newest 2026-05-21 at $20
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $106
 
 ## 2019 Card Game Sun and Moon Family Pokémon Card Game Japanese Pikachu #018
 `pikachu-japanese-card-game-family-card-game-18` · checked 2026-12-24 · https://alt.xyz/itm/7f975458-29cc-4776-b6d6-9261e87907c1/sold
@@ -137116,10 +137123,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-05-22 at $42
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Giratina #86
-`giratina-unified-minds-reverse-holo-86` · checked 2026-12-24 · https://alt.xyz/itm/9a5bbe16-8e3a-4691-92a6-5ad315915af8/sold
+`giratina-unified-minds-reverse-holo-86` · checked 2026-12-25 · https://alt.xyz/itm/9a5bbe16-8e3a-4691-92a6-5ad315915af8/sold, https://alt.xyz/itm/1d74485b-7f0f-46e3-aee3-1cf16a954f1e/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-22 at $280
-- **CGC 10**: 2 sales, newest 2026-11-09 at $250
+- **PSA 10**: 9 sales, newest 2026-07-05 at $560
+- **PSA 9**: 9 sales, newest 2026-12-22 at $280
+- **PSA 8**: 3 sales, newest 2026-05-03 at $9
+- **CGC 10**: 3 sales, newest 2026-11-09 at $264
+- **CGC 9**: 3 sales, newest 2026-12-13 at $30
+- **CGC 8**: 1 sale, newest 2026-12-22 at $21
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Lapras #36
 `lapras-unified-minds-reverse-holo-36` · checked 2026-12-25 · https://alt.xyz/itm/b395f495-5c73-4d5b-b2d4-fb6f991d6180/sold, https://alt.xyz/itm/3a781006-c34c-4289-a005-a8c8b7ba4447/sold
