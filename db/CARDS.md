@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 644883 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 645116 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69005,12 +69005,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $150
 
 ## 2010 Pokémon HeartGold & SoulSilver Unleashed #95 Entei & Suicune LEGEND (bottom half) Holo
-`entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo` · checked 2026-12-07 · -
+`entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo` · checked 2026-12-26 · https://alt.xyz/itm/d7fd036d-6036-47ef-abb1-86024454ed0b/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-13 at $1,300
-- **PSA 8**: 3 sales, newest 2026-11-15 at $228
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $174
-- **CGC 8**: 1 sale, newest 2026-11-08 at $84
+- **PSA 10**: 4 sales, newest 2025-08-10 at $2,520
+- **PSA 9**: 16 sales, newest 2026-11-13 at $1,300
+- **PSA 8**: 16 sales, newest 2026-11-15 at $228
+- **PSA 7**: 16 sales, newest 2026-12-23 at $140
+- **PSA 6**: 16 sales, newest 2026-12-21 at $165
+- **PSA 5**: 13 sales, newest 2026-08-16 at $120
+- **PSA 4**: 4 sales, newest 2026-06-17 at $80
+- **PSA 3**: 1 sale, newest 2023-09-22 at $20
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $144
+- **CGC 9**: 3 sales, newest 2025-10-24 at $221
+- **CGC 8.5**: 11 sales, newest 2026-11-08 at $174
+- **CGC 8**: 5 sales, newest 2026-11-08 at $84
+- **CGC 7**: 2 sales, newest 2026-10-11 at $103
+- **BGS 9**: 1 sale, newest 2024-05-19 at $62
+- **BGS 6.5**: 1 sale, newest 2024-12-08 at $16
+- **BGS 7.5**: 1 sale, newest 2026-10-04 at $110
+- **CGC 6**: 1 sale, newest 2026-11-11 at $81
+- **CGC 7.5**: 1 sale, newest 2026-04-06 at $123
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $89
+- **PSA 8.5**: 1 sale, newest 2023-08-02 at $50
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Cosmos Steelix #24
 `steelix-unleashed-cosmos-24` · checked 2026-12-18 · https://alt.xyz/itm/a87776f0-6837-46b7-a076-f290c197c31c/sold, https://alt.xyz/itm/a1f9b0f6-65e0-4a75-9f38-90eca3d67f9d/sold
@@ -143621,9 +143637,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $204
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #139 UR Gold
-`charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139` · checked 2026-12-07 · -
+`charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139` · checked 2026-12-26 · https://alt.xyz/itm/0492f4ea-465b-4785-a115-96b9a715bbaa/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $125
+- **PSA 10**: 17 sales, newest 2026-12-24 at $149
+- **PSA 9**: 16 sales, newest 2026-11-23 at $44
+- **PSA 8**: 6 sales, newest 2026-12-10 at $25
+- **PSA 7**: 2 sales, newest 2026-04-25 at $59
+- **PSA 6**: 2 sales, newest 2025-02-09 at $21
+- **PSA 5**: 1 sale, newest 2026-01-26 at $55
+- **CGC 10**: 15 sales, newest 2026-12-03 at $65
+- **CGC 9.5**: 7 sales, newest 2026-12-10 at $22
+- **CGC 9**: 9 sales, newest 2026-09-26 at $87
+- **CGC 8.5**: 4 sales, newest 2026-09-26 at $85
+- **BGS 10**: 15 sales, newest 2026-12-07 at $150
+- **BGS 9.5**: 15 sales, newest 2026-12-20 at $47
+- **BGS 9**: 2 sales, newest 2025-01-21 at $31
+- **BGS Black Label 10**: 1 sale, newest 2025-11-05 at $1,300
+- **CGC 7.5**: 1 sale, newest 2025-02-16 at $26
+- **CGC Authentic**: 1 sale, newest 2025-05-01 at $40
+- **CGC Pristine 10**: 13 sales, newest 2026-12-20 at $78
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #66 Holo
 `charizard-ex-japanese-ruler-of-the-black-flame-66` · checked 2026-12-16 · https://alt.xyz/itm/765ad04a-840c-4fd4-bb6a-0c31d36f54c5/sold

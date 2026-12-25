@@ -4333,3 +4333,7 @@ mew-japanese-double-blaze-holo-37 | BGS 9.5 | $3 | 2024-06-21 | Alt-reported eBa
 absol-japanese-remix-bout-43 | PSA 10 | $12 | 2025-02-16 | Alt-reported eBay (auction) | grade median $94 | OPEN
 electrode-gx-hidden-fates-sv57 | CGC 9 | $3 | 2025-03-28 | Alt-reported eBay (auction) | grade median $14 | OPEN
 dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | CGC 9 | $3 | 2026-12-19 | Alt-reported eBay (auction) | grade median $20 | OPEN
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | PSA 6 | $27 | 2024-02-21 | Alt-reported eBay (auction) | grade median $110 | OPEN
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | PSA 4 | $8 | 2023-07-14 | Alt-reported eBay (auction) | grade median $44 | OPEN
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | PSA 5 | $16 | 2023-06-21 | Alt-reported eBay (auction) | grade median $65 | OPEN
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | PSA 4 | $8 | 2023-04-23 | Alt-reported eBay (auction) | grade median $44 | OPEN
