@@ -15015,3 +15015,5 @@ venusaur-snivy-gx-japanese-remix-bout-66 | ONEREAD-DONE | 2026-12-25 | replaced 
 incineroar-gx-team-up-188 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
 silvally-gx-cosmic-eclipse-227 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 25 grades
 detective-yoshida-japanese-pikachu-25 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 24 grades
+quagsire-v-japanese-sword-shield-promo-311 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 10 grades
+arceus-dialga-palkia-gx-japanese-alter-genesis-99 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 17 grades

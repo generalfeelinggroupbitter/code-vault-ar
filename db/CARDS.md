@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 633487 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 633547 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130455,9 +130455,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-05-03 at $100
 
 ## 2019 Pokémon Japanese Sun & Moon Alter Genesis Arceus/Dialga/Palkia Gx #99
-`arceus-dialga-palkia-gx-japanese-alter-genesis-99` · checked 2026-12-24 · https://alt.xyz/itm/a2dde310-4afc-4c56-baa5-d6124989cb8d/sold
+`arceus-dialga-palkia-gx-japanese-alter-genesis-99` · checked 2026-12-25 · https://alt.xyz/itm/a2dde310-4afc-4c56-baa5-d6124989cb8d/sold, https://alt.xyz/itm/67265e67-dfa8-46b6-9b8d-39021f191601/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $149
+- **PSA 10**: 14 sales, newest 2026-12-17 at $149
+- **PSA 9**: 16 sales, newest 2026-11-15 at $29
+- **PSA 8**: 1 sale, newest 2026-09-30 at $28
+- **CGC 10**: 8 sales, newest 2026-06-26 at $40
+- **CGC 9.5**: 1 sale, newest 2025-03-09 at $31
+- **CGC 9**: 2 sales, newest 2026-03-21 at $16
+- **CGC 8**: 2 sales, newest 2026-09-09 at $22
+- **BGS 9.5**: 2 sales, newest 2024-11-18 at $24
+- **CGC Pristine 10**: 14 sales, newest 2026-12-17 at $80
 
 ## 2019 Pokémon Japanese Sun & Moon Gg End Garchomp/Giratina Gx #59
 `garchomp-giratina-gx-japanese-gg-end-59` · checked 2026-12-24 · https://alt.xyz/itm/deae9758-e887-44e3-950c-e3673324cb51/sold
@@ -138007,10 +138015,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-06-14 at $98
 
 ## 2019 Sword & Shield Promos - Japanese Pokémon Gym Promo Pack 12 Quagsire V #311
-`quagsire-v-japanese-sword-shield-promo-311` · checked 2026-12-24 · https://alt.xyz/itm/0f485356-2794-4524-9e8b-2adafebb4548/sold
+`quagsire-v-japanese-sword-shield-promo-311` · checked 2026-12-25 · https://alt.xyz/itm/0f485356-2794-4524-9e8b-2adafebb4548/sold, https://alt.xyz/itm/6351c832-5dea-4641-ac16-5493f4cefc85/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-30 at $306
-- **PSA 9**: 1 sale, newest 2026-11-11 at $133
+- **PSA 10**: 2 sales, newest 2026-10-30 at $306
+- **PSA 9**: 2 sales, newest 2026-11-11 at $133
+- **CGC 8.5**: 2 sales, newest 2026-12-22 at $10
+- **CGC 8**: 1 sale, newest 2026-12-22 at $8
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $10
 
 ## 2019 Tag Team Gx: Tag All Stars - Sm12a Japanese Darkrai/Umbreon Gx #215
 `darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-sm12a-215` · checked 2026-12-25 · https://alt.xyz/itm/e8ecad90-c77f-48ab-84d0-4bbfc05599eb/sold, https://alt.xyz/itm/3919e92d-17cf-42b6-bc96-a3b6b4f2615a/sold
