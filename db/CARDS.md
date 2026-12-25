@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585197 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585239 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122033,11 +122033,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-04-20 at $55
 
 ## 2018 Bandai Carddass Pokémon Quest Collection Stickers Japanese Vulpix #37
-`vulpix-japanese-bandai-carddass-quest-collection-stickers-37` · checked 2026-12-24 · https://alt.xyz/itm/0278b0d0-2f99-496d-bf32-287f058c07c9/sold
+`vulpix-japanese-bandai-carddass-quest-collection-stickers-37` · checked 2026-12-25 · https://alt.xyz/itm/0278b0d0-2f99-496d-bf32-287f058c07c9/sold, https://alt.xyz/itm/03f5ddad-bd11-457c-bfd5-935e6a0a2f35/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $1,300
+- **PSA 10**: 2 sales, newest 2026-10-02 at $1,300
 - **CGC 10**: 1 sale, newest 2026-12-20 at $186
 - **CGC 9**: 1 sale, newest 2026-12-20 at $115
+- **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $528
 
 ## 2018 Black Star Promos - Sun & Moon English Celestial Storm Prerelease Kyogre #SM129
 `kyogre-star-promo-prerelease-sm129` · checked 2026-12-24 · https://alt.xyz/itm/1668780a-95de-4150-b10a-4a47f05226f9/sold
@@ -123977,11 +123978,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-17 at $163
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Xerneas Gx #139
-`xerneas-gx-forbidden-light-139` · checked 2026-12-24 · https://alt.xyz/itm/814d5e34-bfb5-41d2-afe0-ff42e74fb339/sold
+`xerneas-gx-forbidden-light-139` · checked 2026-12-25 · https://alt.xyz/itm/814d5e34-bfb5-41d2-afe0-ff42e74fb339/sold, https://alt.xyz/itm/e5a17038-355e-45fe-942a-384165e39b26/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $679
-- **PSA 9**: 2 sales, newest 2026-12-02 at $123
-- **PSA 8**: 1 sale, newest 2026-11-06 at $100
+- **PSA 10**: 16 sales, newest 2026-12-06 at $679
+- **PSA 9**: 14 sales, newest 2026-12-02 at $123
+- **PSA 8**: 7 sales, newest 2026-11-06 at $100
+- **PSA 6**: 1 sale, newest 2026-03-17 at $38
+- **PSA 5**: 2 sales, newest 2026-03-22 at $26
+- **PSA 4**: 1 sale, newest 2026-10-09 at $41
+- **CGC 10**: 1 sale, newest 2025-04-21 at $160
+- **CGC 9**: 2 sales, newest 2026-07-26 at $58
+- **CGC 8.5**: 3 sales, newest 2025-10-02 at $40
+- **CGC 6**: 1 sale, newest 2026-04-26 at $18
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Zygarde Gx #136
 `zygarde-gx-forbidden-light-136` · checked 2026-12-24 · https://alt.xyz/itm/9b261a47-3b14-480e-98d3-a73a58761e7d/sold

@@ -14175,3 +14175,5 @@ greninja-gx-forbidden-light-120 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales 
 mimikyu-daiichi-pan-december-2018-promotion-294 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 15 grades
 dialga-gx-forbidden-light-138 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
 rayquaza-gx-japanese-sky-splitting-charisma-109 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
+vulpix-japanese-bandai-carddass-quest-collection-stickers-37 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 8 grades
+xerneas-gx-forbidden-light-139 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
