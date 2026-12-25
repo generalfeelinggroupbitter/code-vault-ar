@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 615246 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 615392 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132146,9 +132146,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-17 at $400
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Mewtwo #12
-`mewtwo-detective-pikachu-holo-12` · checked 2026-12-24 · https://alt.xyz/itm/32e4cd5b-c7c0-4b5a-b355-b12064975dd9/sold
+`mewtwo-detective-pikachu-holo-12` · checked 2026-12-25 · https://alt.xyz/itm/32e4cd5b-c7c0-4b5a-b355-b12064975dd9/sold, https://alt.xyz/itm/9e965dd0-9119-42b0-a68a-0452f5b21340/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-19 at $880
+- **PSA 10**: 15 sales, newest 2026-12-19 at $880
+- **PSA 9**: 13 sales, newest 2026-12-13 at $45
+- **PSA 8**: 16 sales, newest 2026-12-22 at $54
+- **PSA 7**: 6 sales, newest 2026-10-18 at $19
+- **PSA 6**: 2 sales, newest 2026-10-03 at $21
+- **CGC 10**: 4 sales, newest 2026-05-06 at $30
+- **CGC 9.5**: 2 sales, newest 2026-08-22 at $70
+- **CGC 9**: 11 sales, newest 2026-10-31 at $20
+- **CGC 8.5**: 10 sales, newest 2026-12-08 at $15
+- **CGC 8**: 1 sale, newest 2025-10-19 at $20
+- **BGS 9.5**: 1 sale, newest 2026-06-15 at $45
+- **BGS 9**: 1 sale, newest 2021-05-10 at $21
+- **BGS 7**: 1 sale, newest 2026-08-07 at $21
+- **CGC 7.5**: 1 sale, newest 2024-09-08 at $12
+- **CGC Authentic**: 3 sales, newest 2026-11-11 at $105
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Snubbull #15
 `snubbull-detective-pikachu-holo-15` · checked 2026-12-24 · https://alt.xyz/itm/3733ed9e-9db1-4cf6-8ad5-9ac7c68ac136/sold
@@ -132254,9 +132268,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 4 sales, newest 2026-11-22 at $168
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Steelix #060
-`steelix-japanese-dream-league-60` · checked 2026-12-24 · https://alt.xyz/itm/bacbdf64-4d73-4a30-9ed2-9c5cf12e9eda/sold, https://alt.xyz/itm/ad466c9a-6a6d-40b7-b8b6-a5a61c998330/sold
+`steelix-japanese-dream-league-60` · checked 2026-12-25 · https://alt.xyz/itm/bacbdf64-4d73-4a30-9ed2-9c5cf12e9eda/sold, https://alt.xyz/itm/ad466c9a-6a6d-40b7-b8b6-a5a61c998330/sold, https://alt.xyz/itm/010a8753-aae4-4c7f-8c5e-cfe5f418fd0b/sold
 
-- **BBlack Label 10**: 2 sales, newest 2026-11-29 at $910
+- **CGC 10**: 16 sales, newest 2026-12-22 at $20
+- **CGC 9.5**: 2 sales, newest 2026-01-02 at $29
+- **CGC 9**: 9 sales, newest 2026-12-08 at $9
+- **CGC 8.5**: 4 sales, newest 2026-02-18 at $23
+- **BGS 10**: 11 sales, newest 2026-05-12 at $80
+- **BGS 9.5**: 4 sales, newest 2026-02-08 at $17
+- **BGS 9**: 1 sale, newest 2024-01-14 at $14
+- **BGS Black Label 10**: 8 sales, newest 2026-11-29 at $910
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $65
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Hyper Rare Lunala/Solgaleo Gx #070
 `lunala-solgaleo-gx-japanese-dream-league-70` · checked 2026-12-25 · https://alt.xyz/itm/dfbba77c-7885-4799-be3a-70f782c76409/sold, https://alt.xyz/itm/552a8a50-76c1-4b63-ad6d-0701317b8927/sold
