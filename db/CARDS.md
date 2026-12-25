@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 634079 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 634204 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134843,9 +134843,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2025-12-19 at $100
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Dusknoir/Trevenant Gx #179
-`dusknoir-trevenant-gx-japanese-tag-team-all-stars-179` · checked 2026-12-24 · https://alt.xyz/itm/a4a1ca11-3809-4442-b7ba-d7bdfcce872d/sold
+`dusknoir-trevenant-gx-japanese-tag-team-all-stars-179` · checked 2026-12-25 · https://alt.xyz/itm/a4a1ca11-3809-4442-b7ba-d7bdfcce872d/sold, https://alt.xyz/itm/6c05388a-da1d-411c-a477-98581d46e77d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $200
+- **PSA 10**: 15 sales, newest 2026-12-19 at $185
+- **PSA 9**: 15 sales, newest 2026-12-13 at $78
+- **PSA 8**: 4 sales, newest 2026-05-23 at $61
+- **PSA 7**: 1 sale, newest 2021-12-12 at $17
+- **PSA 6**: 2 sales, newest 2025-02-17 at $34
+- **CGC 10**: 14 sales, newest 2026-10-03 at $120
+- **CGC 9.5**: 2 sales, newest 2024-10-17 at $30
+- **CGC 9**: 3 sales, newest 2026-03-28 at $74
+- **CGC 8.5**: 2 sales, newest 2026-07-26 at $54
+- **CGC 8**: 2 sales, newest 2024-05-11 at $19
+- **BGS 10**: 2 sales, newest 2024-07-22 at $91
+- **BGS 9.5**: 4 sales, newest 2026-12-17 at $95
+- **CGC Authentic**: 2 sales, newest 2026-11-20 at $40
+- **CGC Pristine 10**: 7 sales, newest 2026-12-10 at $128
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Eevee Gx #188
 `eevee-gx-japanese-tag-team-all-stars-188` · checked 2026-12-25 · https://alt.xyz/itm/6c9eb0be-0c94-4b0d-8eda-aa9ee01201aa/sold, https://alt.xyz/itm/6da784db-376f-472b-9137-9cdf99ac6452/sold
@@ -136198,9 +136211,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 4 sales, newest 2026-09-22 at $40
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Dedenne Gx #57
-`dedenne-gx-unbroken-bonds-57` · checked 2026-12-24 · https://alt.xyz/itm/387b5e87-31f5-4345-8ef1-88befaa6d7b1/sold
+`dedenne-gx-unbroken-bonds-57` · checked 2026-12-25 · https://alt.xyz/itm/387b5e87-31f5-4345-8ef1-88befaa6d7b1/sold, https://alt.xyz/itm/ed013a7b-1008-45dc-bedb-0b4308ad9831/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $134
+- **PSA 10**: 15 sales, newest 2026-12-13 at $134
+- **PSA 9**: 16 sales, newest 2026-05-16 at $21
+- **PSA 8**: 3 sales, newest 2024-08-10 at $5
+- **PSA 7**: 3 sales, newest 2026-09-09 at $22
+- **PSA 5**: 1 sale, newest 2023-03-12 at $9
+- **CGC 10**: 9 sales, newest 2026-11-24 at $22
+- **CGC 9.5**: 1 sale, newest 2024-11-17 at $8
+- **CGC 9**: 12 sales, newest 2026-08-17 at $6
+- **CGC 8.5**: 2 sales, newest 2026-07-26 at $10
+- **CGC 8**: 1 sale, newest 2026-02-08 at $7
+- **BGS 8.5**: 1 sale, newest 2024-01-21 at $11
+- **BGS 7.5**: 1 sale, newest 2024-01-21 at $11
+- **CGC Authentic**: 1 sale, newest 2026-12-21 at $99
+- **CGC Pristine 10**: 4 sales, newest 2026-10-05 at $100
+- **SGC 10**: 1 sale, newest 2026-07-07 at $70
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Gardevoir/Sylveon Gx #130
 `gardevoir-sylveon-gx-unbroken-bonds-130` · checked 2026-12-25 · https://alt.xyz/itm/52bc90da-1865-43a4-ab1c-863910548624/sold, https://alt.xyz/itm/e68dbe4a-927a-416d-8924-e58d19b78a3e/sold

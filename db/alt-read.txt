@@ -15025,3 +15025,5 @@ reshiram-charizard-gx-2019-world-championships-deck-perfection-20 | ONEREAD-DONE
 venomoth-gx-unbroken-bonds-193 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 19 grades
 machamp-marshadow-gx-unbroken-bonds-82 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 34 grades
 latios-gx-japanese-miracle-twins-109 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 21 grades
+dedenne-gx-unbroken-bonds-57 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 23 grades
+dusknoir-trevenant-gx-japanese-tag-team-all-stars-179 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 18 grades
