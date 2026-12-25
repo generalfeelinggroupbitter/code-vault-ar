@@ -14225,3 +14225,5 @@ white-kyurem-gx-dragon-majesty-74 | ONEREAD-DONE | 2026-12-25 | replaced 13 sale
 scizor-gx-celestial-storm-175 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
 flareon-japanese-bandai-carddass-quest-collection-stickers-136 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 9 grades
 sceptile-gx-lost-thunder-216 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
+gengar-mimikyu-gx-japanese-tag-bolt-102 | ONEREAD-DONE | 2026-12-25 | replaced 33 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 25 grades
+electrode-gx-celestial-storm-172 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 22 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587343 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587440 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123489,10 +123489,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2023-11-20 at $25
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Secret Rare Electrode Gx #172
-`electrode-gx-celestial-storm-172` · checked 2026-12-24 · https://alt.xyz/itm/1391fc18-8a32-46dc-96c2-8a2839dccb0a/sold
+`electrode-gx-celestial-storm-172` · checked 2026-12-25 · https://alt.xyz/itm/1391fc18-8a32-46dc-96c2-8a2839dccb0a/sold, https://alt.xyz/itm/029e5b69-3bbd-4117-b4f8-fd886d41e9af/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-20 at $310
-- **PSA 9**: 1 sale, newest 2026-11-06 at $61
+- **PSA 10**: 16 sales, newest 2026-12-20 at $840
+- **PSA 9**: 15 sales, newest 2026-11-18 at $32
+- **PSA 8**: 1 sale, newest 2026-01-22 at $19
+- **PSA 7**: 1 sale, newest 2026-05-03 at $18
+- **CGC 10**: 1 sale, newest 2024-11-29 at $30
+- **CGC 9.5**: 1 sale, newest 2024-03-25 at $13
+- **CGC 9**: 4 sales, newest 2025-11-11 at $13
+- **CGC 8.5**: 1 sale, newest 2025-09-07 at $21
+- **CGC 7**: 1 sale, newest 2026-03-12 at $7
+- **CGC 6.5**: 1 sale, newest 2025-08-17 at $10
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Secret Rare Mr. Mime Gx #173
 `mr-mime-gx-celestial-storm-173` · checked 2026-12-24 · https://alt.xyz/itm/05508f70-0bc8-4b6e-86b8-f4444a8e61c6/sold
@@ -125692,13 +125700,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2025-02-13 at $18
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Gengar/Mimikyu Gx #102
-`gengar-mimikyu-gx-japanese-tag-bolt-102` · checked 2026-12-24 · https://alt.xyz/itm/7e86a34e-ad08-4339-be5f-74c2420f6455/sold
+`gengar-mimikyu-gx-japanese-tag-bolt-102` · checked 2026-12-25 · https://alt.xyz/itm/7e86a34e-ad08-4339-be5f-74c2420f6455/sold, https://alt.xyz/itm/3ed5a767-56e6-492c-be01-adff31d890cc/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $510
-- **PSA 9**: 11 sales, newest 2026-12-18 at $150
-- **PSA 8**: 2 sales, newest 2026-12-18 at $135
-- **CGC 10**: 3 sales, newest 2026-11-28 at $299
-- **CGC 9**: 1 sale, newest 2026-12-22 at $95
+- **PSA 10**: 14 sales, newest 2026-12-20 at $510
+- **PSA 9**: 14 sales, newest 2026-12-18 at $150
+- **PSA 8**: 16 sales, newest 2026-12-18 at $135
+- **PSA 6**: 1 sale, newest 2024-11-03 at $52
+- **CGC 10**: 16 sales, newest 2026-11-28 at $299
+- **CGC 9.5**: 3 sales, newest 2025-12-04 at $150
+- **CGC 9**: 6 sales, newest 2026-12-22 at $95
+- **CGC 8.5**: 1 sale, newest 2025-09-07 at $65
+- **BGS 10**: 1 sale, newest 2024-08-29 at $125
+- **BGS 9.5**: 6 sales, newest 2026-03-04 at $174
+- **BGS 9**: 2 sales, newest 2026-02-15 at $125
+- **BGS 8.5**: 1 sale, newest 2025-03-08 at $60
+- **CGC 5**: 1 sale, newest 2024-02-16 at $17
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $98
+- **CGC Pristine 10**: 16 sales, newest 2026-12-15 at $550
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Gengar/Mimikyu Gx #103
 `gengar-mimikyu-gx-japanese-tag-bolt-103` · checked 2026-12-25 · https://alt.xyz/itm/eabd4728-1fa4-4dbc-9192-d8c45a0baebf/sold, https://alt.xyz/itm/b7883812-8145-4148-ae44-6f14fbb32cb1/sold
