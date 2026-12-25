@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603414 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603450 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122911,9 +122911,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $11
 
 ## 2018 Pokémon Dragon Storm Japanese Lapras #17
-`lapras-japanese-dragon-storm-17` · checked 2026-12-24 · https://alt.xyz/itm/38554888-7455-43d3-a384-4c6635e1b784/sold
+`lapras-japanese-dragon-storm-17` · checked 2026-12-25 · https://alt.xyz/itm/38554888-7455-43d3-a384-4c6635e1b784/sold, https://alt.xyz/itm/b4fa7e6e-2828-4510-9cb2-8d1eb3da184f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $67
+- **PSA 10**: 5 sales, newest 2026-11-27 at $44
+- **PSA 9**: 1 sale, newest 2026-11-11 at $36
+- **CGC Pristine 10**: 1 sale, newest 2025-09-11 at $32
 
 ## 2018 Pokémon Dragon Storm Japanese Magikarp #15
 `magikarp-japanese-dragon-storm-15` · checked 2026-12-25 · https://alt.xyz/itm/007085fd-0ff3-4218-bf22-db2a9e05656e/sold, https://alt.xyz/itm/0f26ffb3-3c1e-462d-ab47-c218b4250b16/sold
@@ -128640,10 +128642,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-06 at $312
 
 ## 2018 Pokémon Thunderclap Spark Japanese Genesect Gx #41
-`genesect-gx-japanese-thunderclap-spark-41` · checked 2026-12-24 · https://alt.xyz/itm/f082c5fe-757d-45c7-aa58-e465eaa62029/sold
+`genesect-gx-japanese-thunderclap-spark-41` · checked 2026-12-25 · https://alt.xyz/itm/f082c5fe-757d-45c7-aa58-e465eaa62029/sold, https://alt.xyz/itm/5eba1820-1c8e-4f71-8e04-1e2bc7d20a39/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-08 at $65
-- **PSA 9**: 1 sale, newest 2026-10-08 at $63
+- **PSA 10**: 4 sales, newest 2026-10-08 at $65
+- **PSA 9**: 3 sales, newest 2026-10-08 at $63
+- **CGC 10**: 13 sales, newest 2026-12-03 at $12
+- **CGC 9**: 2 sales, newest 2026-05-21 at $14
+- **CGC 8.5**: 2 sales, newest 2026-07-23 at $2
+- **BGS 9.5**: 2 sales, newest 2024-12-20 at $2
+- **BGS 9**: 1 sale, newest 2024-03-18 at $5
+- **BGS Black Label 10**: 2 sales, newest 2024-10-27 at $180
+- **CGC 5.5**: 1 sale, newest 2026-05-31 at $7
+- **CGC Pristine 10**: 4 sales, newest 2025-08-10 at $25
 
 ## 2018 Pokémon Thunderclap Spark Japanese Kahili #065
 `kahili-japanese-thunderclap-spark-65` · checked 2026-12-25 · https://alt.xyz/itm/9d78ab17-6197-4385-8362-bb9206b00af9/sold, https://alt.xyz/itm/c3f6d322-4a78-4f79-8353-3edee4d6417c/sold
