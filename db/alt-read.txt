@@ -14614,3 +14614,5 @@ totodile-japanese-champion-road-15 | ONEREAD-DONE | 2026-12-25 | replaced 2 sale
 guzma-reverse-foil-ultra-reverse-holo-130 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 2 grades
 dawn-wings-necrozma-gx-star-promo-sm101 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 23 grades
 guzma-ultra-152 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
+liza-tate-japanese-sky-splitting-charisma-103 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 12 grades
+tapu-bulu-gx-ultra-244 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 14 grades

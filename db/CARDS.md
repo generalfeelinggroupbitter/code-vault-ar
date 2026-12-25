@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603593 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603652 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128867,9 +128867,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-08 at $1,200
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Liza/Tate #103
-`liza-tate-japanese-sky-splitting-charisma-103` · checked 2026-12-24 · https://alt.xyz/itm/3dcab00c-c1e2-40c6-9553-37f2af64ccda/sold
+`liza-tate-japanese-sky-splitting-charisma-103` · checked 2026-12-25 · https://alt.xyz/itm/3dcab00c-c1e2-40c6-9553-37f2af64ccda/sold, https://alt.xyz/itm/88431949-a713-4112-a315-da939c62afc9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-01 at $55
+- **PSA 10**: 15 sales, newest 2026-12-01 at $55
+- **PSA 9**: 7 sales, newest 2026-05-02 at $35
+- **PSA 7**: 1 sale, newest 2026-05-06 at $39
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Steven's Resolve #102
 `stevens-resolve-japanese-sky-splitting-charisma-102` · checked 2026-12-25 · https://alt.xyz/itm/0a6642a6-b024-4c45-8adb-eff221412081/sold, https://alt.xyz/itm/222daef6-affa-4636-8f83-317d1c6ead87/sold
@@ -129236,9 +129238,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2023-02-15 at $20
 
 ## 2018 Ultra Pokémon Gx Shiny Tapu Bulu Gx #244
-`tapu-bulu-gx-ultra-244` · checked 2026-12-24 · https://alt.xyz/itm/9ced068d-b9a2-4fe5-9f5d-04258c610be6/sold
+`tapu-bulu-gx-ultra-244` · checked 2026-12-25 · https://alt.xyz/itm/9ced068d-b9a2-4fe5-9f5d-04258c610be6/sold, https://alt.xyz/itm/dbf91895-0ac1-4f2c-b78a-df6fe28e2e7d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $50
+- **PSA 10**: 15 sales, newest 2026-12-20 at $50
+- **PSA 9**: 12 sales, newest 2024-12-26 at $13
+- **CGC 10**: 4 sales, newest 2026-09-22 at $25
+- **CGC Pristine 10**: 9 sales, newest 2026-10-11 at $33
 
 ## 2018 Ultra Pokémon Gx Shiny Tapu Fini Gx #245
 `tapu-fini-gx-ultra-245` · checked 2026-12-25 · https://alt.xyz/itm/cf7d8c4d-4e3c-4730-8d93-5843b9ccb8f1/sold, https://alt.xyz/itm/990c233f-9305-448f-a81a-068866723e9b/sold
