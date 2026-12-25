@@ -14501,3 +14501,4 @@ eevee-gx-japanese-start-battle-promo-245 | ONEREAD-DONE | 2026-12-25 | replaced 
 raikou-ultra-34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 11 grades
 tyranitar-gx-japanese-super-burst-impact-59 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 18 grades
 xurkitree-rev-foil-ultra-38 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 1 grades
+naganadel-gx-forbidden-light-56 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 17 grades

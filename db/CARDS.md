@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599186 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599218 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124839,9 +124839,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-29 at $105
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Naganadel Gx #56
-`naganadel-gx-forbidden-light-56` · checked 2026-12-24 · https://alt.xyz/itm/9025928c-8e47-4ac1-a334-5247f9a0a412/sold
+`naganadel-gx-forbidden-light-56` · checked 2026-12-25 · https://alt.xyz/itm/9025928c-8e47-4ac1-a334-5247f9a0a412/sold, https://alt.xyz/itm/31c37020-4c83-43cc-a27a-6157f05ad66e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-07 at $108
+- **PSA 10**: 16 sales, newest 2026-12-07 at $108
+- **PSA 9**: 15 sales, newest 2026-09-29 at $21
+- **PSA 8**: 2 sales, newest 2026-07-21 at $12
+- **PSA 6**: 1 sale, newest 2026-04-09 at $8
+- **CGC 10**: 1 sale, newest 2026-06-14 at $19
+- **BGS 7**: 1 sale, newest 2025-08-01 at $14
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Palkia Gx #119
 `palkia-gx-forbidden-light-119` · checked 2026-12-25 · https://alt.xyz/itm/e147c3da-8455-43d4-b03a-b02369b234a7/sold, https://alt.xyz/itm/d1421162-8e76-455d-b173-a0fa9654bea2/sold
