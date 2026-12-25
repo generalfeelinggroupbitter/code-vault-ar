@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 619989 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 620224 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131694,11 +131694,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-12-07 at $100
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Blastoise/Piplup Gx #214
-`blastoise-piplup-gx-cosmic-eclipse-214` · checked 2026-12-24 · https://alt.xyz/itm/b3b125e9-4465-415d-9e97-8cfdc6defb78/sold
+`blastoise-piplup-gx-cosmic-eclipse-214` · checked 2026-12-25 · https://alt.xyz/itm/b3b125e9-4465-415d-9e97-8cfdc6defb78/sold, https://alt.xyz/itm/d0861400-9a79-4423-ae24-9a3be0d49ad0/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-21 at $650
-- **PSA 9**: 6 sales, newest 2026-12-12 at $340
-- **CGC 10**: 2 sales, newest 2026-12-06 at $184
+- **PSA 10**: 13 sales, newest 2026-12-21 at $650
+- **PSA 9**: 13 sales, newest 2026-12-12 at $340
+- **PSA 8**: 15 sales, newest 2026-10-15 at $72
+- **PSA 7**: 4 sales, newest 2026-08-28 at $61
+- **PSA 6**: 2 sales, newest 2026-12-13 at $52
+- **PSA 5**: 2 sales, newest 2026-01-15 at $60
+- **PSA 1**: 2 sales, newest 2026-12-22 at $130
+- **CGC 10**: 14 sales, newest 2026-12-20 at $110
+- **CGC 9.5**: 3 sales, newest 2026-10-25 at $76
+- **CGC 9**: 11 sales, newest 2026-12-03 at $74
+- **CGC 8.5**: 7 sales, newest 2026-08-13 at $50
+- **CGC 8**: 2 sales, newest 2025-03-24 at $39
+- **BGS 9.5**: 2 sales, newest 2022-11-26 at $15
+- **BGS 8.5**: 2 sales, newest 2025-08-01 at $72
+- **BGS 8**: 1 sale, newest 2026-05-03 at $66
+- **CGC 7.5**: 1 sale, newest 2025-11-16 at $62
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Blastoise/Piplup Gx #215
 `blastoise-piplup-gx-cosmic-eclipse-215` · checked 2026-12-25 · https://alt.xyz/itm/693c3b90-2712-4cac-9271-19696c4560c1/sold, https://alt.xyz/itm/cd26a351-7d5b-4c2d-8c30-dae0889f6a01/sold
@@ -131898,13 +131911,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-09 at $200
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reshiram/Zekrom Gx #157
-`reshiram-zekrom-gx-cosmic-eclipse-157` · checked 2026-12-24 · https://alt.xyz/itm/ea6d303c-628d-402b-a8c5-e820fa13cbb7/sold
+`reshiram-zekrom-gx-cosmic-eclipse-157` · checked 2026-12-25 · https://alt.xyz/itm/ea6d303c-628d-402b-a8c5-e820fa13cbb7/sold, https://alt.xyz/itm/9d8f3485-016c-4f33-9e9a-28e1678f9834/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $580
-- **PSA 9**: 7 sales, newest 2026-12-18 at $169
-- **CGC 10**: 4 sales, newest 2026-12-14 at $180
-- **BGS 9.5**: 1 sale, newest 2026-11-11 at $225
-- **BGS 9**: 1 sale, newest 2026-10-20 at $140
+- **PSA 10**: 15 sales, newest 2026-12-19 at $580
+- **PSA 9**: 16 sales, newest 2026-12-24 at $110
+- **PSA 8**: 14 sales, newest 2026-12-15 at $95
+- **PSA 7**: 15 sales, newest 2026-08-13 at $90
+- **PSA 6**: 9 sales, newest 2026-10-29 at $60
+- **PSA 5**: 1 sale, newest 2025-08-16 at $49
+- **PSA 4**: 1 sale, newest 2025-08-16 at $62
+- **PSA 2**: 1 sale, newest 2025-09-21 at $77
+- **PSA 1**: 3 sales, newest 2026-07-24 at $120
+- **CGC 10**: 16 sales, newest 2026-12-14 at $180
+- **CGC 9.5**: 15 sales, newest 2026-09-13 at $104
+- **CGC 9**: 15 sales, newest 2026-10-01 at $76
+- **CGC 8.5**: 14 sales, newest 2026-12-20 at $76
+- **CGC 8**: 11 sales, newest 2026-06-18 at $74
+- **BGS 9.5**: 4 sales, newest 2026-11-11 at $225
+- **BGS 9**: 7 sales, newest 2026-10-20 at $140
+- **BGS 8.5**: 4 sales, newest 2026-12-22 at $81
+- **BGS 8**: 1 sale, newest 2026-04-26 at $78
+- **CGC 5**: 1 sale, newest 2025-01-23 at $25
+- **CGC 6.5**: 1 sale, newest 2025-01-22 at $23
+- **CGC 7.5**: 2 sales, newest 2026-06-09 at $80
+- **CGC Authentic**: 3 sales, newest 2025-07-20 at $59
+- **CGC Pristine 10**: 10 sales, newest 2026-11-10 at $455
+- **PSA 8.5**: 3 sales, newest 2026-05-29 at $80
+- **PSA Authentic**: 1 sale, newest 2025-11-23 at $61
+- **SGC 10**: 3 sales, newest 2024-02-07 at $45
+- **SGC 9**: 1 sale, newest 2024-10-06 at $11
+- **SGC 9.5**: 1 sale, newest 2022-12-11 at $31
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reshiram/Zekrom Gx #222
 `reshiram-zekrom-gx-cosmic-eclipse-222` · checked 2026-12-25 · https://alt.xyz/itm/d9f2f6bf-f391-47f9-a8e5-3734a4646b34/sold, https://alt.xyz/itm/65775d9c-3a37-471b-ac13-b3c847820396/sold
