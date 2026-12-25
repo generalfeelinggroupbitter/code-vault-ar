@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635346 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635521 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133739,9 +133739,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-19 at $139
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Eevee #48
-`eevee-hidden-fates-holo-48` · checked 2026-12-24 · https://alt.xyz/itm/c3f2c36d-a463-4050-940e-9c819ba206bd/sold
+`eevee-hidden-fates-holo-48` · checked 2026-12-25 · https://alt.xyz/itm/c3f2c36d-a463-4050-940e-9c819ba206bd/sold, https://alt.xyz/itm/b2a84a48-eb67-499f-819b-109a313d4ce8/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-11 at $175
+- **PSA 10**: 13 sales, newest 2026-12-11 at $175
+- **PSA 9**: 16 sales, newest 2026-12-21 at $24
+- **PSA 8**: 16 sales, newest 2026-08-13 at $17
+- **PSA 7**: 3 sales, newest 2024-03-04 at $10
+- **PSA 6**: 1 sale, newest 2022-06-28 at $4
+- **CGC 10**: 16 sales, newest 2026-11-24 at $25
+- **CGC 9.5**: 4 sales, newest 2026-07-19 at $18
+- **CGC 9**: 16 sales, newest 2026-10-11 at $14
+- **CGC 8.5**: 9 sales, newest 2026-09-26 at $16
+- **CGC 8**: 6 sales, newest 2026-06-19 at $15
+- **CGC 7**: 2 sales, newest 2026-09-16 at $11
+- **BGS 9.5**: 10 sales, newest 2025-08-31 at $15
+- **BGS 9**: 5 sales, newest 2025-09-24 at $18
+- **CGC 7.5**: 2 sales, newest 2025-11-30 at $7
+- **CGC Authentic**: 3 sales, newest 2026-09-01 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-11-13 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Gible #SV38
 `gible-hidden-fates-holo-sv38` · checked 2026-12-24 · https://alt.xyz/itm/38fad978-95b3-4d2b-a1a5-aa5b815f1e66/sold
@@ -135333,9 +135348,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-06-05 at $77
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Tag All-Stars High Class Expansion Japanese Deoxys Gx/Espeon #176
-`deoxys-gx-espeon-japanese-tag-team-tag-all-stars-high-class-expansion-176` · checked 2026-12-24 · https://alt.xyz/itm/f006b6eb-ca5a-4485-99fd-537b3a3c91e1/sold
+`deoxys-gx-espeon-japanese-tag-team-tag-all-stars-high-class-expansion-176` · checked 2026-12-25 · https://alt.xyz/itm/f006b6eb-ca5a-4485-99fd-537b3a3c91e1/sold, https://alt.xyz/itm/2258a71e-3124-4cd8-9b72-7577332de46f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $186
+- **PSA 10**: 15 sales, newest 2026-12-17 at $186
+- **PSA 9**: 16 sales, newest 2026-12-19 at $70
+- **PSA 8**: 6 sales, newest 2026-08-30 at $49
+- **PSA 7**: 1 sale, newest 2023-09-24 at $13
+- **CGC 10**: 16 sales, newest 2026-12-13 at $75
+- **CGC 9**: 2 sales, newest 2026-04-29 at $67
+- **BGS 10**: 2 sales, newest 2026-03-21 at $122
+- **BGS 9.5**: 3 sales, newest 2024-10-09 at $32
+- **BGS 9**: 1 sale, newest 2026-01-24 at $43
+- **CGC Pristine 10**: 9 sales, newest 2026-03-21 at $170
 
 ## 2019 Pokémon Sun and Moon Team Up Ampharos Gx #163
 `ampharos-gx-team-up-163` · checked 2026-12-25 · https://alt.xyz/itm/a0e56a4b-6908-4908-bffb-39151ac5ca13/sold, https://alt.xyz/itm/0c2eba7e-c835-4a07-8095-309642237184/sold
