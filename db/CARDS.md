@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 604705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 604932 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130628,20 +130628,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-10-30 at $350
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Figure Collection Charizard/Reshiram Gx #SM201
-`charizard-reshiram-gx-star-promo-sm201` · checked 2026-12-24 · https://alt.xyz/itm/56b3972b-e565-4beb-9528-e1c6d2926254/sold
+`charizard-reshiram-gx-star-promo-sm201` · checked 2026-12-25 · https://alt.xyz/itm/56b3972b-e565-4beb-9528-e1c6d2926254/sold, https://alt.xyz/itm/d24c4f9e-b80a-4b9f-bcc3-b6d1faeab2ac/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-17 at $6,997
-- **PSA 9**: 16 sales, newest 2026-12-19 at $475
+- **PSA 10**: 15 sales, newest 2026-12-17 at $6,997
+- **PSA 9**: 10 sales, newest 2026-12-19 at $475
 - **PSA 8**: 16 sales, newest 2026-12-21 at $170
-- **PSA 7**: 4 sales, newest 2026-11-24 at $140
-- **CGC 10**: 1 sale, newest 2026-12-10 at $870
-- **CGC 9.5**: 1 sale, newest 2026-10-24 at $363
-- **CGC 9**: 3 sales, newest 2026-12-20 at $190
-- **CGC 8.5**: 1 sale, newest 2026-10-19 at $163
-- **CGC 8**: 1 sale, newest 2026-10-18 at $144
-- **BGS 9**: 2 sales, newest 2026-12-17 at $251
-- **BGS 8.5**: 2 sales, newest 2026-11-26 at $375
-- **PSA 8.5**: 2 sales, newest 2026-11-18 at $136
+- **PSA 7**: 15 sales, newest 2026-12-08 at $81
+- **PSA 6**: 14 sales, newest 2026-12-01 at $76
+- **PSA 5**: 5 sales, newest 2025-10-19 at $70
+- **PSA 4**: 2 sales, newest 2026-07-28 at $60
+- **PSA 3**: 2 sales, newest 2025-11-23 at $62
+- **PSA 2**: 2 sales, newest 2026-11-20 at $85
+- **PSA 1**: 11 sales, newest 2026-11-29 at $90
+- **CGC 10**: 5 sales, newest 2026-12-10 at $870
+- **CGC 9.5**: 7 sales, newest 2026-10-24 at $363
+- **CGC 9**: 14 sales, newest 2026-12-20 at $190
+- **CGC 8.5**: 10 sales, newest 2026-12-20 at $93
+- **CGC 8**: 16 sales, newest 2026-11-15 at $113
+- **CGC 7**: 2 sales, newest 2026-05-12 at $75
+- **BGS 9.5**: 1 sale, newest 2025-12-25 at $253
+- **BGS 9**: 8 sales, newest 2026-12-17 at $251
+- **BGS 8.5**: 9 sales, newest 2026-11-26 at $375
+- **BGS 8**: 6 sales, newest 2026-06-27 at $125
+- **BGS 7.5**: 7 sales, newest 2026-06-25 at $135
+- **CGC 4**: 1 sale, newest 2025-02-01 at $19
+- **CGC 4.5**: 1 sale, newest 2025-05-23 at $33
+- **CGC 6**: 1 sale, newest 2025-07-08 at $115
+- **CGC 6.5**: 1 sale, newest 2026-02-04 at $100
+- **CGC 7.5**: 5 sales, newest 2026-11-29 at $91
+- **CGC Authentic**: 6 sales, newest 2026-11-01 at $174
+- **PSA 7.5**: 1 sale, newest 2021-04-17 at $34
+- **PSA 8.5**: 3 sales, newest 2026-11-18 at $136
+- **SGC 5**: 2 sales, newest 2026-10-18 at $67
+- **SGC 7**: 1 sale, newest 2023-12-02 at $9
+- **SGC 8**: 1 sale, newest 2025-05-24 at $120
+- **SGC 8.5**: 1 sale, newest 2026-06-07 at $150
+- **SGC 9**: 1 sale, newest 2025-02-20 at $76
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Elite Trainer Box Articuno/Moltres/Zapdos Gx
 `articuno-moltres-zapdos-gx-star-hidden-fates-promo` · checked 2026-12-25 · https://alt.xyz/itm/e7fea0e1-6c44-433a-9225-1d0c126d20e4/sold, https://alt.xyz/itm/fb1fbe9e-d397-4bfa-8b8e-b9e7f481c767/sold
@@ -131825,13 +131847,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-07 at $152
 
 ## 2019 Pokémon Sun and Moon High Class Pack Tag Team Gx All Stars Japanese Darkrai/Umbreon Gx #182
-`darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182` · checked 2026-12-24 · https://alt.xyz/itm/36e5341e-59fd-4829-b073-6401982ef8d0/sold
+`darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182` · checked 2026-12-25 · https://alt.xyz/itm/36e5341e-59fd-4829-b073-6401982ef8d0/sold, https://alt.xyz/itm/3fa56401-0dfc-498c-a8d4-534fd2ffe1dc/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $1,325
-- **PSA 9**: 4 sales, newest 2026-12-19 at $625
-- **CGC 9**: 1 sale, newest 2026-11-04 at $495
-- **CGC 8**: 1 sale, newest 2026-11-19 at $371
-- **BBlack Label 10**: 2 sales, newest 2026-11-26 at $12,000
+- **PSA 9**: 14 sales, newest 2026-12-19 at $625
+- **PSA 8**: 6 sales, newest 2026-05-03 at $565
+- **PSA 7**: 2 sales, newest 2026-07-31 at $100
+- **PSA 5**: 1 sale, newest 2025-08-15 at $299
+- **PSA 3**: 1 sale, newest 2026-01-15 at $232
+- **PSA 2**: 1 sale, newest 2025-03-21 at $50
+- **CGC 10**: 10 sales, newest 2026-07-16 at $1,000
+- **CGC 9**: 2 sales, newest 2026-11-04 at $495
+- **CGC 8**: 2 sales, newest 2026-11-19 at $371
+- **BGS 10**: 15 sales, newest 2026-06-28 at $2,130
+- **BGS 9.5**: 14 sales, newest 2026-04-27 at $1,400
+- **BGS Black Label 10**: 6 sales, newest 2026-11-26 at $12,000
+- **CGC Authentic**: 2 sales, newest 2026-12-13 at $324
+- **CGC Pristine 10**: 13 sales, newest 2026-10-27 at $1,999
 
 ## 2019 Pokémon Sun and Moon Holo Detective Pikachu #10
 `detective-pikachu-holo-10` · checked 2026-12-24 · https://alt.xyz/itm/dc213d85-a14d-45f4-8407-5cf4a3f12acd/sold

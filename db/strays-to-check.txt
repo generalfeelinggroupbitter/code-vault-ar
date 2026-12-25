@@ -3976,3 +3976,14 @@ gengar-unbroken-bonds-reverse-holo-70 | PSA 10 | $108 | 2024-06-16 | Alt-reporte
 gengar-unbroken-bonds-reverse-holo-70 | CGC 10 | $54 | 2023-12-29 | Alt-reported eBay (auction) | grade median $368 | OPEN
 gengar-unbroken-bonds-reverse-holo-70 | PSA 10 | $120 | 2023-11-05 | Alt-reported eBay (best offer) | grade median $1,400 | OPEN
 gengar-unbroken-bonds-reverse-holo-70 | PSA 10 | $118 | 2023-10-15 | Alt-reported eBay (auction) | grade median $1,400 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | CGC 9.5 | $59 | 2024-12-26 | Alt-reported eBay (best offer) | grade median $300 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | PSA 6 | $14 | 2024-07-28 | Alt-reported eBay (auction) | grade median $67 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | CGC 9.5 | $60 | 2024-06-28 | Alt-reported eBay (auction) | grade median $300 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | BGS 9 | $42 | 2024-02-25 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $360 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | PSA 1 | $14 | 2023-12-31 | Alt-reported eBay (auction) | grade median $90 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | PSA 6 | $6 | 2023-12-22 | Alt-reported eBay (auction) | grade median $67 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | PSA 6 | $13 | 2023-01-29 | Alt-reported eBay (auction) | grade median $67 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | BGS 9 | $34 | 2022-07-13 | Alt-reported eBay (auction) | grade median $360 | OPEN
+charizard-reshiram-gx-star-promo-sm201 | PSA 6 | $12 | 2022-01-23 | Alt-reported eBay (best offer) | grade median $67 | OPEN
+darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182 | PSA 8 | $45 | 2022-01-24 | Alt-reported eBay (auction) | grade median $212 | OPEN
+darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182 | PSA 8 | $42 | 2021-12-31 | Alt-reported eBay (auction) | grade median $212 | OPEN
