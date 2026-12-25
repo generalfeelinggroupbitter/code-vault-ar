@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 618851 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 619048 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135215,15 +135215,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-07 at $160
 
 ## 2019 Pokémon Sun and Moon Unified Minds Psyduck/Slowpoke Gx #35
-`psyduck-slowpoke-gx-unified-minds-35` · checked 2026-12-24 · https://alt.xyz/itm/2395b541-a461-477a-a537-6d0377b87cd4/sold
+`psyduck-slowpoke-gx-unified-minds-35` · checked 2026-12-25 · https://alt.xyz/itm/2395b541-a461-477a-a537-6d0377b87cd4/sold, https://alt.xyz/itm/68ecc8e2-8d0f-45c2-9d2b-09643ec496a2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $699
-- **PSA 9**: 16 sales, newest 2026-12-21 at $175
-- **PSA 8**: 1 sale, newest 2026-10-20 at $143
-- **CGC 10**: 2 sales, newest 2026-12-20 at $252
-- **CGC 9**: 3 sales, newest 2026-11-27 at $145
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $139
-- **BGS 9**: 1 sale, newest 2026-12-17 at $150
+- **PSA 10**: 13 sales, newest 2026-12-24 at $729
+- **PSA 9**: 13 sales, newest 2026-12-21 at $194
+- **PSA 8**: 15 sales, newest 2026-11-27 at $120
+- **PSA 7**: 16 sales, newest 2026-12-20 at $86
+- **PSA 6**: 4 sales, newest 2026-12-17 at $100
+- **PSA 5**: 3 sales, newest 2026-11-03 at $85
+- **PSA 4**: 1 sale, newest 2026-08-18 at $50
+- **PSA 1**: 2 sales, newest 2026-09-12 at $250
+- **CGC 10**: 16 sales, newest 2026-12-20 at $252
+- **CGC 9.5**: 7 sales, newest 2026-03-01 at $67
+- **CGC 9**: 16 sales, newest 2026-11-27 at $145
+- **CGC 8.5**: 9 sales, newest 2026-11-30 at $139
+- **CGC 8**: 3 sales, newest 2026-11-30 at $105
+- **CGC 7**: 1 sale, newest 2026-10-04 at $115
+- **BGS 9.5**: 7 sales, newest 2026-01-10 at $125
+- **BGS 9**: 5 sales, newest 2026-12-17 at $150
+- **BGS 8.5**: 3 sales, newest 2023-03-16 at $25
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $99
+- **CGC 7.5**: 2 sales, newest 2026-08-31 at $93
+- **CGC Authentic**: 2 sales, newest 2026-11-29 at $108
+- **CGC Pristine 10**: 7 sales, newest 2026-04-12 at $300
+- **Factory Sealed**: 1 sale, newest 2026-12-10 at $135
+- **SGC 9**: 1 sale, newest 2025-05-22 at $42
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Giratina #86
 `giratina-unified-minds-reverse-holo-86` · checked 2026-12-24 · https://alt.xyz/itm/9a5bbe16-8e3a-4691-92a6-5ad315915af8/sold
@@ -135639,12 +135655,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-04 at $1,125
 
 ## 2019 Pokémon World Championships Decks Perfection Mew Gx/Mewtwo
-`mew-gx-mewtwo-world-championships-decks-perfection` · checked 2026-12-24 · https://alt.xyz/itm/794fa406-2b37-4e03-9ec2-a6a649043c13/sold
+`mew-gx-mewtwo-world-championships-decks-perfection` · checked 2026-12-25 · https://alt.xyz/itm/794fa406-2b37-4e03-9ec2-a6a649043c13/sold, https://alt.xyz/itm/9d26d646-37c4-4c65-b902-64902a00455d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $455
-- **PSA 9**: 5 sales, newest 2026-11-30 at $135
-- **CGC 10**: 4 sales, newest 2026-11-29 at $163
-- **CGC 8.5**: 1 sale, newest 2026-10-02 at $179
+- **PSA 10**: 16 sales, newest 2026-12-24 at $415
+- **PSA 9**: 16 sales, newest 2026-12-14 at $75
+- **PSA 8**: 9 sales, newest 2026-08-08 at $130
+- **PSA 7**: 2 sales, newest 2026-08-24 at $54
+- **PSA 6**: 4 sales, newest 2026-11-20 at $70
+- **PSA 5**: 2 sales, newest 2026-04-05 at $26
+- **CGC 10**: 16 sales, newest 2026-12-20 at $110
+- **CGC 9.5**: 1 sale, newest 2024-01-15 at $26
+- **CGC 9**: 16 sales, newest 2026-12-20 at $46
+- **CGC 8.5**: 8 sales, newest 2026-12-20 at $34
+- **CGC 8**: 10 sales, newest 2026-12-20 at $35
+- **CGC 7**: 1 sale, newest 2024-01-04 at $14
+- **CGC 6**: 2 sales, newest 2026-09-20 at $34
+- **CGC 6.5**: 2 sales, newest 2026-10-25 at $22
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $41
+- **CGC Authentic**: 1 sale, newest 2025-04-17 at $69
+- **CGC Pristine 10**: 8 sales, newest 2026-12-20 at $300
 
 ## 2019 Pokémon World Championships Promo Pikarom Judge Pikachu/Zekrom Gx #33
 `pikachu-zekrom-gx-world-championships-promo-33` · checked 2026-12-24 · https://alt.xyz/itm/44b468ca-ed3d-4541-9b62-80a66cab8f56/sold

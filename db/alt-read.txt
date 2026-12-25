@@ -14810,3 +14810,5 @@ charizard-reshiram-gx-unbroken-bonds-20 | ONEREAD-DONE | 2026-12-25 | replaced 2
 garchomp-giratina-gx-star-promo-sm193 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 206 from Alt; pop 38 grades
 zapdos-star-promo-prerelease-holo-sm159 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
 magikarp-wailord-gx-team-up-160 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 33 grades
+mew-gx-mewtwo-world-championships-decks-perfection | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 28 grades
+psyduck-slowpoke-gx-unified-minds-35 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 37 grades
