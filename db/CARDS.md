@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588167 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588231 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125642,13 +125642,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-29 at $80
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Hyper Rare Lugia Gx #108
-`lugia-gx-japanese-super-burst-impact-108` · checked 2026-12-24 · https://alt.xyz/itm/778f7728-dc69-4f90-8d53-1094f4c4f765/sold
+`lugia-gx-japanese-super-burst-impact-108` · checked 2026-12-25 · https://alt.xyz/itm/778f7728-dc69-4f90-8d53-1094f4c4f765/sold, https://alt.xyz/itm/47de7021-0d50-47c7-ae5e-ab735186a772/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $444
-- **PSA 9**: 5 sales, newest 2026-12-14 at $128
-- **CGC 10**: 3 sales, newest 2026-11-02 at $300
-- **CGC 9**: 2 sales, newest 2026-12-09 at $140
+- **PSA 10**: 15 sales, newest 2026-12-13 at $444
+- **PSA 9**: 15 sales, newest 2026-12-14 at $128
+- **PSA 8**: 7 sales, newest 2026-05-03 at $160
+- **PSA 7**: 1 sale, newest 2023-01-23 at $70
+- **PSA 6**: 1 sale, newest 2022-10-22 at $66
+- **PSA 5**: 1 sale, newest 2023-02-12 at $50
+- **PSA 4**: 1 sale, newest 2025-11-09 at $35
+- **CGC 10**: 11 sales, newest 2026-11-02 at $300
+- **CGC 9**: 6 sales, newest 2026-12-09 at $140
+- **BGS 10**: 1 sale, newest 2026-08-16 at $561
+- **BGS 9.5**: 5 sales, newest 2025-06-19 at $128
 - **BGS 9**: 1 sale, newest 2026-11-15 at $67
+- **BGS Black Label 10**: 1 sale, newest 2024-09-22 at $3,050
+- **CGC Pristine 10**: 3 sales, newest 2026-10-21 at $610
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Hyper Rare Suicune Gx #106
 `suicune-gx-japanese-super-burst-impact-106` · checked 2026-12-24 · https://alt.xyz/itm/1afb9fba-adfb-428e-8c44-eb0fde520c06/sold
@@ -126772,11 +126781,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $70
 
 ## 2018 Ultra Pokémon Gx Shiny Cubone #53
-`cubone-ultra-53` · checked 2026-12-24 · https://alt.xyz/itm/7187316c-cc1c-43be-8f29-789bda74a7bc/sold
+`cubone-ultra-53` · checked 2026-12-25 · https://alt.xyz/itm/7187316c-cc1c-43be-8f29-789bda74a7bc/sold, https://alt.xyz/itm/c4b774d1-b724-42d2-8076-abd52c91c36a/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-23 at $600
-- **PSA 9**: 2 sales, newest 2026-10-27 at $81
-- **CGC 10**: 1 sale, newest 2026-09-27 at $70
+- **PSA 10**: 16 sales, newest 2026-11-23 at $600
+- **PSA 9**: 8 sales, newest 2026-12-19 at $41
+- **PSA 8**: 1 sale, newest 2026-12-13 at $40
+- **CGC 10**: 2 sales, newest 2026-09-27 at $70
+- **CGC 9**: 1 sale, newest 2025-10-31 at $15
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $162
 
 ## 2018 Ultra Pokémon Gx Shiny Darkrai #68
 `darkrai-ultra-68` · checked 2026-12-24 · https://alt.xyz/itm/430b4b16-37ee-44fe-9d48-3de3270eebfa/sold, https://alt.xyz/itm/a887cf11-ba69-4af7-8753-35e4c170a2b6/sold
