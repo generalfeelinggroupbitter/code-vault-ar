@@ -14241,3 +14241,5 @@ blacephalon-gx-lost-thunder-199 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (
 articuno-gx-celestial-storm-31 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 28 grades
 lugia-gx-japanese-super-burst-impact-108 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
 cubone-ultra-53 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades
+articuno-gx-celestial-storm-154 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
+yveltal-gx-forbidden-light-79 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades

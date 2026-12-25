@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588231 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588307 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122543,12 +122543,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $115
 
 ## 2018 Pokémon Celestial Storm Articuno Gx #154
-`articuno-gx-celestial-storm-154` · checked 2026-12-24 · https://alt.xyz/itm/17888b5b-b796-4f1b-b2b3-28b113423ab5/sold
+`articuno-gx-celestial-storm-154` · checked 2026-12-25 · https://alt.xyz/itm/17888b5b-b796-4f1b-b2b3-28b113423ab5/sold, https://alt.xyz/itm/8cead64a-d897-45a1-b747-10ecf3a20995/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-16 at $405
-- **PSA 9**: 4 sales, newest 2026-12-19 at $80
-- **PSA 8**: 1 sale, newest 2026-11-28 at $80
-- **CGC 10**: 1 sale, newest 2026-10-18 at $129
+- **PSA 10**: 13 sales, newest 2026-12-23 at $545
+- **PSA 9**: 16 sales, newest 2026-12-19 at $80
+- **PSA 8**: 10 sales, newest 2026-11-28 at $80
+- **PSA 7**: 1 sale, newest 2021-10-04 at $6
+- **PSA 6**: 2 sales, newest 2026-09-20 at $35
+- **CGC 10**: 3 sales, newest 2026-10-18 at $129
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $30
+- **CGC 9**: 4 sales, newest 2026-12-13 at $29
+- **CGC 8.5**: 1 sale, newest 2025-10-03 at $35
+- **CGC 8**: 1 sale, newest 2025-05-05 at $30
+- **BGS 10**: 1 sale, newest 2025-10-12 at $211
+- **BGS 9.5**: 1 sale, newest 2022-10-02 at $69
 
 ## 2018 Pokémon Celestial Storm Holo Latias #107
 `latias-celestial-storm-holo-107` · checked 2026-12-25 · https://alt.xyz/itm/57c2108d-c8c0-4864-b6cd-04a0529a2a50/sold, https://alt.xyz/itm/151dbb91-f672-4653-b9fd-b378f33705ec/sold
@@ -124290,11 +124298,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-23 at $385
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Yveltal Gx #79
-`yveltal-gx-forbidden-light-79` · checked 2026-12-24 · https://alt.xyz/itm/c6bae7c5-cac3-4910-8654-01222afdc122/sold
+`yveltal-gx-forbidden-light-79` · checked 2026-12-25 · https://alt.xyz/itm/c6bae7c5-cac3-4910-8654-01222afdc122/sold, https://alt.xyz/itm/59cb100d-0f8a-45ba-8bbb-67c5d0d9cfbe/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $780
-- **PSA 9**: 2 sales, newest 2026-10-08 at $67
-- **CGC 10**: 1 sale, newest 2026-09-30 at $155
+- **PSA 10**: 15 sales, newest 2026-11-30 at $780
+- **PSA 9**: 15 sales, newest 2026-10-08 at $67
+- **PSA 8**: 5 sales, newest 2026-12-19 at $35
+- **PSA 6**: 2 sales, newest 2025-09-11 at $7
+- **CGC 10**: 5 sales, newest 2026-09-30 at $155
+- **CGC 9.5**: 1 sale, newest 2025-11-04 at $13
+- **CGC 9**: 2 sales, newest 2025-09-22 at $19
+- **CGC 6.5**: 1 sale, newest 2025-05-11 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-03-18 at $190
 
 ## 2018 Pokémon Sun and Moon Gx Starter Deck Purchase Campaign Japanese Lugia #237
 `lugia-japanese-gx-starter-deck-purchase-campaign-237` · checked 2026-12-24 · https://alt.xyz/itm/bbaab289-fd8d-4a37-a2ce-e585683d453b/sold
