@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 615825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616018 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131604,11 +131604,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-01-10 at $257
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Blastoise/Piplup Gx #38
-`blastoise-piplup-gx-cosmic-eclipse-38` · checked 2026-12-24 · https://alt.xyz/itm/aff6061e-f79d-4dff-b958-5431615ce1c4/sold
+`blastoise-piplup-gx-cosmic-eclipse-38` · checked 2026-12-25 · https://alt.xyz/itm/aff6061e-f79d-4dff-b958-5431615ce1c4/sold, https://alt.xyz/itm/1b4add2b-b90f-4afc-bb72-cefefc9c1398/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $700
-- **PSA 9**: 12 sales, newest 2026-12-18 at $143
-- **CGC 10**: 4 sales, newest 2026-11-01 at $208
+- **PSA 10**: 14 sales, newest 2026-12-23 at $815
+- **PSA 9**: 15 sales, newest 2026-12-20 at $103
+- **PSA 8**: 14 sales, newest 2026-12-08 at $100
+- **PSA 7**: 16 sales, newest 2026-12-05 at $64
+- **PSA 6**: 6 sales, newest 2026-10-06 at $50
+- **PSA 4**: 1 sale, newest 2025-12-09 at $27
+- **PSA 2**: 1 sale, newest 2025-10-09 at $75
+- **PSA 1**: 2 sales, newest 2026-08-12 at $100
+- **CGC 10**: 15 sales, newest 2026-11-01 at $208
+- **CGC 9.5**: 10 sales, newest 2026-12-20 at $70
+- **CGC 9**: 16 sales, newest 2026-12-18 at $69
+- **CGC 8.5**: 15 sales, newest 2026-12-02 at $68
+- **CGC 8**: 2 sales, newest 2025-07-22 at $65
+- **BGS 9.5**: 5 sales, newest 2026-01-25 at $96
+- **BGS 9**: 10 sales, newest 2026-12-21 at $86
+- **BGS 8.5**: 1 sale, newest 2026-09-27 at $70
+- **BGS 8**: 2 sales, newest 2026-03-08 at $40
+- **CGC 5.5**: 2 sales, newest 2024-03-06 at $8
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $65
+- **CGC Authentic**: 5 sales, newest 2025-09-07 at $101
+- **CGC Pristine 10**: 5 sales, newest 2026-08-16 at $870
+- **PSA 8.5**: 2 sales, newest 2026-02-02 at $56
+- **SGC 10**: 3 sales, newest 2026-07-05 at $204
+- **SGC 9**: 2 sales, newest 2025-06-12 at $50
+- **SGC 9.5**: 1 sale, newest 2025-12-01 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Braixen Gx/Charizard #22
 `braixen-gx-charizard-cosmic-eclipse-22` · checked 2026-12-24 · https://alt.xyz/itm/530fec9b-d0b8-493b-8d03-0463195c8edc/sold
@@ -135243,14 +135265,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-03 at $151
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pre-Order Pikachu #001
-`pikachu-japanese-sword-shield-promo-1` · checked 2026-12-24 · https://alt.xyz/itm/6b92ab46-055c-49b1-8421-d75339286c2a/sold
+`pikachu-japanese-sword-shield-promo-1` · checked 2026-12-25 · https://alt.xyz/itm/6b92ab46-055c-49b1-8421-d75339286c2a/sold, https://alt.xyz/itm/340c2071-fb88-4815-84da-f8d38b3259ab/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $999
-- **PSA 9**: 4 sales, newest 2026-12-21 at $175
-- **PSA 8**: 1 sale, newest 2026-10-13 at $200
-- **PSA 7**: 1 sale, newest 2026-10-07 at $166
-- **CGC 10**: 1 sale, newest 2026-12-12 at $500
-- **BGS 10**: 1 sale, newest 2026-09-27 at $840
+- **PSA 10**: 14 sales, newest 2026-12-17 at $870
+- **PSA 9**: 16 sales, newest 2026-12-21 at $175
+- **PSA 8**: 12 sales, newest 2026-12-06 at $121
+- **PSA 7**: 11 sales, newest 2026-10-07 at $166
+- **PSA 6**: 7 sales, newest 2026-09-11 at $330
+- **PSA 5**: 2 sales, newest 2023-04-16 at $14
+- **PSA 3**: 1 sale, newest 2026-07-08 at $51
+- **PSA 2**: 1 sale, newest 2026-10-26 at $76
+- **CGC 10**: 3 sales, newest 2026-12-12 at $500
+- **CGC 9.5**: 1 sale, newest 2024-10-04 at $71
+- **CGC 9**: 2 sales, newest 2026-07-18 at $71
+- **BGS 10**: 2 sales, newest 2026-09-27 at $840
+- **BGS 9.5**: 1 sale, newest 2024-09-11 at $81
+- **BGS 9**: 1 sale, newest 2023-09-04 at $67
+- **BGS Black Label 10**: 2 sales, newest 2024-10-13 at $1,230
+- **CGC Pristine 10**: 6 sales, newest 2026-02-14 at $670
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Ticket Giveaway Koko #106SP
 `koko-japanese-sword-shield-promo-106` · checked 2026-12-24 · https://alt.xyz/itm/6129a2a2-3ca8-49f9-b393-bd469d65b28c/sold

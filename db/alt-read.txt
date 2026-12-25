@@ -14764,3 +14764,5 @@ porygon-unbroken-bonds-reverse-holo-154 | ONEREAD-DONE | 2026-12-25 | replaced 2
 zekrom-gx-thai-sky-ruler-201 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
 jolteon-gx-star-special-collection-promo-sm173 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 26 grades
 alolan-raichu-gx-raichu-japanese-enhanced-expansion-pack-gg-end-57 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 20 grades
+pikachu-japanese-sword-shield-promo-1 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 26 grades
+blastoise-piplup-gx-cosmic-eclipse-38 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 35 grades
