@@ -14207,3 +14207,5 @@ greninja-gx-forbidden-light-133 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales 
 ultra-necrozma-gx-forbidden-light-140 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 22 grades
 dragonite-gx-dragon-majesty-37 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 21 grades
 cynthia-ultra-prism-148 | ONEREAD-DONE | 2026-12-25 | replaced 38 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 30 grades
+sigilyph-gx-lost-thunder-222 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 17 grades
+ultra-necrozma-gx-dragon-majesty-holo-78 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586561 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586655 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122145,12 +122145,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-22 at $250
 
 ## 2018 Dragon Majesty English Secret Rare Holo Ultra Necrozma Gx #78
-`ultra-necrozma-gx-dragon-majesty-holo-78` · checked 2026-12-24 · https://alt.xyz/itm/ed413b50-a858-412c-9f5a-a5db900dea42/sold
+`ultra-necrozma-gx-dragon-majesty-holo-78` · checked 2026-12-25 · https://alt.xyz/itm/ed413b50-a858-412c-9f5a-a5db900dea42/sold, https://alt.xyz/itm/058f42d4-a3d1-4cc5-9384-ab4db1f5f4c6/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-23 at $860
-- **PSA 9**: 8 sales, newest 2026-12-21 at $132
-- **PSA 8**: 1 sale, newest 2026-09-26 at $100
-- **PSA 7**: 1 sale, newest 2026-10-22 at $80
+- **PSA 10**: 16 sales, newest 2026-11-23 at $860
+- **PSA 9**: 16 sales, newest 2026-12-21 at $132
+- **PSA 8**: 15 sales, newest 2026-09-26 at $100
+- **PSA 7**: 4 sales, newest 2026-10-22 at $80
+- **PSA 1**: 1 sale, newest 2025-07-19 at $70
+- **CGC 10**: 5 sales, newest 2026-05-19 at $405
+- **CGC 9.5**: 2 sales, newest 2026-08-19 at $94
+- **CGC 9**: 4 sales, newest 2026-04-26 at $62
+- **BGS 9.5**: 3 sales, newest 2023-03-30 at $64
+- **BGS 9**: 3 sales, newest 2023-05-30 at $86
+- **BGS 7.5**: 1 sale, newest 2023-01-08 at $30
+- **CGC 6.5**: 1 sale, newest 2026-04-26 at $56
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $74
+- **SGC 9**: 1 sale, newest 2024-02-07 at $30
+- **SGC 9.5**: 1 sale, newest 2022-06-17 at $80
 
 ## 2018 Eevee Gx Starter Sets Japanese Eevee #16
 `eevee-japanese-gx-starter-sets-16` · checked 2026-12-24 · https://alt.xyz/itm/045eedc6-6cbf-4c93-94b6-3e876388f876/sold
@@ -124683,9 +124694,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2023-11-17 at $23
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Sigilyph Gx #222
-`sigilyph-gx-lost-thunder-222` · checked 2026-12-24 · https://alt.xyz/itm/1ebf6a9b-2f83-43db-948b-d3ebe8484108/sold
+`sigilyph-gx-lost-thunder-222` · checked 2026-12-25 · https://alt.xyz/itm/1ebf6a9b-2f83-43db-948b-d3ebe8484108/sold, https://alt.xyz/itm/95c320b6-5776-4dd8-8405-71e05489a67d/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $357
+- **PSA 10**: 16 sales, newest 2026-11-15 at $357
+- **PSA 9**: 14 sales, newest 2026-10-23 at $45
+- **PSA 8**: 7 sales, newest 2026-06-24 at $20
+- **PSA 5**: 1 sale, newest 2025-09-18 at $20
+- **CGC 10**: 1 sale, newest 2026-06-07 at $32
+- **CGC 9.5**: 1 sale, newest 2026-04-13 at $8
+- **CGC 9**: 1 sale, newest 2026-01-21 at $25
+- **CGC 8.5**: 2 sales, newest 2026-07-19 at $15
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Tyranitar Gx #223
 `tyranitar-gx-lost-thunder-223` · checked 2026-12-25 · https://alt.xyz/itm/6c0ab55f-d70d-43d7-9a5a-355de06cc32a/sold, https://alt.xyz/itm/cb724c7f-0cd4-4c63-bd7f-3d1643b56f9c/sold
