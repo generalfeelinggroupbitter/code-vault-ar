@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 612261 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 612428 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130757,10 +130757,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6**: 1 sale, newest 2026-12-24 at $183
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Fall Collector Chest Pikachu #SM227
-`pikachu-star-fall-collector-chest-promo-sm227` · checked 2026-12-24 · https://alt.xyz/itm/47350be3-0d45-436f-ae09-a7cc811ae3ea/sold
+`pikachu-star-fall-collector-chest-promo-sm227` · checked 2026-12-25 · https://alt.xyz/itm/47350be3-0d45-436f-ae09-a7cc811ae3ea/sold, https://alt.xyz/itm/949f8af5-1699-44c3-9d85-be371811338b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $2,000
-- **PSA 9**: 4 sales, newest 2026-10-30 at $350
+- **PSA 10**: 15 sales, newest 2026-12-04 at $2,000
+- **PSA 9**: 13 sales, newest 2026-10-30 at $350
+- **PSA 8**: 16 sales, newest 2026-12-15 at $50
+- **PSA 7**: 15 sales, newest 2026-12-09 at $29
+- **PSA 6**: 14 sales, newest 2026-05-10 at $9
+- **PSA 5**: 4 sales, newest 2026-10-03 at $35
+- **PSA 4**: 2 sales, newest 2026-09-01 at $35
+- **CGC 10**: 3 sales, newest 2026-10-29 at $111
+- **CGC 9.5**: 2 sales, newest 2026-09-02 at $100
+- **CGC 9**: 5 sales, newest 2026-10-06 at $36
+- **CGC 8.5**: 8 sales, newest 2026-11-16 at $26
+- **CGC 8**: 9 sales, newest 2026-10-04 at $12
+- **CGC 7**: 2 sales, newest 2025-08-14 at $8
+- **CGC 6.5**: 4 sales, newest 2026-08-23 at $16
+- **CGC 7.5**: 3 sales, newest 2026-09-20 at $12
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $17
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Figure Collection Charizard/Reshiram Gx #SM201
 `charizard-reshiram-gx-star-promo-sm201` · checked 2026-12-25 · https://alt.xyz/itm/56b3972b-e565-4beb-9528-e1c6d2926254/sold, https://alt.xyz/itm/d24c4f9e-b80a-4b9f-bcc3-b6d1faeab2ac/sold
@@ -131652,11 +131666,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $8
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Pikachu #66
-`pikachu-cosmic-eclipse-reverse-holo-66` · checked 2026-12-24 · https://alt.xyz/itm/8984d618-5490-42d1-8c2f-18003d037da0/sold
+`pikachu-cosmic-eclipse-reverse-holo-66` · checked 2026-12-25 · https://alt.xyz/itm/8984d618-5490-42d1-8c2f-18003d037da0/sold, https://alt.xyz/itm/52a63632-5706-4eb1-9e0a-7062bb223d20/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $1,795
-- **PSA 9**: 1 sale, newest 2026-10-19 at $160
-- **CGC 10**: 1 sale, newest 2026-10-04 at $150
+- **PSA 10**: 16 sales, newest 2026-11-05 at $1,795
+- **PSA 9**: 16 sales, newest 2026-10-19 at $160
+- **PSA 8**: 13 sales, newest 2026-12-21 at $40
+- **PSA 6**: 1 sale, newest 2026-11-17 at $14
+- **PSA 5**: 1 sale, newest 2021-09-05 at $10
+- **CGC 10**: 4 sales, newest 2026-10-04 at $150
+- **CGC 9**: 6 sales, newest 2026-11-21 at $19
+- **CGC 8**: 1 sale, newest 2026-05-19 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-09-20 at $110
+- **PSA 8.5**: 1 sale, newest 2025-06-01 at $7
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Psyduck #40
 `psyduck-cosmic-eclipse-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/05f41b64-346a-43a0-8826-96eca918e931/sold
