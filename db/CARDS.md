@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587209 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587291 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122065,12 +122065,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-19 at $55
 
 ## 2018 Celestial Storm Celestial Storm Secret Scizor Gx #175
-`scizor-gx-celestial-storm-175` · checked 2026-12-24 · https://alt.xyz/itm/f8e6676b-1a0c-4fc0-a5ec-c0faf888d038/sold
+`scizor-gx-celestial-storm-175` · checked 2026-12-25 · https://alt.xyz/itm/f8e6676b-1a0c-4fc0-a5ec-c0faf888d038/sold, https://alt.xyz/itm/538435aa-293e-4869-abfd-250b7989387e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-22 at $500
-- **PSA 9**: 4 sales, newest 2026-10-12 at $117
+- **PSA 10**: 16 sales, newest 2026-12-01 at $727
+- **PSA 9**: 15 sales, newest 2026-10-12 at $150
+- **PSA 8**: 9 sales, newest 2025-10-17 at $50
+- **PSA 7**: 1 sale, newest 2025-12-28 at $45
 - **PSA 1**: 1 sale, newest 2026-11-02 at $176
-- **CGC 9**: 1 sale, newest 2026-12-12 at $59
+- **CGC 10**: 1 sale, newest 2025-10-15 at $200
+- **CGC 9.5**: 1 sale, newest 2025-08-02 at $31
+- **CGC 9**: 3 sales, newest 2026-12-12 at $59
+- **BGS 8.5**: 1 sale, newest 2026-03-02 at $75
 
 ## 2018 Celestial Storm English Blaziken Gx #153
 `blaziken-gx-celestial-storm-153` · checked 2026-12-25 · https://alt.xyz/itm/a58dda83-ad28-4f18-9f36-e980ef3c5477/sold, https://alt.xyz/itm/9df9bff3-ddd2-4f2a-ae69-5dffe6655ae3/sold
@@ -123833,12 +123838,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-12-07 at $80
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Secret Rare White Kyurem Gx #74
-`white-kyurem-gx-dragon-majesty-74` · checked 2026-12-24 · https://alt.xyz/itm/494a8ccb-bac3-4d8d-bdff-ee7f4d0b4d0d/sold
+`white-kyurem-gx-dragon-majesty-74` · checked 2026-12-25 · https://alt.xyz/itm/494a8ccb-bac3-4d8d-bdff-ee7f4d0b4d0d/sold, https://alt.xyz/itm/4fa5f29b-3f93-48c5-bd2f-e50f57eeffb0/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-15 at $516
-- **PSA 9**: 6 sales, newest 2026-12-06 at $190
-- **PSA 8**: 1 sale, newest 2026-11-29 at $53
-- **CGC 10**: 1 sale, newest 2026-11-29 at $113
+- **PSA 10**: 14 sales, newest 2026-11-15 at $810
+- **PSA 9**: 14 sales, newest 2026-12-06 at $190
+- **PSA 8**: 16 sales, newest 2026-12-07 at $50
+- **PSA 7**: 2 sales, newest 2026-09-18 at $40
+- **PSA 4**: 1 sale, newest 2025-03-12 at $20
+- **CGC 10**: 4 sales, newest 2026-11-29 at $113
+- **CGC 9**: 3 sales, newest 2026-04-12 at $35
+- **CGC 8.5**: 1 sale, newest 2026-02-15 at $27
+- **BGS 9.5**: 2 sales, newest 2023-12-17 at $44
+- **BGS 9**: 1 sale, newest 2025-08-07 at $69
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Ultra Rare Reshiram Gx #65
 `reshiram-gx-dragon-majesty-65` · checked 2026-12-25 · https://alt.xyz/itm/dff1e6b6-c93a-4ad4-b5c1-1776754c6c24/sold, https://alt.xyz/itm/8b42f727-d787-4359-ba70-0563c12d44af/sold
