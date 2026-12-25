@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583083 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583179 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123492,11 +123492,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-02 at $193
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Victini #7
-`victini-dragon-majesty-holo-7` · checked 2026-12-24 · https://alt.xyz/itm/597986b8-d34a-4828-83f2-09d00f044b21/sold
+`victini-dragon-majesty-holo-7` · checked 2026-12-25 · https://alt.xyz/itm/597986b8-d34a-4828-83f2-09d00f044b21/sold, https://alt.xyz/itm/e6bbb21d-d36a-47b8-a583-e1fb74f123df/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $3,000
-- **PSA 8**: 2 sales, newest 2026-12-09 at $153
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $55
+- **PSA 10**: 14 sales, newest 2026-12-06 at $3,000
+- **PSA 9**: 15 sales, newest 2026-09-21 at $40
+- **PSA 8**: 6 sales, newest 2026-12-23 at $140
+- **PSA 7**: 2 sales, newest 2026-09-24 at $33
+- **PSA 1**: 1 sale, newest 2026-06-18 at $60
+- **CGC 10**: 3 sales, newest 2026-06-22 at $40
+- **CGC 9**: 7 sales, newest 2026-11-24 at $36
+- **CGC 8.5**: 8 sales, newest 2026-12-18 at $40
+- **CGC 8**: 1 sale, newest 2025-10-26 at $8
+- **BGS 9**: 1 sale, newest 2023-12-17 at $17
+- **CGC 7.5**: 3 sales, newest 2026-06-12 at $17
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Kingdra Gx #18
 `kingdra-gx-dragon-majesty-18` · checked 2026-12-24 · https://alt.xyz/itm/8dcf099c-f2cd-412d-8a5d-51a0e0604182/sold
@@ -124667,12 +124675,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-04 at $480
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Team Rainbow Rocket's Ambition Pretend Boss Pikachu Team Magma #193SMP
-`pretend-boss-pikachu-team-magma-japanese-promo-193` · checked 2026-12-24 · https://alt.xyz/itm/13b5fd7e-469f-4497-ac17-da1147034afd/sold
+`pretend-boss-pikachu-team-magma-japanese-promo-193` · checked 2026-12-25 · https://alt.xyz/itm/13b5fd7e-469f-4497-ac17-da1147034afd/sold, https://alt.xyz/itm/bf4c062f-2c93-423d-b59b-508229c23dbd/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-29 at $1,925
-- **PSA 9**: 3 sales, newest 2026-12-01 at $850
-- **PSA 8**: 1 sale, newest 2026-10-25 at $610
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,925
+- **PSA 9**: 15 sales, newest 2026-12-01 at $850
+- **PSA 8**: 6 sales, newest 2026-10-25 at $610
+- **PSA 7**: 2 sales, newest 2024-08-07 at $120
+- **PSA 6**: 2 sales, newest 2024-10-21 at $125
+- **PSA 5**: 2 sales, newest 2026-08-30 at $500
+- **PSA 4**: 1 sale, newest 2026-07-04 at $354
+- **PSA 2**: 1 sale, newest 2023-06-28 at $30
+- **CGC 10**: 3 sales, newest 2026-01-23 at $875
 - **CGC 9**: 1 sale, newest 2026-11-24 at $640
+- **BGS 10**: 2 sales, newest 2026-03-05 at $2,559
+- **BGS 9.5**: 1 sale, newest 2024-03-17 at $336
+- **BGS Black Label 10**: 1 sale, newest 2025-07-27 at $4,312
+- **CGC 4.5**: 1 sale, newest 2026-07-26 at $360
+- **SGC 10**: 1 sale, newest 2022-01-12 at $259
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Team Rainbow Rocket's Ambition Pretend Boss Pikachu Team Plasma #195
 `pretend-boss-pikachu-team-plasma-japanese-promo-195` · checked 2026-12-25 · https://alt.xyz/itm/66d8046a-c5cc-4e29-8776-837d7f703e41/sold, https://alt.xyz/itm/aa5a3e82-2064-4538-ae36-22d1c4f81538/sold
