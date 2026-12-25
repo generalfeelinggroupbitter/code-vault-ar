@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591248 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591333 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126111,14 +126111,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-13 at $192
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Celebi/Venusaur Gx #97
-`celebi-venusaur-gx-japanese-tag-bolt-97` · checked 2026-12-24 · https://alt.xyz/itm/110675a6-22aa-407e-818e-fc99ac6891eb/sold
+`celebi-venusaur-gx-japanese-tag-bolt-97` · checked 2026-12-25 · https://alt.xyz/itm/110675a6-22aa-407e-818e-fc99ac6891eb/sold, https://alt.xyz/itm/842861c0-3386-4f7d-8a08-8de6a73446a6/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-19 at $425
-- **PSA 9**: 3 sales, newest 2026-12-07 at $99
-- **CGC 10**: 2 sales, newest 2026-11-12 at $105
-- **CGC 9.5**: 1 sale, newest 2026-11-11 at $110
-- **BGS 9.5**: 1 sale, newest 2026-12-05 at $325
+- **PSA 10**: 14 sales, newest 2026-12-19 at $425
+- **PSA 9**: 15 sales, newest 2026-12-07 at $99
+- **PSA 8**: 7 sales, newest 2025-08-21 at $37
+- **PSA 7**: 1 sale, newest 2025-07-14 at $34
+- **CGC 10**: 9 sales, newest 2026-11-12 at $105
+- **CGC 9.5**: 10 sales, newest 2026-11-11 at $110
+- **BGS 10**: 1 sale, newest 2025-01-08 at $200
+- **BGS 9.5**: 5 sales, newest 2026-12-05 at $325
 - **BGS 9**: 1 sale, newest 2026-11-11 at $68
+- **BGS 7.5**: 1 sale, newest 2026-05-24 at $95
+- **CGC Pristine 10**: 5 sales, newest 2026-02-28 at $299
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Eevee/Snorlax Gx #066
 `eevee-snorlax-gx-japanese-tag-bolt-66` · checked 2026-12-24 · https://alt.xyz/itm/3bddcc1f-f23d-467d-ad8e-d55446ab74a3/sold, https://alt.xyz/itm/2a2556f1-8c86-4cc9-9eef-389ce5806303/sold
@@ -126863,11 +126868,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-25 at $50
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Cynthia #153
-`cynthia-japanese-ultra-shiny-gx-153` · checked 2026-12-24 · https://alt.xyz/itm/fad49506-dd05-4331-896b-27d4a9ac1566/sold
+`cynthia-japanese-ultra-shiny-gx-153` · checked 2026-12-25 · https://alt.xyz/itm/fad49506-dd05-4331-896b-27d4a9ac1566/sold, https://alt.xyz/itm/8f7639b4-fbf6-42b3-b5fd-12441e441e92/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $292
-- **PSA 8**: 2 sales, newest 2026-11-04 at $86
-- **PSA 6**: 1 sale, newest 2026-12-10 at $75
+- **PSA 10**: 16 sales, newest 2026-11-22 at $292
+- **PSA 9**: 16 sales, newest 2026-09-13 at $162
+- **PSA 8**: 3 sales, newest 2026-11-04 at $91
+- **PSA 6**: 2 sales, newest 2026-12-10 at $75
+- **CGC 10**: 3 sales, newest 2025-12-25 at $220
+- **BGS 9.5**: 1 sale, newest 2022-05-22 at $310
+- **CGC Pristine 10**: 1 sale, newest 2023-05-12 at $540
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Dana #158
 `dana-japanese-ultra-shiny-gx-158` · checked 2026-12-24 · https://alt.xyz/itm/21d48e4e-c591-4d84-a5b2-1a9f6226fdfe/sold
