@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635555 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635728 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129847,9 +129847,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-03-29 at $457
 
 ## 2019 Pokémon Dream League Japanese Hyper Rare Vileplume Gx #069
-`vileplume-gx-japanese-dream-league-69` · checked 2026-12-24 · https://alt.xyz/itm/c403bc2d-f30e-4232-8ec4-416d2cb8c592/sold
+`vileplume-gx-japanese-dream-league-69` · checked 2026-12-25 · https://alt.xyz/itm/c403bc2d-f30e-4232-8ec4-416d2cb8c592/sold, https://alt.xyz/itm/21f34cea-3433-40c3-8b09-818bebaae0e2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $275
+- **PSA 10**: 15 sales, newest 2026-12-16 at $275
+- **PSA 9**: 16 sales, newest 2026-12-02 at $56
+- **PSA 8**: 3 sales, newest 2024-03-11 at $16
+- **CGC 10**: 11 sales, newest 2026-07-30 at $37
+- **CGC 9**: 1 sale, newest 2026-07-05 at $43
+- **BGS 10**: 2 sales, newest 2026-03-15 at $116
+- **BGS 9.5**: 4 sales, newest 2025-03-13 at $80
+- **CGC Pristine 10**: 16 sales, newest 2026-07-14 at $113
 
 ## 2019 Pokémon Dreams Come True Collection Set B Traditional Chinese Rayquaza Gx #224
 `rayquaza-gx-dreams-come-true-collection-set-b-traditional-chinese-224` · checked 2026-12-24 · https://alt.xyz/itm/d3906c53-39b2-48ed-a6de-2ef5d4d28160/sold
@@ -133104,9 +133111,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-11-05 at $36
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Vileplume Gx #4
-`vileplume-gx-cosmic-eclipse-4` · checked 2026-12-24 · https://alt.xyz/itm/817de8bb-8ec3-4372-909b-0cf2eba5f161/sold
+`vileplume-gx-cosmic-eclipse-4` · checked 2026-12-25 · https://alt.xyz/itm/817de8bb-8ec3-4372-909b-0cf2eba5f161/sold, https://alt.xyz/itm/78ddf807-fc8c-45a1-8962-551a0a90e997/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-01 at $210
+- **PSA 10**: 16 sales, newest 2026-12-01 at $210
+- **PSA 9**: 16 sales, newest 2026-12-24 at $50
+- **PSA 8**: 16 sales, newest 2026-12-10 at $45
+- **PSA 7**: 7 sales, newest 2026-03-21 at $19
+- **PSA 6**: 2 sales, newest 2026-07-14 at $22
+- **PSA 5**: 1 sale, newest 2023-07-20 at $22
+- **CGC 10**: 15 sales, newest 2026-12-17 at $42
+- **CGC 9.5**: 6 sales, newest 2026-02-08 at $8
+- **CGC 9**: 15 sales, newest 2026-12-20 at $25
+- **CGC 8.5**: 8 sales, newest 2026-11-15 at $11
+- **CGC 7**: 1 sale, newest 2026-12-13 at $14
+- **BGS 8**: 1 sale, newest 2022-07-08 at $28
+- **CGC 5**: 1 sale, newest 2026-08-17 at $17
+- **CGC Authentic**: 2 sales, newest 2026-04-09 at $16
+- **CGC Pristine 10**: 10 sales, newest 2026-08-20 at $128
+- **PSA 8.5**: 1 sale, newest 2026-02-09 at $28
+- **TAG 4.5**: 1 sale, newest 2025-12-04 at $8
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Volcarona Gx #213
 `volcarona-gx-cosmic-eclipse-213` · checked 2026-12-25 · https://alt.xyz/itm/893a51bb-2dc2-4c47-8484-4fd30a78b470/sold, https://alt.xyz/itm/28d067a7-4e8b-41fe-a808-135c485ef89f/sold
