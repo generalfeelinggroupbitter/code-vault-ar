@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636293 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636339 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -138570,9 +138570,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-04 at $285
 
 ## 2019 Unified Minds English Keldeo Gx #47
-`keldeo-gx-unified-minds-47` · checked 2026-12-24 · https://alt.xyz/itm/d1233a51-dd86-4565-ad98-ada4efc9fa7f/sold
+`keldeo-gx-unified-minds-47` · checked 2026-12-25 · https://alt.xyz/itm/d1233a51-dd86-4565-ad98-ada4efc9fa7f/sold, https://alt.xyz/itm/ea28a2e4-7808-4bd8-940f-400c1e30a562/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-18 at $135
+- **PSA 10**: 16 sales, newest 2026-11-18 at $135
+- **PSA 9**: 15 sales, newest 2026-11-26 at $35
+- **PSA 8**: 2 sales, newest 2026-02-08 at $13
+- **PSA 7**: 1 sale, newest 2026-07-19 at $9
+- **PSA 5**: 1 sale, newest 2026-08-16 at $13
+- **CGC 10**: 2 sales, newest 2025-12-14 at $18
+- **CGC 9**: 8 sales, newest 2026-12-24 at $15
+- **CGC 8.5**: 2 sales, newest 2026-12-08 at $10
+- **BGS 9.5**: 2 sales, newest 2021-08-11 at $40
+- **CGC 7.5**: 1 sale, newest 2026-09-14 at $18
 
 ## 2019 Unified Minds English Mega Sableye/Tyranitar Gx #245
 `mega-sableye-tyranitar-gx-unified-minds-245` · checked 2026-12-25 · https://alt.xyz/itm/96d02688-ae8d-43bd-802c-c7a060e5f615/sold, https://alt.xyz/itm/d6e94cb5-743c-4f83-b1f5-e6caea1646b0/sold
