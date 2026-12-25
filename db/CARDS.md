@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599512 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599551 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124287,10 +124287,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-25 at $59
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Ampharos Gx #53
-`ampharos-gx-dark-order-expansion-53` · checked 2026-12-24 · https://alt.xyz/itm/aeb7d3ed-3eeb-4286-a379-a6cdd70ad304/sold
+`ampharos-gx-dark-order-expansion-53` · checked 2026-12-25 · https://alt.xyz/itm/aeb7d3ed-3eeb-4286-a379-a6cdd70ad304/sold, https://alt.xyz/itm/c977160d-5759-4691-afa6-dcaf02c4573a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $140
-- **CGC 10**: 1 sale, newest 2026-10-08 at $77
+- **PSA 10**: 16 sales, newest 2026-11-13 at $140
+- **PSA 9**: 10 sales, newest 2026-11-18 at $26
+- **CGC 10**: 7 sales, newest 2026-11-17 at $49
+- **CGC 9**: 1 sale, newest 2024-10-19 at $10
+- **CGC Authentic**: 3 sales, newest 2026-04-26 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-12-03 at $102
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Hoopa Gx #60
 `hoopa-gx-dark-order-expansion-60` · checked 2026-12-24 · https://alt.xyz/itm/47c04444-7c31-47a8-bbb3-b5265d574efa/sold
