@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636069 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636135 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135160,9 +135160,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-07-22 at $277
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Greninja/Zoroark Gx #223
-`greninja-zoroark-gx-japanese-tag-team-all-stars-223` · checked 2026-12-24 · https://alt.xyz/itm/75585ab4-a1b6-40cf-a180-5234258fa2aa/sold
+`greninja-zoroark-gx-japanese-tag-team-all-stars-223` · checked 2026-12-25 · https://alt.xyz/itm/75585ab4-a1b6-40cf-a180-5234258fa2aa/sold, https://alt.xyz/itm/d6692a56-b457-49f2-a84a-19e74020da13/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-29 at $219
+- **PSA 10**: 15 sales, newest 2026-11-29 at $219
+- **PSA 9**: 16 sales, newest 2026-05-02 at $120
+- **PSA 8**: 4 sales, newest 2026-05-31 at $47
+- **PSA 7**: 2 sales, newest 2023-11-12 at $21
+- **PSA 5**: 1 sale, newest 2024-06-10 at $30
+- **CGC 10**: 8 sales, newest 2026-11-01 at $79
+- **CGC 9**: 5 sales, newest 2026-09-20 at $74
+- **BGS 10**: 5 sales, newest 2026-02-01 at $204
+- **BGS 9.5**: 12 sales, newest 2026-03-22 at $79
+- **BGS Black Label 10**: 1 sale, newest 2024-03-31 at $468
+- **CGC Pristine 10**: 9 sales, newest 2026-11-08 at $198
+- **SGC 10**: 1 sale, newest 2022-07-05 at $61
+- **SGC 9**: 1 sale, newest 2022-06-18 at $32
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Jirachi #91
 `jirachi-japanese-tag-team-gx-all-stars-holo-91` · checked 2026-12-25 · https://alt.xyz/itm/760b04b2-5a68-4bab-a8f9-48d66c88906d/sold, https://alt.xyz/itm/1a51e950-7fc1-4499-98f7-66ea9e30723e/sold

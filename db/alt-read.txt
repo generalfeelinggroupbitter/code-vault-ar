@@ -15054,3 +15054,4 @@ gardevoir-japanese-promo-408 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (las
 garchomp-giratina-gx-japanese-gg-end-66 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 17 grades
 deoxys-vmax-sword-shield-star-promo-swsh267 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
 bulbasaur-detective-pikachu-holo-1 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 29 grades
+greninja-zoroark-gx-japanese-tag-team-all-stars-223 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 21 grades
