@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635251 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635346 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129803,9 +129803,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-18 at $135
 
 ## 2019 Pokémon Card Game XY Promos Japanese Mew #009
-`mew-japanese-card-game-promo-9` · checked 2026-12-24 · https://alt.xyz/itm/750b04dd-9773-4718-b747-3b16c1017e93/sold
+`mew-japanese-card-game-promo-9` · checked 2026-12-25 · https://alt.xyz/itm/750b04dd-9773-4718-b747-3b16c1017e93/sold, https://alt.xyz/itm/52b5d3dc-6cbe-4e18-9e70-1af283bbc24b/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-05 at $199
+- **PSA 10**: 16 sales, newest 2026-12-12 at $100
+- **PSA 9**: 15 sales, newest 2026-10-28 at $55
+- **PSA 8**: 3 sales, newest 2025-12-09 at $16
+- **PSA 7**: 1 sale, newest 2023-01-15 at $11
+- **PSA 6**: 2 sales, newest 2026-11-22 at $31
+- **CGC 10**: 6 sales, newest 2026-09-13 at $52
+- **CGC 9.5**: 2 sales, newest 2026-02-08 at $6
+- **CGC 9**: 2 sales, newest 2026-08-30 at $25
+- **CGC Authentic**: 1 sale, newest 2026-11-04 at $20
+- **CGC Pristine 10**: 8 sales, newest 2026-03-09 at $125
 
 ## 2019 Pokémon Card Game XY Promos Japanese Rayquaza Ex #019
 `rayquaza-ex-japanese-card-game-promo-19` · checked 2026-12-24 · https://alt.xyz/itm/219952aa-e5da-4787-83a5-d1155bcea5ae/sold
@@ -133643,9 +133652,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-13 at $250
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Alolan Raichu Gx/Raichu #64
-`alolan-raichu-gx-raichu-japanese-gg-end-64` · checked 2026-12-24 · https://alt.xyz/itm/9a674672-ab79-4bb5-bca9-12dbeb8a1115/sold
+`alolan-raichu-gx-raichu-japanese-gg-end-64` · checked 2026-12-25 · https://alt.xyz/itm/9a674672-ab79-4bb5-bca9-12dbeb8a1115/sold, https://alt.xyz/itm/b39ae70f-c65d-4f77-a00f-b476a9d8d6f7/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $197
+- **PSA 10**: 16 sales, newest 2026-11-05 at $197
+- **PSA 9**: 10 sales, newest 2026-11-24 at $52
+- **PSA 8**: 2 sales, newest 2024-06-09 at $23
+- **PSA 7**: 2 sales, newest 2024-11-03 at $18
+- **CGC 10**: 4 sales, newest 2026-06-23 at $120
+- **CGC 9**: 2 sales, newest 2026-11-08 at $30
+- **CGC 8.5**: 1 sale, newest 2024-11-24 at $35
+- **BGS 9.5**: 1 sale, newest 2026-01-02 at $65
+- **CGC Pristine 10**: 9 sales, newest 2026-09-26 at $190
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Garchomp/Giratina Gx #60
 `garchomp-giratina-gx-japanese-gg-end-60` · checked 2026-12-25 · https://alt.xyz/itm/c1716fb2-542a-42d3-9d35-131d6437ee28/sold, https://alt.xyz/itm/032e494c-9658-4587-b648-1ca34d4c4dea/sold
