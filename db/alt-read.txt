@@ -14179,3 +14179,5 @@ vulpix-japanese-bandai-carddass-quest-collection-stickers-37 | ONEREAD-DONE | 20
 xerneas-gx-forbidden-light-139 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
 alolan-sandshrew-japanese-enhanced-facing-a-new-trial-11 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
 deoxys-celestial-storm-holo-67 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Celestial Storm English Reverse Holo Deoxys #67
+blaziken-gx-celestial-storm-170 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 23 grades
+suicune-gx-lost-thunder-200 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades
