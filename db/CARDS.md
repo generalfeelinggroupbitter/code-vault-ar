@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603541 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603593 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122065,9 +122065,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-12 at $36
 
 ## 2018 Black Star Promos - Sun & Moon English Necrozma Prism Tins Dawn Wings Necrozma Gx #SM101
-`dawn-wings-necrozma-gx-star-promo-sm101` · checked 2026-12-24 · https://alt.xyz/itm/dbd35c2e-a998-461b-8ecd-efcbb87c04b0/sold
+`dawn-wings-necrozma-gx-star-promo-sm101` · checked 2026-12-25 · https://alt.xyz/itm/dbd35c2e-a998-461b-8ecd-efcbb87c04b0/sold, https://alt.xyz/itm/3fdc8bee-1348-4817-99d5-f07cfe8aa815/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-19 at $55
+- **PSA 10**: 6 sales, newest 2026-08-10 at $350
+- **PSA 9**: 8 sales, newest 2026-12-19 at $55
+- **PSA 8**: 4 sales, newest 2025-10-14 at $17
+- **PSA 6**: 1 sale, newest 2024-01-01 at $8
+- **PSA 5**: 1 sale, newest 2023-01-21 at $6
+- **PSA 4**: 1 sale, newest 2026-11-01 at $11
+- **CGC 10**: 1 sale, newest 2025-03-02 at $18
+- **CGC 9**: 1 sale, newest 2026-10-09 at $42
+- **BGS 4**: 1 sale, newest 2026-02-02 at $4
+- **CGC 7.5**: 1 sale, newest 2026-12-20 at $6
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $6
 
 ## 2018 Celestial Storm Celestial Storm Secret Scizor Gx #175
 `scizor-gx-celestial-storm-175` · checked 2026-12-25 · https://alt.xyz/itm/f8e6676b-1a0c-4fc0-a5ec-c0faf888d038/sold, https://alt.xyz/itm/538435aa-293e-4869-abfd-250b7989387e/sold
@@ -129060,9 +129070,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-06 at $130
 
 ## 2018 Ultra Pokémon Gx Shiny Guzma #152
-`guzma-ultra-152` · checked 2026-12-24 · https://alt.xyz/itm/90020d38-82ae-46ec-b3db-95818c3cb637/sold
+`guzma-ultra-152` · checked 2026-12-25 · https://alt.xyz/itm/90020d38-82ae-46ec-b3db-95818c3cb637/sold, https://alt.xyz/itm/bd4cf4c6-8e8b-474a-b544-f67d57a6a8f7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $53
+- **PSA 10**: 15 sales, newest 2026-12-10 at $53
+- **PSA 9**: 8 sales, newest 2026-04-26 at $47
+- **PSA 7**: 1 sale, newest 2024-01-21 at $10
+- **CGC 10**: 1 sale, newest 2024-12-22 at $30
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $9
+- **CGC 9**: 2 sales, newest 2026-09-06 at $25
+- **BGS 9.5**: 1 sale, newest 2023-10-11 at $30
 
 ## 2018 Ultra Pokémon Gx Shiny Guzma-Reverse Foil #130
 `guzma-reverse-foil-ultra-reverse-holo-130` · checked 2026-12-25 · https://alt.xyz/itm/b5d13ec9-6b67-45a5-bbc7-74b3791029af/sold, https://alt.xyz/itm/07ecfd4e-c610-43db-a4a9-6806b99c0ebb/sold
