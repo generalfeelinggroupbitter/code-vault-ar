@@ -14129,3 +14129,5 @@ pretend-boss-pikachu-team-skull-japanese-promo-197 | ONEREAD-DONE | 2026-12-25 |
 pretend-boss-pikachu-team-galactic-japanese-194 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 15 grades
 pretend-boss-pikachu-japanese-192 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 24 grades
 rayquaza-gx-celestial-storm-160 | ONEREAD-DONE | 2026-12-25 | replaced 42 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 31 grades
+solgaleo-ultra-prism-holo-89 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 21 grades
+pretend-boss-pikachu-japanese-promo-191 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 29 grades
