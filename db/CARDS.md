@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 620782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 621004 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132118,10 +132118,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-22 at $170
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Koffing #243
-`koffing-cosmic-eclipse-243` · checked 2026-12-24 · https://alt.xyz/itm/697bb1ce-3eed-4e15-8cae-687004f428d4/sold
+`koffing-cosmic-eclipse-243` · checked 2026-12-25 · https://alt.xyz/itm/697bb1ce-3eed-4e15-8cae-687004f428d4/sold, https://alt.xyz/itm/83ea76bd-348d-423a-a0f7-4e7898ea55bc/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $405
-- **CGC 10**: 1 sale, newest 2026-10-28 at $157
+- **PSA 9**: 16 sales, newest 2026-12-17 at $68
+- **PSA 8**: 15 sales, newest 2026-12-15 at $33
+- **PSA 7**: 14 sales, newest 2026-11-09 at $27
+- **PSA 6**: 2 sales, newest 2026-07-14 at $38
+- **PSA 5**: 3 sales, newest 2026-11-30 at $44
+- **PSA 1**: 1 sale, newest 2026-11-26 at $125
+- **CGC 10**: 16 sales, newest 2026-11-21 at $95
+- **CGC 9.5**: 9 sales, newest 2026-11-04 at $72
+- **CGC 9**: 14 sales, newest 2026-12-20 at $19
+- **CGC 8.5**: 7 sales, newest 2026-11-23 at $19
+- **CGC 8**: 4 sales, newest 2026-12-15 at $18
+- **BGS 9.5**: 9 sales, newest 2026-10-26 at $125
+- **BGS 9**: 10 sales, newest 2026-07-19 at $41
+- **BGS 8.5**: 1 sale, newest 2025-10-12 at $3
+- **BGS 8**: 1 sale, newest 2026-03-09 at $25
+- **BGS 7.5**: 1 sale, newest 2022-01-03 at $38
+- **CGC 6**: 1 sale, newest 2026-12-13 at $25
+- **CGC Pristine 10**: 7 sales, newest 2026-11-15 at $500
+- **PSA 8.5**: 3 sales, newest 2026-10-15 at $46
+- **SGC 10**: 2 sales, newest 2025-09-02 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Lunala/Solgaleo Gx #254
 `lunala-solgaleo-gx-cosmic-eclipse-254` · checked 2026-12-24 · https://alt.xyz/itm/42f9c516-9d6c-411e-bb6f-31781e45733c/sold
@@ -135343,10 +135362,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-06 at $276
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mega Sableye/Tyranitar Gx #225
-`mega-sableye-tyranitar-gx-unified-minds-225` · checked 2026-12-24 · https://alt.xyz/itm/6c5baf57-aa38-423f-a1bb-aefa4a225af3/sold
+`mega-sableye-tyranitar-gx-unified-minds-225` · checked 2026-12-25 · https://alt.xyz/itm/6c5baf57-aa38-423f-a1bb-aefa4a225af3/sold, https://alt.xyz/itm/abf9221a-cfb0-4d83-a07d-44ce338c3e7c/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-14 at $335
-- **CGC 10**: 1 sale, newest 2026-11-01 at $163
+- **PSA 10**: 14 sales, newest 2026-12-14 at $335
+- **PSA 9**: 15 sales, newest 2026-12-14 at $95
+- **PSA 8**: 16 sales, newest 2026-11-19 at $60
+- **PSA 7**: 4 sales, newest 2026-01-16 at $32
+- **PSA 6**: 2 sales, newest 2026-09-21 at $26
+- **PSA 5**: 1 sale, newest 2022-12-19 at $10
+- **CGC 10**: 14 sales, newest 2026-11-29 at $125
+- **CGC 9.5**: 1 sale, newest 2023-11-24 at $25
+- **CGC 9**: 13 sales, newest 2026-08-11 at $60
+- **CGC 8.5**: 6 sales, newest 2026-12-20 at $29
+- **CGC 8**: 1 sale, newest 2026-07-18 at $22
+- **BGS 10**: 1 sale, newest 2022-10-02 at $62
+- **BGS 9.5**: 2 sales, newest 2024-08-11 at $38
+- **BGS 9**: 1 sale, newest 2026-07-26 at $74
+- **CGC 7.5**: 1 sale, newest 2023-12-28 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $406
+- **SGC 4**: 1 sale, newest 2024-06-20 at $4
+- **SGC 9**: 2 sales, newest 2026-07-29 at $36
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mega Sableye/Tyranitar Gx #226
 `mega-sableye-tyranitar-gx-unified-minds-226` · checked 2026-12-25 · https://alt.xyz/itm/d17ba2a5-0b3f-49a3-842c-569420c50217/sold, https://alt.xyz/itm/f2e4148e-3fc9-4c5c-b220-41992215ef72/sold

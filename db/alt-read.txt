@@ -14830,3 +14830,5 @@ kangaskhan-hidden-fates-reverse-holo-47 | ONEREAD-DONE | 2026-12-25 | replaced 2
 umbreon-darkrai-gx-indonesian-promo-177 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 7 grades
 detective-pikachu-promo-sm190 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 233 from Alt; pop 36 grades
 machamp-sword-shield-star-promo-prerelease-swsh243 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 13 grades
+koffing-cosmic-eclipse-243 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 29 grades
+mega-sableye-tyranitar-gx-unified-minds-225 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 24 grades
