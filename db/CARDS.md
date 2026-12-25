@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592719 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592804 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124711,11 +124711,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-14 at $80
 
 ## 2018 Pokémon Sun and Moon Japanese Pokémon Card Friendly Shop Purchase Campaign Pikachu #249
-`pikachu-japanese-249` · checked 2026-12-24 · https://alt.xyz/itm/de958e28-b161-437d-85cb-752069f44125/sold
+`pikachu-japanese-249` · checked 2026-12-25 · https://alt.xyz/itm/de958e28-b161-437d-85cb-752069f44125/sold, https://alt.xyz/itm/06857490-0c24-474d-ab55-074621227a0e/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-17 at $355
-- **PSA 9**: 6 sales, newest 2026-12-01 at $81
-- **PSA 8**: 5 sales, newest 2026-12-12 at $75
+- **PSA 10**: 16 sales, newest 2026-12-17 at $355
+- **PSA 9**: 16 sales, newest 2026-12-01 at $81
+- **PSA 8**: 11 sales, newest 2026-12-12 at $75
+- **PSA 7**: 6 sales, newest 2026-11-01 at $48
+- **PSA 6**: 3 sales, newest 2024-01-04 at $2
+- **CGC 10**: 2 sales, newest 2025-11-27 at $113
+- **CGC 9.5**: 1 sale, newest 2025-09-07 at $32
+- **CGC 9**: 1 sale, newest 2025-07-25 at $30
+- **CGC 8**: 1 sale, newest 2025-08-04 at $44
+- **BGS 9**: 1 sale, newest 2025-04-20 at $23
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $74
+- **CGC Pristine 10**: 1 sale, newest 2024-12-22 at $61
 
 ## 2018 Pokémon Sun and Moon Japanese Pokémon Card Gym Pack Slowpoke #253SMP
 `slowpoke-japanese-253` · checked 2026-12-24 · https://alt.xyz/itm/510987ff-0aed-4b53-8443-045d6778cfab/sold
@@ -124921,11 +124930,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2025-12-06 at $100
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Genesect Gx #224
-`genesect-gx-lost-thunder-224` · checked 2026-12-24 · https://alt.xyz/itm/f1c70f12-a63e-4203-a87f-a1de95acb804/sold
+`genesect-gx-lost-thunder-224` · checked 2026-12-25 · https://alt.xyz/itm/f1c70f12-a63e-4203-a87f-a1de95acb804/sold, https://alt.xyz/itm/240eac76-9f19-4f57-8324-55d8b5b9869a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $300
-- **PSA 9**: 1 sale, newest 2026-10-16 at $110
-- **PSA 8**: 2 sales, newest 2026-11-28 at $75
+- **PSA 10**: 16 sales, newest 2026-12-20 at $300
+- **PSA 9**: 15 sales, newest 2026-10-16 at $110
+- **PSA 8**: 14 sales, newest 2026-11-28 at $100
+- **CGC 10**: 1 sale, newest 2024-04-09 at $10
+- **CGC 9**: 2 sales, newest 2025-07-18 at $30
+- **CGC 8.5**: 1 sale, newest 2025-12-05 at $30
+- **BGS 9.5**: 2 sales, newest 2022-07-11 at $30
+- **BGS 9**: 1 sale, newest 2023-12-17 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-03-30 at $197
+- **SGC 9**: 2 sales, newest 2024-12-12 at $17
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Holo Celebi #19
 `celebi-lost-thunder-holo-19` · checked 2026-12-25 · https://alt.xyz/itm/fb334361-b658-4ef2-bfc6-434fabdc5b4b/sold, https://alt.xyz/itm/5b2ad913-d213-43ed-acd7-2f2d3ccc2c40/sold

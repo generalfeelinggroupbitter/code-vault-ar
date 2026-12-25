@@ -14348,3 +14348,5 @@ alolan-marowak-gx-ultra-shiny-reverse-holo-40 | ONEREAD-DONE | 2026-12-25 | repl
 mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-38 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 17 grades
 brooklet-hill-japanese-tag-bolt-118 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
 greninja-gx-japanese-forbidden-light-103 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 16 grades
+pikachu-japanese-249 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 22 grades
+genesect-gx-lost-thunder-224 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
