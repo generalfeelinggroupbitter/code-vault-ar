@@ -14943,3 +14943,5 @@ celesteela-gx-unbroken-bonds-228 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales 
 dedenne-gx-japanese-tag-team-all-stars-175 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 24 grades
 jigglypuff-gx-mega-lopunny-cosmic-eclipse-261 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 1 from Alt
 gallade-cosmic-eclipse-244 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 25 grades
+lucario-melmetal-gx-unbroken-bonds-203 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 25 grades
+lunala-solgaleo-gx-cosmic-eclipse-75 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 1 from Alt

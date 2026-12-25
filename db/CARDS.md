@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628374 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628422 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132166,9 +132166,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-12-20 at $252
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Lunala/Solgaleo Gx #75
-`lunala-solgaleo-gx-cosmic-eclipse-75` · checked 2026-12-24 · https://alt.xyz/itm/d4fc8622-b30e-498d-8171-cde25939ab0b/sold
+`lunala-solgaleo-gx-cosmic-eclipse-75` · checked 2026-12-25 · https://alt.xyz/itm/d4fc8622-b30e-498d-8171-cde25939ab0b/sold, https://alt.xyz/itm/5f12af03-3a75-4fe5-a707-22caedc18932/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $290
+- **SGC 9.5**: 1 sale, newest 2023-06-07 at $15
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Oricorio Gx #217
 `oricorio-gx-cosmic-eclipse-217` · checked 2026-12-24 · https://alt.xyz/itm/f1bec906-1f4c-4880-a940-dff3b02879f6/sold
@@ -135770,9 +135770,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $200
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Lucario/Melmetal Gx #203
-`lucario-melmetal-gx-unbroken-bonds-203` · checked 2026-12-24 · https://alt.xyz/itm/575385ba-c5c7-464c-b849-330a5e7f85c7/sold
+`lucario-melmetal-gx-unbroken-bonds-203` · checked 2026-12-25 · https://alt.xyz/itm/575385ba-c5c7-464c-b849-330a5e7f85c7/sold, https://alt.xyz/itm/a42737af-7303-413d-a900-cd1dc1e6cd0b/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-20 at $234
+- **PSA 10**: 13 sales, newest 2026-12-20 at $234
+- **PSA 9**: 15 sales, newest 2026-10-18 at $59
+- **PSA 8**: 15 sales, newest 2026-11-13 at $52
+- **PSA 7**: 1 sale, newest 2024-05-26 at $15
+- **PSA 1**: 1 sale, newest 2026-03-06 at $38
+- **CGC 10**: 10 sales, newest 2026-11-03 at $50
+- **CGC 9.5**: 3 sales, newest 2026-11-01 at $36
+- **CGC 9**: 8 sales, newest 2026-11-17 at $30
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $30
+- **CGC 8**: 1 sale, newest 2026-10-20 at $45
+- **BGS 9.5**: 2 sales, newest 2026-09-10 at $110
+- **CGC Pristine 10**: 4 sales, newest 2026-04-12 at $179
+- **SGC 9.5**: 1 sale, newest 2025-08-04 at $60
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #198
 `machamp-marshadow-gx-unbroken-bonds-198` · checked 2026-12-24 · https://alt.xyz/itm/d431e34f-f625-46f4-b2e4-f0f6c398a8db/sold
