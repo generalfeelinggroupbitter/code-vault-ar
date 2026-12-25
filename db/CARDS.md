@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627271 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627347 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129475,9 +129475,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-21 at $150
 
 ## 2019 Cosmic Eclipse English Venusaur/Snivy Gx #249
-`venusaur-snivy-gx-cosmic-eclipse-249` · checked 2026-12-24 · https://alt.xyz/itm/1b9c5ad5-31f9-4fa5-8ec3-74196ebb46df/sold
+`venusaur-snivy-gx-cosmic-eclipse-249` · checked 2026-12-25 · https://alt.xyz/itm/1b9c5ad5-31f9-4fa5-8ec3-74196ebb46df/sold, https://alt.xyz/itm/abb33e28-b23a-4f01-95d1-c58fbff970db/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-15 at $321
+- **PSA 10**: 14 sales, newest 2026-12-15 at $321
+- **PSA 9**: 15 sales, newest 2026-12-15 at $74
+- **PSA 8**: 14 sales, newest 2026-12-12 at $60
+- **PSA 7**: 3 sales, newest 2025-11-19 at $50
+- **PSA 6**: 1 sale, newest 2026-08-18 at $39
+- **PSA 4**: 1 sale, newest 2026-09-19 at $40
+- **PSA 3**: 1 sale, newest 2025-12-24 at $25
+- **CGC 10**: 10 sales, newest 2026-10-09 at $125
+- **CGC 9**: 9 sales, newest 2026-10-20 at $82
+- **CGC 8.5**: 5 sales, newest 2026-10-04 at $52
+- **BGS 9.5**: 5 sales, newest 2026-02-22 at $65
+- **BGS 9**: 3 sales, newest 2025-03-04 at $31
+- **CGC 7.5**: 1 sale, newest 2026-04-28 at $19
+- **SGC 10**: 1 sale, newest 2025-05-05 at $55
+- **SGC 6**: 1 sale, newest 2023-02-02 at $13
+- **SGC 8**: 1 sale, newest 2024-09-29 at $19
+- **SGC 9**: 2 sales, newest 2025-01-30 at $30
 
 ## 2019 Detective Pikachu English Holo Psyduck #7
 `psyduck-detective-pikachu-holo-7` · checked 2026-12-25 · https://alt.xyz/itm/c324b089-eba7-402d-beca-a117d3272093/sold, https://alt.xyz/itm/f53102fc-e8ac-484b-ab7e-9447348542a3/sold

@@ -14923,3 +14923,4 @@ flygon-gx-cosmic-eclipse-256 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (la
 celebi-venusaur-gx-team-up-159 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 25 grades
 rayquaza-gx-hidden-fates-german-177 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 24 grades
 garchomp-giratina-gx-unified-minds-146 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 30 grades
+venusaur-snivy-gx-cosmic-eclipse-249 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 29 grades
