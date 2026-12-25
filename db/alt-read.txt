@@ -14653,3 +14653,5 @@ gardevoir-sylveon-gx-unbroken-bonds-205 | ONEREAD-DONE | 2026-12-25 | replaced 5
 lugia-team-up-reverse-holo-131 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 18 grades
 psyduck-team-up-reverse-holo-26 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 12 grades
 champions-festival-star-promo-staff-sm231 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 12 grades
+champions-festival-star-world-championship-promo-sm231 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 20 grades
+mega-sableye-tyranitar-gx-unified-minds-226 | ONEREAD-DONE | 2026-12-25 | replaced 55 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 33 grades

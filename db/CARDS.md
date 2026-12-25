@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 606525 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 606711 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129607,12 +129607,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-10-30 at $300
 
 ## 2019 Pokémon Black Star Promo World Championship Champions Festival #SM231
-`champions-festival-star-world-championship-promo-sm231` · checked 2026-12-24 · https://alt.xyz/itm/3f292503-a891-47c1-b545-fea74e31a220/sold
+`champions-festival-star-world-championship-promo-sm231` · checked 2026-12-25 · https://alt.xyz/itm/3f292503-a891-47c1-b545-fea74e31a220/sold, https://alt.xyz/itm/fd3886a7-286b-4d3f-9a3e-629642237aa4/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $4,999
-- **PSA 8**: 4 sales, newest 2026-12-20 at $250
-- **CGC 10**: 3 sales, newest 2026-11-25 at $1,200
-- **CGC 8**: 1 sale, newest 2026-10-11 at $204
+- **PSA 10**: 15 sales, newest 2026-10-13 at $4,999
+- **PSA 9**: 15 sales, newest 2026-09-19 at $500
+- **PSA 8**: 16 sales, newest 2026-12-20 at $250
+- **PSA 7**: 3 sales, newest 2025-10-28 at $168
+- **CGC 10**: 16 sales, newest 2026-11-25 at $1,200
+- **CGC 9.5**: 12 sales, newest 2025-02-09 at $81
+- **CGC 9**: 11 sales, newest 2025-02-22 at $66
+- **CGC 8.5**: 7 sales, newest 2025-06-20 at $149
+- **CGC 8**: 4 sales, newest 2026-10-11 at $204
+- **CGC 7**: 1 sale, newest 2025-02-02 at $42
+- **CGC 5.5**: 1 sale, newest 2024-10-06 at $46
+- **CGC Pristine 10**: 16 sales, newest 2026-10-20 at $1,130
+- **PSA Authentic**: 1 sale, newest 2023-06-18 at $440
+- **SGC 8**: 1 sale, newest 2023-09-15 at $250
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Psyduck #013
 `psyduck-japanese-card-game-family-card-game-13` · checked 2026-12-24 · https://alt.xyz/itm/2e4a04e7-b2c8-4cb2-8e27-ba3c08ccf761/sold
@@ -133593,18 +133603,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-01 at $163
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mega Sableye/Tyranitar Gx #226
-`mega-sableye-tyranitar-gx-unified-minds-226` · checked 2026-12-24 · https://alt.xyz/itm/d17ba2a5-0b3f-49a3-842c-569420c50217/sold
+`mega-sableye-tyranitar-gx-unified-minds-226` · checked 2026-12-25 · https://alt.xyz/itm/d17ba2a5-0b3f-49a3-842c-569420c50217/sold, https://alt.xyz/itm/f2e4148e-3fc9-4c5c-b220-41992215ef72/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,699
-- **PSA 9**: 16 sales, newest 2026-12-21 at $395
-- **PSA 8**: 5 sales, newest 2026-12-21 at $350
-- **PSA 7**: 1 sale, newest 2026-09-26 at $305
-- **PSA 1**: 1 sale, newest 2026-11-18 at $135
-- **CGC 10**: 9 sales, newest 2026-12-20 at $500
-- **CGC 9.5**: 1 sale, newest 2026-12-13 at $372
-- **CGC 9**: 4 sales, newest 2026-12-22 at $322
-- **CGC 8.5**: 1 sale, newest 2026-11-17 at $238
-- **BGS 9.5**: 1 sale, newest 2026-10-25 at $665
+- **PSA 10**: 15 sales, newest 2026-12-22 at $1,699
+- **PSA 9**: 15 sales, newest 2026-12-21 at $395
+- **PSA 8**: 16 sales, newest 2026-12-21 at $350
+- **PSA 7**: 4 sales, newest 2026-09-26 at $305
+- **PSA 6**: 3 sales, newest 2026-04-12 at $228
+- **PSA 5**: 1 sale, newest 2026-02-26 at $225
+- **PSA 2**: 1 sale, newest 2025-08-09 at $26
+- **PSA 1**: 3 sales, newest 2026-11-18 at $135
+- **CGC 10**: 15 sales, newest 2026-12-20 at $500
+- **CGC 9.5**: 5 sales, newest 2026-12-13 at $372
+- **CGC 9**: 16 sales, newest 2026-12-20 at $276
+- **CGC 8.5**: 8 sales, newest 2026-11-17 at $238
+- **CGC 8**: 3 sales, newest 2026-05-03 at $312
+- **BGS 9.5**: 9 sales, newest 2026-10-25 at $665
+- **BGS 9**: 4 sales, newest 2026-05-22 at $550
+- **BGS 8.5**: 3 sales, newest 2026-05-03 at $313
+- **BGS 7.5**: 1 sale, newest 2023-07-10 at $125
+- **CGC 7.5**: 2 sales, newest 2026-05-04 at $280
+- **CGC Pristine 10**: 3 sales, newest 2026-08-31 at $2,224
+- **SGC 10**: 1 sale, newest 2025-12-04 at $370
+- **SGC 9**: 1 sale, newest 2022-04-07 at $85
+- **SGC 9.5**: 3 sales, newest 2026-07-29 at $330
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mew/Mewtwo Gx #222
 `mew-mewtwo-gx-unified-minds-222` · checked 2026-12-24 · https://alt.xyz/itm/d410ed5a-8f51-468a-a8db-4e4320d0c5d2/sold
