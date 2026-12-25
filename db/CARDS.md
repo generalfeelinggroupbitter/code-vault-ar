@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592490 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122494,9 +122494,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-13 at $100
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Rayquaza #099
-`rayquaza-japanese-card-game-gx-starter-decks-99` · checked 2026-12-24 · https://alt.xyz/itm/9f463857-1c7a-4e4e-b5f3-4c1972c02975/sold
+`rayquaza-japanese-card-game-gx-starter-decks-99` · checked 2026-12-25 · https://alt.xyz/itm/9f463857-1c7a-4e4e-b5f3-4c1972c02975/sold, https://alt.xyz/itm/1ec1bca6-5142-4bc7-82da-c5baca078965/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-15 at $280
+- **PSA 10**: 15 sales, newest 2026-10-15 at $280
+- **PSA 9**: 2 sales, newest 2026-10-08 at $35
+- **PSA 5**: 1 sale, newest 2026-03-27 at $35
+- **CGC Authentic**: 2 sales, newest 2026-10-18 at $150
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Totodile/(Water - Lapras Gx) #024
 `totodile-water-lapras-gx-japanese-card-game-starter-decks-24` · checked 2026-12-24 · https://alt.xyz/itm/f9f8b9ab-3989-4cd6-ba9b-28c2b987d475/sold
@@ -126405,11 +126408,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-14 at $300
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Hyper Rare Pikachu/Zekrom Gx #112
-`pikachu-zekrom-gx-japanese-tag-bolt-112` · checked 2026-12-24 · https://alt.xyz/itm/b52d8442-cd31-49d0-97d3-f80b7f59ad26/sold
+`pikachu-zekrom-gx-japanese-tag-bolt-112` · checked 2026-12-25 · https://alt.xyz/itm/b52d8442-cd31-49d0-97d3-f80b7f59ad26/sold, https://alt.xyz/itm/2f92e2fe-ceea-47b2-8f6a-6e6cdc86ad0b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $360
-- **PSA 9**: 1 sale, newest 2026-10-13 at $158
-- **CGC 10**: 1 sale, newest 2026-10-09 at $280
+- **PSA 10**: 15 sales, newest 2026-12-19 at $360
+- **PSA 9**: 14 sales, newest 2026-10-13 at $158
+- **PSA 8**: 5 sales, newest 2026-03-09 at $110
+- **CGC 10**: 7 sales, newest 2026-10-09 at $280
+- **CGC 9**: 2 sales, newest 2026-04-29 at $110
+- **BGS 10**: 2 sales, newest 2025-11-23 at $208
+- **BGS 9.5**: 1 sale, newest 2025-01-17 at $50
+- **CGC Pristine 10**: 10 sales, newest 2026-07-05 at $397
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Latias/Latios Gx #060
 `latias-latios-gx-japanese-tag-bolt-60` · checked 2026-12-24 · https://alt.xyz/itm/00be416a-ecfa-483c-bd2a-15a5419777d4/sold

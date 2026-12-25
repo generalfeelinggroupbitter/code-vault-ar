@@ -14342,3 +14342,5 @@ pikachu-jp-tag-bolt-aeon-special-pack-promo-holo-307 | ONEREAD-DONE | 2026-12-25
 leafeon-gx-star-evolution-celebration-tins-promo-sm146 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 26 grades
 lusamine-153 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 32 grades
 zapdos-japanese-promo-305 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
+pikachu-zekrom-gx-japanese-tag-bolt-112 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 19 grades
+rayquaza-japanese-card-game-gx-starter-decks-99 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 11 grades
