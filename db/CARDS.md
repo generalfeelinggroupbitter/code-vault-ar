@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641810 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641881 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129471,9 +129471,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $106
 
 ## 2019 Card Game Sun and Moon Family Pokémon Card Game Japanese Pikachu #018
-`pikachu-japanese-card-game-family-card-game-18` · checked 2026-12-24 · https://alt.xyz/itm/7f975458-29cc-4776-b6d6-9261e87907c1/sold
+`pikachu-japanese-card-game-family-card-game-18` · checked 2026-12-25 · https://alt.xyz/itm/7f975458-29cc-4776-b6d6-9261e87907c1/sold, https://alt.xyz/itm/060e5ef7-eb09-43eb-810f-78bd8a4df022/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $146
+- **PSA 10**: 16 sales, newest 2026-12-13 at $146
+- **PSA 9**: 9 sales, newest 2026-12-20 at $49
+- **PSA 8**: 1 sale, newest 2026-12-12 at $27
+- **PSA 7**: 2 sales, newest 2026-04-25 at $25
+- **PSA 6**: 1 sale, newest 2025-12-19 at $16
+- **CGC 9**: 1 sale, newest 2026-07-07 at $20
+- **CGC 7.5**: 1 sale, newest 2026-01-25 at $3
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-11-22 at $170
 
 ## 2019 Cosmic Eclipse English Character Rare Silvally Gx #227
 `silvally-gx-cosmic-eclipse-227` · checked 2026-12-25 · https://alt.xyz/itm/a50d9449-2d1d-4e84-8d2a-c9ab59455e56/sold, https://alt.xyz/itm/52394a60-677d-4681-a104-a2bb96d0927c/sold
@@ -131917,10 +131925,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-11-25 at $35
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Participation Holo Jirachi #SM161
-`jirachi-star-promo-prerelease-holo-sm161` · checked 2026-12-24 · https://alt.xyz/itm/52231efe-476a-4f93-bd42-80f2f69d1176/sold
+`jirachi-star-promo-prerelease-holo-sm161` · checked 2026-12-25 · https://alt.xyz/itm/52231efe-476a-4f93-bd42-80f2f69d1176/sold, https://alt.xyz/itm/6391723e-740a-4f30-9d73-c047549e7d10/sold
 
-- **PSA 9**: 2 sales, newest 2026-09-28 at $190
-- **PSA 8**: 2 sales, newest 2026-10-13 at $170
+- **PSA 10**: 7 sales, newest 2026-08-07 at $1,000
+- **PSA 9**: 14 sales, newest 2026-09-28 at $190
+- **PSA 8**: 15 sales, newest 2026-10-13 at $170
+- **CGC 10**: 4 sales, newest 2026-07-26 at $275
+- **CGC 9**: 3 sales, newest 2026-03-09 at $50
+- **CGC 8.5**: 1 sale, newest 2026-07-19 at $30
+- **CGC 8**: 1 sale, newest 2025-06-20 at $9
+- **BGS 9**: 1 sale, newest 2025-08-22 at $100
+- **CGC 6.5**: 1 sale, newest 2025-11-11 at $15
+- **CGC 7.5**: 1 sale, newest 2026-05-04 at $25
+- **Factory Sealed**: 3 sales, newest 2026-12-08 at $130
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Staff Nidoqueen #SM160
 `nidoqueen-star-promo-staff-prerelease-sm160` · checked 2026-12-25 · https://alt.xyz/itm/d9643004-a0f1-4d37-a316-2c9f260bb98a/sold, https://alt.xyz/itm/2b6818ec-4471-4c08-b8b1-cf2811bc2beb/sold
