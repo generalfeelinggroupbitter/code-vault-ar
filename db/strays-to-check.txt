@@ -4035,3 +4035,7 @@ arceus-dialga-palkia-gx-cosmic-eclipse-221 | BGS 9.5 | $137 | 2021-03-26 | Alt-r
 arceus-dialga-palkia-gx-cosmic-eclipse-221 | BGS 9.5 | $150 | 2021-02-27 | Alt-reported eBay (auction) | grade median $720 | OPEN
 marshadow-cosmic-eclipse-reverse-holo-103 | PSA 8 | $2 | 2026-03-11 | Alt-reported eBay (auction) | grade median $37 | OPEN
 marshadow-cosmic-eclipse-reverse-holo-103 | PSA 9 | $8 | 2022-07-21 | Alt-reported eBay (auction) | grade median $94 | OPEN
+eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | CGC 8 | $25 | 2024-12-02 | Alt-reported eBay (best offer) | grade median $112 | OPEN
+eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | CGC 7.5 | $25 | 2024-10-05 | Alt-reported eBay (auction) | grade median $118 | OPEN
+eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | CGC 7.5 | $16 | 2024-04-19 | Alt-reported eBay (auction) | grade median $118 | OPEN
+eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | BGS 9 | $31 | 2022-07-24 | Alt-reported eBay (auction) | grade median $217 | OPEN

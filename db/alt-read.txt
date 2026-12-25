@@ -14657,3 +14657,5 @@ champions-festival-star-world-championship-promo-sm231 | ONEREAD-DONE | 2026-12-
 mega-sableye-tyranitar-gx-unified-minds-226 | ONEREAD-DONE | 2026-12-25 | replaced 55 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 33 grades
 arceus-dialga-palkia-gx-cosmic-eclipse-221 | ONEREAD-DONE | 2026-12-25 | replaced 51 sales (last 12 months + Alt's span per grade) with 170 from Alt; pop 37 grades
 marshadow-cosmic-eclipse-reverse-holo-103 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades
+pikachu-cosmic-eclipse-241 | ONEREAD-DONE | 2026-12-25 | replaced 95 sales (last 12 months + Alt's span per grade) with 320 from Alt; pop 42 grades
+eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | ONEREAD-DONE | 2026-12-25 | replaced 84 sales (last 12 months + Alt's span per grade) with 237 from Alt; pop 42 grades

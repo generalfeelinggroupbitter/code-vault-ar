@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 606845 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 607223 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130935,22 +130935,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-04 at $164
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Tag Team Tins Eevee/Snorlax Gx #SM169
-`eevee-snorlax-gx-star-tag-team-tins-promo-sm169` · checked 2026-12-24 · https://alt.xyz/itm/55ac9161-678b-484d-ab42-013241f18363/sold
+`eevee-snorlax-gx-star-tag-team-tins-promo-sm169` · checked 2026-12-25 · https://alt.xyz/itm/55ac9161-678b-484d-ab42-013241f18363/sold, https://alt.xyz/itm/97e1d342-faa4-40ed-adb8-22756a19ea26/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $930
-- **PSA 9**: 16 sales, newest 2026-12-21 at $257
-- **PSA 8**: 11 sales, newest 2026-12-16 at $180
-- **PSA 7**: 1 sale, newest 2026-12-06 at $156
-- **CGC 10**: 13 sales, newest 2026-12-21 at $317
-- **CGC 9.5**: 1 sale, newest 2026-10-06 at $300
-- **CGC 9**: 11 sales, newest 2026-12-18 at $188
-- **CGC 8.5**: 2 sales, newest 2026-11-01 at $222
-- **CGC 8**: 4 sales, newest 2026-11-22 at $168
-- **CGC 7**: 1 sale, newest 2026-11-30 at $165
+- **PSA 10**: 16 sales, newest 2026-12-23 at $900
+- **PSA 9**: 16 sales, newest 2026-12-24 at $268
+- **PSA 8**: 14 sales, newest 2026-12-16 at $180
+- **PSA 7**: 16 sales, newest 2026-12-06 at $156
+- **PSA 6**: 15 sales, newest 2026-12-19 at $130
+- **PSA 5**: 4 sales, newest 2026-04-26 at $100
+- **PSA 4**: 3 sales, newest 2026-09-17 at $110
+- **PSA 3**: 4 sales, newest 2026-02-24 at $55
+- **PSA 2**: 2 sales, newest 2026-08-16 at $112
+- **PSA 1**: 8 sales, newest 2026-12-24 at $220
+- **CGC 10**: 12 sales, newest 2026-12-21 at $317
+- **CGC 9.5**: 16 sales, newest 2026-10-06 at $300
+- **CGC 9**: 16 sales, newest 2026-12-18 at $188
+- **CGC 8.5**: 16 sales, newest 2026-12-23 at $205
+- **CGC 8**: 16 sales, newest 2026-12-15 at $110
+- **CGC 7**: 2 sales, newest 2026-11-30 at $165
 - **BGS 10**: 1 sale, newest 2026-12-13 at $4,320
-- **BGS 9.5**: 3 sales, newest 2026-11-23 at $405
-- **BGS 9**: 3 sales, newest 2026-11-19 at $206
-- **BGS 8.5**: 1 sale, newest 2026-12-12 at $138
+- **BGS 9.5**: 14 sales, newest 2026-11-23 at $405
+- **BGS 9**: 6 sales, newest 2026-11-19 at $206
+- **BGS 8.5**: 3 sales, newest 2026-12-12 at $138
+- **CGC 3**: 1 sale, newest 2024-07-07 at $22
+- **CGC 5**: 1 sale, newest 2026-04-07 at $110
+- **CGC 6.5**: 1 sale, newest 2025-04-04 at $61
+- **CGC 7.5**: 6 sales, newest 2026-12-15 at $125
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $175
+- **CGC Pristine 10**: 15 sales, newest 2026-11-28 at $730
+- **PSA 8.5**: 1 sale, newest 2025-07-05 at $90
+- **PSA Authentic**: 3 sales, newest 2026-06-20 at $258
+- **SGC 10**: 1 sale, newest 2026-08-23 at $620
+- **SGC 6**: 1 sale, newest 2024-06-20 at $9
+- **SGC 8**: 1 sale, newest 2025-08-28 at $100
+- **SGC 9**: 1 sale, newest 2025-05-19 at $81
+- **SGC 9.5**: 1 sale, newest 2023-12-27 at $40
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Tag Team Tins Pikachu/Zekrom Gx #SM168
 `pikachu-zekrom-gx-star-promo-sm168` · checked 2026-12-24 · https://alt.xyz/itm/e1e4b0a7-dba2-4b49-8e29-24695e0c3a70/sold
@@ -131474,24 +131493,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-20 at $180
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Pikachu #241
-`pikachu-cosmic-eclipse-241` · checked 2026-12-24 · https://alt.xyz/itm/d574c95e-2cb6-41e1-83cd-4b0abc5d74f6/sold
+`pikachu-cosmic-eclipse-241` · checked 2026-12-25 · https://alt.xyz/itm/d574c95e-2cb6-41e1-83cd-4b0abc5d74f6/sold, https://alt.xyz/itm/4dfc5c11-2594-441f-986d-f0ac8489e194/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,400
-- **PSA 9**: 16 sales, newest 2026-12-23 at $236
-- **PSA 8**: 16 sales, newest 2026-12-23 at $140
-- **PSA 7**: 5 sales, newest 2026-12-15 at $139
-- **PSA 6**: 2 sales, newest 2026-12-21 at $135
-- **PSA 2**: 1 sale, newest 2026-10-25 at $180
-- **PSA 1**: 1 sale, newest 2026-10-16 at $200
-- **CGC 10**: 8 sales, newest 2026-12-22 at $550
-- **CGC 9.5**: 5 sales, newest 2026-12-20 at $199
-- **CGC 9**: 8 sales, newest 2026-11-15 at $198
-- **CGC 8.5**: 1 sale, newest 2026-12-15 at $135
-- **CGC 8**: 1 sale, newest 2026-10-04 at $156
-- **BGS 9.5**: 4 sales, newest 2026-12-16 at $525
-- **BGS 9**: 6 sales, newest 2026-12-08 at $143
-- **BGS 8**: 1 sale, newest 2026-10-25 at $191
-- **PSA 8.5**: 4 sales, newest 2026-12-10 at $198
+- **PSA 10**: 15 sales, newest 2026-12-21 at $1,460
+- **PSA 9**: 14 sales, newest 2026-12-24 at $210
+- **PSA 8**: 15 sales, newest 2026-12-23 at $140
+- **PSA 7**: 14 sales, newest 2026-12-15 at $139
+- **PSA 6**: 16 sales, newest 2026-12-21 at $135
+- **PSA 5**: 16 sales, newest 2026-11-21 at $52
+- **PSA 4**: 2 sales, newest 2025-08-01 at $52
+- **PSA 2**: 2 sales, newest 2026-10-25 at $180
+- **PSA 1**: 4 sales, newest 2026-10-16 at $200
+- **CGC 10**: 15 sales, newest 2026-12-22 at $550
+- **CGC 9.5**: 15 sales, newest 2026-12-20 at $199
+- **CGC 9**: 16 sales, newest 2026-11-15 at $198
+- **CGC 8.5**: 16 sales, newest 2026-12-15 at $135
+- **CGC 8**: 16 sales, newest 2026-10-04 at $156
+- **CGC 7**: 1 sale, newest 2026-08-03 at $135
+- **BGS 10**: 4 sales, newest 2023-09-24 at $288
+- **BGS 9.5**: 16 sales, newest 2026-12-16 at $525
+- **BGS 9**: 15 sales, newest 2026-12-08 at $143
+- **BGS 8.5**: 11 sales, newest 2026-08-09 at $195
+- **BGS 8**: 5 sales, newest 2026-10-25 at $191
+- **BGS 6.5**: 1 sale, newest 2026-12-14 at $96
+- **BGS 7**: 1 sale, newest 2025-02-21 at $50
+- **CGC 7.5**: 6 sales, newest 2026-07-22 at $130
+- **CGC Authentic**: 8 sales, newest 2026-08-30 at $204
+- **CGC Pristine 10**: 12 sales, newest 2026-11-22 at $1,825
+- **PSA 7.5**: 1 sale, newest 2022-10-28 at $42
+- **PSA 8.5**: 6 sales, newest 2026-12-10 at $198
+- **PSA Authentic**: 14 sales, newest 2026-09-10 at $156
+- **SGC 10**: 11 sales, newest 2026-01-16 at $400
+- **SGC 2**: 1 sale, newest 2026-03-28 at $38
+- **SGC 5**: 1 sale, newest 2025-03-03 at $30
+- **SGC 6**: 1 sale, newest 2024-09-23 at $35
+- **SGC 8**: 2 sales, newest 2026-09-09 at $155
+- **SGC 9**: 13 sales, newest 2026-05-30 at $157
+- **SGC 9.5**: 14 sales, newest 2026-03-06 at $163
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Piplup #239
 `piplup-cosmic-eclipse-239` · checked 2026-12-24 · https://alt.xyz/itm/f4b18e41-df06-4bb6-85c5-e5dca8ab369a/sold
