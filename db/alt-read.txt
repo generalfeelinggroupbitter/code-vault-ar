@@ -14876,3 +14876,5 @@ zapdos-hidden-fates-reverse-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 2 sal
 marnie-japanese-shield-68 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 24 grades
 guzzlord-naganadel-gx-cosmic-eclipse-224 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 32 grades
 playing-in-the-sea-pikachu-japanese-promo-392 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 31 grades
+pikachu-zekrom-gx-world-championships-promo-33 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 18 grades
+eevee-hidden-fates-reverse-holo-49 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 12 grades

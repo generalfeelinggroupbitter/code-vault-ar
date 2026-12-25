@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 624155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 624241 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133047,9 +133047,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-16 at $150
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Eevee #49
-`eevee-hidden-fates-reverse-holo-49` · checked 2026-12-24 · https://alt.xyz/itm/60d693e4-ed17-4ec7-8e82-14bed57a84d6/sold
+`eevee-hidden-fates-reverse-holo-49` · checked 2026-12-25 · https://alt.xyz/itm/60d693e4-ed17-4ec7-8e82-14bed57a84d6/sold, https://alt.xyz/itm/eb29a865-fcbd-474b-80ef-3f9d681dfaa0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $575
+- **PSA 10**: 15 sales, newest 2026-12-12 at $575
+- **PSA 9**: 15 sales, newest 2026-10-24 at $40
+- **PSA 8**: 8 sales, newest 2025-10-20 at $9
+- **PSA 7**: 1 sale, newest 2025-11-14 at $14
+- **CGC 10**: 8 sales, newest 2026-12-20 at $41
+- **CGC 9.5**: 1 sale, newest 2026-08-16 at $20
+- **CGC 9**: 5 sales, newest 2026-12-22 at $30
+- **BGS 9.5**: 2 sales, newest 2022-09-25 at $16
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Jolteon #23
 `jolteon-hidden-fates-reverse-holo-23` · checked 2026-12-25 · https://alt.xyz/itm/105815d1-7123-4b6d-bcb4-9a756759b0e4/sold, https://alt.xyz/itm/ffb2d1e3-1d30-4a1c-bfa5-0bcc73a084e8/sold
@@ -136439,10 +136446,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-20 at $300
 
 ## 2019 Pokémon World Championships Promo Pikarom Judge Pikachu/Zekrom Gx #33
-`pikachu-zekrom-gx-world-championships-promo-33` · checked 2026-12-24 · https://alt.xyz/itm/44b468ca-ed3d-4541-9b62-80a66cab8f56/sold
+`pikachu-zekrom-gx-world-championships-promo-33` · checked 2026-12-25 · https://alt.xyz/itm/44b468ca-ed3d-4541-9b62-80a66cab8f56/sold, https://alt.xyz/itm/3ae127d3-025c-4a61-9957-f4359ccc64b2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $320
-- **CGC 10**: 1 sale, newest 2026-10-11 at $198
+- **PSA 10**: 16 sales, newest 2026-12-24 at $280
+- **PSA 9**: 4 sales, newest 2026-09-15 at $135
+- **PSA 8**: 5 sales, newest 2026-11-29 at $31
+- **PSA 7**: 1 sale, newest 2026-08-03 at $45
+- **PSA 6**: 2 sales, newest 2026-03-26 at $29
+- **PSA 5**: 1 sale, newest 2026-06-02 at $150
+- **CGC 10**: 4 sales, newest 2026-10-18 at $72
+- **CGC 9**: 7 sales, newest 2026-12-20 at $18
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $25
+- **CGC 8**: 3 sales, newest 2026-11-22 at $22
+- **CGC 5.5**: 1 sale, newest 2025-08-07 at $30
+- **CGC Pristine 10**: 4 sales, newest 2026-12-20 at $408
 
 ## 2019 Pokémon World Championships Promo World Champ-Perfection Espeon & Deoxys Gx #72
 `espeon-deoxys-gx-world-championships-promo-72` · checked 2026-12-24 · https://alt.xyz/itm/0c7d54f3-964c-4672-9d1a-be05fe450795/sold
