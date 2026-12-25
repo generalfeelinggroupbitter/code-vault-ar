@@ -26,14 +26,119 @@
    "g": "PSA 8",
    "usd": 50,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 8",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-09-02",
+   "g": "PSA 9",
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-27",
+   "g": "PSA 8",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-09-16",
+   "g": "PSA 9",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-06-09",
+   "g": "PSA 9",
+   "usd": 6,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-07-09",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-05-21",
+   "g": "PSA 9",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-04-04",
+   "g": "PSA 7",
+   "usd": 9,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-04-02",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-08-31",
+   "g": "PSA 10",
+   "usd": 149,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2021-11-21",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2021-07-14",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/d2244284-8442-45bb-9983-a26520f4998a/sold"
+  "https://alt.xyz/itm/d2244284-8442-45bb-9983-a26520f4998a/sold",
+  "https://alt.xyz/itm/cccdcd22-a906-40ef-8240-12a9b4380bf3/sold"
  ],
  "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   27
+  ],
+  [
+   "PSA 9",
+   24
+  ],
+  [
+   "PSA 8",
+   9
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   1
+  ]
+ ]
 }

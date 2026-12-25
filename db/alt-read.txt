@@ -14427,3 +14427,5 @@ reshiram-gx-japanese-dragon-storm-54 | ONEREAD-DONE | 2026-12-25 | replaced 8 sa
 zeraora-japanese-thunderclap-spark-holo-69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
 reshiram-ultra-17 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
 salamence-gx-japanese-champion-road-72 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 7 grades
+raikou-lost-thunder-cracked-ice-79 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+jasmine-japanese-58 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 16 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595968 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596006 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123493,10 +123493,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-22 at $88
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Cracked Ice Storm Caller Theme Deck Raikou #79
-`raikou-lost-thunder-cracked-ice-79` · checked 2026-12-24 · https://alt.xyz/itm/d2244284-8442-45bb-9983-a26520f4998a/sold
+`raikou-lost-thunder-cracked-ice-79` · checked 2026-12-25 · https://alt.xyz/itm/d2244284-8442-45bb-9983-a26520f4998a/sold, https://alt.xyz/itm/cccdcd22-a906-40ef-8240-12a9b4380bf3/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-08 at $225
-- **PSA 8**: 1 sale, newest 2026-09-30 at $50
+- **PSA 10**: 3 sales, newest 2026-09-23 at $300
+- **PSA 9**: 8 sales, newest 2026-11-08 at $225
+- **PSA 8**: 3 sales, newest 2026-09-30 at $50
+- **PSA 7**: 1 sale, newest 2023-04-04 at $9
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Holo Prerelease Staff Raikou #SM150
 `raikou-lost-thunder-staff-prerelease-holo-sm150` · checked 2026-12-25 · https://alt.xyz/itm/c42fad57-d888-4b62-8a91-bbf51eb1eb66/sold, https://alt.xyz/itm/dc5f2da1-4111-40fa-81a1-97a35f6ee5b2/sold
@@ -124976,9 +124978,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $91
 
 ## 2018 Pokémon Sun and Moon Japanese Strength Expansion Pack Dark Order Jasmine #058
-`jasmine-japanese-58` · checked 2026-12-24 · https://alt.xyz/itm/5bace8fd-8008-478d-a16b-eeaaa36b9105/sold
+`jasmine-japanese-58` · checked 2026-12-25 · https://alt.xyz/itm/5bace8fd-8008-478d-a16b-eeaaa36b9105/sold, https://alt.xyz/itm/3cb9f43e-d93e-41fb-add0-8b02d9c488cb/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-15 at $154
+- **PSA 10**: 15 sales, newest 2026-12-15 at $154
+- **PSA 9**: 12 sales, newest 2026-08-06 at $70
+- **PSA 8**: 2 sales, newest 2026-03-24 at $49
+- **CGC 10**: 1 sale, newest 2023-10-15 at $223
+- **BGS 10**: 2 sales, newest 2024-09-15 at $152
+- **BGS 9.5**: 4 sales, newest 2023-11-18 at $200
+- **CGC Pristine 10**: 3 sales, newest 2026-08-25 at $230
 
 ## 2018 Pokémon Sun and Moon Japanese Strength Expansion Pack Ultra Force Lucario Gx #30
 `lucario-gx-japanese-30` · checked 2026-12-24 · https://alt.xyz/itm/af539d24-3fee-46f4-98d1-2e14b63e0d92/sold
