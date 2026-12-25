@@ -14915,3 +14915,5 @@ pikachu-zekrom-gx-japanese-tag-team-all-stars-41 | ONEREAD-DONE | 2026-12-25 | r
 caitlin-cynthia-cosmic-eclipse-228 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 31 grades
 wishiwashi-cosmic-eclipse-240 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 26 grades
 torkoal-cosmic-eclipse-237 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 31 grades
+lillie-all-stars-collection-set-b-chinese-159 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 28 grades
+rosa-japanese-dream-league-sm11b-67 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 29 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 626698 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 626855 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129506,13 +129506,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-13 at $140
 
 ## 2019 Dream League - Sm11b Japanese Rosa #67
-`rosa-japanese-dream-league-sm11b-67` · checked 2026-12-24 · https://alt.xyz/itm/90c0fa91-b13a-4482-b712-375202527d31/sold
+`rosa-japanese-dream-league-sm11b-67` · checked 2026-12-25 · https://alt.xyz/itm/90c0fa91-b13a-4482-b712-375202527d31/sold, https://alt.xyz/itm/03bd09b0-adad-46c5-9ca4-c5f41a24fa3e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $336
-- **PSA 9**: 7 sales, newest 2026-12-18 at $138
-- **PSA 8**: 2 sales, newest 2026-12-21 at $144
-- **CGC 10**: 1 sale, newest 2026-11-08 at $186
-- **BGS 9.5**: 1 sale, newest 2026-11-09 at $197
+- **PSA 9**: 16 sales, newest 2026-12-18 at $138
+- **PSA 8**: 7 sales, newest 2026-12-21 at $144
+- **PSA 7**: 2 sales, newest 2026-02-01 at $238
+- **PSA 5**: 2 sales, newest 2024-03-06 at $153
+- **CGC 10**: 13 sales, newest 2026-11-08 at $186
+- **CGC 9.5**: 1 sale, newest 2025-07-06 at $234
+- **CGC 9**: 5 sales, newest 2026-08-19 at $162
+- **BGS 10**: 14 sales, newest 2026-07-14 at $791
+- **BGS 9.5**: 13 sales, newest 2026-11-09 at $197
+- **BGS 9**: 3 sales, newest 2023-01-13 at $333
+- **BGS Black Label 10**: 16 sales, newest 2026-09-03 at $4,400
+- **CGC Pristine 10**: 16 sales, newest 2026-10-18 at $312
 
 ## 2019 Extra Regulation Box Japanese M Rayquaza Ex #20
 `m-rayquaza-ex-japanese-extra-regulation-box-20` · checked 2026-12-24 · https://alt.xyz/itm/16359748-ec19-4666-94b7-8d187db6ae0e/sold
@@ -130836,9 +130844,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $299
 
 ## 2019 Pokémon Sun and Moon All Stars Collection Set B Chinese Lillie #159
-`lillie-all-stars-collection-set-b-chinese-159` · checked 2026-12-24 · https://alt.xyz/itm/56a0dfe3-e57b-496e-b134-b3ad6bc4c684/sold
+`lillie-all-stars-collection-set-b-chinese-159` · checked 2026-12-25 · https://alt.xyz/itm/56a0dfe3-e57b-496e-b134-b3ad6bc4c684/sold, https://alt.xyz/itm/1b30e9f3-1a32-422a-832e-de50f3afa5f7/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-04 at $246
+- **PSA 10**: 16 sales, newest 2026-12-24 at $199
+- **PSA 9**: 16 sales, newest 2026-12-04 at $100
+- **PSA 8**: 1 sale, newest 2023-01-01 at $101
+- **CGC 10**: 3 sales, newest 2023-11-02 at $485
+- **BGS 10**: 3 sales, newest 2024-08-22 at $405
+- **BGS 9.5**: 15 sales, newest 2026-10-25 at $83
+- **BGS 9**: 6 sales, newest 2022-10-17 at $215
+- **BGS 8**: 1 sale, newest 2021-07-29 at $219
+- **BGS Black Label 10**: 1 sale, newest 2024-03-19 at $6,494
+- **CGC Pristine 10**: 3 sales, newest 2024-11-03 at $312
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Arceus/Dialga/Palkia Gx #112
 `arceus-dialga-palkia-gx-alter-genesis-112` · checked 2026-12-24 · https://alt.xyz/itm/00e04012-98f0-49dc-a7e6-055ebe8c285d/sold
