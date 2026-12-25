@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598031 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598052 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124223,9 +124223,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-11 at $110
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Incineroar Gx #61
-`incineroar-gx-dark-order-expansion-61` · checked 2026-12-24 · https://alt.xyz/itm/81e6cda7-4d7b-4850-849c-f527b154c5f2/sold
+`incineroar-gx-dark-order-expansion-61` · checked 2026-12-25 · https://alt.xyz/itm/81e6cda7-4d7b-4850-849c-f527b154c5f2/sold, https://alt.xyz/itm/6e82958c-ce04-4173-8f47-17a530cfa25d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $130
+- **PSA 10**: 14 sales, newest 2026-12-17 at $130
+- **PSA 9**: 2 sales, newest 2026-12-02 at $35
+- **CGC 10**: 1 sale, newest 2024-01-15 at $44
+- **CGC Pristine 10**: 6 sales, newest 2026-07-14 at $70
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Japanese Tyranitar #020
 `tyranitar-japanese-dark-order-expansion-20` · checked 2026-12-25 · https://alt.xyz/itm/df89bf47-9dc3-4c43-9344-83c2d0ec9993/sold, https://alt.xyz/itm/3de90192-7c3a-4a0a-a789-4ef1969dc7f2/sold
