@@ -15069,3 +15069,5 @@ celebration-japanese-sword-shield-promo-306 | ONEREAD-DONE | 2026-12-25 | replac
 flygon-gx-cosmic-eclipse-110 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 20 grades
 alolan-muk-muk-gx-unbroken-bonds-61 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 28 grades
 coalossal-star-promo-swsh054 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 11 grades
+shining-lugia-thai-legends-awakened-136 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
+jirachi-japanese-champions-league-322 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 16 grades

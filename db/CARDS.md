@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637150 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637216 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132056,10 +132056,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 3 sales, newest 2024-06-17 at $15
 
 ## 2019 Pokémon Sun and Moon Champion's League Japanese Jirachi #322SMP
-`jirachi-japanese-champions-league-322` · checked 2026-12-24 · https://alt.xyz/itm/482b82aa-e197-47be-b7a5-972f61508432/sold
+`jirachi-japanese-champions-league-322` · checked 2026-12-25 · https://alt.xyz/itm/482b82aa-e197-47be-b7a5-972f61508432/sold, https://alt.xyz/itm/3130b623-95ce-4896-aad7-03c8297543c2/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-21 at $170
-- **CGC 10**: 1 sale, newest 2026-12-12 at $238
+- **PSA 10**: 16 sales, newest 2026-12-21 at $170
+- **PSA 9**: 15 sales, newest 2026-09-28 at $41
+- **PSA 8**: 4 sales, newest 2026-08-30 at $62
+- **PSA 7**: 2 sales, newest 2026-11-22 at $34
+- **PSA 4**: 1 sale, newest 2022-01-15 at $25
+- **CGC 10**: 3 sales, newest 2026-12-12 at $238
+- **CGC 9**: 2 sales, newest 2026-05-22 at $59
+- **CGC 8**: 3 sales, newest 2026-01-13 at $18
+- **CGC Authentic**: 1 sale, newest 2026-06-01 at $57
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $126
 
 ## 2019 Pokémon Sun and Moon Chinese Promos Dedenne Gx/(Gym Restart Commemoration Participation Prize July 3-16, 2020) #92SMP
 `dedenne-gx-chinese-gym-restart-participation-promo-92` · checked 2026-12-25 · https://alt.xyz/itm/5d0211e0-44f9-40ea-a08d-49781a023307/sold, https://alt.xyz/itm/3c0d22dc-9da0-4861-808f-1fc70a623ea0/sold
@@ -138246,9 +138254,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 1 sale, newest 2026-08-20 at $41
 
 ## 2019 Pokémon Thai Sun & Moon Legends Awakened Set A Shining Lugia #136
-`shining-lugia-thai-legends-awakened-136` · checked 2026-12-24 · https://alt.xyz/itm/19486684-a42b-421a-b30b-cb50c4276923/sold
+`shining-lugia-thai-legends-awakened-136` · checked 2026-12-25 · https://alt.xyz/itm/19486684-a42b-421a-b30b-cb50c4276923/sold, https://alt.xyz/itm/510efb65-4e75-4424-9f58-0cdaf1a45132/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $250
+- **PSA 10**: 13 sales, newest 2026-10-12 at $250
+- **PSA 9**: 5 sales, newest 2024-10-16 at $17
+- **CGC 10**: 4 sales, newest 2026-09-28 at $120
+- **CGC 9**: 1 sale, newest 2025-10-21 at $11
+- **BGS 10**: 3 sales, newest 2023-05-14 at $35
+- **BGS 9.5**: 2 sales, newest 2026-09-12 at $80
+- **BGS Black Label 10**: 1 sale, newest 2026-04-20 at $1,800
+- **CGC Pristine 10**: 3 sales, newest 2025-02-09 at $95
 
 ## 2019 Pokémon Thai Sun & Moon Sky Ruler Set A Zekrom Gx #201
 `zekrom-gx-thai-sky-ruler-201` · checked 2026-12-25 · https://alt.xyz/itm/c702156a-038a-41d7-ba43-8c77efe0c36c/sold, https://alt.xyz/itm/116095a0-7993-47e0-ad7a-32a3f941126d/sold
