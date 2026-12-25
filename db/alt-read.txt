@@ -14522,3 +14522,5 @@ plusle-japanese-sky-splitting-charisma-35 | MACHINE-FAIL | 2026-12-25 | no exact
 electrode-japanese-tag-bolt-37 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
 treecko-japanese-enhanced-expansion-pack-fairy-rise-3 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 1999 Pokemon Natta Wake Promo Japanese Volume 2 Psyduck #054
 gabite-reverse-foil-ultra-reverse-holo-100 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Ultra Pokemon Gx Shiny Parallel Foil Gabite #100
+rayquaza-gx-japanese-sky-splitting-charisma-68 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 16 grades
+zeraora-gx-japanese-enhanced-expansion-pack-thunderclap-spark-63 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 11 grades

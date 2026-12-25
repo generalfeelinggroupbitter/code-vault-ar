@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599785 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599903 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124720,9 +124720,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $91
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Thunderclap Spark Japanese Zeraora Gx #63
-`zeraora-gx-japanese-enhanced-expansion-pack-thunderclap-spark-63` · checked 2026-12-24 · https://alt.xyz/itm/6ed17ec7-2a5e-48c5-89ab-873f01b40c0e/sold
+`zeraora-gx-japanese-enhanced-expansion-pack-thunderclap-spark-63` · checked 2026-12-25 · https://alt.xyz/itm/6ed17ec7-2a5e-48c5-89ab-873f01b40c0e/sold, https://alt.xyz/itm/8ca3cd06-510b-4846-9ffa-186a70b04d2e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $91
+- **PSA 10**: 15 sales, newest 2026-12-17 at $91
+- **PSA 9**: 15 sales, newest 2026-01-03 at $30
+- **CGC 10**: 9 sales, newest 2026-11-02 at $33
+- **CGC 9.5**: 3 sales, newest 2026-08-19 at $29
+- **BGS 9.5**: 1 sale, newest 2024-11-10 at $14
+- **CGC 7.5**: 1 sale, newest 2024-11-24 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-07-19 at $34
 
 ## 2018 Pokémon Sun and Moon Fairy Rise Japanese Mina #56
 `mina-japanese-fairy-rise-56` · checked 2026-12-24 · https://alt.xyz/itm/a80d41bd-df5d-47c1-8294-929a5ca8c0c2/sold
@@ -126584,9 +126590,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-10-29 at $250
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Japanese Rayquaza Gx #068
-`rayquaza-gx-japanese-sky-splitting-charisma-68` · checked 2026-12-24 · https://alt.xyz/itm/b7f52298-52c6-41b9-9f0f-6c0ae1dc6f01/sold
+`rayquaza-gx-japanese-sky-splitting-charisma-68` · checked 2026-12-25 · https://alt.xyz/itm/b7f52298-52c6-41b9-9f0f-6c0ae1dc6f01/sold, https://alt.xyz/itm/e25ca9f3-34f3-4c39-b062-de9b7d0fb241/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-20 at $73
+- **PSA 10**: 15 sales, newest 2026-12-20 at $73
+- **PSA 9**: 15 sales, newest 2026-11-15 at $28
+- **PSA 8**: 2 sales, newest 2025-02-23 at $17
+- **PSA 6**: 1 sale, newest 2026-08-16 at $15
+- **PSA 5**: 1 sale, newest 2026-12-14 at $14
+- **CGC 10**: 15 sales, newest 2026-12-09 at $34
+- **CGC 9.5**: 1 sale, newest 2025-11-23 at $10
+- **CGC 9**: 15 sales, newest 2026-11-15 at $6
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $10
+- **CGC 8**: 1 sale, newest 2026-07-26 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $60
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Blaziken Gx #106
 `blaziken-gx-japanese-sky-splitting-charisma-106` · checked 2026-12-25 · https://alt.xyz/itm/28df2915-07db-4a70-9d76-6db61ca11a26/sold, https://alt.xyz/itm/39ed8cba-ef04-472c-a777-40151bb9c489/sold
