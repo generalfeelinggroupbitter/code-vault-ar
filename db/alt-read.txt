@@ -14177,3 +14177,5 @@ dialga-gx-forbidden-light-138 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (l
 rayquaza-gx-japanese-sky-splitting-charisma-109 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
 vulpix-japanese-bandai-carddass-quest-collection-stickers-37 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 8 grades
 xerneas-gx-forbidden-light-139 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
+alolan-sandshrew-japanese-enhanced-facing-a-new-trial-11 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+deoxys-celestial-storm-holo-67 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Celestial Storm English Reverse Holo Deoxys #67
