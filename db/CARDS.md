@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602475 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602629 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127404,9 +127404,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-08-15 at $21
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Dragonite #065
-`dragonite-japanese-tag-bolt-holo-65` · checked 2026-12-24 · https://alt.xyz/itm/11cbb2d3-b7dd-452b-b421-f101ab8deba5/sold
+`dragonite-japanese-tag-bolt-holo-65` · checked 2026-12-25 · https://alt.xyz/itm/11cbb2d3-b7dd-452b-b421-f101ab8deba5/sold, https://alt.xyz/itm/32dd6489-cc68-499f-9e2c-5f641af1ed42/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $80
+- **PSA 10**: 16 sales, newest 2026-11-28 at $80
+- **PSA 9**: 6 sales, newest 2026-12-09 at $18
+- **PSA 8**: 2 sales, newest 2026-04-28 at $15
+- **CGC 10**: 15 sales, newest 2026-12-02 at $15
+- **CGC 9.5**: 5 sales, newest 2026-07-28 at $10
+- **CGC 9**: 16 sales, newest 2026-11-08 at $8
+- **CGC 8.5**: 4 sales, newest 2026-09-06 at $8
+- **CGC 8**: 1 sale, newest 2026-10-25 at $7
+- **CGC 7**: 1 sale, newest 2025-07-26 at $3
+- **BGS 9.5**: 2 sales, newest 2025-08-25 at $13
+- **CGC Authentic**: 1 sale, newest 2025-12-22 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $14
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Gyarados #028
 `gyarados-japanese-tag-bolt-holo-28` · checked 2026-12-25 · https://alt.xyz/itm/de3a4a7a-529a-4c9f-bb4c-24d5702d4b4f/sold, https://alt.xyz/itm/779748ae-664b-42ee-a995-80283606e411/sold
@@ -128474,9 +128485,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-01-19 at $149
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Zygarde Gx #225
-`zygarde-gx-225` · checked 2026-12-24 · https://alt.xyz/itm/09a21f51-dcd2-4977-bc3e-3fe43dc7d1db/sold
+`zygarde-gx-225` · checked 2026-12-25 · https://alt.xyz/itm/09a21f51-dcd2-4977-bc3e-3fe43dc7d1db/sold, https://alt.xyz/itm/96e58940-a6dc-41e1-9ca4-da655c2cdfd2/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-07 at $80
+- **PSA 10**: 16 sales, newest 2026-12-07 at $80
+- **PSA 9**: 16 sales, newest 2026-10-13 at $31
+- **PSA 6**: 1 sale, newest 2026-05-23 at $13
+- **CGC 10**: 12 sales, newest 2026-10-18 at $24
+- **CGC 9.5**: 6 sales, newest 2026-09-06 at $16
+- **CGC 9**: 1 sale, newest 2025-11-09 at $13
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $13
+- **BGS 9.5**: 8 sales, newest 2024-10-18 at $36
+- **BGS Black Label 10**: 1 sale, newest 2022-09-04 at $444
+- **CGC Pristine 10**: 11 sales, newest 2026-12-06 at $70
 
 ## 2018 Pokémon Sun and Moon Zeraora Special Jumbo Card Pack Japanese Holo Zeraora #241SMP
 `zeraora-japanese-special-jumbo-card-pack-holo-241` · checked 2026-12-25 · https://alt.xyz/itm/1089b707-71c1-4a9b-85eb-4d662425a04f/sold, https://alt.xyz/itm/bbf5fd43-85b9-428d-a73c-527d106679f9/sold
