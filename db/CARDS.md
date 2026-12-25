@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597722 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597798 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127775,10 +127775,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-05-29 at $950
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Gardevoir Gx #237
-`gardevoir-gx-japanese-ultra-shiny-237` · checked 2026-12-24 · https://alt.xyz/itm/bb87c36d-b313-4ca9-abd0-8cc6431270a3/sold
+`gardevoir-gx-japanese-ultra-shiny-237` · checked 2026-12-25 · https://alt.xyz/itm/bb87c36d-b313-4ca9-abd0-8cc6431270a3/sold, https://alt.xyz/itm/25c8f645-d3c1-45e9-bff6-11f784b5eebf/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $141
-- **PSA 9**: 1 sale, newest 2026-11-08 at $60
+- **PSA 10**: 15 sales, newest 2026-10-22 at $141
+- **PSA 9**: 15 sales, newest 2026-11-08 at $60
+- **PSA 8**: 3 sales, newest 2026-04-02 at $28
+- **CGC 10**: 8 sales, newest 2026-06-26 at $50
+- **CGC 9.5**: 1 sale, newest 2024-09-22 at $21
+- **CGC 9**: 3 sales, newest 2026-06-02 at $15
+- **CGC 8**: 1 sale, newest 2025-09-21 at $23
+- **BGS Black Label 10**: 1 sale, newest 2025-07-27 at $573
+- **CGC Pristine 10**: 3 sales, newest 2026-08-28 at $145
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Gardevoir Gx #92
 `gardevoir-gx-japanese-ultra-shiny-92` · checked 2026-12-24 · https://alt.xyz/itm/ab7c8feb-5f51-47f2-97c8-8aa26db4d142/sold
@@ -128132,9 +128139,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-26 at $240
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Piplup #8
-`piplup-japanese-ultra-8` · checked 2026-12-24 · https://alt.xyz/itm/b8e1235e-2602-40ac-80c8-03cb10c18287/sold
+`piplup-japanese-ultra-8` · checked 2026-12-25 · https://alt.xyz/itm/b8e1235e-2602-40ac-80c8-03cb10c18287/sold, https://alt.xyz/itm/c29fa331-c152-41da-8cf0-98836abb3081/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-02 at $76
+- **PSA 10**: 16 sales, newest 2026-12-02 at $76
+- **PSA 9**: 7 sales, newest 2026-12-13 at $12
+- **CGC 10**: 4 sales, newest 2026-05-09 at $60
+- **CGC 9**: 2 sales, newest 2026-12-17 at $14
+- **CGC Pristine 10**: 7 sales, newest 2026-10-25 at $91
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Riolu #29
 `riolu-japanese-ultra-29` · checked 2026-12-24 · https://alt.xyz/itm/5542f5ee-237b-452e-bbd9-bbbea94a4780/sold
