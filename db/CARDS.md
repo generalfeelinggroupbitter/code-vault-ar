@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625440 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625587 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132541,9 +132541,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2023-07-16 at $75
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Venusaur/Snivy Gx #210
-`venusaur-snivy-gx-cosmic-eclipse-210` · checked 2026-12-24 · https://alt.xyz/itm/e45ba9b1-b209-4acc-8890-2ee339d03072/sold
+`venusaur-snivy-gx-cosmic-eclipse-210` · checked 2026-12-25 · https://alt.xyz/itm/e45ba9b1-b209-4acc-8890-2ee339d03072/sold, https://alt.xyz/itm/5eb35daa-6fa0-47ac-a4f3-80b5653bb3d5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-28 at $510
+- **PSA 10**: 15 sales, newest 2026-11-28 at $510
+- **PSA 9**: 16 sales, newest 2026-12-22 at $52
+- **PSA 8**: 13 sales, newest 2026-07-31 at $40
+- **PSA 7**: 5 sales, newest 2026-12-13 at $29
+- **PSA 6**: 1 sale, newest 2022-09-25 at $7
+- **PSA 5**: 2 sales, newest 2025-10-26 at $16
+- **CGC 10**: 4 sales, newest 2026-11-10 at $125
+- **CGC 9.5**: 2 sales, newest 2026-04-28 at $41
+- **CGC 9**: 15 sales, newest 2026-12-05 at $40
+- **CGC 8.5**: 5 sales, newest 2026-06-26 at $35
+- **CGC 8**: 2 sales, newest 2026-12-13 at $22
+- **CGC 7**: 3 sales, newest 2026-11-01 at $18
+- **BGS 9.5**: 5 sales, newest 2026-12-23 at $75
+- **BGS 9**: 1 sale, newest 2023-12-17 at $17
+- **BGS 8**: 1 sale, newest 2026-05-03 at $27
+- **SGC 9.5**: 1 sale, newest 2025-11-05 at $36
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Vileplume Gx #4
 `vileplume-gx-cosmic-eclipse-4` · checked 2026-12-24 · https://alt.xyz/itm/817de8bb-8ec3-4372-909b-0cf2eba5f161/sold
@@ -135918,9 +135933,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 15 sales, newest 2026-12-15 at $370
 
 ## 2019 Pokémon Sun and Moon Unified Minds Garchomp/Giratina Gx #228
-`garchomp-giratina-gx-unified-minds-228` · checked 2026-12-24 · https://alt.xyz/itm/105cb340-48ed-48c3-9ff7-89a2e6e8adef/sold
+`garchomp-giratina-gx-unified-minds-228` · checked 2026-12-25 · https://alt.xyz/itm/105cb340-48ed-48c3-9ff7-89a2e6e8adef/sold, https://alt.xyz/itm/f621688d-9331-4fd3-a11d-9455e4aa9979/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-16 at $346
+- **PSA 10**: 15 sales, newest 2026-12-16 at $346
+- **PSA 9**: 16 sales, newest 2026-12-06 at $97
+- **PSA 8**: 16 sales, newest 2026-11-28 at $57
+- **PSA 7**: 2 sales, newest 2025-10-22 at $89
+- **PSA 5**: 1 sale, newest 2022-03-03 at $30
+- **PSA 2**: 1 sale, newest 2023-06-17 at $15
+- **CGC 10**: 4 sales, newest 2026-12-04 at $91
+- **CGC 9.5**: 4 sales, newest 2026-04-09 at $56
+- **CGC 9**: 4 sales, newest 2026-10-14 at $65
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $38
+- **BGS 9.5**: 2 sales, newest 2026-01-13 at $103
+- **BGS 9**: 1 sale, newest 2024-07-14 at $23
+- **CGC Pristine 10**: 4 sales, newest 2026-08-24 at $456
+- **SGC 9.5**: 1 sale, newest 2024-01-07 at $30
 
 ## 2019 Pokémon Sun and Moon Unified Minds Heatran Gx #216
 `heatran-gx-unified-minds-216` · checked 2026-12-24 · https://alt.xyz/itm/e3cec775-0a7d-4208-917e-094c74156204/sold

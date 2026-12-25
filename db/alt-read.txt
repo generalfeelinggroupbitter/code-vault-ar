@@ -14896,3 +14896,5 @@ ditto-japanese-tag-team-gx-all-stars-108 | ONEREAD-DONE | 2026-12-25 | replaced 
 keldeo-gx-unified-minds-240 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 16 grades
 charizard-japanese-promo-366 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 25 grades
 mew-gx-mewtwo-japanese-miracle-twin-97 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 23 grades
+garchomp-giratina-gx-unified-minds-228 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 25 grades
+venusaur-snivy-gx-cosmic-eclipse-210 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 24 grades
