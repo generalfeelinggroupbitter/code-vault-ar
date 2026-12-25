@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595620 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595686 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123138,11 +123138,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-19 at $58
 
 ## 2018 Pokémon Japanese Sun & Moon Super-Burst Impact Shuckle Gx #104
-`shuckle-gx-japanese-super-burst-impact-104` · checked 2026-12-24 · https://alt.xyz/itm/e24a741e-d690-4d47-a104-a5a4a8429705/sold
+`shuckle-gx-japanese-super-burst-impact-104` · checked 2026-12-25 · https://alt.xyz/itm/e24a741e-d690-4d47-a104-a5a4a8429705/sold, https://alt.xyz/itm/b32b208e-9d6c-4599-92af-7da0f4c3a2fc/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-22 at $250
-- **PSA 9**: 1 sale, newest 2026-12-16 at $75
-- **PSA 7**: 1 sale, newest 2026-11-13 at $79
+- **PSA 10**: 14 sales, newest 2026-10-22 at $250
+- **PSA 9**: 10 sales, newest 2026-12-16 at $75
+- **PSA 8**: 1 sale, newest 2026-06-03 at $61
+- **PSA 7**: 2 sales, newest 2026-11-13 at $79
+- **CGC 10**: 1 sale, newest 2025-08-13 at $25
+- **CGC 9**: 2 sales, newest 2026-02-02 at $39
+- **CGC 8.5**: 1 sale, newest 2025-11-02 at $22
+- **CGC Pristine 10**: 5 sales, newest 2026-11-05 at $155
 
 ## 2018 Pokémon Japanese Sun & Moon Super-Burst Impact Slowking #25
 `slowking-japanese-super-burst-impact-25` · checked 2026-12-24 · https://alt.xyz/itm/0eb81053-130c-456b-a464-b06ac6e535df/sold
@@ -127862,9 +127867,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $210
 
 ## 2018 Ultra Pokémon Gx Shiny Banette Gx #221
-`banette-gx-ultra-221` · checked 2026-12-24 · https://alt.xyz/itm/4935caf3-6424-46a4-8b5e-2a9e194db0d7/sold
+`banette-gx-ultra-221` · checked 2026-12-25 · https://alt.xyz/itm/4935caf3-6424-46a4-8b5e-2a9e194db0d7/sold, https://alt.xyz/itm/9a5b3a7f-0574-48d8-91a8-954d1a61ea91/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $153
+- **PSA 10**: 15 sales, newest 2026-12-16 at $153
+- **PSA 9**: 11 sales, newest 2026-08-28 at $21
+- **PSA 8**: 1 sale, newest 2023-01-22 at $20
+- **CGC 10**: 2 sales, newest 2026-09-06 at $22
+- **CGC 9**: 2 sales, newest 2025-11-23 at $12
+- **CGC 8.5**: 2 sales, newest 2026-05-11 at $16
+- **BGS Black Label 10**: 2 sales, newest 2024-08-22 at $200
+- **CGC Pristine 10**: 2 sales, newest 2026-12-18 at $198
 
 ## 2018 Ultra Pokémon Gx Shiny Beldum #190
 `beldum-ultra-190` · checked 2026-12-24 · https://alt.xyz/itm/37e5f13b-2ce1-4173-bf32-6949ccd8913c/sold
