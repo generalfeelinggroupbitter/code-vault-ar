@@ -14812,3 +14812,5 @@ zapdos-star-promo-prerelease-holo-sm159 | ONEREAD-DONE | 2026-12-25 | replaced 4
 magikarp-wailord-gx-team-up-160 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 33 grades
 mew-gx-mewtwo-world-championships-decks-perfection | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 28 grades
 psyduck-slowpoke-gx-unified-minds-35 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 37 grades
+greninja-gx-star-promo-sm197 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 30 grades
+alolan-exeggutor-gx-rowlet-unified-minds-215 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 29 grades

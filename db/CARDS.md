@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 619048 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 619212 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130791,10 +130791,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-13 at $220
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Detective Pikachu Greninja Gx Greninja Gx #SM197
-`greninja-gx-star-promo-sm197` · checked 2026-12-24 · https://alt.xyz/itm/13640d7d-4749-458a-8372-49ef9433a148/sold
+`greninja-gx-star-promo-sm197` · checked 2026-12-25 · https://alt.xyz/itm/13640d7d-4749-458a-8372-49ef9433a148/sold, https://alt.xyz/itm/e862cf66-971b-445c-be2c-c0ade8f103f1/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-09 at $801
-- **CGC 10**: 1 sale, newest 2026-11-12 at $153
+- **PSA 10**: 15 sales, newest 2026-11-09 at $801
+- **PSA 9**: 13 sales, newest 2026-11-26 at $60
+- **PSA 8**: 16 sales, newest 2026-12-11 at $30
+- **PSA 7**: 2 sales, newest 2026-07-01 at $16
+- **PSA 6**: 1 sale, newest 2022-07-10 at $16
+- **PSA 5**: 2 sales, newest 2026-11-03 at $21
+- **PSA 3**: 1 sale, newest 2026-10-19 at $28
+- **CGC 10**: 9 sales, newest 2026-12-24 at $139
+- **CGC 9.5**: 1 sale, newest 2026-08-17 at $105
+- **CGC 9**: 13 sales, newest 2026-10-28 at $50
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $14
+- **CGC 8**: 1 sale, newest 2026-08-16 at $24
+- **CGC 5.5**: 1 sale, newest 2026-03-06 at $20
+- **CGC 6.5**: 1 sale, newest 2025-06-09 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-09-01 at $713
+- **SGC 5**: 1 sale, newest 2024-06-20 at $4
+- **SGC 9**: 1 sale, newest 2024-10-03 at $22
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Detective Pikachu On the Case Figure Collection Holo Detective Pikachu #SM170
 `detective-pikachu-star-on-case-figure-collection-promo-holo-sm170` · checked 2026-12-25 · https://alt.xyz/itm/df91be19-daf3-4b5c-ae80-39cd14f2ef89/sold, https://alt.xyz/itm/87ba30a2-649c-46e7-925b-2a2967b79cee/sold
@@ -134967,12 +134982,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-16 at $157
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Exeggutor Gx/Rowlet #215
-`alolan-exeggutor-gx-rowlet-unified-minds-215` · checked 2026-12-24 · https://alt.xyz/itm/6877a8ef-dd84-465b-a08b-b17ea9c93904/sold
+`alolan-exeggutor-gx-rowlet-unified-minds-215` · checked 2026-12-25 · https://alt.xyz/itm/6877a8ef-dd84-465b-a08b-b17ea9c93904/sold, https://alt.xyz/itm/7176f645-bcb9-4c0a-a516-4708698f5ad4/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $690
-- **PSA 9**: 2 sales, newest 2026-10-20 at $174
-- **PSA 8**: 1 sale, newest 2026-12-08 at $143
-- **CGC 10**: 2 sales, newest 2026-12-02 at $156
+- **PSA 9**: 16 sales, newest 2026-12-20 at $123
+- **PSA 8**: 16 sales, newest 2026-12-08 at $143
+- **PSA 7**: 1 sale, newest 2026-07-17 at $81
+- **PSA 6**: 2 sales, newest 2025-08-20 at $71
+- **PSA 5**: 1 sale, newest 2026-03-23 at $35
+- **PSA 1**: 2 sales, newest 2026-11-20 at $46
+- **CGC 10**: 16 sales, newest 2026-12-02 at $156
+- **CGC 9.5**: 2 sales, newest 2026-02-01 at $86
+- **CGC 9**: 12 sales, newest 2026-11-04 at $104
+- **CGC 8.5**: 10 sales, newest 2026-05-16 at $100
+- **CGC 8**: 2 sales, newest 2025-07-29 at $129
+- **BGS 10**: 1 sale, newest 2023-05-14 at $230
+- **BGS 9.5**: 4 sales, newest 2026-07-18 at $255
+- **BGS 9**: 3 sales, newest 2025-08-21 at $155
+- **BGS 8.5**: 1 sale, newest 2026-05-03 at $89
+- **BGS 7.5**: 1 sale, newest 2023-06-11 at $46
+- **CGC Pristine 10**: 5 sales, newest 2026-12-10 at $510
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Raichu Gx/Raichu #241
 `alolan-raichu-gx-raichu-unified-minds-241` · checked 2026-12-24 · https://alt.xyz/itm/8d123af3-9228-4bda-ac00-4fabe671fe06/sold
