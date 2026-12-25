@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595842 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595883 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122831,10 +122831,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $80
 
 ## 2018 Pokémon Dragon Storm Japanese White Kyurem Gx #57
-`white-kyurem-gx-japanese-dragon-storm-57` · checked 2026-12-24 · https://alt.xyz/itm/1338c737-a763-415b-8bee-290a8bfeec64/sold
+`white-kyurem-gx-japanese-dragon-storm-57` · checked 2026-12-25 · https://alt.xyz/itm/1338c737-a763-415b-8bee-290a8bfeec64/sold, https://alt.xyz/itm/a86c8159-9512-4c0b-be50-60afa6b13901/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $240
-- **CGC 10**: 1 sale, newest 2026-11-25 at $70
+- **PSA 10**: 16 sales, newest 2026-11-27 at $240
+- **PSA 9**: 5 sales, newest 2026-10-04 at $36
+- **PSA 8**: 1 sale, newest 2024-01-07 at $22
+- **CGC 10**: 4 sales, newest 2026-11-25 at $70
+- **CGC 9**: 5 sales, newest 2026-12-16 at $25
+- **CGC 8**: 1 sale, newest 2025-12-24 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-04-23 at $125
 
 ## 2018 Pokémon Dragon Storm Japanese Zekrom #33
 `zekrom-japanese-dragon-storm-33` · checked 2026-12-24 · https://alt.xyz/itm/19faee5c-e663-4eb3-9248-4b1b95971409/sold
@@ -124571,10 +124576,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-22 at $9
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Cubone #41
-`cubone-japanese-forbidden-light-41` · checked 2026-12-24 · https://alt.xyz/itm/b7ba48b7-3229-4029-95df-10a7e07c1f96/sold
+`cubone-japanese-forbidden-light-41` · checked 2026-12-25 · https://alt.xyz/itm/b7ba48b7-3229-4029-95df-10a7e07c1f96/sold, https://alt.xyz/itm/c6d9541d-e790-4123-9b45-bfead8c2036a/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $135
-- **PSA 9**: 4 sales, newest 2026-12-16 at $70
+- **PSA 9**: 9 sales, newest 2026-12-16 at $70
+- **PSA 8**: 1 sale, newest 2026-05-01 at $14
+- **CGC 10**: 2 sales, newest 2025-03-10 at $20
+- **CGC 8.5**: 1 sale, newest 2026-01-18 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-03-02 at $75
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Greninja Gx #103
 `greninja-gx-japanese-forbidden-light-103` · checked 2026-12-25 · https://alt.xyz/itm/b28698e4-24fd-4936-9198-828cd1f9464b/sold, https://alt.xyz/itm/44ca5d89-2b46-4d80-9a37-8f9c2adeeef2/sold

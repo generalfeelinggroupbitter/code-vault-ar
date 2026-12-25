@@ -14421,3 +14421,5 @@ volcanion-forbidden-light-holo-31 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales
 lance-japanese-dragon-storm-50 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 13 grades
 dusk-mane-necrozma-gx-ultra-prism-90 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
 gyarados-japanese-tag-bolt-holo-28 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 22 grades
+cubone-japanese-forbidden-light-41 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 9 grades
+white-kyurem-gx-japanese-dragon-storm-57 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades
