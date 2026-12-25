@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 612083 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 612261 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131630,9 +131630,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-05-02 at $24
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Jolteon #70
-`jolteon-cosmic-eclipse-reverse-holo-70` · checked 2026-12-24 · https://alt.xyz/itm/60fbf572-e5bc-4337-b3c3-a5ec9a40f600/sold
+`jolteon-cosmic-eclipse-reverse-holo-70` · checked 2026-12-25 · https://alt.xyz/itm/60fbf572-e5bc-4337-b3c3-a5ec9a40f600/sold, https://alt.xyz/itm/a128f379-407b-41cd-8fa6-b729d75e139a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $1,110
+- **PSA 10**: 11 sales, newest 2026-12-06 at $1,110
+- **PSA 9**: 4 sales, newest 2025-10-14 at $16
+- **PSA 8**: 1 sale, newest 2024-12-13 at $20
+- **CGC 10**: 3 sales, newest 2026-09-20 at $21
+- **CGC 9**: 1 sale, newest 2024-09-29 at $25
+- **CGC 8**: 2 sales, newest 2025-09-09 at $53
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Marshadow #103
 `marshadow-cosmic-eclipse-reverse-holo-103` · checked 2026-12-25 · https://alt.xyz/itm/d38f2685-e36f-41d9-8744-0ae12162de2c/sold, https://alt.xyz/itm/b20c1021-0287-42ff-975b-e3b502ee3ef5/sold
@@ -133896,10 +133901,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-18 at $168
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Promo Single Pack Blister Holo Pikachu #SM183
-`pikachu-unbroken-bonds-promo-holo-sm183` · checked 2026-12-24 · https://alt.xyz/itm/9fdeedb8-6216-4c3f-b21b-1b37de07e9c6/sold
+`pikachu-unbroken-bonds-promo-holo-sm183` · checked 2026-12-25 · https://alt.xyz/itm/9fdeedb8-6216-4c3f-b21b-1b37de07e9c6/sold, https://alt.xyz/itm/b0c28bc5-2fd5-491b-8250-196bf4ecb3c9/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $2,058
-- **PSA 9**: 4 sales, newest 2026-11-02 at $150
+- **PSA 10**: 15 sales, newest 2026-12-17 at $2,058
+- **PSA 9**: 16 sales, newest 2026-12-24 at $100
+- **PSA 8**: 14 sales, newest 2026-12-18 at $55
+- **PSA 7**: 15 sales, newest 2026-11-07 at $16
+- **PSA 6**: 15 sales, newest 2026-11-04 at $36
+- **PSA 5**: 6 sales, newest 2026-07-26 at $16
+- **CGC 10**: 7 sales, newest 2026-05-13 at $250
+- **CGC 9.5**: 5 sales, newest 2026-10-31 at $95
+- **CGC 9**: 14 sales, newest 2026-10-25 at $31
+- **CGC 8.5**: 16 sales, newest 2026-12-20 at $17
+- **CGC 8**: 6 sales, newest 2026-12-02 at $16
+- **CGC 7**: 5 sales, newest 2026-11-08 at $13
+- **BGS 9.5**: 1 sale, newest 2023-03-02 at $16
+- **CGC 5.5**: 1 sale, newest 2026-09-27 at $20
+- **CGC 6**: 1 sale, newest 2026-03-22 at $9
+- **CGC 6.5**: 6 sales, newest 2026-09-22 at $15
+- **CGC 7.5**: 9 sales, newest 2026-12-22 at $12
+- **CGC Authentic**: 5 sales, newest 2026-09-05 at $16
+- **CGC Pristine 10**: 7 sales, newest 2026-04-06 at $475
+- **PSA 8.5**: 1 sale, newest 2026-05-07 at $53
+- **SGC 9.5**: 1 sale, newest 2024-04-07 at $5
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Promo Towering Heights Theme Deck Mew #76
 `mew-unbroken-bonds-promo-76` · checked 2026-12-24 · https://alt.xyz/itm/42ad7dd9-957b-45ad-a439-2d31bf90557a/sold
