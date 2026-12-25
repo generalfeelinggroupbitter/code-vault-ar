@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594867 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122323,9 +122323,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-16 at $125
 
 ## 2018 Gx Ultra Shiny - Sm8b Japanese Cracked Ice Reverse Holo Sableye #67
-`sableye-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-67` · checked 2026-12-24 · https://alt.xyz/itm/8a6cfec1-3ede-460f-a4c8-744c434e5061/sold
+`sableye-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-67` · checked 2026-12-25 · https://alt.xyz/itm/8a6cfec1-3ede-460f-a4c8-744c434e5061/sold, https://alt.xyz/itm/9de0ca18-5edd-469e-a1d4-84e4b86c618e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $123
+- **PSA 10**: 12 sales, newest 2026-10-29 at $123
+- **PSA 9**: 2 sales, newest 2026-10-27 at $38
+- **CGC 10**: 4 sales, newest 2026-11-29 at $43
+- **CGC 8.5**: 1 sale, newest 2026-03-18 at $22
 
 ## 2018 Gx Ultra Shiny Japanese Darkrai Gx #230
 `darkrai-gx-japanese-ultra-shiny-230` · checked 2026-12-24 · https://alt.xyz/itm/cbe3041f-5f9f-45fd-92a3-d479119ac86e/sold
@@ -127815,12 +127818,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $50
 
 ## 2018 Ultra Pokémon Gx Shiny Ho-Oh Gx #210
-`ho-oh-gx-ultra-210` · checked 2026-12-24 · https://alt.xyz/itm/150f1585-6544-43a7-a597-c2c666d218ce/sold
+`ho-oh-gx-ultra-210` · checked 2026-12-25 · https://alt.xyz/itm/150f1585-6544-43a7-a597-c2c666d218ce/sold, https://alt.xyz/itm/f07457f1-5cea-498f-b04f-005cf4485546/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $127
-- **PSA 9**: 1 sale, newest 2026-11-04 at $80
-- **CGC 10**: 1 sale, newest 2026-11-24 at $60
-- **BGS 10**: 1 sale, newest 2026-10-10 at $275
+- **PSA 10**: 16 sales, newest 2026-12-21 at $127
+- **PSA 9**: 16 sales, newest 2026-12-06 at $26
+- **PSA 8**: 10 sales, newest 2026-06-03 at $130
+- **PSA 7**: 1 sale, newest 2024-10-10 at $10
+- **CGC 10**: 10 sales, newest 2026-11-24 at $60
+- **CGC 9.5**: 3 sales, newest 2026-09-06 at $58
+- **CGC 9**: 4 sales, newest 2026-04-12 at $22
+- **CGC 8**: 1 sale, newest 2026-11-13 at $40
+- **BGS 10**: 3 sales, newest 2026-10-10 at $275
+- **BGS 9.5**: 2 sales, newest 2026-04-12 at $66
+- **BGS Authentic**: 1 sale, newest 2025-08-24 at $9
+- **CGC 4.5**: 1 sale, newest 2024-04-28 at $8
+- **CGC Pristine 10**: 9 sales, newest 2026-09-06 at $192
 
 ## 2018 Ultra Pokémon Gx Shiny Lucario Gx #224
 `lucario-gx-ultra-224` · checked 2026-12-25 · https://alt.xyz/itm/a2f9bd67-0d2a-4df6-bf38-ade26ba5a9c6/sold, https://alt.xyz/itm/162961bd-23e1-4bad-9d1e-773c0c4904bd/sold
