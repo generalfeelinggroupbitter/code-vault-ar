@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 613115 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 613238 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132024,13 +132024,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-17 at $175
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Charizard/Reshiram Gx #97
-`charizard-reshiram-gx-japanese-double-blaze-97` · checked 2026-12-24 · https://alt.xyz/itm/3a89f377-a285-4d24-9f24-dd95310cafd8/sold
+`charizard-reshiram-gx-japanese-double-blaze-97` · checked 2026-12-25 · https://alt.xyz/itm/3a89f377-a285-4d24-9f24-dd95310cafd8/sold, https://alt.xyz/itm/dee5593d-84d9-4872-81cd-5bd0fe05d0e5/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-19 at $1,700
-- **PSA 9**: 7 sales, newest 2026-12-06 at $360
-- **PSA 8**: 1 sale, newest 2026-10-12 at $249
+- **PSA 10**: 16 sales, newest 2026-12-19 at $1,700
+- **PSA 9**: 15 sales, newest 2026-12-06 at $360
+- **PSA 8**: 12 sales, newest 2026-10-12 at $249
 - **PSA 7**: 1 sale, newest 2026-12-08 at $147
-- **BGS 9**: 1 sale, newest 2026-12-05 at $355
+- **PSA 6**: 3 sales, newest 2021-10-17 at $57
+- **PSA 5**: 1 sale, newest 2025-10-19 at $153
+- **CGC 10**: 9 sales, newest 2026-05-13 at $773
+- **CGC 9.5**: 1 sale, newest 2025-11-16 at $288
+- **CGC 9**: 1 sale, newest 2023-12-31 at $180
+- **CGC 8**: 1 sale, newest 2026-01-11 at $228
+- **BGS 10**: 8 sales, newest 2025-11-01 at $1,210
+- **BGS 9.5**: 9 sales, newest 2026-09-06 at $723
+- **BGS 9**: 5 sales, newest 2026-12-05 at $355
+- **BGS Black Label 10**: 6 sales, newest 2025-10-04 at $4,200
+- **CGC Pristine 10**: 4 sales, newest 2026-12-17 at $811
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Gengar #33
 `gengar-japanese-double-blaze-33` · checked 2026-12-24 · https://alt.xyz/itm/dd4d4643-c0b9-47ba-974b-f1e02cc9f3b1/sold
@@ -132597,12 +132607,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $155
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Gardevoir/Sylveon Gx #061
-`gardevoir-sylveon-gx-japanese-night-unison-61` · checked 2026-12-24 · https://alt.xyz/itm/3fdf0b77-a674-4a0d-8839-0038025de13d/sold
+`gardevoir-sylveon-gx-japanese-night-unison-61` · checked 2026-12-25 · https://alt.xyz/itm/3fdf0b77-a674-4a0d-8839-0038025de13d/sold, https://alt.xyz/itm/cf03d829-473b-414a-97d1-e2d91a625f9e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-18 at $1,400
-- **PSA 9**: 5 sales, newest 2026-12-21 at $484
-- **PSA 8**: 1 sale, newest 2026-12-20 at $404
-- **BGS 9**: 1 sale, newest 2026-11-01 at $850
+- **PSA 10**: 16 sales, newest 2026-12-18 at $1,400
+- **PSA 9**: 16 sales, newest 2026-12-21 at $484
+- **PSA 8**: 7 sales, newest 2026-12-20 at $404
+- **PSA 7**: 1 sale, newest 2026-07-02 at $315
+- **CGC 10**: 5 sales, newest 2026-05-31 at $800
+- **CGC 9.5**: 2 sales, newest 2025-10-12 at $516
+- **CGC 9**: 2 sales, newest 2025-04-13 at $215
+- **BGS 10**: 1 sale, newest 2024-11-25 at $425
+- **BGS 9.5**: 4 sales, newest 2025-12-06 at $510
+- **BGS 9**: 3 sales, newest 2026-11-01 at $850
+- **BGS 8.5**: 1 sale, newest 2025-10-31 at $365
+- **CGC 5.5**: 1 sale, newest 2024-10-06 at $37
+- **CGC 6.5**: 1 sale, newest 2024-08-29 at $56
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $240
+- **CGC Pristine 10**: 1 sale, newest 2025-12-11 at $1,100
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Greninja/Zoroark Gx #059
 `greninja-zoroark-gx-japanese-night-unison-59` · checked 2026-12-24 · https://alt.xyz/itm/0418f1d2-88fd-4a3c-922d-78910b26d5b7/sold
