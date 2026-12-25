@@ -14290,3 +14290,4 @@ kyogre-star-promo-prerelease-sm129 | ONEREAD-DONE | 2026-12-25 | replaced 12 sal
 reshiram-gx-japanese-dragon-storm-60 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 12 grades
 virizion-gx-lost-thunder-197 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades
 reds-pikachu-jp-20th-anniversary-pokemon-center-promo-270 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 243 from Alt; pop 38 grades
+solgaleo-gx-ultra-prism-173 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 26 grades

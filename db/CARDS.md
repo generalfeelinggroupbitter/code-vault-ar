@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590501 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127386,10 +127386,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2025-07-20 at $110
 
 ## 2018 Ultra Prism English Solgaleo Gx #173
-`solgaleo-gx-ultra-prism-173` · checked 2026-12-24 · https://alt.xyz/itm/ef591ed5-34ff-463e-a632-4cd3bfc78d26/sold
+`solgaleo-gx-ultra-prism-173` · checked 2026-12-25 · https://alt.xyz/itm/ef591ed5-34ff-463e-a632-4cd3bfc78d26/sold, https://alt.xyz/itm/a6a5d147-f41e-4b83-9004-a29ddedd826a/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-26 at $479
-- **PSA 9**: 4 sales, newest 2026-11-11 at $90
+- **PSA 10**: 15 sales, newest 2026-10-26 at $479
+- **PSA 9**: 15 sales, newest 2026-11-11 at $90
+- **PSA 8**: 16 sales, newest 2026-10-08 at $36
+- **PSA 7**: 3 sales, newest 2022-08-28 at $33
+- **CGC 10**: 3 sales, newest 2026-01-26 at $188
+- **CGC 9**: 5 sales, newest 2026-09-29 at $60
+- **CGC 8.5**: 2 sales, newest 2025-03-23 at $9
+- **BGS 9.5**: 1 sale, newest 2026-07-07 at $170
+- **BGS 8**: 1 sale, newest 2023-01-09 at $26
+- **BGS 7.5**: 1 sale, newest 2025-06-08 at $20
+- **CGC 7.5**: 1 sale, newest 2024-09-10 at $14
+- **SGC 8**: 1 sale, newest 2023-09-03 at $40
 
 ## 2018 Ultra Prism English Xurkitree Gx #160
 `xurkitree-gx-ultra-prism-160` · checked 2026-12-24 · https://alt.xyz/itm/a399c41a-36d7-4edc-bd07-8a4fafbb012b/sold
