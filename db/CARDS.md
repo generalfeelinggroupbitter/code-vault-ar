@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 609899 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 610043 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134058,9 +134058,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-12 at $600
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Misty's Favor #202
-`mistys-favor-unified-minds-reverse-holo-202` · checked 2026-12-24 · https://alt.xyz/itm/09f1b929-0ae7-4809-9bf1-c13d0480a86b/sold
+`mistys-favor-unified-minds-reverse-holo-202` · checked 2026-12-25 · https://alt.xyz/itm/09f1b929-0ae7-4809-9bf1-c13d0480a86b/sold, https://alt.xyz/itm/4173ddc6-0eee-4089-b186-31a22e5aaca9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $1,050
+- **PSA 10**: 9 sales, newest 2026-11-22 at $1,050
+- **PSA 9**: 7 sales, newest 2026-11-04 at $77
+- **PSA 8**: 4 sales, newest 2026-10-29 at $46
+- **PSA 6**: 1 sale, newest 2025-08-18 at $7
+- **CGC 10**: 6 sales, newest 2026-09-06 at $55
+- **CGC 9.5**: 1 sale, newest 2026-06-06 at $41
+- **CGC 8.5**: 1 sale, newest 2025-02-10 at $25
+- **BGS 9**: 1 sale, newest 2024-12-24 at $14
+- **PSA Authentic**: 1 sale, newest 2024-12-10 at $350
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Munna #88
 `munna-unified-minds-reverse-holo-88` · checked 2026-12-24 · https://alt.xyz/itm/a5327655-df41-4ed3-9713-0808d6496626/sold
@@ -134292,11 +134300,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $1,200
 
 ## 2019 Pokémon Unbroken Bonds Black Star Promo Holo Single Pack Blisters Eevee #SM184
-`eevee-unbroken-bonds-star-promo-holo-sm184` · checked 2026-12-24 · https://alt.xyz/itm/7c4e3cda-edd9-4bb8-b11b-9bfcecabe6d1/sold
+`eevee-unbroken-bonds-star-promo-holo-sm184` · checked 2026-12-25 · https://alt.xyz/itm/7c4e3cda-edd9-4bb8-b11b-9bfcecabe6d1/sold, https://alt.xyz/itm/ada3f7fc-0876-40bf-bf52-0a8f88d1baac/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $1,999
-- **PSA 9**: 1 sale, newest 2026-10-16 at $149
-- **CGC 10**: 1 sale, newest 2026-10-07 at $299
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,999
+- **PSA 9**: 16 sales, newest 2026-11-15 at $57
+- **PSA 8**: 16 sales, newest 2026-12-18 at $43
+- **PSA 7**: 14 sales, newest 2026-12-22 at $24
+- **PSA 6**: 13 sales, newest 2026-09-23 at $14
+- **PSA 5**: 5 sales, newest 2026-05-09 at $8
+- **PSA 4**: 2 sales, newest 2026-11-05 at $25
+- **CGC 10**: 4 sales, newest 2026-10-07 at $299
+- **CGC 9.5**: 3 sales, newest 2026-10-30 at $100
+- **CGC 9**: 7 sales, newest 2026-11-22 at $27
+- **CGC 8.5**: 6 sales, newest 2026-12-24 at $24
+- **CGC 8**: 3 sales, newest 2026-10-30 at $13
+- **CGC 7**: 4 sales, newest 2026-11-22 at $10
+- **CGC 5.5**: 1 sale, newest 2025-08-17 at $10
+- **CGC 6**: 1 sale, newest 2025-12-14 at $7
+- **CGC 6.5**: 4 sales, newest 2026-10-11 at $10
+- **CGC 7.5**: 5 sales, newest 2026-11-01 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $13
+- **CGC Pristine 10**: 1 sale, newest 2024-07-14 at $100
+- **PSA Authentic**: 1 sale, newest 2024-07-17 at $34
 
 ## 2019 Pokémon Unbroken Bonds Gardevoir/Sylveon Gx #204
 `gardevoir-sylveon-gx-unbroken-bonds-204` · checked 2026-12-24 · https://alt.xyz/itm/e9cdcb7e-d782-44da-8e0d-d6ec4618ae02/sold
