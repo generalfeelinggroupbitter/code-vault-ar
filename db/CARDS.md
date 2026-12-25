@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 608011 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 608129 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131111,11 +131111,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-07-16 at $232
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Dusknoir/Trevenant Gx #SM217
-`dusknoir-trevenant-gx-star-promo-sm217` · checked 2026-12-24 · https://alt.xyz/itm/b0eb091e-2570-4d6e-a92c-859d53ff44ec/sold
+`dusknoir-trevenant-gx-star-promo-sm217` · checked 2026-12-25 · https://alt.xyz/itm/b0eb091e-2570-4d6e-a92c-859d53ff44ec/sold, https://alt.xyz/itm/34e0346c-6d90-4133-adaf-0fe24e6a1a1b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $660
-- **PSA 9**: 2 sales, newest 2026-10-27 at $200
-- **CGC 10**: 1 sale, newest 2026-11-16 at $150
+- **PSA 10**: 16 sales, newest 2026-12-23 at $840
+- **PSA 9**: 12 sales, newest 2026-12-20 at $65
+- **PSA 8**: 16 sales, newest 2026-12-20 at $40
+- **PSA 7**: 5 sales, newest 2026-09-23 at $35
+- **PSA 6**: 6 sales, newest 2026-03-21 at $14
+- **PSA 5**: 2 sales, newest 2026-09-12 at $28
+- **PSA 4**: 1 sale, newest 2025-10-31 at $13
+- **PSA 2**: 1 sale, newest 2025-10-22 at $17
+- **CGC 10**: 12 sales, newest 2026-12-13 at $126
+- **CGC 9**: 16 sales, newest 2026-12-20 at $30
+- **CGC 8.5**: 12 sales, newest 2026-12-20 at $28
+- **CGC 8**: 3 sales, newest 2025-11-06 at $28
+- **BGS 9.5**: 1 sale, newest 2026-12-14 at $73
+- **BGS 9**: 1 sale, newest 2023-12-17 at $14
+- **CGC 5**: 2 sales, newest 2026-05-23 at $8
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $23
+- **CGC 6**: 1 sale, newest 2025-02-10 at $11
+- **CGC 7.5**: 2 sales, newest 2026-12-12 at $4
+- **CGC Authentic**: 3 sales, newest 2026-04-17 at $34
+- **CGC Pristine 10**: 1 sale, newest 2025-11-22 at $153
+- **PSA 8.5**: 1 sale, newest 2026-10-31 at $76
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Holo Detective Pikachu #SM194
 `detective-pikachu-star-promo-holo-sm194` · checked 2026-12-24 · https://alt.xyz/itm/a9769fb4-1292-4632-8dfb-77b3c33729eb/sold
@@ -133088,10 +133106,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-11 at $163
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Mimikyu #112
-`mimikyu-team-up-reverse-holo-112` · checked 2026-12-24 · https://alt.xyz/itm/516a6180-e003-404a-b36e-97d531452be1/sold
+`mimikyu-team-up-reverse-holo-112` · checked 2026-12-25 · https://alt.xyz/itm/516a6180-e003-404a-b36e-97d531452be1/sold, https://alt.xyz/itm/6869ed82-025e-44ff-bbae-d4ce67510a24/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $3,700
-- **PSA 9**: 1 sale, newest 2026-12-09 at $350
+- **PSA 10**: 4 sales, newest 2026-10-04 at $3,700
+- **PSA 9**: 9 sales, newest 2026-12-09 at $350
+- **PSA 8**: 7 sales, newest 2026-11-13 at $65
+- **PSA 7**: 4 sales, newest 2026-11-21 at $47
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Psyduck #26
 `psyduck-team-up-reverse-holo-26` · checked 2026-12-25 · https://alt.xyz/itm/5a7b5e02-b64c-4e98-87fc-c8aaf6a21049/sold, https://alt.xyz/itm/bb48dc16-aab8-4f63-80a6-d24a052d99a6/sold

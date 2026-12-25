@@ -14667,3 +14667,5 @@ mewtwo-unbroken-bonds-holo-75 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (la
 gengar-mimikyu-gx-team-up-186 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 34 grades
 alolan-raichu-gx-raichu-unified-minds-221 | ONEREAD-DONE | 2026-12-25 | replaced 49 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 39 grades
 mewtwo-hidden-fates-premium-collection-holo-sm214 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 22 grades
+mimikyu-team-up-reverse-holo-112 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
+dusknoir-trevenant-gx-star-promo-sm217 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 32 grades
