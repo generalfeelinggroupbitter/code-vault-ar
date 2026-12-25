@@ -15045,3 +15045,5 @@ mew-japanese-card-game-promo-9 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (l
 alolan-raichu-gx-raichu-japanese-gg-end-64 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 15 grades
 deoxys-gx-espeon-japanese-tag-team-tag-all-stars-high-class-expansion-176 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 21 grades
 eevee-hidden-fates-holo-48 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 22 grades
+buzzwole-pheromosa-gx-unbroken-bonds-215 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 23 grades
+lana-mallow-cosmic-eclipse-231 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 1 from Alt

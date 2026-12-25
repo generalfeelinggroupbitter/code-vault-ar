@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635521 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635555 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132382,10 +132382,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-17 at $1,080
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Lana/Mallow #231
-`lana-mallow-cosmic-eclipse-231` · checked 2026-12-24 · https://alt.xyz/itm/6633ac2f-bbaf-4e1f-9eb2-f8ae9b889b9e/sold
+`lana-mallow-cosmic-eclipse-231` · checked 2026-12-25 · https://alt.xyz/itm/6633ac2f-bbaf-4e1f-9eb2-f8ae9b889b9e/sold, https://alt.xyz/itm/6eb02bf3-f0f0-435f-8a8b-28eac65c9137/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-16 at $249
-- **PSA 9**: 2 sales, newest 2026-10-29 at $190
+- **SGC 9.5**: 1 sale, newest 2025-04-13 at $66
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Lunala/Solgaleo Gx #216
 `lunala-solgaleo-gx-cosmic-eclipse-216` · checked 2026-12-25 · https://alt.xyz/itm/c4abe3e8-643e-4489-91e4-60f8034d4598/sold, https://alt.xyz/itm/3a4763a7-d795-4731-ad10-1db5d4d60b51/sold
@@ -136931,9 +136930,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $6
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Buzzwole/Pheromosa Gx #215
-`buzzwole-pheromosa-gx-unbroken-bonds-215` · checked 2026-12-24 · https://alt.xyz/itm/694ae230-3322-4f18-ab38-d40680015381/sold
+`buzzwole-pheromosa-gx-unbroken-bonds-215` · checked 2026-12-25 · https://alt.xyz/itm/694ae230-3322-4f18-ab38-d40680015381/sold, https://alt.xyz/itm/48a78815-d32c-4000-b5a1-a0a7853f6ff0/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-05 at $196
+- **PSA 10**: 15 sales, newest 2026-12-05 at $196
+- **PSA 9**: 16 sales, newest 2026-11-13 at $99
+- **PSA 8**: 10 sales, newest 2026-08-28 at $65
+- **PSA 7**: 1 sale, newest 2025-01-14 at $22
+- **PSA 6**: 1 sale, newest 2025-09-04 at $45
+- **PSA 4**: 1 sale, newest 2026-02-14 at $36
+- **CGC 10**: 7 sales, newest 2026-09-27 at $94
+- **CGC 9.5**: 2 sales, newest 2026-08-18 at $50
+- **BGS 9.5**: 1 sale, newest 2022-03-13 at $30
+- **BGS 9**: 1 sale, newest 2022-06-14 at $11
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Dedenne Gx #219
 `dedenne-gx-unbroken-bonds-219` · checked 2026-12-25 · https://alt.xyz/itm/dbe8835d-a768-45b7-b5ba-918d06a3e750/sold, https://alt.xyz/itm/90c0d3a5-3574-47ba-a788-4fc242e97b19/sold
