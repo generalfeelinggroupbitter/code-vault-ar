@@ -14604,3 +14604,5 @@ psyduck-japanese-tag-bolt-24 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (las
 zoroark-gx-ultra-231 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 16 grades
 lapras-japanese-dragon-storm-17 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades
 genesect-gx-japanese-thunderclap-spark-41 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades
+tapu-lele-gx-ultra-247 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
+slowking-lost-thunder-reverse-holo-55 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 7 grades

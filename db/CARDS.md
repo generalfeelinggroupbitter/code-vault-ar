@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603450 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603475 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125895,10 +125895,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-03-23 at $30
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Slowking #55
-`slowking-lost-thunder-reverse-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/7e105c31-867d-4065-bdb6-4feb62a0d122/sold
+`slowking-lost-thunder-reverse-holo-55` · checked 2026-12-25 · https://alt.xyz/itm/7e105c31-867d-4065-bdb6-4feb62a0d122/sold, https://alt.xyz/itm/195a28e0-5da9-4033-a04b-26e2cfd729de/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-15 at $60
+- **PSA 8**: 2 sales, newest 2026-11-15 at $60
 - **CGC 9**: 1 sale, newest 2026-10-04 at $56
+- **CGC 8.5**: 1 sale, newest 2026-11-14 at $50
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Slowpoke #54
 `slowpoke-lost-thunder-reverse-holo-54` · checked 2026-12-25 · https://alt.xyz/itm/8270cedd-87e0-4289-b113-225084ea6074/sold, https://alt.xyz/itm/57372e22-816c-46bd-9d2e-f9469d7a424c/sold
@@ -129223,9 +129224,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-08-16 at $67
 
 ## 2018 Ultra Pokémon Gx Shiny Tapu Lele Gx #247
-`tapu-lele-gx-ultra-247` · checked 2026-12-24 · https://alt.xyz/itm/2779ad1b-8d08-415a-8693-a4646a0f977f/sold
+`tapu-lele-gx-ultra-247` · checked 2026-12-25 · https://alt.xyz/itm/2779ad1b-8d08-415a-8693-a4646a0f977f/sold, https://alt.xyz/itm/4c777c17-292a-4263-b49c-a564c7b6c966/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $65
+- **PSA 10**: 15 sales, newest 2026-12-20 at $65
+- **PSA 9**: 5 sales, newest 2026-08-07 at $35
+- **CGC 10**: 4 sales, newest 2026-09-09 at $47
+- **BGS 10**: 1 sale, newest 2022-02-05 at $150
 
 ## 2018 Ultra Pokémon Gx Shiny Torchic #12
 `torchic-ultra-12` · checked 2026-12-25 · https://alt.xyz/itm/bbe64493-c3e1-473e-825d-f1139310e030/sold, https://alt.xyz/itm/770c7c14-cc18-4c2f-81c0-38bf0629c43e/sold

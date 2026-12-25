@@ -22,6 +22,18 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-11-14",
+   "g": "CGC 8.5",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 8",
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-10-04",
    "g": "CGC 9",
    "usd": 56,
@@ -32,8 +44,39 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/7e105c31-867d-4065-bdb6-4feb62a0d122/sold"
+  "https://alt.xyz/itm/7e105c31-867d-4065-bdb6-4feb62a0d122/sold",
+  "https://alt.xyz/itm/195a28e0-5da9-4033-a04b-26e2cfd729de/sold"
  ],
  "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   3
+  ],
+  [
+   "PSA 9",
+   4
+  ],
+  [
+   "PSA 8",
+   3
+  ],
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC 7",
+   1
+  ]
+ ]
 }
