@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598644 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598661 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128465,9 +128465,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-18 at $300
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Pachirisu #35
-`pachirisu-ultra-35` · checked 2026-12-24 · https://alt.xyz/itm/0c388513-6d14-4618-a52a-0c102ebe45a4/sold
+`pachirisu-ultra-35` · checked 2026-12-25 · https://alt.xyz/itm/0c388513-6d14-4618-a52a-0c102ebe45a4/sold, https://alt.xyz/itm/1e2c582a-e857-4821-8c7e-7bcb2b5a9204/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $160
+- **PSA 10**: 15 sales, newest 2026-11-13 at $160
+- **PSA 9**: 2 sales, newest 2026-03-03 at $40
+- **PSA 8**: 1 sale, newest 2026-06-07 at $23
+- **CGC 9.5**: 1 sale, newest 2025-07-20 at $11
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Quagsire #24
 `quagsire-ultra-24` · checked 2026-12-25 · https://alt.xyz/itm/39e959ab-6b10-45c6-b47f-9c9ce37029ea/sold, https://alt.xyz/itm/31c984ea-9497-49bf-aae0-979931c50449/sold
