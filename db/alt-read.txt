@@ -14647,3 +14647,5 @@ snorlax-unbroken-bonds-reverse-holo-158 | ONEREAD-DONE | 2026-12-25 | replaced 1
 victini-2019-world-championships-deck-fire-box-7 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
 eevee-gx-star-promo-sm233 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 174 from Alt; pop 38 grades
 charizard-star-promo-prerelease-holo-sm158 | ONEREAD-DONE | 2026-12-25 | replaced 39 sales (last 12 months + Alt's span per grade) with 178 from Alt; pop 30 grades
+pikachu-korean-dream-league-54 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 26 grades
+pikachu-japanese-54 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 15 grades

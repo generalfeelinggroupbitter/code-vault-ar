@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 606155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 606319 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130314,12 +130314,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-28 at $1,100
 
 ## 2019 Pokémon Korean Sun & Moon Dream League Pikachu #54
-`pikachu-korean-dream-league-54` · checked 2026-12-24 · https://alt.xyz/itm/be94a3bd-c9d8-42c8-9e01-9bb31c140829/sold
+`pikachu-korean-dream-league-54` · checked 2026-12-25 · https://alt.xyz/itm/be94a3bd-c9d8-42c8-9e01-9bb31c140829/sold, https://alt.xyz/itm/ebca2267-e164-4492-8601-cab880294657/sold
 
-- **CGC 10**: 7 sales, newest 2026-12-15 at $149
-- **CGC 9**: 2 sales, newest 2026-12-12 at $150
-- **BGS 10**: 3 sales, newest 2026-12-20 at $374
-- **BBlack Label 10**: 1 sale, newest 2026-09-27 at $5,450
+- **PSA 10**: 4 sales, newest 2024-03-15 at $100
+- **CGC 10**: 14 sales, newest 2026-12-20 at $132
+- **CGC 9.5**: 3 sales, newest 2026-04-06 at $165
+- **CGC 9**: 16 sales, newest 2026-12-20 at $54
+- **CGC 8.5**: 4 sales, newest 2026-04-05 at $118
+- **CGC 8**: 1 sale, newest 2024-12-29 at $28
+- **CGC 7**: 2 sales, newest 2026-12-20 at $72
+- **BGS 10**: 16 sales, newest 2026-12-20 at $374
+- **BGS 9.5**: 12 sales, newest 2026-11-07 at $128
+- **BGS 9**: 3 sales, newest 2025-05-18 at $59
+- **BGS Black Label 10**: 14 sales, newest 2026-09-27 at $5,450
+- **CGC 5**: 1 sale, newest 2025-01-20 at $18
+- **CGC 6.5**: 1 sale, newest 2023-08-18 at $30
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $43
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $74
+- **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $280
 
 ## 2019 Pokémon Old Maid Japanese Spare Card
 `spare-card-japanese-old-maid` · checked 2026-12-24 · https://alt.xyz/itm/f77b931d-168d-434b-a580-f992cd32a946/sold
@@ -131990,12 +132002,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-10-15 at $2,560
 
 ## 2019 Pokémon Sun and Moon Japanese Dream League Pikachu #054
-`pikachu-japanese-54` · checked 2026-12-24 · https://alt.xyz/itm/60caed89-1f74-4f57-a2ef-8bf7101d92f6/sold
+`pikachu-japanese-54` · checked 2026-12-25 · https://alt.xyz/itm/60caed89-1f74-4f57-a2ef-8bf7101d92f6/sold, https://alt.xyz/itm/e30dd873-348f-4ccf-80ac-53fddf27d762/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $285
-- **PSA 9**: 16 sales, newest 2026-12-18 at $135
-- **PSA 7**: 1 sale, newest 2026-11-15 at $162
-- **BBlack Label 10**: 1 sale, newest 2026-10-01 at $5,370
+- **PSA 10**: 16 sales, newest 2026-12-24 at $360
+- **PSA 9**: 13 sales, newest 2026-12-23 at $94
+- **PSA 8**: 15 sales, newest 2026-07-24 at $170
+- **PSA 7**: 9 sales, newest 2026-11-15 at $162
+- **PSA 6**: 6 sales, newest 2026-10-20 at $121
+- **PSA 5**: 2 sales, newest 2024-03-01 at $30
+- **PSA 1**: 1 sale, newest 2025-11-07 at $200
+- **BGS 10**: 13 sales, newest 2026-08-30 at $365
+- **BGS 9.5**: 14 sales, newest 2025-05-08 at $150
+- **BGS 8.5**: 2 sales, newest 2022-06-28 at $21
+- **BGS Black Label 10**: 4 sales, newest 2026-10-01 at $5,370
+- **PSA Authentic**: 5 sales, newest 2026-06-23 at $2,500
+- **SGC 10**: 1 sale, newest 2023-05-06 at $80
 
 ## 2019 Pokémon Sun and Moon Japanese Let's Meet Pikachu and Eevee Abareru-Kun #320SMP
 `abareru-kun-japanese-320` · checked 2026-12-24 · https://alt.xyz/itm/108dc973-d425-4d82-a086-7e2b9a36fc79/sold
