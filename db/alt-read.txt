@@ -14828,3 +14828,5 @@ dedenne-gx-unbroken-bonds-219 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (la
 celebi-venusaur-gx-team-up-182 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 28 grades
 kangaskhan-hidden-fates-reverse-holo-47 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 12 grades
 umbreon-darkrai-gx-indonesian-promo-177 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 7 grades
+detective-pikachu-promo-sm190 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 233 from Alt; pop 36 grades
+machamp-sword-shield-star-promo-prerelease-swsh243 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 13 grades

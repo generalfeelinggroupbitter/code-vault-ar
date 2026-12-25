@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 620504 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 620782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130460,9 +130460,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-12-17 at $144
 
 ## 2019 Pokémon Promo Detective Pikachu Movie Blu-Ray & Dvd Release Detective Pikachu #SM190
-`detective-pikachu-promo-sm190` · checked 2026-12-24 · https://alt.xyz/itm/c80e1332-7f94-4a77-9f83-e885581b8bf0/sold
+`detective-pikachu-promo-sm190` · checked 2026-12-25 · https://alt.xyz/itm/c80e1332-7f94-4a77-9f83-e885581b8bf0/sold, https://alt.xyz/itm/272ce63b-868c-46d1-b15b-6d49ce349b1c/sold
 
-- **SGC 10**: 2 sales, newest 2026-10-17 at $800
+- **PSA 10**: 14 sales, newest 2026-12-24 at $576
+- **PSA 9**: 15 sales, newest 2026-12-20 at $134
+- **PSA 8**: 14 sales, newest 2026-12-22 at $70
+- **PSA 7**: 16 sales, newest 2026-12-06 at $25
+- **PSA 6**: 16 sales, newest 2026-11-17 at $23
+- **PSA 5**: 6 sales, newest 2026-03-29 at $15
+- **PSA 4**: 4 sales, newest 2026-10-12 at $13
+- **PSA 3**: 2 sales, newest 2025-10-05 at $10
+- **PSA 2**: 1 sale, newest 2026-05-06 at $35
+- **PSA 1**: 2 sales, newest 2026-07-17 at $55
+- **CGC 10**: 16 sales, newest 2026-12-22 at $51
+- **CGC 9.5**: 11 sales, newest 2026-12-12 at $28
+- **CGC 9**: 16 sales, newest 2026-12-22 at $25
+- **CGC 8.5**: 16 sales, newest 2026-11-23 at $12
+- **CGC 8**: 10 sales, newest 2026-11-23 at $12
+- **CGC 7**: 9 sales, newest 2026-12-20 at $7
+- **BGS 9**: 2 sales, newest 2022-07-25 at $18
+- **BGS 8.5**: 1 sale, newest 2022-06-20 at $21
+- **BGS 3.5**: 1 sale, newest 2022-02-17 at $35
+- **CGC 4**: 1 sale, newest 2026-03-18 at $15
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $16
+- **CGC 6**: 8 sales, newest 2026-12-17 at $7
+- **CGC 6.5**: 6 sales, newest 2026-11-01 at $7
+- **CGC 7.5**: 7 sales, newest 2026-12-06 at $8
+- **CGC Authentic**: 7 sales, newest 2026-09-13 at $13
+- **CGC Pristine 10**: 8 sales, newest 2026-12-17 at $199
+- **Factory Sealed**: 14 sales, newest 2026-12-23 at $56
+- **PSA 8.5**: 1 sale, newest 2021-05-03 at $50
+- **PSA Authentic**: 2 sales, newest 2026-11-20 at $393
+- **SGC 10**: 1 sale, newest 2026-10-30 at $300
+- **SGC 7**: 2 sales, newest 2025-06-29 at $11
+- **SGC 9.5**: 3 sales, newest 2025-09-15 at $10
 
 ## 2019 Pokémon Promo Japanese Extra Battle Day Lillie #397/SM-P
 `lillie-japanese-promo-397` · checked 2026-12-25 · https://alt.xyz/itm/9622510b-dc0b-4433-adcf-8b6f8d46940d/sold, https://alt.xyz/itm/b0667e29-d84d-4f41-b822-f53d368a54f2/sold
@@ -135623,9 +135654,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-12-12 at $223
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Prerelease Machamp #SWSH243
-`machamp-sword-shield-star-promo-prerelease-swsh243` · checked 2026-12-24 · https://alt.xyz/itm/34fc6602-4783-4240-a24f-1d5196a3ba8c/sold
+`machamp-sword-shield-star-promo-prerelease-swsh243` · checked 2026-12-25 · https://alt.xyz/itm/34fc6602-4783-4240-a24f-1d5196a3ba8c/sold, https://alt.xyz/itm/0b013650-3c6f-47a0-913e-d7a41dd9be5d/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-18 at $520
+- **CGC 10**: 11 sales, newest 2026-08-24 at $30
+- **CGC 9.5**: 6 sales, newest 2026-12-20 at $13
+- **CGC 9**: 16 sales, newest 2026-12-07 at $22
+- **CGC 8.5**: 11 sales, newest 2026-10-25 at $10
+- **CGC 8**: 2 sales, newest 2026-10-25 at $13
+- **CGC Authentic**: 5 sales, newest 2026-05-30 at $70
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Prerelease Staff Holo Coalossal #SWSH024
 `coalossal-sword-shield-star-promo-staff-prerelease-holo-swsh024` · checked 2026-12-24 · https://alt.xyz/itm/029cb54c-bfbe-49a0-bf1c-5595a1de0b60/sold
