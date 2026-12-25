@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 604625 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 604553 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130602,23 +130602,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-11-29 at $869
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Fall Collector Chest Armored Mewtwo #SM228
-`armored-mewtwo-star-promo-sm228` · checked 2026-12-24 · https://alt.xyz/itm/373b06df-671c-4dcb-bb58-edfd6708c84b/sold
+`armored-mewtwo-star-promo-sm228` · checked 2026-12-25 · https://alt.xyz/itm/373b06df-671c-4dcb-bb58-edfd6708c84b/sold, https://alt.xyz/itm/98973aa6-d682-47d7-a183-036d4ce0be8d/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $7,500
-- **PSA 9**: 16 sales, newest 2026-12-23 at $770
-- **PSA 8**: 16 sales, newest 2026-12-23 at $288
-- **PSA 7**: 16 sales, newest 2026-12-23 at $180
-- **PSA 6**: 15 sales, newest 2026-12-21 at $230
-- **PSA 5**: 2 sales, newest 2026-11-01 at $135
-- **PSA 4**: 3 sales, newest 2026-12-20 at $140
-- **PSA 1**: 4 sales, newest 2026-11-06 at $158
-- **CGC 9.5**: 1 sale, newest 2026-10-04 at $400
-- **CGC 9**: 8 sales, newest 2026-12-09 at $500
-- **CGC 8.5**: 10 sales, newest 2026-11-28 at $238
-- **CGC 8**: 6 sales, newest 2026-12-23 at $265
-- **CGC 7**: 2 sales, newest 2026-10-25 at $200
-- **BGS 9.5**: 1 sale, newest 2026-09-28 at $2,331
-- **CGC 7.5**: 2 sales, newest 2026-12-17 at $300
+- **BGS 9.5**: 4 sales, newest 2026-12-21 at $2,763
+- **BGS 9**: 2 sales, newest 2026-11-26 at $700
+- **BGS 6**: 1 sale, newest 2026-12-24 at $183
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Fall Collector Chest Pikachu #SM227
 `pikachu-star-fall-collector-chest-promo-sm227` · checked 2026-12-24 · https://alt.xyz/itm/47350be3-0d45-436f-ae09-a7cc811ae3ea/sold
@@ -130973,14 +130961,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-28 at $610
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Team Up Prerelease Staff Holo Charizard #SM158
-`charizard-star-promo-staff-prerelease-holo-sm158` · checked 2026-12-24 · https://alt.xyz/itm/45beb3c6-1c0d-4ed1-b0c8-bb2010dd4491/sold
+`charizard-star-promo-staff-prerelease-holo-sm158` · checked 2026-12-25 · https://alt.xyz/itm/45beb3c6-1c0d-4ed1-b0c8-bb2010dd4491/sold, https://alt.xyz/itm/ab682974-7362-4019-9e62-e0b23cc80b4e/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-06 at $5,450
-- **PSA 9**: 15 sales, newest 2026-12-16 at $1,100
-- **PSA 8**: 5 sales, newest 2026-12-16 at $1,421
-- **PSA 7**: 1 sale, newest 2026-11-06 at $650
-- **PSA 6**: 1 sale, newest 2026-10-14 at $425
+- **PSA 10**: 16 sales, newest 2026-12-06 at $5,450
+- **PSA 9**: 14 sales, newest 2026-12-16 at $1,100
+- **PSA 8**: 13 sales, newest 2026-12-16 at $1,421
+- **PSA 7**: 10 sales, newest 2026-11-06 at $650
+- **PSA 6**: 2 sales, newest 2026-10-14 at $425
+- **CGC 10**: 1 sale, newest 2024-10-12 at $1,500
 - **CGC 9**: 2 sales, newest 2026-10-18 at $990
+- **CGC 8.5**: 1 sale, newest 2025-08-26 at $525
+- **CGC 8**: 1 sale, newest 2026-01-11 at $372
+- **BGS 9.5**: 1 sale, newest 2023-09-02 at $470
+- **BGS 9**: 3 sales, newest 2026-06-15 at $855
+- **BGS 8.5**: 1 sale, newest 2024-06-20 at $322
+- **CGC 7.5**: 1 sale, newest 2024-07-28 at $32
+- **PSA Authentic**: 1 sale, newest 2025-01-09 at $710
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Team Up Prerelease Staff Jirachi #SM161
 `jirachi-star-promo-staff-prerelease-sm161` · checked 2026-12-24 · https://alt.xyz/itm/30e7c53d-f63f-465d-90aa-d19eb2bae24b/sold

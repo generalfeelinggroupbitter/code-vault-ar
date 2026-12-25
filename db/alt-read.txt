@@ -14624,3 +14624,5 @@ mewtwo-gx-japanese-promo-364 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (las
 articuno-moltres-zapdos-gx-star-hidden-fates-promo | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 374 from Alt; pop 40 grades
 pikachu-japanese-limited-collection-master-battle-set-400 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 25 grades
 squirtle-unbroken-bonds-33 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 18 grades
+armored-mewtwo-star-promo-sm228 | ONEREAD-DONE | 2026-12-25 | replaced 113 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 11 grades
+charizard-star-promo-staff-prerelease-holo-sm158 | ONEREAD-DONE | 2026-12-25 | replaced 33 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 27 grades
