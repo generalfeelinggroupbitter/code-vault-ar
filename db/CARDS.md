@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 631705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 631812 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134770,11 +134770,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-20 at $300
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Hyper Rare Deoxys Gx/Espeon #212
-`deoxys-gx-espeon-japanese-tag-team-all-stars-212` · checked 2026-12-24 · https://alt.xyz/itm/ff605705-81a8-44c9-b8d4-a98939d7392c/sold
+`deoxys-gx-espeon-japanese-tag-team-all-stars-212` · checked 2026-12-25 · https://alt.xyz/itm/ff605705-81a8-44c9-b8d4-a98939d7392c/sold, https://alt.xyz/itm/3088de34-b865-415a-a74a-1cff53ccfe13/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-20 at $315
-- **CGC 10**: 1 sale, newest 2026-10-01 at $140
-- **BGS 9.5**: 1 sale, newest 2026-10-15 at $140
+- **PSA 10**: 16 sales, newest 2026-12-24 at $325
+- **PSA 9**: 16 sales, newest 2026-09-08 at $112
+- **PSA 8**: 4 sales, newest 2024-10-27 at $29
+- **CGC 10**: 15 sales, newest 2026-11-30 at $126
+- **CGC 9.5**: 1 sale, newest 2025-03-30 at $27
+- **CGC 9**: 9 sales, newest 2026-12-03 at $120
+- **BGS 10**: 1 sale, newest 2024-06-01 at $146
+- **BGS 9.5**: 2 sales, newest 2026-10-15 at $140
+- **BGS 8.5**: 1 sale, newest 2023-12-10 at $26
+- **BGS Black Label 10**: 1 sale, newest 2025-02-23 at $1,680
+- **CGC 7.5**: 1 sale, newest 2023-11-05 at $30
+- **CGC Pristine 10**: 14 sales, newest 2026-12-13 at $200
+- **PSA Authentic**: 1 sale, newest 2025-04-29 at $39
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Jirachi Gx #180
 `jirachi-gx-japanese-tag-team-all-stars-180` · checked 2026-12-24 · https://alt.xyz/itm/ecbe13bd-f097-400e-aa0c-72f86018020b/sold
@@ -137020,9 +137030,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-05-25 at $26
 
 ## 2019 Pokémon Sun and Moon Unified Minds Naganadel Gx #160
-`naganadel-gx-unified-minds-160` · checked 2026-12-24 · https://alt.xyz/itm/008e0e64-9a93-4fed-a811-55873456f624/sold
+`naganadel-gx-unified-minds-160` · checked 2026-12-25 · https://alt.xyz/itm/008e0e64-9a93-4fed-a811-55873456f624/sold, https://alt.xyz/itm/52c27936-537b-468a-8bf9-f901116192a3/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $350
+- **PSA 10**: 13 sales, newest 2026-10-21 at $350
+- **PSA 9**: 12 sales, newest 2026-10-06 at $23
+- **PSA 8**: 5 sales, newest 2025-09-04 at $13
+- **PSA 7**: 1 sale, newest 2026-01-23 at $10
+- **CGC 10**: 3 sales, newest 2026-04-05 at $16
+- **CGC 9**: 2 sales, newest 2026-02-22 at $8
+- **CGC 8.5**: 1 sale, newest 2026-11-12 at $5
+- **CGC 7**: 1 sale, newest 2026-09-06 at $7
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $89
 
 ## 2019 Pokémon Sun and Moon Unified Minds Naganadel Gx #230
 `naganadel-gx-unified-minds-230` · checked 2026-12-24 · https://alt.xyz/itm/af0b89a7-3167-4b9c-9ba7-2bc864a4e5e6/sold
