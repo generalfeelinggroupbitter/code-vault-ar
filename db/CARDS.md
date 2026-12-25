@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600105 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600133 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122325,9 +122325,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $156
 
 ## 2018 Gx Ultra Shiny - Sm8b Japanese Cracked Ice Reverse Holo Riolu #55
-`riolu-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/7a49b7d2-98d4-438a-a84d-b8a7c5b05771/sold
+`riolu-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-55` · checked 2026-12-25 · https://alt.xyz/itm/7a49b7d2-98d4-438a-a84d-b8a7c5b05771/sold, https://alt.xyz/itm/28530204-43a9-4ff2-bb8e-392d7ea30ca5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $125
+- **PSA 10**: 7 sales, newest 2026-11-16 at $125
+- **PSA 9**: 2 sales, newest 2024-07-20 at $7
+- **CGC 10**: 1 sale, newest 2025-09-28 at $23
+- **CGC 9**: 1 sale, newest 2025-07-20 at $10
+- **CGC 8.5**: 1 sale, newest 2026-04-29 at $23
+- **CGC Authentic**: 1 sale, newest 2026-03-17 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-09-06 at $22
 
 ## 2018 Gx Ultra Shiny - Sm8b Japanese Cracked Ice Reverse Holo Sableye #67
 `sableye-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-67` · checked 2026-12-25 · https://alt.xyz/itm/8a6cfec1-3ede-460f-a4c8-744c434e5061/sold, https://alt.xyz/itm/9de0ca18-5edd-469e-a1d4-84e4b86c618e/sold
@@ -128631,9 +128637,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-20 at $120
 
 ## 2018 Ultra Pokémon Gx Shiny Metang #191
-`metang-ultra-191` · checked 2026-12-24 · https://alt.xyz/itm/ca33c1a9-7033-4e50-b8fa-014038e2d84e/sold
+`metang-ultra-191` · checked 2026-12-25 · https://alt.xyz/itm/ca33c1a9-7033-4e50-b8fa-014038e2d84e/sold, https://alt.xyz/itm/f2e13fcc-39f6-4b63-a729-66891b667a68/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $125
+- **PSA 10**: 8 sales, newest 2026-09-27 at $125
+- **PSA 9**: 7 sales, newest 2026-01-20 at $15
+- **CGC 9**: 1 sale, newest 2026-09-01 at $6
+- **CGC 8.5**: 1 sale, newest 2026-09-01 at $6
 - **BGS 10**: 1 sale, newest 2026-10-10 at $60
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Alolan Vulpix #22

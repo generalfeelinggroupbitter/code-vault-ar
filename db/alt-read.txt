@@ -14528,3 +14528,5 @@ alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-53 | ONEREAD-DON
 eevee-gx-japanese-starter-set-19 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 15 grades
 blaziken-japanese-gx-ultra-shiny-holo-14 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 14 grades
 cubone-japanese-ultra-shiny-gx-53 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 5 grades
+riolu-japanese-gx-ultra-shiny-sm8b-cracked-ice-reverse-holo-55 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 8 grades
+metang-ultra-191 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades
