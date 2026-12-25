@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 618273 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 618312 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132785,10 +132785,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 15 sales, newest 2026-11-15 at $660
 
 ## 2019 Pokémon Sun and Moon Indonesian Promos Toys Kingdom Card Purchase Pikachu #172SMP
-`pikachu-indonesian-promo-172` · checked 2026-12-24 · https://alt.xyz/itm/fba61b17-5568-4f1c-8a28-b4a70ae1d418/sold
+`pikachu-indonesian-promo-172` · checked 2026-12-25 · https://alt.xyz/itm/fba61b17-5568-4f1c-8a28-b4a70ae1d418/sold, https://alt.xyz/itm/df4c2a1a-b281-40c1-be9d-2bc25447ba52/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-14 at $900
+- **PSA 10**: 7 sales, newest 2026-11-14 at $900
 - **PSA 8**: 1 sale, newest 2026-11-07 at $150
+- **PSA 6**: 1 sale, newest 2023-06-08 at $8
 
 ## 2019 Pokémon Sun and Moon Japanese Alter Genesis Guzzlord/Naganadel Gx #102
 `guzzlord-naganadel-gx-japanese-102` · checked 2026-12-24 · https://alt.xyz/itm/eed394a9-5492-4d42-8d7a-942d05caf422/sold
@@ -135652,9 +135653,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6**: 1 sale, newest 2026-12-24 at $183
 
 ## 2019 Sun & Moon Promos Japanese Corocoro Ichiban! August 2019 Celebi #361
-`celebi-japanese-promo-361` · checked 2026-12-24 · https://alt.xyz/itm/1d44ef4a-be18-4241-a4b7-f8894f5cd197/sold
+`celebi-japanese-promo-361` · checked 2026-12-25 · https://alt.xyz/itm/1d44ef4a-be18-4241-a4b7-f8894f5cd197/sold, https://alt.xyz/itm/5370e605-f8fa-4ac5-9270-26d50864ba8a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $400
+- **PSA 10**: 16 sales, newest 2026-12-20 at $400
+- **PSA 9**: 13 sales, newest 2026-08-31 at $30
+- **PSA 8**: 2 sales, newest 2026-09-30 at $56
+- **CGC 10**: 1 sale, newest 2026-10-25 at $60
+- **CGC 9**: 2 sales, newest 2026-06-14 at $98
 
 ## 2019 Sword & Shield Promos - Japanese Pokémon Gym Promo Pack 12 Quagsire V #311
 `quagsire-v-japanese-sword-shield-promo-311` · checked 2026-12-24 · https://alt.xyz/itm/0f485356-2794-4524-9e8b-2adafebb4548/sold

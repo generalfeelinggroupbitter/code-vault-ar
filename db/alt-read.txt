@@ -14804,3 +14804,5 @@ charizard-reshiram-gx-unbroken-bonds-217 | ONEREAD-DONE | 2026-12-25 | replaced 
 detective-pikachu-special-jumbo-card-pack-charizard-gx-version-338 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 15 grades
 reshiram-zekrom-gx-japanese-dream-league-64 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 29 grades
 braixen-charizard-gx-tag-team-generations-premium-collection-sm230 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 164 from Alt; pop 37 grades
+celebi-japanese-promo-361 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades
+pikachu-indonesian-promo-172 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
