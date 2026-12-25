@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 630230 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 630370 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132742,9 +132742,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2024-04-01 at $11
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Vileplume Gx #250
-`vileplume-gx-cosmic-eclipse-250` · checked 2026-12-24 · https://alt.xyz/itm/963b8712-a4a3-408b-b4e2-ba26dfcb4b75/sold
+`vileplume-gx-cosmic-eclipse-250` · checked 2026-12-25 · https://alt.xyz/itm/963b8712-a4a3-408b-b4e2-ba26dfcb4b75/sold, https://alt.xyz/itm/6c1e96f8-9659-4c0b-9e17-8647fa4ea9ae/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-18 at $300
+- **PSA 10**: 14 sales, newest 2026-12-18 at $300
+- **PSA 9**: 15 sales, newest 2026-11-29 at $62
+- **PSA 8**: 15 sales, newest 2026-12-07 at $52
+- **PSA 7**: 2 sales, newest 2026-11-04 at $50
+- **PSA 6**: 3 sales, newest 2026-09-17 at $29
+- **CGC 10**: 14 sales, newest 2026-08-24 at $95
+- **CGC 9.5**: 11 sales, newest 2026-11-02 at $75
+- **CGC 9**: 12 sales, newest 2026-12-08 at $78
+- **CGC 8.5**: 5 sales, newest 2026-11-22 at $43
+- **CGC 8**: 1 sale, newest 2026-09-17 at $58
+- **BGS 9.5**: 1 sale, newest 2021-05-16 at $49
+- **BGS 9**: 2 sales, newest 2026-01-13 at $31
+- **BGS 8.5**: 2 sales, newest 2025-12-25 at $35
+- **CGC 7.5**: 1 sale, newest 2024-08-25 at $24
+- **CGC Pristine 10**: 3 sales, newest 2026-03-01 at $168
+- **PSA 8.5**: 1 sale, newest 2024-10-19 at $21
+- **PSA Authentic**: 1 sale, newest 2026-03-14 at $225
+- **SGC 10**: 1 sale, newest 2022-07-07 at $25
+- **SGC 9.5**: 1 sale, newest 2024-06-14 at $22
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Volcarona Gx #252
 `volcarona-gx-cosmic-eclipse-252` · checked 2026-12-25 · https://alt.xyz/itm/f26d71c3-7918-4986-94c8-a3c96be7eaac/sold, https://alt.xyz/itm/7bf3c36b-a92c-4108-9c2a-e51d101311c9/sold
@@ -133331,9 +133349,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-12-13 at $205
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Lucario/Melmetal Gx #59
-`lucario-melmetal-gx-japanese-full-metal-wall-59` · checked 2026-12-24 · https://alt.xyz/itm/40e5ff66-060b-4210-acf8-973a55950a8c/sold
+`lucario-melmetal-gx-japanese-full-metal-wall-59` · checked 2026-12-25 · https://alt.xyz/itm/40e5ff66-060b-4210-acf8-973a55950a8c/sold, https://alt.xyz/itm/2318116f-8ec8-4793-a91c-64c0a80e0eb0/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-23 at $380
+- **PSA 10**: 16 sales, newest 2026-12-23 at $380
+- **PSA 9**: 16 sales, newest 2026-12-08 at $67
+- **PSA 8**: 12 sales, newest 2026-06-27 at $82
+- **PSA 7**: 2 sales, newest 2023-09-14 at $65
+- **CGC 10**: 3 sales, newest 2026-08-16 at $82
+- **CGC 9.5**: 1 sale, newest 2025-08-01 at $69
+- **CGC 9**: 1 sale, newest 2026-03-15 at $50
+- **CGC Pristine 10**: 3 sales, newest 2026-04-14 at $235
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Alolan Raichu Gx/Raichu #56
 `alolan-raichu-gx-raichu-japanese-gg-end-56` · checked 2026-12-24 · https://alt.xyz/itm/9ae5c43a-36b2-4442-94bb-d85d04b2024e/sold
