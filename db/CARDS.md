@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632156 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 632283 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129585,9 +129585,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-09-13 at $10
 
 ## 2019 Miracle Twin - Sm11 Japanese Psyduck Gx/Slowpoke #95
-`psyduck-gx-slowpoke-japanese-miracle-twin-sm11-95` · checked 2026-12-24 · https://alt.xyz/itm/64645d20-4627-4985-9317-8c1af4d34355/sold
+`psyduck-gx-slowpoke-japanese-miracle-twin-sm11-95` · checked 2026-12-25 · https://alt.xyz/itm/64645d20-4627-4985-9317-8c1af4d34355/sold, https://alt.xyz/itm/7ce943da-b9c7-494c-aa58-c5e0c3358ca1/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-23 at $319
+- **PSA 10**: 16 sales, newest 2026-12-23 at $319
+- **PSA 9**: 15 sales, newest 2026-11-29 at $97
+- **PSA 8**: 11 sales, newest 2026-10-28 at $76
+- **PSA 6**: 1 sale, newest 2026-04-19 at $46
+- **PSA 4**: 1 sale, newest 2025-05-13 at $21
+- **PSA 3**: 1 sale, newest 2026-03-10 at $44
+- **CGC 10**: 11 sales, newest 2026-06-10 at $76
+- **CGC 9.5**: 4 sales, newest 2026-08-22 at $125
+- **CGC 9**: 3 sales, newest 2026-12-09 at $120
+- **BGS 9.5**: 1 sale, newest 2026-02-01 at $78
+- **BGS 8.5**: 1 sale, newest 2023-10-15 at $15
+- **CGC Pristine 10**: 5 sales, newest 2026-11-21 at $404
 
 ## 2019 Miracle Twin - Sm11 Japanese Psyduck/Slowpoke Gx #107
 `psyduck-slowpoke-gx-japanese-miracle-twin-sm11-107` · checked 2026-12-25 · https://alt.xyz/itm/2ac2f369-4271-4b4e-80ce-78e8b775d786/sold, https://alt.xyz/itm/264e7dcd-daad-4100-ad4e-e35efc5be06b/sold
@@ -136237,9 +136248,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-08-04 at $60
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #198
-`machamp-marshadow-gx-unbroken-bonds-198` · checked 2026-12-24 · https://alt.xyz/itm/d431e34f-f625-46f4-b2e4-f0f6c398a8db/sold
+`machamp-marshadow-gx-unbroken-bonds-198` · checked 2026-12-25 · https://alt.xyz/itm/d431e34f-f625-46f4-b2e4-f0f6c398a8db/sold, https://alt.xyz/itm/75734b35-c822-4576-801e-73563da68e50/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-14 at $265
+- **PSA 10**: 16 sales, newest 2026-12-14 at $265
+- **PSA 9**: 16 sales, newest 2026-11-21 at $80
+- **PSA 8**: 16 sales, newest 2026-07-23 at $39
+- **PSA 7**: 6 sales, newest 2026-11-04 at $25
+- **PSA 6**: 1 sale, newest 2023-04-19 at $15
+- **CGC 10**: 2 sales, newest 2026-01-12 at $89
+- **CGC 9.5**: 2 sales, newest 2026-03-29 at $26
+- **CGC 9**: 5 sales, newest 2026-11-01 at $44
+- **CGC 8.5**: 1 sale, newest 2025-09-29 at $40
+- **BGS 9.5**: 5 sales, newest 2025-10-19 at $144
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $235
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #199
 `machamp-marshadow-gx-unbroken-bonds-199` · checked 2026-12-25 · https://alt.xyz/itm/daf24260-32d7-45eb-86fa-7a34edfa8183/sold, https://alt.xyz/itm/e67fb613-297a-44e9-9ac1-dc89aecf5cb6/sold
