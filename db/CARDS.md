@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 640499 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 640607 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129674,9 +129674,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-06 at $5,525
 
 ## 2019 Pokémon 2019 World Championships Deck: Mind Blown Heatran Gx #25
-`heatran-gx-2019-world-championships-deck-mind-blown-25` · checked 2026-12-24 · https://alt.xyz/itm/2055973b-d750-4fe7-9782-97341e8a43f5/sold
+`heatran-gx-2019-world-championships-deck-mind-blown-25` · checked 2026-12-25 · https://alt.xyz/itm/2055973b-d750-4fe7-9782-97341e8a43f5/sold, https://alt.xyz/itm/5042b2d9-8ab8-417a-a72b-a21a8407dac6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $180
+- **PSA 10**: 3 sales, newest 2026-11-29 at $180
 
 ## 2019 Pokémon 2019 World Championships Deck: Mind Blown Mew #76
 `mew-2019-world-championships-deck-mind-blown-76` · checked 2026-12-25 · https://alt.xyz/itm/54aab49d-a1f8-436b-ba4b-db2e848cda38/sold, https://alt.xyz/itm/242d81f7-d237-4578-b0f1-4b2832182210/sold
@@ -134115,9 +134115,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-13 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Gible #SV38
-`gible-hidden-fates-holo-sv38` · checked 2026-12-24 · https://alt.xyz/itm/38fad978-95b3-4d2b-a1a5-aa5b815f1e66/sold
+`gible-hidden-fates-holo-sv38` · checked 2026-12-25 · https://alt.xyz/itm/38fad978-95b3-4d2b-a1a5-aa5b815f1e66/sold, https://alt.xyz/itm/2017a218-2332-479d-9197-e66cb1c141a0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $150
+- **PSA 10**: 14 sales, newest 2026-12-16 at $150
+- **PSA 9**: 14 sales, newest 2026-12-06 at $34
+- **PSA 8**: 16 sales, newest 2026-06-18 at $15
+- **PSA 7**: 9 sales, newest 2026-07-01 at $5
+- **PSA 6**: 7 sales, newest 2025-05-07 at $3
+- **CGC 10**: 16 sales, newest 2026-12-22 at $20
+- **CGC 9.5**: 1 sale, newest 2025-01-26 at $10
+- **CGC 9**: 10 sales, newest 2026-10-01 at $15
+- **CGC 8.5**: 4 sales, newest 2026-09-04 at $10
+- **CGC 8**: 1 sale, newest 2026-07-19 at $7
+- **BGS 9.5**: 5 sales, newest 2026-02-08 at $11
+- **BGS 9**: 3 sales, newest 2025-06-03 at $18
+- **BGS 8.5**: 2 sales, newest 2022-04-19 at $1
+- **BGS Black Label 10**: 2 sales, newest 2026-05-24 at $1,036
+- **CGC 5.5**: 1 sale, newest 2025-10-05 at $5
+- **CGC Pristine 10**: 5 sales, newest 2026-10-26 at $83
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Lucario #SV22
 `lucario-hidden-fates-holo-sv22` · checked 2026-12-24 · https://alt.xyz/itm/b4e51b8a-9bcb-45ce-afd7-43212f4869a0/sold

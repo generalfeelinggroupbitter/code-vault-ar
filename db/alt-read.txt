@@ -15114,3 +15114,5 @@ braixen-gx-charizard-japanese-remix-bout-67 | ONEREAD-DONE | 2026-12-25 | replac
 latios-gx-japanese-miracle-twin-34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 23 grades
 gyarados-gx-star-hidden-fates-tins-promo-sm212 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 263 from Alt; pop 37 grades
 articuno-moltres-zapdos-gx-japanese-sky-legend-59 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 20 grades
+heatran-gx-2019-world-championships-deck-mind-blown-25 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
+gible-hidden-fates-holo-sv38 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 23 grades
