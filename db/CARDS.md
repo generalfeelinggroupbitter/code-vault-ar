@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585738 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585855 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126025,11 +126025,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-12 at $125
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Charmander #166
-`charmander-japanese-ultra-shiny-gx-166` · checked 2026-12-24 · https://alt.xyz/itm/2ed2540d-08d3-4227-8384-b21b4c98ba34/sold
+`charmander-japanese-ultra-shiny-gx-166` · checked 2026-12-25 · https://alt.xyz/itm/2ed2540d-08d3-4227-8384-b21b4c98ba34/sold, https://alt.xyz/itm/09415ea1-db4d-4512-ac8c-3add8a6596a9/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $194
-- **CGC 10**: 2 sales, newest 2026-11-15 at $55
-- **BBlack Label 10**: 1 sale, newest 2026-10-04 at $1,110
+- **PSA 10**: 12 sales, newest 2026-12-10 at $194
+- **PSA 9**: 16 sales, newest 2026-10-19 at $40
+- **PSA 8**: 6 sales, newest 2024-12-14 at $16
+- **PSA 7**: 1 sale, newest 2022-05-08 at $18
+- **CGC 10**: 13 sales, newest 2026-11-15 at $55
+- **CGC 9**: 1 sale, newest 2026-03-18 at $16
+- **CGC 8.5**: 1 sale, newest 2026-05-07 at $16
+- **BGS 10**: 3 sales, newest 2022-11-29 at $55
+- **BGS Black Label 10**: 3 sales, newest 2026-10-04 at $1,110
+- **CGC Pristine 10**: 6 sales, newest 2026-01-24 at $80
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Charmeleon #167
 `charmeleon-japanese-ultra-shiny-gx-167` · checked 2026-12-24 · https://alt.xyz/itm/82219922-4df2-4d76-ae5c-6f511a792754/sold
@@ -126110,12 +126117,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-06 at $125
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Umbreon Gx #229
-`umbreon-gx-japanese-ultra-shiny-229` · checked 2026-12-24 · https://alt.xyz/itm/a2435de0-752c-4492-bf3d-fb4fbb670aae/sold
+`umbreon-gx-japanese-ultra-shiny-229` · checked 2026-12-25 · https://alt.xyz/itm/a2435de0-752c-4492-bf3d-fb4fbb670aae/sold, https://alt.xyz/itm/788df887-b2c2-423c-b547-0d02c10b5eaf/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $610
-- **PSA 9**: 2 sales, newest 2026-10-24 at $170
+- **PSA 9**: 16 sales, newest 2026-10-24 at $170
+- **PSA 8**: 5 sales, newest 2025-12-26 at $150
+- **PSA 6**: 2 sales, newest 2026-05-14 at $185
 - **PSA 4**: 1 sale, newest 2026-11-08 at $118
-- **CGC 9**: 1 sale, newest 2026-12-13 at $115
+- **CGC 10**: 5 sales, newest 2026-08-12 at $499
+- **CGC 9.5**: 3 sales, newest 2025-04-20 at $180
+- **CGC 9**: 2 sales, newest 2026-12-13 at $115
+- **CGC 8.5**: 2 sales, newest 2026-04-26 at $156
+- **CGC 8**: 1 sale, newest 2025-03-23 at $126
+- **BGS 10**: 9 sales, newest 2026-04-24 at $1,000
+- **BGS 9.5**: 3 sales, newest 2024-09-21 at $212
+- **BGS Black Label 10**: 3 sales, newest 2026-07-08 at $9,988
+- **CGC Pristine 10**: 16 sales, newest 2026-10-31 at $590
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Reverse Foil Lucario #56
 `lucario-ultra-shiny-gx-reverse-holo-56` · checked 2026-12-24 · https://alt.xyz/itm/c15d9c9c-619c-463f-99ec-5592975d682b/sold
