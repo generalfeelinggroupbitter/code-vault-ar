@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 631812 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 631964 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134045,11 +134045,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-02-02 at $690
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Psyduck/Slowpoke Gx #11
-`psyduck-slowpoke-gx-japanese-miracle-twins-11` · checked 2026-12-24 · https://alt.xyz/itm/c2542d82-1517-4997-9d9f-e54db4c26937/sold
+`psyduck-slowpoke-gx-japanese-miracle-twins-11` · checked 2026-12-25 · https://alt.xyz/itm/c2542d82-1517-4997-9d9f-e54db4c26937/sold, https://alt.xyz/itm/2947972e-5533-4554-b53e-e0affcccf5ad/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $282
-- **CGC 10**: 1 sale, newest 2026-11-27 at $135
-- **BGS 10**: 1 sale, newest 2026-11-28 at $350
+- **PSA 10**: 14 sales, newest 2026-12-20 at $306
+- **PSA 9**: 15 sales, newest 2026-12-06 at $63
+- **PSA 8**: 16 sales, newest 2026-11-11 at $42
+- **PSA 7**: 2 sales, newest 2026-03-16 at $23
+- **PSA 6**: 1 sale, newest 2026-05-01 at $37
+- **PSA 5**: 1 sale, newest 2026-04-26 at $21
+- **PSA 1**: 1 sale, newest 2026-08-29 at $92
+- **CGC 10**: 16 sales, newest 2026-12-20 at $60
+- **CGC 9.5**: 5 sales, newest 2026-12-01 at $65
+- **CGC 9**: 16 sales, newest 2026-12-07 at $50
+- **CGC 8.5**: 12 sales, newest 2026-12-22 at $25
+- **CGC 8**: 3 sales, newest 2026-08-26 at $43
+- **CGC 7**: 1 sale, newest 2026-12-18 at $23
+- **BGS 10**: 3 sales, newest 2026-11-28 at $350
+- **BGS 9.5**: 5 sales, newest 2026-06-18 at $108
+- **CGC 7.5**: 4 sales, newest 2026-09-27 at $37
+- **CGC Pristine 10**: 14 sales, newest 2026-12-18 at $102
+- **PSA Authentic**: 1 sale, newest 2022-12-16 at $350
 
 ## 2019 Pokémon Sun and Moon Night Unison Greninja/Zoroark Gx #58
 `greninja-zoroark-gx-night-unison-58` · checked 2026-12-24 · https://alt.xyz/itm/11922a93-ecf5-4b8a-8890-e4c9098e63bc/sold
@@ -137324,9 +137339,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2023-04-13 at $17
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Special Collection Mewtwo V-Union #SWSH160
-`mewtwo-v-union-sword-shield-star-special-collection-promo-swsh160` · checked 2026-12-24 · https://alt.xyz/itm/e97082e0-be4f-4b8e-8c99-39110402981e/sold
+`mewtwo-v-union-sword-shield-star-special-collection-promo-swsh160` · checked 2026-12-25 · https://alt.xyz/itm/e97082e0-be4f-4b8e-8c99-39110402981e/sold, https://alt.xyz/itm/119769e4-a3c7-4cc2-b945-01b947ce62c7/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-24 at $225
+- **PSA 10**: 16 sales, newest 2026-12-24 at $244
+- **PSA 9**: 8 sales, newest 2026-05-05 at $20
+- **PSA 8**: 5 sales, newest 2024-07-13 at $6
+- **PSA 7**: 1 sale, newest 2026-04-29 at $23
+- **PSA 6**: 2 sales, newest 2026-12-16 at $15
+- **CGC 10**: 6 sales, newest 2026-10-04 at $29
+- **CGC 9.5**: 1 sale, newest 2025-08-02 at $30
+- **CGC 9**: 1 sale, newest 2025-06-29 at $10
+- **CGC 8.5**: 2 sales, newest 2024-07-14 at $7
+- **CGC 8**: 3 sales, newest 2026-12-13 at $8
 
 ## 2019 Pokémon Sword and Shield Black Star Promos Fusion Strike Three Pack Blister Espeon #SWSH174
 `espeon-sword-shield-star-promo-swsh174` · checked 2026-12-25 · https://alt.xyz/itm/4fad3944-7cfd-407d-86f3-ef9b5e8f10ad/sold, https://alt.xyz/itm/65869ae3-f48b-45eb-b218-cd3b7c681de9/sold

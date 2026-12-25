@@ -14991,3 +14991,5 @@ alolan-raichu-gx-world-championship-decks-54 | ONEREAD-DONE | 2026-12-25 | repla
 mega-sableye-tyranitar-gx-unified-minds-126 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 30 grades
 naganadel-gx-unified-minds-160 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 22 grades
 deoxys-gx-espeon-japanese-tag-team-all-stars-212 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 23 grades
+mewtwo-v-union-sword-shield-star-special-collection-promo-swsh160 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
+psyduck-slowpoke-gx-japanese-miracle-twins-11 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 30 grades
