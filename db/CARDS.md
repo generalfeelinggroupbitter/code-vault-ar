@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 622063 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 622289 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133376,10 +133376,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-05 at $223
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Beams Exclusive Pikachu Gx #393SMP
-`pikachu-gx-japanese-promo-393` · checked 2026-12-24 · https://alt.xyz/itm/45f36570-e203-456c-8fa4-5cf347662012/sold
+`pikachu-gx-japanese-promo-393` · checked 2026-12-25 · https://alt.xyz/itm/45f36570-e203-456c-8fa4-5cf347662012/sold, https://alt.xyz/itm/e8570217-b3f6-4a08-b74b-f83780514a2b/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-29 at $702
-- **PSA 9**: 2 sales, newest 2026-12-18 at $163
+- **PSA 10**: 16 sales, newest 2026-12-24 at $800
+- **PSA 9**: 15 sales, newest 2026-12-18 at $163
+- **PSA 8**: 3 sales, newest 2026-03-13 at $100
+- **PSA 7**: 1 sale, newest 2023-03-05 at $14
+- **CGC 9.5**: 1 sale, newest 2024-05-18 at $57
+- **CGC 9**: 1 sale, newest 2026-04-06 at $131
+- **CGC 8**: 1 sale, newest 2026-09-20 at $46
 - **BGS 10**: 1 sale, newest 2026-10-29 at $630
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Mewtwo and Mew Gx Special Jumbo Pikachu #367SMP
@@ -134456,12 +134461,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-04-09 at $55
 
 ## 2019 Pokémon Sun and Moon Team Up Pikachu/Zekrom Gx #33
-`pikachu-zekrom-gx-team-up-33` · checked 2026-12-24 · https://alt.xyz/itm/9b4e7dd3-aed0-4f3f-8fa3-09c20f27581a/sold
+`pikachu-zekrom-gx-team-up-33` · checked 2026-12-25 · https://alt.xyz/itm/9b4e7dd3-aed0-4f3f-8fa3-09c20f27581a/sold, https://alt.xyz/itm/c9443f64-6f15-4707-a810-81f689a0f430/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $399
-- **PSA 9**: 1 sale, newest 2026-10-11 at $141
-- **PSA 8**: 1 sale, newest 2026-10-25 at $300
-- **CGC 10**: 6 sales, newest 2026-11-11 at $180
+- **PSA 10**: 16 sales, newest 2026-12-24 at $314
+- **PSA 9**: 14 sales, newest 2026-12-23 at $61
+- **PSA 8**: 16 sales, newest 2026-12-22 at $53
+- **PSA 7**: 15 sales, newest 2026-12-08 at $35
+- **PSA 6**: 10 sales, newest 2026-11-22 at $37
+- **PSA 5**: 5 sales, newest 2026-09-04 at $65
+- **PSA 4**: 1 sale, newest 2026-06-01 at $70
+- **PSA 3**: 1 sale, newest 2026-05-14 at $25
+- **PSA 1**: 1 sale, newest 2025-12-18 at $37
+- **CGC 10**: 15 sales, newest 2026-12-23 at $96
+- **CGC 9.5**: 16 sales, newest 2026-11-22 at $62
+- **CGC 9**: 16 sales, newest 2026-12-15 at $48
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $40
+- **CGC 8**: 15 sales, newest 2026-12-22 at $32
+- **CGC 7**: 4 sales, newest 2026-08-02 at $40
+- **BGS 10**: 1 sale, newest 2026-02-12 at $700
+- **BGS 9.5**: 7 sales, newest 2026-09-14 at $90
+- **BGS 9**: 9 sales, newest 2026-07-21 at $82
+- **BGS 8.5**: 2 sales, newest 2026-12-13 at $48
+- **BGS 8**: 3 sales, newest 2026-12-10 at $45
+- **CGC 4.5**: 1 sale, newest 2025-11-22 at $50
+- **CGC 6**: 2 sales, newest 2026-10-18 at $25
+- **CGC 7.5**: 4 sales, newest 2026-07-19 at $37
+- **CGC Authentic**: 7 sales, newest 2026-07-26 at $77
+- **CGC Pristine 10**: 12 sales, newest 2026-10-14 at $535
+- **PSA 8.5**: 1 sale, newest 2026-01-07 at $56
+- **SGC 10**: 2 sales, newest 2025-04-12 at $33
+- **SGC 9**: 7 sales, newest 2026-06-01 at $75
+- **SGC 9.5**: 2 sales, newest 2025-02-17 at $28
+- **TAG**: 1 sale, newest 2026-06-11 at $115
+- **TAG 9**: 2 sales, newest 2026-08-20 at $40
 
 ## 2019 Pokémon Sun and Moon Team Up Promo '21 Kanto Power Mini Tin 5-Pack Set Cosmos Holo Charizard #14
 `charizard-team-up-promo-cosmos-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/99096472-d219-4502-a8be-739ea7bb7c63/sold, https://alt.xyz/itm/bdb0a043-d748-4dbd-b930-83b421dc515f/sold

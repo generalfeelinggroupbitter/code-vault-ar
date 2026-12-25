@@ -14844,3 +14844,5 @@ zapdos-star-promo-staff-prerelease-sm159 | ONEREAD-DONE | 2026-12-25 | replaced 
 mew-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 25 grades
 dragonite-gx-unified-minds-152 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 24 grades
 darkrai-umbreon-gx-unified-minds-125 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 35 grades
+pikachu-gx-japanese-promo-393 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 21 grades
+pikachu-zekrom-gx-team-up-33 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 223 from Alt; pop 36 grades
