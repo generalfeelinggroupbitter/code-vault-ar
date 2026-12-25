@@ -14201,3 +14201,5 @@ salamence-gx-star-promo-sm139 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (l
 reshiram-gx-dragon-majesty-65 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades
 piplup-ultra-prism-cosmos-holo-32 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 20 grades
 dialga-gx-ultra-prism-164 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 29 grades
+alolan-ninetales-gx-lost-thunder-205 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
+leafeon-gx-ultra-prism-139 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 26 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586219 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586335 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124293,12 +124293,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-24 at $199
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Alolan Ninetales Gx #205
-`alolan-ninetales-gx-lost-thunder-205` · checked 2026-12-24 · https://alt.xyz/itm/e730b01d-7aef-4363-b442-dfd2b495808e/sold
+`alolan-ninetales-gx-lost-thunder-205` · checked 2026-12-25 · https://alt.xyz/itm/e730b01d-7aef-4363-b442-dfd2b495808e/sold, https://alt.xyz/itm/667510b1-a841-4de0-8602-2994be4a9119/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $485
-- **PSA 9**: 4 sales, newest 2026-10-22 at $68
-- **PSA 8**: 1 sale, newest 2026-12-06 at $50
-- **CGC 10**: 1 sale, newest 2026-10-08 at $80
+- **PSA 10**: 16 sales, newest 2026-12-16 at $485
+- **PSA 9**: 15 sales, newest 2026-10-22 at $68
+- **PSA 8**: 13 sales, newest 2026-12-06 at $50
+- **PSA 7**: 1 sale, newest 2022-01-16 at $14
+- **PSA 5**: 2 sales, newest 2024-10-24 at $12
+- **CGC 10**: 9 sales, newest 2026-10-08 at $80
+- **CGC 9**: 5 sales, newest 2026-12-07 at $40
+- **CGC 8.5**: 1 sale, newest 2024-12-17 at $13
+- **CGC 8**: 1 sale, newest 2026-11-01 at $24
+- **BGS 9.5**: 1 sale, newest 2022-08-06 at $29
+- **CGC Authentic**: 3 sales, newest 2025-09-14 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-12-31 at $100
+- **SGC 9.5**: 1 sale, newest 2024-05-15 at $21
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Blacephalon Gx #199
 `blacephalon-gx-lost-thunder-199` · checked 2026-12-24 · https://alt.xyz/itm/0077d307-8ff5-4ad1-9bb1-57d49aa5645f/sold
@@ -125892,12 +125901,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-10-31 at $75
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Leafeon Gx #139
-`leafeon-gx-ultra-prism-139` · checked 2026-12-24 · https://alt.xyz/itm/61804d62-5791-49a6-bba7-d1373c9059f0/sold
+`leafeon-gx-ultra-prism-139` · checked 2026-12-25 · https://alt.xyz/itm/61804d62-5791-49a6-bba7-d1373c9059f0/sold, https://alt.xyz/itm/937eb491-ae1e-4398-994e-2d3be1c8b5f4/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-21 at $440
-- **PSA 9**: 11 sales, newest 2026-12-20 at $115
-- **PSA 8**: 1 sale, newest 2026-10-08 at $80
+- **PSA 10**: 15 sales, newest 2026-12-21 at $446
+- **PSA 9**: 16 sales, newest 2026-12-20 at $115
+- **PSA 8**: 16 sales, newest 2026-10-08 at $80
+- **PSA 7**: 4 sales, newest 2026-04-19 at $26
+- **PSA 1**: 1 sale, newest 2026-05-26 at $30
 - **CGC 10**: 1 sale, newest 2026-10-22 at $145
+- **CGC 9.5**: 3 sales, newest 2026-12-13 at $45
+- **CGC 9**: 5 sales, newest 2026-02-11 at $43
+- **CGC 8.5**: 5 sales, newest 2026-09-03 at $33
+- **CGC 8**: 5 sales, newest 2026-08-02 at $55
+- **BGS 9.5**: 3 sales, newest 2025-04-20 at $21
+- **BGS 9**: 1 sale, newest 2022-05-28 at $30
+- **BGS 8.5**: 1 sale, newest 2023-07-23 at $20
+- **BGS Black Label 10**: 3 sales, newest 2026-07-26 at $4,680
+- **CGC 5**: 1 sale, newest 2026-08-16 at $25
+- **CGC 7.5**: 1 sale, newest 2025-07-26 at $21
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $26
+- **CGC Pristine 10**: 2 sales, newest 2026-10-17 at $399
 
 ## 2018 Pokémon Sun and Moon Ultra Prism League Cup Staff Escape Board #122
 `escape-board-ultra-prism-staff-122` · checked 2026-12-24 · https://alt.xyz/itm/8b884675-758a-4c62-8cfd-df35f048a2a2/sold
