@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 621856 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 622063 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135347,12 +135347,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $216
 
 ## 2019 Pokémon Sun and Moon Unified Minds Darkrai/Umbreon Gx #125
-`darkrai-umbreon-gx-unified-minds-125` · checked 2026-12-24 · https://alt.xyz/itm/45ff5e5b-db29-4ae3-963d-1579a1c38a2f/sold
+`darkrai-umbreon-gx-unified-minds-125` · checked 2026-12-25 · https://alt.xyz/itm/45ff5e5b-db29-4ae3-963d-1579a1c38a2f/sold, https://alt.xyz/itm/c13322b0-30d3-43c7-b2ed-52a673cd85a4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $420
-- **PSA 9**: 10 sales, newest 2026-12-10 at $153
-- **CGC 10**: 3 sales, newest 2026-12-01 at $175
-- **CGC 8.5**: 1 sale, newest 2026-11-07 at $175
+- **PSA 10**: 16 sales, newest 2026-12-24 at $450
+- **PSA 9**: 16 sales, newest 2026-12-24 at $110
+- **PSA 8**: 15 sales, newest 2026-11-13 at $81
+- **PSA 7**: 13 sales, newest 2026-09-01 at $90
+- **PSA 6**: 7 sales, newest 2026-11-15 at $125
+- **PSA 5**: 2 sales, newest 2026-04-25 at $62
+- **PSA 4**: 1 sale, newest 2026-12-02 at $55
+- **PSA 3**: 4 sales, newest 2026-06-23 at $61
+- **PSA 1**: 4 sales, newest 2026-12-13 at $91
+- **CGC 10**: 15 sales, newest 2026-12-01 at $175
+- **CGC 9.5**: 10 sales, newest 2026-10-08 at $104
+- **CGC 9**: 15 sales, newest 2026-12-20 at $90
+- **CGC 8.5**: 13 sales, newest 2026-11-07 at $175
+- **CGC 8**: 2 sales, newest 2026-08-09 at $82
+- **BGS 10**: 2 sales, newest 2025-02-11 at $290
+- **BGS 9.5**: 4 sales, newest 2026-03-24 at $100
+- **BGS 9**: 2 sales, newest 2026-02-08 at $46
+- **BGS Authentic**: 2 sales, newest 2026-09-15 at $75
+- **CGC 4.5**: 1 sale, newest 2025-04-06 at $19
+- **CGC 6**: 1 sale, newest 2026-07-12 at $48
+- **CGC 7.5**: 3 sales, newest 2026-05-14 at $80
+- **CGC Authentic**: 1 sale, newest 2026-07-04 at $100
+- **CGC Pristine 10**: 9 sales, newest 2026-09-24 at $608
+- **PSA Authentic**: 1 sale, newest 2025-10-23 at $77
 
 ## 2019 Pokémon Sun and Moon Unified Minds Deoxys Gx/Espeon #72
 `deoxys-gx-espeon-unified-minds-72` · checked 2026-12-24 · https://alt.xyz/itm/97f96183-45af-40ff-a378-833f2b7ca694/sold
@@ -135362,9 +135382,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-11-15 at $200
 
 ## 2019 Pokémon Sun and Moon Unified Minds Dragonite Gx #152
-`dragonite-gx-unified-minds-152` · checked 2026-12-24 · https://alt.xyz/itm/e2e9adc4-3e3b-42ad-94a2-b5f9e6b48d39/sold
+`dragonite-gx-unified-minds-152` · checked 2026-12-25 · https://alt.xyz/itm/e2e9adc4-3e3b-42ad-94a2-b5f9e6b48d39/sold, https://alt.xyz/itm/fbfae369-bcff-4e5a-be8e-2ea9eb68b333/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-09 at $451
+- **PSA 10**: 15 sales, newest 2026-12-09 at $451
+- **PSA 9**: 16 sales, newest 2026-12-15 at $89
+- **PSA 8**: 14 sales, newest 2026-12-06 at $22
+- **PSA 7**: 4 sales, newest 2026-10-14 at $35
+- **PSA 6**: 2 sales, newest 2021-08-17 at $19
+- **PSA 1**: 1 sale, newest 2026-11-23 at $46
+- **CGC 10**: 16 sales, newest 2026-12-09 at $100
+- **CGC 9.5**: 2 sales, newest 2026-04-28 at $30
+- **CGC 9**: 8 sales, newest 2026-10-11 at $40
+- **CGC 8.5**: 1 sale, newest 2025-10-29 at $5
+- **CGC 8**: 3 sales, newest 2026-12-05 at $26
+- **BGS 9.5**: 1 sale, newest 2024-01-22 at $27
+- **BGS 9**: 2 sales, newest 2022-10-24 at $16
+- **CGC 6.5**: 1 sale, newest 2024-09-18 at $15
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $8
+- **CGC Authentic**: 3 sales, newest 2025-02-28 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $500
 
 ## 2019 Pokémon Sun and Moon Unified Minds Dragonite Gx #229
 `dragonite-gx-unified-minds-229` · checked 2026-12-25 · https://alt.xyz/itm/5762e82b-c71b-4d17-9471-8154e581e598/sold, https://alt.xyz/itm/fd6eaaf1-2ee1-442d-aade-fbd418ec8fae/sold
