@@ -14967,3 +14967,5 @@ munchlax-japanese-tag-team-gx-all-stars-114 | ONEREAD-DONE | 2026-12-25 | replac
 lunala-solgaleo-gx-cosmic-eclipse-254 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 32 grades
 arceus-dialga-palkia-gx-cosmic-eclipse-156 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 197 from Alt; pop 36 grades
 sylveon-gx-panini-certified-323 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 9 grades
+lucario-v-japanese-sword-shield-promo-304 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 13 grades
+charizard-gx-reshiram-japanese-double-blaze-hyper-108 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 18 grades

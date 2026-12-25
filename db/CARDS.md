@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 630042 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 630132 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133065,9 +133065,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-07-11 at $109
 
 ## 2019 Pokémon Sun and Moon Double Blaze Hyper Japanese Charizard Gx/Reshiram #108
-`charizard-gx-reshiram-japanese-double-blaze-hyper-108` · checked 2026-12-24 · https://alt.xyz/itm/a84a0a51-898a-464c-8748-a864ae81221d/sold
+`charizard-gx-reshiram-japanese-double-blaze-hyper-108` · checked 2026-12-25 · https://alt.xyz/itm/a84a0a51-898a-464c-8748-a864ae81221d/sold, https://alt.xyz/itm/de207b35-3ade-4227-b532-1b9baef1c73c/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $336
+- **PSA 10**: 16 sales, newest 2026-12-20 at $336
+- **PSA 9**: 16 sales, newest 2026-12-13 at $130
+- **PSA 8**: 15 sales, newest 2026-06-24 at $60
+- **PSA 6**: 3 sales, newest 2025-10-31 at $51
+- **CGC 10**: 14 sales, newest 2026-10-25 at $89
+- **CGC 9**: 6 sales, newest 2026-05-31 at $72
+- **CGC 8.5**: 1 sale, newest 2025-11-21 at $50
+- **BGS 10**: 1 sale, newest 2022-11-02 at $395
+- **BGS 9.5**: 2 sales, newest 2025-06-02 at $82
+- **BGS 9**: 1 sale, newest 2022-01-17 at $87
+- **BGS 8**: 1 sale, newest 2025-02-08 at $55
+- **CGC Pristine 10**: 4 sales, newest 2026-09-04 at $360
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Charizard Gx/Reshiram #96
 `charizard-gx-reshiram-japanese-double-blaze-96` · checked 2026-12-24 · https://alt.xyz/itm/03fccb48-bd75-423e-85ad-4bb9aad8e63a/sold
@@ -137383,9 +137394,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-19 at $21
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Lucario Event Prize Lucario V #304SP
-`lucario-v-japanese-sword-shield-promo-304` · checked 2026-12-24 · https://alt.xyz/itm/a80244b3-0dae-4f6f-b806-e6d4def9b3a0/sold
+`lucario-v-japanese-sword-shield-promo-304` · checked 2026-12-25 · https://alt.xyz/itm/a80244b3-0dae-4f6f-b806-e6d4def9b3a0/sold, https://alt.xyz/itm/f98ba22e-c57a-4102-ba84-e3f21ee3a272/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $387
+- **PSA 10**: 16 sales, newest 2026-12-19 at $387
+- **CGC 10**: 1 sale, newest 2025-05-25 at $58
+- **BGS 10**: 2 sales, newest 2025-07-07 at $335
+- **CGC Pristine 10**: 2 sales, newest 2026-03-18 at $499
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Pokémon Center Lady #069SP
 `pokemon-center-lady-japanese-sword-shield-promo-69` · checked 2026-12-25 · https://alt.xyz/itm/300c77e5-45e4-4b94-a340-ed7767f1fc4b/sold, https://alt.xyz/itm/79a6bb74-4a52-49de-9918-a7552236b967/sold
