@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589755 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589840 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123476,10 +123476,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-28 at $71
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Mr. Mime Gx #156
-`mr-mime-gx-celestial-storm-156` · checked 2026-12-24 · https://alt.xyz/itm/a58e8d1e-d5d2-4103-837e-6ab5705464c3/sold
+`mr-mime-gx-celestial-storm-156` · checked 2026-12-25 · https://alt.xyz/itm/a58e8d1e-d5d2-4103-837e-6ab5705464c3/sold, https://alt.xyz/itm/5920cf9f-7dcf-42ad-8308-3a57f01b59a4/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-30 at $551
-- **PSA 9**: 2 sales, newest 2026-10-18 at $65
+- **PSA 10**: 16 sales, newest 2026-10-30 at $551
+- **PSA 9**: 15 sales, newest 2026-10-18 at $65
+- **PSA 8**: 5 sales, newest 2026-05-22 at $47
+- **PSA 7**: 2 sales, newest 2026-08-02 at $41
+- **CGC 10**: 4 sales, newest 2026-10-11 at $36
+- **CGC 9.5**: 1 sale, newest 2025-10-08 at $50
+- **CGC 9**: 2 sales, newest 2026-06-28 at $23
+- **CGC Pristine 10**: 1 sale, newest 2025-02-07 at $75
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Mr. Mime Gx #56
 `mr-mime-gx-celestial-storm-56` · checked 2026-12-24 · https://alt.xyz/itm/e3793763-a640-4260-b322-a8ec897d932c/sold
@@ -125164,11 +125170,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-10 at $200
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Zeraora Gx #201
-`zeraora-gx-lost-thunder-201` · checked 2026-12-24 · https://alt.xyz/itm/775fbf6d-205f-4aa9-8617-987b70694a1e/sold
+`zeraora-gx-lost-thunder-201` · checked 2026-12-25 · https://alt.xyz/itm/775fbf6d-205f-4aa9-8617-987b70694a1e/sold, https://alt.xyz/itm/5f114132-510c-4f32-9bcd-55ec868ba0e1/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-21 at $550
-- **PSA 9**: 3 sales, newest 2026-11-03 at $85
-- **CGC 10**: 3 sales, newest 2026-12-20 at $225
+- **PSA 10**: 16 sales, newest 2026-12-21 at $550
+- **PSA 9**: 14 sales, newest 2026-11-03 at $85
+- **PSA 8**: 15 sales, newest 2026-12-03 at $40
+- **PSA 7**: 1 sale, newest 2026-05-29 at $30
+- **PSA 4**: 1 sale, newest 2022-09-17 at $8
+- **CGC 10**: 6 sales, newest 2026-12-20 at $225
+- **CGC 8.5**: 4 sales, newest 2026-12-12 at $37
+- **BGS 9**: 1 sale, newest 2026-01-13 at $17
+- **CGC Authentic**: 1 sale, newest 2025-07-27 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-10-04 at $264
 
 ## 2018 Pokémon Sun and Moon Prism Ultra Rare Dialga Gx #146
 `dialga-gx-prism-146` · checked 2026-12-24 · https://alt.xyz/itm/cd2eb53c-038d-434c-8bdd-c3cd3f3d24f3/sold

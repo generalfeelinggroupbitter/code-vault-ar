@@ -14275,3 +14275,5 @@ yveltal-gx-forbidden-light-124 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (l
 lillie-ultra-125 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 17 grades
 xerneas-japanese-enhanced-expansion-pack-fairy-rise-33 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 15 grades
 tornadus-gx-star-promo-sm134 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 14 grades
+mr-mime-gx-celestial-storm-156 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
+zeraora-gx-lost-thunder-201 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
