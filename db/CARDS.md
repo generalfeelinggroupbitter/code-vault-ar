@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603523 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603541 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124334,9 +124334,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-09-08 at $21
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Totodile #015
-`totodile-japanese-champion-road-15` · checked 2026-12-24 · https://alt.xyz/itm/b0eaab63-9062-42bd-997d-93867ddc3621/sold
+`totodile-japanese-champion-road-15` · checked 2026-12-25 · https://alt.xyz/itm/b0eaab63-9062-42bd-997d-93867ddc3621/sold, https://alt.xyz/itm/4cde8494-481f-4aea-925c-88a7bc579e57/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-29 at $57
+- **PSA 10**: 5 sales, newest 2026-09-29 at $57
+- **PSA 9**: 3 sales, newest 2026-05-01 at $21
+- **CGC 9**: 2 sales, newest 2026-09-12 at $12
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $37
+- **CGC Pristine 10**: 2 sales, newest 2026-01-09 at $49
 
 ## 2018 Pokémon Sun and Moon Champion's League 2018 Nagoya Kyoto 8 Play Point Prize Necrozma Gx #220SMP
 `necrozma-gx-champions-league-2018-nagoya-kyoto-8-play-point-prize-220` · checked 2026-12-25 · https://alt.xyz/itm/c8452d68-4141-445a-aca2-4127c2eb75cc/sold, https://alt.xyz/itm/672de823-7811-4d1a-8a16-31322d05074d/sold
@@ -129061,9 +129065,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-10 at $53
 
 ## 2018 Ultra Pokémon Gx Shiny Guzma-Reverse Foil #130
-`guzma-reverse-foil-ultra-reverse-holo-130` · checked 2026-12-24 · https://alt.xyz/itm/b5d13ec9-6b67-45a5-bbc7-74b3791029af/sold
+`guzma-reverse-foil-ultra-reverse-holo-130` · checked 2026-12-25 · https://alt.xyz/itm/b5d13ec9-6b67-45a5-bbc7-74b3791029af/sold, https://alt.xyz/itm/07ecfd4e-c610-43db-a4a9-6806b99c0ebb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $50
+- **PSA 10**: 7 sales, newest 2026-11-29 at $28
+- **PSA 8**: 2 sales, newest 2026-12-02 at $18
 
 ## 2018 Ultra Pokémon Gx Shiny Ho-Oh Gx #210
 `ho-oh-gx-ultra-210` · checked 2026-12-25 · https://alt.xyz/itm/150f1585-6544-43a7-a597-c2c666d218ce/sold, https://alt.xyz/itm/f07457f1-5cea-498f-b04f-005cf4485546/sold
