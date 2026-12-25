@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641382 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641490 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135243,9 +135243,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-28 at $160
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #069
-`blastoise-piplup-gx-japanese-remix-bout-69` · checked 2026-12-24 · https://alt.xyz/itm/36981844-6e83-4971-8af3-5ac56946b70f/sold
+`blastoise-piplup-gx-japanese-remix-bout-69` · checked 2026-12-25 · https://alt.xyz/itm/36981844-6e83-4971-8af3-5ac56946b70f/sold, https://alt.xyz/itm/087d8a17-6d49-4865-ad09-04d9b6fc89f2/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-21 at $148
+- **PSA 10**: 16 sales, newest 2026-12-14 at $130
+- **PSA 9**: 16 sales, newest 2026-11-16 at $68
+- **PSA 8**: 7 sales, newest 2026-07-16 at $53
+- **PSA 7**: 1 sale, newest 2026-04-13 at $27
+- **CGC 10**: 16 sales, newest 2026-12-16 at $62
+- **CGC 9**: 3 sales, newest 2026-09-24 at $50
+- **BGS 9.5**: 5 sales, newest 2026-03-01 at $70
+- **BGS 9**: 1 sale, newest 2024-10-07 at $26
+- **CGC Pristine 10**: 10 sales, newest 2026-10-25 at $118
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #70
 `blastoise-piplup-gx-japanese-remix-bout-70` · checked 2026-12-25 · https://alt.xyz/itm/cf6b248a-98fe-4fc6-9393-6141e23ef635/sold, https://alt.xyz/itm/a655cf2a-f407-41d7-bb8e-82be8cb19aa8/sold
@@ -135351,9 +135359,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-08 at $249
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Victini #12
-`victini-japanese-remix-bout-12` · checked 2026-12-24 · https://alt.xyz/itm/0fb22bb3-76f7-4dc4-bc61-a0b2970b76de/sold
+`victini-japanese-remix-bout-12` · checked 2026-12-25 · https://alt.xyz/itm/0fb22bb3-76f7-4dc4-bc61-a0b2970b76de/sold, https://alt.xyz/itm/19062227-2c82-4281-8e38-ec8a82cfbb6f/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-29 at $188
+- **PSA 10**: 16 sales, newest 2026-12-20 at $86
+- **PSA 9**: 1 sale, newest 2023-10-30 at $15
+- **CGC 10**: 11 sales, newest 2026-11-19 at $19
+- **CGC 9**: 3 sales, newest 2024-11-24 at $3
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $99
+- **CGC Pristine 10**: 12 sales, newest 2026-11-24 at $55
 
 ## 2019 Pokémon Sun and Moon Sky Legend Booster Box Purchase Campaign Victini #340SMP
 `victini-sky-legend-booster-box-purchase-campaign-340` · checked 2026-12-25 · https://alt.xyz/itm/8392cd7d-8ef6-42aa-b2ed-868968c61755/sold, https://alt.xyz/itm/570e02ca-8ffb-4987-91b0-f28aea8c1b44/sold
