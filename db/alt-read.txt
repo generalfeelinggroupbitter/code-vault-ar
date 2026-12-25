@@ -14894,3 +14894,5 @@ volcarona-gx-cosmic-eclipse-213 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (
 greninja-zoroark-gx-unbroken-bonds-222 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 27 grades
 ditto-japanese-tag-team-gx-all-stars-108 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 15 grades
 keldeo-gx-unified-minds-240 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 16 grades
+charizard-japanese-promo-366 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 25 grades
+mew-gx-mewtwo-japanese-miracle-twin-97 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 23 grades

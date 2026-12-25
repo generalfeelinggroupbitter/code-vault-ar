@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625302 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625440 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133383,11 +133383,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-14 at $189
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Mew Gx/Mewtwo #97
-`mew-gx-mewtwo-japanese-miracle-twin-97` · checked 2026-12-24 · https://alt.xyz/itm/72f921a4-1411-4556-8425-2d39f5c7b543/sold
+`mew-gx-mewtwo-japanese-miracle-twin-97` · checked 2026-12-25 · https://alt.xyz/itm/72f921a4-1411-4556-8425-2d39f5c7b543/sold, https://alt.xyz/itm/5ea4c5f0-39e5-4618-ae16-c5be1cdbe3f9/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-14 at $285
-- **PSA 9**: 2 sales, newest 2026-10-24 at $135
-- **CGC 10**: 2 sales, newest 2026-11-08 at $270
+- **PSA 10**: 16 sales, newest 2026-12-14 at $285
+- **PSA 9**: 16 sales, newest 2026-12-09 at $94
+- **PSA 8**: 13 sales, newest 2026-10-28 at $125
+- **PSA 1**: 1 sale, newest 2026-12-22 at $90
+- **CGC 10**: 16 sales, newest 2026-11-08 at $270
+- **CGC 9.5**: 4 sales, newest 2026-11-11 at $115
+- **BGS 10**: 1 sale, newest 2025-05-10 at $280
+- **BGS 9**: 1 sale, newest 2026-05-03 at $83
+- **CGC 6.5**: 1 sale, newest 2023-11-18 at $18
+- **CGC 7.5**: 1 sale, newest 2025-09-15 at $36
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $77
+- **CGC Pristine 10**: 8 sales, newest 2026-08-23 at $330
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Mew/Mewtwo Gx #029
 `mew-mewtwo-gx-japanese-miracle-twin-29` · checked 2026-12-24 · https://alt.xyz/itm/fb6122bf-bbdd-4eef-ae25-0f1214bb24d5/sold
@@ -133763,11 +133772,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-06-23 at $249
 
 ## 2019 Pokémon Sun and Moon Promos Japanese Mewtwo Strikes Back Evolution Charizard #366SMP
-`charizard-japanese-promo-366` · checked 2026-12-24 · https://alt.xyz/itm/3834e2ef-91c7-4e83-9609-077a537da084/sold
+`charizard-japanese-promo-366` · checked 2026-12-25 · https://alt.xyz/itm/3834e2ef-91c7-4e83-9609-077a537da084/sold, https://alt.xyz/itm/263e6d13-51a9-466a-8022-928d907a7dd3/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-15 at $325
-- **PSA 9**: 1 sale, newest 2026-12-07 at $164
-- **CGC 10**: 1 sale, newest 2026-10-06 at $250
+- **PSA 10**: 13 sales, newest 2026-12-15 at $325
+- **PSA 9**: 15 sales, newest 2026-12-07 at $164
+- **PSA 8**: 11 sales, newest 2026-09-20 at $42
+- **PSA 7**: 4 sales, newest 2026-09-10 at $75
+- **PSA 6**: 2 sales, newest 2025-06-24 at $28
+- **PSA 5**: 4 sales, newest 2026-04-05 at $41
+- **PSA 2**: 1 sale, newest 2026-03-30 at $31
+- **PSA 1**: 1 sale, newest 2023-06-28 at $41
+- **CGC 10**: 16 sales, newest 2026-10-25 at $118
+- **CGC 9.5**: 2 sales, newest 2025-11-17 at $31
+- **CGC 9**: 6 sales, newest 2026-12-12 at $120
+- **CGC 8.5**: 1 sale, newest 2026-06-08 at $44
+- **BGS 10**: 2 sales, newest 2026-09-15 at $293
+- **BGS 9.5**: 3 sales, newest 2025-12-07 at $82
+- **BGS 9**: 1 sale, newest 2021-12-16 at $52
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $51
+- **CGC Pristine 10**: 5 sales, newest 2025-11-02 at $148
+- **Factory Sealed**: 1 sale, newest 2026-08-21 at $150
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Absol #43
 `absol-japanese-remix-bout-43` · checked 2026-12-24 · https://alt.xyz/itm/4f7895a4-2df2-480d-abd9-605868e93a8a/sold
