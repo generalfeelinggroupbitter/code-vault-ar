@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 612428 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 612733 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130936,12 +130936,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-22 at $1,100
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Pikachu and Eevee Gx Special Collection Holo Pikachu #SM234
-`pikachu-star-eevee-gx-special-collection-promo-holo-sm234` · checked 2026-12-24 · https://alt.xyz/itm/ccb7a981-6337-4089-9a37-3195a532c659/sold
+`pikachu-star-eevee-gx-special-collection-promo-holo-sm234` · checked 2026-12-25 · https://alt.xyz/itm/ccb7a981-6337-4089-9a37-3195a532c659/sold, https://alt.xyz/itm/dfb8b390-f1f6-43dd-a6b6-0b296e772773/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $1,220
-- **PSA 9**: 1 sale, newest 2026-12-14 at $145
-- **CGC 10**: 3 sales, newest 2026-12-21 at $200
-- **CGC 9.5**: 1 sale, newest 2026-11-22 at $190
+- **PSA 10**: 14 sales, newest 2026-11-29 at $1,220
+- **PSA 9**: 15 sales, newest 2026-12-22 at $118
+- **PSA 8**: 16 sales, newest 2026-11-28 at $53
+- **PSA 7**: 5 sales, newest 2026-11-13 at $43
+- **PSA 6**: 2 sales, newest 2026-08-04 at $42
+- **PSA 4**: 1 sale, newest 2026-11-13 at $20
+- **PSA 3**: 1 sale, newest 2023-09-30 at $10
+- **CGC 10**: 8 sales, newest 2026-12-21 at $200
+- **CGC 9.5**: 4 sales, newest 2026-11-22 at $190
+- **CGC 9**: 12 sales, newest 2026-12-20 at $23
+- **CGC 8.5**: 13 sales, newest 2026-12-20 at $16
+- **CGC 8**: 5 sales, newest 2026-11-08 at $19
+- **CGC 7**: 4 sales, newest 2026-12-13 at $11
+- **BGS 8.5**: 1 sale, newest 2025-08-10 at $27
+- **BGS 8**: 1 sale, newest 2025-02-23 at $9
+- **CGC 7.5**: 4 sales, newest 2026-09-28 at $23
+- **CGC Authentic**: 6 sales, newest 2026-11-22 at $21
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Pikachu Gx and Eevee Gx Special Collection Holo Eevee #SM235
 `eevee-star-promo-holo-sm235` · checked 2026-12-25 · https://alt.xyz/itm/aeb55d3f-dc81-4b52-b8b3-3a7ebd3054bf/sold, https://alt.xyz/itm/6aba4d28-033f-4400-a130-b713f0803036/sold
@@ -132905,11 +132918,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-06 at $299
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Charizard/Reshiram Gx #016
-`charizard-reshiram-gx-japanese-tag-team-all-stars-16` · checked 2026-12-24 · https://alt.xyz/itm/084df631-671d-4821-a5d8-2796bb9594da/sold
+`charizard-reshiram-gx-japanese-tag-team-all-stars-16` · checked 2026-12-25 · https://alt.xyz/itm/084df631-671d-4821-a5d8-2796bb9594da/sold, https://alt.xyz/itm/6c0c35aa-51c5-41b1-9654-caea5eefd91e/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-27 at $184
-- **CGC 9**: 1 sale, newest 2026-12-07 at $392
-- **BBlack Label 10**: 1 sale, newest 2026-12-03 at $1,999
+- **PSA 10**: 16 sales, newest 2026-12-22 at $95
+- **PSA 9**: 16 sales, newest 2026-12-24 at $41
+- **PSA 8**: 16 sales, newest 2026-12-15 at $25
+- **PSA 7**: 6 sales, newest 2026-05-10 at $27
+- **PSA 6**: 7 sales, newest 2026-11-19 at $7
+- **PSA 5**: 1 sale, newest 2025-04-22 at $30
+- **CGC 10**: 15 sales, newest 2026-12-16 at $35
+- **CGC 9.5**: 16 sales, newest 2026-09-05 at $30
+- **CGC 9**: 16 sales, newest 2026-12-07 at $392
+- **CGC 8.5**: 11 sales, newest 2026-12-08 at $25
+- **CGC 8**: 13 sales, newest 2026-12-06 at $16
+- **BGS 10**: 16 sales, newest 2026-11-21 at $76
+- **BGS 9.5**: 16 sales, newest 2026-12-23 at $45
+- **BGS 9**: 6 sales, newest 2025-05-05 at $17
+- **BGS 8.5**: 2 sales, newest 2024-11-28 at $14
+- **BGS Black Label 10**: 10 sales, newest 2026-12-03 at $1,999
+- **CGC 5.5**: 1 sale, newest 2024-06-18 at $8
+- **CGC 6**: 2 sales, newest 2026-07-16 at $25
+- **CGC 6.5**: 1 sale, newest 2024-07-07 at $6
+- **CGC 7.5**: 5 sales, newest 2026-12-20 at $19
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $18
+- **CGC Pristine 10**: 15 sales, newest 2026-12-21 at $70
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Charizard/Reshiram Gx #220
 `charizard-reshiram-gx-japanese-tag-team-all-stars-220` · checked 2026-12-24 · https://alt.xyz/itm/0b629370-958c-430a-8fe3-741590dc8408/sold
