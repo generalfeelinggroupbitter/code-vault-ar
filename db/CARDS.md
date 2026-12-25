@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 638769 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639020 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129577,9 +129577,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-18 at $200
 
 ## 2019 Hidden Fates English Holo Wooper #SV9
-`wooper-hidden-fates-holo-sv9` · checked 2026-12-24 · https://alt.xyz/itm/d75252db-732d-4f0a-9781-77ec8d28740c/sold
+`wooper-hidden-fates-holo-sv9` · checked 2026-12-25 · https://alt.xyz/itm/d75252db-732d-4f0a-9781-77ec8d28740c/sold, https://alt.xyz/itm/21b7dcee-b155-4715-99c5-5372108c0b92/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-16 at $170
+- **PSA 10**: 15 sales, newest 2026-12-19 at $165
+- **PSA 9**: 14 sales, newest 2026-11-24 at $21
+- **PSA 8**: 15 sales, newest 2026-02-28 at $8
+- **PSA 7**: 4 sales, newest 2026-05-17 at $31
+- **PSA 6**: 1 sale, newest 2022-07-17 at $10
+- **PSA 5**: 1 sale, newest 2022-08-02 at $7
+- **CGC 10**: 16 sales, newest 2026-11-05 at $30
+- **CGC 9.5**: 1 sale, newest 2026-08-23 at $13
+- **CGC 9**: 16 sales, newest 2026-11-08 at $16
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $20
+- **CGC 8**: 1 sale, newest 2025-06-18 at $6
+- **BGS 9.5**: 6 sales, newest 2026-05-21 at $40
+- **BGS 9**: 2 sales, newest 2021-11-01 at $12
+- **BGS 8.5**: 2 sales, newest 2022-01-04 at $17
+- **CGC Pristine 10**: 9 sales, newest 2026-10-04 at $56
 
 ## 2019 Hidden Fates English Reverse Holo Snorlax #50
 `snorlax-hidden-fates-reverse-holo-50` · checked 2026-12-25 · https://alt.xyz/itm/e3ec66ef-191a-48e6-9d82-d7ff8c462410/sold, https://alt.xyz/itm/d8bc5095-0631-42d7-b8b3-b9e1e0af0ff4/sold
@@ -135549,12 +135563,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-13 at $600
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mew/Mewtwo Gx #052
-`mew-mewtwo-gx-japanese-tag-team-all-stars-52` · checked 2026-12-24 · https://alt.xyz/itm/f5327e69-3608-43e9-bd2b-179bec21c811/sold
+`mew-mewtwo-gx-japanese-tag-team-all-stars-52` · checked 2026-12-25 · https://alt.xyz/itm/f5327e69-3608-43e9-bd2b-179bec21c811/sold, https://alt.xyz/itm/04e6ced0-bb60-4d22-aca5-da9296084e55/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $138
-- **PSA 9**: 1 sale, newest 2026-10-24 at $149
-- **CGC 8**: 1 sale, newest 2026-11-24 at $150
-- **BGS 10**: 1 sale, newest 2026-10-31 at $138
+- **PSA 10**: 14 sales, newest 2026-12-25 at $126
+- **PSA 9**: 16 sales, newest 2026-12-22 at $62
+- **PSA 8**: 14 sales, newest 2026-09-21 at $43
+- **PSA 7**: 3 sales, newest 2026-02-08 at $23
+- **PSA 6**: 3 sales, newest 2026-12-14 at $27
+- **PSA 5**: 1 sale, newest 2025-10-24 at $20
+- **CGC 10**: 15 sales, newest 2026-12-20 at $66
+- **CGC 9.5**: 14 sales, newest 2026-11-25 at $44
+- **CGC 9**: 16 sales, newest 2026-12-13 at $26
+- **CGC 8.5**: 10 sales, newest 2026-09-27 at $24
+- **CGC 8**: 10 sales, newest 2026-12-15 at $45
+- **CGC 7**: 1 sale, newest 2026-03-05 at $30
+- **BGS 10**: 11 sales, newest 2026-10-31 at $138
+- **BGS 9.5**: 16 sales, newest 2026-11-21 at $52
+- **BGS 9**: 2 sales, newest 2025-06-17 at $31
+- **BGS 8.5**: 1 sale, newest 2022-07-19 at $20
+- **BGS Black Label 10**: 3 sales, newest 2026-08-09 at $3,150
+- **CGC 6**: 1 sale, newest 2026-09-27 at $19
+- **CGC 6.5**: 2 sales, newest 2026-12-13 at $14
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $38
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $62
+- **PSA Authentic**: 2 sales, newest 2024-09-22 at $138
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mirror Holo Treecko #8
 `treecko-japanese-tag-team-gx-all-stars-holo-8` · checked 2026-12-25 · https://alt.xyz/itm/69f33214-2ae6-45f8-91a6-0ced73c38478/sold, https://alt.xyz/itm/8b088594-b2ca-4353-b713-75ca9d1316f5/sold

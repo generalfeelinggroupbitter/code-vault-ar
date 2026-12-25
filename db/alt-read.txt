@@ -15092,3 +15092,5 @@ rayquaza-ex-japanese-card-game-promo-19 | ONEREAD-DONE | 2026-12-25 | replaced 1
 hoopa-gx-team-up-96 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 24 grades
 melmetal-gx-star-promo-sm178 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2019 Metal Pokemon Sun and Moon Melmetal Set Melmetal Gx #285SMP (failed twice this shift: original queue and refill)
 alolan-exeggutor-gx-rowlet-unified-minds-214 | MACHINE-FAIL | 2026-12-25 | no sales on https://alt.xyz/itm/e7f8129c-f912-4f3c-a115-1fd9bf59774a/sold
+wooper-hidden-fates-holo-sv9 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 24 grades
+mew-mewtwo-gx-japanese-tag-team-all-stars-52 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 175 from Alt; pop 32 grades
