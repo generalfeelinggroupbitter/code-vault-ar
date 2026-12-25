@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583487 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583723 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122374,9 +122374,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-04 at $156
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Eevee/(Munch: Retrospective Exhibit Collaboration X Tokyo Metropolitan Art Museum) #287SMP
-`eevee-jp-munch-retrospective-promo-287` · checked 2026-12-24 · https://alt.xyz/itm/b6f02c2c-2273-4102-b1b0-9a16f6cdae0e/sold
+`eevee-jp-munch-retrospective-promo-287` · checked 2026-12-25 · https://alt.xyz/itm/b6f02c2c-2273-4102-b1b0-9a16f6cdae0e/sold, https://alt.xyz/itm/ffd1581f-01b4-4765-9dc8-ee3e35491776/sold
 
-- **BGS 9.5**: 3 sales, newest 2026-11-23 at $1,653
+- **PSA 10**: 15 sales, newest 2026-12-17 at $4,560
+- **PSA 9**: 15 sales, newest 2026-12-24 at $1,175
+- **PSA 8**: 16 sales, newest 2026-12-09 at $1,400
+- **PSA 7**: 16 sales, newest 2026-12-06 at $945
+- **PSA 6**: 14 sales, newest 2026-12-23 at $808
+- **PSA 5**: 15 sales, newest 2026-12-21 at $750
+- **PSA 4**: 5 sales, newest 2026-10-04 at $740
+- **PSA 3**: 2 sales, newest 2026-12-05 at $800
+- **PSA 2**: 2 sales, newest 2025-04-06 at $330
+- **PSA 1**: 1 sale, newest 2026-08-30 at $810
+- **CGC 10**: 14 sales, newest 2026-11-30 at $2,200
+- **CGC 9.5**: 7 sales, newest 2026-08-30 at $1,710
+- **CGC 9**: 14 sales, newest 2026-12-17 at $953
+- **CGC 8.5**: 7 sales, newest 2026-12-13 at $969
+- **CGC 8**: 6 sales, newest 2026-12-22 at $553
+- **CGC 7**: 3 sales, newest 2026-07-06 at $1,299
+- **BGS 10**: 2 sales, newest 2026-03-23 at $7,601
+- **BGS 9.5**: 11 sales, newest 2026-07-12 at $1,675
+- **BGS 9**: 16 sales, newest 2026-06-09 at $1,550
+- **BGS 8.5**: 2 sales, newest 2026-10-11 at $1,200
+- **BGS 7.5**: 1 sale, newest 2023-12-18 at $185
+- **CGC 6**: 1 sale, newest 2024-07-29 at $123
+- **CGC 6.5**: 2 sales, newest 2026-12-17 at $738
+- **CGC 7.5**: 2 sales, newest 2025-11-30 at $500
+- **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $3,120
+- **Factory Sealed**: 1 sale, newest 2026-04-17 at $2,780
+- **PSA 8.5**: 1 sale, newest 2026-08-17 at $1,200
+- **PSA Authentic**: 2 sales, newest 2025-05-31 at $350
+- **SGC 8**: 1 sale, newest 2024-11-08 at $225
+- **SGC 9**: 1 sale, newest 2022-02-22 at $155
+- **SGC 9.5**: 1 sale, newest 2025-10-19 at $745
 
 ## 2018 Pokémon Card Game Sun & Moon Sm-P Promos Japanese Lugia/(Gx Starter Decks Purchase Campaign) #237SMP
 `lugia-gx-starter-decks-purchase-campaign-japanese-card-game-p-promo-237` · checked 2026-12-24 · https://alt.xyz/itm/77c3d38f-1e5f-41b9-b4f6-58a62d7d3562/sold
@@ -124649,14 +124679,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-05-09 at $1,010
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Tokyo Dx Hakama Pikachu #208
-`hakama-pikachu-japanese-promo-208` · checked 2026-12-24 · https://alt.xyz/itm/55a5acf4-daf6-44cc-8ad7-521f0f2966ce/sold
+`hakama-pikachu-japanese-promo-208` · checked 2026-12-25 · https://alt.xyz/itm/55a5acf4-daf6-44cc-8ad7-521f0f2966ce/sold, https://alt.xyz/itm/ef62a12b-d909-4a88-9c2f-c41d587c071c/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $1,890
-- **PSA 9**: 5 sales, newest 2026-12-19 at $705
-- **PSA 8**: 3 sales, newest 2026-11-24 at $455
-- **PSA 7**: 1 sale, newest 2026-12-07 at $475
+- **PSA 9**: 15 sales, newest 2026-12-19 at $705
+- **PSA 8**: 11 sales, newest 2026-11-24 at $455
+- **PSA 7**: 6 sales, newest 2026-12-07 at $475
+- **PSA 6**: 1 sale, newest 2024-02-03 at $77
 - **PSA 5**: 2 sales, newest 2026-10-20 at $436
-- **CGC 10**: 1 sale, newest 2026-11-11 at $1,167
+- **CGC 10**: 3 sales, newest 2026-11-11 at $1,167
+- **CGC 9.5**: 1 sale, newest 2024-09-13 at $135
+- **CGC 9**: 1 sale, newest 2025-07-08 at $304
+- **CGC 8**: 1 sale, newest 2026-01-15 at $600
+- **BGS 10**: 2 sales, newest 2024-09-08 at $312
+- **BGS 9.5**: 3 sales, newest 2024-05-27 at $542
+- **BGS 9**: 4 sales, newest 2026-06-10 at $879
+- **CGC 7.5**: 1 sale, newest 2024-07-27 at $75
+- **CGC Pristine 10**: 2 sales, newest 2025-07-24 at $205
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Reopening Yokohama's Pikachu #282SMP
 `yokohamas-pikachu-japanese-promo-282` · checked 2026-12-24 · https://alt.xyz/itm/21af5f7e-440b-4946-a5d9-20c0c9fa933f/sold

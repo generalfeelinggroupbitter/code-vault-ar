@@ -14141,3 +14141,5 @@ lugia-gx-lost-thunder-159 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 
 suicune-star-promo-prerelease-sm149 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades
 typhlosion-lost-thunder-holo-42 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 22 grades
 mewtwo-japanese-bandai-carddass-quest-collection-stickers-150 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 7 grades
+hakama-pikachu-japanese-promo-208 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 28 grades
+eevee-jp-munch-retrospective-promo-287 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 198 from Alt; pop 37 grades
