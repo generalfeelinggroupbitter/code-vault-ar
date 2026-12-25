@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600793 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600897 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122609,9 +122609,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-18 at $150
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Totodile/(Water - Lapras Gx) #024
-`totodile-water-lapras-gx-japanese-card-game-starter-decks-24` · checked 2026-12-24 · https://alt.xyz/itm/f9f8b9ab-3989-4cd6-ba9b-28c2b987d475/sold
+`totodile-water-lapras-gx-japanese-card-game-starter-decks-24` · checked 2026-12-25 · https://alt.xyz/itm/f9f8b9ab-3989-4cd6-ba9b-28c2b987d475/sold, https://alt.xyz/itm/1c334796-a9d9-481e-90da-31159c7ad798/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-04 at $56
+- **PSA 10**: 8 sales, newest 2026-12-04 at $56
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Wailord/(Water - Lapras Gx) #028
 `wailord-water-lapras-gx-japanese-card-game-starter-decks-28` · checked 2026-12-25 · https://alt.xyz/itm/20eff88c-56fa-4a4b-9bcb-641b527c62b1/sold, https://alt.xyz/itm/45a6dc93-43c3-4a64-8d28-39252c575028/sold
@@ -126933,9 +126933,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-03-22 at $50
 
 ## 2018 Pokémon Sun and Moon Super-Burst Impact Japanese Umbreon #58
-`umbreon-japanese-super-burst-impact-58` · checked 2026-12-24 · https://alt.xyz/itm/fab447ab-0e3b-4a5b-8755-54704499264b/sold
+`umbreon-japanese-super-burst-impact-58` · checked 2026-12-25 · https://alt.xyz/itm/fab447ab-0e3b-4a5b-8755-54704499264b/sold, https://alt.xyz/itm/9fa1f3aa-e2af-4656-9c90-ba09cf844a0e/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-26 at $90
+- **PSA 10**: 15 sales, newest 2026-11-26 at $90
+- **PSA 9**: 16 sales, newest 2026-09-02 at $33
+- **PSA 8**: 8 sales, newest 2024-09-08 at $9
+- **PSA 7**: 1 sale, newest 2024-03-20 at $20
+- **PSA 5**: 2 sales, newest 2024-08-29 at $3
+- **PSA 4**: 1 sale, newest 2023-03-05 at $8
+- **CGC 10**: 15 sales, newest 2026-10-11 at $19
+- **CGC 9.5**: 9 sales, newest 2026-10-04 at $16
+- **CGC 9**: 16 sales, newest 2026-10-18 at $10
+- **CGC 8.5**: 3 sales, newest 2026-11-28 at $8
+- **CGC 8**: 1 sale, newest 2026-12-06 at $11
+- **BGS 9.5**: 4 sales, newest 2026-01-08 at $17
+- **CGC 7.5**: 1 sale, newest 2025-06-15 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-12 at $37
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Booster Box Campaign Japanese Eevee/Snorlax Gx #297
 `eevee-snorlax-gx-japanese-tag-bolt-booster-box-campaign-297` · checked 2026-12-25 · https://alt.xyz/itm/94713816-b383-45d2-9a3a-ea3ce6aa8620/sold, https://alt.xyz/itm/6f7b9ad7-090b-4f1d-a7b6-f6c533ca452f/sold
