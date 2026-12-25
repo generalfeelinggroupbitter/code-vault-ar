@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591966 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592068 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122662,10 +122662,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-06-21 at $16
 
 ## 2018 Pokémon Dragon Majesty Super-Premium Collection Kingdra Gx #SM155
-`kingdra-gx-dragon-majesty-super-premium-collection-sm155` · checked 2026-12-24 · https://alt.xyz/itm/2d4c3f1c-3bbe-4cc9-9fa7-ec09bb79b1a9/sold
+`kingdra-gx-dragon-majesty-super-premium-collection-sm155` · checked 2026-12-25 · https://alt.xyz/itm/2d4c3f1c-3bbe-4cc9-9fa7-ec09bb79b1a9/sold, https://alt.xyz/itm/45f19916-0718-4cb2-b538-a31e0edafe37/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $190
-- **CGC 10**: 3 sales, newest 2026-11-30 at $73
+- **PSA 10**: 15 sales, newest 2026-12-13 at $190
+- **PSA 9**: 16 sales, newest 2026-12-07 at $40
+- **PSA 8**: 11 sales, newest 2026-10-31 at $24
+- **PSA 7**: 6 sales, newest 2026-11-27 at $30
+- **PSA 6**: 1 sale, newest 2023-09-17 at $8
+- **PSA 5**: 2 sales, newest 2022-05-17 at $12
+- **PSA 2**: 1 sale, newest 2022-07-11 at $6
+- **CGC 10**: 6 sales, newest 2026-11-30 at $73
+- **CGC 9.5**: 1 sale, newest 2025-06-28 at $40
+- **CGC 9**: 4 sales, newest 2026-09-18 at $32
+- **CGC 8.5**: 5 sales, newest 2026-07-05 at $6
+- **BGS 9**: 1 sale, newest 2022-10-04 at $19
+- **CGC 4.5**: 1 sale, newest 2025-07-14 at $6
+- **CGC 5**: 1 sale, newest 2025-10-26 at $14
+- **CGC 6**: 1 sale, newest 2026-05-31 at $13
+- **CGC 7.5**: 1 sale, newest 2025-12-14 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-03-28 at $175
 
 ## 2018 Pokémon Dragon Storm Japanese Blaine's Last Stand #58
 `blaines-last-stand-japanese-dragon-storm-58` · checked 2026-12-25 · https://alt.xyz/itm/84756da3-0a84-45b9-b903-2f02f1499cb0/sold, https://alt.xyz/itm/d3dda639-156b-4175-950b-b61ce469ce74/sold
@@ -125103,10 +125118,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-03 at $400
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Sceptile Gx #22
-`sceptile-gx-lost-thunder-22` · checked 2026-12-24 · https://alt.xyz/itm/2ba5757e-e83a-49ac-8779-a3ade57a3137/sold
+`sceptile-gx-lost-thunder-22` · checked 2026-12-25 · https://alt.xyz/itm/2ba5757e-e83a-49ac-8779-a3ade57a3137/sold, https://alt.xyz/itm/eab6d33f-ff7d-4124-871c-5e6bf0564aad/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-08 at $311
+- **PSA 10**: 16 sales, newest 2026-12-08 at $311
+- **PSA 9**: 15 sales, newest 2025-11-02 at $20
+- **PSA 8**: 8 sales, newest 2026-11-01 at $40
+- **PSA 6**: 1 sale, newest 2026-07-14 at $9
 - **CGC 10**: 1 sale, newest 2026-09-29 at $95
+- **CGC 8.5**: 3 sales, newest 2026-07-26 at $14
+- **CGC 8**: 3 sales, newest 2026-12-20 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-07-10 at $99
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Alolan Ninetales Gx #225
 `alolan-ninetales-gx-lost-thunder-225` · checked 2026-12-25 · https://alt.xyz/itm/5ad73b07-da9e-4ef5-8545-6c59e269e0d3/sold, https://alt.xyz/itm/c35c64d9-1676-4ab1-bb1c-eb6185c9672a/sold

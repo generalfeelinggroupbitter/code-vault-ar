@@ -14332,3 +14332,5 @@ torchic-ultra-12 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months 
 sylveon-gx-japanese-ultra-shiny-238 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 23 grades
 palkia-gx-japanese-strength-expansion-pack-ultra-force-51 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 12 grades
 torchic-japanese-sky-splitting-charisma-16 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 5 grades
+kingdra-gx-dragon-majesty-super-premium-collection-sm155 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
+sceptile-gx-lost-thunder-22 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
