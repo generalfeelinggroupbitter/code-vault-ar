@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596872 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597062 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122456,9 +122456,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-23 at $78
 
 ## 2018 Panini Limited Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Moltres #277SMP
-`moltres-panini-limited-277` · checked 2026-12-24 · https://alt.xyz/itm/e99db278-c3b8-48fd-924f-7f9f35a84ee9/sold
+`moltres-panini-limited-277` · checked 2026-12-25 · https://alt.xyz/itm/e99db278-c3b8-48fd-924f-7f9f35a84ee9/sold, https://alt.xyz/itm/02a82612-509a-4754-8b47-65487ac1241c/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $179
+- **PSA 10**: 15 sales, newest 2026-12-20 at $179
+- **PSA 9**: 9 sales, newest 2026-09-13 at $23
+- **PSA 8**: 1 sale, newest 2026-04-26 at $11
+- **CGC 10**: 1 sale, newest 2026-05-31 at $31
+- **CGC 6**: 1 sale, newest 2023-09-24 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-11-15 at $150
 
 ## 2018 Panini Limited Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Pikachu #276SMP
 `pikachu-panini-limited-276` · checked 2026-12-25 · https://alt.xyz/itm/6e29781c-5faf-42c8-a98a-3b67145e6c88/sold, https://alt.xyz/itm/37390f94-1686-4f1e-a214-0d49c7b0c0cb/sold
@@ -126630,14 +126635,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-02-28 at $299
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Eevee/Snorlax Gx #066
-`eevee-snorlax-gx-japanese-tag-bolt-66` · checked 2026-12-24 · https://alt.xyz/itm/3bddcc1f-f23d-467d-ad8e-d55446ab74a3/sold, https://alt.xyz/itm/2a2556f1-8c86-4cc9-9eef-389ce5806303/sold
+`eevee-snorlax-gx-japanese-tag-bolt-66` · checked 2026-12-25 · https://alt.xyz/itm/3bddcc1f-f23d-467d-ad8e-d55446ab74a3/sold, https://alt.xyz/itm/2a2556f1-8c86-4cc9-9eef-389ce5806303/sold, https://alt.xyz/itm/3c38d278-1371-4541-b82a-dd272ea9b491/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $126
-- **PSA 9**: 5 sales, newest 2026-12-17 at $52
-- **CGC 10**: 14 sales, newest 2026-12-22 at $51
-- **CGC 9**: 1 sale, newest 2026-11-08 at $54
-- **BGS 10**: 1 sale, newest 2026-11-01 at $105
-- **BGS 9.5**: 1 sale, newest 2026-11-12 at $52
+- **PSA 10**: 13 sales, newest 2026-12-20 at $126
+- **PSA 9**: 14 sales, newest 2026-12-17 at $52
+- **PSA 8**: 16 sales, newest 2026-11-08 at $38
+- **PSA 7**: 3 sales, newest 2026-11-20 at $46
+- **PSA 6**: 2 sales, newest 2023-09-24 at $15
+- **PSA 5**: 1 sale, newest 2023-12-11 at $9
+- **CGC 10**: 15 sales, newest 2026-12-18 at $59
+- **CGC 9.5**: 16 sales, newest 2026-12-07 at $40
+- **CGC 9**: 15 sales, newest 2026-12-05 at $40
+- **CGC 8.5**: 16 sales, newest 2026-11-02 at $30
+- **CGC 8**: 16 sales, newest 2026-12-18 at $22
+- **CGC 7**: 9 sales, newest 2026-10-30 at $20
+- **BGS 10**: 10 sales, newest 2026-11-01 at $105
+- **BGS 9.5**: 16 sales, newest 2026-11-12 at $52
+- **BGS 8.5**: 2 sales, newest 2026-11-22 at $33
+- **BGS Authentic**: 1 sale, newest 2025-07-05 at $14
+- **CGC 2.5**: 1 sale, newest 2026-04-23 at $15
+- **CGC 4**: 1 sale, newest 2026-05-27 at $12
+- **CGC 5.5**: 1 sale, newest 2026-04-28 at $14
+- **CGC 6**: 1 sale, newest 2026-08-20 at $12
+- **CGC 6.5**: 3 sales, newest 2026-08-12 at $10
+- **CGC 7.5**: 10 sales, newest 2026-11-13 at $20
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $17
+- **CGC Pristine 10**: 15 sales, newest 2026-12-14 at $100
+- **SGC 10**: 1 sale, newest 2024-06-22 at $34
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Eevee/Snorlax Gx #106
 `eevee-snorlax-gx-japanese-tag-bolt-106` · checked 2026-12-25 · https://alt.xyz/itm/fb8e0b09-d688-4acd-a0a7-82d747870cd6/sold, https://alt.xyz/itm/1d8b4fdf-29e9-4953-8195-5c7e5ba18438/sold

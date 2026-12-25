@@ -14453,3 +14453,5 @@ silvally-gx-ultra-prism-116 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last
 blaziken-gx-japanese-sky-splitting-charisma-106 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 11 grades
 zapdos-japanese-dark-order-expansion-3 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
 vaporeon-jolteon-gx-deluxe-starter-set-lightning-275 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 11 grades
+moltres-panini-limited-277 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
+eevee-snorlax-gx-japanese-tag-bolt-66 | ONEREAD-DONE | 2026-12-25 | replaced 38 sales (last 12 months + Alt's span per grade) with 202 from Alt; pop 30 grades
