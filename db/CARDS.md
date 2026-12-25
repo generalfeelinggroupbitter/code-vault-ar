@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589697 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589755 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123119,9 +123119,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-22 at $50
 
 ## 2018 Pokémon Sm Black Star Promo Forces of Nature Gx Premium Collection Tornadus Gx #SM134
-`tornadus-gx-star-promo-sm134` · checked 2026-12-24 · https://alt.xyz/itm/827c268d-853a-46e4-bab2-e61f5b7fbaca/sold
+`tornadus-gx-star-promo-sm134` · checked 2026-12-25 · https://alt.xyz/itm/827c268d-853a-46e4-bab2-e61f5b7fbaca/sold, https://alt.xyz/itm/37ca95c6-7ea4-4d4d-aa1a-35189b1a775f/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $400
+- **PSA 10**: 13 sales, newest 2026-12-09 at $400
+- **PSA 9**: 10 sales, newest 2026-11-08 at $19
+- **PSA 8**: 1 sale, newest 2025-08-07 at $15
+- **CGC 10**: 1 sale, newest 2025-12-20 at $12
 
 ## 2018 Pokémon Sm Black Star Promo Legends of Johto Gx Premium Collection-Jumbo Entei/Raikou/Suicune
 `entei-raikou-suicune-star-promo` · checked 2026-12-25 · https://alt.xyz/itm/498bd0cd-45f6-4eac-b66d-18f9cbfa9569/sold, https://alt.xyz/itm/8008a28d-1d6c-47a5-ba35-16b5cfabf84f/sold
@@ -126881,10 +126884,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-01 at $130
 
 ## 2018 Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Xerneas #033
-`xerneas-japanese-enhanced-expansion-pack-fairy-rise-33` · checked 2026-12-24 · https://alt.xyz/itm/0c7f5ce0-86c6-4c14-a474-aac94bc83630/sold
+`xerneas-japanese-enhanced-expansion-pack-fairy-rise-33` · checked 2026-12-25 · https://alt.xyz/itm/0c7f5ce0-86c6-4c14-a474-aac94bc83630/sold, https://alt.xyz/itm/654fd115-58e9-4e57-a22f-8e7eb25cc903/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $206
+- **PSA 10**: 14 sales, newest 2026-12-03 at $206
+- **PSA 9**: 3 sales, newest 2026-02-08 at $12
+- **CGC 10**: 11 sales, newest 2026-10-17 at $35
+- **CGC 9.5**: 2 sales, newest 2026-10-18 at $19
+- **CGC 9**: 5 sales, newest 2026-10-17 at $43
+- **CGC 8**: 1 sale, newest 2026-07-26 at $6
+- **CGC 7**: 1 sale, newest 2026-04-26 at $6
 - **BGS 9.5**: 1 sale, newest 2026-10-15 at $78
+- **CGC 7.5**: 1 sale, newest 2026-05-31 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-12-16 at $99
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Blaziken Gx #018
 `blaziken-gx-japanese-sky-splitting-charisma-18` · checked 2026-12-24 · https://alt.xyz/itm/073a08a8-5c0a-4a96-b842-f20d58151b82/sold
