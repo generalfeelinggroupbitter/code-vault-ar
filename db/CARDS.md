@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 613807 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 613965 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129520,10 +129520,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-16 at $170
 
 ## 2019 Hidden Fates English Reverse Holo Snorlax #50
-`snorlax-hidden-fates-reverse-holo-50` · checked 2026-12-24 · https://alt.xyz/itm/e3ec66ef-191a-48e6-9d82-d7ff8c462410/sold
+`snorlax-hidden-fates-reverse-holo-50` · checked 2026-12-25 · https://alt.xyz/itm/e3ec66ef-191a-48e6-9d82-d7ff8c462410/sold, https://alt.xyz/itm/d8bc5095-0631-42d7-b8b3-b9e1e0af0ff4/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-03 at $1,360
-- **PSA 9**: 1 sale, newest 2026-11-03 at $278
+- **PSA 10**: 16 sales, newest 2026-11-03 at $1,360
+- **PSA 9**: 16 sales, newest 2026-12-24 at $101
+- **PSA 8**: 8 sales, newest 2026-12-18 at $15
+- **PSA 7**: 1 sale, newest 2026-07-03 at $15
+- **PSA 6**: 1 sale, newest 2026-01-17 at $90
+- **CGC 10**: 15 sales, newest 2026-12-04 at $120
+- **CGC 9.5**: 1 sale, newest 2026-08-16 at $30
+- **CGC 9**: 13 sales, newest 2026-10-11 at $14
+- **CGC 8.5**: 3 sales, newest 2026-10-28 at $50
+- **BGS 9.5**: 3 sales, newest 2022-09-05 at $18
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $10
 
 ## 2019 Miracle Twin - Sm11 Japanese Psyduck Gx/Slowpoke #95
 `psyduck-gx-slowpoke-japanese-miracle-twin-sm11-95` · checked 2026-12-24 · https://alt.xyz/itm/64645d20-4627-4985-9317-8c1af4d34355/sold
@@ -130500,10 +130509,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-06 at $1,000
 
 ## 2019 Pokémon Sm Black Star Promo Flareon Gx Special Collection Flareon Gx #SM171
-`flareon-gx-star-promo-sm171` · checked 2026-12-24 · https://alt.xyz/itm/4f6e34d5-befb-4a3f-a1f7-8fa2d489b729/sold
+`flareon-gx-star-promo-sm171` · checked 2026-12-25 · https://alt.xyz/itm/4f6e34d5-befb-4a3f-a1f7-8fa2d489b729/sold, https://alt.xyz/itm/73fec1b9-1f12-44cf-a356-694336c21ba3/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-22 at $561
-- **CGC 10**: 2 sales, newest 2026-11-07 at $138
+- **PSA 10**: 16 sales, newest 2026-12-22 at $561
+- **PSA 9**: 15 sales, newest 2026-12-12 at $55
+- **PSA 8**: 16 sales, newest 2026-10-13 at $30
+- **PSA 7**: 4 sales, newest 2025-07-23 at $20
+- **PSA 6**: 3 sales, newest 2026-09-28 at $18
+- **PSA 5**: 2 sales, newest 2026-09-13 at $18
+- **PSA 4**: 1 sale, newest 2025-04-03 at $18
+- **PSA 1**: 1 sale, newest 2026-12-09 at $48
+- **CGC 10**: 15 sales, newest 2026-11-07 at $138
+- **CGC 9.5**: 6 sales, newest 2026-10-13 at $36
+- **CGC 9**: 7 sales, newest 2026-10-14 at $35
+- **CGC 8.5**: 8 sales, newest 2026-11-22 at $10
+- **CGC 8**: 1 sale, newest 2026-10-06 at $17
+- **CGC 6**: 1 sale, newest 2024-10-13 at $3
+- **CGC 6.5**: 1 sale, newest 2025-08-31 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-07-18 at $322
+- **SGC 8**: 1 sale, newest 2026-07-19 at $25
 
 ## 2019 Pokémon Sm Black Star Promo Jolteon Gx Special Collection Eevee Gx #SM176
 `eevee-gx-star-promo-sm176` · checked 2026-12-25 · https://alt.xyz/itm/c28ba54e-ee52-42ff-a6ba-c1e8f2995235/sold, https://alt.xyz/itm/d28927d9-793e-44a6-853c-d659d3c414ef/sold
