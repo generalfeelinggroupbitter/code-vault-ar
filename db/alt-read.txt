@@ -14159,3 +14159,5 @@ feraligatr-dragon-majesty-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 10 sale
 rayquaza-gx-celestial-storm-109 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 33 grades
 latias-latios-gx-japanese-tag-bolt-114 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 23 grades
 blaziken-gx-celestial-storm-153 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 23 grades
+yokohamas-pikachu-japanese-promo-281 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 14 grades
+mimikyu-japanese-promo-198 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 18 grades

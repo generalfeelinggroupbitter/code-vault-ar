@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584457 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584510 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124819,11 +124819,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-01 at $1,900
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Special Box Yokohama's Pikachu #281SMP
-`yokohamas-pikachu-japanese-promo-281` · checked 2026-12-24 · https://alt.xyz/itm/70b19ebc-1f36-41ed-a59d-b588e475bc58/sold
+`yokohamas-pikachu-japanese-promo-281` · checked 2026-12-25 · https://alt.xyz/itm/70b19ebc-1f36-41ed-a59d-b588e475bc58/sold, https://alt.xyz/itm/a1dceb13-658b-46fe-879c-ef806fb0e8f1/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $1,400
-- **PSA 9**: 3 sales, newest 2026-12-19 at $740
-- **PSA 8**: 1 sale, newest 2026-11-15 at $552
+- **PSA 9**: 13 sales, newest 2026-12-19 at $740
+- **PSA 8**: 11 sales, newest 2026-11-15 at $552
+- **PSA 7**: 2 sales, newest 2024-08-22 at $61
+- **PSA 5**: 2 sales, newest 2025-11-30 at $250
+- **BGS 9.5**: 6 sales, newest 2026-03-15 at $970
+- **BGS 9**: 1 sale, newest 2025-02-20 at $172
+- **BGS 6**: 1 sale, newest 2025-02-05 at $80
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Yokohama's Pikachu #283SMP
 `yokohamas-pikachu-japanese-promo-283` · checked 2026-12-25 · https://alt.xyz/itm/2d74ba8e-194f-4ce8-9308-fe17b0346dd7/sold, https://alt.xyz/itm/72129431-ee7c-4b6c-878f-6a4529111280/sold
@@ -124855,13 +124860,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-06-28 at $891
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Special Box Mimikyu #198
-`mimikyu-japanese-promo-198` · checked 2026-12-24 · https://alt.xyz/itm/8017a827-4b09-4d4d-ad15-cd91cc2f2493/sold
+`mimikyu-japanese-promo-198` · checked 2026-12-25 · https://alt.xyz/itm/8017a827-4b09-4d4d-ad15-cd91cc2f2493/sold, https://alt.xyz/itm/d26d45b1-82a7-4715-b4ad-6ae2fda7ff54/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-23 at $797
-- **PSA 9**: 4 sales, newest 2026-12-10 at $355
-- **PSA 8**: 1 sale, newest 2026-11-07 at $305
+- **PSA 10**: 13 sales, newest 2026-12-23 at $797
+- **PSA 9**: 16 sales, newest 2026-12-10 at $355
+- **PSA 8**: 2 sales, newest 2026-11-07 at $305
+- **PSA 7**: 2 sales, newest 2026-05-01 at $150
+- **PSA 6**: 1 sale, newest 2026-11-15 at $37
 - **PSA 4**: 1 sale, newest 2026-12-04 at $408
-- **CGC 10**: 2 sales, newest 2026-12-16 at $400
+- **CGC 10**: 3 sales, newest 2026-12-16 at $400
+- **BGS 9.5**: 3 sales, newest 2026-03-19 at $450
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Starter Set Flareon #274SMP
 `flareon-japanese-promo-274` · checked 2026-12-24 · https://alt.xyz/itm/224749bf-1be8-4cfa-9517-24f4b771ea88/sold
