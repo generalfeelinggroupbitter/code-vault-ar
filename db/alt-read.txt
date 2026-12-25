@@ -14592,3 +14592,5 @@ suicune-lost-thunder-holo-59 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (las
 unit-energy-170 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
 slowpoke-mcdonalds-collection-2018-holo-5 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 20 grades
 morgan-japanese-ultra-shiny-gx-157 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
+glaceon-gx-japanese-high-class-pack-ultra-shiny-27 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 23 grades
+liza-tate-celestial-storm-166 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 21 grades

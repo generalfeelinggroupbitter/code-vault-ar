@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602765 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602925 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124007,9 +124007,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-12-07 at $130
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Liza/Tate #166
-`liza-tate-celestial-storm-166` · checked 2026-12-24 · https://alt.xyz/itm/669f142b-6613-4372-a435-f2a39d7bc65c/sold
+`liza-tate-celestial-storm-166` · checked 2026-12-25 · https://alt.xyz/itm/669f142b-6613-4372-a435-f2a39d7bc65c/sold, https://alt.xyz/itm/815758d5-f8bb-4247-9b90-55dc04978980/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-28 at $71
+- **PSA 10**: 15 sales, newest 2026-11-28 at $71
+- **PSA 9**: 16 sales, newest 2026-09-03 at $50
+- **PSA 8**: 9 sales, newest 2026-12-03 at $34
+- **PSA 7**: 2 sales, newest 2026-07-13 at $16
+- **CGC 10**: 6 sales, newest 2026-07-05 at $50
+- **CGC 8.5**: 1 sale, newest 2026-05-27 at $21
+- **CGC 6.5**: 1 sale, newest 2024-09-21 at $15
+- **CGC 7.5**: 1 sale, newest 2024-01-24 at $45
+- **CGC Authentic**: 1 sale, newest 2025-07-20 at $30
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Mr. Mime Gx #156
 `mr-mime-gx-celestial-storm-156` · checked 2026-12-25 · https://alt.xyz/itm/a58e8d1e-d5d2-4103-837e-6ab5705464c3/sold, https://alt.xyz/itm/5920cf9f-7dcf-42ad-8308-3a57f01b59a4/sold
@@ -125276,9 +125284,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2024-12-30 at $10
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Glaceon Gx #027
-`glaceon-gx-japanese-high-class-pack-ultra-shiny-27` · checked 2026-12-24 · https://alt.xyz/itm/7667bcb6-1a3f-4ec0-8732-182385d36206/sold
+`glaceon-gx-japanese-high-class-pack-ultra-shiny-27` · checked 2026-12-25 · https://alt.xyz/itm/7667bcb6-1a3f-4ec0-8732-182385d36206/sold, https://alt.xyz/itm/f16b8e0c-18ef-4f51-9bad-96ed04173ea8/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-05 at $65
+- **PSA 10**: 16 sales, newest 2026-12-05 at $76
+- **PSA 9**: 16 sales, newest 2026-11-29 at $14
+- **PSA 8**: 4 sales, newest 2024-12-08 at $4
+- **PSA 7**: 1 sale, newest 2026-09-18 at $18
+- **CGC 10**: 16 sales, newest 2026-11-29 at $13
+- **CGC 9.5**: 16 sales, newest 2026-10-25 at $8
+- **CGC 9**: 15 sales, newest 2026-12-10 at $13
+- **CGC 8.5**: 3 sales, newest 2026-06-14 at $10
+- **CGC 8**: 2 sales, newest 2026-08-16 at $8
+- **BGS 10**: 2 sales, newest 2025-03-23 at $28
+- **BGS 9.5**: 5 sales, newest 2023-06-08 at $11
+- **BGS Black Label 10**: 1 sale, newest 2026-09-13 at $516
+- **CGC 6**: 1 sale, newest 2025-04-18 at $5
+- **CGC 6.5**: 2 sales, newest 2026-05-16 at $8
+- **CGC 7.5**: 2 sales, newest 2026-08-09 at $7
+- **CGC Authentic**: 3 sales, newest 2026-11-09 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $20
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Holo Solgaleo #82
 `solgaleo-japanese-high-class-pack-gx-ultra-shiny-holo-82` · checked 2026-12-25 · https://alt.xyz/itm/beebece0-3073-4d62-91e4-addccadaccac/sold, https://alt.xyz/itm/c4ad5922-bf57-48de-905f-88660711b67b/sold
