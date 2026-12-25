@@ -14235,3 +14235,5 @@ pikachu-gx-starter-decks-campaign-lottery-prize-262 | ONEREAD-DONE | 2026-12-25 
 sigilyph-gx-lost-thunder-202 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
 ditto-lost-thunder-holo-154 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 24 grades
 electrode-gx-celestial-storm-155 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 16 grades
+charizard-dragon-majesty-holo-3 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 188 from Alt; pop 35 grades
+eevee-lost-thunder-cracked-ice-holo-155 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 21 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587849 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588086 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123775,11 +123775,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-04 at $7
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Charizard #3
-`charizard-dragon-majesty-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/0ad94292-88c3-4b30-aa80-608fc6efd72d/sold
+`charizard-dragon-majesty-holo-3` · checked 2026-12-25 · https://alt.xyz/itm/0ad94292-88c3-4b30-aa80-608fc6efd72d/sold, https://alt.xyz/itm/7a1ae67b-f655-4c69-91f7-f81f65ce26b3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $250
-- **PSA 9**: 11 sales, newest 2026-12-20 at $60
-- **PSA 1**: 1 sale, newest 2026-10-15 at $90
+- **PSA 10**: 15 sales, newest 2026-12-20 at $250
+- **PSA 9**: 13 sales, newest 2026-12-20 at $60
+- **PSA 8**: 16 sales, newest 2026-12-17 at $45
+- **PSA 7**: 16 sales, newest 2026-11-16 at $37
+- **PSA 6**: 13 sales, newest 2026-10-12 at $19
+- **PSA 4**: 1 sale, newest 2026-08-13 at $29
+- **PSA 1**: 2 sales, newest 2026-10-15 at $90
+- **CGC 10**: 8 sales, newest 2026-09-08 at $100
+- **CGC 9.5**: 3 sales, newest 2026-07-22 at $25
+- **CGC 9**: 15 sales, newest 2026-12-02 at $27
+- **CGC 8.5**: 15 sales, newest 2026-11-09 at $20
+- **CGC 8**: 12 sales, newest 2026-12-14 at $14
+- **CGC 7**: 2 sales, newest 2026-07-01 at $24
+- **BGS 9.5**: 4 sales, newest 2024-04-21 at $19
+- **BGS 9**: 6 sales, newest 2026-09-26 at $40
+- **BGS 8.5**: 8 sales, newest 2026-08-05 at $36
+- **BGS 8**: 1 sale, newest 2025-03-04 at $23
+- **CGC 3.5**: 1 sale, newest 2025-05-25 at $12
+- **CGC 5.5**: 2 sales, newest 2024-12-09 at $3
+- **CGC 6**: 1 sale, newest 2026-09-24 at $44
+- **CGC 6.5**: 2 sales, newest 2026-12-02 at $22
+- **CGC 7.5**: 12 sales, newest 2026-09-02 at $22
+- **CGC Authentic**: 6 sales, newest 2026-11-08 at $6
+- **PSA 8.5**: 7 sales, newest 2025-06-05 at $27
+- **PSA Authentic**: 1 sale, newest 2026-04-06 at $200
+- **SGC 10**: 4 sales, newest 2025-08-17 at $40
+- **SGC 9**: 1 sale, newest 2026-10-22 at $22
+- **SGC 9.5**: 1 sale, newest 2022-08-01 at $19
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Feraligatr #24
 `feraligatr-dragon-majesty-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/3ef3ac3c-a239-4c83-ba06-a4a3999bf954/sold, https://alt.xyz/itm/b987d1ca-82ae-426d-9af1-43cbee27df2f/sold
@@ -124496,10 +124521,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-24 at $1,350
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Cracked Ice Holo Eevee #155
-`eevee-lost-thunder-cracked-ice-holo-155` · checked 2026-12-24 · https://alt.xyz/itm/fc1a574c-a65b-432f-a841-228b92829e47/sold
+`eevee-lost-thunder-cracked-ice-holo-155` · checked 2026-12-25 · https://alt.xyz/itm/fc1a574c-a65b-432f-a841-228b92829e47/sold, https://alt.xyz/itm/35ad7198-657c-4d46-a14f-1ef4b854a536/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $800
-- **PSA 9**: 3 sales, newest 2026-12-20 at $72
+- **PSA 10**: 16 sales, newest 2026-11-22 at $800
+- **PSA 9**: 14 sales, newest 2026-12-20 at $72
+- **PSA 8**: 14 sales, newest 2026-11-18 at $30
+- **PSA 7**: 1 sale, newest 2026-12-20 at $23
+- **PSA 6**: 1 sale, newest 2026-06-14 at $8
+- **PSA 2**: 1 sale, newest 2025-11-19 at $10
+- **CGC 10**: 4 sales, newest 2026-11-23 at $42
+- **CGC 9.5**: 2 sales, newest 2026-07-19 at $12
+- **CGC 9**: 11 sales, newest 2026-12-13 at $7
+- **CGC 8.5**: 8 sales, newest 2026-10-31 at $16
+- **CGC 8**: 1 sale, newest 2026-09-14 at $12
+- **CGC 7**: 1 sale, newest 2026-04-12 at $7
+- **CGC 7.5**: 2 sales, newest 2026-09-14 at $11
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-10-31 at $715
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Genesect Gx #204
 `genesect-gx-lost-thunder-204` · checked 2026-12-24 · https://alt.xyz/itm/287ee447-b965-4465-94cb-932563b3073f/sold
