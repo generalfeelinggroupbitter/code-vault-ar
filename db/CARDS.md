@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 615072 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 615137 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134711,11 +134711,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-09 at $153
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Pikachu #55
-`pikachu-unified-minds-reverse-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/8e89893c-7efe-4228-a0ba-1b84fd724e78/sold
+`pikachu-unified-minds-reverse-holo-55` · checked 2026-12-25 · https://alt.xyz/itm/8e89893c-7efe-4228-a0ba-1b84fd724e78/sold, https://alt.xyz/itm/27393b65-86a9-4e1a-86f3-c763bfcb2d7a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $1,075
-- **PSA 9**: 1 sale, newest 2026-10-07 at $249
-- **CGC 10**: 1 sale, newest 2026-10-30 at $202
+- **PSA 10**: 15 sales, newest 2026-12-16 at $1,075
+- **PSA 9**: 16 sales, newest 2026-12-20 at $100
+- **PSA 8**: 15 sales, newest 2026-12-02 at $34
+- **PSA 7**: 3 sales, newest 2026-10-24 at $23
+- **CGC 10**: 5 sales, newest 2026-10-30 at $202
+- **CGC 9.5**: 3 sales, newest 2026-08-23 at $16
+- **CGC 9**: 3 sales, newest 2026-08-25 at $49
+- **CGC 8.5**: 4 sales, newest 2026-10-06 at $40
+- **CGC 7**: 2 sales, newest 2026-12-20 at $7
+- **CGC 7.5**: 3 sales, newest 2026-10-16 at $11
+- **CGC Authentic**: 1 sale, newest 2026-07-06 at $5
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Pikachu #56
 `pikachu-unified-minds-reverse-holo-56` · checked 2026-12-24 · https://alt.xyz/itm/a2864776-ea14-4723-811f-5d63f86225df/sold

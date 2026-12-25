@@ -14751,3 +14751,4 @@ psyduck-slowpoke-gx-unified-minds-217 | ONEREAD-DONE | 2026-12-25 | replaced 30 
 reshiram-zekrom-gx-cosmic-eclipse-259 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 32 grades
 psyduck-slowpoke-gx-unified-minds-239 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 27 grades
 lugia-team-up-holo-131 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 22 grades
+pikachu-unified-minds-reverse-holo-55 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 20 grades
