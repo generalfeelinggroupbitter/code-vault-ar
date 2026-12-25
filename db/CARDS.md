@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 622289 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 622354 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131619,9 +131619,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-01 at $10
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Mewtwo Gx #SM196
-`mewtwo-gx-star-promo-sm196` · checked 2026-12-24 · https://alt.xyz/itm/f129fe7e-d96b-4256-a7d0-e251ae7412f5/sold, https://alt.xyz/itm/949128f9-561e-49bf-92b3-632877b7ce1f/sold
+`mewtwo-gx-star-promo-sm196` · checked 2026-12-25 · https://alt.xyz/itm/f129fe7e-d96b-4256-a7d0-e251ae7412f5/sold, https://alt.xyz/itm/949128f9-561e-49bf-92b3-632877b7ce1f/sold, https://alt.xyz/itm/c460b6fc-51ec-4392-b28c-035b732740cb/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $735
+- **PSA 10**: 14 sales, newest 2026-12-11 at $700
+- **PSA 9**: 16 sales, newest 2026-12-22 at $79
+- **PSA 8**: 16 sales, newest 2026-11-29 at $22
+- **PSA 7**: 7 sales, newest 2026-11-30 at $50
+- **PSA 6**: 1 sale, newest 2026-03-06 at $6
+- **PSA 5**: 1 sale, newest 2026-05-12 at $20
+- **PSA 4**: 1 sale, newest 2022-11-10 at $25
+- **PSA 1**: 1 sale, newest 2026-08-07 at $50
+- **CGC 10**: 14 sales, newest 2026-12-06 at $28
+- **CGC 9.5**: 2 sales, newest 2025-10-19 at $25
+- **CGC 9**: 15 sales, newest 2026-12-05 at $33
+- **CGC 8.5**: 3 sales, newest 2026-08-30 at $14
+- **CGC 8**: 3 sales, newest 2026-01-04 at $22
+- **BGS 9**: 1 sale, newest 2026-12-19 at $25
+- **CGC 5**: 1 sale, newest 2025-08-17 at $13
+- **CGC 6.5**: 1 sale, newest 2026-09-25 at $13
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $312
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Staff Champions Festival #SM231
 `champions-festival-star-promo-staff-sm231` · checked 2026-12-25 · https://alt.xyz/itm/dfa8648c-91b4-42cf-8939-fcd150d1d3ab/sold, https://alt.xyz/itm/2c7b570a-0a3d-4295-b72b-7ff7bfcd6324/sold
@@ -135407,11 +135424,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-10-23 at $77
 
 ## 2019 Pokémon Sun and Moon Unified Minds Deoxys Gx/Espeon #72
-`deoxys-gx-espeon-unified-minds-72` · checked 2026-12-24 · https://alt.xyz/itm/97f96183-45af-40ff-a378-833f2b7ca694/sold
+`deoxys-gx-espeon-unified-minds-72` · checked 2026-12-25 · https://alt.xyz/itm/97f96183-45af-40ff-a378-833f2b7ca694/sold, https://alt.xyz/itm/e3b1d54e-8c6f-4e58-8c74-71b6410c29c4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $371
-- **PSA 9**: 2 sales, newest 2026-12-21 at $165
-- **CGC 10**: 5 sales, newest 2026-11-15 at $200
+- **SGC 10**: 1 sale, newest 2025-03-06 at $45
+- **SGC 8.5**: 1 sale, newest 2026-06-22 at $50
+- **SGC 9**: 1 sale, newest 2024-09-08 at $11
+- **SGC 9.5**: 1 sale, newest 2025-03-10 at $30
 
 ## 2019 Pokémon Sun and Moon Unified Minds Dragonite Gx #152
 `dragonite-gx-unified-minds-152` · checked 2026-12-25 · https://alt.xyz/itm/e2e9adc4-3e3b-42ad-94a2-b5f9e6b48d39/sold, https://alt.xyz/itm/fbfae369-bcff-4e5a-be8e-2ea9eb68b333/sold

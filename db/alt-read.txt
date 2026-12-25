@@ -14846,3 +14846,5 @@ dragonite-gx-unified-minds-152 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (
 darkrai-umbreon-gx-unified-minds-125 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 35 grades
 pikachu-gx-japanese-promo-393 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 21 grades
 pikachu-zekrom-gx-team-up-33 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 223 from Alt; pop 36 grades
+mewtwo-gx-star-promo-sm196 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 32 grades
+deoxys-gx-espeon-unified-minds-72 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 4 from Alt
