@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 611134 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 611242 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131991,10 +131991,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 2 sales, newest 2026-11-29 at $910
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Hyper Rare Lunala/Solgaleo Gx #070
-`lunala-solgaleo-gx-japanese-dream-league-70` · checked 2026-12-24 · https://alt.xyz/itm/dfbba77c-7885-4799-be3a-70f782c76409/sold
+`lunala-solgaleo-gx-japanese-dream-league-70` · checked 2026-12-25 · https://alt.xyz/itm/dfbba77c-7885-4799-be3a-70f782c76409/sold, https://alt.xyz/itm/552a8a50-76c1-4b63-ad6d-0701317b8927/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $196
-- **BBlack Label 10**: 1 sale, newest 2026-10-04 at $2,250
+- **PSA 10**: 16 sales, newest 2026-12-03 at $196
+- **PSA 9**: 14 sales, newest 2026-11-04 at $80
+- **PSA 8**: 4 sales, newest 2025-10-22 at $68
+- **PSA 4**: 1 sale, newest 2025-11-09 at $34
+- **CGC 10**: 6 sales, newest 2026-10-06 at $113
+- **CGC 9.5**: 3 sales, newest 2025-06-05 at $100
+- **CGC 8.5**: 3 sales, newest 2026-03-01 at $38
+- **BGS 10**: 2 sales, newest 2023-10-30 at $108
+- **BGS 9.5**: 7 sales, newest 2026-11-08 at $81
+- **BGS 9**: 2 sales, newest 2025-10-28 at $80
+- **BGS Black Label 10**: 4 sales, newest 2026-10-04 at $2,250
+- **CGC 6.5**: 1 sale, newest 2025-08-17 at $91
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $49
+- **CGC Pristine 10**: 7 sales, newest 2026-11-22 at $126
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Hyper Rare Reshiram/Zekrom Gx #71
 `reshiram-zekrom-gx-japanese-dream-league-71` · checked 2026-12-24 · https://alt.xyz/itm/c5049482-5c61-4962-898a-fd6e55fcb08a/sold
@@ -133844,11 +133856,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-22 at $150
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Mew #76
-`mew-unbroken-bonds-reverse-holo-76` · checked 2026-12-24 · https://alt.xyz/itm/faa4036d-f5fe-4412-82ce-71c327609e5f/sold
+`mew-unbroken-bonds-reverse-holo-76` · checked 2026-12-25 · https://alt.xyz/itm/faa4036d-f5fe-4412-82ce-71c327609e5f/sold, https://alt.xyz/itm/083c3011-950e-4e2c-9c7b-af078790c389/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $2,250
-- **PSA 9**: 3 sales, newest 2026-11-23 at $299
-- **CGC 10**: 2 sales, newest 2026-10-25 at $350
+- **PSA 10**: 16 sales, newest 2026-11-08 at $2,250
+- **PSA 9**: 15 sales, newest 2026-11-23 at $299
+- **PSA 8**: 6 sales, newest 2026-12-02 at $44
+- **PSA 7**: 1 sale, newest 2026-07-22 at $35
+- **CGC 10**: 7 sales, newest 2026-10-25 at $350
+- **CGC 9**: 4 sales, newest 2025-08-15 at $15
+- **CGC 8.5**: 2 sales, newest 2026-09-16 at $39
+- **BGS 8**: 2 sales, newest 2026-10-26 at $24
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Mewtwo #75
 `mewtwo-unbroken-bonds-reverse-holo-75` · checked 2026-12-24 · https://alt.xyz/itm/4eed1e1e-aeb6-4223-91d0-5a38fc71820f/sold
