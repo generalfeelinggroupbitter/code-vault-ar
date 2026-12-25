@@ -15067,3 +15067,5 @@ guzzlord-gx-naganadel-cosmic-eclipse-158 | ONEREAD-DONE | 2026-12-25 | replaced 
 articuno-moltres-zapdos-gx-hidden-fates-44 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 232 from Alt; pop 36 grades
 celebration-japanese-sword-shield-promo-306 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 19 grades
 flygon-gx-cosmic-eclipse-110 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 20 grades
+alolan-muk-muk-gx-unbroken-bonds-61 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 28 grades
+coalossal-star-promo-swsh054 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 11 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637001 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637150 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136434,9 +136434,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-10 at $235
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk/Muk Gx #61
-`alolan-muk-muk-gx-unbroken-bonds-61` · checked 2026-12-24 · https://alt.xyz/itm/bd529ab7-71e7-477e-8bc2-20b2a58903d3/sold
+`alolan-muk-muk-gx-unbroken-bonds-61` · checked 2026-12-25 · https://alt.xyz/itm/bd529ab7-71e7-477e-8bc2-20b2a58903d3/sold, https://alt.xyz/itm/ca87acbc-953c-434c-8f95-9e649f70de32/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $153
+- **PSA 10**: 15 sales, newest 2026-12-20 at $153
+- **PSA 9**: 14 sales, newest 2026-12-13 at $32
+- **PSA 8**: 16 sales, newest 2026-11-13 at $35
+- **PSA 7**: 7 sales, newest 2026-12-11 at $10
+- **PSA 5**: 1 sale, newest 2022-05-08 at $12
+- **PSA 4**: 1 sale, newest 2026-06-21 at $14
+- **PSA 1**: 1 sale, newest 2026-06-23 at $60
+- **CGC 10**: 16 sales, newest 2026-11-24 at $95
+- **CGC 9.5**: 5 sales, newest 2026-08-02 at $29
+- **CGC 9**: 12 sales, newest 2026-11-04 at $22
+- **CGC 8.5**: 12 sales, newest 2026-11-12 at $17
+- **CGC 8**: 1 sale, newest 2026-12-20 at $11
+- **CGC 7**: 1 sale, newest 2025-12-23 at $19
+- **BGS 9.5**: 5 sales, newest 2026-03-17 at $30
+- **BGS 9**: 1 sale, newest 2026-08-20 at $27
+- **BGS 8**: 1 sale, newest 2026-02-13 at $19
+- **CGC Authentic**: 2 sales, newest 2025-08-10 at $18
+- **CGC Pristine 10**: 9 sales, newest 2026-12-19 at $85
+- **SGC 10**: 1 sale, newest 2025-03-22 at $60
+- **SGC 6**: 1 sale, newest 2024-04-28 at $8
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Blastoise Gx #35
 `blastoise-gx-unbroken-bonds-35` · checked 2026-12-25 · https://alt.xyz/itm/042e87f2-ea3d-4521-9ee5-6104c369bdae/sold, https://alt.xyz/itm/d795953e-0b56-4e83-98d0-62c033e4ce77/sold
@@ -138543,9 +138562,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-19 at $160
 
 ## 2019 Star Pokémon Sword and Shield Black Champion's Path Special Pin Collection Promos Coalossal #SWSH054
-`coalossal-star-promo-swsh054` · checked 2026-12-24 · https://alt.xyz/itm/f71914f1-c593-4925-b3e3-64d3f654d70a/sold
+`coalossal-star-promo-swsh054` · checked 2026-12-25 · https://alt.xyz/itm/f71914f1-c593-4925-b3e3-64d3f654d70a/sold, https://alt.xyz/itm/520ff549-1cd3-44fe-8c19-a6717d642de9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $250
+- **PSA 10**: 16 sales, newest 2026-11-20 at $250
+- **PSA 9**: 15 sales, newest 2026-08-25 at $16
+- **PSA 8**: 2 sales, newest 2025-09-10 at $2
+- **PSA 7**: 1 sale, newest 2026-09-24 at $12
+- **CGC 10**: 1 sale, newest 2026-09-06 at $17
+- **CGC 9.5**: 2 sales, newest 2026-11-09 at $9
+- **CGC 9**: 3 sales, newest 2026-08-02 at $7
+- **CGC 8.5**: 1 sale, newest 2024-12-15 at $2
+- **BGS 9**: 1 sale, newest 2022-10-20 at $8
+- **BGS 8.5**: 3 sales, newest 2023-11-26 at $4
 
 ## 2019 Star Pokémon TCG Sun & Moon Black Promos Armored Mewtwo/(Fall Collector Chest) #SM228
 `armored-mewtwo-fall-collector-chest-star-promo-sm228` · checked 2026-12-25 · https://alt.xyz/itm/1812aab9-9454-4bc2-b296-39e8eb96be2c/sold, https://alt.xyz/itm/98973aa6-d682-47d7-a183-036d4ce0be8d/sold
