@@ -14304,3 +14304,5 @@ altaria-gx-dragon-majesty-68 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (las
 rayquaza-gx-world-championship-promo-109 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 16 grades
 celebi-japanese-super-burst-impact-holo-15 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 13 grades
 pikachu-zekrom-gx-japanese-tag-bolt-100 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 22 grades
+lunala-gx-ultra-prism-172 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 29 grades
+lugia-gx-japanese-super-burst-impact-100 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 21 grades

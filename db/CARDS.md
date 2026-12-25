@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590748 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590864 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126724,12 +126724,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-23 at $398
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Lunala Gx #172
-`lunala-gx-ultra-prism-172` · checked 2026-12-24 · https://alt.xyz/itm/e1db86b1-ba35-4b1d-a857-1b1ab5d4163b/sold
+`lunala-gx-ultra-prism-172` · checked 2026-12-25 · https://alt.xyz/itm/e1db86b1-ba35-4b1d-a857-1b1ab5d4163b/sold, https://alt.xyz/itm/f031157e-ead7-47bf-806e-5cd36c85a764/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $264
-- **PSA 9**: 4 sales, newest 2026-12-13 at $51
-- **PSA 8**: 1 sale, newest 2026-10-22 at $50
-- **BGS 9.5**: 1 sale, newest 2026-11-10 at $118
+- **PSA 10**: 16 sales, newest 2026-12-23 at $256
+- **PSA 9**: 15 sales, newest 2026-12-13 at $51
+- **PSA 8**: 15 sales, newest 2026-10-22 at $50
+- **PSA 7**: 2 sales, newest 2025-10-20 at $40
+- **CGC 10**: 4 sales, newest 2026-08-23 at $75
+- **CGC 9.5**: 1 sale, newest 2026-07-07 at $60
+- **CGC 9**: 2 sales, newest 2026-02-14 at $37
+- **CGC 8.5**: 1 sale, newest 2026-06-07 at $42
+- **CGC 8**: 2 sales, newest 2026-06-21 at $40
+- **BGS 9.5**: 6 sales, newest 2026-11-10 at $118
+- **BGS 8.5**: 2 sales, newest 2025-12-19 at $15
+- **CGC Pristine 10**: 1 sale, newest 2024-04-17 at $100
+- **PSA 2.5**: 1 sale, newest 2026-05-07 at $35
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Palkia Gx #165
 `palkia-gx-ultra-prism-165` · checked 2026-12-25 · https://alt.xyz/itm/9ff9d52f-f9c0-46cd-a726-d4f70ffe4d23/sold, https://alt.xyz/itm/ff98ee5f-6745-4416-851c-49d15fcdf6f6/sold
@@ -126915,12 +126924,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-12 at $50
 
 ## 2018 Pokémon Super Burst Impact Japanese Super Rare Lugia Gx #100
-`lugia-gx-japanese-super-burst-impact-100` · checked 2026-12-24 · https://alt.xyz/itm/051c5042-5e45-4dc4-9cf5-79e3084a3142/sold
+`lugia-gx-japanese-super-burst-impact-100` · checked 2026-12-25 · https://alt.xyz/itm/051c5042-5e45-4dc4-9cf5-79e3084a3142/sold, https://alt.xyz/itm/d326b325-5bdf-4457-b826-8463a69fc526/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-06 at $300
-- **PSA 9**: 4 sales, newest 2026-12-06 at $134
-- **CGC 10**: 1 sale, newest 2026-11-02 at $158
-- **CGC 9**: 1 sale, newest 2026-10-16 at $110
+- **PSA 10**: 14 sales, newest 2026-12-06 at $300
+- **PSA 9**: 15 sales, newest 2026-12-06 at $134
+- **PSA 8**: 12 sales, newest 2026-08-23 at $52
+- **PSA 7**: 2 sales, newest 2026-05-31 at $66
+- **PSA 6**: 3 sales, newest 2023-05-17 at $11
+- **CGC 10**: 15 sales, newest 2026-11-02 at $158
+- **CGC 9.5**: 5 sales, newest 2026-03-28 at $95
+- **CGC 9**: 7 sales, newest 2026-10-16 at $110
+- **CGC 8.5**: 1 sale, newest 2025-11-16 at $23
+- **BGS 9.5**: 2 sales, newest 2024-01-16 at $80
+- **BGS 9**: 1 sale, newest 2024-01-01 at $48
+- **CGC Pristine 10**: 11 sales, newest 2026-12-06 at $312
 
 ## 2018 Pokémon Thunderclap Spark Japanese Genesect Gx #41
 `genesect-gx-japanese-thunderclap-spark-41` · checked 2026-12-24 · https://alt.xyz/itm/f082c5fe-757d-45c7-aa58-e465eaa62029/sold
