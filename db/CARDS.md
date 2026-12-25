@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584374 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584457 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122068,13 +122068,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-12 at $59
 
 ## 2018 Celestial Storm English Blaziken Gx #153
-`blaziken-gx-celestial-storm-153` · checked 2026-12-24 · https://alt.xyz/itm/a58dda83-ad28-4f18-9f36-e980ef3c5477/sold
+`blaziken-gx-celestial-storm-153` · checked 2026-12-25 · https://alt.xyz/itm/a58dda83-ad28-4f18-9f36-e980ef3c5477/sold, https://alt.xyz/itm/9df9bff3-ddd2-4f2a-ae69-5dffe6655ae3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $610
-- **PSA 9**: 9 sales, newest 2026-11-21 at $152
-- **PSA 8**: 3 sales, newest 2026-12-04 at $238
+- **PSA 10**: 14 sales, newest 2026-12-20 at $610
+- **PSA 9**: 15 sales, newest 2026-11-21 at $152
+- **PSA 8**: 9 sales, newest 2026-12-04 at $238
+- **PSA 7**: 2 sales, newest 2026-05-26 at $42
+- **PSA 6**: 1 sale, newest 2026-02-09 at $21
+- **CGC 10**: 1 sale, newest 2026-03-01 at $51
+- **CGC 9.5**: 2 sales, newest 2026-05-18 at $220
+- **CGC 9**: 1 sale, newest 2026-08-31 at $42
+- **CGC 8.5**: 1 sale, newest 2025-08-02 at $21
 - **CGC 8**: 1 sale, newest 2026-11-09 at $75
-- **BGS 9**: 1 sale, newest 2026-12-14 at $59
+- **BGS 9**: 3 sales, newest 2026-12-14 at $59
+- **BGS 6.5**: 1 sale, newest 2026-08-10 at $30
+- **CGC 7.5**: 2 sales, newest 2026-09-24 at $90
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-09-03 at $525
+- **SGC 10**: 1 sale, newest 2025-02-26 at $52
 
 ## 2018 Celestial Storm English Holo Deoxys #67
 `deoxys-celestial-storm-holo-67` · checked 2026-12-24 · https://alt.xyz/itm/371a86c1-1c07-49c1-9117-582e67edf514/sold
@@ -125401,13 +125412,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-15 at $408
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Hyper Rare Latias/Latios Gx #114
-`latias-latios-gx-japanese-tag-bolt-114` · checked 2026-12-24 · https://alt.xyz/itm/dd6e36e2-2b18-4921-82bf-0b32d9d09b2e/sold
+`latias-latios-gx-japanese-tag-bolt-114` · checked 2026-12-25 · https://alt.xyz/itm/dd6e36e2-2b18-4921-82bf-0b32d9d09b2e/sold, https://alt.xyz/itm/7b0bf8d3-0b87-4eac-a36e-e8b42010df67/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-27 at $270
-- **PSA 9**: 5 sales, newest 2026-11-25 at $100
-- **CGC 10**: 1 sale, newest 2026-11-01 at $83
-- **CGC 9**: 1 sale, newest 2026-11-22 at $77
-- **BBlack Label 10**: 1 sale, newest 2026-12-06 at $1,775
+- **PSA 10**: 16 sales, newest 2026-11-27 at $270
+- **PSA 9**: 15 sales, newest 2026-11-25 at $100
+- **PSA 8**: 5 sales, newest 2023-05-24 at $46
+- **PSA 7**: 2 sales, newest 2026-08-10 at $36
+- **CGC 10**: 9 sales, newest 2026-11-01 at $83
+- **CGC 9**: 4 sales, newest 2026-11-22 at $77
+- **BGS 9.5**: 1 sale, newest 2021-10-11 at $150
+- **BGS 9**: 5 sales, newest 2025-10-21 at $65
+- **BGS Black Label 10**: 5 sales, newest 2026-12-06 at $1,775
+- **CGC 5**: 1 sale, newest 2026-06-01 at $100
+- **CGC Pristine 10**: 7 sales, newest 2026-11-14 at $300
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Hyper Rare Pikachu/Zekrom Gx #112
 `pikachu-zekrom-gx-japanese-tag-bolt-112` · checked 2026-12-24 · https://alt.xyz/itm/b52d8442-cd31-49d0-97d3-f80b7f59ad26/sold

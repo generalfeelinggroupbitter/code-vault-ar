@@ -14157,3 +14157,5 @@ raikou-lost-thunder-staff-prerelease-holo-sm150 | ONEREAD-DONE | 2026-12-25 | re
 magikarp-wailord-gx-japanese-tag-bolt-99 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 28 grades
 feraligatr-dragon-majesty-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
 rayquaza-gx-celestial-storm-109 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 33 grades
+latias-latios-gx-japanese-tag-bolt-114 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 23 grades
+blaziken-gx-celestial-storm-153 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 23 grades
