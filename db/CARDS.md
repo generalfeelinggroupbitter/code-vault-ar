@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 622846 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 622947 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133184,10 +133184,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-24 at $185
 
 ## 2019 Pokémon Sun and Moon Japanese Promo Champion's League 2020 Tokyo Mewtwo-Holo #405SMP
-`mewtwo-holo-japanese-promo-holo-405` · checked 2026-12-24 · https://alt.xyz/itm/578b00b6-d133-4727-a4d6-8ea8e4f81750/sold
+`mewtwo-holo-japanese-promo-holo-405` · checked 2026-12-25 · https://alt.xyz/itm/578b00b6-d133-4727-a4d6-8ea8e4f81750/sold, https://alt.xyz/itm/45157e6b-ccb6-4763-8a49-ed6db08dd2c8/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $674
-- **PSA 9**: 1 sale, newest 2026-10-02 at $211
+- **PSA 10**: 16 sales, newest 2026-11-29 at $674
+- **PSA 9**: 6 sales, newest 2026-10-02 at $211
+- **PSA 8**: 2 sales, newest 2026-08-04 at $150
 
 ## 2019 Pokémon Sun and Moon Limited Collection Master Battle Set Japanese Pikachu #400
 `pikachu-japanese-limited-collection-master-battle-set-400` · checked 2026-12-25 · https://alt.xyz/itm/8eeb01b0-3a4f-4235-95ba-b5b1b42e4d70/sold, https://alt.xyz/itm/b10d919b-7085-466d-b81e-c535e828b8b9/sold
@@ -134778,12 +134779,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2025-12-04 at $396
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Magikarp/Wailord Gx #183
-`magikarp-wailord-gx-team-up-183` · checked 2026-12-24 · https://alt.xyz/itm/df60d6c4-84bd-4979-92f1-5531cf819f13/sold
+`magikarp-wailord-gx-team-up-183` · checked 2026-12-25 · https://alt.xyz/itm/df60d6c4-84bd-4979-92f1-5531cf819f13/sold, https://alt.xyz/itm/6bc3c5e6-1672-474b-8e66-4b9cd16e485a/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $550
-- **PSA 9**: 7 sales, newest 2026-12-23 at $166
-- **CGC 10**: 1 sale, newest 2026-11-04 at $178
-- **CGC 9**: 2 sales, newest 2026-11-13 at $144
+- **PSA 9**: 16 sales, newest 2026-12-23 at $166
+- **PSA 8**: 16 sales, newest 2026-11-14 at $108
+- **PSA 7**: 7 sales, newest 2026-09-20 at $86
+- **PSA 4**: 1 sale, newest 2025-12-14 at $51
+- **PSA 1**: 1 sale, newest 2026-06-23 at $111
+- **CGC 10**: 5 sales, newest 2026-11-22 at $118
+- **CGC 9.5**: 2 sales, newest 2026-01-14 at $91
+- **CGC 9**: 12 sales, newest 2026-11-13 at $144
+- **CGC 8.5**: 13 sales, newest 2026-11-16 at $130
+- **CGC 8**: 4 sales, newest 2026-06-14 at $120
+- **BGS 10**: 2 sales, newest 2026-05-20 at $930
+- **BGS 9.5**: 2 sales, newest 2023-08-13 at $58
+- **BGS 9**: 1 sale, newest 2026-06-03 at $150
+- **BGS 8.5**: 1 sale, newest 2023-08-22 at $34
+- **BGS 7.5**: 1 sale, newest 2026-03-10 at $110
+- **CGC 6**: 1 sale, newest 2024-03-17 at $25
+- **CGC 7.5**: 1 sale, newest 2026-09-03 at $79
+- **CGC Authentic**: 2 sales, newest 2025-05-25 at $50
+- **CGC Pristine 10**: 2 sales, newest 2025-12-28 at $251
+- **SGC 6**: 1 sale, newest 2024-07-22 at $35
+- **SGC 9**: 2 sales, newest 2023-12-10 at $25
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Pikachu/Zekrom Gx #184
 `pikachu-zekrom-gx-team-up-184` · checked 2026-12-25 · https://alt.xyz/itm/b5bf29e7-e5c2-41bf-ae2f-a2a042495277/sold, https://alt.xyz/itm/2b79e569-04cb-4145-8374-7b3f8f07d42d/sold

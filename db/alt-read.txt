@@ -14852,3 +14852,5 @@ lorelei-misty-japanese-tag-team-gx-all-stars-191 | ONEREAD-DONE | 2026-12-25 | r
 darkrai-umbreon-gx-japanese-tag-team-starter-set-10 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 151 from Alt; pop 25 grades
 mega-sableye-tyranitar-gx-japanese-miracle-twins-54 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 181 from Alt; pop 27 grades
 mega-sableye-tyranitar-gx-japanese-miracle-twins-102 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 24 grades
+magikarp-wailord-gx-team-up-183 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 29 grades
+mewtwo-holo-japanese-promo-holo-405 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 6 grades
