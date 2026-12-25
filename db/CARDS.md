@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582026 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582094 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122874,11 +122874,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-18 at $75
 
 ## 2018 Pokémon Sm Black Star Promo Fall 2018 Collector Chest Zapdos #SM145
-`zapdos-star-promo-sm145` · checked 2026-12-24 · https://alt.xyz/itm/0ca59920-23d1-459e-8b59-c1c51d8317bd/sold
+`zapdos-star-promo-sm145` · checked 2026-12-25 · https://alt.xyz/itm/0ca59920-23d1-459e-8b59-c1c51d8317bd/sold, https://alt.xyz/itm/a9551bfa-f2a6-4abc-aed7-b866e594294e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $5,000
-- **PSA 9**: 1 sale, newest 2026-10-06 at $167
-- **CGC 8**: 1 sale, newest 2026-11-14 at $55
+- **PSA 10**: 15 sales, newest 2026-10-12 at $5,000
+- **PSA 9**: 15 sales, newest 2026-10-06 at $167
+- **PSA 8**: 9 sales, newest 2026-10-03 at $18
+- **PSA 7**: 5 sales, newest 2026-04-08 at $13
+- **PSA 6**: 5 sales, newest 2026-08-02 at $17
+- **PSA 3**: 1 sale, newest 2025-09-07 at $8
+- **CGC 8**: 3 sales, newest 2026-11-14 at $55
+- **CGC 7.5**: 1 sale, newest 2025-04-27 at $7
 
 ## 2018 Pokémon Sm Black Star Promo Forces of Nature Gx Premium Collection Thundurus Gx #SM133
 `thundurus-gx-star-promo-sm133` · checked 2026-12-24 · https://alt.xyz/itm/0934ee50-10f3-47f0-84f7-a12418db98eb/sold
@@ -123933,9 +123938,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-24 at $250
 
 ## 2018 Pokémon Sun and Moon Japanese Zekrom Sr Competition Zekrom Gx #239SMP
-`zekrom-gx-japanese-239` · checked 2026-12-24 · https://alt.xyz/itm/417da34b-1df2-475e-95a6-d47b92093081/sold
+`zekrom-gx-japanese-239` · checked 2026-12-25 · https://alt.xyz/itm/417da34b-1df2-475e-95a6-d47b92093081/sold, https://alt.xyz/itm/e532003b-c3d5-46f5-8de1-9af2c43246f0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $3,720
+- **PSA 10**: 15 sales, newest 2026-12-13 at $3,720
+- **PSA 9**: 4 sales, newest 2024-11-03 at $781
+- **BGS 9**: 1 sale, newest 2024-07-28 at $750
 
 ## 2018 Pokémon Sun and Moon Jolteon Gx Deluxe Starter Set Lightning Vaporeon #275SMP
 `vaporeon-jolteon-gx-deluxe-starter-set-lightning-275` · checked 2026-12-24 · https://alt.xyz/itm/d9d07dcc-4243-4464-bcbf-f90e2957997c/sold
