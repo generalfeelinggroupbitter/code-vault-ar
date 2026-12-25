@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586943 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586998 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123770,11 +123770,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-09 at $50
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Reshiram Gx #11
-`reshiram-gx-dragon-majesty-11` · checked 2026-12-24 · https://alt.xyz/itm/6470e366-2f44-499e-b4ed-43ea4b278e2c/sold
+`reshiram-gx-dragon-majesty-11` · checked 2026-12-25 · https://alt.xyz/itm/6470e366-2f44-499e-b4ed-43ea4b278e2c/sold, https://alt.xyz/itm/9a4a8e0c-5918-43cc-bd6d-21f7739a96c2/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-16 at $306
-- **PSA 9**: 4 sales, newest 2026-12-03 at $60
-- **CGC 10**: 1 sale, newest 2026-10-12 at $75
+- **PSA 10**: 13 sales, newest 2026-12-16 at $306
+- **PSA 9**: 15 sales, newest 2026-12-24 at $61
+- **CGC 10**: 5 sales, newest 2026-12-15 at $37
+- **CGC 9**: 2 sales, newest 2026-11-12 at $36
+- **CGC 8.5**: 1 sale, newest 2025-12-13 at $20
+- **CGC 8**: 1 sale, newest 2026-04-26 at $2
+- **BGS 9.5**: 1 sale, newest 2025-09-14 at $49
+- **BGS 6.5**: 1 sale, newest 2023-04-02 at $6
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Salamence Gx #44
 `salamence-gx-dragon-majesty-44` · checked 2026-12-24 · https://alt.xyz/itm/8efae053-7dd5-4170-952e-5d676d112da5/sold
@@ -123782,12 +123787,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-13 at $324
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Salamence Gx #73
-`salamence-gx-dragon-majesty-73` · checked 2026-12-24 · https://alt.xyz/itm/3b5fcd51-dbd6-4da8-8309-4bf139d8afd6/sold
+`salamence-gx-dragon-majesty-73` · checked 2026-12-25 · https://alt.xyz/itm/3b5fcd51-dbd6-4da8-8309-4bf139d8afd6/sold, https://alt.xyz/itm/6be15eb6-3df0-48a0-934f-42121a56ab2a/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-20 at $690
-- **PSA 9**: 10 sales, newest 2026-12-03 at $84
-- **PSA 8**: 7 sales, newest 2026-11-27 at $58
-- **CGC 8.5**: 1 sale, newest 2026-11-04 at $75
+- **PSA 10**: 16 sales, newest 2026-12-23 at $660
+- **PSA 9**: 14 sales, newest 2026-12-03 at $84
+- **PSA 8**: 14 sales, newest 2026-11-27 at $58
+- **CGC 10**: 5 sales, newest 2026-08-18 at $69
+- **CGC 9**: 10 sales, newest 2026-09-21 at $42
+- **CGC 8.5**: 4 sales, newest 2026-11-04 at $75
+- **CGC 8**: 1 sale, newest 2026-03-28 at $50
+- **BGS 9.5**: 1 sale, newest 2025-08-14 at $153
+- **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $420
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Secret Rare Altaria Gx #72
 `altaria-gx-dragon-majesty-72` · checked 2026-12-24 · https://alt.xyz/itm/8b0d5fcf-1a20-4c88-b640-2c2e4436ce88/sold
