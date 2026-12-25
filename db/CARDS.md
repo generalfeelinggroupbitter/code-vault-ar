@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602383 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122923,9 +122923,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-04-08 at $57
 
 ## 2018 Pokémon Dragon Storm Japanese White Kyurem Gx #35
-`white-kyurem-gx-japanese-dragon-storm-35` · checked 2026-12-24 · https://alt.xyz/itm/b12a5cf5-bfb4-49d6-8440-f1aef412910d/sold
+`white-kyurem-gx-japanese-dragon-storm-35` · checked 2026-12-25 · https://alt.xyz/itm/b12a5cf5-bfb4-49d6-8440-f1aef412910d/sold, https://alt.xyz/itm/bc16e3ba-56da-4bd9-9da1-a6d837fd403a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $80
+- **PSA 10**: 16 sales, newest 2026-12-12 at $80
+- **PSA 9**: 9 sales, newest 2026-07-17 at $30
+- **PSA 8**: 1 sale, newest 2023-12-17 at $12
+- **CGC 10**: 13 sales, newest 2026-11-20 at $22
+- **CGC 9.5**: 1 sale, newest 2024-06-09 at $6
+- **CGC Pristine 10**: 10 sales, newest 2026-12-09 at $35
 
 ## 2018 Pokémon Dragon Storm Japanese White Kyurem Gx #57
 `white-kyurem-gx-japanese-dragon-storm-57` · checked 2026-12-25 · https://alt.xyz/itm/1338c737-a763-415b-8bee-290a8bfeec64/sold, https://alt.xyz/itm/a86c8159-9512-4c0b-be50-60afa6b13901/sold
@@ -123344,9 +123349,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-05 at $155
 
 ## 2018 Pokémon Japanese Sun & Moon Super-Burst Impact Slowking #25
-`slowking-japanese-super-burst-impact-25` · checked 2026-12-24 · https://alt.xyz/itm/0eb81053-130c-456b-a464-b06ac6e535df/sold
+`slowking-japanese-super-burst-impact-25` · checked 2026-12-25 · https://alt.xyz/itm/0eb81053-130c-456b-a464-b06ac6e535df/sold, https://alt.xyz/itm/3c238b4a-33a9-42bd-8500-3b0e82f739e2/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-17 at $84
+- **PSA 10**: 15 sales, newest 2026-11-17 at $84
+- **PSA 9**: 3 sales, newest 2026-08-08 at $21
+- **PSA 8**: 1 sale, newest 2026-03-09 at $25
+- **PSA 7**: 1 sale, newest 2025-09-23 at $17
 
 ## 2018 Pokémon Japanese Sun & Moon Ultra Shiny Gx Cubone #53
 `cubone-japanese-ultra-shiny-gx-53` · checked 2026-12-25 · https://alt.xyz/itm/64b4fa39-ead6-4ec4-be72-c28530f85a91/sold, https://alt.xyz/itm/e901528d-fb18-4ead-bf90-739935367735/sold
