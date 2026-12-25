@@ -15154,3 +15154,5 @@ dragonite-gx-japanese-miracle-twin-103 | ONEREAD-DONE | 2026-12-26 | replaced 5 
 hydreigon-c-sword-shield-star-celebrations-prime-collection-promo-swsh138 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 9 grades
 cynthia-japanese-sword-shield-promo-155 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 7 grades
 reshiram-zekrom-gx-japanese-dream-league-36 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 29 grades
+volcanion-unbroken-bonds-holo-25 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
+entei-star-promo-prerelease-sm219 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades

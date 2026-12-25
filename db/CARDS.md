@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642798 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642878 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131260,9 +131260,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-04-07 at $200
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Cosmic Eclipse Prerelease Entei #SM219
-`entei-star-promo-prerelease-sm219` · checked 2026-12-24 · https://alt.xyz/itm/bc5c311a-b416-44cb-b968-e46ed046e0f7/sold
+`entei-star-promo-prerelease-sm219` · checked 2026-12-26 · https://alt.xyz/itm/bc5c311a-b416-44cb-b968-e46ed046e0f7/sold, https://alt.xyz/itm/56ec2fee-aef9-4ad4-af9c-437f32f58738/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-05 at $163
+- **PSA 10**: 3 sales, newest 2025-07-01 at $197
+- **PSA 9**: 16 sales, newest 2026-12-17 at $103
+- **PSA 8**: 11 sales, newest 2026-11-29 at $38
+- **PSA 7**: 1 sale, newest 2024-12-18 at $12
+- **CGC 10**: 1 sale, newest 2025-04-15 at $150
+- **CGC 9**: 3 sales, newest 2026-12-17 at $69
+- **CGC 8.5**: 3 sales, newest 2026-07-12 at $29
+- **CGC 8**: 3 sales, newest 2026-10-04 at $19
+- **BGS 9**: 1 sale, newest 2026-04-02 at $84
+- **CGC 7.5**: 2 sales, newest 2026-10-04 at $17
+- **PSA Authentic**: 1 sale, newest 2026-06-28 at $610
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Cosmic Eclipse Prerelease Staff Entei #SM219
 `entei-star-promo-staff-prerelease-sm219` · checked 2026-12-25 · https://alt.xyz/itm/2a7035e9-10e1-429f-8cac-e4dbf74fd2ff/sold, https://alt.xyz/itm/a0da6ee9-42cf-47eb-9cb5-a5b0cc15d5a9/sold
@@ -137526,9 +137536,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2024-08-14 at $3
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Holo Volcanion #25
-`volcanion-unbroken-bonds-holo-25` · checked 2026-12-24 · https://alt.xyz/itm/8efc0d3d-cf03-4bf8-8283-6f2eadc8199d/sold
+`volcanion-unbroken-bonds-holo-25` · checked 2026-12-26 · https://alt.xyz/itm/8efc0d3d-cf03-4bf8-8283-6f2eadc8199d/sold, https://alt.xyz/itm/fb652863-6b34-4e78-8b88-2d8c221a4749/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $167
+- **PSA 10**: 16 sales, newest 2026-12-17 at $167
+- **PSA 9**: 16 sales, newest 2025-04-03 at $10
+- **CGC 10**: 3 sales, newest 2026-11-08 at $22
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $8
+- **CGC 9**: 1 sale, newest 2026-10-18 at $8
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $8
+- **BGS 9.5**: 1 sale, newest 2022-12-25 at $11
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Honchkrow Gx #202
 `honchkrow-gx-unbroken-bonds-202` · checked 2026-12-25 · https://alt.xyz/itm/fb48bbfa-7414-41d0-9634-dd4912201c46/sold, https://alt.xyz/itm/ac5c71f9-5bdc-43cb-ae28-5c5f97be689c/sold
