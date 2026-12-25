@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596233 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596303 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127648,9 +127648,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-10-31 at $590
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Reverse Foil Lucario #56
-`lucario-ultra-shiny-gx-reverse-holo-56` · checked 2026-12-24 · https://alt.xyz/itm/c15d9c9c-619c-463f-99ec-5592975d682b/sold
+`lucario-ultra-shiny-gx-reverse-holo-56` · checked 2026-12-25 · https://alt.xyz/itm/c15d9c9c-619c-463f-99ec-5592975d682b/sold, https://alt.xyz/itm/17b362f5-3aa5-4225-9af0-54b841701777/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $211
+- **PSA 10**: 10 sales, newest 2026-11-18 at $211
+- **PSA 9**: 1 sale, newest 2026-08-16 at $45
+- **CGC 10**: 2 sales, newest 2026-09-06 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-03-01 at $37
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Reverse Holo Venusaur #3
 `venusaur-ultra-shiny-gx-reverse-holo-3` · checked 2026-12-25 · https://alt.xyz/itm/d3f0fc66-65e4-44ee-9f0e-43b931fe5166/sold, https://alt.xyz/itm/f6ed1a48-eade-4e5d-8b3f-514f66334c4a/sold
@@ -127767,10 +127770,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-06 at $56
 
 ## 2018 Pokémon Ultra Shiny Gx Shaymin #6
-`shaymin-ultra-shiny-gx-6` · checked 2026-12-24 · https://alt.xyz/itm/f63ef072-ac4b-4e47-86c4-3b55c086be7a/sold
+`shaymin-ultra-shiny-gx-6` · checked 2026-12-25 · https://alt.xyz/itm/f63ef072-ac4b-4e47-86c4-3b55c086be7a/sold, https://alt.xyz/itm/73dd6c60-1e99-402a-88ec-f1f7391371b5/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-14 at $211
-- **CGC 10**: 1 sale, newest 2026-10-14 at $75
+- **PSA 10**: 14 sales, newest 2026-12-14 at $211
+- **PSA 9**: 9 sales, newest 2026-10-11 at $45
+- **CGC 10**: 15 sales, newest 2026-10-16 at $35
+- **CGC 9.5**: 1 sale, newest 2025-08-10 at $10
+- **CGC 9**: 3 sales, newest 2026-09-06 at $8
+- **CGC 8.5**: 3 sales, newest 2026-09-11 at $25
+- **CGC 8**: 1 sale, newest 2026-05-17 at $7
+- **BGS 9.5**: 1 sale, newest 2026-03-29 at $10
+- **CGC 5.5**: 1 sale, newest 2026-05-31 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-10-05 at $95
 
 ## 2018 Pokémon World Championship Promo Dragones Y Sombras Rayquaza Gx #109
 `rayquaza-gx-world-championship-promo-109` · checked 2026-12-25 · https://alt.xyz/itm/1551d6f8-79e4-4ffa-8219-a4720a1c69db/sold, https://alt.xyz/itm/2d6b3e83-2f10-4789-a012-fb8c081cf1ea/sold
