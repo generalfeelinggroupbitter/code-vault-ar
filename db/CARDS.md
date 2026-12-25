@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596804 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596872 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124193,10 +124193,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-06 at $68
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Japanese Zapdos #003
-`zapdos-japanese-dark-order-expansion-3` · checked 2026-12-24 · https://alt.xyz/itm/74dac733-2762-4326-b5f7-50086271239f/sold
+`zapdos-japanese-dark-order-expansion-3` · checked 2026-12-25 · https://alt.xyz/itm/74dac733-2762-4326-b5f7-50086271239f/sold, https://alt.xyz/itm/7dcb6a4a-4ee2-4f9c-b30d-4768a60fb5d6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $200
+- **PSA 10**: 12 sales, newest 2026-11-02 at $200
+- **PSA 9**: 2 sales, newest 2023-08-23 at $4
+- **CGC 10**: 9 sales, newest 2026-12-10 at $14
+- **CGC 9**: 1 sale, newest 2024-12-05 at $8
 - **BGS 10**: 1 sale, newest 2026-10-06 at $67
+- **CGC Pristine 10**: 13 sales, newest 2026-10-25 at $17
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Zoroark Gx #26
 `zoroark-gx-dark-order-expansion-26` · checked 2026-12-24 · https://alt.xyz/itm/de355f0f-d49e-4944-9587-6ca76801987d/sold
@@ -125132,9 +125136,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2024-07-28 at $750
 
 ## 2018 Pokémon Sun and Moon Jolteon Gx Deluxe Starter Set Lightning Vaporeon #275SMP
-`vaporeon-jolteon-gx-deluxe-starter-set-lightning-275` · checked 2026-12-24 · https://alt.xyz/itm/d9d07dcc-4243-4464-bcbf-f90e2957997c/sold
+`vaporeon-jolteon-gx-deluxe-starter-set-lightning-275` · checked 2026-12-25 · https://alt.xyz/itm/d9d07dcc-4243-4464-bcbf-f90e2957997c/sold, https://alt.xyz/itm/79b12291-67c8-4a56-81fb-8a48f89a6f5f/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-24 at $199
+- **PSA 10**: 16 sales, newest 2026-11-24 at $199
+- **PSA 9**: 11 sales, newest 2026-06-12 at $19
+- **PSA 8**: 1 sale, newest 2023-01-15 at $11
+- **CGC 10**: 5 sales, newest 2026-09-06 at $13
+- **CGC 9**: 1 sale, newest 2026-05-17 at $10
+- **CGC 8.5**: 1 sale, newest 2026-06-29 at $2
+- **CGC 7.5**: 1 sale, newest 2026-05-17 at $7
+- **CGC Pristine 10**: 4 sales, newest 2026-07-26 at $31
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Alolan Ninetales Gx #205
 `alolan-ninetales-gx-lost-thunder-205` · checked 2026-12-25 · https://alt.xyz/itm/e730b01d-7aef-4363-b442-dfd2b495808e/sold, https://alt.xyz/itm/667510b1-a841-4de0-8602-2994be4a9119/sold
