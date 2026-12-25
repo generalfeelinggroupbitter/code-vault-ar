@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583829 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583955 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124045,14 +124045,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2025-02-13 at $143
 
 ## 2018 Pokémon Sun and Moon Japanese Ultra Shiny Gx Charizard Gx #209
-`charizard-gx-japanese-209` · checked 2026-12-24 · https://alt.xyz/itm/a54a3494-c9b6-4faf-abf6-d6bcbca24fa9/sold
+`charizard-gx-japanese-209` · checked 2026-12-25 · https://alt.xyz/itm/a54a3494-c9b6-4faf-abf6-d6bcbca24fa9/sold, https://alt.xyz/itm/5fdb64f5-91ad-4d85-b6ba-3eb475000637/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-21 at $1,375
-- **PSA 9**: 5 sales, newest 2026-12-06 at $434
-- **PSA 8**: 1 sale, newest 2026-12-06 at $258
-- **CGC 10**: 1 sale, newest 2026-12-13 at $660
-- **BGS 10**: 1 sale, newest 2026-11-22 at $1,350
-- **BGS 9**: 1 sale, newest 2026-11-22 at $675
+- **PSA 10**: 13 sales, newest 2026-12-21 at $1,375
+- **PSA 9**: 12 sales, newest 2026-12-06 at $434
+- **PSA 8**: 11 sales, newest 2026-12-06 at $258
+- **PSA 7**: 2 sales, newest 2021-09-25 at $230
+- **PSA 6**: 4 sales, newest 2022-10-20 at $226
+- **PSA 5**: 2 sales, newest 2024-06-12 at $70
+- **PSA 1**: 1 sale, newest 2025-01-02 at $95
+- **CGC 10**: 6 sales, newest 2026-12-13 at $660
+- **CGC 9.5**: 2 sales, newest 2025-03-23 at $350
+- **CGC 9**: 4 sales, newest 2025-03-23 at $335
+- **BGS 10**: 12 sales, newest 2026-11-22 at $1,350
+- **BGS 9.5**: 12 sales, newest 2026-04-19 at $873
+- **BGS 9**: 10 sales, newest 2026-11-22 at $675
+- **BGS 8.5**: 5 sales, newest 2026-07-26 at $301
+- **BGS Black Label 10**: 2 sales, newest 2026-08-09 at $7,930
+- **CGC Pristine 10**: 3 sales, newest 2026-11-14 at $1,525
+- **TAG**: 1 sale, newest 2026-07-02 at $408
 
 ## 2018 Pokémon Sun and Moon Japanese Ultra Shiny Gx Zekrom #37
 `zekrom-japanese-37` · checked 2026-12-24 · https://alt.xyz/itm/6a4ff6e3-9f18-42f1-85a1-6994075cdca9/sold
@@ -124729,11 +124740,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-01 at $510
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Special Box Yokohama's Pikachu #280SMP
-`yokohamas-pikachu-japanese-promo-280` · checked 2026-12-24 · https://alt.xyz/itm/cc74ffdd-8f4b-4448-8932-b9282eeaf3c4/sold
+`yokohamas-pikachu-japanese-promo-280` · checked 2026-12-25 · https://alt.xyz/itm/cc74ffdd-8f4b-4448-8932-b9282eeaf3c4/sold, https://alt.xyz/itm/31c52f54-39f9-4129-9ded-95f06ee6fc4c/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-20 at $1,700
-- **PSA 9**: 1 sale, newest 2026-10-11 at $860
-- **PSA 6**: 1 sale, newest 2026-11-22 at $660
+- **PSA 10**: 14 sales, newest 2026-12-20 at $1,700
+- **PSA 9**: 16 sales, newest 2026-10-11 at $860
+- **PSA 8**: 1 sale, newest 2025-04-27 at $132
+- **PSA 7**: 1 sale, newest 2026-08-08 at $700
+- **PSA 6**: 4 sales, newest 2026-11-22 at $660
+- **PSA 5**: 1 sale, newest 2023-02-12 at $119
+- **CGC 10**: 5 sales, newest 2026-04-27 at $1,125
+- **CGC 9**: 2 sales, newest 2025-08-17 at $450
+- **CGC 8.5**: 1 sale, newest 2024-12-13 at $220
+- **BGS 10**: 3 sales, newest 2026-09-06 at $1,800
+- **BGS 9.5**: 4 sales, newest 2025-10-12 at $776
+- **BGS 9**: 1 sale, newest 2024-11-25 at $186
+- **BGS 7**: 1 sale, newest 2025-02-05 at $90
+- **CGC 7.5**: 2 sales, newest 2025-02-27 at $170
+- **CGC Pristine 10**: 5 sales, newest 2026-10-01 at $1,900
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Special Box Yokohama's Pikachu #281SMP
 `yokohamas-pikachu-japanese-promo-281` · checked 2026-12-24 · https://alt.xyz/itm/70b19ebc-1f36-41ed-a59d-b588e475bc58/sold
