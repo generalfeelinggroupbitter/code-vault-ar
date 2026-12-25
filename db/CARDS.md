@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599903 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600024 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123537,9 +123537,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-07-26 at $300
 
 ## 2018 Pokémon Starter Set Japanese Eevee Gx #019
-`eevee-gx-japanese-starter-set-19` · checked 2026-12-24 · https://alt.xyz/itm/12e7215d-1a94-4e02-8e46-7b8ef8782ec7/sold
+`eevee-gx-japanese-starter-set-19` · checked 2026-12-25 · https://alt.xyz/itm/12e7215d-1a94-4e02-8e46-7b8ef8782ec7/sold, https://alt.xyz/itm/3b0f9fbb-2e35-4d8d-90d7-c71792c531d6/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-15 at $65
+- **PSA 10**: 16 sales, newest 2026-12-24 at $75
+- **PSA 9**: 16 sales, newest 2026-12-19 at $18
+- **PSA 8**: 2 sales, newest 2026-12-10 at $29
+- **PSA 5**: 1 sale, newest 2026-12-12 at $13
+- **CGC 10**: 16 sales, newest 2026-12-18 at $19
+- **CGC 9.5**: 4 sales, newest 2026-10-14 at $27
+- **CGC 9**: 1 sale, newest 2026-11-01 at $11
+- **CGC 8.5**: 1 sale, newest 2025-02-16 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $28
 
 ## 2018 Pokémon Sun & Moon Celestial Storm Cosmos Toys R US Treecko-Reverse #8
 `treecko-reverse-celestial-storm-cosmos-reverse-holo-8` · checked 2026-12-25 · https://alt.xyz/itm/7673ede6-b03d-4c63-9172-5e69c321d779/sold, https://alt.xyz/itm/b0511c90-edb0-4ed3-9a83-826ec5598f70/sold
@@ -124646,10 +124654,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-18 at $50
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Alolan Ninetales Gx #053
-`alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-53` · checked 2026-12-24 · https://alt.xyz/itm/2f8ccbc6-292d-436b-8e56-90791fa8b033/sold
+`alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-53` · checked 2026-12-25 · https://alt.xyz/itm/2f8ccbc6-292d-436b-8e56-90791fa8b033/sold, https://alt.xyz/itm/32dce545-6419-4f00-bec6-24a246d91db9/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $128
-- **CGC 10**: 1 sale, newest 2026-10-12 at $50
+- **PSA 10**: 16 sales, newest 2026-10-28 at $128
+- **PSA 9**: 16 sales, newest 2026-04-14 at $28
+- **PSA 8**: 2 sales, newest 2024-03-18 at $9
+- **CGC 10**: 10 sales, newest 2026-10-12 at $50
+- **CGC 9.5**: 1 sale, newest 2024-07-07 at $17
+- **CGC 9**: 3 sales, newest 2026-07-19 at $8
+- **CGC 8.5**: 1 sale, newest 2026-07-26 at $16
+- **CGC 8**: 1 sale, newest 2026-08-04 at $25
+- **CGC Pristine 10**: 11 sales, newest 2026-11-04 at $110
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Alolan Ninetales Gx #059
 `alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-59` · checked 2026-12-25 · https://alt.xyz/itm/e7a8165e-c666-44e4-9208-891447fefb40/sold, https://alt.xyz/itm/63548e66-0572-4262-94d6-cb539a073ea9/sold
