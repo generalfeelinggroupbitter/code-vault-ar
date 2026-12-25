@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632283 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 632579 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133519,10 +133519,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $150
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Charizard Gx #9
-`charizard-gx-hidden-fates-9` · checked 2026-12-24 · https://alt.xyz/itm/3018476e-cd2e-4e92-af03-98f063c94db7/sold
+`charizard-gx-hidden-fates-9` · checked 2026-12-25 · https://alt.xyz/itm/3018476e-cd2e-4e92-af03-98f063c94db7/sold, https://alt.xyz/itm/4e77e630-5d54-4bca-97d5-dd79a088d04c/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-14 at $165
-- **BGS 9.5**: 1 sale, newest 2026-10-08 at $330
+- **PSA 10**: 16 sales, newest 2026-12-22 at $110
+- **PSA 9**: 15 sales, newest 2026-12-21 at $38
+- **PSA 8**: 16 sales, newest 2026-12-24 at $39
+- **PSA 7**: 15 sales, newest 2026-11-01 at $10
+- **PSA 6**: 16 sales, newest 2026-11-23 at $8
+- **PSA 5**: 15 sales, newest 2026-06-20 at $25
+- **PSA 4**: 4 sales, newest 2026-11-22 at $45
+- **PSA 3**: 2 sales, newest 2026-08-02 at $16
+- **CGC 10**: 16 sales, newest 2026-12-19 at $32
+- **CGC 9.5**: 15 sales, newest 2026-10-19 at $33
+- **CGC 9**: 16 sales, newest 2026-12-23 at $21
+- **CGC 8.5**: 15 sales, newest 2026-11-27 at $15
+- **CGC 8**: 8 sales, newest 2026-12-23 at $10
+- **BGS 10**: 15 sales, newest 2026-06-19 at $150
+- **BGS 9.5**: 15 sales, newest 2026-11-10 at $95
+- **BGS 9**: 16 sales, newest 2026-11-14 at $21
+- **BGS 8.5**: 9 sales, newest 2026-07-20 at $20
+- **BGS 8**: 2 sales, newest 2023-06-25 at $14
+- **BGS 6**: 1 sale, newest 2023-04-03 at $6
+- **BGS Authentic**: 1 sale, newest 2025-05-27 at $20
+- **CGC 3.5**: 2 sales, newest 2025-07-18 at $12
+- **CGC 5.5**: 1 sale, newest 2025-07-07 at $7
+- **CGC 6**: 1 sale, newest 2026-05-03 at $8
+- **CGC 7.5**: 4 sales, newest 2026-11-08 at $7
+- **CGC Authentic**: 1 sale, newest 2026-02-13 at $15
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $77
+- **PSA 8.5**: 1 sale, newest 2021-06-07 at $45
+- **PSA Authentic**: 1 sale, newest 2024-05-14 at $7
+- **SGC 10**: 3 sales, newest 2023-06-27 at $31
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Elite Trainer Box Articuno/Moltres/Zapdos Gx #SM210
 `articuno-moltres-zapdos-gx-hidden-fates-elite-trainer-box-sm210` · checked 2026-12-24 · https://alt.xyz/itm/08661a51-d056-41cb-83fc-4837889afe98/sold
@@ -136221,9 +136248,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $113
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Honchkrow Gx #223
-`honchkrow-gx-unbroken-bonds-223` · checked 2026-12-24 · https://alt.xyz/itm/534191ca-37a6-42de-b4ce-d1a82f8797f9/sold
+`honchkrow-gx-unbroken-bonds-223` · checked 2026-12-25 · https://alt.xyz/itm/534191ca-37a6-42de-b4ce-d1a82f8797f9/sold, https://alt.xyz/itm/76f80dc8-574e-4ca4-b087-b6404f280df3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-05 at $325
+- **PSA 10**: 16 sales, newest 2026-12-05 at $325
+- **PSA 9**: 15 sales, newest 2026-12-07 at $26
+- **PSA 8**: 10 sales, newest 2024-10-18 at $11
+- **PSA 7**: 2 sales, newest 2024-12-06 at $13
+- **PSA 6**: 1 sale, newest 2026-02-02 at $8
+- **CGC 10**: 3 sales, newest 2025-03-30 at $14
+- **CGC 6.5**: 2 sales, newest 2024-12-12 at $6
+- **CGC 7.5**: 1 sale, newest 2026-12-21 at $21
+- **CGC Authentic**: 1 sale, newest 2026-12-13 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-10-29 at $150
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Lucario/Melmetal Gx #120
 `lucario-melmetal-gx-unbroken-bonds-120` · checked 2026-12-24 · https://alt.xyz/itm/3ce88b5e-dd3c-49e2-85d4-039fab542e17/sold

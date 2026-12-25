@@ -14999,3 +14999,5 @@ giratina-unified-minds-reverse-holo-86 | ONEREAD-DONE | 2026-12-25 | replaced 4 
 mew-japanese-card-game-family-card-game-26 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 20 grades
 psyduck-gx-slowpoke-japanese-miracle-twin-sm11-95 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
 machamp-marshadow-gx-unbroken-bonds-198 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 27 grades
+honchkrow-gx-unbroken-bonds-223 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 22 grades
+charizard-gx-hidden-fates-9 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 258 from Alt; pop 41 grades
