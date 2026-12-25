@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 613601 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 613807 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131947,9 +131947,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-12 at $210
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Charizard #5
-`charizard-detective-pikachu-holo-5` · checked 2026-12-24 · https://alt.xyz/itm/4f3d4fb1-53f5-4f09-bc8f-1acd6944ba0b/sold
+`charizard-detective-pikachu-holo-5` · checked 2026-12-25 · https://alt.xyz/itm/4f3d4fb1-53f5-4f09-bc8f-1acd6944ba0b/sold, https://alt.xyz/itm/7ae19b00-67ed-453b-a915-05e4c1fb1e3a/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $660
+- **PSA 9**: 12 sales, newest 2026-12-18 at $49
+- **PSA 8**: 14 sales, newest 2026-12-20 at $36
+- **PSA 7**: 16 sales, newest 2026-11-29 at $66
+- **PSA 6**: 8 sales, newest 2026-10-31 at $20
+- **PSA 5**: 10 sales, newest 2026-09-07 at $23
+- **PSA 4**: 1 sale, newest 2026-08-07 at $21
+- **CGC 10**: 13 sales, newest 2026-09-02 at $150
+- **CGC 9.5**: 5 sales, newest 2026-11-10 at $73
+- **CGC 9**: 16 sales, newest 2026-12-13 at $16
+- **CGC 8.5**: 12 sales, newest 2026-12-23 at $25
+- **CGC 8**: 5 sales, newest 2025-12-13 at $15
+- **CGC 7**: 1 sale, newest 2025-03-30 at $10
+- **BGS 9.5**: 1 sale, newest 2021-06-10 at $50
+- **BGS 9**: 9 sales, newest 2026-07-02 at $16
+- **BGS 8.5**: 3 sales, newest 2025-09-11 at $15
+- **CGC 5**: 2 sales, newest 2025-06-20 at $8
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $7
+- **CGC 6.5**: 2 sales, newest 2026-12-20 at $7
+- **CGC 7.5**: 2 sales, newest 2026-06-11 at $9
+- **CGC Authentic**: 3 sales, newest 2026-08-04 at $22
+- **PSA 8.5**: 2 sales, newest 2024-07-15 at $20
+- **SGC 10**: 1 sale, newest 2022-01-09 at $50
+- **SGC 5**: 1 sale, newest 2024-01-02 at $8
+- **SGC 8.5**: 1 sale, newest 2022-09-26 at $18
+- **SGC 9**: 2 sales, newest 2024-08-03 at $15
+- **SGC 9.5**: 1 sale, newest 2023-07-07 at $10
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Charmander #4
 `charmander-detective-pikachu-holo-4` · checked 2026-12-24 · https://alt.xyz/itm/953009d3-416b-409f-87b9-bfe55970c530/sold
@@ -133402,10 +133428,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-18 at $174
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Tapu Koko #51
-`tapu-koko-team-up-holo-51` · checked 2026-12-24 · https://alt.xyz/itm/71e612ca-350b-499f-b1bf-c306a6e51400/sold
+`tapu-koko-team-up-holo-51` · checked 2026-12-25 · https://alt.xyz/itm/71e612ca-350b-499f-b1bf-c306a6e51400/sold, https://alt.xyz/itm/d863498c-f5d1-4f17-bfb6-0747ebe9e4d3/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-03 at $1,100
-- **CGC 10**: 3 sales, newest 2026-11-30 at $175
+- **PSA 10**: 14 sales, newest 2026-12-03 at $1,100
+- **PSA 9**: 16 sales, newest 2026-12-22 at $32
+- **PSA 8**: 15 sales, newest 2026-12-19 at $31
+- **PSA 7**: 3 sales, newest 2026-10-09 at $25
+- **PSA 6**: 2 sales, newest 2024-08-06 at $9
+- **PSA 5**: 1 sale, newest 2023-08-04 at $4
+- **CGC 10**: 12 sales, newest 2026-12-13 at $74
+- **CGC 9.5**: 2 sales, newest 2026-10-18 at $13
+- **CGC 9**: 2 sales, newest 2026-02-14 at $15
+- **CGC 8.5**: 5 sales, newest 2026-12-13 at $7
+- **PSA 8.5**: 1 sale, newest 2026-10-07 at $36
 
 ## 2019 Pokémon Sun and Moon Team Up Hoopa Gx #187
 `hoopa-gx-team-up-187` · checked 2026-12-24 · https://alt.xyz/itm/5d990aa3-ffd8-49c2-8878-e8bcf45a8783/sold
