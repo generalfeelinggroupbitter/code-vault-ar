@@ -15170,3 +15170,5 @@ gengar-japanese-sword-shield-sword-25 | ONEREAD-DONE | 2026-12-26 | replaced 3 s
 mew-japanese-tag-team-gx-all-stars-holo-55 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 24 grades
 magikarp-japanese-14 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
 blastoise-gx-japanese-full-metal-wall-57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 22 grades
+emmet-ingo-team-up-176 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
+charizard-gx-japanese-detective-pikachu-7 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 26 grades

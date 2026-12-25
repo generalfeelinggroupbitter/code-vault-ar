@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 643875 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 644049 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133684,9 +133684,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-03-28 at $11
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Charizard Gx #7
-`charizard-gx-japanese-detective-pikachu-7` · checked 2026-12-24 · https://alt.xyz/itm/3b6a5bb5-5953-421a-8d06-c1b5a7475898/sold
+`charizard-gx-japanese-detective-pikachu-7` · checked 2026-12-26 · https://alt.xyz/itm/3b6a5bb5-5953-421a-8d06-c1b5a7475898/sold, https://alt.xyz/itm/f9befbc4-8d1c-4b4e-95d7-927901d83006/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $145
+- **PSA 10**: 16 sales, newest 2026-12-23 at $75
+- **PSA 9**: 15 sales, newest 2026-12-19 at $45
+- **PSA 8**: 15 sales, newest 2026-12-21 at $26
+- **PSA 7**: 9 sales, newest 2026-03-31 at $16
+- **PSA 6**: 1 sale, newest 2026-08-14 at $21
+- **PSA 5**: 1 sale, newest 2023-07-14 at $7
+- **CGC 10**: 16 sales, newest 2026-12-13 at $34
+- **CGC 9.5**: 8 sales, newest 2026-03-01 at $19
+- **CGC 9**: 15 sales, newest 2026-12-06 at $14
+- **CGC 8.5**: 3 sales, newest 2026-01-11 at $15
+- **CGC 8**: 1 sale, newest 2026-11-28 at $26
+- **CGC 7**: 1 sale, newest 2025-01-25 at $10
+- **BGS 10**: 4 sales, newest 2026-06-19 at $180
+- **BGS 9.5**: 5 sales, newest 2026-07-19 at $37
+- **CGC 7.5**: 2 sales, newest 2026-02-28 at $19
+- **CGC Authentic**: 4 sales, newest 2026-10-18 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $74
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Detective Yoshida #25
 `detective-yoshida-japanese-pikachu-25` · checked 2026-12-25 · https://alt.xyz/itm/d4a470be-e062-469f-9837-02b7e022f513/sold, https://alt.xyz/itm/ba7fc54e-0114-4bb9-b313-e05c20dfd67c/sold
@@ -136524,9 +136540,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-09-14 at $33
 
 ## 2019 Pokémon Sun and Moon Team Up Emmet/Ingo #176
-`emmet-ingo-team-up-176` · checked 2026-12-24 · https://alt.xyz/itm/30631ab8-e05b-4f6c-9499-9f0d5d903ef8/sold
+`emmet-ingo-team-up-176` · checked 2026-12-26 · https://alt.xyz/itm/30631ab8-e05b-4f6c-9499-9f0d5d903ef8/sold, https://alt.xyz/itm/9b8de28d-c4e1-4785-8001-4f1cf9a96069/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $145
+- **PSA 10**: 16 sales, newest 2026-12-13 at $145
+- **PSA 9**: 16 sales, newest 2026-10-28 at $70
+- **PSA 8**: 4 sales, newest 2026-05-27 at $16
+- **CGC 10**: 6 sales, newest 2026-07-11 at $31
+- **CGC 9.5**: 1 sale, newest 2023-10-26 at $30
+- **CGC 9**: 2 sales, newest 2026-08-09 at $22
+- **CGC 8.5**: 1 sale, newest 2024-05-11 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-01-12 at $105
 
 ## 2019 Pokémon Sun and Moon Team Up Gengar/Mimikyu Gx #164
 `gengar-mimikyu-gx-team-up-164` · checked 2026-12-25 · https://alt.xyz/itm/76ffc029-658e-4ea9-98d7-d6d5acce2cbe/sold, https://alt.xyz/itm/b87ed107-2834-44ac-a5f2-9bc9e09f695f/sold
