@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 645116 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 645466 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1153,10 +1153,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $16,600
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Gengar
-`gengar-bandai-carddass-vending-1996-green-prism` · checked 2026-12-05 · -
+`gengar-bandai-carddass-vending-1996-green-prism` · checked 2026-12-26 · https://alt.xyz/itm/ac665a66-662a-4e7e-9fd1-cddc71539545/sold
 
-- **PSA 10**: 1 sale, newest 2025-08-07 at $3,200
-- **BGS 9**: 1 sale, newest 2026-12-03 at $1,266
+- **PSA 10**: 16 sales, newest 2026-12-16 at $91,500
+- **PSA 9**: 14 sales, newest 2026-12-16 at $3,750
+- **PSA 8**: 14 sales, newest 2026-12-20 at $1,050
+- **PSA 7**: 14 sales, newest 2026-12-07 at $687
+- **PSA 6**: 14 sales, newest 2026-12-18 at $595
+- **PSA 5**: 16 sales, newest 2026-12-09 at $700
+- **PSA 4**: 11 sales, newest 2026-12-23 at $320
+- **PSA 3**: 1 sale, newest 2021-08-23 at $70
+- **PSA 2**: 1 sale, newest 2024-09-01 at $26
+- **PSA 1**: 1 sale, newest 2021-03-28 at $143
+- **CGC 10**: 16 sales, newest 2026-11-08 at $6,250
+- **CGC 9.5**: 5 sales, newest 2026-12-20 at $2,500
+- **CGC 9**: 10 sales, newest 2026-10-07 at $1,707
+- **CGC 8.5**: 13 sales, newest 2026-10-22 at $2,750
+- **CGC 8**: 13 sales, newest 2026-10-21 at $2,550
+- **CGC 7**: 6 sales, newest 2026-07-19 at $222
+- **BGS 9.5**: 4 sales, newest 2025-07-06 at $720
+- **BGS 9**: 10 sales, newest 2026-12-03 at $1,681
+- **BGS 8.5**: 4 sales, newest 2025-09-08 at $91
+- **BGS 8**: 2 sales, newest 2026-01-23 at $194
+- **CGC 4.5**: 1 sale, newest 2025-01-20 at $51
+- **CGC 5.5**: 3 sales, newest 2025-10-28 at $73
+- **CGC 6**: 2 sales, newest 2026-08-13 at $370
+- **CGC 6.5**: 7 sales, newest 2026-11-08 at $610
+- **CGC 7.5**: 6 sales, newest 2026-11-29 at $430
+- **CGC Pristine 10**: 3 sales, newest 2025-06-15 at $2,190
+- **PSA 8.5**: 1 sale, newest 2024-04-28 at $129
+- **SGC 8.5**: 1 sale, newest 2025-11-06 at $148
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Golem #76
 `golem-bandai-carddass-vending-1996-green-prism-76` · checked 2026-12-05 · -
@@ -139941,9 +139967,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-11 at $55
 
 ## 2020 Pokémon Japanese Shiny Star V Kyogre #036/190 Amazing Rare
-`kyogre-japanese-shiny-star-v-amazing-rare-036` · checked 2026-12-07 · -
+`kyogre-japanese-shiny-star-v-amazing-rare-036` · checked 2026-12-26 · https://alt.xyz/itm/af37a28d-80fc-40fc-88aa-77b3fdb6c576/sold
 
-- **PSA 10**: 8 sales, newest 2026-10-21 at $73
+- **PSA 10**: 16 sales, newest 2026-12-24 at $45
+- **PSA 9**: 15 sales, newest 2026-12-04 at $20
+- **PSA 8**: 4 sales, newest 2026-09-18 at $16
+- **PSA 7**: 1 sale, newest 2026-02-09 at $13
+- **PSA 6**: 1 sale, newest 2025-09-08 at $12
+- **PSA 3**: 1 sale, newest 2021-07-29 at $20
+- **CGC 10**: 15 sales, newest 2026-12-20 at $10
+- **CGC 9.5**: 10 sales, newest 2026-07-28 at $9
+- **CGC 9**: 16 sales, newest 2026-12-20 at $7
+- **CGC 8.5**: 7 sales, newest 2026-09-28 at $9
+- **CGC 8**: 3 sales, newest 2026-03-24 at $13
+- **BGS 10**: 14 sales, newest 2026-11-04 at $65
+- **BGS 9.5**: 16 sales, newest 2026-09-23 at $12
+- **BGS 9**: 3 sales, newest 2024-07-28 at $10
+- **BGS Black Label 10**: 12 sales, newest 2026-11-19 at $566
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $7
+- **CGC Pristine 10**: 15 sales, newest 2026-12-21 at $27
+- **SGC 10**: 1 sale, newest 2022-10-17 at $25
 
 ## 2020 Pokémon Japanese Shiny Star V Marnie #198/190 Full Art
 `marnie-japanese-shiny-star-v-full-art-198` · checked 2026-12-12 · https://alt.xyz/itm/c4ab852b-abcc-441a-a12e-409be6db3784/sold
