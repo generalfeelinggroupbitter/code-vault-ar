@@ -14630,3 +14630,5 @@ gengar-unbroken-bonds-reverse-holo-70 | ONEREAD-DONE | 2026-12-25 | replaced 22 
 ancient-mew-japanese-promo | ONEREAD-DONE | 2026-12-25 | replaced 38 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 33 grades
 charizard-reshiram-gx-star-promo-sm201 | ONEREAD-DONE | 2026-12-25 | replaced 56 sales (last 12 months + Alt's span per grade) with 202 from Alt; pop 38 grades
 darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 29 grades
+gengar-mimikyu-gx-team-up-165 | ONEREAD-DONE | 2026-12-25 | replaced 59 sales (last 12 months + Alt's span per grade) with 196 from Alt; pop 41 grades
+latias-latios-gx-team-up-113 | ONEREAD-DONE | 2026-12-25 | replaced 41 sales (last 12 months + Alt's span per grade) with 186 from Alt; pop 33 grades

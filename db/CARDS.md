@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 604932 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 605214 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132579,22 +132579,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 3**: 1 sale, newest 2026-11-06 at $170
 
 ## 2019 Pokémon Sun and Moon Team Up Gengar/Mimikyu Gx #165
-`gengar-mimikyu-gx-team-up-165` · checked 2026-12-24 · https://alt.xyz/itm/fd7dc440-a348-49a9-9f96-f4a540023228/sold
+`gengar-mimikyu-gx-team-up-165` · checked 2026-12-25 · https://alt.xyz/itm/fd7dc440-a348-49a9-9f96-f4a540023228/sold, https://alt.xyz/itm/567e0bed-ef58-4bf0-a7f2-c7d88351a21d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $5,778
-- **PSA 9**: 16 sales, newest 2026-12-18 at $2,175
-- **PSA 8**: 4 sales, newest 2026-10-30 at $1,494
-- **PSA 7**: 6 sales, newest 2026-12-16 at $1,550
-- **PSA 4**: 1 sale, newest 2026-10-12 at $1,000
-- **PSA 2**: 1 sale, newest 2026-10-15 at $552
-- **PSA 1**: 3 sales, newest 2026-12-22 at $720
-- **CGC 10**: 5 sales, newest 2026-12-04 at $3,200
-- **CGC 9**: 1 sale, newest 2026-11-13 at $2,000
-- **CGC 8.5**: 1 sale, newest 2026-11-27 at $2,100
-- **CGC 8**: 1 sale, newest 2026-10-04 at $1,590
-- **BGS 10**: 1 sale, newest 2026-09-27 at $7,500
-- **BGS 9.5**: 2 sales, newest 2026-10-28 at $3,586
-- **PSA 8.5**: 1 sale, newest 2026-11-19 at $2,000
+- **PSA 10**: 16 sales, newest 2026-12-24 at $5,995
+- **PSA 9**: 15 sales, newest 2026-12-23 at $2,225
+- **PSA 8**: 14 sales, newest 2026-10-30 at $1,784
+- **PSA 7**: 15 sales, newest 2026-12-16 at $1,550
+- **PSA 6**: 6 sales, newest 2026-04-21 at $1,025
+- **PSA 5**: 5 sales, newest 2026-09-02 at $1,300
+- **PSA 4**: 4 sales, newest 2026-10-12 at $1,000
+- **PSA 2**: 3 sales, newest 2026-10-15 at $552
+- **PSA 1**: 11 sales, newest 2026-12-22 at $720
+- **CGC 10**: 13 sales, newest 2026-12-04 at $3,200
+- **CGC 9.5**: 3 sales, newest 2025-01-12 at $690
+- **CGC 9**: 9 sales, newest 2026-11-13 at $2,000
+- **CGC 8.5**: 4 sales, newest 2026-11-27 at $2,100
+- **CGC 8**: 7 sales, newest 2026-10-04 at $1,590
+- **CGC 7**: 1 sale, newest 2025-12-26 at $686
+- **BGS 10**: 15 sales, newest 2026-09-27 at $7,500
+- **BGS 9.5**: 16 sales, newest 2026-10-28 at $3,586
+- **BGS 9**: 11 sales, newest 2026-07-24 at $2,000
+- **BGS 8.5**: 3 sales, newest 2026-04-02 at $1,257
+- **BGS 7**: 1 sale, newest 2025-06-05 at $407
+- **BGS 7.5**: 1 sale, newest 2025-07-22 at $1,325
+- **CGC 7.5**: 2 sales, newest 2026-08-14 at $314
+- **CGC Authentic**: 1 sale, newest 2025-09-14 at $552
+- **CGC Pristine 10**: 8 sales, newest 2026-12-06 at $5,378
+- **PSA 1.5**: 1 sale, newest 2026-06-21 at $1,026
+- **PSA 8.5**: 3 sales, newest 2026-11-19 at $2,000
+- **PSA Authentic**: 1 sale, newest 2023-06-10 at $1,000
+- **SGC 10**: 1 sale, newest 2023-10-19 at $650
+- **SGC 8.5**: 1 sale, newest 2023-11-03 at $255
+- **SGC 9**: 2 sales, newest 2024-08-03 at $370
+- **SGC 9.5**: 3 sales, newest 2024-01-06 at $455
 
 ## 2019 Pokémon Sun and Moon Team Up Gengar/Mimikyu Gx #53
 `gengar-mimikyu-gx-team-up-53` · checked 2026-12-24 · https://alt.xyz/itm/89f25324-d23f-4719-9959-cd7d7f2a7d9b/sold
@@ -132642,13 +132659,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-13 at $540
 
 ## 2019 Pokémon Sun and Moon Team Up Latias/Latios Gx #113
-`latias-latios-gx-team-up-113` · checked 2026-12-24 · https://alt.xyz/itm/dc9a4eec-72e1-4b3b-8a13-50b0277058e2/sold
+`latias-latios-gx-team-up-113` · checked 2026-12-25 · https://alt.xyz/itm/dc9a4eec-72e1-4b3b-8a13-50b0277058e2/sold, https://alt.xyz/itm/d584ee4a-9646-4560-a3e7-b9ba6cbecedd/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $810
-- **PSA 9**: 16 sales, newest 2026-12-23 at $153
-- **CGC 10**: 7 sales, newest 2026-12-20 at $229
-- **BGS 9.5**: 1 sale, newest 2026-11-08 at $305
-- **BGS 9**: 1 sale, newest 2026-10-30 at $400
+- **PSA 10**: 16 sales, newest 2026-12-24 at $900
+- **PSA 9**: 15 sales, newest 2026-12-23 at $153
+- **PSA 8**: 15 sales, newest 2026-12-11 at $91
+- **PSA 7**: 12 sales, newest 2026-08-18 at $100
+- **PSA 6**: 9 sales, newest 2026-11-22 at $38
+- **PSA 5**: 4 sales, newest 2026-06-03 at $30
+- **PSA 4**: 2 sales, newest 2026-04-26 at $60
+- **PSA 3**: 1 sale, newest 2026-10-14 at $70
+- **PSA 1**: 3 sales, newest 2026-07-16 at $131
+- **CGC 10**: 16 sales, newest 2026-12-20 at $229
+- **CGC 9.5**: 10 sales, newest 2026-10-25 at $126
+- **CGC 9**: 16 sales, newest 2026-12-20 at $100
+- **CGC 8.5**: 15 sales, newest 2026-12-13 at $65
+- **CGC 8**: 6 sales, newest 2026-12-21 at $72
+- **CGC 7**: 1 sale, newest 2026-03-01 at $28
+- **BGS 9.5**: 7 sales, newest 2026-11-08 at $305
+- **BGS 9**: 3 sales, newest 2026-10-30 at $400
+- **BGS 8**: 1 sale, newest 2026-10-24 at $100
+- **CGC 6**: 1 sale, newest 2026-02-02 at $25
+- **CGC 7.5**: 5 sales, newest 2026-11-04 at $43
+- **CGC Authentic**: 16 sales, newest 2025-04-20 at $29
+- **CGC Pristine 10**: 10 sales, newest 2026-12-18 at $450
+- **PSA Authentic**: 1 sale, newest 2025-01-22 at $16
+- **SGC 10**: 1 sale, newest 2023-02-04 at $42
 
 ## 2019 Pokémon Sun and Moon Team Up Latias/Latios Gx #169
 `latias-latios-gx-team-up-169` · checked 2026-12-24 · https://alt.xyz/itm/b21bc7e1-c620-461d-be7d-a947ab17e88f/sold
