@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 608798 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 608966 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132284,13 +132284,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2026-10-05 at $662
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Mew/Mewtwo Gx #098
-`mew-mewtwo-gx-japanese-miracle-twins-98` · checked 2026-12-24 · https://alt.xyz/itm/a11e0fc7-f22a-4a8c-b79d-2c82f2c5d10e/sold
+`mew-mewtwo-gx-japanese-miracle-twins-98` · checked 2026-12-25 · https://alt.xyz/itm/a11e0fc7-f22a-4a8c-b79d-2c82f2c5d10e/sold, https://alt.xyz/itm/136cec58-ec0f-4c9c-a46b-ca44a9b08151/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-14 at $3,131
-- **PSA 9**: 2 sales, newest 2026-12-10 at $580
-- **PSA 8**: 2 sales, newest 2026-12-17 at $430
-- **PSA 4**: 1 sale, newest 2026-09-29 at $280
-- **CGC 10**: 2 sales, newest 2026-12-13 at $810
+- **PSA 10**: 15 sales, newest 2026-12-14 at $3,131
+- **PSA 9**: 16 sales, newest 2026-12-10 at $580
+- **PSA 8**: 16 sales, newest 2026-12-17 at $430
+- **PSA 7**: 3 sales, newest 2025-10-15 at $275
+- **PSA 6**: 2 sales, newest 2025-04-27 at $185
+- **PSA 5**: 2 sales, newest 2024-05-26 at $88
+- **PSA 4**: 3 sales, newest 2026-09-29 at $280
+- **PSA 3**: 1 sale, newest 2025-11-22 at $122
+- **CGC 10**: 9 sales, newest 2026-12-13 at $930
+- **CGC 9.5**: 1 sale, newest 2024-08-22 at $190
+- **CGC 9**: 8 sales, newest 2026-06-15 at $830
+- **CGC 8.5**: 1 sale, newest 2026-08-16 at $324
+- **BGS 10**: 2 sales, newest 2024-07-22 at $720
+- **BGS 9.5**: 8 sales, newest 2026-03-29 at $870
+- **BGS 9**: 1 sale, newest 2024-05-08 at $210
+- **BGS 8.5**: 1 sale, newest 2025-06-02 at $400
+- **CGC Authentic**: 3 sales, newest 2026-02-21 at $324
+- **CGC Pristine 10**: 5 sales, newest 2026-12-07 at $2,371
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Psyduck/Slowpoke Gx #096
 `psyduck-slowpoke-gx-japanese-miracle-twins-96` · checked 2026-12-24 · https://alt.xyz/itm/fbf43268-34b4-49be-bba7-d05457c1fd86/sold
@@ -132433,13 +132446,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-18 at $630
 
 ## 2019 Pokémon Sun and Moon Promo Limited Collection Master Battle Set Japanese Alola Friends #401SMP
-`alola-friends-japanese-limited-collection-master-battle-set-promo-401` · checked 2026-12-24 · https://alt.xyz/itm/b80623b9-a259-4bbd-996e-ce807b3ef9e4/sold
+`alola-friends-japanese-limited-collection-master-battle-set-promo-401` · checked 2026-12-25 · https://alt.xyz/itm/b80623b9-a259-4bbd-996e-ce807b3ef9e4/sold, https://alt.xyz/itm/c9a9ecb3-c149-43f1-a341-e7d59a8f0462/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-10 at $3,065
-- **PSA 9**: 7 sales, newest 2026-12-21 at $944
-- **PSA 8**: 2 sales, newest 2026-12-20 at $747
-- **CGC 10**: 1 sale, newest 2026-11-01 at $1,462
+- **PSA 10**: 16 sales, newest 2026-11-10 at $3,065
+- **PSA 9**: 16 sales, newest 2026-12-21 at $944
+- **PSA 8**: 10 sales, newest 2026-12-20 at $747
+- **CGC 10**: 6 sales, newest 2026-11-01 at $1,462
 - **CGC 9**: 1 sale, newest 2026-11-30 at $664
+- **BGS 10**: 13 sales, newest 2026-09-04 at $3,349
+- **BGS 9.5**: 12 sales, newest 2026-02-18 at $3,201
+- **BGS 9**: 9 sales, newest 2026-05-03 at $988
+- **BGS 8.5**: 1 sale, newest 2022-09-30 at $1,400
+- **BGS Black Label 10**: 3 sales, newest 2024-05-16 at $13,200
+- **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $1,773
+- **SGC 9.5**: 1 sale, newest 2023-11-30 at $2,025
 
 ## 2019 Pokémon Sun and Moon Promo Together With the Wind Japanese Holo Pikachu #369
 `pikachu-japanese-together-with-wind-promo-holo-369` · checked 2026-12-25 · https://alt.xyz/itm/9b02e85c-aedf-4ea9-b1e4-807b44379162/sold, https://alt.xyz/itm/a395912b-e255-438b-824c-d4ccc11a122e/sold
