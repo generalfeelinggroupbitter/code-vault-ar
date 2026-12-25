@@ -15073,3 +15073,5 @@ shining-lugia-thai-legends-awakened-136 | ONEREAD-DONE | 2026-12-25 | replaced 2
 jirachi-japanese-champions-league-322 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 16 grades
 alolan-raichu-gx-raichu-japanese-gg-end-56 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
 silvally-gx-cosmic-eclipse-262 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 24 grades
+oricorio-gx-cosmic-eclipse-217 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 16 grades
+caitlin-cynthia-japanese-alter-genesis-106 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 22 grades

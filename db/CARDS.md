@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637301 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637393 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131042,11 +131042,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-12-20 at $1,020
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Caitlin/Cynthia #106
-`caitlin-cynthia-japanese-alter-genesis-106` · checked 2026-12-24 · https://alt.xyz/itm/101a05f2-3299-40c6-a04e-87a091711c11/sold
+`caitlin-cynthia-japanese-alter-genesis-106` · checked 2026-12-25 · https://alt.xyz/itm/101a05f2-3299-40c6-a04e-87a091711c11/sold, https://alt.xyz/itm/00f9296b-a248-46f9-9071-cfa29b68b3e2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $234
-- **PSA 9**: 2 sales, newest 2026-12-07 at $140
-- **BGS 10**: 2 sales, newest 2026-11-15 at $138
+- **PSA 10**: 16 sales, newest 2026-12-25 at $153
+- **PSA 9**: 16 sales, newest 2026-12-07 at $140
+- **PSA 8**: 1 sale, newest 2025-09-20 at $75
+- **PSA 7**: 3 sales, newest 2026-02-24 at $100
+- **PSA 4**: 1 sale, newest 2026-02-25 at $35
+- **CGC 10**: 7 sales, newest 2025-08-10 at $138
+- **CGC 9**: 1 sale, newest 2024-12-22 at $56
+- **CGC 8**: 1 sale, newest 2025-01-12 at $62
+- **BGS 10**: 13 sales, newest 2026-11-15 at $138
+- **BGS 9.5**: 6 sales, newest 2026-11-17 at $96
+- **BGS 9**: 1 sale, newest 2026-08-03 at $103
+- **BGS Black Label 10**: 2 sales, newest 2026-09-04 at $3,000
+- **CGC 7.5**: 1 sale, newest 2026-03-01 at $82
+- **CGC Pristine 10**: 8 sales, newest 2026-11-03 at $175
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Jigglypuff/Mega Lopunny Gx #073
 `jigglypuff-mega-lopunny-gx-japanese-alter-genesis-73` · checked 2026-12-24 · https://alt.xyz/itm/9b8c79a3-1205-48e1-82a1-e856b588467d/sold
@@ -132479,9 +132490,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-06-07 at $15
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Oricorio Gx #217
-`oricorio-gx-cosmic-eclipse-217` · checked 2026-12-24 · https://alt.xyz/itm/f1bec906-1f4c-4880-a940-dff3b02879f6/sold
+`oricorio-gx-cosmic-eclipse-217` · checked 2026-12-25 · https://alt.xyz/itm/f1bec906-1f4c-4880-a940-dff3b02879f6/sold, https://alt.xyz/itm/a4bafdf3-328d-4599-98f7-984ff77f0974/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $200
+- **PSA 10**: 15 sales, newest 2026-10-09 at $249
+- **PSA 9**: 16 sales, newest 2026-08-23 at $7
+- **PSA 8**: 2 sales, newest 2026-06-21 at $15
+- **CGC 9**: 2 sales, newest 2025-02-21 at $6
+- **CGC 8.5**: 1 sale, newest 2026-02-15 at $13
+- **BGS 9**: 1 sale, newest 2022-03-14 at $36
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reshiram/Zekrom Gx #157
 `reshiram-zekrom-gx-cosmic-eclipse-157` · checked 2026-12-25 · https://alt.xyz/itm/ea6d303c-628d-402b-a8c5-e820fa13cbb7/sold, https://alt.xyz/itm/9d8f3485-016c-4f33-9e9a-28e1678f9834/sold
