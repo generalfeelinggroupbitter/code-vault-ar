@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616230 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616375 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134355,15 +134355,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-14 at $265
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #199
-`machamp-marshadow-gx-unbroken-bonds-199` · checked 2026-12-24 · https://alt.xyz/itm/daf24260-32d7-45eb-86fa-7a34edfa8183/sold
+`machamp-marshadow-gx-unbroken-bonds-199` · checked 2026-12-25 · https://alt.xyz/itm/daf24260-32d7-45eb-86fa-7a34edfa8183/sold, https://alt.xyz/itm/e67fb613-297a-44e9-9ac1-dc89aecf5cb6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $799
-- **PSA 9**: 16 sales, newest 2026-12-14 at $275
-- **PSA 8**: 5 sales, newest 2026-12-21 at $200
-- **PSA 7**: 1 sale, newest 2026-12-22 at $212
-- **PSA 4**: 1 sale, newest 2026-11-14 at $150
-- **CGC 10**: 2 sales, newest 2026-10-22 at $312
-- **CGC 9**: 3 sales, newest 2026-12-05 at $170
+- **PSA 10**: 15 sales, newest 2026-12-20 at $841
+- **PSA 9**: 14 sales, newest 2026-12-14 at $275
+- **PSA 8**: 16 sales, newest 2026-12-21 at $200
+- **PSA 7**: 5 sales, newest 2026-12-22 at $212
+- **PSA 6**: 3 sales, newest 2026-08-22 at $159
+- **PSA 5**: 2 sales, newest 2023-10-05 at $38
+- **PSA 4**: 2 sales, newest 2026-12-09 at $115
+- **PSA 3**: 1 sale, newest 2025-09-04 at $200
+- **CGC 10**: 16 sales, newest 2026-10-22 at $312
+- **CGC 9.5**: 4 sales, newest 2026-06-27 at $290
+- **CGC 9**: 11 sales, newest 2026-12-05 at $170
+- **CGC 8.5**: 4 sales, newest 2026-07-09 at $200
+- **BGS 10**: 4 sales, newest 2025-12-14 at $810
+- **BGS 9.5**: 7 sales, newest 2025-09-06 at $529
+- **BGS 9**: 5 sales, newest 2026-08-16 at $375
+- **BGS 8.5**: 1 sale, newest 2024-06-02 at $55
+- **BGS 8**: 1 sale, newest 2026-05-03 at $208
+- **CGC 7.5**: 3 sales, newest 2024-06-30 at $41
+- **CGC Pristine 10**: 11 sales, newest 2026-12-23 at $720
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #221
 `machamp-marshadow-gx-unbroken-bonds-221` · checked 2026-12-24 · https://alt.xyz/itm/796bcfcb-d1fc-4df0-981f-c2920fe2fc58/sold
@@ -134656,11 +134668,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-09 at $451
 
 ## 2019 Pokémon Sun and Moon Unified Minds Dragonite Gx #229
-`dragonite-gx-unified-minds-229` · checked 2026-12-24 · https://alt.xyz/itm/5762e82b-c71b-4d17-9471-8154e581e598/sold
+`dragonite-gx-unified-minds-229` · checked 2026-12-25 · https://alt.xyz/itm/5762e82b-c71b-4d17-9471-8154e581e598/sold, https://alt.xyz/itm/fd6eaaf1-2ee1-442d-aade-fbd418ec8fae/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-20 at $650
-- **PSA 9**: 3 sales, newest 2026-11-21 at $175
-- **CGC 10**: 1 sale, newest 2026-11-22 at $225
+- **PSA 10**: 14 sales, newest 2026-12-20 at $650
+- **PSA 9**: 14 sales, newest 2026-11-27 at $86
+- **PSA 8**: 16 sales, newest 2026-12-02 at $59
+- **PSA 7**: 2 sales, newest 2026-10-10 at $50
+- **PSA 5**: 1 sale, newest 2026-09-30 at $23
+- **CGC 10**: 9 sales, newest 2026-11-22 at $225
+- **CGC 9.5**: 2 sales, newest 2026-11-01 at $73
+- **CGC 9**: 6 sales, newest 2026-12-08 at $93
+- **CGC 8.5**: 2 sales, newest 2025-12-08 at $15
+- **CGC 8**: 1 sale, newest 2026-07-26 at $35
+- **BGS 10**: 1 sale, newest 2022-11-30 at $119
+- **BGS 9.5**: 4 sales, newest 2026-05-04 at $156
+- **BGS 9**: 1 sale, newest 2022-07-11 at $60
+- **CGC Pristine 10**: 4 sales, newest 2026-12-04 at $638
+- **SGC 10**: 1 sale, newest 2024-01-14 at $40
 
 ## 2019 Pokémon Sun and Moon Unified Minds Dragonite Gx #248
 `dragonite-gx-unified-minds-248` · checked 2026-12-25 · https://alt.xyz/itm/91d63c13-ad3f-4547-8cbc-af3ace08e88e/sold, https://alt.xyz/itm/d6a53903-f881-4f94-a71a-1e53a94692ce/sold
