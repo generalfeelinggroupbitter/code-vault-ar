@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599290 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599341 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128011,9 +128011,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-29 at $50
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Holo Zekrom #37
-`zekrom-japanese-ultra-shiny-gx-holo-37` · checked 2026-12-24 · https://alt.xyz/itm/3d9712e0-d121-4bd6-a834-6f71ff78ea5b/sold
+`zekrom-japanese-ultra-shiny-gx-holo-37` · checked 2026-12-25 · https://alt.xyz/itm/3d9712e0-d121-4bd6-a834-6f71ff78ea5b/sold, https://alt.xyz/itm/d55f5d1a-1f21-4700-b0bb-de49f94bc8a9/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-21 at $71
+- **PSA 10**: 9 sales, newest 2026-12-21 at $71
+- **PSA 9**: 2 sales, newest 2026-10-13 at $40
+- **CGC 10**: 16 sales, newest 2026-11-15 at $4
+- **CGC 9.5**: 2 sales, newest 2026-09-27 at $8
+- **CGC 9**: 9 sales, newest 2026-10-03 at $11
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $33
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Morgan #157
 `morgan-japanese-ultra-shiny-gx-157` · checked 2026-12-24 · https://alt.xyz/itm/991e0d21-9a0e-4851-8029-5d4c32a6976c/sold
