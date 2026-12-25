@@ -15156,3 +15156,5 @@ cynthia-japanese-sword-shield-promo-155 | ONEREAD-DONE | 2026-12-26 | replaced 2
 reshiram-zekrom-gx-japanese-dream-league-36 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 29 grades
 volcanion-unbroken-bonds-holo-25 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
 entei-star-promo-prerelease-sm219 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
+magikarp-team-up-reverse-holo-29 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 14 grades
+pikachu-japanese-enhanced-expansion-pack-gg-end-9 | ONEREAD-DONE | 2026-12-26 | replaced 12 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 28 grades

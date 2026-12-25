@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642878 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642982 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129958,9 +129958,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-08-02 at $6
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Pikachu #009
-`pikachu-japanese-enhanced-expansion-pack-gg-end-9` · checked 2026-12-24 · https://alt.xyz/itm/aa230c72-316a-449c-a5b2-54e75bb2e3bc/sold
+`pikachu-japanese-enhanced-expansion-pack-gg-end-9` · checked 2026-12-26 · https://alt.xyz/itm/aa230c72-316a-449c-a5b2-54e75bb2e3bc/sold, https://alt.xyz/itm/525dd53d-0a0c-4094-bb9f-8688f1354321/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-16 at $139
+- **PSA 10**: 15 sales, newest 2026-12-24 at $115
+- **PSA 9**: 16 sales, newest 2026-12-20 at $20
+- **PSA 8**: 16 sales, newest 2026-12-23 at $26
+- **PSA 7**: 2 sales, newest 2026-04-12 at $26
+- **PSA 6**: 2 sales, newest 2026-05-10 at $30
+- **PSA 4**: 1 sale, newest 2026-11-04 at $15
+- **CGC 10**: 16 sales, newest 2026-12-20 at $16
+- **CGC 9.5**: 4 sales, newest 2026-03-08 at $19
+- **CGC 9**: 14 sales, newest 2026-10-19 at $12
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $10
+- **BGS 9**: 1 sale, newest 2026-11-11 at $13
+- **CGC 6**: 1 sale, newest 2025-09-25 at $10
+- **CGC 7.5**: 1 sale, newest 2026-01-20 at $9
+- **CGC Pristine 10**: 15 sales, newest 2026-11-08 at $65
+- **SGC 10**: 1 sale, newest 2024-12-04 at $10
 
 ## 2019 Pokémon Full Metal Wall Blastoise Gx #64
 `blastoise-gx-full-metal-wall-64` · checked 2026-12-25 · https://alt.xyz/itm/077425e5-c839-494d-97cf-540ff705329f/sold, https://alt.xyz/itm/e8f3a4cf-8d8d-4b64-91d0-6a7fa39a8632/sold
@@ -136859,9 +136873,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-08-21 at $60
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Magikarp #29
-`magikarp-team-up-reverse-holo-29` · checked 2026-12-24 · https://alt.xyz/itm/42878130-442b-4d47-a435-00c0318026e1/sold
+`magikarp-team-up-reverse-holo-29` · checked 2026-12-26 · https://alt.xyz/itm/42878130-442b-4d47-a435-00c0318026e1/sold, https://alt.xyz/itm/34696582-271b-4a03-b395-66bbc087c5a0/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-11 at $163
+- **PSA 10**: 3 sales, newest 2026-09-23 at $2,273
+- **PSA 9**: 5 sales, newest 2026-11-11 at $163
+- **PSA 8**: 1 sale, newest 2026-12-05 at $17
+- **CGC 10**: 1 sale, newest 2026-04-26 at $52
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Mimikyu #112
 `mimikyu-team-up-reverse-holo-112` · checked 2026-12-25 · https://alt.xyz/itm/516a6180-e003-404a-b36e-97d531452be1/sold, https://alt.xyz/itm/6869ed82-025e-44ff-bbae-d4ce67510a24/sold
