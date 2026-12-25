@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636189 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636293 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129864,10 +129864,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-25 at $140
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Alolan Raichu/Raichu Gx #008
-`alolan-raichu-raichu-gx-japanese-enhanced-expansion-pack-gg-end-8` · checked 2026-12-24 · https://alt.xyz/itm/d8eaffad-ae87-494f-b72b-be274522c746/sold
+`alolan-raichu-raichu-gx-japanese-enhanced-expansion-pack-gg-end-8` · checked 2026-12-25 · https://alt.xyz/itm/d8eaffad-ae87-494f-b72b-be274522c746/sold, https://alt.xyz/itm/0dc8d736-55e2-4058-b0c4-c64600436cf3/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-14 at $134
-- **CGC 9**: 1 sale, newest 2026-12-01 at $260
+- **PSA 10**: 16 sales, newest 2026-12-20 at $96
+- **PSA 9**: 16 sales, newest 2026-12-22 at $24
+- **PSA 8**: 5 sales, newest 2026-08-30 at $22
+- **PSA 6**: 3 sales, newest 2026-11-27 at $24
+- **PSA 5**: 1 sale, newest 2025-10-16 at $15
+- **CGC 10**: 13 sales, newest 2026-11-26 at $24
+- **CGC 9.5**: 5 sales, newest 2026-07-21 at $19
+- **CGC 9**: 15 sales, newest 2026-12-05 at $25
+- **CGC 8.5**: 6 sales, newest 2026-08-06 at $16
+- **CGC 8**: 4 sales, newest 2026-09-20 at $13
+- **CGC 5.5**: 1 sale, newest 2026-09-06 at $13
+- **CGC 6**: 1 sale, newest 2025-10-12 at $13
+- **CGC 6.5**: 1 sale, newest 2026-09-27 at $10
+- **CGC 7.5**: 3 sales, newest 2026-09-06 at $10
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $39
+- **PSA Authentic**: 1 sale, newest 2023-10-21 at $750
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Munchlax #40
 `munchlax-japanese-enhanced-expansion-pack-gg-end-40` · checked 2026-12-24 · https://alt.xyz/itm/6472f741-37ca-4a56-a7ab-7196b5655bd7/sold
