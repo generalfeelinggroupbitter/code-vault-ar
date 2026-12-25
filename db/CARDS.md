@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584795 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584866 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125662,11 +125662,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-30 at $51
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Glaceon Gx #141
-`glaceon-gx-ultra-prism-141` · checked 2026-12-24 · https://alt.xyz/itm/f192ea39-9045-410e-ab8d-805b68ac8039/sold
+`glaceon-gx-ultra-prism-141` · checked 2026-12-25 · https://alt.xyz/itm/f192ea39-9045-410e-ab8d-805b68ac8039/sold, https://alt.xyz/itm/9197ec67-a743-4ae6-8ce9-92bf0c559d1e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $536
-- **PSA 9**: 6 sales, newest 2026-12-22 at $100
-- **CGC 10**: 2 sales, newest 2026-10-21 at $255
+- **PSA 9**: 14 sales, newest 2026-12-08 at $90
+- **PSA 8**: 15 sales, newest 2026-10-15 at $38
+- **PSA 7**: 2 sales, newest 2026-09-09 at $27
+- **PSA 6**: 1 sale, newest 2026-12-13 at $37
+- **PSA 1**: 1 sale, newest 2026-09-04 at $58
+- **CGC 10**: 4 sales, newest 2026-10-21 at $255
+- **CGC 9.5**: 2 sales, newest 2026-02-08 at $19
+- **CGC 9**: 4 sales, newest 2026-08-27 at $21
+- **CGC 8.5**: 9 sales, newest 2026-07-13 at $24
+- **CGC 8**: 3 sales, newest 2026-11-16 at $21
+- **BGS 9**: 1 sale, newest 2023-06-04 at $16
+- **CGC 5**: 1 sale, newest 2026-08-16 at $24
+- **CGC 7.5**: 1 sale, newest 2025-01-13 at $12
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $23
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Glaceon Gx #39
 `glaceon-gx-ultra-prism-39` · checked 2026-12-24 · https://alt.xyz/itm/6b46fb1a-2330-4f77-8862-b9d72b79f413/sold
@@ -125976,10 +125988,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $55
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Reverse Holo Wooper #23
-`wooper-ultra-shiny-gx-reverse-holo-23` · checked 2026-12-24 · https://alt.xyz/itm/3361e903-44df-4019-b9d4-cbbcdda611aa/sold
+`wooper-ultra-shiny-gx-reverse-holo-23` · checked 2026-12-25 · https://alt.xyz/itm/3361e903-44df-4019-b9d4-cbbcdda611aa/sold, https://alt.xyz/itm/30abdfd6-15b0-40f7-a16f-5c75408703da/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $315
+- **PSA 10**: 15 sales, newest 2026-12-04 at $315
 - **PSA 9**: 1 sale, newest 2026-09-28 at $53
+- **PSA 8**: 1 sale, newest 2026-02-01 at $49
+- **CGC 10**: 2 sales, newest 2026-09-13 at $43
+- **CGC Pristine 10**: 2 sales, newest 2026-01-19 at $149
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Zygarde Gx #225
 `zygarde-gx-225` · checked 2026-12-24 · https://alt.xyz/itm/09a21f51-dcd2-4977-bc3e-3fe43dc7d1db/sold

@@ -14165,3 +14165,5 @@ yokohamas-pikachu-japanese-promo-282 | ONEREAD-DONE | 2026-12-25 | replaced 27 s
 lillie-151 | ONEREAD-DONE | 2026-12-25 | replaced 54 sales (last 12 months + Alt's span per grade) with 181 from Alt; pop 40 grades
 rayquaza-gx-japanese-ultra-shiny-240 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 23 grades
 dragonite-gx-dragon-majesty-67 | ONEREAD-DONE | 2026-12-25 | replaced 43 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 26 grades
+wooper-ultra-shiny-gx-reverse-holo-23 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 7 grades
+glaceon-gx-ultra-prism-141 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 28 grades
