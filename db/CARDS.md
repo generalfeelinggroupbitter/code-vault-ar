@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637586 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637826 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129895,9 +129895,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-16 at $139
 
 ## 2019 Pokémon Full Metal Wall Blastoise Gx #64
-`blastoise-gx-full-metal-wall-64` · checked 2026-12-24 · https://alt.xyz/itm/077425e5-c839-494d-97cf-540ff705329f/sold
+`blastoise-gx-full-metal-wall-64` · checked 2026-12-25 · https://alt.xyz/itm/077425e5-c839-494d-97cf-540ff705329f/sold, https://alt.xyz/itm/e8f3a4cf-8d8d-4b64-91d0-6a7fa39a8632/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $159
+- **PSA 10**: 15 sales, newest 2026-11-22 at $159
+- **PSA 9**: 15 sales, newest 2026-09-20 at $45
+- **PSA 8**: 9 sales, newest 2026-03-11 at $25
+- **PSA 6**: 1 sale, newest 2025-02-01 at $15
+- **PSA 5**: 1 sale, newest 2025-01-02 at $29
+- **CGC 10**: 10 sales, newest 2026-10-23 at $70
+- **CGC 9.5**: 4 sales, newest 2026-01-15 at $48
+- **CGC 9**: 5 sales, newest 2026-05-25 at $60
+- **CGC 8.5**: 2 sales, newest 2025-11-22 at $25
+- **BGS 9.5**: 1 sale, newest 2024-02-12 at $45
+- **CGC 6.5**: 1 sale, newest 2023-11-20 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-10-20 at $230
 
 ## 2019 Pokémon Full Metal Wall Japanese Blastoise Gx #57
 `blastoise-gx-japanese-full-metal-wall-57` · checked 2026-12-24 · https://alt.xyz/itm/8cbbe4a7-fb5e-4ca5-8f6a-1fb37ac956df/sold
@@ -133496,9 +133507,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-13 at $126
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Charizard/Reshiram Gx #7
-`charizard-reshiram-gx-japanese-double-blaze-7` · checked 2026-12-24 · https://alt.xyz/itm/41ef45fc-7339-411e-9548-cc74e66c3959/sold
+`charizard-reshiram-gx-japanese-double-blaze-7` · checked 2026-12-25 · https://alt.xyz/itm/41ef45fc-7339-411e-9548-cc74e66c3959/sold, https://alt.xyz/itm/5139dea7-f64a-417a-aa10-f09b965b0e29/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $175
+- **PSA 10**: 16 sales, newest 2026-12-24 at $90
+- **PSA 9**: 14 sales, newest 2026-12-01 at $50
+- **PSA 8**: 13 sales, newest 2026-07-24 at $44
+- **PSA 7**: 1 sale, newest 2026-02-20 at $16
+- **PSA 6**: 1 sale, newest 2026-04-02 at $22
+- **PSA 5**: 2 sales, newest 2026-01-24 at $22
+- **PSA 4**: 3 sales, newest 2026-12-05 at $20
+- **CGC 10**: 15 sales, newest 2026-12-14 at $23
+- **CGC 9.5**: 16 sales, newest 2026-12-24 at $30
+- **CGC 9**: 15 sales, newest 2026-12-13 at $26
+- **CGC 8.5**: 13 sales, newest 2026-12-01 at $11
+- **CGC 8**: 5 sales, newest 2026-09-06 at $13
+- **BGS 10**: 10 sales, newest 2026-11-25 at $80
+- **BGS 9.5**: 15 sales, newest 2026-08-24 at $50
+- **BGS 9**: 8 sales, newest 2026-10-21 at $33
+- **CGC 7.5**: 5 sales, newest 2026-11-13 at $15
+- **CGC Authentic**: 5 sales, newest 2026-10-04 at $13
+- **CGC Pristine 10**: 15 sales, newest 2026-12-23 at $70
+- **PSA Authentic**: 4 sales, newest 2026-10-25 at $312
+- **SGC 10**: 3 sales, newest 2024-06-21 at $24
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Charizard/Reshiram Gx #97
 `charizard-reshiram-gx-japanese-double-blaze-97` · checked 2026-12-25 · https://alt.xyz/itm/3a89f377-a285-4d24-9f24-dd95310cafd8/sold, https://alt.xyz/itm/dee5593d-84d9-4872-81cd-5bd0fe05d0e5/sold

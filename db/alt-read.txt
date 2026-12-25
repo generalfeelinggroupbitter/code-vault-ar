@@ -15077,3 +15077,5 @@ oricorio-gx-cosmic-eclipse-217 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (l
 caitlin-cynthia-japanese-alter-genesis-106 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 22 grades
 reds-challenge-japanese-double-blaze-107 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 24 grades
 gengar-japanese-double-blaze-33 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 24 grades
+blastoise-gx-full-metal-wall-64 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
+charizard-reshiram-gx-japanese-double-blaze-7 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 29 grades
