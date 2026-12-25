@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585331 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585426 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124487,12 +124487,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-20 at $18
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Sceptile Gx #196
-`sceptile-gx-lost-thunder-196` · checked 2026-12-24 · https://alt.xyz/itm/36254360-2d8e-4eea-8b50-eccec60639aa/sold
+`sceptile-gx-lost-thunder-196` · checked 2026-12-25 · https://alt.xyz/itm/36254360-2d8e-4eea-8b50-eccec60639aa/sold, https://alt.xyz/itm/e3a395e8-e139-488f-af2e-33bd6dab52f5/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-24 at $1,200
-- **PSA 9**: 4 sales, newest 2026-11-30 at $65
-- **PSA 8**: 1 sale, newest 2026-10-25 at $83
-- **CGC 10**: 1 sale, newest 2026-12-13 at $65
+- **PSA 10**: 15 sales, newest 2026-10-24 at $1,200
+- **PSA 9**: 16 sales, newest 2026-11-30 at $65
+- **PSA 8**: 14 sales, newest 2026-12-13 at $39
+- **PSA 7**: 2 sales, newest 2026-07-27 at $27
+- **PSA 6**: 2 sales, newest 2025-10-07 at $37
+- **CGC 10**: 3 sales, newest 2026-12-13 at $65
+- **CGC 9.5**: 1 sale, newest 2024-07-01 at $13
+- **CGC 9**: 3 sales, newest 2026-12-15 at $40
+- **CGC Pristine 10**: 2 sales, newest 2026-11-02 at $700
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Sceptile Gx #216
 `sceptile-gx-lost-thunder-216` · checked 2026-12-24 · https://alt.xyz/itm/c8358869-1efd-4f08-96bb-c8f3baf94113/sold
@@ -124509,13 +124514,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-29 at $95
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Alolan Ninetales Gx #225
-`alolan-ninetales-gx-lost-thunder-225` · checked 2026-12-24 · https://alt.xyz/itm/5ad73b07-da9e-4ef5-8545-6c59e269e0d3/sold
+`alolan-ninetales-gx-lost-thunder-225` · checked 2026-12-25 · https://alt.xyz/itm/5ad73b07-da9e-4ef5-8545-6c59e269e0d3/sold, https://alt.xyz/itm/c35c64d9-1676-4ab1-bb1c-eb6185c9672a/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-20 at $660
-- **PSA 9**: 3 sales, newest 2026-12-06 at $80
-- **PSA 8**: 2 sales, newest 2026-12-21 at $70
+- **PSA 10**: 15 sales, newest 2026-12-20 at $660
+- **PSA 9**: 16 sales, newest 2026-12-06 at $80
+- **PSA 8**: 13 sales, newest 2026-12-21 at $70
+- **PSA 7**: 1 sale, newest 2025-10-05 at $70
 - **PSA 1**: 1 sale, newest 2026-10-08 at $100
-- **CGC 9**: 3 sales, newest 2026-12-01 at $140
+- **CGC 10**: 4 sales, newest 2026-06-07 at $430
+- **CGC 9**: 9 sales, newest 2026-12-01 at $140
+- **CGC 8**: 2 sales, newest 2026-08-27 at $60
+- **BGS 9**: 1 sale, newest 2021-03-19 at $80
+- **CGC Authentic**: 2 sales, newest 2025-05-16 at $35
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Lugia Gx #227
 `lugia-gx-lost-thunder-227` · checked 2026-12-25 · https://alt.xyz/itm/265b7df4-80bd-47b1-85e2-ed3d0a185692/sold, https://alt.xyz/itm/50072fc7-be40-491c-b91e-98465616b8e9/sold
