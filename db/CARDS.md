@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 609210 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 609501 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129599,12 +129599,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-10-06 at $185
 
 ## 2019 Pokémon Black Star Promo Theatrical Release Detective Pikachu #SM190
-`detective-pikachu-star-promo-sm190` · checked 2026-12-24 · https://alt.xyz/itm/38ce081f-65e8-402a-8a55-951d21494231/sold
+`detective-pikachu-star-promo-sm190` · checked 2026-12-25 · https://alt.xyz/itm/38ce081f-65e8-402a-8a55-951d21494231/sold, https://alt.xyz/itm/272ce63b-868c-46d1-b15b-6d49ce349b1c/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-20 at $850
-- **PSA 9**: 13 sales, newest 2026-12-20 at $134
-- **CGC 10**: 2 sales, newest 2026-11-19 at $168
+- **PSA 10**: 14 sales, newest 2026-12-24 at $576
+- **PSA 9**: 15 sales, newest 2026-12-20 at $134
+- **PSA 8**: 14 sales, newest 2026-12-22 at $70
+- **PSA 7**: 16 sales, newest 2026-12-06 at $25
+- **PSA 6**: 16 sales, newest 2026-11-17 at $23
+- **PSA 5**: 6 sales, newest 2026-03-29 at $15
+- **PSA 4**: 4 sales, newest 2026-10-12 at $13
+- **PSA 3**: 2 sales, newest 2025-10-05 at $10
+- **PSA 2**: 1 sale, newest 2026-05-06 at $35
+- **PSA 1**: 2 sales, newest 2026-07-17 at $55
+- **CGC 10**: 16 sales, newest 2026-12-22 at $51
+- **CGC 9.5**: 11 sales, newest 2026-12-12 at $28
+- **CGC 9**: 16 sales, newest 2026-12-22 at $25
+- **CGC 8.5**: 16 sales, newest 2026-11-23 at $12
+- **CGC 8**: 10 sales, newest 2026-11-23 at $12
+- **CGC 7**: 9 sales, newest 2026-12-20 at $7
+- **BGS 9**: 2 sales, newest 2022-07-25 at $18
+- **BGS 8.5**: 1 sale, newest 2022-06-20 at $21
+- **BGS 3.5**: 1 sale, newest 2022-02-17 at $35
+- **CGC 4**: 1 sale, newest 2026-03-18 at $15
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $16
+- **CGC 6**: 8 sales, newest 2026-12-17 at $7
+- **CGC 6.5**: 6 sales, newest 2026-11-01 at $7
+- **CGC 7.5**: 7 sales, newest 2026-12-06 at $8
+- **CGC Authentic**: 7 sales, newest 2026-09-13 at $13
+- **CGC Pristine 10**: 8 sales, newest 2026-12-17 at $199
+- **Factory Sealed**: 14 sales, newest 2026-12-23 at $56
+- **PSA 8.5**: 1 sale, newest 2021-05-03 at $50
+- **PSA Authentic**: 2 sales, newest 2026-11-20 at $393
 - **SGC 10**: 1 sale, newest 2026-10-30 at $300
+- **SGC 7**: 2 sales, newest 2025-06-29 at $11
+- **SGC 9.5**: 3 sales, newest 2025-09-15 at $10
 
 ## 2019 Pokémon Black Star Promo World Championship Champions Festival #SM231
 `champions-festival-star-world-championship-promo-sm231` · checked 2026-12-25 · https://alt.xyz/itm/3f292503-a891-47c1-b545-fea74e31a220/sold, https://alt.xyz/itm/fd3886a7-286b-4d3f-9a3e-629642237aa4/sold
@@ -133169,10 +133197,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2023-09-01 at $49
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Charizard #14
-`charizard-team-up-reverse-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/dd1797f3-5879-42c3-9a7d-28bd49eeeb1d/sold
+`charizard-team-up-reverse-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/dd1797f3-5879-42c3-9a7d-28bd49eeeb1d/sold, https://alt.xyz/itm/1474a6af-fbc9-428a-9303-715443157c95/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-21 at $1,850
-- **PSA 9**: 6 sales, newest 2026-12-12 at $175
+- **PSA 10**: 16 sales, newest 2026-12-21 at $1,850
+- **PSA 9**: 16 sales, newest 2026-12-17 at $92
+- **PSA 8**: 15 sales, newest 2026-10-30 at $70
+- **PSA 7**: 10 sales, newest 2026-10-10 at $40
+- **PSA 6**: 4 sales, newest 2025-07-13 at $9
+- **PSA 5**: 1 sale, newest 2023-05-18 at $11
+- **PSA 3**: 1 sale, newest 2025-04-20 at $16
+- **CGC 10**: 4 sales, newest 2025-10-08 at $62
+- **CGC 9**: 7 sales, newest 2026-02-09 at $40
+- **CGC 8.5**: 6 sales, newest 2026-09-27 at $17
+- **CGC 8**: 3 sales, newest 2026-11-16 at $35
+- **CGC 7**: 1 sale, newest 2025-12-28 at $8
+- **BGS 9**: 4 sales, newest 2023-09-03 at $16
+- **BGS 7.5**: 1 sale, newest 2026-03-26 at $40
+- **CGC 7.5**: 2 sales, newest 2026-05-22 at $35
+- **PSA 8.5**: 1 sale, newest 2021-09-24 at $100
+- **PSA Authentic**: 1 sale, newest 2023-03-31 at $630
+- **SGC 9**: 3 sales, newest 2025-06-13 at $25
+- **SGC 9.5**: 4 sales, newest 2026-03-31 at $40
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Gyarados #30
 `gyarados-team-up-reverse-holo-30` · checked 2026-12-25 · https://alt.xyz/itm/c9a9836f-0e2b-498d-8aa1-9e15f43d914e/sold, https://alt.xyz/itm/6c67de6d-39c9-427f-9caa-7c0cc83c7b58/sold
