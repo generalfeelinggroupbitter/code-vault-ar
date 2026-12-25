@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628643 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628676 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129637,9 +129637,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $178
 
 ## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Mew #76
-`mew-2019-world-championships-deck-pikarom-judge-76` · checked 2026-12-24 · https://alt.xyz/itm/f9a66b5f-2c5d-4c38-bf9f-a8aa615d569e/sold
+`mew-2019-world-championships-deck-pikarom-judge-76` · checked 2026-12-25 · https://alt.xyz/itm/f9a66b5f-2c5d-4c38-bf9f-a8aa615d569e/sold, https://alt.xyz/itm/a1cf9a55-8e9d-442e-a986-4e06c62975c6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $135
+- **PSA 10**: 16 sales, newest 2026-12-24 at $94
+- **PSA 9**: 1 sale, newest 2026-08-05 at $90
+- **CGC 10**: 2 sales, newest 2026-11-11 at $21
+- **CGC 6**: 1 sale, newest 2026-09-20 at $10
+- **CGC Pristine 10**: 1 sale, newest 2024-07-09 at $75
 
 ## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Zeraora Gx #86
 `zeraora-gx-2019-world-championships-deck-pikarom-judge-86` · checked 2026-12-24 · https://alt.xyz/itm/97cdcd7f-7808-497b-b682-8a75f3d9c150/sold
@@ -137178,10 +137182,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-19 at $387
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Pokémon Center Lady #069SP
-`pokemon-center-lady-japanese-sword-shield-promo-69` · checked 2026-12-24 · https://alt.xyz/itm/300c77e5-45e4-4b94-a340-ed7767f1fc4b/sold
+`pokemon-center-lady-japanese-sword-shield-promo-69` · checked 2026-12-25 · https://alt.xyz/itm/300c77e5-45e4-4b94-a340-ed7767f1fc4b/sold, https://alt.xyz/itm/79a6bb74-4a52-49de-9918-a7552236b967/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-22 at $257
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $170
+- **PSA 10**: 16 sales, newest 2026-12-22 at $257
+- **PSA 9**: 16 sales, newest 2026-05-21 at $318
+- **PSA 8**: 1 sale, newest 2022-07-31 at $20
+- **PSA 6**: 1 sale, newest 2026-10-11 at $67
+- **CGC 10**: 2 sales, newest 2026-07-13 at $230
+- **CGC 8.5**: 1 sale, newest 2024-11-16 at $41
+- **BGS 9.5**: 4 sales, newest 2026-11-01 at $170
+- **BGS 9**: 1 sale, newest 2023-11-07 at $195
+- **CGC Pristine 10**: 2 sales, newest 2026-12-17 at $51
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Card Gym Pikachu #024SP
 `pikachu-japanese-sword-shield-promo-24` · checked 2026-12-24 · https://alt.xyz/itm/c2c852ec-147e-47c6-9179-99a0c288b99e/sold
