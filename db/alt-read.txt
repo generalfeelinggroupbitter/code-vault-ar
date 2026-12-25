@@ -14405,3 +14405,5 @@ dragonite-gx-japanese-dragon-storm-28 | ONEREAD-DONE | 2026-12-25 | replaced 11 
 eevee-snorlax-gx-jp-tag-bolt-gym-box-campaign-promo-297 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Pokemon Card Game Sun & Moon Sm-P Promos Japanese Eevee & Snorlax Gx Stamp [Set Logo]/(Pokemon Card Gym Tag Bolt Booster Box Purchase Campaig) #297SMP
 darkrai-gx-japanese-ultra-shiny-230 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
 victini-japanese-dragon-storm-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 13 grades
+rainbow-energy-celestial-storm-183 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades
+alolan-marowak-gx-japanese-promo-252 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595034 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595098 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123750,9 +123750,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-14 at $5
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Rainbow Energy #183
-`rainbow-energy-celestial-storm-183` · checked 2026-12-24 · https://alt.xyz/itm/29e74cb9-1e6d-4a79-88cd-f9e6db89ac0a/sold
+`rainbow-energy-celestial-storm-183` · checked 2026-12-25 · https://alt.xyz/itm/29e74cb9-1e6d-4a79-88cd-f9e6db89ac0a/sold, https://alt.xyz/itm/7bd90732-5b16-4f7a-9c8f-8d14e2af9450/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $174
+- **PSA 10**: 16 sales, newest 2026-10-18 at $174
+- **PSA 9**: 14 sales, newest 2026-08-27 at $75
+- **PSA 8**: 5 sales, newest 2024-11-22 at $35
+- **PSA 7**: 1 sale, newest 2026-05-01 at $25
+- **CGC 10**: 2 sales, newest 2025-07-27 at $24
+- **BGS 9.5**: 2 sales, newest 2022-08-15 at $30
+- **BGS 9**: 1 sale, newest 2023-06-04 at $24
+- **CGC Authentic**: 2 sales, newest 2026-02-10 at $35
+- **CGC Pristine 10**: 1 sale, newest 2025-09-03 at $280
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Rayquaza Gx #109
 `rayquaza-gx-celestial-storm-109` · checked 2026-12-25 · https://alt.xyz/itm/4f6288e9-0774-447d-83a9-48f11d9a2dd3/sold, https://alt.xyz/itm/c8569e6f-f4a4-46c2-b397-91b9da8f7daa/sold
@@ -125851,10 +125859,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2022-05-09 at $320
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Card Gym Alolan Marowak Gx #252SMP
-`alolan-marowak-gx-japanese-promo-252` · checked 2026-12-24 · https://alt.xyz/itm/729dad08-91a6-40f2-8fe7-2a884be9c236/sold
+`alolan-marowak-gx-japanese-promo-252` · checked 2026-12-25 · https://alt.xyz/itm/729dad08-91a6-40f2-8fe7-2a884be9c236/sold, https://alt.xyz/itm/d6747823-72ad-4688-9a1a-a302559ce028/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-08 at $175
+- **PSA 10**: 16 sales, newest 2026-10-08 at $253
 - **PSA 9**: 2 sales, newest 2026-10-29 at $82
+- **PSA 7**: 1 sale, newest 2026-09-06 at $68
+- **CGC 10**: 7 sales, newest 2026-04-12 at $38
+- **CGC 9**: 1 sale, newest 2026-09-04 at $19
+- **CGC 8**: 1 sale, newest 2025-01-19 at $8
+- **CGC Pristine 10**: 2 sales, newest 2025-08-31 at $49
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Tokyo Dx Firefighter Pikachu #209SMP
 `firefighter-pikachu-japanese-promo-209` · checked 2026-12-25 · https://alt.xyz/itm/d27c5c85-c282-4ada-a1f8-59e30acf4dba/sold, https://alt.xyz/itm/ac7340a8-296a-48f6-95ab-42005a5ae2cc/sold
