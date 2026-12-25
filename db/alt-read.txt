@@ -14291,3 +14291,8 @@ reshiram-gx-japanese-dragon-storm-60 | ONEREAD-DONE | 2026-12-25 | replaced 5 sa
 virizion-gx-lost-thunder-197 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades
 reds-pikachu-jp-20th-anniversary-pokemon-center-promo-270 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 243 from Alt; pop 38 grades
 solgaleo-gx-ultra-prism-173 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 26 grades
+ditto-japanese-thunderclap-spark-sm7a-holo-43 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Pokemon Sun and Moon Strength Expansion Pack Thunderclap Spark Japanese Holo Ditto #43
+pikachu-japanese-holo-242 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Promo Japanese Illustration Contest '24 Pikachu #242
+salamence-gx-dragon-majesty-44 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Pokemon Sun and Moon Dragon Majesty Salamence Gx #73
+suicune-gx-lost-thunder-60 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2026 Pokemon 30th Celebration Special Illustration Rare Gengar Ex #154
+mr-mime-gx-celestial-storm-173 | MACHINE-FAIL | 2026-12-25 | TypeError: Cannot read properties of null (reading 'getElementById')
