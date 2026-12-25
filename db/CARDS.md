@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 638260 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 638556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133453,10 +133453,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-04 at $178
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Reverse Holo Detective Pikachu #14
-`detective-pikachu-japanese-reverse-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/4a9b9955-7f33-4da0-8f31-6bb4ae39d544/sold
+`detective-pikachu-japanese-reverse-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/4a9b9955-7f33-4da0-8f31-6bb4ae39d544/sold, https://alt.xyz/itm/c1d6432f-aa77-4ed0-a7b0-4ed39059f6d1/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-19 at $160
+- **PSA 10**: 16 sales, newest 2026-12-07 at $85
+- **PSA 9**: 16 sales, newest 2026-12-20 at $17
+- **PSA 8**: 9 sales, newest 2026-03-07 at $19
+- **PSA 7**: 1 sale, newest 2026-10-11 at $76
+- **PSA 6**: 2 sales, newest 2026-01-24 at $26
+- **CGC 10**: 15 sales, newest 2026-12-01 at $33
+- **CGC 9.5**: 7 sales, newest 2025-11-14 at $15
+- **CGC 9**: 12 sales, newest 2026-09-30 at $39
+- **CGC 8.5**: 5 sales, newest 2026-03-07 at $12
 - **BGS 10**: 1 sale, newest 2026-12-14 at $150
+- **BGS 9.5**: 8 sales, newest 2026-12-06 at $52
+- **CGC 5.5**: 1 sale, newest 2026-07-05 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-11-28 at $169
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Special Jumbo Card Pack Charizard-Gx Version Detective Pikachu #338SMP
 `detective-pikachu-special-jumbo-card-pack-charizard-gx-version-338` · checked 2026-12-25 · https://alt.xyz/itm/ec1b94ef-22d7-4c35-a7ab-cbe0ea100f0a/sold, https://alt.xyz/itm/f3ff715d-9dee-49ee-a9e3-c4d1045fb052/sold
@@ -135151,10 +135162,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2025-02-07 at $19
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Articuno/Moltres/Zapdos Gx #102
-`articuno-moltres-zapdos-gx-japanese-tag-team-all-stars-102` · checked 2026-12-24 · https://alt.xyz/itm/e6698323-7a2e-4072-bdb9-004903d2e345/sold
+`articuno-moltres-zapdos-gx-japanese-tag-team-all-stars-102` · checked 2026-12-25 · https://alt.xyz/itm/e6698323-7a2e-4072-bdb9-004903d2e345/sold, https://alt.xyz/itm/0d6ce626-6a57-43fc-86d9-68e3661f175b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $147
-- **BGS 10**: 1 sale, newest 2026-12-23 at $161
+- **PSA 10**: 16 sales, newest 2026-12-22 at $115
+- **PSA 9**: 14 sales, newest 2026-12-17 at $16
+- **PSA 8**: 12 sales, newest 2026-10-15 at $48
+- **PSA 7**: 3 sales, newest 2026-08-18 at $38
+- **PSA 6**: 1 sale, newest 2023-10-16 at $7
+- **PSA 5**: 1 sale, newest 2024-01-14 at $11
+- **PSA 3**: 1 sale, newest 2023-11-23 at $17
+- **CGC 10**: 16 sales, newest 2026-12-20 at $23
+- **CGC 9.5**: 16 sales, newest 2026-10-18 at $20
+- **CGC 9**: 16 sales, newest 2026-11-27 at $25
+- **CGC 8.5**: 16 sales, newest 2026-11-15 at $22
+- **CGC 8**: 15 sales, newest 2026-11-03 at $38
+- **CGC 7**: 8 sales, newest 2026-10-25 at $16
+- **BGS 10**: 14 sales, newest 2026-12-23 at $161
+- **BGS 9.5**: 16 sales, newest 2026-12-23 at $51
+- **BGS 8.5**: 1 sale, newest 2026-06-09 at $33
+- **BGS Black Label 10**: 1 sale, newest 2026-06-17 at $2,033
+- **CGC 5**: 3 sales, newest 2026-08-17 at $6
+- **CGC 5.5**: 1 sale, newest 2026-09-12 at $7
+- **CGC 6**: 2 sales, newest 2026-08-26 at $8
+- **CGC 6.5**: 3 sales, newest 2026-09-27 at $13
+- **CGC 7.5**: 10 sales, newest 2026-10-27 at $21
+- **CGC Authentic**: 3 sales, newest 2026-07-13 at $39
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $66
+- **PSA Authentic**: 1 sale, newest 2024-09-08 at $348
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Blue's Tactics #193
 `blues-tactics-japanese-tag-team-gx-all-stars-193` · checked 2026-12-25 · https://alt.xyz/itm/728b5284-1925-443a-9257-1e562113d25c/sold, https://alt.xyz/itm/02cce083-11f6-43b9-a10c-c83e7c88bf7f/sold
