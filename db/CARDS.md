@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598164 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598240 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126710,11 +126710,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-02 at $51
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Celebi/Venusaur Gx #110
-`celebi-venusaur-gx-japanese-tag-bolt-110` · checked 2026-12-24 · https://alt.xyz/itm/a70240c8-a3c0-4628-9d0e-fd3c2342d6ab/sold
+`celebi-venusaur-gx-japanese-tag-bolt-110` · checked 2026-12-25 · https://alt.xyz/itm/a70240c8-a3c0-4628-9d0e-fd3c2342d6ab/sold, https://alt.xyz/itm/6421a1e5-1fee-484c-ad95-5b192818d317/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $138
-- **PSA 9**: 1 sale, newest 2026-10-31 at $60
-- **CGC 10**: 1 sale, newest 2026-11-08 at $62
+- **PSA 10**: 15 sales, newest 2026-12-13 at $138
+- **PSA 9**: 16 sales, newest 2026-10-31 at $60
+- **PSA 8**: 9 sales, newest 2025-11-30 at $30
+- **PSA 6**: 1 sale, newest 2023-10-29 at $8
+- **CGC 10**: 16 sales, newest 2026-11-08 at $62
+- **CGC 9.5**: 1 sale, newest 2024-12-15 at $20
+- **CGC 9**: 3 sales, newest 2026-07-26 at $36
+- **CGC 8.5**: 2 sales, newest 2026-05-31 at $34
+- **CGC 8**: 1 sale, newest 2026-09-27 at $31
+- **BGS 10**: 2 sales, newest 2025-04-15 at $69
+- **BGS 9.5**: 1 sale, newest 2023-12-18 at $30
+- **CGC 7.5**: 2 sales, newest 2026-05-03 at $23
+- **CGC Pristine 10**: 12 sales, newest 2026-07-12 at $133
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Celebi/Venusaur Gx #96
 `celebi-venusaur-gx-japanese-tag-bolt-96` · checked 2026-12-25 · https://alt.xyz/itm/2b51d72a-e0f0-4cfb-8da6-309c7de72ca9/sold, https://alt.xyz/itm/99790804-51a4-4509-b115-869b14727536/sold
