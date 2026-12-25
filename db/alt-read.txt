@@ -14772,3 +14772,5 @@ charizard-gx-all-stars-collection-set-a-traditional-chinese-170 | ONEREAD-DONE |
 dedenne-gx-chinese-gym-restart-participation-promo-92 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 4 grades
 dragonite-gx-unified-minds-229 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 24 grades
 machamp-marshadow-gx-unbroken-bonds-199 | ONEREAD-DONE | 2026-12-25 | replaced 44 sales (last 12 months + Alt's span per grade) with 125 from Alt; pop 33 grades
+eevee-snorlax-gx-team-up-171 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 34 grades
+pikachu-zekrom-gx-team-up-162 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 32 grades

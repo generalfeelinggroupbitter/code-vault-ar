@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616375 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616511 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133559,15 +133559,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-18 at $133
 
 ## 2019 Pokémon Sun and Moon Team Up Eevee/Snorlax Gx #171
-`eevee-snorlax-gx-team-up-171` · checked 2026-12-24 · https://alt.xyz/itm/0616f9a4-8b69-4038-94d8-f29fcfdc2004/sold
+`eevee-snorlax-gx-team-up-171` · checked 2026-12-25 · https://alt.xyz/itm/0616f9a4-8b69-4038-94d8-f29fcfdc2004/sold, https://alt.xyz/itm/95bd1e41-3aad-4638-8a67-61b130cc7faa/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $677
-- **PSA 9**: 7 sales, newest 2026-12-20 at $270
-- **PSA 8**: 1 sale, newest 2026-11-21 at $178
-- **CGC 10**: 3 sales, newest 2026-12-14 at $382
-- **CGC 8.5**: 2 sales, newest 2026-12-12 at $180
+- **PSA 9**: 14 sales, newest 2026-12-20 at $270
+- **PSA 8**: 16 sales, newest 2026-11-21 at $178
+- **PSA 7**: 8 sales, newest 2026-09-20 at $156
+- **PSA 6**: 1 sale, newest 2025-01-22 at $100
+- **PSA 1**: 1 sale, newest 2026-11-23 at $103
+- **CGC 10**: 11 sales, newest 2026-12-14 at $382
+- **CGC 9.5**: 2 sales, newest 2025-10-06 at $151
+- **CGC 9**: 5 sales, newest 2026-09-09 at $225
+- **CGC 8.5**: 3 sales, newest 2026-12-12 at $180
 - **CGC 8**: 2 sales, newest 2026-10-25 at $150
-- **BGS 10**: 1 sale, newest 2026-11-26 at $775
+- **BGS 10**: 2 sales, newest 2026-11-26 at $775
+- **BGS 9.5**: 5 sales, newest 2026-08-01 at $425
+- **BGS 9**: 1 sale, newest 2025-11-24 at $185
+- **BGS Black Label 10**: 1 sale, newest 2023-12-19 at $850
+- **CGC 6.5**: 1 sale, newest 2025-10-25 at $85
+- **CGC Pristine 10**: 8 sales, newest 2026-08-23 at $1,590
+- **SGC 9.5**: 1 sale, newest 2024-09-14 at $33
 
 ## 2019 Pokémon Sun and Moon Team Up Emmet/Ingo #176
 `emmet-ingo-team-up-176` · checked 2026-12-24 · https://alt.xyz/itm/30631ab8-e05b-4f6c-9499-9f0d5d903ef8/sold
@@ -133855,12 +133866,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-06 at $140
 
 ## 2019 Pokémon Sun and Moon Team Up Pikachu/Zekrom Gx #162
-`pikachu-zekrom-gx-team-up-162` · checked 2026-12-24 · https://alt.xyz/itm/e5111d35-7ca2-47e4-bc6f-c7c0641e692e/sold
+`pikachu-zekrom-gx-team-up-162` · checked 2026-12-25 · https://alt.xyz/itm/e5111d35-7ca2-47e4-bc6f-c7c0641e692e/sold, https://alt.xyz/itm/22bebb02-36bc-4381-9421-5167574846bc/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $775
-- **PSA 9**: 12 sales, newest 2026-12-20 at $215
-- **PSA 8**: 2 sales, newest 2026-10-18 at $133
-- **CGC 10**: 1 sale, newest 2026-11-05 at $306
+- **PSA 10**: 15 sales, newest 2026-12-12 at $775
+- **PSA 9**: 15 sales, newest 2026-12-20 at $215
+- **PSA 8**: 16 sales, newest 2026-10-18 at $133
+- **PSA 7**: 8 sales, newest 2026-09-06 at $126
+- **PSA 6**: 2 sales, newest 2026-08-09 at $66
+- **PSA 5**: 1 sale, newest 2022-01-09 at $5
+- **PSA 2**: 1 sale, newest 2026-08-29 at $55
+- **PSA 1**: 2 sales, newest 2026-09-25 at $75
+- **CGC 10**: 10 sales, newest 2026-11-05 at $306
+- **CGC 9.5**: 1 sale, newest 2024-11-15 at $41
+- **CGC 9**: 10 sales, newest 2026-07-19 at $103
+- **CGC 8.5**: 4 sales, newest 2026-03-27 at $140
+- **BGS 10**: 1 sale, newest 2025-07-20 at $821
+- **BGS 9.5**: 3 sales, newest 2025-12-08 at $71
+- **BGS 9**: 2 sales, newest 2026-07-12 at $132
+- **BGS 8**: 1 sale, newest 2026-06-15 at $130
+- **CGC 7.5**: 1 sale, newest 2025-01-16 at $35
+- **CGC Pristine 10**: 5 sales, newest 2026-09-13 at $431
+- **SGC 10**: 2 sales, newest 2025-10-13 at $221
+- **SGC 9**: 1 sale, newest 2025-04-09 at $55
 
 ## 2019 Pokémon Sun and Moon Team Up Pikachu/Zekrom Gx #33
 `pikachu-zekrom-gx-team-up-33` · checked 2026-12-24 · https://alt.xyz/itm/9b4e7dd3-aed0-4f3f-8fa3-09c20f27581a/sold
