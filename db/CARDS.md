@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 621208 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 621403 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131288,15 +131288,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 6 sales, newest 2025-01-13 at $99
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Tag Team Generations Premium Collection Venusaur/Snivy Gx #SM229
-`venusaur-snivy-gx-star-tag-team-generations-promo-sm229` · checked 2026-12-24 · https://alt.xyz/itm/18ff89f5-5777-443e-b37e-5465a31ef65a/sold
+`venusaur-snivy-gx-star-tag-team-generations-promo-sm229` · checked 2026-12-25 · https://alt.xyz/itm/18ff89f5-5777-443e-b37e-5465a31ef65a/sold, https://alt.xyz/itm/03027991-799c-4141-b8a5-617f04ef4d3f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $510
-- **PSA 9**: 15 sales, newest 2026-12-10 at $152
-- **PSA 8**: 1 sale, newest 2026-12-12 at $173
-- **PSA 7**: 1 sale, newest 2026-12-20 at $150
-- **CGC 10**: 3 sales, newest 2026-12-20 at $162
-- **CGC 9.5**: 2 sales, newest 2026-12-09 at $155
-- **CGC 8.5**: 1 sale, newest 2026-11-04 at $164
+- **PSA 10**: 16 sales, newest 2026-12-24 at $530
+- **PSA 9**: 15 sales, newest 2026-12-13 at $118
+- **PSA 8**: 15 sales, newest 2026-12-12 at $173
+- **PSA 7**: 9 sales, newest 2026-12-20 at $150
+- **PSA 6**: 1 sale, newest 2025-11-17 at $29
+- **PSA 4**: 1 sale, newest 2026-08-18 at $76
+- **PSA 2**: 1 sale, newest 2026-06-13 at $85
+- **PSA 1**: 1 sale, newest 2026-02-13 at $45
+- **CGC 10**: 16 sales, newest 2026-12-20 at $162
+- **CGC 9.5**: 6 sales, newest 2026-12-09 at $155
+- **CGC 9**: 16 sales, newest 2026-11-15 at $106
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $125
+- **CGC 8**: 4 sales, newest 2026-05-28 at $71
+- **CGC 7**: 4 sales, newest 2026-06-04 at $35
+- **BGS 9.5**: 1 sale, newest 2024-07-23 at $41
+- **BGS 9**: 2 sales, newest 2026-11-07 at $93
+- **BGS 8.5**: 1 sale, newest 2025-10-25 at $60
+- **CGC 6.5**: 2 sales, newest 2026-09-11 at $44
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $84
+- **CGC Authentic**: 3 sales, newest 2026-07-01 at $90
+- **CGC Pristine 10**: 6 sales, newest 2026-12-10 at $582
+- **Factory Sealed**: 1 sale, newest 2026-09-22 at $77
+- **SGC 6**: 1 sale, newest 2025-03-16 at $16
+- **SGC 7**: 1 sale, newest 2026-08-09 at $66
+- **SGC 9**: 1 sale, newest 2024-01-02 at $14
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Tag Team Tins Eevee/Snorlax Gx #SM169
 `eevee-snorlax-gx-star-tag-team-tins-promo-sm169` · checked 2026-12-25 · https://alt.xyz/itm/55ac9161-678b-484d-ab42-013241f18363/sold, https://alt.xyz/itm/97e1d342-faa4-40ed-adb8-22756a19ea26/sold
@@ -132108,11 +132126,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-22 at $150
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Blastoise/Piplup Gx #253
-`blastoise-piplup-gx-cosmic-eclipse-253` · checked 2026-12-24 · https://alt.xyz/itm/43a9c2ad-8d23-45b0-b0f7-eed57cee8980/sold
+`blastoise-piplup-gx-cosmic-eclipse-253` · checked 2026-12-25 · https://alt.xyz/itm/43a9c2ad-8d23-45b0-b0f7-eed57cee8980/sold, https://alt.xyz/itm/c91f4fdc-3b61-485f-b156-d718b13d079d/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-12 at $630
-- **PSA 9**: 12 sales, newest 2026-12-18 at $240
-- **CGC 10**: 3 sales, newest 2026-11-16 at $250
+- **PSA 10**: 16 sales, newest 2026-12-12 at $630
+- **PSA 9**: 16 sales, newest 2026-12-24 at $214
+- **PSA 8**: 16 sales, newest 2026-10-18 at $123
+- **PSA 7**: 9 sales, newest 2026-09-06 at $124
+- **PSA 6**: 1 sale, newest 2022-03-27 at $21
+- **PSA 5**: 4 sales, newest 2026-08-09 at $67
+- **PSA 4**: 3 sales, newest 2026-08-09 at $51
+- **PSA 2**: 1 sale, newest 2026-06-20 at $65
+- **CGC 10**: 16 sales, newest 2026-11-16 at $250
+- **CGC 9.5**: 3 sales, newest 2026-06-02 at $150
+- **CGC 9**: 9 sales, newest 2026-09-07 at $119
+- **CGC 8.5**: 8 sales, newest 2026-04-15 at $115
+- **CGC 8**: 2 sales, newest 2026-08-11 at $90
+- **BGS 9.5**: 7 sales, newest 2026-04-03 at $245
+- **BGS 9**: 6 sales, newest 2026-01-11 at $67
+- **BGS 8**: 1 sale, newest 2026-12-12 at $132
+- **BGS 7.5**: 2 sales, newest 2024-11-12 at $33
+- **CGC 7.5**: 1 sale, newest 2026-12-03 at $108
+- **CGC Pristine 10**: 1 sale, newest 2026-10-27 at $675
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Flygon Gx #256
 `flygon-gx-cosmic-eclipse-256` · checked 2026-12-24 · https://alt.xyz/itm/41734db1-5f97-4724-bbc5-9e2d292bc7e1/sold
