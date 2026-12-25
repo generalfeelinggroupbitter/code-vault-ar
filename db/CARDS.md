@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641240 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641382 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130628,10 +130628,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-11 at $160
 
 ## 2019 Pokémon Japanese Sun and Moon Double Blaze Alolan Muk Gx/Muk #099
-`alolan-muk-gx-muk-japanese-double-blaze-99` · checked 2026-12-24 · https://alt.xyz/itm/b0097d21-38c9-4197-8708-878092d41eaf/sold
+`alolan-muk-gx-muk-japanese-double-blaze-99` · checked 2026-12-25 · https://alt.xyz/itm/b0097d21-38c9-4197-8708-878092d41eaf/sold, https://alt.xyz/itm/a05e590b-d8a6-4468-a606-25bc3729a549/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-04 at $182
-- **CGC 10**: 1 sale, newest 2026-09-28 at $180
+- **PSA 10**: 15 sales, newest 2026-12-23 at $132
+- **PSA 9**: 16 sales, newest 2026-08-16 at $52
+- **PSA 8**: 11 sales, newest 2026-03-07 at $29
+- **CGC 10**: 8 sales, newest 2026-11-01 at $25
+- **CGC 9.5**: 2 sales, newest 2025-10-20 at $32
+- **CGC 9**: 1 sale, newest 2025-03-23 at $22
+- **CGC 8.5**: 1 sale, newest 2026-01-20 at $20
+- **BGS 9.5**: 1 sale, newest 2026-01-21 at $38
+- **CGC Pristine 10**: 5 sales, newest 2026-09-27 at $110
 
 ## 2019 Pokémon Japanese Sword & Shield V Starter Set Grass Snorlax #10
 `snorlax-japanese-sword-shield-v-starter-set-grass-10` · checked 2026-12-24 · https://alt.xyz/itm/cfa231e4-607d-4b55-9b93-dba1dca46477/sold
@@ -134229,9 +134236,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-06-18 at $10
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Mewtwo Gx #31
-`mewtwo-gx-hidden-fates-31` · checked 2026-12-24 · https://alt.xyz/itm/962bf1ac-e0c3-48c4-bd3e-97785c22ea93/sold
+`mewtwo-gx-hidden-fates-31` · checked 2026-12-25 · https://alt.xyz/itm/962bf1ac-e0c3-48c4-bd3e-97785c22ea93/sold, https://alt.xyz/itm/bb653d1e-2ad6-4bd9-a1b1-a4326740f024/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $199
+- **PSA 10**: 16 sales, newest 2026-12-20 at $118
+- **PSA 9**: 13 sales, newest 2026-12-12 at $55
+- **PSA 8**: 16 sales, newest 2026-10-08 at $21
+- **PSA 7**: 8 sales, newest 2026-11-30 at $30
+- **PSA 6**: 1 sale, newest 2026-03-19 at $15
+- **PSA 5**: 4 sales, newest 2026-10-20 at $20
+- **PSA 4**: 1 sale, newest 2026-06-21 at $30
+- **PSA 1**: 1 sale, newest 2026-08-17 at $56
+- **CGC 10**: 8 sales, newest 2026-10-01 at $31
+- **CGC 9.5**: 2 sales, newest 2026-08-23 at $16
+- **CGC 9**: 15 sales, newest 2026-10-25 at $11
+- **CGC 8.5**: 12 sales, newest 2026-12-05 at $12
+- **CGC 8**: 2 sales, newest 2026-12-16 at $9
+- **CGC 7**: 1 sale, newest 2026-01-28 at $15
+- **CGC 4**: 1 sale, newest 2024-07-07 at $10
+- **CGC 6**: 1 sale, newest 2026-08-09 at $7
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $12
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Foil Pikachu #19
 `pikachu-hidden-fates-reverse-holo-19` · checked 2026-12-25 · https://alt.xyz/itm/f2f1ef66-8ae6-4084-9e1e-1cf49f7367c5/sold, https://alt.xyz/itm/a32b18d3-b9db-49e1-bc72-f5a11ca90df3/sold

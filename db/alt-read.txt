@@ -15126,3 +15126,5 @@ quagsire-japanese-strength-expansion-pack-night-unison-22 | ONEREAD-DONE | 2026-
 aerodactyl-gx-unified-minds-106 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 22 grades
 cinccino-sword-shield-star-promo-staff-prerelease-swsh009 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 15 grades
 mew-mewtwo-gx-japanese-miracle-twin-29 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 29 grades
+alolan-muk-gx-muk-japanese-double-blaze-99 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 16 grades
+mewtwo-gx-hidden-fates-31 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 31 grades
