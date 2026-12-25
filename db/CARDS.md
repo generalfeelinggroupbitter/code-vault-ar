@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596105 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596233 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123094,9 +123094,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $86
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Rainbow Energy #86
-`rainbow-energy-japanese-strength-expansion-pack-champion-road-86` · checked 2026-12-24 · https://alt.xyz/itm/7c119cd3-947c-4d8d-85bc-5c58b37851ba/sold
+`rainbow-energy-japanese-strength-expansion-pack-champion-road-86` · checked 2026-12-25 · https://alt.xyz/itm/7c119cd3-947c-4d8d-85bc-5c58b37851ba/sold, https://alt.xyz/itm/83e2f704-d1a5-4cbf-bd88-8dc8a48c25b9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $116
+- **PSA 10**: 9 sales, newest 2026-11-02 at $116
+- **PSA 9**: 5 sales, newest 2025-03-23 at $23
+- **BGS 9.5**: 1 sale, newest 2025-03-16 at $42
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Scizor Gx #71
 `scizor-gx-japanese-strength-expansion-pack-champion-road-71` · checked 2026-12-25 · https://alt.xyz/itm/8f6c7603-3c3d-4917-beaf-9909c32277c6/sold, https://alt.xyz/itm/8e3e5525-35bb-443e-a6cd-da2e9f73e44f/sold
@@ -126791,11 +126793,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-07-05 at $397
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Latias/Latios Gx #060
-`latias-latios-gx-japanese-tag-bolt-60` · checked 2026-12-24 · https://alt.xyz/itm/00be416a-ecfa-483c-bd2a-15a5419777d4/sold
+`latias-latios-gx-japanese-tag-bolt-60` · checked 2026-12-25 · https://alt.xyz/itm/00be416a-ecfa-483c-bd2a-15a5419777d4/sold, https://alt.xyz/itm/d34ae144-a4a7-4f76-82f5-4963ff669e16/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $120
-- **PSA 9**: 7 sales, newest 2026-12-14 at $50
-- **CGC 10**: 4 sales, newest 2026-11-19 at $52
+- **PSA 9**: 13 sales, newest 2026-12-24 at $48
+- **PSA 8**: 13 sales, newest 2026-09-01 at $36
+- **PSA 7**: 3 sales, newest 2026-02-01 at $26
+- **PSA 6**: 6 sales, newest 2026-09-02 at $21
+- **PSA 5**: 5 sales, newest 2025-12-31 at $25
+- **PSA 4**: 1 sale, newest 2023-09-18 at $11
+- **CGC 10**: 14 sales, newest 2026-12-21 at $36
+- **CGC 9.5**: 6 sales, newest 2026-07-25 at $26
+- **CGC 9**: 16 sales, newest 2026-10-29 at $48
+- **CGC 8.5**: 7 sales, newest 2026-10-18 at $32
+- **CGC 8**: 4 sales, newest 2026-12-03 at $43
+- **BGS 10**: 6 sales, newest 2026-06-29 at $104
+- **BGS 9.5**: 8 sales, newest 2026-12-23 at $52
+- **BGS 9**: 2 sales, newest 2026-09-06 at $49
+- **BGS 8.5**: 1 sale, newest 2026-08-23 at $26
+- **BGS 8**: 1 sale, newest 2025-11-06 at $18
+- **CGC 6.5**: 2 sales, newest 2026-09-20 at $12
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $20
+- **CGC Pristine 10**: 14 sales, newest 2026-12-20 at $47
+- **PSA Authentic**: 1 sale, newest 2024-09-08 at $564
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Latias/Latios Gx #105
 `latias-latios-gx-japanese-tag-bolt-105` · checked 2026-12-25 · https://alt.xyz/itm/3df9c903-c3c0-4d8e-ab61-a4a31f1d8f98/sold, https://alt.xyz/itm/77caddae-7830-4ef6-957b-fd157cd6d006/sold
