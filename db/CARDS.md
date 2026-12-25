@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585112 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585197 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123928,14 +123928,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-22 at $50
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Dialga Gx #138
-`dialga-gx-forbidden-light-138` · checked 2026-12-24 · https://alt.xyz/itm/07042b1c-00eb-445b-b161-2e3c9a0c1b58/sold
+`dialga-gx-forbidden-light-138` · checked 2026-12-25 · https://alt.xyz/itm/07042b1c-00eb-445b-b161-2e3c9a0c1b58/sold, https://alt.xyz/itm/81b4d901-a7c9-43a6-9648-bd689f4b1af3/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-21 at $670
-- **PSA 9**: 4 sales, newest 2026-12-07 at $85
-- **PSA 8**: 2 sales, newest 2026-12-17 at $60
-- **PSA 7**: 2 sales, newest 2026-11-26 at $100
-- **CGC 10**: 1 sale, newest 2026-12-13 at $162
-- **CGC 9**: 1 sale, newest 2026-10-19 at $85
+- **PSA 10**: 14 sales, newest 2026-12-21 at $670
+- **PSA 9**: 16 sales, newest 2026-12-07 at $85
+- **PSA 8**: 11 sales, newest 2026-12-17 at $60
+- **PSA 7**: 7 sales, newest 2026-11-26 at $100
+- **PSA 6**: 1 sale, newest 2022-11-11 at $20
+- **PSA 4**: 1 sale, newest 2023-05-03 at $7
+- **CGC 10**: 2 sales, newest 2026-12-13 at $162
+- **CGC 9**: 3 sales, newest 2026-10-19 at $85
+- **CGC 8.5**: 2 sales, newest 2025-09-14 at $90
+- **CGC 7.5**: 1 sale, newest 2026-06-22 at $23
+- **CGC Pristine 10**: 3 sales, newest 2026-12-09 at $529
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Greninja Gx #133
 `greninja-gx-forbidden-light-133` · checked 2026-12-24 · https://alt.xyz/itm/1f727120-120b-4bb5-a35d-d673dbbc3a89/sold
@@ -125142,10 +125147,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-12-13 at $70
 
 ## 2018 Pokémon Sun and Moon Sky Splitting Charisma Japanese Hyper Rare Rayquaza Gx #109
-`rayquaza-gx-japanese-sky-splitting-charisma-109` · checked 2026-12-24 · https://alt.xyz/itm/c1755556-5630-4943-b135-e9beb23c55d3/sold
+`rayquaza-gx-japanese-sky-splitting-charisma-109` · checked 2026-12-25 · https://alt.xyz/itm/c1755556-5630-4943-b135-e9beb23c55d3/sold, https://alt.xyz/itm/3a7238b3-65ea-4cd9-aca8-18dd06c060b7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-17 at $810
+- **PSA 10**: 15 sales, newest 2026-12-17 at $810
+- **PSA 9**: 14 sales, newest 2026-05-28 at $361
+- **PSA 8**: 7 sales, newest 2026-04-25 at $146
+- **CGC 10**: 6 sales, newest 2026-03-29 at $420
 - **CGC 9.5**: 1 sale, newest 2026-11-04 at $237
+- **CGC 9**: 2 sales, newest 2025-06-05 at $85
+- **CGC 8**: 1 sale, newest 2024-09-20 at $41
+- **BGS 9.5**: 1 sale, newest 2024-12-21 at $106
+- **CGC 7.5**: 1 sale, newest 2025-04-03 at $30
+- **CGC Pristine 10**: 3 sales, newest 2026-04-20 at $1,499
 
 ## 2018 Pokémon Sun and Moon Sky Splitting Charisma Japanese Plusle #035
 `plusle-japanese-sky-splitting-charisma-35` · checked 2026-12-24 · https://alt.xyz/itm/c31ca005-7918-467f-b0a8-f18211822535/sold
