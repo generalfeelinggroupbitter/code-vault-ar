@@ -15037,3 +15037,5 @@ celebi-star-promo-sm224 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 
 mew-tag-team-gx-deluxe-starter-set-342 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 19 grades
 snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 15 grades
 meowth-japanese-double-blaze-67 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 14 grades
+pikachu-japanese-promo-367 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 29 grades
+charizard-gx-reshiram-japanese-double-blaze-96 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 23 grades

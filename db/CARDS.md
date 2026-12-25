@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 634928 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635104 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133356,9 +133356,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-04 at $360
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Charizard Gx/Reshiram #96
-`charizard-gx-reshiram-japanese-double-blaze-96` · checked 2026-12-24 · https://alt.xyz/itm/03fccb48-bd75-423e-85ad-4bb9aad8e63a/sold
+`charizard-gx-reshiram-japanese-double-blaze-96` · checked 2026-12-25 · https://alt.xyz/itm/03fccb48-bd75-423e-85ad-4bb9aad8e63a/sold, https://alt.xyz/itm/6029bd3a-2f09-4557-a414-71e27809bf58/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-07 at $216
+- **PSA 10**: 15 sales, newest 2026-12-07 at $216
+- **PSA 9**: 16 sales, newest 2026-12-13 at $69
+- **PSA 8**: 14 sales, newest 2026-09-23 at $51
+- **PSA 7**: 6 sales, newest 2026-10-28 at $33
+- **CGC 10**: 16 sales, newest 2026-06-09 at $80
+- **CGC 9.5**: 2 sales, newest 2026-03-30 at $37
+- **CGC 9**: 9 sales, newest 2026-08-16 at $34
+- **CGC 8.5**: 2 sales, newest 2026-12-23 at $40
+- **BGS 9.5**: 4 sales, newest 2025-08-31 at $74
+- **BGS 9**: 2 sales, newest 2026-09-10 at $37
+- **BGS 8.5**: 1 sale, newest 2026-12-15 at $39
+- **CGC Pristine 10**: 11 sales, newest 2026-12-13 at $126
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Charizard/Reshiram Gx #7
 `charizard-reshiram-gx-japanese-double-blaze-7` · checked 2026-12-24 · https://alt.xyz/itm/41ef45fc-7339-411e-9548-cc74e66c3959/sold
@@ -134388,9 +134399,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-29 at $630
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Mewtwo and Mew Gx Special Jumbo Pikachu #367SMP
-`pikachu-japanese-promo-367` · checked 2026-12-24 · https://alt.xyz/itm/0577d537-5ed5-4844-ad1c-6d1ce5e66e2a/sold
+`pikachu-japanese-promo-367` · checked 2026-12-25 · https://alt.xyz/itm/0577d537-5ed5-4844-ad1c-6d1ce5e66e2a/sold, https://alt.xyz/itm/de646b65-4c9a-4354-bae3-d2b85be3d50c/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $169
+- **PSA 9**: 14 sales, newest 2026-12-24 at $41
+- **PSA 8**: 16 sales, newest 2026-11-15 at $29
+- **PSA 7**: 1 sale, newest 2026-04-02 at $17
+- **PSA 6**: 7 sales, newest 2026-09-28 at $29
+- **PSA 5**: 1 sale, newest 2026-05-24 at $20
+- **PSA 1**: 1 sale, newest 2026-05-03 at $100
+- **CGC 10**: 16 sales, newest 2026-11-28 at $30
+- **CGC 9.5**: 4 sales, newest 2026-09-19 at $70
+- **CGC 9**: 6 sales, newest 2026-07-16 at $38
+- **CGC 8.5**: 5 sales, newest 2026-07-30 at $62
+- **BGS 10**: 1 sale, newest 2022-06-11 at $84
+- **BGS 9.5**: 2 sales, newest 2026-12-13 at $92
+- **CGC 7.5**: 1 sale, newest 2026-12-11 at $30
+- **CGC Authentic**: 1 sale, newest 2026-01-17 at $17
+- **CGC Pristine 10**: 8 sales, newest 2026-12-06 at $103
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Mewtwo Hr Competition Mewtwo Gx #364/SM-P
 `mewtwo-gx-japanese-promo-364` · checked 2026-12-25 · https://alt.xyz/itm/4ebf2748-1c59-4dca-81c6-302a4d3bde47/sold, https://alt.xyz/itm/edda7411-e5ea-4168-8c25-6018b405c320/sold
