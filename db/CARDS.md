@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642017 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642099 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131118,9 +131118,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2024-11-03 at $312
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Arceus/Dialga/Palkia Gx #112
-`arceus-dialga-palkia-gx-alter-genesis-112` · checked 2026-12-24 · https://alt.xyz/itm/00e04012-98f0-49dc-a7e6-055ebe8c285d/sold
+`arceus-dialga-palkia-gx-alter-genesis-112` · checked 2026-12-26 · https://alt.xyz/itm/00e04012-98f0-49dc-a7e6-055ebe8c285d/sold, https://alt.xyz/itm/d454d241-5d20-4eca-ae11-ff9ce6de3ff1/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $150
+- **PSA 10**: 16 sales, newest 2026-12-12 at $150
+- **PSA 9**: 9 sales, newest 2026-11-03 at $45
+- **PSA 6**: 2 sales, newest 2026-11-13 at $35
+- **PSA 3**: 1 sale, newest 2024-11-09 at $18
+- **CGC 10**: 6 sales, newest 2026-09-24 at $55
+- **CGC 9.5**: 1 sale, newest 2026-04-07 at $40
+- **CGC 9**: 1 sale, newest 2026-04-04 at $40
+- **CGC 8.5**: 1 sale, newest 2024-09-01 at $16
+- **CGC 7**: 1 sale, newest 2025-09-24 at $21
+- **BGS 10**: 1 sale, newest 2024-06-18 at $76
+- **BGS Black Label 10**: 1 sale, newest 2025-12-12 at $790
+- **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $77
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Arceus/Dialga/Palkia Gx #100
 `arceus-dialga-palkia-gx-japanese-alter-genesis-100` · checked 2026-12-25 · https://alt.xyz/itm/4acb3955-d30b-43df-9047-575c4d82640f/sold, https://alt.xyz/itm/f78c7384-9f9d-4bf1-8566-87823a9922ea/sold
@@ -134782,9 +134793,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $110
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Misty's Favor #85
-`mistys-favor-japanese-miracle-twin-85` · checked 2026-12-24 · https://alt.xyz/itm/469d006b-014f-44b5-99b0-f2f1c225f057/sold
+`mistys-favor-japanese-miracle-twin-85` · checked 2026-12-26 · https://alt.xyz/itm/469d006b-014f-44b5-99b0-f2f1c225f057/sold, https://alt.xyz/itm/1a02dcca-c966-4cdd-a8c2-6bc54cb9f473/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $183
+- **PSA 10**: 11 sales, newest 2026-11-18 at $131
+- **PSA 9**: 6 sales, newest 2026-02-27 at $17
+- **CGC 10**: 16 sales, newest 2026-10-25 at $8
+- **CGC 9.5**: 1 sale, newest 2026-01-04 at $12
+- **CGC 9**: 7 sales, newest 2026-10-25 at $7
+- **CGC 8**: 1 sale, newest 2026-07-05 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $62
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Hyper Rare Latios Gx #109
 `latios-gx-japanese-miracle-twins-109` · checked 2026-12-25 · https://alt.xyz/itm/dd68ae7a-2953-4063-be1f-455f7ea213d0/sold, https://alt.xyz/itm/337a29ae-7c12-4ce6-a4fa-42205af7dda0/sold
