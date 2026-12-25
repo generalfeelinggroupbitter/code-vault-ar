@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597853 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597940 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123793,10 +123793,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-15 at $81
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Electrode Gx #48
-`electrode-gx-celestial-storm-48` · checked 2026-12-24 · https://alt.xyz/itm/7e6befc7-4771-450b-8d60-8bbde8f889a7/sold
+`electrode-gx-celestial-storm-48` · checked 2026-12-25 · https://alt.xyz/itm/7e6befc7-4771-450b-8d60-8bbde8f889a7/sold, https://alt.xyz/itm/98c0d245-95c9-4414-9f30-6dcc89ec4ffc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $178
-- **CGC 10**: 1 sale, newest 2026-12-02 at $60
+- **PSA 10**: 14 sales, newest 2026-11-22 at $178
+- **PSA 9**: 10 sales, newest 2026-07-12 at $25
+- **PSA 8**: 3 sales, newest 2026-05-22 at $33
+- **CGC 10**: 4 sales, newest 2026-12-02 at $60
+- **CGC 9.5**: 2 sales, newest 2026-06-23 at $36
+- **CGC 9**: 2 sales, newest 2026-12-22 at $25
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $8
+- **BGS 9**: 1 sale, newest 2023-03-28 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $130
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Holo Jirachi #97
 `jirachi-celestial-storm-holo-97` · checked 2026-12-25 · https://alt.xyz/itm/b21cbeed-9b2a-4397-8c68-79461ed4b49b/sold, https://alt.xyz/itm/aded76c9-fb8c-4bf7-8796-957cc6c9168f/sold
@@ -125001,10 +125008,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-09 at $70
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Metagross Gx #234
-`metagross-gx-japanese-high-class-pack-ultra-shiny-234` · checked 2026-12-24 · https://alt.xyz/itm/be56874c-570d-440b-b91a-9ebf79ed7f31/sold
+`metagross-gx-japanese-high-class-pack-ultra-shiny-234` · checked 2026-12-25 · https://alt.xyz/itm/be56874c-570d-440b-b91a-9ebf79ed7f31/sold, https://alt.xyz/itm/cb3e7c80-e25f-4308-81fc-c2a0b7921ca1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $118
-- **CGC 10**: 2 sales, newest 2026-12-10 at $54
+- **PSA 10**: 14 sales, newest 2026-11-11 at $118
+- **PSA 9**: 16 sales, newest 2026-12-21 at $22
+- **PSA 8**: 5 sales, newest 2026-03-30 at $18
+- **PSA 7**: 1 sale, newest 2023-11-16 at $25
+- **CGC 10**: 9 sales, newest 2026-12-10 at $54
+- **CGC 9**: 4 sales, newest 2026-01-04 at $14
+- **BGS 8.5**: 1 sale, newest 2025-04-09 at $20
+- **CGC Pristine 10**: 6 sales, newest 2026-10-25 at $56
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Mewtwo Gx #219
 `mewtwo-gx-japanese-high-class-pack-ultra-shiny-219` · checked 2026-12-25 · https://alt.xyz/itm/ca9d0100-e37f-41a3-b83d-fcbd8790aa00/sold, https://alt.xyz/itm/321ebaf3-1339-4bf3-a045-637449f38919/sold
