@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600463 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600557 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124873,9 +124873,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-06-18 at $88
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Greninja Gx #20
-`greninja-gx-japanese-forbidden-light-20` · checked 2026-12-24 · https://alt.xyz/itm/27609a5a-ae90-4653-b03d-7abf00145d57/sold
+`greninja-gx-japanese-forbidden-light-20` · checked 2026-12-25 · https://alt.xyz/itm/27609a5a-ae90-4653-b03d-7abf00145d57/sold, https://alt.xyz/itm/9ef7c9e1-9526-4d1b-835d-e0afeae914ed/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $120
+- **PSA 10**: 16 sales, newest 2026-11-03 at $120
+- **PSA 9**: 7 sales, newest 2026-11-18 at $38
+- **PSA 8**: 2 sales, newest 2025-06-01 at $10
+- **CGC 10**: 15 sales, newest 2026-11-25 at $21
+- **CGC 9**: 1 sale, newest 2025-04-20 at $13
+- **CGC 8**: 1 sale, newest 2026-10-25 at $7
+- **BGS 10**: 1 sale, newest 2025-03-03 at $85
+- **CGC Pristine 10**: 10 sales, newest 2026-10-18 at $56
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Greninja Gx #95
 `greninja-gx-japanese-forbidden-light-95` · checked 2026-12-25 · https://alt.xyz/itm/caf3f364-fb48-4e2f-a23d-e16eb76aa08e/sold, https://alt.xyz/itm/a0283e2f-c337-43cf-bd64-231130b01cf0/sold
@@ -126668,9 +126675,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-30 at $13
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Deoxys #042
-`deoxys-japanese-sky-splitting-charisma-42` · checked 2026-12-24 · https://alt.xyz/itm/7ad62f79-23f7-404b-babb-eba835e3c9a2/sold
+`deoxys-japanese-sky-splitting-charisma-42` · checked 2026-12-25 · https://alt.xyz/itm/7ad62f79-23f7-404b-babb-eba835e3c9a2/sold, https://alt.xyz/itm/70b67885-a78a-4f94-a333-cc2624564968/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-22 at $62
+- **PSA 10**: 16 sales, newest 2026-12-22 at $62
+- **PSA 9**: 4 sales, newest 2026-09-01 at $23
+- **CGC 10**: 16 sales, newest 2026-12-13 at $17
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $7
+- **CGC 9**: 3 sales, newest 2026-08-26 at $14
+- **CGC 8.5**: 1 sale, newest 2026-01-15 at $9
+- **CGC 8**: 2 sales, newest 2026-05-24 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-09-06 at $75
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Groudon #050
 `groudon-japanese-sky-splitting-charisma-50` · checked 2026-12-25 · https://alt.xyz/itm/86fd689d-e3df-436b-a1f9-639f30531f41/sold, https://alt.xyz/itm/25d78637-ab16-4358-9237-e8247ef619d5/sold
