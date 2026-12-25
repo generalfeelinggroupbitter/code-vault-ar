@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590563 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590614 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122974,11 +122974,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $162
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Fairy Rise Mimikyu Gx #54
-`mimikyu-gx-japanese-strength-expansion-pack-fairy-rise-54` · checked 2026-12-24 · https://alt.xyz/itm/c0cbf939-ca80-46b2-8904-9d336c1db6e3/sold
+`mimikyu-gx-japanese-strength-expansion-pack-fairy-rise-54` · checked 2026-12-25 · https://alt.xyz/itm/c0cbf939-ca80-46b2-8904-9d336c1db6e3/sold, https://alt.xyz/itm/093b9f72-63bd-4069-941a-fd4ad7293d1c/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-14 at $293
-- **PSA 9**: 5 sales, newest 2026-10-27 at $100
-- **CGC 10**: 1 sale, newest 2026-11-08 at $55
+- **PSA 10**: 16 sales, newest 2026-12-14 at $293
+- **PSA 9**: 15 sales, newest 2026-10-27 at $100
+- **PSA 8**: 2 sales, newest 2026-03-27 at $45
+- **PSA 7**: 1 sale, newest 2025-10-10 at $30
+- **PSA 5**: 1 sale, newest 2024-08-18 at $6
+- **CGC 10**: 8 sales, newest 2026-11-08 at $55
+- **CGC 9**: 2 sales, newest 2026-11-26 at $43
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $26
+- **CGC 7.5**: 1 sale, newest 2026-03-23 at $36
+- **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $288
+- **PSA 7.5**: 1 sale, newest 2021-10-28 at $10
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Thunderclap Spark White Kyurem #21
 `white-kyurem-japanese-strength-expansion-pack-thunderclap-spark-21` · checked 2026-12-24 · https://alt.xyz/itm/d3f9a8d6-b9cc-4ef0-af77-8ee3820a91f2/sold
@@ -123258,10 +123266,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-15 at $65
 
 ## 2018 Pokémon Sun & Moon Celestial Storm Cosmos Toys R US Treecko-Reverse #8
-`treecko-reverse-celestial-storm-cosmos-reverse-holo-8` · checked 2026-12-24 · https://alt.xyz/itm/7673ede6-b03d-4c63-9172-5e69c321d779/sold
+`treecko-reverse-celestial-storm-cosmos-reverse-holo-8` · checked 2026-12-25 · https://alt.xyz/itm/7673ede6-b03d-4c63-9172-5e69c321d779/sold, https://alt.xyz/itm/b0511c90-edb0-4ed3-9a83-826ec5598f70/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-11 at $560
-- **PSA 7**: 1 sale, newest 2026-10-07 at $290
+- **PSA 9**: 2 sales, newest 2026-04-20 at $285
+- **PSA 8**: 7 sales, newest 2026-10-11 at $560
+- **PSA 7**: 2 sales, newest 2026-10-07 at $290
+- **PSA 6**: 1 sale, newest 2024-11-23 at $10
+- **PSA 5**: 1 sale, newest 2026-04-22 at $32
 
 ## 2018 Pokémon Sun & Moon Eevee Gx Starter Set Japanese Eevee Gx #18
 `eevee-gx-japanese-starter-set-18` · checked 2026-12-24 · https://alt.xyz/itm/0fbfbb5d-aab4-4dd0-bdc8-3d5b42838779/sold
