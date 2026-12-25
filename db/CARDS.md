@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628933 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628992 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136214,9 +136214,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-13 at $200
 
 ## 2019 Pokémon Sun and Moon Unified Minds Aerodactyl Gx #224
-`aerodactyl-gx-unified-minds-224` · checked 2026-12-24 · https://alt.xyz/itm/658d4e83-13e8-4679-b14e-e7e60094e0b5/sold
+`aerodactyl-gx-unified-minds-224` · checked 2026-12-25 · https://alt.xyz/itm/658d4e83-13e8-4679-b14e-e7e60094e0b5/sold, https://alt.xyz/itm/d7644236-1969-4766-8fee-9e3df71c261b/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $255
+- **PSA 10**: 16 sales, newest 2026-12-06 at $255
+- **PSA 9**: 15 sales, newest 2026-11-28 at $55
+- **PSA 8**: 3 sales, newest 2026-01-17 at $35
+- **PSA 7**: 2 sales, newest 2026-06-20 at $40
+- **PSA 6**: 1 sale, newest 2026-09-04 at $12
+- **CGC 10**: 3 sales, newest 2026-03-18 at $24
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $23
+- **CGC 9**: 1 sale, newest 2025-11-12 at $15
+- **CGC 8.5**: 3 sales, newest 2026-08-15 at $10
+- **BGS 9.5**: 1 sale, newest 2022-10-02 at $42
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Exeggutor Gx/Rowlet #1
 `alolan-exeggutor-gx-rowlet-unified-minds-1` · checked 2026-12-24 · https://alt.xyz/itm/d0ed3272-6e43-47de-9635-62546093ed32/sold
@@ -137204,9 +137213,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-05 at $199
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Galarian Slowpoke #172SP
-`galarian-slowpoke-japanese-sword-shield-promo-172` · checked 2026-12-24 · https://alt.xyz/itm/835fcc2b-3294-4b98-b2d1-9709ba74a5fa/sold
+`galarian-slowpoke-japanese-sword-shield-promo-172` · checked 2026-12-25 · https://alt.xyz/itm/835fcc2b-3294-4b98-b2d1-9709ba74a5fa/sold, https://alt.xyz/itm/4fb7bf11-aafc-4455-9f39-09d04ce0c3b3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $243
+- **PSA 10**: 16 sales, newest 2026-12-11 at $243
+- **PSA 9**: 4 sales, newest 2024-07-22 at $10
+- **PSA 8**: 1 sale, newest 2024-02-27 at $6
+- **PSA 7**: 1 sale, newest 2026-11-15 at $17
+- **PSA 5**: 1 sale, newest 2026-11-19 at $21
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Lucario Event Prize Lucario V #304SP
 `lucario-v-japanese-sword-shield-promo-304` · checked 2026-12-24 · https://alt.xyz/itm/a80244b3-0dae-4f6f-b806-e6d4def9b3a0/sold
