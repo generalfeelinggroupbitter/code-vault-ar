@@ -14425,3 +14425,5 @@ cubone-japanese-forbidden-light-41 | ONEREAD-DONE | 2026-12-25 | replaced 20 sal
 white-kyurem-gx-japanese-dragon-storm-57 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades
 reshiram-gx-japanese-dragon-storm-54 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 13 grades
 zeraora-japanese-thunderclap-spark-holo-69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
+reshiram-ultra-17 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
+salamence-gx-japanese-champion-road-72 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 7 grades

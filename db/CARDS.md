@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595932 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595968 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124019,10 +124019,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-20 at $57
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Salamence Gx #072
-`salamence-gx-japanese-champion-road-72` · checked 2026-12-24 · https://alt.xyz/itm/73ac9866-e3c4-4045-b264-0976db05f154/sold
+`salamence-gx-japanese-champion-road-72` · checked 2026-12-25 · https://alt.xyz/itm/73ac9866-e3c4-4045-b264-0976db05f154/sold, https://alt.xyz/itm/be9c4250-cdf8-439b-94c3-f2ba23378962/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $225
-- **PSA 9**: 1 sale, newest 2026-11-11 at $77
+- **PSA 10**: 15 sales, newest 2026-10-14 at $225
+- **PSA 9**: 7 sales, newest 2026-11-11 at $77
+- **CGC 10**: 3 sales, newest 2025-10-16 at $45
+- **CGC Pristine 10**: 3 sales, newest 2026-11-22 at $95
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Scizor Gx #041
 `scizor-gx-japanese-champion-road-41` · checked 2026-12-24 · https://alt.xyz/itm/5faf5739-7d4d-4094-be70-d8d2346d820a/sold
@@ -128094,10 +128096,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-23 at $89
 
 ## 2018 Ultra Pokémon Gx Shiny Reshiram #17
-`reshiram-ultra-17` · checked 2026-12-24 · https://alt.xyz/itm/e6184b90-0d49-4911-b886-fd294de7a214/sold, https://alt.xyz/itm/609d47cd-7267-497d-97a2-03ca6db782c1/sold
+`reshiram-ultra-17` · checked 2026-12-25 · https://alt.xyz/itm/e6184b90-0d49-4911-b886-fd294de7a214/sold, https://alt.xyz/itm/609d47cd-7267-497d-97a2-03ca6db782c1/sold, https://alt.xyz/itm/8e14cfaf-5458-4c05-9a53-a91cc0d879a2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $222
-- **CGC 10**: 1 sale, newest 2026-11-30 at $100
+- **PSA 10**: 11 sales, newest 2026-12-21 at $49
+- **PSA 9**: 3 sales, newest 2026-11-11 at $31
 
 ## 2018 Ultra Pokémon Gx Shiny Reshiram-Holo #17
 `reshiram-holo-ultra-holo-17` · checked 2026-12-24 · https://alt.xyz/itm/bf09c843-0e98-4111-953d-060fa1b947b0/sold
