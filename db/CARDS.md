@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636464 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636486 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134495,9 +134495,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 12 sales, newest 2026-11-30 at $38
 
 ## 2019 Pokémon Sun and Moon Promo Indonesian Tag Team Collection Set Booster Box Purchase Campaign Clefairy #178SMP
-`clefairy-indonesian-promo-178` · checked 2026-12-24 · https://alt.xyz/itm/76d03ba8-82f7-47af-b2e9-b021201b802c/sold
+`clefairy-indonesian-promo-178` · checked 2026-12-25 · https://alt.xyz/itm/76d03ba8-82f7-47af-b2e9-b021201b802c/sold, https://alt.xyz/itm/04e0ebe3-8d1e-4fca-9202-5e150718e0de/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $223
+- **PSA 10**: 13 sales, newest 2026-12-05 at $223
+- **PSA 9**: 4 sales, newest 2026-01-06 at $230
+- **PSA 8**: 1 sale, newest 2025-05-20 at $190
+- **CGC 10**: 2 sales, newest 2024-09-08 at $49
+- **CGC 9.5**: 1 sale, newest 2025-06-18 at $185
+- **CGC 9**: 1 sale, newest 2025-09-13 at $170
+- **BGS 10**: 1 sale, newest 2024-09-14 at $335
+- **BGS 9.5**: 2 sales, newest 2026-02-22 at $180
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Beams Exclusive Pikachu Gx #393SMP
 `pikachu-gx-japanese-promo-393` · checked 2026-12-25 · https://alt.xyz/itm/45f36570-e203-456c-8fa4-5cf347662012/sold, https://alt.xyz/itm/e8570217-b3f6-4a08-b74b-f83780514a2b/sold
