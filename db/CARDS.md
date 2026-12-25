@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 640843 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641045 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130568,9 +130568,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-17 at $80
 
 ## 2019 Pokémon Japanese Sun & Moon Gg End Garchomp/Giratina Gx #59
-`garchomp-giratina-gx-japanese-gg-end-59` · checked 2026-12-24 · https://alt.xyz/itm/deae9758-e887-44e3-950c-e3673324cb51/sold
+`garchomp-giratina-gx-japanese-gg-end-59` · checked 2026-12-25 · https://alt.xyz/itm/deae9758-e887-44e3-950c-e3673324cb51/sold, https://alt.xyz/itm/6caaf9f3-9c55-4fe5-a63e-1efb19bf0195/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-22 at $138
+- **PSA 10**: 16 sales, newest 2026-12-22 at $138
+- **PSA 9**: 12 sales, newest 2026-04-21 at $45
+- **PSA 8**: 4 sales, newest 2026-10-09 at $24
+- **PSA 5**: 1 sale, newest 2023-01-29 at $6
+- **CGC 10**: 3 sales, newest 2026-08-05 at $87
+- **CGC 9**: 3 sales, newest 2026-12-21 at $25
+- **CGC 8.5**: 2 sales, newest 2025-11-17 at $15
+- **BGS 9**: 1 sale, newest 2026-05-16 at $40
+- **CGC Authentic**: 1 sale, newest 2026-11-21 at $10
+- **CGC Pristine 10**: 2 sales, newest 2025-03-25 at $100
 
 ## 2019 Pokémon Japanese Sun & Moon Promo Center Gardevoir #408
 `gardevoir-sm-promo-center-408` · checked 2026-12-11 · https://alt.xyz/itm/7ed5a37b-a588-4990-902d-102667d8f980/sold
@@ -134117,9 +134126,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-15 at $135
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Gyarados Gx #16
-`gyarados-gx-hidden-fates-16` · checked 2026-12-24 · https://alt.xyz/itm/0b471b52-ee47-40d5-b11c-02f535b273ac/sold
+`gyarados-gx-hidden-fates-16` · checked 2026-12-25 · https://alt.xyz/itm/0b471b52-ee47-40d5-b11c-02f535b273ac/sold, https://alt.xyz/itm/a0d09273-7a79-4d47-bbf9-3c6f09c7cacc/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $139
+- **PSA 10**: 16 sales, newest 2026-12-20 at $108
+- **PSA 9**: 15 sales, newest 2026-12-19 at $20
+- **PSA 8**: 15 sales, newest 2026-10-25 at $29
+- **PSA 7**: 9 sales, newest 2026-06-22 at $20
+- **PSA 6**: 5 sales, newest 2026-12-06 at $16
+- **PSA 5**: 5 sales, newest 2023-07-23 at $4
+- **CGC 10**: 16 sales, newest 2026-12-13 at $20
+- **CGC 9.5**: 8 sales, newest 2026-11-19 at $12
+- **CGC 9**: 16 sales, newest 2026-11-27 at $16
+- **CGC 8.5**: 16 sales, newest 2026-12-14 at $9
+- **CGC 8**: 4 sales, newest 2026-05-31 at $8
+- **CGC 7**: 3 sales, newest 2026-07-23 at $6
+- **BGS 10**: 3 sales, newest 2023-11-30 at $40
+- **BGS 9.5**: 14 sales, newest 2026-05-10 at $34
+- **BGS 9**: 7 sales, newest 2026-05-10 at $14
+- **BGS 8.5**: 4 sales, newest 2023-06-08 at $2
+- **BGS 8**: 2 sales, newest 2022-11-19 at $18
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $72
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Eevee #48
 `eevee-hidden-fates-holo-48` · checked 2026-12-25 · https://alt.xyz/itm/c3f2c36d-a463-4050-940e-9c819ba206bd/sold, https://alt.xyz/itm/b2a84a48-eb67-499f-819b-109a313d4ce8/sold
