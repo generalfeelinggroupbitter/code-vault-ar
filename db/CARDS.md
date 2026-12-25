@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600967 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601078 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122844,11 +122844,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-20 at $70
 
 ## 2018 Pokémon Dragon Storm Japanese Holo Charizard #3
-`charizard-japanese-dragon-storm-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/25e584fc-afbd-4dcf-b702-b54b7f1e11da/sold
+`charizard-japanese-dragon-storm-holo-3` · checked 2026-12-25 · https://alt.xyz/itm/25e584fc-afbd-4dcf-b702-b54b7f1e11da/sold, https://alt.xyz/itm/51b95056-fee6-468e-9833-12f875190b90/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-18 at $61
-- **PSA 9**: 1 sale, newest 2026-10-11 at $52
-- **PSA 8**: 1 sale, newest 2026-11-23 at $56
+- **PSA 10**: 13 sales, newest 2026-12-18 at $61
+- **PSA 9**: 15 sales, newest 2026-11-24 at $45
+- **PSA 8**: 16 sales, newest 2026-11-23 at $56
+- **PSA 7**: 1 sale, newest 2026-10-01 at $26
+- **PSA 6**: 2 sales, newest 2024-09-22 at $12
+- **CGC 10**: 14 sales, newest 2026-11-08 at $23
+- **CGC 9.5**: 5 sales, newest 2026-03-05 at $30
+- **CGC 9**: 16 sales, newest 2026-09-15 at $17
+- **CGC 8.5**: 7 sales, newest 2025-02-22 at $10
+- **CGC 8**: 3 sales, newest 2026-06-12 at $28
+- **BGS 10**: 7 sales, newest 2026-02-08 at $46
+- **BGS 9.5**: 2 sales, newest 2022-10-22 at $9
+- **BGS 9**: 4 sales, newest 2025-07-14 at $19
+- **BGS 8.5**: 1 sale, newest 2024-05-29 at $37
+- **CGC Authentic**: 2 sales, newest 2026-10-18 at $6
+- **CGC Pristine 10**: 14 sales, newest 2026-12-13 at $40
 
 ## 2018 Pokémon Dragon Storm Japanese Holo Victini #4
 `victini-japanese-dragon-storm-holo-4` · checked 2026-12-25 · https://alt.xyz/itm/31ae6743-87ea-4ccb-8cb6-09ce906c036d/sold, https://alt.xyz/itm/27b40072-0f3c-4cac-90f0-b7f08e8daf86/sold
@@ -123264,9 +123277,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-11 at $19
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Ultra Force Full Art/Energy Recycler #61
-`full-art-energy-recycler-japanese-strength-expansion-pack-ultra-force-61` · checked 2026-12-24 · https://alt.xyz/itm/829ba734-1933-444f-9951-cc809ab6341a/sold
+`full-art-energy-recycler-japanese-strength-expansion-pack-ultra-force-61` · checked 2026-12-25 · https://alt.xyz/itm/829ba734-1933-444f-9951-cc809ab6341a/sold, https://alt.xyz/itm/af0393f7-6582-4695-b597-eb3971b9d0ce/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $110
+- **PSA 10**: 7 sales, newest 2026-12-03 at $110
+- **PSA 9**: 1 sale, newest 2026-05-10 at $204
 
 ## 2018 Pokémon Japanese Sun & Moon Super-Burst Impact Blacephalon Gx #105
 `blacephalon-gx-japanese-super-burst-impact-105` · checked 2026-12-24 · https://alt.xyz/itm/34d30b2b-8eaf-4996-9863-e6114795a250/sold

@@ -14548,3 +14548,5 @@ totodile-water-lapras-gx-japanese-card-game-starter-decks-24 | ONEREAD-DONE | 20
 umbreon-japanese-super-burst-impact-58 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 22 grades
 hitmonchan-japanese-tag-bolt-55 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 9 grades
 hoopa-gx-dark-order-expansion-60 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades
+charizard-japanese-dragon-storm-holo-3 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 28 grades
+full-art-energy-recycler-japanese-strength-expansion-pack-ultra-force-61 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
