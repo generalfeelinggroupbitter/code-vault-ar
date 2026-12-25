@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639150 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639297 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133698,10 +133698,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-31 at $560
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Piplup #052
-`piplup-japanese-dream-league-52` · checked 2026-12-24 · https://alt.xyz/itm/3a8e258d-5b01-4e7f-96eb-f129913bf489/sold
+`piplup-japanese-dream-league-52` · checked 2026-12-25 · https://alt.xyz/itm/3a8e258d-5b01-4e7f-96eb-f129913bf489/sold, https://alt.xyz/itm/d889e6c2-41ba-4e8f-b3b3-eebf4e11d3a5/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-23 at $140
-- **BGS 10**: 4 sales, newest 2026-11-22 at $168
+- **PSA 10**: 14 sales, newest 2026-12-25 at $160
+- **PSA 9**: 16 sales, newest 2026-10-15 at $69
+- **PSA 8**: 6 sales, newest 2025-06-16 at $60
+- **PSA 7**: 2 sales, newest 2024-04-30 at $18
+- **CGC 10**: 16 sales, newest 2026-12-17 at $47
+- **CGC 9.5**: 3 sales, newest 2026-05-06 at $60
+- **CGC 9**: 15 sales, newest 2026-12-08 at $50
+- **CGC 8.5**: 2 sales, newest 2026-04-04 at $25
+- **CGC 8**: 1 sale, newest 2025-05-22 at $54
+- **BGS 10**: 13 sales, newest 2026-11-22 at $168
+- **BGS 9.5**: 16 sales, newest 2026-11-01 at $57
+- **BGS 9**: 1 sale, newest 2025-09-23 at $65
+- **BGS Black Label 10**: 14 sales, newest 2026-09-21 at $3,500
+- **CGC Pristine 10**: 16 sales, newest 2026-12-12 at $96
+- **PSA Authentic**: 1 sale, newest 2025-08-10 at $471
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Steelix #060
 `steelix-japanese-dream-league-60` · checked 2026-12-25 · https://alt.xyz/itm/bacbdf64-4d73-4a30-9ed2-9c5cf12e9eda/sold, https://alt.xyz/itm/ad466c9a-6a6d-40b7-b8b6-a5a61c998330/sold, https://alt.xyz/itm/010a8753-aae4-4c7f-8c5e-cfe5f418fd0b/sold
@@ -134426,9 +134439,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-12 at $133
 
 ## 2019 Pokémon Sun and Moon Japanese Pokémon Card Friendly Shop Eevee #371SMP
-`eevee-japanese-371` · checked 2026-12-24 · https://alt.xyz/itm/6e5166ac-3378-40f3-87f9-e52b0f47dbe2/sold
+`eevee-japanese-371` · checked 2026-12-25 · https://alt.xyz/itm/6e5166ac-3378-40f3-87f9-e52b0f47dbe2/sold, https://alt.xyz/itm/5a1e5677-f2e5-4107-885b-dc7e6cd06ec1/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-24 at $185
+- **PSA 10**: 16 sales, newest 2026-10-24 at $185
+- **PSA 9**: 16 sales, newest 2026-12-06 at $61
+- **PSA 8**: 2 sales, newest 2025-05-31 at $11
+- **PSA 6**: 1 sale, newest 2024-08-30 at $3
 
 ## 2019 Pokémon Sun and Moon Japanese Promo Champion's League 2020 Tokyo Mewtwo-Holo #405SMP
 `mewtwo-holo-japanese-promo-holo-405` · checked 2026-12-25 · https://alt.xyz/itm/578b00b6-d133-4727-a4d6-8ea8e4f81750/sold, https://alt.xyz/itm/45157e6b-ccb6-4763-8a49-ed6db08dd2c8/sold

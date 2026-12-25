@@ -15096,3 +15096,5 @@ wooper-hidden-fates-holo-sv9 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (las
 mew-mewtwo-gx-japanese-tag-team-all-stars-52 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 175 from Alt; pop 32 grades
 cobalion-gx-team-up-106 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
 red-and-blue-japanese-alter-genesis-108 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 22 grades
+piplup-japanese-dream-league-52 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 25 grades
+eevee-japanese-371 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 10 grades
