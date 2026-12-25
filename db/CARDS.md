@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641702 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641810 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131152,9 +131152,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-28 at $140
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Lana/Mallow #107
-`lana-mallow-japanese-alter-genesis-107` · checked 2026-12-24 · https://alt.xyz/itm/0bbca4f3-9675-4176-872d-8494629ee9ad/sold
+`lana-mallow-japanese-alter-genesis-107` · checked 2026-12-25 · https://alt.xyz/itm/0bbca4f3-9675-4176-872d-8494629ee9ad/sold, https://alt.xyz/itm/f90660ae-8e47-4d4e-b07c-dcd974d44469/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $158
+- **PSA 10**: 16 sales, newest 2026-12-13 at $158
+- **PSA 9**: 16 sales, newest 2026-11-06 at $50
+- **PSA 8**: 3 sales, newest 2026-01-18 at $97
+- **PSA 7**: 1 sale, newest 2025-02-11 at $52
+- **PSA 5**: 2 sales, newest 2025-07-23 at $80
+- **CGC 10**: 3 sales, newest 2026-02-01 at $98
+- **CGC 9**: 1 sale, newest 2025-09-28 at $62
+- **CGC 8.5**: 1 sale, newest 2024-12-22 at $57
+- **BGS 10**: 12 sales, newest 2026-09-20 at $177
+- **BGS 9.5**: 7 sales, newest 2026-09-10 at $80
+- **BGS Black Label 10**: 1 sale, newest 2025-12-14 at $1,675
+- **CGC Pristine 10**: 3 sales, newest 2026-02-21 at $212
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Red and Blue #108
 `red-and-blue-japanese-alter-genesis-108` · checked 2026-12-25 · https://alt.xyz/itm/9c7485d0-afa0-4148-aed8-2faab90ff853/sold, https://alt.xyz/itm/5fe42b54-359d-4506-9831-80b5f8b26b7b/sold
@@ -132789,9 +132800,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-11-13 at $200
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Alolan Persian Gx #257
-`alolan-persian-gx-cosmic-eclipse-257` · checked 2026-12-24 · https://alt.xyz/itm/12e0533c-ee8a-4133-b0df-b2194f225dc8/sold
+`alolan-persian-gx-cosmic-eclipse-257` · checked 2026-12-25 · https://alt.xyz/itm/12e0533c-ee8a-4133-b0df-b2194f225dc8/sold, https://alt.xyz/itm/08e504d3-ff11-4312-9702-bd48bd3318e3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-22 at $196
+- **PSA 10**: 16 sales, newest 2026-12-22 at $196
+- **PSA 9**: 15 sales, newest 2026-06-21 at $32
+- **PSA 8**: 9 sales, newest 2026-06-24 at $14
+- **PSA 7**: 1 sale, newest 2023-10-01 at $9
+- **PSA 6**: 1 sale, newest 2026-02-02 at $9
+- **CGC 10**: 3 sales, newest 2025-11-09 at $27
+- **CGC 9**: 2 sales, newest 2026-06-11 at $10
+- **CGC 8**: 1 sale, newest 2024-06-04 at $20
+- **BGS 9.5**: 1 sale, newest 2026-02-12 at $27
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-07 at $133
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Arceus/Dialga/Palkia Gx #258
 `arceus-dialga-palkia-gx-cosmic-eclipse-258` · checked 2026-12-25 · https://alt.xyz/itm/74f4c6d5-0bf8-4cba-ad73-927eeeab055f/sold, https://alt.xyz/itm/fa59491b-0688-4d6a-9318-86ce8efb4d0d/sold
