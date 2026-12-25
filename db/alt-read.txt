@@ -14854,3 +14854,5 @@ mega-sableye-tyranitar-gx-japanese-miracle-twins-54 | ONEREAD-DONE | 2026-12-25 
 mega-sableye-tyranitar-gx-japanese-miracle-twins-102 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 24 grades
 magikarp-wailord-gx-team-up-183 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 29 grades
 mewtwo-holo-japanese-promo-holo-405 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 6 grades
+dedenne-gx-unbroken-bonds-195 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
+hoopa-gx-team-up-187 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 622947 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623033 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134353,9 +134353,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-07 at $36
 
 ## 2019 Pokémon Sun and Moon Team Up Hoopa Gx #187
-`hoopa-gx-team-up-187` · checked 2026-12-24 · https://alt.xyz/itm/5d990aa3-ffd8-49c2-8878-e8bcf45a8783/sold
+`hoopa-gx-team-up-187` · checked 2026-12-25 · https://alt.xyz/itm/5d990aa3-ffd8-49c2-8878-e8bcf45a8783/sold, https://alt.xyz/itm/d38f8e14-030b-4a7d-a295-01b1b65ea8e7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $540
+- **PSA 10**: 16 sales, newest 2026-12-20 at $396
+- **PSA 9**: 14 sales, newest 2026-09-07 at $85
+- **PSA 8**: 10 sales, newest 2026-11-01 at $60
+- **PSA 7**: 1 sale, newest 2026-08-16 at $45
+- **CGC 9**: 2 sales, newest 2026-01-25 at $24
+- **CGC 8**: 1 sale, newest 2024-09-09 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $210
+- **SGC 9**: 1 sale, newest 2026-07-21 at $34
 
 ## 2019 Pokémon Sun and Moon Team Up Latias/Latios Gx #113
 `latias-latios-gx-team-up-113` · checked 2026-12-25 · https://alt.xyz/itm/dc9a4eec-72e1-4b3b-8a13-50b0277058e2/sold, https://alt.xyz/itm/d584ee4a-9646-4560-a3e7-b9ba6cbecedd/sold
@@ -136381,9 +136388,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 4 sales, newest 2026-09-22 at $40
 
 ## 2019 Unbroken Bonds English Dedenne Gx #195
-`dedenne-gx-unbroken-bonds-195` · checked 2026-12-24 · https://alt.xyz/itm/4fa044e9-21c4-4440-b105-a526de5e7ce8/sold
+`dedenne-gx-unbroken-bonds-195` · checked 2026-12-25 · https://alt.xyz/itm/4fa044e9-21c4-4440-b105-a526de5e7ce8/sold, https://alt.xyz/itm/eeee1d01-cdb6-48c3-95e2-587130c875ad/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-20 at $362
+- **PSA 10**: 16 sales, newest 2026-12-20 at $362
+- **PSA 9**: 16 sales, newest 2026-06-19 at $25
+- **PSA 8**: 10 sales, newest 2026-05-31 at $20
+- **PSA 7**: 1 sale, newest 2025-09-15 at $16
+- **PSA 5**: 1 sale, newest 2022-04-25 at $5
+- **CGC 10**: 4 sales, newest 2026-04-26 at $75
+- **CGC 9.5**: 1 sale, newest 2025-04-01 at $25
+- **CGC 9**: 1 sale, newest 2026-11-01 at $36
+- **BGS 9.5**: 3 sales, newest 2026-10-24 at $79
+- **BGS 8.5**: 1 sale, newest 2022-05-26 at $7
+- **BGS 8**: 1 sale, newest 2022-01-25 at $27
+- **CGC Pristine 10**: 1 sale, newest 2026-04-22 at $150
 
 ## 2019 Unified Minds English Alolan Exeggutor Gx/Rowlet #214
 `alolan-exeggutor-gx-rowlet-unified-minds-214` · checked 2026-12-24 · https://alt.xyz/itm/50a38d05-7ae5-4105-8784-589128c949fa/sold
