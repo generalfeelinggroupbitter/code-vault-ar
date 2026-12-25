@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639020 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639150 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131105,10 +131105,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-13 at $158
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Red and Blue #108
-`red-and-blue-japanese-alter-genesis-108` · checked 2026-12-24 · https://alt.xyz/itm/9c7485d0-afa0-4148-aed8-2faab90ff853/sold
+`red-and-blue-japanese-alter-genesis-108` · checked 2026-12-25 · https://alt.xyz/itm/9c7485d0-afa0-4148-aed8-2faab90ff853/sold, https://alt.xyz/itm/5fe42b54-359d-4506-9831-80b5f8b26b7b/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-19 at $200
-- **CGC 10**: 1 sale, newest 2026-10-23 at $153
+- **PSA 10**: 15 sales, newest 2026-12-19 at $200
+- **PSA 9**: 15 sales, newest 2026-09-05 at $101
+- **PSA 8**: 9 sales, newest 2026-09-14 at $108
+- **PSA 6**: 1 sale, newest 2026-06-30 at $81
+- **CGC 10**: 16 sales, newest 2026-10-23 at $153
+- **CGC 9**: 8 sales, newest 2026-12-23 at $70
+- **CGC 8.5**: 1 sale, newest 2025-04-16 at $35
+- **BGS 10**: 8 sales, newest 2026-09-20 at $225
+- **BGS 9.5**: 4 sales, newest 2026-04-26 at $120
+- **BGS Black Label 10**: 2 sales, newest 2026-08-28 at $3,000
+- **CGC 6.5**: 2 sales, newest 2024-09-01 at $13
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $52
+- **CGC Pristine 10**: 13 sales, newest 2026-12-22 at $150
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Jigglypuff Gx/Mega Lopunny #114
 `jigglypuff-gx-mega-lopunny-alter-genesis-114` · checked 2026-12-24 · https://alt.xyz/itm/0609296e-6d86-4182-8437-8168868ee6bd/sold
@@ -135815,9 +135826,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2023-05-29 at $20
 
 ## 2019 Pokémon Sun and Moon Team Up Cobalion Gx #106
-`cobalion-gx-team-up-106` · checked 2026-12-24 · https://alt.xyz/itm/dfa274ba-d575-4689-9788-7e9edfbf04a2/sold
+`cobalion-gx-team-up-106` · checked 2026-12-25 · https://alt.xyz/itm/dfa274ba-d575-4689-9788-7e9edfbf04a2/sold, https://alt.xyz/itm/acd1aa16-5712-4d9d-ace5-f5259ac7db4f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $225
+- **PSA 10**: 16 sales, newest 2026-12-17 at $225
+- **PSA 9**: 14 sales, newest 2026-10-21 at $33
+- **PSA 8**: 6 sales, newest 2026-07-05 at $12
+- **PSA 7**: 2 sales, newest 2025-10-27 at $17
+- **CGC 10**: 2 sales, newest 2026-08-30 at $2
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC 9**: 5 sales, newest 2026-12-06 at $14
+- **CGC 7**: 1 sale, newest 2026-04-26 at $6
 
 ## 2019 Pokémon Sun and Moon Team Up Cobalion Gx #168
 `cobalion-gx-team-up-168` · checked 2026-12-25 · https://alt.xyz/itm/dfcefbff-1c7f-4faf-a690-442343e619a0/sold, https://alt.xyz/itm/7a84b84f-1c5e-4751-9449-7ab2ce869f5e/sold
