@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598341 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598388 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123251,9 +123251,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-02 at $125
 
 ## 2018 Pokémon Japanese Sun & Moon Ultra Shiny Gx Reshiram Gx #211
-`reshiram-gx-japanese-ultra-shiny-211` · checked 2026-12-24 · https://alt.xyz/itm/c913ce0b-38c0-45fd-a86b-b91923f49f1f/sold
+`reshiram-gx-japanese-ultra-shiny-211` · checked 2026-12-25 · https://alt.xyz/itm/c913ce0b-38c0-45fd-a86b-b91923f49f1f/sold, https://alt.xyz/itm/25c76a6e-1ebe-4ce2-a733-6d169f3073d6/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-21 at $98
+- **PSA 10**: 15 sales, newest 2026-12-21 at $98
+- **PSA 9**: 16 sales, newest 2026-11-05 at $50
+- **PSA 8**: 4 sales, newest 2026-04-09 at $39
+- **CGC 10**: 8 sales, newest 2026-09-27 at $34
+- **CGC 9.5**: 1 sale, newest 2025-02-13 at $24
+- **CGC 9**: 1 sale, newest 2026-06-07 at $46
+- **CGC 8.5**: 2 sales, newest 2025-08-14 at $42
+- **BGS 10**: 1 sale, newest 2023-03-26 at $91
+- **BGS 9.5**: 5 sales, newest 2026-09-06 at $33
+- **CGC Pristine 10**: 4 sales, newest 2026-09-06 at $204
 
 ## 2018 Pokémon Japanese Sun and Moon Strength Expansion Pack Ultra Force Garchomp #28
 `garchomp-japanese-strength-expansion-pack-ultra-force-28` · checked 2026-12-25 · https://alt.xyz/itm/18c36c59-b8e0-4117-b657-38086f662230/sold, https://alt.xyz/itm/13f97635-37ea-44a0-a857-4b726022912f/sold
