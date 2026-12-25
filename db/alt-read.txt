@@ -15031,3 +15031,5 @@ dragonite-gx-japanese-miracle-twin-112 | ONEREAD-DONE | 2026-12-25 | replaced 5 
 surprise-box-unbroken-bonds-reverse-holo-187 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 15 grades
 clefable-hidden-fates-reverse-holo-40 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 14 grades
 braixen-gx-charizard-cosmic-eclipse-22 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 266 from Alt; pop 37 grades
+victini-sky-legend-booster-box-purchase-campaign-340 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 14 grades
+buzzwole-pheromosa-gx-unbroken-bonds-191 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades

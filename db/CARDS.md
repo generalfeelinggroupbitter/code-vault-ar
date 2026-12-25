@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 634575 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 634685 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134646,9 +134646,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-29 at $188
 
 ## 2019 Pokémon Sun and Moon Sky Legend Booster Box Purchase Campaign Victini #340SMP
-`victini-sky-legend-booster-box-purchase-campaign-340` · checked 2026-12-24 · https://alt.xyz/itm/8392cd7d-8ef6-42aa-b2ed-868968c61755/sold
+`victini-sky-legend-booster-box-purchase-campaign-340` · checked 2026-12-25 · https://alt.xyz/itm/8392cd7d-8ef6-42aa-b2ed-868968c61755/sold, https://alt.xyz/itm/570e02ca-8ffb-4987-91b0-f28aea8c1b44/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-21 at $175
+- **PSA 10**: 16 sales, newest 2026-12-21 at $180
+- **PSA 9**: 16 sales, newest 2026-12-20 at $21
+- **PSA 7**: 1 sale, newest 2025-11-08 at $30
+- **CGC 10**: 16 sales, newest 2026-11-08 at $79
+- **CGC 9.5**: 1 sale, newest 2026-09-06 at $8
+- **CGC 9**: 5 sales, newest 2026-09-13 at $10
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-10-10 at $175
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Alolan Exeggutor/Rowlet Gx #56
 `alolan-exeggutor-rowlet-gx-japanese-sky-legend-56` · checked 2026-12-25 · https://alt.xyz/itm/28a452b4-7878-410b-a800-e31b38927687/sold, https://alt.xyz/itm/6a14faa9-d097-4e36-ab34-caec924fcdc6/sold
@@ -136165,9 +136172,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-10 at $151
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Buzzwole/Pheromosa Gx #191
-`buzzwole-pheromosa-gx-unbroken-bonds-191` · checked 2026-12-24 · https://alt.xyz/itm/599c0a74-ec81-4985-b970-d7b4f2c66b98/sold
+`buzzwole-pheromosa-gx-unbroken-bonds-191` · checked 2026-12-25 · https://alt.xyz/itm/599c0a74-ec81-4985-b970-d7b4f2c66b98/sold, https://alt.xyz/itm/e1c6732a-2ff0-4188-81a9-0f42e2017402/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-15 at $299
+- **PSA 10**: 15 sales, newest 2026-12-15 at $299
+- **PSA 9**: 16 sales, newest 2026-11-16 at $33
+- **PSA 8**: 4 sales, newest 2023-06-25 at $11
+- **PSA 7**: 1 sale, newest 2025-07-25 at $25
+- **CGC 10**: 3 sales, newest 2026-12-13 at $62
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $15
+- **CGC 9**: 3 sales, newest 2026-10-25 at $17
+- **CGC 8.5**: 2 sales, newest 2026-02-12 at $13
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $10
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $17
+- **CGC Authentic**: 1 sale, newest 2025-07-27 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-04-29 at $360
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Buzzwole/Pheromosa Gx #192
 `buzzwole-pheromosa-gx-unbroken-bonds-192` · checked 2026-12-25 · https://alt.xyz/itm/a277b6ab-f47f-4238-9c8b-6beb636330fe/sold, https://alt.xyz/itm/3f774ef4-601f-4a41-abe0-dff96a915be8/sold
