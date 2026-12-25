@@ -14119,3 +14119,5 @@ lugia-gx-lost-thunder-227 | ONEREAD-DONE | 2026-12-25 | replaced 46 sales (last 
 umbreon-lost-thunder-reverse-holo-120 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 14 grades
 gengar-mimikyu-gx-japanese-tag-bolt-38 | ONEREAD-DONE | 2026-12-25 | replaced 76 sales (last 12 months + Alt's span per grade) with 225 from Alt; pop 35 grades
 kyurem-holo-star-promo-holo-sm142 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 4 grades
+gengar-mimikyu-gx-japanese-tag-bolt-103 | ONEREAD-DONE | 2026-12-25 | replaced 39 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 31 grades
+lugia-gx-lost-thunder-207 | ONEREAD-DONE | 2026-12-25 | replaced 53 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 31 grades

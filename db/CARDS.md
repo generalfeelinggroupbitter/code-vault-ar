@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582498 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582633 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124087,19 +124087,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-01 at $66
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Lugia Gx #207
-`lugia-gx-lost-thunder-207` · checked 2026-12-24 · https://alt.xyz/itm/736a5632-0337-4001-8aba-23298d5d5ebe/sold
+`lugia-gx-lost-thunder-207` · checked 2026-12-25 · https://alt.xyz/itm/736a5632-0337-4001-8aba-23298d5d5ebe/sold, https://alt.xyz/itm/2a5799c9-98f8-4717-a30b-9ec7c11efc9c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $2,000
-- **PSA 9**: 16 sales, newest 2026-12-22 at $400
-- **PSA 8**: 9 sales, newest 2026-12-20 at $203
-- **PSA 7**: 2 sales, newest 2026-12-09 at $125
+- **PSA 10**: 14 sales, newest 2026-12-16 at $2,000
+- **PSA 9**: 14 sales, newest 2026-12-22 at $409
+- **PSA 8**: 15 sales, newest 2026-12-24 at $290
+- **PSA 7**: 11 sales, newest 2026-12-09 at $125
 - **PSA 5**: 1 sale, newest 2026-10-03 at $113
-- **PSA 1**: 1 sale, newest 2026-11-14 at $200
-- **CGC 10**: 2 sales, newest 2026-10-20 at $1,000
-- **CGC 9**: 3 sales, newest 2026-12-09 at $200
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $200
-- **CGC 8**: 1 sale, newest 2026-11-11 at $95
+- **PSA 1**: 2 sales, newest 2026-11-14 at $200
+- **CGC 10**: 14 sales, newest 2026-10-20 at $1,000
+- **CGC 9.5**: 4 sales, newest 2026-05-22 at $230
+- **CGC 9**: 13 sales, newest 2026-12-09 at $200
+- **CGC 8.5**: 9 sales, newest 2026-12-01 at $200
+- **CGC 8**: 3 sales, newest 2026-11-11 at $95
+- **BGS 9.5**: 8 sales, newest 2026-01-11 at $150
+- **BGS 9**: 6 sales, newest 2026-01-09 at $191
+- **BGS 8.5**: 1 sale, newest 2023-08-02 at $50
+- **BGS 8**: 2 sales, newest 2026-09-05 at $150
+- **SGC 10**: 1 sale, newest 2023-09-13 at $140
 - **SGC 7**: 1 sale, newest 2026-10-18 at $91
+- **SGC 8**: 1 sale, newest 2026-05-04 at $88
+- **SGC 9**: 2 sales, newest 2026-07-01 at $21
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Mimikyu Gx #149
 `mimikyu-gx-lost-thunder-149` · checked 2026-12-24 · https://alt.xyz/itm/5bf2b4eb-5947-436d-b4e9-bc2e6e7bd725/sold
@@ -125045,15 +125053,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-22 at $95
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Gengar/Mimikyu Gx #103
-`gengar-mimikyu-gx-japanese-tag-bolt-103` · checked 2026-12-24 · https://alt.xyz/itm/eabd4728-1fa4-4dbc-9192-d8c45a0baebf/sold
+`gengar-mimikyu-gx-japanese-tag-bolt-103` · checked 2026-12-25 · https://alt.xyz/itm/eabd4728-1fa4-4dbc-9192-d8c45a0baebf/sold, https://alt.xyz/itm/b7883812-8145-4148-ae44-6f14fbb32cb1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $3,060
-- **PSA 9**: 16 sales, newest 2026-12-22 at $900
+- **PSA 10**: 15 sales, newest 2026-12-13 at $3,060
+- **PSA 9**: 15 sales, newest 2026-12-22 at $900
+- **PSA 8**: 15 sales, newest 2026-09-10 at $899
+- **PSA 7**: 2 sales, newest 2025-09-21 at $415
+- **PSA 6**: 1 sale, newest 2025-04-19 at $216
 - **PSA 5**: 1 sale, newest 2026-12-18 at $610
-- **CGC 10**: 2 sales, newest 2026-12-20 at $1,825
-- **CGC 8**: 1 sale, newest 2026-10-01 at $830
-- **BGS 10**: 2 sales, newest 2026-12-01 at $3,100
-- **BGS 9.5**: 1 sale, newest 2026-10-25 at $1,140
+- **PSA 4**: 1 sale, newest 2026-01-25 at $350
+- **CGC 10**: 16 sales, newest 2026-12-20 at $1,825
+- **CGC 9.5**: 2 sales, newest 2025-12-27 at $701
+- **CGC 9**: 3 sales, newest 2026-04-25 at $800
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $650
+- **CGC 8**: 2 sales, newest 2026-10-01 at $830
+- **BGS 10**: 12 sales, newest 2026-12-01 at $3,100
+- **BGS 9.5**: 8 sales, newest 2026-10-25 at $1,140
+- **BGS 9**: 1 sale, newest 2024-11-30 at $200
+- **BGS Black Label 10**: 2 sales, newest 2026-08-16 at $48,000
+- **CGC Authentic**: 1 sale, newest 2025-03-30 at $276
+- **CGC Pristine 10**: 1 sale, newest 2025-12-11 at $1,700
+- **PSA Authentic**: 5 sales, newest 2025-12-13 at $875
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Hitmonchan #55
 `hitmonchan-japanese-tag-bolt-55` · checked 2026-12-24 · https://alt.xyz/itm/4647a026-4d62-4d9a-9cfd-bd016260d572/sold
