@@ -14832,3 +14832,5 @@ detective-pikachu-promo-sm190 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (la
 machamp-sword-shield-star-promo-prerelease-swsh243 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 13 grades
 koffing-cosmic-eclipse-243 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 29 grades
 mega-sableye-tyranitar-gx-unified-minds-225 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 24 grades
+garchomp-giratina-gx-unified-minds-247 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 27 grades
+braixen-gx-charizard-cosmic-eclipse-251 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 35 grades

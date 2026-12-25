@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 621004 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 621208 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129691,13 +129691,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-13 at $138
 
 ## 2019 Pokémon Cosmic Eclipse Secret Rare Braixen Gx/Charizard #251
-`braixen-gx-charizard-cosmic-eclipse-251` · checked 2026-12-24 · https://alt.xyz/itm/45c94a75-9988-4c17-a754-c9e567e88f8a/sold
+`braixen-gx-charizard-cosmic-eclipse-251` · checked 2026-12-25 · https://alt.xyz/itm/45c94a75-9988-4c17-a754-c9e567e88f8a/sold, https://alt.xyz/itm/669e8a63-dad6-491b-bf72-48228bd418c2/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $475
-- **PSA 9**: 2 sales, newest 2026-10-31 at $150
-- **PSA 8**: 1 sale, newest 2026-12-03 at $205
-- **CGC 10**: 1 sale, newest 2026-10-11 at $168
-- **BGS 10**: 2 sales, newest 2026-10-04 at $396
+- **PSA 9**: 15 sales, newest 2026-11-05 at $125
+- **PSA 8**: 15 sales, newest 2026-12-03 at $205
+- **PSA 7**: 11 sales, newest 2026-11-25 at $84
+- **PSA 6**: 2 sales, newest 2025-10-21 at $55
+- **PSA 5**: 1 sale, newest 2026-08-09 at $51
+- **CGC 10**: 14 sales, newest 2026-10-11 at $168
+- **CGC 9.5**: 2 sales, newest 2025-10-30 at $71
+- **CGC 9**: 12 sales, newest 2026-12-15 at $115
+- **CGC 8.5**: 6 sales, newest 2026-11-27 at $102
+- **CGC 8**: 5 sales, newest 2026-12-13 at $91
+- **CGC 7**: 2 sales, newest 2026-12-22 at $80
+- **BGS 10**: 14 sales, newest 2026-10-04 at $396
+- **BGS 9.5**: 15 sales, newest 2026-05-20 at $148
+- **BGS 9**: 15 sales, newest 2026-07-10 at $80
+- **BGS 8.5**: 6 sales, newest 2026-04-04 at $120
+- **BGS 8**: 1 sale, newest 2021-09-25 at $128
+- **BGS 7.5**: 1 sale, newest 2023-02-05 at $61
+- **BGS Black Label 10**: 2 sales, newest 2026-01-18 at $2,880
+- **CGC 7.5**: 1 sale, newest 2024-12-27 at $40
+- **CGC Pristine 10**: 6 sales, newest 2026-03-29 at $457
 
 ## 2019 Pokémon Dream League Japanese Hyper Rare Vileplume Gx #069
 `vileplume-gx-japanese-dream-league-69` · checked 2026-12-24 · https://alt.xyz/itm/c403bc2d-f30e-4232-8ec4-416d2cb8c592/sold
@@ -135584,11 +135600,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-22 at $150
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Garchomp/Giratina Gx #247
-`garchomp-giratina-gx-unified-minds-247` · checked 2026-12-24 · https://alt.xyz/itm/2b30faeb-2b53-48c6-b8ac-b16c3bafec11/sold
+`garchomp-giratina-gx-unified-minds-247` · checked 2026-12-25 · https://alt.xyz/itm/2b30faeb-2b53-48c6-b8ac-b16c3bafec11/sold, https://alt.xyz/itm/5b430c0f-696b-40f6-8372-742dc5b57b28/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-20 at $444
-- **PSA 9**: 1 sale, newest 2026-11-08 at $133
-- **CGC 10**: 1 sale, newest 2026-12-01 at $234
+- **PSA 10**: 15 sales, newest 2026-12-20 at $690
+- **PSA 9**: 15 sales, newest 2026-11-21 at $91
+- **PSA 8**: 12 sales, newest 2026-11-21 at $69
+- **PSA 2**: 2 sales, newest 2026-12-19 at $55
+- **PSA 1**: 1 sale, newest 2026-08-23 at $56
+- **CGC 10**: 4 sales, newest 2026-12-01 at $234
+- **CGC 9.5**: 3 sales, newest 2025-05-23 at $90
+- **CGC 9**: 5 sales, newest 2026-01-11 at $103
+- **CGC 8.5**: 2 sales, newest 2025-11-16 at $74
+- **CGC 8**: 2 sales, newest 2026-05-17 at $98
+- **BGS 9.5**: 4 sales, newest 2026-09-06 at $111
+- **BGS 9**: 6 sales, newest 2026-11-09 at $120
+- **CGC 6**: 1 sale, newest 2026-11-22 at $44
+- **CGC Authentic**: 1 sale, newest 2026-03-04 at $200
+- **SGC 10**: 2 sales, newest 2026-09-15 at $141
+- **SGC 6**: 1 sale, newest 2026-12-01 at $108
+- **SGC 9.5**: 3 sales, newest 2026-11-08 at $79
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Heatran Gx #238
 `heatran-gx-unified-minds-238` · checked 2026-12-24 · https://alt.xyz/itm/6f6a87d7-86fa-41e6-bdda-f20c964f81eb/sold
