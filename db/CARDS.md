@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628291 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628374 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132376,17 +132376,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2022-06-20 at $16
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Gallade #244
-`gallade-cosmic-eclipse-244` · checked 2026-12-24 · https://alt.xyz/itm/aece51af-158d-436a-b3a0-d9c079ae1a6c/sold
+`gallade-cosmic-eclipse-244` · checked 2026-12-25 · https://alt.xyz/itm/aece51af-158d-436a-b3a0-d9c079ae1a6c/sold, https://alt.xyz/itm/bc703652-d364-49a0-88e9-ed045d596151/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-23 at $215
+- **PSA 10**: 16 sales, newest 2026-12-23 at $215
+- **PSA 9**: 16 sales, newest 2026-11-28 at $21
+- **PSA 8**: 16 sales, newest 2026-11-01 at $12
+- **PSA 7**: 7 sales, newest 2026-11-23 at $15
+- **PSA 6**: 3 sales, newest 2026-06-23 at $17
+- **PSA 5**: 1 sale, newest 2023-01-23 at $4
+- **CGC 10**: 14 sales, newest 2026-12-13 at $24
+- **CGC 9.5**: 3 sales, newest 2026-12-04 at $25
+- **CGC 9**: 11 sales, newest 2026-10-29 at $15
+- **CGC 8.5**: 6 sales, newest 2026-02-10 at $1
+- **CGC 8**: 1 sale, newest 2026-12-08 at $10
+- **BGS 9.5**: 1 sale, newest 2022-11-13 at $22
+- **BGS 9**: 4 sales, newest 2026-06-12 at $18
+- **CGC 6**: 1 sale, newest 2025-01-19 at $7
+- **CGC Authentic**: 3 sales, newest 2026-05-24 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-08-01 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Jigglypuff Gx/Mega Lopunny #261
-`jigglypuff-gx-mega-lopunny-cosmic-eclipse-261` · checked 2026-12-24 · https://alt.xyz/itm/5e81b74e-a37b-4a53-89af-473d0eb67139/sold
+`jigglypuff-gx-mega-lopunny-cosmic-eclipse-261` · checked 2026-12-25 · https://alt.xyz/itm/5e81b74e-a37b-4a53-89af-473d0eb67139/sold, https://alt.xyz/itm/fed481e5-576b-47bf-9094-cde4994305fb/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $350
-- **PSA 9**: 1 sale, newest 2026-12-13 at $150
-- **PSA 8**: 1 sale, newest 2026-11-04 at $151
-- **CGC 10**: 1 sale, newest 2026-10-22 at $170
+- **SGC 10**: 1 sale, newest 2025-03-24 at $120
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Koffing #243
 `koffing-cosmic-eclipse-243` · checked 2026-12-25 · https://alt.xyz/itm/697bb1ce-3eed-4e15-8cae-687004f428d4/sold, https://alt.xyz/itm/83ea76bd-348d-423a-a0f7-4e7898ea55bc/sold
