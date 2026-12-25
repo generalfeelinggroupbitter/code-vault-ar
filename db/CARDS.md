@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591037 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591139 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123380,10 +123380,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-07 at $85
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Dragon Majesty Elite Trainer Naganadel Gx #SM125
-`naganadel-gx-star-promo-sm125` · checked 2026-12-24 · https://alt.xyz/itm/2dcd5bbd-b83c-48af-8c44-9b7b543d98c4/sold
+`naganadel-gx-star-promo-sm125` · checked 2026-12-25 · https://alt.xyz/itm/2dcd5bbd-b83c-48af-8c44-9b7b543d98c4/sold, https://alt.xyz/itm/dbbe56a3-a58c-4b97-9b1c-2dae5a7fa6f7/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-19 at $191
-- **PSA 9**: 2 sales, newest 2026-12-07 at $55
+- **PSA 10**: 15 sales, newest 2026-12-19 at $191
+- **PSA 9**: 16 sales, newest 2026-12-07 at $55
+- **PSA 8**: 5 sales, newest 2026-07-22 at $19
+- **PSA 7**: 1 sale, newest 2026-05-13 at $20
+- **PSA 5**: 2 sales, newest 2026-09-10 at $11
+- **CGC 10**: 9 sales, newest 2026-11-15 at $26
+- **CGC 9.5**: 1 sale, newest 2024-11-17 at $5
+- **CGC 9**: 4 sales, newest 2026-11-13 at $35
+- **CGC 8**: 1 sale, newest 2024-09-04 at $10
+- **CGC Authentic**: 4 sales, newest 2026-02-04 at $3
+- **CGC Pristine 10**: 4 sales, newest 2026-08-20 at $103
+- **Factory Sealed**: 2 sales, newest 2026-11-18 at $40
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Dragon Majesty Special Collection White Kyurem Gx #SM141
 `white-kyurem-gx-star-promo-sm141` · checked 2026-12-25 · https://alt.xyz/itm/c60ae28a-158d-404b-82f7-e7d07ce0f16b/sold, https://alt.xyz/itm/dc7efc14-edbb-4a0c-ba90-38dbdbfc7e32/sold
@@ -124374,12 +124384,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-16 at $262
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Palkia Gx #20
-`palkia-gx-forbidden-light-20` · checked 2026-12-24 · https://alt.xyz/itm/45695b30-2aa1-42b7-a42d-fa2abad75138/sold
+`palkia-gx-forbidden-light-20` · checked 2026-12-25 · https://alt.xyz/itm/45695b30-2aa1-42b7-a42d-fa2abad75138/sold, https://alt.xyz/itm/243ad7c2-d148-4af3-8373-6c36f003c4e5/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $432
-- **PSA 9**: 1 sale, newest 2026-11-16 at $75
-- **CGC 10**: 1 sale, newest 2026-10-06 at $100
-- **CGC 9.5**: 1 sale, newest 2026-10-22 at $50
+- **PSA 10**: 15 sales, newest 2026-12-10 at $432
+- **PSA 9**: 16 sales, newest 2026-11-16 at $75
+- **PSA 8**: 8 sales, newest 2026-10-08 at $22
+- **PSA 7**: 1 sale, newest 2026-04-17 at $15
+- **PSA 5**: 1 sale, newest 2025-05-02 at $10
+- **CGC 10**: 3 sales, newest 2026-10-06 at $100
+- **CGC 9.5**: 3 sales, newest 2026-10-22 at $50
+- **CGC 9**: 2 sales, newest 2026-10-13 at $22
+- **CGC 8.5**: 1 sale, newest 2025-06-14 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $121
+- **TAG 10**: 1 sale, newest 2026-03-19 at $41
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Dialga Gx #138
 `dialga-gx-forbidden-light-138` · checked 2026-12-25 · https://alt.xyz/itm/07042b1c-00eb-445b-b161-2e3c9a0c1b58/sold, https://alt.xyz/itm/81b4d901-a7c9-43a6-9648-bd689f4b1af3/sold
