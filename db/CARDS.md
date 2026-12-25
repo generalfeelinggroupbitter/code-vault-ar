@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599678 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599706 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124146,9 +124146,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-07-16 at $9
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Stakataka Gx #102
-`stakataka-gx-celestial-storm-102` · checked 2026-12-24 · https://alt.xyz/itm/45dfcc16-c3ed-40f6-9e78-24c79da848d3/sold
+`stakataka-gx-celestial-storm-102` · checked 2026-12-25 · https://alt.xyz/itm/45dfcc16-c3ed-40f6-9e78-24c79da848d3/sold, https://alt.xyz/itm/17937c00-ab39-4f1a-8ced-9f0bfbab8a81/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $58
+- **PSA 10**: 14 sales, newest 2026-11-29 at $58
+- **PSA 9**: 6 sales, newest 2026-08-26 at $40
+- **PSA 8**: 6 sales, newest 2026-08-02 at $14
+- **CGC 10**: 1 sale, newest 2025-10-15 at $18
+- **CGC 9**: 1 sale, newest 2026-11-29 at $8
+- **CGC 8**: 1 sale, newest 2025-02-23 at $7
+- **CGC Authentic**: 1 sale, newest 2025-11-23 at $6
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Articuno Gx #014
 `articuno-gx-japanese-champion-road-14` · checked 2026-12-25 · https://alt.xyz/itm/6b871cc7-792e-40d3-ac3f-597dec4b34d5/sold, https://alt.xyz/itm/762c8264-7267-408f-b6ac-9974e24d8943/sold
