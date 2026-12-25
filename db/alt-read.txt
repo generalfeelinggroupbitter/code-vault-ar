@@ -14257,3 +14257,5 @@ blacephalon-gx-lost-thunder-219 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (
 zygarde-gx-forbidden-light-136 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 24 grades
 palkia-gx-101 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 24 grades
 xerneas-forbidden-light-holo-126 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades
+tyranitar-gx-lost-thunder-121 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 21 grades
+entei-raikou-suicune-star-promo | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 9 grades

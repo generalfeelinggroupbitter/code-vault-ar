@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588970 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589048 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123103,10 +123103,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-09 at $400
 
 ## 2018 Pokémon Sm Black Star Promo Legends of Johto Gx Premium Collection-Jumbo Entei/Raikou/Suicune
-`entei-raikou-suicune-star-promo` · checked 2026-12-24 · https://alt.xyz/itm/498bd0cd-45f6-4eac-b66d-18f9cbfa9569/sold
+`entei-raikou-suicune-star-promo` · checked 2026-12-25 · https://alt.xyz/itm/498bd0cd-45f6-4eac-b66d-18f9cbfa9569/sold, https://alt.xyz/itm/8008a28d-1d6c-47a5-ba35-16b5cfabf84f/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-29 at $700
-- **PSA 7**: 1 sale, newest 2026-12-10 at $150
+- **PSA 10**: 3 sales, newest 2025-12-13 at $1,500
+- **PSA 9**: 15 sales, newest 2026-10-29 at $700
+- **PSA 8**: 5 sales, newest 2026-06-21 at $153
+- **PSA 7**: 4 sales, newest 2026-12-10 at $150
+- **PSA 6**: 1 sale, newest 2026-04-10 at $16
 
 ## 2018 Pokémon Sm Black Star Promo Lost Thunder Prerelease-Staff Giratina #SM151
 `giratina-star-promo-staff-prerelease-sm151` · checked 2026-12-25 · https://alt.xyz/itm/13110b6e-7350-4d46-8d3f-8ceabda96508/sold, https://alt.xyz/itm/c04fd838-793c-4618-b4d5-5cff6f5d3a8e/sold
@@ -125054,11 +125057,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-15 at $76
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Tyranitar Gx #121
-`tyranitar-gx-lost-thunder-121` · checked 2026-12-24 · https://alt.xyz/itm/5e62e40f-57d5-416d-b1e4-9f9f4aab50f8/sold
+`tyranitar-gx-lost-thunder-121` · checked 2026-12-25 · https://alt.xyz/itm/5e62e40f-57d5-416d-b1e4-9f9f4aab50f8/sold, https://alt.xyz/itm/4d71bbe6-1c5a-49ff-90d4-9fae027f6ea9/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-05 at $500
-- **PSA 9**: 8 sales, newest 2026-12-17 at $50
-- **CGC 10**: 3 sales, newest 2026-12-15 at $83
+- **PSA 10**: 14 sales, newest 2026-12-05 at $500
+- **PSA 9**: 13 sales, newest 2026-12-17 at $50
+- **PSA 8**: 13 sales, newest 2026-12-22 at $25
+- **PSA 7**: 2 sales, newest 2026-09-28 at $27
+- **CGC 10**: 8 sales, newest 2026-12-15 at $83
+- **CGC 9.5**: 1 sale, newest 2026-02-08 at $11
+- **CGC 9**: 7 sales, newest 2026-12-13 at $13
+- **CGC 8.5**: 2 sales, newest 2026-10-16 at $24
+- **CGC 8**: 3 sales, newest 2026-10-16 at $25
+- **BGS 9**: 1 sale, newest 2023-08-06 at $18
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $10
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-11-09 at $400
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Unified Minds Blisters Holo Espeon #89
 `espeon-lost-thunder-holo-89` · checked 2026-12-25 · https://alt.xyz/itm/05781944-c2c4-43a9-ba02-79a076940bde/sold, https://alt.xyz/itm/86774470-c26d-4055-8166-975b28278a84/sold
