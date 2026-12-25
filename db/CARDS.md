@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597515 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597603 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123798,10 +123798,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-12-16 at $19
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Holo Tyranitar #87
-`tyranitar-celestial-storm-holo-87` · checked 2026-12-24 · https://alt.xyz/itm/dbc7daa2-111d-43a9-83d0-61112caf41e8/sold
+`tyranitar-celestial-storm-holo-87` · checked 2026-12-25 · https://alt.xyz/itm/dbc7daa2-111d-43a9-83d0-61112caf41e8/sold, https://alt.xyz/itm/36f047fe-e00e-4efa-83f6-1e51246822ee/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-02 at $107
-- **PSA 8**: 1 sale, newest 2026-10-06 at $190
+- **PSA 10**: 15 sales, newest 2026-08-31 at $405
+- **PSA 9**: 15 sales, newest 2026-10-02 at $107
+- **PSA 8**: 10 sales, newest 2026-11-08 at $23
+- **PSA 7**: 4 sales, newest 2026-12-23 at $23
+- **CGC 9.5**: 1 sale, newest 2024-04-30 at $25
+- **CGC 9**: 1 sale, newest 2026-12-20 at $16
+- **CGC 8.5**: 4 sales, newest 2026-12-18 at $12
+- **CGC 8**: 1 sale, newest 2023-10-17 at $5
+- **CGC 6**: 1 sale, newest 2026-03-05 at $5
+- **CGC Authentic**: 1 sale, newest 2026-12-07 at $130
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Liza/Tate #166
 `liza-tate-celestial-storm-166` · checked 2026-12-24 · https://alt.xyz/itm/669f142b-6613-4372-a435-f2a39d7bc65c/sold
@@ -128168,10 +128176,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $100
 
 ## 2018 Ultra Pokémon Gx Shiny Bulbasaur #1
-`bulbasaur-ultra-1` · checked 2026-12-24 · https://alt.xyz/itm/2f11e0b8-d359-4ee8-8438-873bbb48ba3b/sold, https://alt.xyz/itm/5b36ebf5-cd03-474f-99ec-4b3710e99196/sold
+`bulbasaur-ultra-1` · checked 2026-12-25 · https://alt.xyz/itm/2f11e0b8-d359-4ee8-8438-873bbb48ba3b/sold, https://alt.xyz/itm/5b36ebf5-cd03-474f-99ec-4b3710e99196/sold, https://alt.xyz/itm/336523a6-b8e5-4cc3-a2f2-72c71416ce15/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $170
-- **CGC 10**: 1 sale, newest 2026-10-21 at $80
+- **PSA 10**: 15 sales, newest 2026-12-11 at $170
+- **PSA 9**: 9 sales, newest 2026-10-18 at $24
+- **PSA 6**: 1 sale, newest 2025-01-28 at $14
+- **CGC 10**: 5 sales, newest 2026-11-08 at $12
+- **CGC 9**: 5 sales, newest 2026-11-09 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-11-17 at $15
 
 ## 2018 Ultra Pokémon Gx Shiny Buzzwole #62
 `buzzwole-ultra-62` · checked 2026-12-24 · https://alt.xyz/itm/689700f2-61ce-4237-a05d-7309c678f81c/sold
