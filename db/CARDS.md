@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 605709 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 605829 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132857,14 +132857,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 6 sales, newest 2026-11-11 at $180
 
 ## 2019 Pokémon Sun and Moon Team Up Promo '21 Kanto Power Mini Tin 5-Pack Set Cosmos Holo Charizard #14
-`charizard-team-up-promo-cosmos-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/99096472-d219-4502-a8be-739ea7bb7c63/sold
+`charizard-team-up-promo-cosmos-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/99096472-d219-4502-a8be-739ea7bb7c63/sold, https://alt.xyz/itm/bdb0a043-d748-4dbd-b930-83b421dc515f/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-09 at $3,050
-- **PSA 9**: 13 sales, newest 2026-12-19 at $275
-- **PSA 8**: 4 sales, newest 2026-12-23 at $180
-- **CGC 10**: 5 sales, newest 2026-12-20 at $336
-- **CGC 9.5**: 1 sale, newest 2026-12-11 at $300
-- **CGC 9**: 1 sale, newest 2026-12-02 at $160
+- **PSA 10**: 16 sales, newest 2026-12-09 at $3,050
+- **PSA 9**: 15 sales, newest 2026-12-19 at $275
+- **PSA 8**: 16 sales, newest 2026-12-23 at $180
+- **PSA 7**: 7 sales, newest 2026-09-19 at $67
+- **CGC 10**: 15 sales, newest 2026-12-20 at $336
+- **CGC 9.5**: 5 sales, newest 2026-12-13 at $120
+- **CGC 9**: 15 sales, newest 2026-12-20 at $52
+- **CGC 8.5**: 10 sales, newest 2026-12-20 at $29
+- **CGC 8**: 2 sales, newest 2026-11-29 at $28
+- **CGC 7**: 1 sale, newest 2026-08-16 at $25
+- **BGS 9**: 1 sale, newest 2026-08-04 at $71
+- **PSA 8.5**: 1 sale, newest 2025-11-11 at $36
+- **SGC 9.5**: 2 sales, newest 2023-09-01 at $49
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Charizard #14
 `charizard-team-up-reverse-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/dd1797f3-5879-42c3-9a7d-28bd49eeeb1d/sold
@@ -133229,11 +133236,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-03-22 at $135
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Greninja #117
-`greninja-unbroken-bonds-reverse-holo-117` · checked 2026-12-24 · https://alt.xyz/itm/4abb661d-6526-4183-a213-360a89449b5f/sold
+`greninja-unbroken-bonds-reverse-holo-117` · checked 2026-12-25 · https://alt.xyz/itm/4abb661d-6526-4183-a213-360a89449b5f/sold, https://alt.xyz/itm/f5858e73-851c-4dad-ba01-effd1c476ff4/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $4,440
-- **PSA 9**: 4 sales, newest 2026-11-15 at $203
-- **CGC 10**: 3 sales, newest 2026-11-03 at $330
+- **PSA 10**: 10 sales, newest 2026-11-15 at $4,440
+- **PSA 9**: 16 sales, newest 2026-11-15 at $203
+- **PSA 8**: 9 sales, newest 2026-10-27 at $120
+- **PSA 7**: 3 sales, newest 2026-10-08 at $55
+- **CGC 10**: 6 sales, newest 2026-11-03 at $330
+- **CGC 9**: 4 sales, newest 2026-12-13 at $19
+- **CGC 8.5**: 4 sales, newest 2026-11-09 at $45
+- **CGC 8**: 1 sale, newest 2025-03-05 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-02-18 at $520
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Jigglypuff #134
 `jigglypuff-unbroken-bonds-reverse-holo-134` · checked 2026-12-24 · https://alt.xyz/itm/477acb33-3960-433d-87dd-4b00ebe3040e/sold
