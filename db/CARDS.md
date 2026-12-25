@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598295 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598341 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125103,9 +125103,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-10 at $133
 
 ## 2018 Pokémon Sun and Moon Japanese Shiny Gx Leafeon Gx #206
-`leafeon-gx-japanese-206` · checked 2026-12-24 · https://alt.xyz/itm/7f916c4a-ab29-4c70-b2dd-e8fe0333fddc/sold
+`leafeon-gx-japanese-206` · checked 2026-12-25 · https://alt.xyz/itm/7f916c4a-ab29-4c70-b2dd-e8fe0333fddc/sold, https://alt.xyz/itm/8200cde8-73d4-452c-ad84-5f54ae71a26a/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-12 at $108
+- **PSA 10**: 14 sales, newest 2026-12-12 at $108
+- **PSA 9**: 14 sales, newest 2026-09-11 at $50
+- **PSA 8**: 6 sales, newest 2026-11-07 at $35
+- **PSA 6**: 2 sales, newest 2026-04-25 at $25
+- **CGC 10**: 5 sales, newest 2026-06-01 at $95
+- **CGC 9.5**: 3 sales, newest 2026-04-26 at $29
+- **CGC 9**: 2 sales, newest 2025-06-21 at $40
+- **BGS 10**: 2 sales, newest 2025-10-07 at $100
+- **BGS 9.5**: 3 sales, newest 2026-04-12 at $50
+- **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $168
 
 ## 2018 Pokémon Sun and Moon Japanese Starter Set Eevee Gx #17
 `eevee-gx-japanese-17` · checked 2026-12-24 · https://alt.xyz/itm/9cdb21f2-2940-43b5-97b4-47aeb0699965/sold
