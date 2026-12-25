@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599621 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599623 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123169,9 +123169,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-09-11 at $10
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Pokenav #85
-`pokenav-japanese-strength-expansion-pack-champion-road-85` · checked 2026-12-24 · https://alt.xyz/itm/1b219019-14b6-478e-a289-ec2ccd4a92b9/sold
+`pokenav-japanese-strength-expansion-pack-champion-road-85` · checked 2026-12-25 · https://alt.xyz/itm/1b219019-14b6-478e-a289-ec2ccd4a92b9/sold, https://alt.xyz/itm/ab0f432a-325d-40fe-8d96-cec8981f0b78/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $86
+- **PSA 10**: 4 sales, newest 2026-11-01 at $86
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Rainbow Energy #86
 `rainbow-energy-japanese-strength-expansion-pack-champion-road-86` · checked 2026-12-25 · https://alt.xyz/itm/7c119cd3-947c-4d8d-85bc-5c58b37851ba/sold, https://alt.xyz/itm/83e2f704-d1a5-4cbf-bd88-8dc8a48c25b9/sold

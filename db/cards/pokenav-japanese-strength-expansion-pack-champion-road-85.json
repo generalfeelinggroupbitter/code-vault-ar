@@ -24,14 +24,41 @@
    "g": "PSA 10",
    "usd": 138,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-12-17",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-05-29",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/1b219019-14b6-478e-a289-ec2ccd4a92b9/sold"
+  "https://alt.xyz/itm/1b219019-14b6-478e-a289-ec2ccd4a92b9/sold",
+  "https://alt.xyz/itm/ab0f432a-325d-40fe-8d96-cec8981f0b78/sold"
  ],
  "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   8
+  ],
+  [
+   "PSA 9",
+   3
+  ],
+  [
+   "PSA 7",
+   1
+  ]
+ ]
 }
