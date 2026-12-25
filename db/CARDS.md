@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 640180 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 640499 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131442,9 +131442,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 16 sales, newest 2026-12-23 at $54
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Tins Gyarados Gx #SM212
-`gyarados-gx-star-hidden-fates-tins-promo-sm212` · checked 2026-12-24 · https://alt.xyz/itm/23b8e0a6-1e9c-4a8e-b833-7e3108520e29/sold
+`gyarados-gx-star-hidden-fates-tins-promo-sm212` · checked 2026-12-25 · https://alt.xyz/itm/23b8e0a6-1e9c-4a8e-b833-7e3108520e29/sold, https://alt.xyz/itm/96a2669d-e8c3-49b5-ba00-29fea19a1316/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-06 at $150
+- **PSA 10**: 15 sales, newest 2026-12-23 at $115
+- **PSA 9**: 15 sales, newest 2026-12-23 at $52
+- **PSA 8**: 16 sales, newest 2026-12-19 at $20
+- **PSA 7**: 16 sales, newest 2026-08-14 at $18
+- **PSA 6**: 16 sales, newest 2026-08-14 at $15
+- **PSA 5**: 15 sales, newest 2026-07-27 at $8
+- **PSA 4**: 11 sales, newest 2026-05-16 at $11
+- **PSA 3**: 1 sale, newest 2025-04-06 at $8
+- **PSA 2**: 1 sale, newest 2025-09-18 at $25
+- **CGC 10**: 14 sales, newest 2026-12-19 at $42
+- **CGC 9.5**: 16 sales, newest 2026-12-13 at $17
+- **CGC 9**: 15 sales, newest 2026-12-20 at $7
+- **CGC 8.5**: 16 sales, newest 2026-12-20 at $8
+- **CGC 8**: 16 sales, newest 2026-12-17 at $13
+- **CGC 7**: 3 sales, newest 2026-10-25 at $8
+- **BGS 9.5**: 9 sales, newest 2023-10-29 at $14
+- **BGS 9**: 10 sales, newest 2025-09-18 at $15
+- **BGS 8.5**: 6 sales, newest 2026-07-16 at $55
+- **BGS 8**: 2 sales, newest 2022-10-20 at $7
+- **BGS 7**: 2 sales, newest 2025-07-13 at $11
+- **CGC 5.5**: 1 sale, newest 2025-06-09 at $7
+- **CGC 6**: 6 sales, newest 2026-07-19 at $6
+- **CGC 6.5**: 5 sales, newest 2026-09-06 at $11
+- **CGC 7.5**: 10 sales, newest 2026-10-05 at $20
+- **CGC Authentic**: 9 sales, newest 2026-10-25 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $69
+- **SGC 9.5**: 1 sale, newest 2022-06-22 at $17
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Holo Fall Collector Chest Charizard #SM226
 `charizard-star-promo-holo-sm226` · checked 2026-12-25 · https://alt.xyz/itm/5155fdcf-c23f-4a9f-b4db-d1b40b335627/sold, https://alt.xyz/itm/d1a640d5-13f7-47be-89a8-cff9b57ce0a5/sold
@@ -135251,9 +135277,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-17 at $455
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Articuno/Moltres/Zapdos Gx #59
-`articuno-moltres-zapdos-gx-japanese-sky-legend-59` · checked 2026-12-24 · https://alt.xyz/itm/2114df3a-df3f-4f21-ba17-3843b66e1856/sold
+`articuno-moltres-zapdos-gx-japanese-sky-legend-59` · checked 2026-12-25 · https://alt.xyz/itm/2114df3a-df3f-4f21-ba17-3843b66e1856/sold, https://alt.xyz/itm/92624f80-3c07-4b3e-81a0-f2c7f5819bdf/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-23 at $175
+- **PSA 10**: 16 sales, newest 2026-12-23 at $175
+- **PSA 9**: 16 sales, newest 2026-10-21 at $97
+- **PSA 8**: 16 sales, newest 2026-09-05 at $29
+- **PSA 7**: 2 sales, newest 2024-05-03 at $22
+- **PSA 6**: 2 sales, newest 2026-10-01 at $31
+- **CGC 10**: 7 sales, newest 2026-11-15 at $67
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $47
+- **CGC 9**: 3 sales, newest 2026-07-23 at $46
+- **BGS 9.5**: 1 sale, newest 2025-04-08 at $50
+- **BGS 9**: 1 sale, newest 2025-11-21 at $85
+- **CGC Pristine 10**: 4 sales, newest 2026-12-07 at $290
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Hyper Rare Articuno/Moltres/Zapdos Gx #66
 `articuno-moltres-zapdos-gx-japanese-sky-legend-66` · checked 2026-12-25 · https://alt.xyz/itm/bf569973-a2bf-49e7-966b-3f32a3a6c613/sold, https://alt.xyz/itm/3a491933-56ab-470a-b77d-0739d493fb37/sold
