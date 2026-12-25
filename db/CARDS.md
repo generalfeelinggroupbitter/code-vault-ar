@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623847 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623932 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130562,10 +130562,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-20 at $810
 
 ## 2019 Pokémon Shield Japanese Marnie #068
-`marnie-japanese-shield-68` · checked 2026-12-24 · https://alt.xyz/itm/26ec75ba-a8a3-4e3e-9bb3-b312d23d532d/sold
+`marnie-japanese-shield-68` · checked 2026-12-25 · https://alt.xyz/itm/26ec75ba-a8a3-4e3e-9bb3-b312d23d532d/sold, https://alt.xyz/itm/c5a84f58-2c3d-4745-a606-b217861fed3b/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-15 at $415
-- **PSA 9**: 2 sales, newest 2026-11-25 at $134
+- **PSA 10**: 16 sales, newest 2026-12-15 at $415
+- **PSA 9**: 16 sales, newest 2026-11-25 at $134
+- **PSA 8**: 4 sales, newest 2026-07-26 at $150
+- **PSA 7**: 2 sales, newest 2026-08-24 at $150
+- **PSA 6**: 1 sale, newest 2025-08-14 at $15
+- **PSA 3**: 1 sale, newest 2023-12-31 at $84
+- **PSA 2**: 1 sale, newest 2025-01-12 at $54
+- **CGC 10**: 5 sales, newest 2025-08-24 at $492
+- **CGC 9**: 3 sales, newest 2025-06-01 at $216
+- **BGS 10**: 3 sales, newest 2025-07-27 at $810
+- **BGS 9.5**: 1 sale, newest 2025-03-06 at $163
+- **BGS 9**: 3 sales, newest 2025-11-16 at $216
+- **CGC Pristine 10**: 1 sale, newest 2026-07-22 at $565
 
 ## 2019 Pokémon Shield Japanese Snorlax Vmax #70
 `snorlax-vmax-japanese-shield-70` · checked 2026-12-24 · https://alt.xyz/itm/954ef8d3-c6c7-4d5d-9032-182b55145c7d/sold
@@ -133089,9 +133100,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-07 at $120
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Zapdos #24
-`zapdos-hidden-fates-reverse-holo-24` · checked 2026-12-24 · https://alt.xyz/itm/39af257b-1f5c-4a90-8277-70c6d3f9a40e/sold
+`zapdos-hidden-fates-reverse-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/39af257b-1f5c-4a90-8277-70c6d3f9a40e/sold, https://alt.xyz/itm/448e7da9-e224-434c-9c54-93ffac683515/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $625
+- **PSA 10**: 15 sales, newest 2026-11-05 at $625
+- **PSA 9**: 16 sales, newest 2026-07-27 at $20
+- **PSA 8**: 3 sales, newest 2026-05-07 at $23
+- **CGC 10**: 2 sales, newest 2026-10-04 at $25
+- **CGC 9**: 4 sales, newest 2026-03-31 at $20
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $8
+- **CGC 8**: 1 sale, newest 2026-09-13 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-06-24 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Secret Rare Articuno/Moltres/Zapdos Gx #69
 `articuno-moltres-zapdos-gx-hidden-fates-69` · checked 2026-12-24 · https://alt.xyz/itm/b1fc066e-6fac-4f9d-95df-d6ccb6c4ed46/sold
