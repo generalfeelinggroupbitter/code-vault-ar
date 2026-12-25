@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594516 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594567 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123977,10 +123977,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2024-08-20 at $399
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Alolan Vulpix #293SMP
-`alolan-vulpix-daiichi-pan-december-2018-promotion-293` · checked 2026-12-24 · https://alt.xyz/itm/00704e00-4e2e-47e8-a6ad-e92d19b1e2b5/sold
+`alolan-vulpix-daiichi-pan-december-2018-promotion-293` · checked 2026-12-25 · https://alt.xyz/itm/00704e00-4e2e-47e8-a6ad-e92d19b1e2b5/sold, https://alt.xyz/itm/a43a9bfe-8f53-45fc-8756-62293dbab4f3/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $290
-- **PSA 9**: 1 sale, newest 2026-11-30 at $99
+- **PSA 10**: 12 sales, newest 2026-10-27 at $290
+- **PSA 9**: 10 sales, newest 2026-11-30 at $99
+- **PSA 8**: 1 sale, newest 2022-12-11 at $16
+- **PSA 7**: 2 sales, newest 2025-04-06 at $8
+- **PSA 6**: 1 sale, newest 2026-10-18 at $23
+- **CGC 10**: 4 sales, newest 2026-08-22 at $34
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Eevee #295SMP
 `eevee-daiichi-pan-december-2018-promotion-295` · checked 2026-12-25 · https://alt.xyz/itm/cfbae9cf-c181-4181-933c-455f945c5b81/sold, https://alt.xyz/itm/765f5103-314c-44e9-bb8b-e65495df260c/sold
@@ -126001,10 +126005,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-01-21 at $250
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Thunderclap Spark Booster Box Zekrom Gx #238
-`zekrom-gx-japanese-promo-238` · checked 2026-12-24 · https://alt.xyz/itm/2f004539-55fa-4c1b-9ebd-e675a18dbef9/sold
+`zekrom-gx-japanese-promo-238` · checked 2026-12-25 · https://alt.xyz/itm/2f004539-55fa-4c1b-9ebd-e675a18dbef9/sold, https://alt.xyz/itm/ac73c03b-9860-42e1-a7ea-d965a364e3da/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $209
-- **PSA 9**: 1 sale, newest 2026-10-26 at $109
+- **PSA 10**: 13 sales, newest 2026-12-21 at $209
+- **PSA 9**: 9 sales, newest 2026-10-26 at $109
+- **PSA 8**: 2 sales, newest 2026-08-29 at $142
+- **PSA 7**: 1 sale, newest 2026-01-26 at $111
+- **CGC 10**: 3 sales, newest 2026-05-07 at $253
+- **CGC 8.5**: 1 sale, newest 2026-02-16 at $50
+- **CGC 8**: 1 sale, newest 2025-03-25 at $24
+- **CGC Pristine 10**: 1 sale, newest 2025-09-25 at $200
 
 ## 2018 Pokémon Sun and Moon Promo Munch A Retrospective Japanese Eevee #287
 `eevee-japanese-munch-a-retrospective-promo-287` · checked 2026-12-25 · https://alt.xyz/itm/10432267-8412-4e93-a9d1-71bcee99afa2/sold, https://alt.xyz/itm/3e5ad62d-fccc-4e66-8ca1-30e3d472c94c/sold
