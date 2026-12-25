@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592154 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592201 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123388,9 +123388,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-07 at $17
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Yellow A Alternate Art-4th Place-League Challenge Professor Elm's Lecture-Rev.Foil #188a
-`professor-elms-lecture-rev-foil-lost-thunder-188` · checked 2026-12-24 · https://alt.xyz/itm/b2eadc9f-edcc-4a78-9418-f02d9fbf3cb2/sold
+`professor-elms-lecture-rev-foil-lost-thunder-188` · checked 2026-12-25 · https://alt.xyz/itm/b2eadc9f-edcc-4a78-9418-f02d9fbf3cb2/sold, https://alt.xyz/itm/de3d7624-3151-46a0-981f-d7dd73bc8b99/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $240
+- **PSA 10**: 3 sales, newest 2026-12-06 at $240
+- **PSA 8**: 2 sales, newest 2026-11-15 at $14
+- **PSA 6**: 1 sale, newest 2024-01-29 at $16
 
 ## 2018 Pokémon Sun & Moon Ultra Prism Secret Missing Clover #168
 `missing-clover-168` · checked 2026-12-24 · https://alt.xyz/itm/de7e5320-6cf6-41cd-bb89-4c1aeb550957/sold
@@ -127564,10 +127566,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-25 at $100
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Cyrus #120
-`cyrus-ultra-120` · checked 2026-12-24 · https://alt.xyz/itm/22cd7be6-f177-4108-b03b-68b51be8d535/sold
+`cyrus-ultra-120` · checked 2026-12-25 · https://alt.xyz/itm/22cd7be6-f177-4108-b03b-68b51be8d535/sold, https://alt.xyz/itm/b21df929-0243-4542-93c3-2abeac4ded80/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $216
-- **PSA 9**: 1 sale, newest 2026-10-11 at $92
+- **PSA 10**: 15 sales, newest 2026-12-06 at $216
+- **PSA 9**: 16 sales, newest 2026-10-11 at $92
+- **PSA 8**: 6 sales, newest 2026-10-01 at $20
+- **PSA 7**: 3 sales, newest 2026-03-31 at $7
+- **PSA 6**: 1 sale, newest 2026-03-31 at $8
+- **CGC 9**: 1 sale, newest 2026-05-03 at $11
+- **BGS 9.5**: 1 sale, newest 2025-08-09 at $3
+- **BGS 9**: 3 sales, newest 2021-11-12 at $16
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Dusk Mane Necrozma Gx #145
 `dusk-mane-necrozma-gx-ultra-145` · checked 2026-12-25 · https://alt.xyz/itm/c1730429-6205-4f55-93ee-bbfcc13672df/sold, https://alt.xyz/itm/cf3efaf5-9091-4e7d-a693-b122e9d791bb/sold

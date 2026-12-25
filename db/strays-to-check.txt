@@ -3888,3 +3888,7 @@ dialga-gx-ultra-prism-100 | PSA 8 | $3 | 2023-09-01 | Alt-reported eBay (auction
 kingdra-gx-dragon-majesty-66 | PSA 9 | $4 | 2026-09-11 | Alt-reported eBay (auction) | grade median $30 | OPEN
 torchic-ultra-12 | PSA 9 | $5 | 2023-10-22 | Alt-reported eBay (auction) | grade median $30 | OPEN
 volcanion-japanese-forbidden-light-27 | PSA 10 | $13 | 2022-12-04 | Alt-reported eBay (auction) | grade median $58 | OPEN
+cyrus-ultra-120 | PSA 10 | $7 | 2023-11-28 | Alt-reported eBay (auction) | grade median $60 | OPEN
+cyrus-ultra-120 | PSA 8 | $3 | 2023-06-15 | Alt-reported eBay (auction) | grade median $14 | OPEN
+cyrus-ultra-120 | BGS 9 | $2 | 2021-10-14 | Alt-reported eBay (auction) | grade median $16 | OPEN
+professor-elms-lecture-rev-foil-lost-thunder-188 | PSA 10 | $32 | 2023-06-04 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $240 | OPEN
