@@ -14886,3 +14886,5 @@ lunala-solgaleo-gx-japanese-dream-league-63 | ONEREAD-DONE | 2026-12-25 | replac
 mega-sableye-tyranitar-gx-unified-minds-245 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 28 grades
 jirachi-gx-japanese-tag-team-all-stars-214 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 20 grades
 blues-tactics-japanese-tag-team-gx-all-stars-193 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 137 from Alt; pop 24 grades
+pikachu-indonesian-promo-9 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 19 grades
+charizard-gx-star-detective-pikachu-promo-sm195 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 200 from Alt; pop 35 grades

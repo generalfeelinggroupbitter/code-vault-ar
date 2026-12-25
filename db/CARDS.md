@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 624753 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 624962 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129611,10 +129611,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-07-12 at $471
 
 ## 2019 Pokémon Black Star Promo Detective Pikachu Charizard Gx #SM195
-`charizard-gx-star-detective-pikachu-promo-sm195` · checked 2026-12-24 · https://alt.xyz/itm/bd56e516-1d34-4860-b4c7-d745fc0d1e58/sold
+`charizard-gx-star-detective-pikachu-promo-sm195` · checked 2026-12-25 · https://alt.xyz/itm/bd56e516-1d34-4860-b4c7-d745fc0d1e58/sold, https://alt.xyz/itm/7c589ff9-9234-4dce-b541-f6afb62000d2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $315
-- **CGC 10**: 4 sales, newest 2026-10-06 at $185
+- **PSA 10**: 13 sales, newest 2026-12-18 at $315
+- **PSA 9**: 14 sales, newest 2026-12-19 at $71
+- **PSA 8**: 15 sales, newest 2026-12-12 at $40
+- **PSA 7**: 16 sales, newest 2026-08-02 at $21
+- **PSA 6**: 12 sales, newest 2026-04-27 at $31
+- **PSA 5**: 6 sales, newest 2026-12-13 at $30
+- **PSA 4**: 3 sales, newest 2026-10-05 at $19
+- **PSA 3**: 5 sales, newest 2026-05-07 at $22
+- **PSA 2**: 1 sale, newest 2026-06-22 at $28
+- **PSA 1**: 6 sales, newest 2026-10-10 at $99
+- **CGC 10**: 16 sales, newest 2026-12-17 at $92
+- **CGC 9.5**: 13 sales, newest 2026-09-25 at $65
+- **CGC 9**: 16 sales, newest 2026-11-22 at $50
+- **CGC 8.5**: 16 sales, newest 2026-12-20 at $11
+- **CGC 8**: 5 sales, newest 2026-11-25 at $25
+- **CGC 7**: 4 sales, newest 2026-09-07 at $12
+- **BGS 9.5**: 4 sales, newest 2023-12-15 at $31
+- **BGS 9**: 3 sales, newest 2025-08-12 at $26
+- **CGC 5**: 1 sale, newest 2026-09-20 at $10
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $14
+- **CGC 7.5**: 4 sales, newest 2026-12-22 at $20
+- **CGC Authentic**: 5 sales, newest 2026-10-12 at $30
+- **CGC Pristine 10**: 7 sales, newest 2026-09-29 at $500
+- **PSA 5.5**: 1 sale, newest 2023-02-02 at $6
+- **SGC 10**: 2 sales, newest 2024-08-21 at $25
+- **SGC 8**: 2 sales, newest 2025-09-16 at $25
+- **SGC 8.5**: 1 sale, newest 2022-02-28 at $16
+- **SGC 9**: 4 sales, newest 2026-11-24 at $56
+- **SGC 9.5**: 4 sales, newest 2026-08-31 at $21
 
 ## 2019 Pokémon Black Star Promo Theatrical Release Detective Pikachu #SM190
 `detective-pikachu-star-promo-sm190` · checked 2026-12-25 · https://alt.xyz/itm/38ce081f-65e8-402a-8a55-951d21494231/sold, https://alt.xyz/itm/272ce63b-868c-46d1-b15b-6d49ce349b1c/sold
@@ -133535,9 +133562,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-15 at $177
 
 ## 2019 Pokémon Sun and Moon Promo Indonesian Indomaret Booster Pack Pikachu #9
-`pikachu-indonesian-promo-9` · checked 2026-12-24 · https://alt.xyz/itm/eb91697a-ed5f-425d-9d6e-8821d53c77b2/sold
+`pikachu-indonesian-promo-9` · checked 2026-12-25 · https://alt.xyz/itm/eb91697a-ed5f-425d-9d6e-8821d53c77b2/sold, https://alt.xyz/itm/e7626a37-0a3c-4c08-9389-23cdbec4c5bf/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $551
+- **PSA 10**: 15 sales, newest 2026-11-22 at $551
+- **PSA 9**: 4 sales, newest 2024-11-01 at $45
+- **PSA 8**: 5 sales, newest 2026-03-02 at $82
+- **PSA 6**: 1 sale, newest 2025-09-01 at $35
+- **CGC 10**: 1 sale, newest 2025-09-23 at $100
+- **CGC 8.5**: 1 sale, newest 2026-04-08 at $85
+- **CGC 8**: 1 sale, newest 2026-12-01 at $70
+- **BGS 8.5**: 4 sales, newest 2025-09-22 at $60
 
 ## 2019 Pokémon Sun and Moon Promo Indonesian Kfc Chaki Kids Meal Holo Mewtwo #184SMP
 `mewtwo-indonesian-promo-holo-184` · checked 2026-12-24 · https://alt.xyz/itm/2033028b-b3bd-4b41-b581-b87d8b6e5169/sold
