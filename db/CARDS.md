@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601848 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128224,10 +128224,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2023-05-12 at $540
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Dana #158
-`dana-japanese-ultra-shiny-gx-158` · checked 2026-12-24 · https://alt.xyz/itm/21d48e4e-c591-4d84-a5b2-1a9f6226fdfe/sold
+`dana-japanese-ultra-shiny-gx-158` · checked 2026-12-25 · https://alt.xyz/itm/21d48e4e-c591-4d84-a5b2-1a9f6226fdfe/sold, https://alt.xyz/itm/e17d6f5d-0f6b-44ce-8b15-c8a762dd515b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $80
+- **PSA 10**: 16 sales, newest 2026-12-04 at $80
+- **PSA 9**: 14 sales, newest 2026-08-14 at $56
+- **PSA 8**: 1 sale, newest 2022-02-12 at $21
+- **CGC 10**: 4 sales, newest 2026-09-27 at $38
+- **CGC 9**: 1 sale, newest 2023-09-21 at $66
 - **CGC 8.5**: 1 sale, newest 2026-10-01 at $72
+- **BGS 9.5**: 1 sale, newest 2023-01-14 at $39
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $54
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Dusk Mane Necrozma Gx #86
 `dusk-mane-necrozma-gx-japanese-ultra-shiny-86` · checked 2026-12-25 · https://alt.xyz/itm/b06a2bea-8dda-4ec5-a08d-de176ec7b7c2/sold, https://alt.xyz/itm/e452f305-a94c-4041-8e95-373b6166c262/sold
@@ -128939,9 +128945,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-03 at $185
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Ralts #90
-`ralts-ultra-90` · checked 2026-12-24 · https://alt.xyz/itm/6d35ff81-55fd-4d2f-8466-f70dfa3f4a6c/sold, https://alt.xyz/itm/5c70a42f-99b3-4ff4-aefa-961a7de81cc5/sold
+`ralts-ultra-90` · checked 2026-12-25 · https://alt.xyz/itm/6d35ff81-55fd-4d2f-8466-f70dfa3f4a6c/sold, https://alt.xyz/itm/5c70a42f-99b3-4ff4-aefa-961a7de81cc5/sold, https://alt.xyz/itm/ed35ede5-3086-41df-b0c2-5de083be5893/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-23 at $63
+- **PSA 10**: 8 sales, newest 2026-12-23 at $63
+- **CGC 10**: 1 sale, newest 2026-09-27 at $20
+- **CGC 9**: 1 sale, newest 2025-06-26 at $10
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Zorua #69
 `zorua-ultra-69` · checked 2026-12-25 · https://alt.xyz/itm/e2574c6f-d4b4-4f70-a772-b9744d51980b/sold, https://alt.xyz/itm/fbac82d0-2080-4148-ac70-23a1c6e0416c/sold, https://alt.xyz/itm/93438dc6-8657-4654-bb6e-454a8640c02f/sold
