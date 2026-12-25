@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 615137 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 615246 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131644,14 +131644,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-15 at $325
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Jigglypuff Gx/Mega Lopunny #226
-`jigglypuff-gx-mega-lopunny-cosmic-eclipse-226` · checked 2026-12-24 · https://alt.xyz/itm/90f0dd83-c989-40a3-8af2-e262e1e7d506/sold
+`jigglypuff-gx-mega-lopunny-cosmic-eclipse-226` · checked 2026-12-25 · https://alt.xyz/itm/90f0dd83-c989-40a3-8af2-e262e1e7d506/sold, https://alt.xyz/itm/c85455bd-d862-4266-992d-d9bb68e17ee9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $1,054
-- **PSA 9**: 12 sales, newest 2026-12-20 at $280
-- **PSA 8**: 5 sales, newest 2026-12-21 at $218
-- **CGC 10**: 3 sales, newest 2026-12-20 at $264
-- **CGC 9**: 3 sales, newest 2026-11-22 at $228
-- **CGC 8.5**: 1 sale, newest 2026-09-27 at $210
+- **PSA 10**: 15 sales, newest 2026-12-23 at $760
+- **PSA 9**: 16 sales, newest 2026-12-24 at $345
+- **PSA 8**: 16 sales, newest 2026-12-21 at $218
+- **PSA 7**: 4 sales, newest 2026-06-27 at $165
+- **PSA 6**: 3 sales, newest 2026-02-25 at $150
+- **PSA 5**: 3 sales, newest 2026-03-14 at $151
+- **CGC 10**: 14 sales, newest 2026-12-20 at $264
+- **CGC 9.5**: 3 sales, newest 2026-04-14 at $200
+- **CGC 9**: 14 sales, newest 2026-11-22 at $228
+- **CGC 8.5**: 4 sales, newest 2026-09-27 at $210
+- **CGC 8**: 5 sales, newest 2025-11-17 at $150
+- **CGC 7**: 2 sales, newest 2026-03-15 at $160
+- **BGS 10**: 1 sale, newest 2025-01-29 at $500
+- **BGS 9.5**: 3 sales, newest 2025-03-10 at $209
+- **BGS 9**: 1 sale, newest 2023-06-11 at $82
+- **CGC 7.5**: 2 sales, newest 2024-09-30 at $56
+- **CGC Authentic**: 2 sales, newest 2025-09-21 at $186
+- **CGC Pristine 10**: 5 sales, newest 2026-09-17 at $1,080
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Lana/Mallow #231
 `lana-mallow-cosmic-eclipse-231` · checked 2026-12-24 · https://alt.xyz/itm/6633ac2f-bbaf-4e1f-9eb2-f8ae9b889b9e/sold
@@ -132638,10 +132650,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-05-06 at $80
 
 ## 2019 Pokémon Sun and Moon Japanese Let's Meet Pikachu and Eevee Abareru-Kun #320SMP
-`abareru-kun-japanese-320` · checked 2026-12-24 · https://alt.xyz/itm/108dc973-d425-4d82-a086-7e2b9a36fc79/sold
+`abareru-kun-japanese-320` · checked 2026-12-25 · https://alt.xyz/itm/108dc973-d425-4d82-a086-7e2b9a36fc79/sold, https://alt.xyz/itm/3cd330b8-5b24-4940-999e-9fb1163eb0d1/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $915
-- **PSA 9**: 1 sale, newest 2026-11-15 at $204
+- **PSA 10**: 16 sales, newest 2026-11-29 at $915
+- **PSA 9**: 15 sales, newest 2026-12-08 at $100
+- **PSA 8**: 4 sales, newest 2026-06-30 at $231
+- **PSA 7**: 2 sales, newest 2025-09-14 at $117
+- **PSA 5**: 1 sale, newest 2024-07-28 at $43
+- **PSA 4**: 1 sale, newest 2025-10-18 at $76
+- **PSA 3**: 1 sale, newest 2025-05-25 at $50
+- **CGC 9.5**: 1 sale, newest 2026-07-29 at $178
+- **CGC 8**: 1 sale, newest 2025-07-28 at $115
+- **BGS 9.5**: 1 sale, newest 2023-11-26 at $252
+- **CGC Authentic**: 1 sale, newest 2026-06-30 at $189
 
 ## 2019 Pokémon Sun and Moon Japanese Magikarp #14
 `magikarp-japanese-14` · checked 2026-12-24 · https://alt.xyz/itm/95ad08d7-439e-45b7-9e44-2bbc1f26f527/sold
