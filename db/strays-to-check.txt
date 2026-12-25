@@ -4292,3 +4292,7 @@ ampharos-gx-team-up-43 | PSA 9 | $4 | 2023-03-13 | Alt-reported eBay (auction) |
 detective-yoshida-japanese-pikachu-25 | BGS 9.5 | $11 | 2024-09-08 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $47 | OPEN
 venomoth-gx-unbroken-bonds-193 | PSA 9 | $5 | 2025-01-09 | Alt-reported eBay (auction) | grade median $23 | OPEN
 venomoth-gx-unbroken-bonds-193 | PSA 9 | $3 | 2022-06-10 | Alt-reported eBay (auction) | grade median $23 | OPEN
+surprise-box-unbroken-bonds-reverse-holo-187 | PSA 8 | $15 | 2025-11-25 | Alt-reported eBay (auction) | grade median $96 | OPEN
+surprise-box-unbroken-bonds-reverse-holo-187 | PSA 9 | $13 | 2024-06-25 | Alt-reported eBay (auction) | grade median $58 | OPEN
+surprise-box-unbroken-bonds-reverse-holo-187 | PSA 9 | $5 | 2023-09-17 | Alt-reported eBay (auction) | grade median $58 | OPEN
+surprise-box-unbroken-bonds-reverse-holo-187 | PSA 9 | $11 | 2022-10-23 | Alt-reported eBay (auction) | grade median $58 | OPEN

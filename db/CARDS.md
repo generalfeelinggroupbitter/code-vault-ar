@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 634204 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 634295 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134051,9 +134051,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-03 at $150
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite Gx #112
-`dragonite-gx-japanese-miracle-twin-112` · checked 2026-12-24 · https://alt.xyz/itm/1649ccd3-6851-4123-81c6-71f765c34a1a/sold
+`dragonite-gx-japanese-miracle-twin-112` · checked 2026-12-25 · https://alt.xyz/itm/1649ccd3-6851-4123-81c6-71f765c34a1a/sold, https://alt.xyz/itm/c73d01b2-76be-4e89-ad20-62c36508714c/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-10 at $157
+- **PSA 10**: 16 sales, newest 2026-12-10 at $157
+- **PSA 9**: 16 sales, newest 2026-10-24 at $75
+- **PSA 8**: 3 sales, newest 2024-08-27 at $31
+- **PSA 7**: 3 sales, newest 2025-09-05 at $33
+- **CGC 10**: 16 sales, newest 2026-11-27 at $108
+- **CGC 9.5**: 1 sale, newest 2025-10-19 at $37
+- **CGC 9**: 3 sales, newest 2026-09-21 at $47
+- **CGC 8**: 1 sale, newest 2024-12-28 at $16
+- **BGS 10**: 4 sales, newest 2026-06-10 at $301
+- **CGC 7.5**: 1 sale, newest 2023-11-09 at $30
+- **CGC Pristine 10**: 13 sales, newest 2026-10-26 at $199
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Latios Gx #034
 `latios-gx-japanese-miracle-twin-34` · checked 2026-12-24 · https://alt.xyz/itm/e82a901f-c536-4a26-b9b0-e28d881a16d7/sold
@@ -136741,11 +136751,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-08-02 at $8
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Surprise Box #187
-`surprise-box-unbroken-bonds-reverse-holo-187` · checked 2026-12-24 · https://alt.xyz/itm/e17b2eb7-09eb-4099-8525-d2c9805f9814/sold
+`surprise-box-unbroken-bonds-reverse-holo-187` · checked 2026-12-25 · https://alt.xyz/itm/e17b2eb7-09eb-4099-8525-d2c9805f9814/sold, https://alt.xyz/itm/9a78e5c3-0957-4303-b4a0-1362677d3d80/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-09 at $300
-- **PSA 8**: 1 sale, newest 2026-09-30 at $240
+- **PSA 10**: 1 sale, newest 2026-08-19 at $5,300
+- **PSA 9**: 9 sales, newest 2026-11-09 at $300
+- **PSA 8**: 8 sales, newest 2026-10-28 at $91
 - **PSA 7**: 1 sale, newest 2026-10-06 at $133
+- **PSA 6**: 1 sale, newest 2026-04-07 at $43
+- **CGC 9.5**: 1 sale, newest 2025-09-28 at $16
+- **CGC 7.5**: 1 sale, newest 2026-12-13 at $6
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Buzzwole/Pheromosa Gx #215
 `buzzwole-pheromosa-gx-unbroken-bonds-215` · checked 2026-12-24 · https://alt.xyz/itm/694ae230-3322-4f18-ab38-d40680015381/sold
