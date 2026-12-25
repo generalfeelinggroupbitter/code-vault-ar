@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 622354 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 622587 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133921,14 +133921,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-30 at $160
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Lorelei/Misty #191
-`lorelei-misty-japanese-tag-team-gx-all-stars-191` · checked 2026-12-24 · https://alt.xyz/itm/2088ad33-4be3-459e-b5f2-7cf4e386be15/sold
+`lorelei-misty-japanese-tag-team-gx-all-stars-191` · checked 2026-12-25 · https://alt.xyz/itm/2088ad33-4be3-459e-b5f2-7cf4e386be15/sold, https://alt.xyz/itm/136dbd5c-7970-4d73-ac3f-98a1f1d46d6f/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $450
-- **PSA 9**: 11 sales, newest 2026-12-13 at $275
-- **CGC 10**: 1 sale, newest 2026-10-03 at $355
-- **CGC 9**: 2 sales, newest 2026-12-12 at $287
-- **BGS 9.5**: 1 sale, newest 2026-11-19 at $263
-- **BGS 9**: 1 sale, newest 2026-11-23 at $228
+- **PSA 9**: 13 sales, newest 2026-12-13 at $275
+- **PSA 8**: 15 sales, newest 2026-05-31 at $264
+- **PSA 7**: 5 sales, newest 2024-06-01 at $170
+- **PSA 6**: 5 sales, newest 2026-06-20 at $250
+- **PSA 5**: 2 sales, newest 2025-11-23 at $153
+- **PSA 4**: 2 sales, newest 2024-09-15 at $52
+- **CGC 10**: 16 sales, newest 2026-10-03 at $355
+- **CGC 9.5**: 2 sales, newest 2025-08-10 at $180
+- **CGC 9**: 10 sales, newest 2026-12-12 at $287
+- **CGC 8.5**: 1 sale, newest 2026-01-15 at $175
+- **CGC 8**: 1 sale, newest 2025-07-06 at $168
+- **BGS 10**: 9 sales, newest 2026-09-20 at $637
+- **BGS 9.5**: 15 sales, newest 2026-11-19 at $263
+- **BGS 9**: 3 sales, newest 2026-11-23 at $228
+- **BGS Black Label 10**: 1 sale, newest 2025-12-07 at $2,857
+- **CGC Pristine 10**: 16 sales, newest 2026-11-13 at $600
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mew/Mewtwo Gx #052
 `mew-mewtwo-gx-japanese-tag-team-all-stars-52` · checked 2026-12-24 · https://alt.xyz/itm/f5327e69-3608-43e9-bd2b-179bec21c811/sold
@@ -133994,11 +134005,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-13 at $160
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Starter Set Japanese Darkrai/Umbreon Gx #10
-`darkrai-umbreon-gx-japanese-tag-team-starter-set-10` · checked 2026-12-24 · https://alt.xyz/itm/9df4ac15-afba-49c9-9e75-dda8ee518b6e/sold
+`darkrai-umbreon-gx-japanese-tag-team-starter-set-10` · checked 2026-12-25 · https://alt.xyz/itm/9df4ac15-afba-49c9-9e75-dda8ee518b6e/sold, https://alt.xyz/itm/a081c23f-c868-45d9-a7ec-56264b821424/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $150
-- **PSA 8**: 1 sale, newest 2026-12-06 at $137
-- **CGC 8.5**: 1 sale, newest 2026-12-12 at $720
+- **PSA 10**: 16 sales, newest 2026-12-24 at $120
+- **PSA 9**: 14 sales, newest 2026-12-24 at $36
+- **PSA 8**: 16 sales, newest 2026-12-24 at $39
+- **PSA 7**: 10 sales, newest 2026-06-26 at $35
+- **PSA 6**: 4 sales, newest 2025-12-09 at $40
+- **CGC 10**: 15 sales, newest 2026-12-06 at $54
+- **CGC 9.5**: 16 sales, newest 2026-10-28 at $25
+- **CGC 9**: 14 sales, newest 2026-10-25 at $45
+- **CGC 8.5**: 16 sales, newest 2026-12-12 at $720
+- **CGC 8**: 9 sales, newest 2026-10-11 at $30
+- **CGC 7**: 2 sales, newest 2026-03-01 at $18
+- **BGS 10**: 1 sale, newest 2024-09-21 at $85
+- **CGC 6**: 1 sale, newest 2026-02-08 at $22
+- **CGC 6.5**: 1 sale, newest 2026-03-01 at $13
+- **CGC 7.5**: 1 sale, newest 2026-10-03 at $28
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $19
+- **CGC Pristine 10**: 13 sales, newest 2026-12-18 at $100
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Starter Set Japanese Espeon and Deoxys Gx Deck Jirachi Gx #002
 `jirachi-gx-japanese-tag-team-starter-set-2` · checked 2026-12-24 · https://alt.xyz/itm/c4bd17e0-2752-4274-bb94-05bac3fa3743/sold
