@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594567 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594644 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123925,9 +123925,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $58
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Articuno Gx #014
-`articuno-gx-japanese-champion-road-14` · checked 2026-12-24 · https://alt.xyz/itm/6b871cc7-792e-40d3-ac3f-597dec4b34d5/sold
+`articuno-gx-japanese-champion-road-14` · checked 2026-12-25 · https://alt.xyz/itm/6b871cc7-792e-40d3-ac3f-597dec4b34d5/sold, https://alt.xyz/itm/762c8264-7267-408f-b6ac-9974e24d8943/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $114
+- **PSA 10**: 14 sales, newest 2026-12-10 at $114
+- **PSA 9**: 10 sales, newest 2026-03-21 at $71
+- **PSA 7**: 2 sales, newest 2024-10-27 at $10
+- **PSA 6**: 1 sale, newest 2025-02-10 at $6
+- **CGC 10**: 15 sales, newest 2026-11-03 at $38
+- **CGC 9**: 1 sale, newest 2026-08-09 at $10
+- **CGC 8.5**: 1 sale, newest 2025-10-12 at $10
+- **CGC 8**: 3 sales, newest 2026-10-18 at $12
+- **BGS 9.5**: 1 sale, newest 2024-08-18 at $19
+- **CGC 4**: 1 sale, newest 2026-05-17 at $7
+- **CGC Pristine 10**: 10 sales, newest 2026-11-03 at $48
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Blaziken #013
 `blaziken-japanese-champion-road-13` · checked 2026-12-24 · https://alt.xyz/itm/9704d761-b7f4-425c-86ee-a5ccaac580f5/sold
@@ -126232,9 +126242,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-16 at $11
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Champion Road Japanese Underground Expedition #073
-`underground-expedition-japanese-strength-expansion-pack-champion-road-73` · checked 2026-12-24 · https://alt.xyz/itm/1c02ccb6-cf6a-4367-a45d-c8cd787c2052/sold
+`underground-expedition-japanese-strength-expansion-pack-champion-road-73` · checked 2026-12-25 · https://alt.xyz/itm/1c02ccb6-cf6a-4367-a45d-c8cd787c2052/sold, https://alt.xyz/itm/8780f525-3249-460e-83f7-8c0ccbb552d6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $133
+- **PSA 10**: 16 sales, newest 2026-12-20 at $133
+- **PSA 9**: 6 sales, newest 2026-07-27 at $51
+- **PSA 8**: 2 sales, newest 2025-03-06 at $111
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Dark Order Japanese Holo Jirachi #34
 `jirachi-japanese-strength-expansion-pack-dark-order-holo-34` · checked 2026-12-24 · https://alt.xyz/itm/9d2e9ffb-aaea-4f38-a034-0e846189200d/sold

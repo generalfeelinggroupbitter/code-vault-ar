@@ -14392,3 +14392,5 @@ zeraora-japanese-special-jumbo-card-pack-holo-241 | ONEREAD-DONE | 2026-12-25 | 
 dialga-gx-japanese-ultra-54 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 9 grades
 alolan-vulpix-daiichi-pan-december-2018-promotion-293 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
 zekrom-gx-japanese-promo-238 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 16 grades
+underground-expedition-japanese-strength-expansion-pack-champion-road-73 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 12 grades
+articuno-gx-japanese-champion-road-14 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 15 grades
