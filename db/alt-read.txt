@@ -14376,3 +14376,5 @@ kingdra-gx-dragon-majesty-18 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (las
 darkrai-ultra-68 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 12 grades
 solgaleo-japanese-high-class-pack-gx-ultra-shiny-holo-82 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 17 grades
 professor-elms-lecture-japanese-super-burst-impact-102 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 19 grades
+lady-japanese-forbidden-light-sm6-holo-100 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 21 grades
+zeraora-gx-lost-thunder-86 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades

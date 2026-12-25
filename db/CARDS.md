@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593893 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593965 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122179,10 +122179,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-11 at $83
 
 ## 2018 Forbidden Light - Sm6 Japanese Super Rare Holo Lady #100
-`lady-japanese-forbidden-light-sm6-holo-100` · checked 2026-12-24 · https://alt.xyz/itm/20909683-ccb1-4a5a-b96d-923fa681faf3/sold
+`lady-japanese-forbidden-light-sm6-holo-100` · checked 2026-12-25 · https://alt.xyz/itm/20909683-ccb1-4a5a-b96d-923fa681faf3/sold, https://alt.xyz/itm/84e96c11-1a76-484a-9c29-244953458de2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-21 at $300
-- **PSA 9**: 1 sale, newest 2026-10-29 at $56
+- **PSA 10**: 16 sales, newest 2026-12-21 at $300
+- **PSA 9**: 14 sales, newest 2026-10-29 at $56
+- **PSA 8**: 2 sales, newest 2023-12-17 at $82
+- **CGC 9**: 1 sale, newest 2026-10-18 at $18
+- **BGS 10**: 3 sales, newest 2024-05-27 at $507
+- **BGS 9.5**: 2 sales, newest 2026-03-18 at $130
+- **CGC Authentic**: 1 sale, newest 2025-01-26 at $25
 
 ## 2018 Forbidden Light English Holo Volcanion #31
 `volcanion-forbidden-light-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/7e1d9cd7-d430-4d02-8549-3c4355537c50/sold
@@ -122384,9 +122389,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-26 at $425
 
 ## 2018 Lost Thunder English Zeraora Gx #86
-`zeraora-gx-lost-thunder-86` · checked 2026-12-24 · https://alt.xyz/itm/18548e9a-2dea-4ddb-a2be-d96c72956883/sold
+`zeraora-gx-lost-thunder-86` · checked 2026-12-25 · https://alt.xyz/itm/18548e9a-2dea-4ddb-a2be-d96c72956883/sold, https://alt.xyz/itm/26a77d23-9873-4cf4-91ab-38126aa25aac/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-18 at $270
+- **PSA 10**: 15 sales, newest 2026-11-18 at $270
+- **PSA 9**: 16 sales, newest 2026-12-05 at $43
+- **PSA 8**: 3 sales, newest 2026-09-20 at $25
+- **PSA 7**: 1 sale, newest 2026-02-15 at $12
+- **CGC 10**: 2 sales, newest 2026-07-05 at $32
+- **CGC 9**: 1 sale, newest 2024-07-28 at $10
+- **CGC 8**: 1 sale, newest 2026-10-13 at $9
+- **BGS 9.5**: 1 sale, newest 2024-02-01 at $26
 
 ## 2018 Mcdonald's Collection 2018 English Confetti Holo Psyduck #2
 `psyduck-mcdonalds-collection-2018-holo-2` · checked 2026-12-25 · https://alt.xyz/itm/aeee6809-b7c8-4cdb-a614-83eeb205fdd7/sold, https://alt.xyz/itm/16314796-ec55-473e-a6ba-a6f000de91ab/sold
