@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602092 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602168 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127690,9 +127690,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $70
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Squirtle #21
-`squirtle-japanese-tag-bolt-21` · checked 2026-12-24 · https://alt.xyz/itm/8149e11c-b860-4772-bef8-40f0174208ce/sold
+`squirtle-japanese-tag-bolt-21` · checked 2026-12-25 · https://alt.xyz/itm/8149e11c-b860-4772-bef8-40f0174208ce/sold, https://alt.xyz/itm/453748ed-ff7c-4736-a147-6e596cb2b069/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $65
+- **PSA 10**: 15 sales, newest 2026-12-13 at $65
+- **PSA 9**: 4 sales, newest 2026-08-23 at $12
+- **PSA 7**: 1 sale, newest 2022-11-05 at $1
+- **PSA 5**: 1 sale, newest 2023-07-05 at $10
+- **CGC 10**: 4 sales, newest 2026-11-14 at $20
+- **CGC 9.5**: 4 sales, newest 2026-09-27 at $10
+- **CGC 9**: 3 sales, newest 2026-09-06 at $7
+- **CGC 8.5**: 1 sale, newest 2026-12-07 at $11
+- **CGC 8**: 1 sale, newest 2026-08-16 at $18
+- **CGC Authentic**: 1 sale, newest 2026-08-28 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-06-23 at $25
 
 ## 2018 Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Articuno #278SMP
 `articuno-toys-r-us-278` · checked 2026-12-25 · https://alt.xyz/itm/ea8ca82a-aeed-4df4-95e3-2f4559bbc36f/sold, https://alt.xyz/itm/55ff9a66-33ea-4f69-afd4-fd5686debc0d/sold
@@ -128850,9 +128860,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2024-01-14 at $14
 
 ## 2018 Ultra Pokémon Gx Shiny Emmet/Ingo #155
-`emmet-ingo-ultra-155` · checked 2026-12-24 · https://alt.xyz/itm/6f611ad1-70bc-44ee-8e1c-304380cab5c8/sold
+`emmet-ingo-ultra-155` · checked 2026-12-25 · https://alt.xyz/itm/6f611ad1-70bc-44ee-8e1c-304380cab5c8/sold, https://alt.xyz/itm/44fedf1a-4383-46d1-81ec-c95a059f52fc/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $53
+- **PSA 10**: 16 sales, newest 2026-11-13 at $53
+- **PSA 9**: 14 sales, newest 2026-08-22 at $30
+- **CGC 10**: 4 sales, newest 2026-10-08 at $22
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $15
+- **BGS 9.5**: 5 sales, newest 2026-11-15 at $19
+- **CGC Pristine 10**: 2 sales, newest 2024-12-22 at $21
 
 ## 2018 Ultra Pokémon Gx Shiny Gabite-Reverse Foil #100
 `gabite-reverse-foil-ultra-reverse-holo-100` · checked 2026-12-24 · https://alt.xyz/itm/ffd9f501-be67-4f38-a984-d9ba155c284b/sold
