@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602019 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602092 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127677,9 +127677,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-23 at $250
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Squirtle #20
-`squirtle-japanese-tag-bolt-20` · checked 2026-12-24 · https://alt.xyz/itm/1ea18fe9-2164-47d6-b608-0ae2858f0124/sold
+`squirtle-japanese-tag-bolt-20` · checked 2026-12-25 · https://alt.xyz/itm/1ea18fe9-2164-47d6-b608-0ae2858f0124/sold, https://alt.xyz/itm/a02d19a8-72a2-4aa9-abe6-189330d86545/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $76
+- **PSA 10**: 16 sales, newest 2026-11-29 at $90
+- **PSA 9**: 12 sales, newest 2026-11-22 at $23
+- **PSA 8**: 2 sales, newest 2026-11-16 at $13
+- **CGC 10**: 16 sales, newest 2026-09-27 at $18
+- **CGC 9**: 6 sales, newest 2026-09-27 at $11
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $8
+- **CGC 8**: 1 sale, newest 2026-09-20 at $11
+- **CGC Authentic**: 1 sale, newest 2026-08-28 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $70
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Squirtle #21
 `squirtle-japanese-tag-bolt-21` · checked 2026-12-24 · https://alt.xyz/itm/8149e11c-b860-4772-bef8-40f0174208ce/sold
@@ -128730,9 +128738,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-19 at $60
 
 ## 2018 Ultra Pokémon Gx Shiny Alolan Marowak #40
-`alolan-marowak-ultra-40` · checked 2026-12-24 · https://alt.xyz/itm/fb4400b8-9d32-4c76-87c1-d7d99855e5c6/sold
+`alolan-marowak-ultra-40` · checked 2026-12-25 · https://alt.xyz/itm/fb4400b8-9d32-4c76-87c1-d7d99855e5c6/sold, https://alt.xyz/itm/ac11466c-ee97-4116-9a42-eb3054b73a80/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $57
+- **PSA 10**: 5 sales, newest 2026-11-20 at $57
+- **PSA 9**: 1 sale, newest 2026-05-01 at $18
+- **CGC 10**: 1 sale, newest 2026-01-18 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-09-22 at $49
 
 ## 2018 Ultra Pokémon Gx Shiny Alolan Ninetales #89
 `alolan-ninetales-ultra-89` · checked 2026-12-25 · https://alt.xyz/itm/164b6841-e159-4834-9fbf-38de25150587/sold, https://alt.xyz/itm/95934b4e-bd05-4796-9a90-d3d7bf985316/sold, https://alt.xyz/itm/7a186c4c-05e6-4d08-9f02-4e4704fc0d03/sold
