@@ -15090,3 +15090,5 @@ articuno-moltres-zapdos-gx-japanese-tag-team-all-stars-102 | ONEREAD-DONE | 2026
 rayquaza-japanese-sword-shield-v-starter-sets-purchase-campaign-promo-holo-3 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 25 grades
 rayquaza-ex-japanese-card-game-promo-19 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 16 grades
 hoopa-gx-team-up-96 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 24 grades
+melmetal-gx-star-promo-sm178 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2019 Metal Pokemon Sun and Moon Melmetal Set Melmetal Gx #285SMP (failed twice this shift: original queue and refill)
+alolan-exeggutor-gx-rowlet-unified-minds-214 | MACHINE-FAIL | 2026-12-25 | no sales on https://alt.xyz/itm/e7f8129c-f912-4f3c-a115-1fd9bf59774a/sold
