@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 613372 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 613436 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134293,11 +134293,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-22 at $225
 
 ## 2019 Pokémon Sun and Moon Unified Minds Dragonite Gx #248
-`dragonite-gx-unified-minds-248` · checked 2026-12-24 · https://alt.xyz/itm/91d63c13-ad3f-4547-8cbc-af3ace08e88e/sold
+`dragonite-gx-unified-minds-248` · checked 2026-12-25 · https://alt.xyz/itm/91d63c13-ad3f-4547-8cbc-af3ace08e88e/sold, https://alt.xyz/itm/d6a53903-f881-4f94-a71a-1e53a94692ce/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $750
-- **PSA 9**: 9 sales, newest 2026-11-30 at $220
-- **CGC 10**: 1 sale, newest 2026-10-16 at $473
+- **PSA 10**: 15 sales, newest 2026-12-13 at $810
+- **PSA 9**: 16 sales, newest 2026-11-30 at $220
+- **PSA 8**: 14 sales, newest 2026-12-14 at $103
+- **PSA 7**: 1 sale, newest 2023-03-12 at $50
+- **PSA 6**: 1 sale, newest 2025-11-20 at $25
+- **PSA 5**: 1 sale, newest 2026-08-16 at $50
+- **PSA 2**: 1 sale, newest 2026-01-15 at $80
+- **PSA 1**: 1 sale, newest 2026-05-05 at $152
+- **CGC 10**: 13 sales, newest 2026-10-16 at $473
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $110
+- **CGC 9**: 4 sales, newest 2026-09-27 at $96
+- **CGC 8.5**: 3 sales, newest 2026-10-15 at $73
+- **CGC 8**: 1 sale, newest 2025-01-01 at $46
+- **BGS 9.5**: 3 sales, newest 2026-07-16 at $305
+- **BGS 9**: 2 sales, newest 2024-10-07 at $65
+- **BGS 8.5**: 1 sale, newest 2026-02-02 at $76
+- **BGS 8**: 1 sale, newest 2023-02-19 at $50
 
 ## 2019 Pokémon Sun and Moon Unified Minds Garchomp/Giratina Gx #146
 `garchomp-giratina-gx-unified-minds-146` · checked 2026-12-24 · https://alt.xyz/itm/5f2fd01c-f5a5-423e-b213-d890decb919d/sold
@@ -134454,10 +134468,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-09 at $250
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Lapras #36
-`lapras-unified-minds-reverse-holo-36` · checked 2026-12-24 · https://alt.xyz/itm/b395f495-5c73-4d5b-b2d4-fb6f991d6180/sold
+`lapras-unified-minds-reverse-holo-36` · checked 2026-12-25 · https://alt.xyz/itm/b395f495-5c73-4d5b-b2d4-fb6f991d6180/sold, https://alt.xyz/itm/3a781006-c34c-4289-a005-a8c8b7ba4447/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $1,525
-- **PSA 9**: 1 sale, newest 2026-11-12 at $600
+- **PSA 10**: 2 sales, newest 2026-12-02 at $1,525
+- **PSA 9**: 5 sales, newest 2026-11-12 at $600
+- **PSA 8**: 1 sale, newest 2026-03-17 at $16
+- **PSA 7**: 2 sales, newest 2026-08-23 at $21
+- **PSA 6**: 1 sale, newest 2026-06-10 at $18
+- **CGC 9**: 1 sale, newest 2026-09-06 at $6
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $10
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Misty's Favor #202
 `mistys-favor-unified-minds-reverse-holo-202` · checked 2026-12-25 · https://alt.xyz/itm/09f1b929-0ae7-4809-9bf1-c13d0480a86b/sold, https://alt.xyz/itm/4173ddc6-0eee-4089-b186-31a22e5aaca9/sold
