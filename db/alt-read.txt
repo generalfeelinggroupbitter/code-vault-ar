@@ -14959,3 +14959,5 @@ articuno-moltres-zapdos-gx-hidden-fates-tag-team-66 | ONEREAD-DONE | 2026-12-25 
 darkrai-umbreon-gx-japanese-promo-181 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 24 grades
 guzzlord-gx-naganadel-cosmic-eclipse-223 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 19 grades
 articuno-moltres-zapdos-gx-japanese-sky-legend-66 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 20 grades
+snivy-venusaur-gx-cosmic-eclipse-1 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 30 grades
+jigglypuff-detective-pikachu-holo-14 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 23 grades
