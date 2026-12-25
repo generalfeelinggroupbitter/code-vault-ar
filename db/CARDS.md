@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623749 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623847 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131927,9 +131927,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-31 at $240
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Flygon Gx #218
-`flygon-gx-cosmic-eclipse-218` · checked 2026-12-24 · https://alt.xyz/itm/4678b597-47a6-48a0-be41-c619e42d7f63/sold
+`flygon-gx-cosmic-eclipse-218` · checked 2026-12-25 · https://alt.xyz/itm/4678b597-47a6-48a0-be41-c619e42d7f63/sold, https://alt.xyz/itm/3e15843e-8b1f-45b2-bd81-b43aa4fab1e8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $625
+- **PSA 10**: 14 sales, newest 2026-11-11 at $625
+- **PSA 9**: 16 sales, newest 2026-11-28 at $55
+- **PSA 8**: 9 sales, newest 2026-04-27 at $10
+- **CGC 10**: 4 sales, newest 2026-11-17 at $35
+- **CGC 9**: 1 sale, newest 2025-12-30 at $35
+- **CGC 8.5**: 2 sales, newest 2026-11-06 at $22
+- **BGS 9**: 2 sales, newest 2025-11-27 at $11
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzma/Hala #229
 `guzma-hala-cosmic-eclipse-229` · checked 2026-12-24 · https://alt.xyz/itm/e92fb254-a9ac-434e-8d50-a3e79c121a1a/sold
@@ -133746,10 +133752,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-07 at $400
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese James/Jessie #062
-`james-jessie-japanese-sky-legend-62` · checked 2026-12-24 · https://alt.xyz/itm/5708a6b0-0823-4b67-951a-ae7b45660c1b/sold
+`james-jessie-japanese-sky-legend-62` · checked 2026-12-25 · https://alt.xyz/itm/5708a6b0-0823-4b67-951a-ae7b45660c1b/sold, https://alt.xyz/itm/cf712a7a-e2d4-4a5d-9f42-7082047a901b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $480
-- **PSA 9**: 1 sale, newest 2026-10-04 at $139
+- **PSA 10**: 14 sales, newest 2026-12-21 at $480
+- **PSA 9**: 16 sales, newest 2026-12-07 at $116
+- **PSA 8**: 11 sales, newest 2025-11-16 at $110
+- **PSA 6**: 1 sale, newest 2023-05-07 at $25
+- **PSA 5**: 2 sales, newest 2026-09-23 at $50
+- **CGC 10**: 13 sales, newest 2026-12-20 at $108
+- **CGC 9.5**: 1 sale, newest 2025-05-18 at $101
+- **CGC 9**: 3 sales, newest 2025-09-14 at $100
+- **BGS 9.5**: 1 sale, newest 2025-03-21 at $180
+- **BGS Black Label 10**: 1 sale, newest 2025-10-12 at $2,375
+- **CGC Pristine 10**: 6 sales, newest 2025-08-02 at $500
 
 ## 2019 Pokémon Sun and Moon Sky Legend Tag Team Gx Japanese Moltres/Zapdos/Articuno Gx #60
 `moltres-zapdos-articuno-gx-japanese-sky-legend-tag-team-60` · checked 2026-12-25 · https://alt.xyz/itm/adb318b1-ead1-4c6a-917b-aee3f03dc8a9/sold, https://alt.xyz/itm/0b8fcf27-493b-4a7d-a986-f3d82fa37eb7/sold
