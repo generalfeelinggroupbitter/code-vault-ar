@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 617185 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 617296 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129551,9 +129551,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-08 at $153
 
 ## 2019 Pokémon 2019 World Championships Deck: Fire Box Jirachi #99
-`jirachi-2019-world-championships-deck-fire-box-99` · checked 2026-12-24 · https://alt.xyz/itm/652d2552-a415-448b-bbd3-6e7f5c2775c6/sold
+`jirachi-2019-world-championships-deck-fire-box-99` · checked 2026-12-25 · https://alt.xyz/itm/652d2552-a415-448b-bbd3-6e7f5c2775c6/sold, https://alt.xyz/itm/e59e7402-9730-48c0-a9b4-ec718933540c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $300
+- **PSA 10**: 4 sales, newest 2026-12-03 at $300
+- **PSA 9**: 2 sales, newest 2026-10-21 at $48
 
 ## 2019 Pokémon 2019 World Championships Deck: Fire Box Rshrm. Charizard Gx #20
 `rshrm-charizard-gx-2019-world-championships-deck-fire-box-20` · checked 2026-12-24 · https://alt.xyz/itm/c10a482f-07d7-49dc-b438-5a789fcf5892/sold
@@ -132139,16 +132140,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-19 at $215
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Yellow A Alternate Art Small But Mighty Premium Collection Cleffa/Igglybuff/Togepi Gx #143a
-`cleffa-igglybuff-togepi-gx-cosmic-eclipse-143` · checked 2026-12-24 · https://alt.xyz/itm/8d4a3b4f-2433-4490-b618-ed08a4f2a4d3/sold, https://alt.xyz/itm/10efa83a-c874-448c-b72e-978984e2d560/sold
+`cleffa-igglybuff-togepi-gx-cosmic-eclipse-143` · checked 2026-12-25 · https://alt.xyz/itm/8d4a3b4f-2433-4490-b618-ed08a4f2a4d3/sold, https://alt.xyz/itm/10efa83a-c874-448c-b72e-978984e2d560/sold, https://alt.xyz/itm/7caaa9d8-0a66-4e24-a4e5-03134aff8815/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $680
-- **PSA 9**: 16 sales, newest 2026-12-21 at $317
-- **PSA 8**: 5 sales, newest 2026-12-22 at $300
-- **PSA 7**: 1 sale, newest 2026-10-03 at $237
-- **CGC 10**: 6 sales, newest 2026-12-11 at $450
-- **CGC 9.5**: 1 sale, newest 2026-10-29 at $325
-- **CGC 9**: 4 sales, newest 2026-12-12 at $230
-- **BGS 9.5**: 2 sales, newest 2026-11-28 at $300
+- **PSA 10**: 16 sales, newest 2026-11-23 at $370
+- **PSA 9**: 15 sales, newest 2026-12-22 at $80
+- **PSA 8**: 16 sales, newest 2026-11-19 at $50
+- **PSA 7**: 15 sales, newest 2026-12-15 at $38
+- **PSA 6**: 8 sales, newest 2026-09-14 at $27
+- **PSA 5**: 2 sales, newest 2026-05-29 at $29
+- **PSA 3**: 1 sale, newest 2025-11-27 at $16
+- **CGC 10**: 15 sales, newest 2026-11-15 at $62
+- **CGC 9.5**: 11 sales, newest 2026-05-31 at $45
+- **CGC 9**: 16 sales, newest 2026-11-18 at $46
+- **CGC 8.5**: 15 sales, newest 2026-12-17 at $26
+- **CGC 8**: 5 sales, newest 2026-12-06 at $38
+- **CGC 7**: 1 sale, newest 2026-11-11 at $43
+- **BGS 9.5**: 3 sales, newest 2023-02-06 at $48
+- **BGS 9**: 2 sales, newest 2023-12-17 at $25
+- **BGS 8.5**: 5 sales, newest 2026-03-08 at $43
+- **BGS 8**: 1 sale, newest 2025-01-26 at $83
+- **CGC 5.5**: 1 sale, newest 2025-12-07 at $14
+- **CGC 7.5**: 3 sales, newest 2026-10-16 at $31
+- **CGC Authentic**: 1 sale, newest 2025-09-14 at $43
+- **CGC Pristine 10**: 5 sales, newest 2026-01-05 at $210
+- **PSA 8.5**: 1 sale, newest 2026-05-08 at $40
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Bulbasaur #1
 `bulbasaur-detective-pikachu-holo-1` · checked 2026-12-24 · https://alt.xyz/itm/4422d0b9-e883-4c78-be22-78040c1ef124/sold

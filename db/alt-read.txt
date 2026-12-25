@@ -14790,3 +14790,5 @@ vaporeon-gx-star-special-collection-promo-sm172 | ONEREAD-DONE | 2026-12-25 | re
 mew-mewtwo-gx-japanese-miracle-twins-108 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 26 grades
 greens-exploration-japanese-tag-team-gx-all-stars-196 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 29 grades
 eevee-gx-japanese-tag-team-all-stars-188 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 23 grades
+cleffa-igglybuff-togepi-gx-cosmic-eclipse-143 | ONEREAD-DONE | 2026-12-25 | replaced 51 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 36 grades
+jirachi-2019-world-championships-deck-fire-box-99 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
