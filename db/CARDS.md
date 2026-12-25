@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596369 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596457 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122780,10 +122780,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $60
 
 ## 2018 Pokémon Dragon Storm Japanese Dragonite Gx #56
-`dragonite-gx-japanese-dragon-storm-56` · checked 2026-12-24 · https://alt.xyz/itm/6460674d-d500-4074-96b4-23cfbab37561/sold
+`dragonite-gx-japanese-dragon-storm-56` · checked 2026-12-25 · https://alt.xyz/itm/6460674d-d500-4074-96b4-23cfbab37561/sold, https://alt.xyz/itm/05cb3e65-29cb-492d-ad8a-49cc9f8308c3/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $171
-- **CGC 10**: 1 sale, newest 2026-11-04 at $100
+- **PSA 10**: 15 sales, newest 2026-11-14 at $171
+- **PSA 9**: 16 sales, newest 2026-12-10 at $36
+- **PSA 8**: 2 sales, newest 2025-07-26 at $30
+- **CGC 10**: 8 sales, newest 2026-11-04 at $100
+- **CGC 9**: 3 sales, newest 2026-10-25 at $18
+- **CGC 8**: 1 sale, newest 2025-04-13 at $25
+- **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $120
 
 ## 2018 Pokémon Dragon Storm Japanese Gyarados #16
 `gyarados-japanese-dragon-storm-16` · checked 2026-12-24 · https://alt.xyz/itm/9ffb66e3-3593-4001-b828-275309cffa94/sold
@@ -127980,9 +127985,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-24 at $75
 
 ## 2018 Ultra Pokémon Gx Shiny Articuno Gx #214
-`articuno-gx-ultra-214` · checked 2026-12-24 · https://alt.xyz/itm/653b4158-2002-43fe-8f15-b17d47f3253e/sold
+`articuno-gx-ultra-214` · checked 2026-12-25 · https://alt.xyz/itm/653b4158-2002-43fe-8f15-b17d47f3253e/sold, https://alt.xyz/itm/591a5bd3-ad5f-4a17-9a1b-eeaa6b758547/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $210
+- **PSA 10**: 15 sales, newest 2026-10-12 at $210
+- **PSA 9**: 14 sales, newest 2026-09-11 at $54
+- **PSA 8**: 1 sale, newest 2023-04-09 at $13
+- **CGC 10**: 4 sales, newest 2026-05-11 at $55
+- **CGC 9.5**: 3 sales, newest 2026-07-05 at $23
+- **CGC 9**: 4 sales, newest 2026-11-11 at $26
+- **BGS 10**: 1 sale, newest 2025-11-30 at $150
+- **BGS 8.5**: 1 sale, newest 2023-06-23 at $31
+- **CGC Pristine 10**: 3 sales, newest 2026-10-17 at $130
 
 ## 2018 Ultra Pokémon Gx Shiny Banette Gx #221
 `banette-gx-ultra-221` · checked 2026-12-25 · https://alt.xyz/itm/4935caf3-6424-46a4-8b5e-2a9e194db0d7/sold, https://alt.xyz/itm/9a5b3a7f-0574-48d8-91a8-954d1a61ea91/sold
