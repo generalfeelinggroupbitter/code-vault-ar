@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590660 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590748 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125923,12 +125923,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-21 at $115
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Holo Celebi #015
-`celebi-japanese-super-burst-impact-holo-15` · checked 2026-12-24 · https://alt.xyz/itm/96c2470f-64a3-479e-a500-486bb7e73520/sold
+`celebi-japanese-super-burst-impact-holo-15` · checked 2026-12-25 · https://alt.xyz/itm/96c2470f-64a3-479e-a500-486bb7e73520/sold, https://alt.xyz/itm/118f8444-82a0-4934-9d06-a2e4086eeca9/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-08 at $320
-- **PSA 9**: 4 sales, newest 2026-10-11 at $78
-- **CGC 10**: 4 sales, newest 2026-12-09 at $141
-- **CGC 9**: 1 sale, newest 2026-10-09 at $70
+- **PSA 10**: 15 sales, newest 2026-12-08 at $320
+- **PSA 9**: 16 sales, newest 2026-10-14 at $30
+- **PSA 8**: 1 sale, newest 2026-09-22 at $14
+- **CGC 10**: 15 sales, newest 2026-12-09 at $141
+- **CGC 9.5**: 1 sale, newest 2025-01-19 at $11
+- **CGC 9**: 4 sales, newest 2026-10-09 at $70
+- **CGC 8.5**: 3 sales, newest 2026-10-09 at $40
+- **CGC Pristine 10**: 16 sales, newest 2026-11-05 at $270
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Holo Lusamine #92
 `lusamine-japanese-super-burst-impact-holo-92` · checked 2026-12-24 · https://alt.xyz/itm/03047980-529c-4f3a-95ae-576320ffc636/sold
@@ -126355,12 +126359,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $49
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Pikachu/Zekrom Gx #100
-`pikachu-zekrom-gx-japanese-tag-bolt-100` · checked 2026-12-24 · https://alt.xyz/itm/d34c3f53-98f6-40e5-b976-7623a64e5c30/sold
+`pikachu-zekrom-gx-japanese-tag-bolt-100` · checked 2026-12-25 · https://alt.xyz/itm/d34c3f53-98f6-40e5-b976-7623a64e5c30/sold, https://alt.xyz/itm/f0b5424e-29a8-439a-8ff5-0d355c96d709/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $340
-- **PSA 9**: 8 sales, newest 2026-12-20 at $116
-- **CGC 10**: 3 sales, newest 2026-12-13 at $108
-- **BGS 10**: 1 sale, newest 2026-11-15 at $324
+- **PSA 10**: 15 sales, newest 2026-12-17 at $350
+- **PSA 9**: 16 sales, newest 2026-12-20 at $116
+- **PSA 8**: 7 sales, newest 2026-09-23 at $169
+- **PSA 7**: 1 sale, newest 2024-12-11 at $25
+- **PSA 4**: 1 sale, newest 2026-08-13 at $60
+- **PSA 3**: 1 sale, newest 2023-09-07 at $31
+- **CGC 10**: 9 sales, newest 2026-12-13 at $108
+- **CGC 9.5**: 1 sale, newest 2026-09-15 at $57
+- **CGC 9**: 2 sales, newest 2026-04-20 at $79
+- **BGS 10**: 5 sales, newest 2026-11-15 at $324
+- **BGS 9.5**: 3 sales, newest 2025-09-07 at $113
+- **BGS 9**: 1 sale, newest 2024-03-19 at $39
+- **CGC Pristine 10**: 6 sales, newest 2026-10-11 at $336
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Pikachu/Zekrom Gx #101
 `pikachu-zekrom-gx-japanese-tag-bolt-101` · checked 2026-12-25 · https://alt.xyz/itm/60117919-041e-44d4-a22d-543f379fd51b/sold, https://alt.xyz/itm/1b9da02b-efbf-4992-9927-2b76c3f233ca/sold
