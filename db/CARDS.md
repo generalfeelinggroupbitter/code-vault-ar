@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589235 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589335 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123341,11 +123341,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-11 at $62
 
 ## 2018 Pokémon Sun and Moon Black Star Promos Legends of Johto Gx Premium Collection Holo Raikou Gx #SM121
-`raikou-gx-star-promo-holo-sm121` · checked 2026-12-24 · https://alt.xyz/itm/bac6698d-101b-4b94-b30f-47a033ad4c09/sold
+`raikou-gx-star-promo-holo-sm121` · checked 2026-12-25 · https://alt.xyz/itm/bac6698d-101b-4b94-b30f-47a033ad4c09/sold, https://alt.xyz/itm/9ace504b-39dc-43d9-9ad1-919ac1dc23b3/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-21 at $525
-- **PSA 9**: 3 sales, newest 2026-12-02 at $170
-- **PSA 8**: 1 sale, newest 2026-12-20 at $70
+- **PSA 10**: 15 sales, newest 2026-12-21 at $525
+- **PSA 9**: 14 sales, newest 2026-12-02 at $170
+- **PSA 8**: 15 sales, newest 2026-12-20 at $70
+- **PSA 7**: 2 sales, newest 2026-04-06 at $35
+- **PSA 6**: 1 sale, newest 2026-02-26 at $7
+- **CGC 10**: 3 sales, newest 2026-09-23 at $125
+- **CGC 9.5**: 2 sales, newest 2025-10-19 at $35
+- **CGC 9**: 6 sales, newest 2026-12-08 at $17
+- **CGC 8.5**: 5 sales, newest 2026-10-14 at $29
+- **CGC 8**: 1 sale, newest 2025-10-05 at $12
+- **CGC 4.5**: 1 sale, newest 2025-05-27 at $8
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $11
+- **SGC 10**: 1 sale, newest 2024-09-05 at $16
 
 ## 2018 Pokémon Sun and Moon Black Star Promos Lost Thunder Prerelease Suicune #SM149
 `suicune-star-promo-prerelease-sm149` · checked 2026-12-25 · https://alt.xyz/itm/7e9e2592-d3fe-476b-b81f-8654f871126e/sold, https://alt.xyz/itm/269106d2-bbd8-407c-a9e1-bf34cf762df8/sold
@@ -125036,12 +125046,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2024-07-12 at $10
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Shuckle Gx #215
-`shuckle-gx-lost-thunder-215` · checked 2026-12-24 · https://alt.xyz/itm/f9fa4ea1-12d5-446a-a108-3b32a36ea88f/sold
+`shuckle-gx-lost-thunder-215` · checked 2026-12-25 · https://alt.xyz/itm/f9fa4ea1-12d5-446a-a108-3b32a36ea88f/sold, https://alt.xyz/itm/80be557e-dc36-48c5-b6cc-5cb5af6ab123/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-22 at $650
-- **PSA 9**: 3 sales, newest 2026-11-13 at $143
+- **PSA 10**: 15 sales, newest 2026-12-22 at $650
+- **PSA 9**: 16 sales, newest 2026-11-13 at $143
+- **PSA 8**: 10 sales, newest 2026-03-18 at $80
+- **PSA 5**: 1 sale, newest 2023-04-17 at $23
+- **CGC 10**: 1 sale, newest 2026-06-07 at $108
+- **CGC 9**: 4 sales, newest 2026-09-13 at $85
+- **CGC 8.5**: 1 sale, newest 2024-03-25 at $12
 - **CGC 7**: 1 sale, newest 2026-12-19 at $96
+- **BGS 9.5**: 1 sale, newest 2022-08-18 at $70
 - **CGC 6.5**: 1 sale, newest 2026-10-25 at $50
+- **SGC 9**: 1 sale, newest 2024-05-19 at $13
+- **SGC 9.5**: 1 sale, newest 2023-07-05 at $80
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Sigilyph Gx #202
 `sigilyph-gx-lost-thunder-202` · checked 2026-12-25 · https://alt.xyz/itm/0109474a-8487-4cd2-bcc9-c87db3b8c222/sold, https://alt.xyz/itm/baa440f0-b3c6-4b4b-a0c8-9e6f29c495ea/sold
