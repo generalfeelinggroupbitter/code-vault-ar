@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582094 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582202 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123255,14 +123255,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-22 at $145
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Secret Rare Rayquaza Gx #177
-`rayquaza-gx-celestial-storm-177` · checked 2026-12-24 · https://alt.xyz/itm/509d1bfa-c320-450e-aeac-921ad0623c6e/sold, https://alt.xyz/itm/a58a41e1-0bcf-406d-a73c-a755bce5e2b4/sold
+`rayquaza-gx-celestial-storm-177` · checked 2026-12-25 · https://alt.xyz/itm/509d1bfa-c320-450e-aeac-921ad0623c6e/sold, https://alt.xyz/itm/a58a41e1-0bcf-406d-a73c-a755bce5e2b4/sold, https://alt.xyz/itm/65096813-b4fd-4d6f-a604-3c9ce95a1ac5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $2,582
-- **PSA 9**: 16 sales, newest 2026-12-20 at $355
-- **PSA 8**: 6 sales, newest 2026-12-20 at $120
-- **PSA 7**: 2 sales, newest 2026-11-27 at $300
-- **CGC 10**: 1 sale, newest 2026-11-22 at $484
-- **CGC 9**: 1 sale, newest 2026-12-13 at $56
+- **PSA 10**: 15 sales, newest 2026-12-15 at $2,582
+- **PSA 9**: 15 sales, newest 2026-12-20 at $355
+- **PSA 8**: 16 sales, newest 2026-12-19 at $320
+- **PSA 7**: 13 sales, newest 2026-11-27 at $300
+- **PSA 6**: 3 sales, newest 2026-08-09 at $198
+- **PSA 5**: 1 sale, newest 2021-09-26 at $57
+- **PSA 1**: 1 sale, newest 2025-10-25 at $150
+- **CGC 10**: 5 sales, newest 2026-11-22 at $484
+- **CGC 9**: 5 sales, newest 2026-09-13 at $240
+- **CGC 8.5**: 3 sales, newest 2026-05-16 at $250
+- **CGC 8**: 3 sales, newest 2026-12-23 at $290
+- **BGS 10**: 3 sales, newest 2026-07-30 at $1,400
+- **BGS 9.5**: 10 sales, newest 2025-12-12 at $299
+- **BGS 9**: 1 sale, newest 2023-06-15 at $65
+- **BGS 8.5**: 2 sales, newest 2022-11-02 at $91
+- **BGS 6.5**: 1 sale, newest 2022-01-30 at $65
+- **BGS 7**: 1 sale, newest 2026-02-05 at $125
+- **CGC Pristine 10**: 1 sale, newest 2026-05-22 at $2,900
+- **SGC 9.5**: 2 sales, newest 2026-05-03 at $400
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Shiftry Gx #152
 `shiftry-gx-celestial-storm-152` · checked 2026-12-24 · https://alt.xyz/itm/463efa4f-1ab6-40f2-b198-97602f7a774b/sold
@@ -124294,12 +124307,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-15 at $83
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Unified Minds Blisters Holo Espeon #89
-`espeon-lost-thunder-holo-89` · checked 2026-12-24 · https://alt.xyz/itm/05781944-c2c4-43a9-ba02-79a076940bde/sold
+`espeon-lost-thunder-holo-89` · checked 2026-12-25 · https://alt.xyz/itm/05781944-c2c4-43a9-ba02-79a076940bde/sold, https://alt.xyz/itm/86774470-c26d-4055-8166-975b28278a84/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $4,800
-- **PSA 9**: 1 sale, newest 2026-10-17 at $100
-- **PSA 8**: 2 sales, newest 2026-10-20 at $100
-- **CGC 7.5**: 1 sale, newest 2026-12-04 at $63
+- **PSA 10**: 15 sales, newest 2026-11-19 at $4,800
+- **PSA 9**: 16 sales, newest 2026-10-17 at $100
+- **PSA 8**: 6 sales, newest 2026-10-20 at $100
+- **PSA 7**: 5 sales, newest 2026-12-20 at $19
+- **PSA 6**: 4 sales, newest 2026-10-22 at $28
+- **CGC 9.5**: 1 sale, newest 2026-04-15 at $45
+- **CGC 9**: 2 sales, newest 2026-07-24 at $22
+- **CGC 8.5**: 1 sale, newest 2024-08-19 at $10
+- **CGC 8**: 1 sale, newest 2025-03-18 at $5
+- **CGC 7.5**: 2 sales, newest 2026-12-04 at $63
+- **TAG**: 1 sale, newest 2026-04-16 at $8
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Virizion Gx #197
 `virizion-gx-lost-thunder-197` · checked 2026-12-24 · https://alt.xyz/itm/a7409474-496d-4dec-9a5b-3fc54e2791d7/sold

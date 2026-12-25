@@ -14113,3 +14113,5 @@ slowpoke-lost-thunder-reverse-holo-54 | ONEREAD-DONE | 2026-12-25 | replaced 5 s
 xerneas-lost-thunder-holo-144 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 21 grades
 zapdos-star-promo-sm145 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades
 zekrom-gx-japanese-239 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
+espeon-lost-thunder-holo-89 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 17 grades
+rayquaza-gx-celestial-storm-177 | ONEREAD-DONE | 2026-12-25 | replaced 42 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 33 grades
