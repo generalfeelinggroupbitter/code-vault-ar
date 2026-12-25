@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587767 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587849 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122273,15 +122273,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-14 at $50
 
 ## 2018 Lost Thunder English Holo Ditto #154
-`ditto-lost-thunder-holo-154` · checked 2026-12-24 · https://alt.xyz/itm/e681844a-032a-4ec9-93a7-9cf92841e310/sold
+`ditto-lost-thunder-holo-154` · checked 2026-12-25 · https://alt.xyz/itm/e681844a-032a-4ec9-93a7-9cf92841e310/sold, https://alt.xyz/itm/ad6a5a0e-7d97-40bc-9a98-011e2732eaf8/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-11 at $700
-- **PSA 8**: 12 sales, newest 2026-12-20 at $83
-- **PSA 7**: 3 sales, newest 2026-12-06 at $52
+- **PSA 10**: 13 sales, newest 2026-09-18 at $1,550
+- **PSA 9**: 12 sales, newest 2026-12-11 at $700
+- **PSA 8**: 13 sales, newest 2026-12-23 at $100
+- **PSA 7**: 6 sales, newest 2026-12-06 at $52
+- **PSA 6**: 1 sale, newest 2026-12-18 at $45
+- **PSA 5**: 1 sale, newest 2026-11-20 at $21
 - **PSA 1**: 1 sale, newest 2026-10-08 at $300
-- **CGC 10**: 1 sale, newest 2026-12-18 at $520
-- **CGC 9.5**: 1 sale, newest 2026-12-21 at $137
-- **CGC 9**: 5 sales, newest 2026-11-29 at $174
+- **CGC 10**: 3 sales, newest 2026-12-18 at $520
+- **CGC 9.5**: 2 sales, newest 2026-12-21 at $137
+- **CGC 9**: 13 sales, newest 2026-11-29 at $174
+- **CGC 8.5**: 4 sales, newest 2025-06-08 at $12
+- **CGC 8**: 2 sales, newest 2026-08-09 at $40
+- **CGC Authentic**: 2 sales, newest 2026-08-21 at $16
 
 ## 2018 Lost Thunder English Holo Xerneas #144
 `xerneas-lost-thunder-holo-144` · checked 2026-12-25 · https://alt.xyz/itm/0e491716-cfcd-4ea7-873a-642800f7afaf/sold, https://alt.xyz/itm/24bb0704-d5c5-42a3-b358-386cdc34e03c/sold
@@ -123349,11 +123355,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-17 at $275
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Electrode Gx #155
-`electrode-gx-celestial-storm-155` · checked 2026-12-24 · https://alt.xyz/itm/18bea985-8513-4c47-a97f-533904fa5ff5/sold
+`electrode-gx-celestial-storm-155` · checked 2026-12-25 · https://alt.xyz/itm/18bea985-8513-4c47-a97f-533904fa5ff5/sold, https://alt.xyz/itm/e7499931-008b-4863-822d-604c4f3b611b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $530
-- **PSA 9**: 3 sales, newest 2026-10-25 at $59
+- **PSA 10**: 14 sales, newest 2026-12-03 at $530
+- **PSA 9**: 16 sales, newest 2026-10-25 at $60
+- **PSA 8**: 3 sales, newest 2024-04-09 at $10
+- **PSA 6**: 1 sale, newest 2026-05-02 at $14
+- **CGC 10**: 4 sales, newest 2026-02-01 at $66
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $11
 - **BGS 9**: 1 sale, newest 2026-10-30 at $57
+- **CGC Authentic**: 1 sale, newest 2026-02-15 at $81
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Electrode Gx #48
 `electrode-gx-celestial-storm-48` · checked 2026-12-24 · https://alt.xyz/itm/7e6befc7-4771-450b-8d60-8bbde8f889a7/sold

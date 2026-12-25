@@ -14233,3 +14233,5 @@ zeraora-gx-lost-thunder-221 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (las
 pikachu-daiichi-pan-december-2018-promotion-291 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades
 pikachu-gx-starter-decks-campaign-lottery-prize-262 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 7 grades
 sigilyph-gx-lost-thunder-202 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
+ditto-lost-thunder-holo-154 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 24 grades
+electrode-gx-celestial-storm-155 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 16 grades
