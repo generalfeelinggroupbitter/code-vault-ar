@@ -15039,3 +15039,5 @@ snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068 | ONEREAD-DONE 
 meowth-japanese-double-blaze-67 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 14 grades
 pikachu-japanese-promo-367 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 29 grades
 charizard-gx-reshiram-japanese-double-blaze-96 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 23 grades
+lucario-melmetal-gx-unbroken-bonds-120 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 117 from Alt; pop 29 grades
+persian-unbroken-bonds-holo-207 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 22 grades

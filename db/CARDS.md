@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635104 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635251 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136584,9 +136584,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-29 at $150
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Lucario/Melmetal Gx #120
-`lucario-melmetal-gx-unbroken-bonds-120` · checked 2026-12-24 · https://alt.xyz/itm/3ce88b5e-dd3c-49e2-85d4-039fab542e17/sold
+`lucario-melmetal-gx-unbroken-bonds-120` · checked 2026-12-25 · https://alt.xyz/itm/3ce88b5e-dd3c-49e2-85d4-039fab542e17/sold, https://alt.xyz/itm/418bf73f-fabe-423f-a74f-1d73365e0dc2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $200
+- **PSA 10**: 15 sales, newest 2026-12-24 at $189
+- **PSA 9**: 16 sales, newest 2026-12-24 at $49
+- **PSA 8**: 15 sales, newest 2026-09-09 at $33
+- **PSA 7**: 8 sales, newest 2026-11-03 at $24
+- **PSA 6**: 2 sales, newest 2026-05-10 at $26
+- **PSA 5**: 1 sale, newest 2023-03-18 at $7
+- **PSA 1**: 2 sales, newest 2026-09-06 at $37
+- **CGC 10**: 15 sales, newest 2026-11-23 at $115
+- **CGC 9.5**: 5 sales, newest 2026-06-21 at $35
+- **CGC 9**: 16 sales, newest 2026-11-02 at $35
+- **CGC 8.5**: 6 sales, newest 2026-11-02 at $32
+- **CGC 8**: 1 sale, newest 2026-11-22 at $29
+- **BGS 9.5**: 4 sales, newest 2026-12-23 at $100
+- **BGS 9**: 1 sale, newest 2026-10-31 at $40
+- **CGC Authentic**: 3 sales, newest 2025-08-10 at $32
+- **CGC Pristine 10**: 7 sales, newest 2026-11-27 at $152
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Lucario/Melmetal Gx #203
 `lucario-melmetal-gx-unbroken-bonds-203` · checked 2026-12-25 · https://alt.xyz/itm/575385ba-c5c7-464c-b849-330a5e7f85c7/sold, https://alt.xyz/itm/a42737af-7303-413d-a900-cd1dc1e6cd0b/sold
@@ -138009,9 +138024,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2025-05-01 at $60
 
 ## 2019 Pokémon Unbroken Bonds Ultra Rare Holo Persian #207
-`persian-unbroken-bonds-holo-207` · checked 2026-12-24 · https://alt.xyz/itm/d8795f5d-ec69-42ab-b21e-785f3633ee22/sold
+`persian-unbroken-bonds-holo-207` · checked 2026-12-25 · https://alt.xyz/itm/d8795f5d-ec69-42ab-b21e-785f3633ee22/sold, https://alt.xyz/itm/01bd91c2-a707-4230-9e56-ab1a0e3c3e2f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-02 at $225
+- **PSA 10**: 16 sales, newest 2026-11-02 at $225
+- **PSA 9**: 16 sales, newest 2026-09-20 at $25
+- **PSA 8**: 5 sales, newest 2026-06-30 at $25
+- **PSA 7**: 2 sales, newest 2026-06-30 at $30
+- **PSA 5**: 1 sale, newest 2026-04-09 at $14
+- **CGC 10**: 6 sales, newest 2026-12-12 at $40
+- **CGC 8.5**: 1 sale, newest 2026-06-21 at $18
+- **BGS 9.5**: 1 sale, newest 2021-07-06 at $30
+- **BGS 9**: 1 sale, newest 2022-11-27 at $15
+- **CGC Pristine 10**: 3 sales, newest 2026-10-08 at $109
 
 ## 2019 Pokémon Unbroken Bonds Venomoth Gx #193
 `venomoth-gx-unbroken-bonds-193` · checked 2026-12-25 · https://alt.xyz/itm/b2ae1921-b938-42ba-b5f9-ec118df59ec3/sold, https://alt.xyz/itm/749a62c8-7b21-4b59-a2b5-d5a21237a0bc/sold
