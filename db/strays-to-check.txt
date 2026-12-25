@@ -4190,3 +4190,12 @@ psyduck-slowpoke-gx-unified-minds-35 | PSA 7 | $14 | 2024-07-18 | Alt-reported e
 eevee-snorlax-gx-team-up-120 | PSA 7 | $8 | 2024-05-01 | Alt-reported eBay (auction) | grade median $50 | OPEN
 eevee-snorlax-gx-team-up-120 | CGC 8.5 | $7 | 2023-08-06 | Alt-reported eBay (auction) | grade median $48 | OPEN
 cleffa-igglybuff-togepi-japanese-tag-team-gx-all-stars-186 | BGS 10 | $75 | 2022-07-16 | Alt-reported eBay (auction) | grade median $315 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | PSA 1 | $35 | 2025-05-04 | Alt-reported eBay (auction) | grade median $160 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | CGC 7 | $15 | 2024-09-30 | Alt-reported eBay (best offer) | grade median $67 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | CGC 6.5 | $8 | 2024-07-27 | Alt-reported eBay (auction) | grade median $46 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | CGC 7 | $15 | 2024-06-03 | Alt-reported eBay (auction) | grade median $67 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | CGC 6.5 | $8 | 2024-06-03 | Alt-reported eBay (auction) | grade median $46 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | BGS 10 | $81 | 2024-02-16 | Alt-reported eBay (auction) | grade median $330 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | SGC 8.5 | $7 | 2024-02-16 | Alt-reported eBay (auction) | grade median $42 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | BGS 10 | $80 | 2024-01-31 | Alt-reported eBay (best offer) | grade median $330 | OPEN
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | BGS 8.5 | $1 | 2022-06-19 | Alt-reported eBay (auction) | grade median $25 | OPEN

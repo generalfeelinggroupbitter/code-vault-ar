@@ -14818,3 +14818,5 @@ eevee-snorlax-gx-team-up-120 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (la
 deoxys-gx-espeon-japanese-tag-team-tag-all-stars-177 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 25 grades
 cleffa-igglybuff-togepi-japanese-tag-team-gx-all-stars-186 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 24 grades
 arceus-dialga-palkia-gx-cosmic-eclipse-220 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 27 grades
+braixen-charizard-gx-cosmic-eclipse-212 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 34 grades
+articuno-moltres-zapdos-gx-star-hidden-fates-promo-sm210 | ONEREAD-DONE | 2026-12-25 | replaced 60 sales (last 12 months + Alt's span per grade) with 376 from Alt; pop 40 grades
