@@ -14814,3 +14814,5 @@ mew-gx-mewtwo-world-championships-decks-perfection | ONEREAD-DONE | 2026-12-25 |
 psyduck-slowpoke-gx-unified-minds-35 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 37 grades
 greninja-gx-star-promo-sm197 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 30 grades
 alolan-exeggutor-gx-rowlet-unified-minds-215 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 29 grades
+eevee-snorlax-gx-team-up-120 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 34 grades
+deoxys-gx-espeon-japanese-tag-team-tag-all-stars-177 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 25 grades

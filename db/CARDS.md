@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 619212 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 619406 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133791,15 +133791,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-08-18 at $115
 
 ## 2019 Pokémon Sun and Moon Team Up Eevee/Snorlax Gx #120
-`eevee-snorlax-gx-team-up-120` · checked 2026-12-24 · https://alt.xyz/itm/dac8a55a-668a-4001-8697-07a5f2aa672c/sold
+`eevee-snorlax-gx-team-up-120` · checked 2026-12-25 · https://alt.xyz/itm/dac8a55a-668a-4001-8697-07a5f2aa672c/sold, https://alt.xyz/itm/075c74e2-7468-4dda-932d-ac12230215b6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $660
-- **PSA 9**: 9 sales, newest 2026-12-13 at $160
-- **PSA 1**: 1 sale, newest 2026-10-28 at $150
-- **CGC 10**: 3 sales, newest 2026-12-23 at $228
-- **CGC 9.5**: 1 sale, newest 2026-12-10 at $149
-- **BGS 9.5**: 1 sale, newest 2026-10-28 at $250
-- **BGS 9**: 1 sale, newest 2026-12-18 at $133
+- **PSA 10**: 15 sales, newest 2026-12-24 at $666
+- **PSA 9**: 15 sales, newest 2026-12-13 at $160
+- **PSA 8**: 14 sales, newest 2026-12-24 at $90
+- **PSA 7**: 9 sales, newest 2026-06-22 at $81
+- **PSA 6**: 3 sales, newest 2026-09-29 at $84
+- **PSA 5**: 2 sales, newest 2026-08-18 at $52
+- **PSA 3**: 1 sale, newest 2025-07-11 at $49
+- **PSA 1**: 3 sales, newest 2026-10-28 at $150
+- **CGC 10**: 12 sales, newest 2026-12-23 at $228
+- **CGC 9.5**: 8 sales, newest 2026-12-10 at $149
+- **CGC 9**: 16 sales, newest 2026-12-20 at $126
+- **CGC 8.5**: 10 sales, newest 2026-05-17 at $66
+- **CGC 8**: 6 sales, newest 2026-06-01 at $59
+- **BGS 9.5**: 4 sales, newest 2026-10-28 at $250
+- **BGS 9**: 2 sales, newest 2026-12-18 at $133
+- **BGS 8.5**: 4 sales, newest 2026-09-26 at $119
+- **CGC 4.5**: 1 sale, newest 2026-09-20 at $36
+- **CGC 6**: 1 sale, newest 2026-12-13 at $70
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $65
+- **CGC 7.5**: 2 sales, newest 2025-10-05 at $49
+- **CGC Authentic**: 5 sales, newest 2025-04-27 at $44
+- **CGC Pristine 10**: 3 sales, newest 2025-11-14 at $330
+- **PSA 8.5**: 1 sale, newest 2025-12-02 at $95
+- **PSA Authentic**: 1 sale, newest 2026-03-15 at $1,184
 
 ## 2019 Pokémon Sun and Moon Team Up Eevee/Snorlax Gx #171
 `eevee-snorlax-gx-team-up-171` · checked 2026-12-25 · https://alt.xyz/itm/0616f9a4-8b69-4038-94d8-f29fcfdc2004/sold, https://alt.xyz/itm/95bd1e41-3aad-4638-8a67-61b130cc7faa/sold
@@ -135531,12 +135548,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-23 at $133
 
 ## 2019 Pokémon Tag Team Gx: Tag All Stars Japanese Deoxys Gx/Espeon #177
-`deoxys-gx-espeon-japanese-tag-team-tag-all-stars-177` · checked 2026-12-24 · https://alt.xyz/itm/8f5312d1-4957-46c1-b2e1-f2ee68664c68/sold
+`deoxys-gx-espeon-japanese-tag-team-tag-all-stars-177` · checked 2026-12-25 · https://alt.xyz/itm/8f5312d1-4957-46c1-b2e1-f2ee68664c68/sold, https://alt.xyz/itm/451b73b7-bf1c-4178-a277-bf06d6d995c3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $700
-- **PSA 9**: 3 sales, newest 2026-12-22 at $175
-- **PSA 7**: 1 sale, newest 2026-12-18 at $150
-- **CGC 10**: 2 sales, newest 2026-11-27 at $270
+- **PSA 10**: 13 sales, newest 2026-12-18 at $700
+- **PSA 9**: 16 sales, newest 2026-12-22 at $175
+- **PSA 8**: 9 sales, newest 2026-12-16 at $113
+- **PSA 7**: 2 sales, newest 2026-12-18 at $150
+- **PSA 5**: 3 sales, newest 2022-04-17 at $52
+- **CGC 10**: 14 sales, newest 2026-11-27 at $270
+- **CGC 9.5**: 1 sale, newest 2025-09-07 at $150
+- **CGC 9**: 6 sales, newest 2026-11-08 at $132
+- **CGC 8**: 1 sale, newest 2024-07-01 at $32
+- **BGS 10**: 6 sales, newest 2025-12-07 at $406
+- **BGS 9.5**: 15 sales, newest 2026-02-28 at $270
+- **BGS 9**: 5 sales, newest 2026-04-12 at $268
+- **BGS 8.5**: 2 sales, newest 2026-07-19 at $208
+- **CGC Pristine 10**: 16 sales, newest 2026-12-17 at $607
 
 ## 2019 Pokémon Team Up Relentless Flame Cracked Ice Holo Charizard #14
 `charizard-team-up-relentless-flame-cracked-ice-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/68b58858-2e52-415f-b04c-95779d0ac2b6/sold, https://alt.xyz/itm/8c873181-39ef-4a88-a8c6-8ecf707e5f99/sold
