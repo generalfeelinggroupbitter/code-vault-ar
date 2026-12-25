@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592373 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592490 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125480,9 +125480,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-09 at $145
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Corocoro Ichiban February '19 Zapdos #305SMP
-`zapdos-japanese-promo-305` · checked 2026-12-24 · https://alt.xyz/itm/eb5491c8-8a59-4918-9c30-cfddd1e31985/sold
+`zapdos-japanese-promo-305` · checked 2026-12-25 · https://alt.xyz/itm/eb5491c8-8a59-4918-9c30-cfddd1e31985/sold, https://alt.xyz/itm/f83a549c-4ae3-40fc-a930-14a6db2b9114/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $156
+- **PSA 10**: 14 sales, newest 2026-11-19 at $156
+- **PSA 9**: 10 sales, newest 2026-09-17 at $80
+- **PSA 8**: 5 sales, newest 2026-04-21 at $30
+- **PSA 7**: 1 sale, newest 2026-07-05 at $38
+- **PSA 5**: 1 sale, newest 2024-07-07 at $2
+- **PSA 4**: 1 sale, newest 2026-11-19 at $29
+- **CGC 9**: 1 sale, newest 2026-05-17 at $23
+- **CGC 8.5**: 1 sale, newest 2026-04-26 at $7
+- **CGC 7**: 1 sale, newest 2026-04-26 at $17
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Gx Starter Deck Campaign Tauros Gx #263SMP
 `tauros-gx-japanese-promo-263` · checked 2026-12-25 · https://alt.xyz/itm/51cc11e3-3ca9-4f7b-95b6-c8b4ec733eaa/sold, https://alt.xyz/itm/61f523fc-c473-4c5b-93bd-06556bc398d9/sold
@@ -126806,11 +126814,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-28 at $80
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Lusamine #153
-`lusamine-153` · checked 2026-12-24 · https://alt.xyz/itm/d610dae6-00b2-4695-b3fb-0348a4c28079/sold
+`lusamine-153` · checked 2026-12-25 · https://alt.xyz/itm/d610dae6-00b2-4695-b3fb-0348a4c28079/sold, https://alt.xyz/itm/49f92b23-b407-430a-a2cc-8702f48fe0d7/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $237
-- **PSA 9**: 5 sales, newest 2026-12-20 at $119
-- **PSA 8**: 3 sales, newest 2026-12-19 at $149
+- **PSA 10**: 15 sales, newest 2026-12-13 at $237
+- **PSA 9**: 16 sales, newest 2026-12-20 at $119
+- **PSA 8**: 16 sales, newest 2026-12-19 at $149
+- **PSA 7**: 16 sales, newest 2026-06-10 at $130
+- **PSA 6**: 1 sale, newest 2024-07-04 at $72
+- **PSA 5**: 1 sale, newest 2024-05-19 at $68
+- **CGC 10**: 15 sales, newest 2026-05-02 at $200
+- **CGC 9.5**: 2 sales, newest 2024-09-22 at $81
+- **CGC 9**: 6 sales, newest 2026-09-13 at $115
+- **CGC 8.5**: 4 sales, newest 2026-04-20 at $120
+- **CGC 8**: 4 sales, newest 2026-05-11 at $128
+- **BGS 9.5**: 1 sale, newest 2025-03-02 at $250
+- **BGS 9**: 4 sales, newest 2026-06-27 at $225
+- **BGS 8**: 2 sales, newest 2025-09-28 at $150
+- **CGC 5**: 1 sale, newest 2025-05-15 at $92
+- **CGC 7.5**: 1 sale, newest 2026-04-15 at $141
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $126
+- **CGC Pristine 10**: 1 sale, newest 2025-03-29 at $355
+- **SGC 10**: 1 sale, newest 2022-04-18 at $131
+- **SGC 9.5**: 1 sale, newest 2022-04-24 at $62
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Mars #154
 `mars-ultra-prism-154` · checked 2026-12-24 · https://alt.xyz/itm/0827d345-dd69-4397-ab58-8101ad45be2b/sold

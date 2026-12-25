@@ -14340,3 +14340,5 @@ cyrus-ultra-120 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months +
 professor-elms-lecture-rev-foil-lost-thunder-188 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
 pikachu-jp-tag-bolt-aeon-special-pack-promo-holo-307 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
 leafeon-gx-star-evolution-celebration-tins-promo-sm146 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 26 grades
+lusamine-153 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 32 grades
+zapdos-japanese-promo-305 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
