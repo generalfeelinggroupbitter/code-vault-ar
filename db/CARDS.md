@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596544 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596615 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123307,10 +123307,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-02 at $102
 
 ## 2018 Pokémon Sm Black Star Promo Fall 2018 Collector Chest Articuno #SM144
-`articuno-star-promo-sm144` · checked 2026-12-24 · https://alt.xyz/itm/4d879cee-fb22-4b0d-a2a7-966d9aa35c75/sold
+`articuno-star-promo-sm144` · checked 2026-12-25 · https://alt.xyz/itm/4d879cee-fb22-4b0d-a2a7-966d9aa35c75/sold, https://alt.xyz/itm/4ae33d2b-8e79-4969-ab1c-58f3c090177d/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-16 at $100
-- **PSA 8**: 1 sale, newest 2026-12-18 at $75
+- **PSA 10**: 14 sales, newest 2026-08-28 at $2,500
+- **PSA 9**: 16 sales, newest 2026-12-16 at $100
+- **PSA 8**: 16 sales, newest 2026-12-18 at $75
+- **PSA 7**: 9 sales, newest 2026-09-26 at $49
+- **PSA 6**: 5 sales, newest 2026-10-10 at $26
+- **PSA 5**: 2 sales, newest 2026-03-15 at $8
+- **PSA 4**: 1 sale, newest 2024-07-30 at $4
+- **CGC 8.5**: 1 sale, newest 2024-11-23 at $20
+- **CGC 8**: 2 sales, newest 2026-10-25 at $12
 
 ## 2018 Pokémon Sm Black Star Promo Fall 2018 Collector Chest Zapdos #SM145
 `zapdos-star-promo-sm145` · checked 2026-12-25 · https://alt.xyz/itm/0ca59920-23d1-459e-8b59-c1c51d8317bd/sold, https://alt.xyz/itm/a9551bfa-f2a6-4abc-aed7-b866e594294e/sold
@@ -128137,10 +128144,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $165
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Garchomp #101
-`garchomp-ultra-101` · checked 2026-12-24 · https://alt.xyz/itm/69c838a3-769b-4229-9704-7259884f8c7b/sold
+`garchomp-ultra-101` · checked 2026-12-25 · https://alt.xyz/itm/69c838a3-769b-4229-9704-7259884f8c7b/sold, https://alt.xyz/itm/29feb8a8-0864-4886-9ea0-45b6912bfff0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $200
-- **PSA 9**: 1 sale, newest 2026-10-31 at $75
+- **PSA 10**: 7 sales, newest 2026-10-04 at $200
+- **PSA 9**: 3 sales, newest 2026-10-31 at $75
+- **CGC 10**: 1 sale, newest 2025-09-07 at $45
+- **CGC Pristine 10**: 3 sales, newest 2026-09-27 at $110
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Mimikyu #95
 `mimikyu-ultra-95` · checked 2026-12-25 · https://alt.xyz/itm/f42c73fb-18be-4525-bb4e-4c43d47623ad/sold, https://alt.xyz/itm/63b0714d-5c2c-452d-b8f0-42c1d965c2cf/sold, https://alt.xyz/itm/b708644f-535e-4c7a-9979-7ee339fdea96/sold
