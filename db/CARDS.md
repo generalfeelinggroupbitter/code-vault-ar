@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590614 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590660 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123900,10 +123900,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-17 at $105
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Altaria Gx #68
-`altaria-gx-dragon-majesty-68` · checked 2026-12-24 · https://alt.xyz/itm/36295b36-406a-4cbb-ac4f-4d9d106d05cc/sold
+`altaria-gx-dragon-majesty-68` · checked 2026-12-25 · https://alt.xyz/itm/36295b36-406a-4cbb-ac4f-4d9d106d05cc/sold, https://alt.xyz/itm/b630154f-eff8-4569-87af-2f48dd241041/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-22 at $393
-- **CGC 10**: 1 sale, newest 2026-10-24 at $104
+- **PSA 10**: 16 sales, newest 2026-11-22 at $393
+- **PSA 9**: 16 sales, newest 2026-10-29 at $37
+- **PSA 8**: 2 sales, newest 2026-07-26 at $24
+- **CGC 10**: 3 sales, newest 2026-10-24 at $104
+- **CGC 9.5**: 2 sales, newest 2026-06-28 at $22
+- **CGC Pristine 10**: 3 sales, newest 2026-10-24 at $325
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Dragonite Gx #37
 `dragonite-gx-dragon-majesty-37` · checked 2026-12-25 · https://alt.xyz/itm/e48a49ff-af60-4f8c-8730-a50cc60a908c/sold, https://alt.xyz/itm/7aecde63-0125-4690-8605-299bc81f565b/sold
@@ -126951,11 +126955,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-14 at $75
 
 ## 2018 Pokémon World Championship Promo Dragones Y Sombras Rayquaza Gx #109
-`rayquaza-gx-world-championship-promo-109` · checked 2026-12-24 · https://alt.xyz/itm/1551d6f8-79e4-4ffa-8219-a4720a1c69db/sold
+`rayquaza-gx-world-championship-promo-109` · checked 2026-12-25 · https://alt.xyz/itm/1551d6f8-79e4-4ffa-8219-a4720a1c69db/sold, https://alt.xyz/itm/2d6b3e83-2f10-4789-a012-fb8c081cf1ea/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-13 at $549
-- **PSA 9**: 2 sales, newest 2026-10-30 at $140
-- **CGC 7.5**: 1 sale, newest 2026-10-04 at $55
+- **PSA 10**: 3 sales, newest 2026-11-13 at $549
+- **PSA 9**: 6 sales, newest 2026-10-30 at $140
+- **PSA 7**: 1 sale, newest 2026-04-11 at $15
+- **PSA 6**: 1 sale, newest 2025-03-21 at $30
+- **PSA 3**: 1 sale, newest 2026-05-03 at $7
+- **CGC 10**: 2 sales, newest 2025-11-08 at $55
+- **CGC 6.5**: 1 sale, newest 2026-01-16 at $7
+- **CGC 7.5**: 2 sales, newest 2026-10-05 at $41
 
 ## 2018 Pokémon World Championships Champions Festival #SM148
 `champions-festival-world-championships-sm148` · checked 2026-12-25 · https://alt.xyz/itm/749a0a60-a87b-497b-bbd6-5badf5091775/sold, https://alt.xyz/itm/eb368a74-ae42-4b84-9ee5-18d7b7bf23c1/sold
