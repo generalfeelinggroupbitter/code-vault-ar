@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596041 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596105 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127700,10 +127700,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-08 at $63
 
 ## 2018 Pokémon Thunderclap Spark Japanese Kahili #065
-`kahili-japanese-thunderclap-spark-65` · checked 2026-12-24 · https://alt.xyz/itm/9d78ab17-6197-4385-8362-bb9206b00af9/sold
+`kahili-japanese-thunderclap-spark-65` · checked 2026-12-25 · https://alt.xyz/itm/9d78ab17-6197-4385-8362-bb9206b00af9/sold, https://alt.xyz/itm/c3f6d322-4a78-4f79-8353-3edee4d6417c/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-20 at $163
-- **PSA 9**: 1 sale, newest 2026-10-14 at $60
+- **PSA 10**: 15 sales, newest 2026-12-20 at $163
+- **PSA 9**: 15 sales, newest 2026-12-19 at $22
+- **PSA 8**: 4 sales, newest 2025-02-27 at $60
+- **CGC 10**: 5 sales, newest 2026-07-25 at $75
+- **CGC 9.5**: 2 sales, newest 2026-05-12 at $70
+- **CGC 9**: 1 sale, newest 2026-11-23 at $45
+- **BGS 9.5**: 3 sales, newest 2025-03-28 at $100
+- **CGC Pristine 10**: 4 sales, newest 2026-05-02 at $175
 
 ## 2018 Pokémon Ultra Prism Toys 'R US Holo Cosmos Piplup #32
 `piplup-ultra-prism-cosmos-holo-32` · checked 2026-12-25 · https://alt.xyz/itm/9d8a2247-fe4d-44ed-8dcf-0135f8211ad2/sold, https://alt.xyz/itm/0068b97b-eadd-4a2d-84b2-f6bc49a0b535/sold
@@ -127897,9 +127903,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-05 at $168
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Lucario Gx #53
-`lucario-gx-japanese-ultra-53` · checked 2026-12-24 · https://alt.xyz/itm/4c0e0fed-bcd2-466a-aeaa-c7fcadce9ec5/sold
+`lucario-gx-japanese-ultra-53` · checked 2026-12-25 · https://alt.xyz/itm/4c0e0fed-bcd2-466a-aeaa-c7fcadce9ec5/sold, https://alt.xyz/itm/0fe9139b-5a8c-461c-9592-769a525df12c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $220
+- **PSA 10**: 15 sales, newest 2026-10-08 at $220
+- **PSA 9**: 6 sales, newest 2026-05-10 at $62
+- **PSA 8**: 2 sales, newest 2023-11-24 at $13
+- **CGC 10**: 1 sale, newest 2025-11-28 at $70
+- **CGC Pristine 10**: 3 sales, newest 2026-10-26 at $240
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Piplup #8
 `piplup-japanese-ultra-8` · checked 2026-12-24 · https://alt.xyz/itm/b8e1235e-2602-40ac-80c8-03cb10c18287/sold

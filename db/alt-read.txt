@@ -14431,3 +14431,5 @@ raikou-lost-thunder-cracked-ice-79 | ONEREAD-DONE | 2026-12-25 | replaced 2 sale
 jasmine-japanese-58 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 16 grades
 dragonite-gx-japanese-dragon-storm-62 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
 mimikyu-psychic-mewtwo-gx-japanese-card-game-starter-decks-51 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 10 grades
+lucario-gx-japanese-ultra-53 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 10 grades
+kahili-japanese-thunderclap-spark-65 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
