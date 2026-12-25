@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592901 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592963 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122770,9 +122770,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-24 at $68
 
 ## 2018 Pokémon Dragon Storm Japanese Zinnia #59
-`zinnia-japanese-dragon-storm-59` · checked 2026-12-24 · https://alt.xyz/itm/281e08b4-820d-4bd2-abda-e27c62d6772c/sold
+`zinnia-japanese-dragon-storm-59` · checked 2026-12-25 · https://alt.xyz/itm/281e08b4-820d-4bd2-abda-e27c62d6772c/sold, https://alt.xyz/itm/819fcd92-fa53-480e-9f40-eea2cf7632fd/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $350
+- **PSA 10**: 16 sales, newest 2026-12-17 at $350
+- **PSA 9**: 12 sales, newest 2026-11-15 at $35
+- **PSA 8**: 1 sale, newest 2026-04-21 at $150
+- **PSA 7**: 2 sales, newest 2024-12-18 at $67
+- **PSA 6**: 1 sale, newest 2026-11-15 at $26
+- **CGC 10**: 1 sale, newest 2025-12-03 at $229
+- **BGS 10**: 2 sales, newest 2026-03-31 at $409
+- **BGS 9.5**: 2 sales, newest 2024-05-06 at $235
 
 ## 2018 Pokémon Forbidden Light Xerneas Gx #90
 `xerneas-gx-forbidden-light-90` · checked 2026-12-24 · https://alt.xyz/itm/f5b37de3-e5f7-4403-8b77-03be4ea3f3de/sold
@@ -122991,9 +122998,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-02 at $116
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Champion Road Scizor Gx #71
-`scizor-gx-japanese-strength-expansion-pack-champion-road-71` · checked 2026-12-24 · https://alt.xyz/itm/8f6c7603-3c3d-4917-beaf-9909c32277c6/sold
+`scizor-gx-japanese-strength-expansion-pack-champion-road-71` · checked 2026-12-25 · https://alt.xyz/itm/8f6c7603-3c3d-4917-beaf-9909c32277c6/sold, https://alt.xyz/itm/8e3e5525-35bb-443e-a6cd-da2e9f73e44f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $350
+- **PSA 10**: 12 sales, newest 2026-11-16 at $350
+- **PSA 9**: 11 sales, newest 2026-08-08 at $37
+- **CGC 10**: 2 sales, newest 2026-02-13 at $34
+- **CGC 9**: 3 sales, newest 2025-02-17 at $10
+- **BGS 9**: 1 sale, newest 2026-09-12 at $146
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $230
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Dark Order Ampharos Gx #59
 `ampharos-gx-japanese-strength-expansion-pack-dark-order-59` · checked 2026-12-24 · https://alt.xyz/itm/15dfb94a-3530-4723-ad4c-ea62d261f762/sold
