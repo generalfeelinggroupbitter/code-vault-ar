@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 619406 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 619556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131615,9 +131615,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $224
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Arceus/Dialga/Palkia Gx #220
-`arceus-dialga-palkia-gx-cosmic-eclipse-220` · checked 2026-12-24 · https://alt.xyz/itm/f8099690-da30-4496-b5e7-92a2a83cd2d9/sold
+`arceus-dialga-palkia-gx-cosmic-eclipse-220` · checked 2026-12-25 · https://alt.xyz/itm/f8099690-da30-4496-b5e7-92a2a83cd2d9/sold, https://alt.xyz/itm/ddc0f183-de34-4a29-8f20-d3eb990e10ff/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-18 at $460
+- **PSA 10**: 15 sales, newest 2026-12-18 at $460
+- **PSA 9**: 16 sales, newest 2026-12-03 at $91
+- **PSA 8**: 14 sales, newest 2026-11-19 at $64
+- **PSA 7**: 3 sales, newest 2026-11-02 at $60
+- **PSA 6**: 1 sale, newest 2026-01-16 at $31
+- **PSA 1**: 2 sales, newest 2026-10-13 at $125
+- **CGC 10**: 13 sales, newest 2026-09-08 at $159
+- **CGC 9.5**: 5 sales, newest 2026-07-25 at $101
+- **CGC 9**: 12 sales, newest 2026-10-06 at $51
+- **CGC 8.5**: 5 sales, newest 2026-11-16 at $46
+- **CGC 8**: 2 sales, newest 2026-07-05 at $44
+- **CGC 7**: 1 sale, newest 2026-04-26 at $37
+- **BGS 9.5**: 2 sales, newest 2024-12-17 at $60
+- **BGS 8.5**: 3 sales, newest 2026-09-15 at $70
+- **CGC 7.5**: 2 sales, newest 2026-03-31 at $40
+- **CGC Authentic**: 2 sales, newest 2025-08-10 at $49
+- **CGC Pristine 10**: 4 sales, newest 2026-10-15 at $410
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Arceus/Dialga/Palkia Gx #221
 `arceus-dialga-palkia-gx-cosmic-eclipse-221` · checked 2026-12-25 · https://alt.xyz/itm/eb78cc83-eff0-49e6-b602-ab894568d4e3/sold, https://alt.xyz/itm/283d4948-2b07-44e4-8176-e5751f710683/sold
@@ -133463,15 +133479,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-20 at $153
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Cleffa/Igglybuff/Togepi #186
-`cleffa-igglybuff-togepi-japanese-tag-team-gx-all-stars-186` · checked 2026-12-24 · https://alt.xyz/itm/fb49ff23-5815-40c9-825a-121d1c60e1b2/sold
+`cleffa-igglybuff-togepi-japanese-tag-team-gx-all-stars-186` · checked 2026-12-25 · https://alt.xyz/itm/fb49ff23-5815-40c9-825a-121d1c60e1b2/sold, https://alt.xyz/itm/ccc581cb-10ca-4e73-9d6b-79af52b7c90f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $600
-- **PSA 9**: 2 sales, newest 2026-11-22 at $198
-- **PSA 8**: 2 sales, newest 2026-12-04 at $183
-- **CGC 10**: 1 sale, newest 2026-10-01 at $153
-- **CGC 9.5**: 3 sales, newest 2026-12-22 at $275
-- **BGS 10**: 1 sale, newest 2026-11-05 at $810
-- **BGS 9.5**: 1 sale, newest 2026-12-04 at $420
+- **PSA 10**: 15 sales, newest 2026-12-20 at $600
+- **PSA 9**: 14 sales, newest 2026-11-22 at $198
+- **PSA 8**: 8 sales, newest 2026-12-04 at $183
+- **PSA 7**: 1 sale, newest 2024-07-27 at $35
+- **PSA 6**: 1 sale, newest 2026-05-09 at $110
+- **CGC 10**: 11 sales, newest 2026-10-01 at $153
+- **CGC 9.5**: 3 sales, newest 2026-12-16 at $280
+- **CGC 8.5**: 1 sale, newest 2025-11-30 at $84
+- **BGS 10**: 13 sales, newest 2026-11-05 at $810
+- **BGS 9.5**: 6 sales, newest 2026-12-04 at $420
+- **CGC 6**: 1 sale, newest 2025-07-21 at $137
+- **CGC Pristine 10**: 12 sales, newest 2026-12-17 at $355
+- **PSA Authentic**: 1 sale, newest 2024-06-12 at $76
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Darkrai #77
 `darkrai-japanese-tag-team-gx-all-stars-77` · checked 2026-12-24 · https://alt.xyz/itm/456756ba-cf5f-4257-b46c-160c87603656/sold
