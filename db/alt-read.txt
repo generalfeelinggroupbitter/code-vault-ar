@@ -14917,3 +14917,5 @@ wishiwashi-cosmic-eclipse-240 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (l
 torkoal-cosmic-eclipse-237 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 31 grades
 lillie-all-stars-collection-set-b-chinese-159 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 28 grades
 rosa-japanese-dream-league-sm11b-67 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 29 grades
+alolan-muk-muk-gx-unbroken-bonds-197 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 29 grades
+magnemite-cosmic-eclipse-242 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 26 grades

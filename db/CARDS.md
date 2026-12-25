@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 626855 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627027 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132371,9 +132371,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $312
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Magnemite #242
-`magnemite-cosmic-eclipse-242` · checked 2026-12-24 · https://alt.xyz/itm/9ed177c1-d8b5-42d0-9d94-86653685decd/sold
+`magnemite-cosmic-eclipse-242` · checked 2026-12-25 · https://alt.xyz/itm/9ed177c1-d8b5-42d0-9d94-86653685decd/sold, https://alt.xyz/itm/bd66d340-cdce-4354-b8fb-356b5dae7414/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-25 at $300
+- **PSA 10**: 12 sales, newest 2026-11-25 at $300
+- **PSA 9**: 13 sales, newest 2026-12-11 at $31
+- **PSA 8**: 16 sales, newest 2026-12-04 at $20
+- **PSA 7**: 3 sales, newest 2026-05-05 at $8
+- **PSA 6**: 4 sales, newest 2026-05-21 at $17
+- **CGC 10**: 16 sales, newest 2026-10-04 at $26
+- **CGC 9.5**: 5 sales, newest 2026-06-24 at $37
+- **CGC 9**: 16 sales, newest 2026-12-23 at $25
+- **CGC 8.5**: 3 sales, newest 2026-12-12 at $22
+- **CGC 8**: 1 sale, newest 2025-03-12 at $9
+- **CGC 7**: 1 sale, newest 2025-11-03 at $10
+- **BGS 9.5**: 4 sales, newest 2025-09-11 at $38
+- **BGS 9**: 4 sales, newest 2026-11-05 at $29
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $18
+- **CGC Pristine 10**: 3 sales, newest 2026-08-21 at $225
+- **SGC 10**: 1 sale, newest 2022-07-06 at $26
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Mimikyu #245
 `mimikyu-cosmic-eclipse-245` · checked 2026-12-25 · https://alt.xyz/itm/7571d868-ea42-49b1-b593-8e84155c08f2/sold, https://alt.xyz/itm/8ddd71b0-4561-41c8-a616-e057d5b8538f/sold
@@ -135287,10 +135302,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-22 at $215
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk/Muk Gx #197
-`alolan-muk-muk-gx-unbroken-bonds-197` · checked 2026-12-24 · https://alt.xyz/itm/4023f8b0-9583-41ab-80d8-d1059ef7f1aa/sold
+`alolan-muk-muk-gx-unbroken-bonds-197` · checked 2026-12-25 · https://alt.xyz/itm/4023f8b0-9583-41ab-80d8-d1059ef7f1aa/sold, https://alt.xyz/itm/f69c5c0d-920e-4daa-85e5-72c1004081c2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $375
-- **PSA 9**: 3 sales, newest 2026-12-13 at $169
+- **PSA 10**: 16 sales, newest 2026-12-24 at $420
+- **PSA 9**: 16 sales, newest 2026-12-13 at $169
+- **PSA 8**: 16 sales, newest 2026-12-17 at $110
+- **PSA 7**: 4 sales, newest 2026-03-25 at $45
+- **PSA 6**: 1 sale, newest 2026-08-08 at $41
+- **PSA 3**: 1 sale, newest 2026-10-31 at $43
+- **CGC 10**: 15 sales, newest 2026-05-25 at $150
+- **CGC 9**: 9 sales, newest 2026-11-03 at $123
+- **CGC 8.5**: 4 sales, newest 2026-12-21 at $95
+- **CGC 8**: 1 sale, newest 2025-04-20 at $36
+- **BGS 10**: 2 sales, newest 2023-05-21 at $208
+- **BGS 9.5**: 4 sales, newest 2023-06-27 at $144
+- **BGS 9**: 4 sales, newest 2026-07-26 at $82
+- **BGS 8.5**: 1 sale, newest 2026-12-23 at $113
+- **CGC Pristine 10**: 8 sales, newest 2026-12-10 at $235
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk/Muk Gx #61
 `alolan-muk-muk-gx-unbroken-bonds-61` · checked 2026-12-24 · https://alt.xyz/itm/bd529ab7-71e7-477e-8bc2-20b2a58903d3/sold
