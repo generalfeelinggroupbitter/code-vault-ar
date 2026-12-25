@@ -14836,3 +14836,5 @@ garchomp-giratina-gx-unified-minds-247 | ONEREAD-DONE | 2026-12-25 | replaced 15
 braixen-gx-charizard-cosmic-eclipse-251 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 35 grades
 venusaur-snivy-gx-star-tag-team-generations-promo-sm229 | ONEREAD-DONE | 2026-12-25 | replaced 39 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 32 grades
 blastoise-piplup-gx-cosmic-eclipse-253 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 33 grades
+darkrai-japanese-tag-team-gx-all-stars-77 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 15 grades
+greninja-detective-pikachu-holo-9 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 23 grades

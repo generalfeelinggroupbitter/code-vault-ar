@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 621403 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 621545 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132479,9 +132479,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-22 at $370
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Greninja #9
-`greninja-detective-pikachu-holo-9` · checked 2026-12-24 · https://alt.xyz/itm/8fc164ee-4175-498f-98dc-0e60308b4f20/sold
+`greninja-detective-pikachu-holo-9` · checked 2026-12-25 · https://alt.xyz/itm/8fc164ee-4175-498f-98dc-0e60308b4f20/sold, https://alt.xyz/itm/8084c18b-b9f2-4d5a-bc1e-cf8ebccb4391/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $440
+- **PSA 10**: 15 sales, newest 2026-12-13 at $440
+- **PSA 9**: 15 sales, newest 2026-11-27 at $39
+- **PSA 8**: 16 sales, newest 2026-12-23 at $20
+- **PSA 7**: 8 sales, newest 2026-06-25 at $11
+- **PSA 6**: 1 sale, newest 2024-06-05 at $9
+- **CGC 10**: 7 sales, newest 2026-12-11 at $12
+- **CGC 9.5**: 4 sales, newest 2026-11-04 at $20
+- **CGC 9**: 11 sales, newest 2026-11-10 at $19
+- **CGC 8.5**: 3 sales, newest 2026-09-26 at $14
+- **CGC 8**: 3 sales, newest 2026-05-30 at $20
+- **BGS 9**: 1 sale, newest 2024-10-04 at $20
+- **BGS 8.5**: 1 sale, newest 2022-06-20 at $14
+- **CGC 6**: 1 sale, newest 2024-11-29 at $4
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $6
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Jigglypuff #14
 `jigglypuff-detective-pikachu-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/55e42cb3-598e-49d6-80a9-90f12170b6dc/sold
@@ -133702,9 +133715,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-06-12 at $76
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Darkrai #77
-`darkrai-japanese-tag-team-gx-all-stars-77` · checked 2026-12-24 · https://alt.xyz/itm/456756ba-cf5f-4257-b46c-160c87603656/sold
+`darkrai-japanese-tag-team-gx-all-stars-77` · checked 2026-12-25 · https://alt.xyz/itm/456756ba-cf5f-4257-b46c-160c87603656/sold, https://alt.xyz/itm/ac774403-1d0e-4ac1-84be-a5747fe48ae6/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-23 at $168
+- **PSA 10**: 16 sales, newest 2026-12-23 at $168
+- **PSA 9**: 10 sales, newest 2026-11-23 at $53
+- **PSA 8**: 1 sale, newest 2022-07-06 at $11
+- **CGC 10**: 15 sales, newest 2026-12-19 at $40
+- **CGC 9.5**: 2 sales, newest 2026-10-09 at $75
+- **CGC 9**: 5 sales, newest 2026-11-27 at $45
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $56
+- **CGC 7**: 1 sale, newest 2026-06-16 at $15
+- **BGS 9.5**: 1 sale, newest 2023-11-26 at $17
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-12-17 at $175
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Dedenne Gx #175
 `dedenne-gx-japanese-tag-team-all-stars-175` · checked 2026-12-24 · https://alt.xyz/itm/fb1948ba-6add-44da-b6cf-d590aa79a245/sold
