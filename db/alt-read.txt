@@ -14296,3 +14296,5 @@ pikachu-japanese-holo-242 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt se
 salamence-gx-dragon-majesty-44 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Pokemon Sun and Moon Dragon Majesty Salamence Gx #73
 suicune-gx-lost-thunder-60 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2026 Pokemon 30th Celebration Special Illustration Rare Gengar Ex #154
 mr-mime-gx-celestial-storm-173 | MACHINE-FAIL | 2026-12-25 | TypeError: Cannot read properties of null (reading 'getElementById')
+psyduck-mcdonalds-collection-2018-holo-2 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 24 grades
+reshiram-gx-dragon-majesty-71 | ONEREAD-DONE | 2026-12-25 | replaced 28 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades

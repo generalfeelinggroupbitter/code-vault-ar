@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590501 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590563 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122375,14 +122375,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-18 at $270
 
 ## 2018 Mcdonald's Collection 2018 English Confetti Holo Psyduck #2
-`psyduck-mcdonalds-collection-2018-holo-2` · checked 2026-12-24 · https://alt.xyz/itm/aeee6809-b7c8-4cdb-a614-83eeb205fdd7/sold
+`psyduck-mcdonalds-collection-2018-holo-2` · checked 2026-12-25 · https://alt.xyz/itm/aeee6809-b7c8-4cdb-a614-83eeb205fdd7/sold, https://alt.xyz/itm/16314796-ec55-473e-a6ba-a6f000de91ab/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-16 at $800
-- **PSA 8**: 1 sale, newest 2026-12-10 at $995
-- **PSA 6**: 1 sale, newest 2026-10-25 at $406
+- **PSA 9**: 5 sales, newest 2026-10-16 at $800
+- **PSA 8**: 5 sales, newest 2026-12-10 at $995
+- **PSA 7**: 1 sale, newest 2026-07-19 at $90
+- **PSA 6**: 4 sales, newest 2026-10-25 at $406
 - **PSA 4**: 1 sale, newest 2026-10-25 at $85
+- **PSA 3**: 1 sale, newest 2025-08-28 at $16
 - **CGC 8.5**: 1 sale, newest 2026-10-18 at $480
+- **BGS 5.5**: 2 sales, newest 2022-07-25 at $12
+- **CGC 3.5**: 1 sale, newest 2026-09-11 at $23
 - **CGC 6**: 1 sale, newest 2026-12-20 at $96
+- **CGC 6.5**: 1 sale, newest 2025-12-03 at $12
+- **Factory Sealed**: 2 sales, newest 2026-12-21 at $222
 
 ## 2018 Mcdonald's Collection 2018 English Confetti Holo Slowpoke #5
 `slowpoke-mcdonalds-collection-2018-holo-5` · checked 2026-12-24 · https://alt.xyz/itm/8b548520-2ac4-4e93-a170-50886f65cdc6/sold
@@ -124076,13 +124082,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $276
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Secret Rare Reshiram Gx #71
-`reshiram-gx-dragon-majesty-71` · checked 2026-12-24 · https://alt.xyz/itm/e42e1f6c-c8f2-4884-82ec-5c7aa0c386e4/sold
+`reshiram-gx-dragon-majesty-71` · checked 2026-12-25 · https://alt.xyz/itm/e42e1f6c-c8f2-4884-82ec-5c7aa0c386e4/sold, https://alt.xyz/itm/d754e425-5acb-4fe0-b09d-8d5bf6fe113d/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-02 at $618
-- **PSA 9**: 10 sales, newest 2026-12-14 at $99
-- **PSA 8**: 1 sale, newest 2026-11-03 at $58
+- **PSA 10**: 14 sales, newest 2026-12-02 at $618
+- **PSA 9**: 13 sales, newest 2026-12-14 at $99
+- **PSA 8**: 15 sales, newest 2026-12-19 at $45
+- **PSA 7**: 2 sales, newest 2026-09-05 at $50
+- **PSA 5**: 1 sale, newest 2025-06-14 at $18
+- **PSA 4**: 1 sale, newest 2026-04-08 at $35
 - **PSA 1**: 1 sale, newest 2026-10-11 at $66
-- **CGC 9**: 4 sales, newest 2026-12-07 at $80
+- **CGC 10**: 7 sales, newest 2026-05-08 at $238
+- **CGC 9.5**: 1 sale, newest 2024-10-10 at $35
+- **CGC 9**: 10 sales, newest 2026-12-07 at $80
+- **CGC 8.5**: 1 sale, newest 2024-12-01 at $13
+- **BGS 9.5**: 1 sale, newest 2023-12-17 at $41
+- **BGS 8**: 1 sale, newest 2026-03-15 at $42
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $38
+- **CGC Pristine 10**: 1 sale, newest 2026-11-10 at $600
+- **SGC 9**: 1 sale, newest 2026-07-30 at $34
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Secret Rare White Kyurem Gx #74
 `white-kyurem-gx-dragon-majesty-74` · checked 2026-12-25 · https://alt.xyz/itm/494a8ccb-bac3-4d8d-bdff-ee7f4d0b4d0d/sold, https://alt.xyz/itm/4fa5f29b-3f93-48c5-bd2f-e50f57eeffb0/sold
