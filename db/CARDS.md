@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623245 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623338 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132862,11 +132862,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $197
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Garchomp/Giratina Gx #60
-`garchomp-giratina-gx-japanese-gg-end-60` · checked 2026-12-24 · https://alt.xyz/itm/c1716fb2-542a-42d3-9d35-131d6437ee28/sold
+`garchomp-giratina-gx-japanese-gg-end-60` · checked 2026-12-25 · https://alt.xyz/itm/c1716fb2-542a-42d3-9d35-131d6437ee28/sold, https://alt.xyz/itm/032e494c-9658-4587-b648-1ca34d4c4dea/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-24 at $590
-- **PSA 9**: 2 sales, newest 2026-11-04 at $200
-- **CGC 10**: 2 sales, newest 2026-12-11 at $162
+- **PSA 10**: 16 sales, newest 2026-11-24 at $590
+- **PSA 9**: 16 sales, newest 2026-11-04 at $200
+- **PSA 8**: 7 sales, newest 2026-11-01 at $90
+- **PSA 6**: 1 sale, newest 2023-11-11 at $59
+- **CGC 10**: 7 sales, newest 2026-12-11 at $162
+- **CGC 9.5**: 1 sale, newest 2026-05-21 at $135
+- **CGC 9**: 2 sales, newest 2025-11-30 at $65
+- **BGS 10**: 2 sales, newest 2024-07-22 at $210
+- **BGS 9.5**: 2 sales, newest 2026-08-13 at $257
+- **BGS 9**: 1 sale, newest 2023-09-03 at $120
+- **BGS 8.5**: 1 sale, newest 2026-01-20 at $100
+- **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $630
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Hyper Rare Garchomp/Giratina Gx #66
 `garchomp-giratina-gx-japanese-gg-end-66` · checked 2026-12-24 · https://alt.xyz/itm/ac581139-4841-4782-8a71-8d6a063e6c79/sold
@@ -133905,11 +133914,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-22 at $214
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Giratina #58
-`giratina-japanese-tag-team-gx-all-stars-58` · checked 2026-12-24 · https://alt.xyz/itm/315bd045-3dcc-4575-8ac7-6ee08a88cc7a/sold
+`giratina-japanese-tag-team-gx-all-stars-58` · checked 2026-12-25 · https://alt.xyz/itm/315bd045-3dcc-4575-8ac7-6ee08a88cc7a/sold, https://alt.xyz/itm/918f9e0f-b88b-432d-a032-00a3a7b7618d/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-23 at $355
-- **PSA 9**: 3 sales, newest 2026-12-03 at $134
-- **CGC 10**: 1 sale, newest 2026-11-26 at $350
+- **PSA 10**: 16 sales, newest 2026-12-23 at $355
+- **PSA 9**: 16 sales, newest 2026-12-03 at $134
+- **CGC 10**: 10 sales, newest 2026-11-26 at $350
+- **CGC 9.5**: 2 sales, newest 2026-12-20 at $16
+- **CGC 9**: 6 sales, newest 2026-10-29 at $125
+- **CGC 8.5**: 1 sale, newest 2026-07-02 at $25
+- **CGC 8**: 1 sale, newest 2023-09-15 at $4
+- **CGC Pristine 10**: 6 sales, newest 2026-10-21 at $399
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Green's Exploration #196
 `greens-exploration-japanese-tag-team-gx-all-stars-196` · checked 2026-12-25 · https://alt.xyz/itm/41bd3595-c528-4361-b027-3d8f393ec3c2/sold, https://alt.xyz/itm/0a0395d7-c848-4ce0-9f7d-cba7058fe21e/sold
