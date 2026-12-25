@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 610294 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 610487 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132242,13 +132242,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-04 at $174
 
 ## 2019 Pokémon Sun and Moon Japanese Dream League Booster Box Purchase Campaign Clefairy #381SMP
-`clefairy-japanese-381` · checked 2026-12-24 · https://alt.xyz/itm/9620c84a-807b-4471-a9d1-cdbe5d7041b4/sold
+`clefairy-japanese-381` · checked 2026-12-25 · https://alt.xyz/itm/9620c84a-807b-4471-a9d1-cdbe5d7041b4/sold, https://alt.xyz/itm/b103290b-be11-4949-8876-3f09748008ee/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $545
-- **PSA 9**: 3 sales, newest 2026-12-13 at $375
-- **CGC 10**: 1 sale, newest 2026-10-04 at $306
-- **CGC 8**: 1 sale, newest 2026-11-08 at $228
-- **BBlack Label 10**: 1 sale, newest 2026-10-15 at $2,560
+- **PSA 10**: 16 sales, newest 2026-12-24 at $415
+- **PSA 9**: 16 sales, newest 2026-12-13 at $375
+- **PSA 8**: 9 sales, newest 2026-09-23 at $270
+- **PSA 7**: 4 sales, newest 2025-09-21 at $360
+- **PSA 6**: 3 sales, newest 2024-05-19 at $110
+- **PSA 5**: 4 sales, newest 2024-11-10 at $81
+- **CGC 10**: 8 sales, newest 2026-10-04 at $306
+- **CGC 9**: 4 sales, newest 2026-05-17 at $500
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $367
+- **CGC 8**: 2 sales, newest 2026-11-08 at $228
+- **BGS 10**: 13 sales, newest 2026-08-10 at $640
+- **BGS 9.5**: 13 sales, newest 2026-08-28 at $453
+- **BGS 9**: 1 sale, newest 2025-05-11 at $300
+- **BGS 8.5**: 1 sale, newest 2023-08-17 at $229
+- **BGS Black Label 10**: 16 sales, newest 2026-10-15 at $2,560
+- **CGC Authentic**: 2 sales, newest 2026-08-30 at $264
+- **CGC Pristine 10**: 9 sales, newest 2026-12-14 at $493
+- **Factory Sealed**: 1 sale, newest 2026-12-21 at $375
 
 ## 2019 Pokémon Sun and Moon Japanese Dream League Pikachu #054
 `pikachu-japanese-54` · checked 2026-12-25 · https://alt.xyz/itm/60caed89-1f74-4f57-a2ef-8bf7101d92f6/sold, https://alt.xyz/itm/e30dd873-348f-4ccf-80ac-53fddf27d762/sold
@@ -133557,19 +133570,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-07 at $200
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Greninja/Zoroark Gx #201
-`greninja-zoroark-gx-unbroken-bonds-201` · checked 2026-12-24 · https://alt.xyz/itm/90ed2668-d43d-408c-b2b6-b866863ae1cc/sold
+`greninja-zoroark-gx-unbroken-bonds-201` · checked 2026-12-25 · https://alt.xyz/itm/90ed2668-d43d-408c-b2b6-b866863ae1cc/sold, https://alt.xyz/itm/a09a8773-a884-4d22-a3bf-17502f9ae7c4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $912
+- **PSA 10**: 16 sales, newest 2026-12-17 at $950
 - **PSA 9**: 16 sales, newest 2026-12-23 at $325
-- **PSA 8**: 4 sales, newest 2026-12-23 at $385
-- **PSA 7**: 1 sale, newest 2026-11-07 at $254
-- **PSA 6**: 2 sales, newest 2026-11-29 at $150
-- **PSA 5**: 1 sale, newest 2026-10-18 at $215
-- **CGC 10**: 2 sales, newest 2026-12-06 at $375
-- **CGC 9**: 1 sale, newest 2026-10-02 at $259
-- **CGC 8.5**: 1 sale, newest 2026-12-15 at $243
-- **CGC 8**: 1 sale, newest 2026-12-20 at $234
-- **BGS 9**: 1 sale, newest 2026-11-18 at $399
+- **PSA 8**: 16 sales, newest 2026-12-23 at $385
+- **PSA 7**: 12 sales, newest 2026-11-07 at $254
+- **PSA 6**: 4 sales, newest 2026-11-29 at $150
+- **PSA 5**: 2 sales, newest 2026-10-18 at $215
+- **PSA 1**: 3 sales, newest 2026-09-04 at $195
+- **CGC 10**: 15 sales, newest 2026-12-06 at $375
+- **CGC 9.5**: 2 sales, newest 2026-04-02 at $360
+- **CGC 9**: 14 sales, newest 2026-10-02 at $259
+- **CGC 8.5**: 2 sales, newest 2026-12-15 at $243
+- **CGC 8**: 2 sales, newest 2026-12-20 at $234
+- **CGC 7**: 2 sales, newest 2026-03-11 at $245
+- **BGS 10**: 3 sales, newest 2025-10-26 at $960
+- **BGS 9.5**: 5 sales, newest 2026-09-13 at $456
+- **BGS 9**: 5 sales, newest 2026-11-18 at $399
+- **CGC 5.5**: 1 sale, newest 2026-07-19 at $162
+- **CGC 7.5**: 1 sale, newest 2026-02-22 at $177
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $186
+- **CGC Pristine 10**: 15 sales, newest 2026-09-29 at $1,700
+- **PSA 8.5**: 1 sale, newest 2025-12-20 at $399
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Greninja/Zoroark Gx #222
 `greninja-zoroark-gx-unbroken-bonds-222` · checked 2026-12-24 · https://alt.xyz/itm/d7a14e05-6899-4180-b704-2bef66c930ed/sold

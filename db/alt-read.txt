@@ -14699,3 +14699,5 @@ mistys-favor-unified-minds-reverse-holo-202 | ONEREAD-DONE | 2026-12-25 | replac
 eevee-unbroken-bonds-star-promo-holo-sm184 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 28 grades
 psyduck-slowpoke-gx-unified-minds-218 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + Alt's span per grade) with 137 from Alt; pop 33 grades
 pikachu-zekrom-gx-star-promo-sm168 | ONEREAD-DONE | 2026-12-25 | replaced 94 sales (last 12 months + Alt's span per grade) with 258 from Alt; pop 47 grades
+clefairy-japanese-381 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 30 grades
+greninja-zoroark-gx-unbroken-bonds-201 | ONEREAD-DONE | 2026-12-25 | replaced 46 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 32 grades
