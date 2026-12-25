@@ -4229,3 +4229,5 @@ keldeo-gx-unified-minds-219 | PSA 6 | $3 | 2024-05-01 | Alt-reported eBay (aucti
 keldeo-gx-unified-minds-219 | PSA 8 | $2 | 2023-09-17 | Alt-reported eBay (auction) | grade median $15 | OPEN
 keldeo-gx-unified-minds-219 | PSA 9 | $4 | 2023-05-21 | Alt-reported eBay (auction) | grade median $22 | OPEN
 arceus-dialga-palkia-gx-cosmic-eclipse-258 | CGC 9 | $10 | 2024-10-17 | Alt-reported eBay (auction) | grade median $45 | OPEN
+pikachu-zekrom-gx-japanese-tag-team-all-stars-221 | PSA 8 | $12 | 2023-11-16 | Alt-reported eBay (auction) | grade median $54 | OPEN
+pikachu-hidden-fates-reverse-holo-19 | PSA 8 | $4 | 2023-11-27 | Alt-reported eBay (auction) | grade median $17 | OPEN

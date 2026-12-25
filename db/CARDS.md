@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623574 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623749 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132954,9 +132954,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-17 at $199
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Foil Pikachu #19
-`pikachu-hidden-fates-reverse-holo-19` · checked 2026-12-24 · https://alt.xyz/itm/f2f1ef66-8ae6-4084-9e1e-1cf49f7367c5/sold
+`pikachu-hidden-fates-reverse-holo-19` · checked 2026-12-25 · https://alt.xyz/itm/f2f1ef66-8ae6-4084-9e1e-1cf49f7367c5/sold, https://alt.xyz/itm/a32b18d3-b9db-49e1-bc72-f5a11ca90df3/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-22 at $450
+- **PSA 10**: 16 sales, newest 2026-12-22 at $450
+- **PSA 9**: 15 sales, newest 2026-12-21 at $37
+- **PSA 8**: 16 sales, newest 2026-12-06 at $18
+- **PSA 7**: 3 sales, newest 2026-11-30 at $16
+- **PSA 5**: 1 sale, newest 2026-09-13 at $13
+- **CGC 10**: 16 sales, newest 2026-11-25 at $44
+- **CGC 9.5**: 5 sales, newest 2026-06-21 at $22
+- **CGC 9**: 14 sales, newest 2026-11-18 at $15
+- **CGC 8.5**: 11 sales, newest 2026-11-18 at $15
+- **CGC 7**: 4 sales, newest 2026-09-26 at $10
+- **BGS 10**: 1 sale, newest 2023-04-16 at $21
+- **BGS 9.5**: 4 sales, newest 2025-10-17 at $40
+- **BGS 9**: 3 sales, newest 2022-12-18 at $11
+- **CGC 7.5**: 12 sales, newest 2026-09-21 at $25
+- **CGC Pristine 10**: 1 sale, newest 2024-07-04 at $85
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Arbok #27
 `arbok-hidden-fates-reverse-holo-27` · checked 2026-12-25 · https://alt.xyz/itm/db1138e3-3a41-4713-a5e6-b8ac303fb429/sold, https://alt.xyz/itm/4d6b83e2-83cc-4088-a746-7b96fcd08eaa/sold
@@ -134049,11 +134063,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-13 at $499
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Pikachu/Zekrom Gx #221
-`pikachu-zekrom-gx-japanese-tag-team-all-stars-221` · checked 2026-12-24 · https://alt.xyz/itm/ab063534-3d18-4923-bae8-8be41b0d0174/sold
+`pikachu-zekrom-gx-japanese-tag-team-all-stars-221` · checked 2026-12-25 · https://alt.xyz/itm/ab063534-3d18-4923-bae8-8be41b0d0174/sold, https://alt.xyz/itm/744eae52-0543-4d6a-8f88-b1f01da71dec/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $363
-- **PSA 9**: 1 sale, newest 2026-12-09 at $170
-- **CGC 10**: 1 sale, newest 2026-10-20 at $475
+- **PSA 10**: 16 sales, newest 2026-12-13 at $363
+- **PSA 9**: 14 sales, newest 2026-12-20 at $66
+- **PSA 8**: 10 sales, newest 2026-07-02 at $47
+- **PSA 7**: 2 sales, newest 2026-03-17 at $76
+- **PSA 5**: 1 sale, newest 2022-11-12 at $72
+- **CGC 10**: 10 sales, newest 2026-10-20 at $475
+- **CGC 9**: 3 sales, newest 2025-08-10 at $70
+- **BGS 10**: 4 sales, newest 2025-06-09 at $355
+- **BGS 9.5**: 12 sales, newest 2026-04-27 at $221
+- **BGS 9**: 2 sales, newest 2026-04-09 at $240
+- **CGC Pristine 10**: 6 sales, newest 2026-05-07 at $611
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Sightseer #192
 `sightseer-japanese-tag-team-gx-all-stars-192` · checked 2026-12-25 · https://alt.xyz/itm/7c371628-99f9-42a8-8eb8-4c37011692e0/sold, https://alt.xyz/itm/4f543694-1067-47f1-be62-391dcf6f56be/sold
