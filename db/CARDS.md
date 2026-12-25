@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 609786 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 609899 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130520,9 +130520,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-06 at $200
 
 ## 2019 Pokémon Sm Black Star Promo Vaporeon Gx Special Collection Eevee Gx #SM175
-`eevee-gx-star-promo-sm175` · checked 2026-12-24 · https://alt.xyz/itm/141b0dae-4497-4cd0-8c13-3354e40394eb/sold
+`eevee-gx-star-promo-sm175` · checked 2026-12-25 · https://alt.xyz/itm/141b0dae-4497-4cd0-8c13-3354e40394eb/sold, https://alt.xyz/itm/80bf0a21-c7a5-4224-b430-51cfbaf902ad/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-22 at $2,656
+- **PSA 10**: 16 sales, newest 2026-12-22 at $2,656
+- **PSA 9**: 16 sales, newest 2026-08-31 at $50
+- **PSA 8**: 6 sales, newest 2026-11-09 at $20
+- **CGC 10**: 4 sales, newest 2026-12-22 at $980
+- **CGC 9.5**: 1 sale, newest 2026-02-11 at $43
+- **CGC 9**: 1 sale, newest 2026-02-24 at $20
+- **SGC 7**: 1 sale, newest 2026-12-13 at $85
 
 ## 2019 Pokémon Sm Black Star Promo Vaporeon Gx Special Collection Vaporeon Gx #SM172
 `vaporeon-gx-star-special-collection-promo-sm172` · checked 2026-12-24 · https://alt.xyz/itm/719245db-8c7d-4467-9888-6459cb3324df/sold
@@ -132635,10 +132641,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-04 at $139
 
 ## 2019 Pokémon Sun and Moon Sky Legend Tag Team Gx Japanese Moltres/Zapdos/Articuno Gx #60
-`moltres-zapdos-articuno-gx-japanese-sky-legend-tag-team-60` · checked 2026-12-24 · https://alt.xyz/itm/adb318b1-ead1-4c6a-917b-aee3f03dc8a9/sold
+`moltres-zapdos-articuno-gx-japanese-sky-legend-tag-team-60` · checked 2026-12-25 · https://alt.xyz/itm/adb318b1-ead1-4c6a-917b-aee3f03dc8a9/sold, https://alt.xyz/itm/0b8fcf27-493b-4a7d-a986-f3d82fa37eb7/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-06 at $2,640
-- **PSA 9**: 6 sales, newest 2026-12-06 at $363
+- **PSA 10**: 16 sales, newest 2026-12-06 at $2,640
+- **PSA 9**: 14 sales, newest 2026-12-06 at $363
+- **PSA 8**: 16 sales, newest 2026-07-16 at $254
+- **PSA 7**: 4 sales, newest 2026-09-15 at $375
+- **PSA 6**: 1 sale, newest 2023-08-05 at $29
+- **PSA 1**: 3 sales, newest 2026-05-13 at $400
+- **CGC 10**: 8 sales, newest 2026-07-05 at $720
+- **CGC 9.5**: 1 sale, newest 2024-01-20 at $250
+- **CGC 9**: 4 sales, newest 2025-12-26 at $410
+- **BGS 10**: 4 sales, newest 2026-02-01 at $2,450
+- **BGS 9.5**: 6 sales, newest 2026-09-13 at $690
+- **BGS 9**: 3 sales, newest 2025-03-22 at $360
+- **BGS 8.5**: 3 sales, newest 2024-09-19 at $174
+- **BGS 8**: 1 sale, newest 2025-03-08 at $65
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $228
+- **CGC Pristine 10**: 2 sales, newest 2026-05-30 at $3,300
 
 ## 2019 Pokémon Sun and Moon Tag Team Generations Premium Collection Braixen/Charizard Gx #SM230
 `braixen-charizard-gx-tag-team-generations-premium-collection-sm230` · checked 2026-12-24 · https://alt.xyz/itm/4991fccf-0599-449c-80e7-43e8e5d05faf/sold
