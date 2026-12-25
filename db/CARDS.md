@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 613238 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 613372 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132335,10 +132335,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $492
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Magikarp #15
-`magikarp-hidden-fates-reverse-holo-15` · checked 2026-12-24 · https://alt.xyz/itm/822c7fb6-3783-4575-81be-606fbe83bd34/sold
+`magikarp-hidden-fates-reverse-holo-15` · checked 2026-12-25 · https://alt.xyz/itm/822c7fb6-3783-4575-81be-606fbe83bd34/sold, https://alt.xyz/itm/784a09bc-b0e8-4c8c-bcef-fcecaf732ac4/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $1,590
-- **CGC 10**: 2 sales, newest 2026-11-05 at $163
+- **PSA 10**: 16 sales, newest 2026-10-18 at $1,590
+- **PSA 9**: 15 sales, newest 2026-11-16 at $72
+- **PSA 8**: 9 sales, newest 2026-10-18 at $42
+- **PSA 7**: 1 sale, newest 2026-06-17 at $12
+- **PSA 6**: 1 sale, newest 2026-02-27 at $15
+- **CGC 10**: 7 sales, newest 2026-11-05 at $163
+- **CGC 9.5**: 1 sale, newest 2024-11-12 at $14
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $14
+- **CGC 8**: 2 sales, newest 2026-09-13 at $10
+- **BGS 9.5**: 5 sales, newest 2026-09-16 at $50
+- **CGC Authentic**: 5 sales, newest 2026-11-22 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-10-19 at $388
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Magmar #10
 `magmar-hidden-fates-reverse-holo-10` · checked 2026-12-24 · https://alt.xyz/itm/f084ae74-42c2-4d1c-afc3-a9bb790f31b3/sold
@@ -133657,14 +133667,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-20 at $276
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Eevee/Snorlax Gx #191
-`eevee-snorlax-gx-team-up-191` · checked 2026-12-24 · https://alt.xyz/itm/b70637d2-a385-44b3-bb74-2a8bf063ed5e/sold
+`eevee-snorlax-gx-team-up-191` · checked 2026-12-25 · https://alt.xyz/itm/b70637d2-a385-44b3-bb74-2a8bf063ed5e/sold, https://alt.xyz/itm/56918db3-2041-41b4-9fe2-dc51d5e54d78/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-14 at $1,250
-- **PSA 9**: 4 sales, newest 2026-12-11 at $375
-- **PSA 8**: 1 sale, newest 2026-11-29 at $250
-- **PSA 7**: 1 sale, newest 2026-10-08 at $253
-- **CGC 9**: 2 sales, newest 2026-11-11 at $269
-- **CGC 7.5**: 1 sale, newest 2026-12-02 at $205
+- **PSA 10**: 14 sales, newest 2026-12-14 at $1,250
+- **PSA 9**: 14 sales, newest 2026-12-11 at $375
+- **PSA 8**: 14 sales, newest 2026-11-29 at $250
+- **PSA 7**: 8 sales, newest 2026-10-08 at $253
+- **PSA 6**: 2 sales, newest 2025-02-25 at $110
+- **PSA 4**: 1 sale, newest 2024-12-27 at $40
+- **PSA 1**: 1 sale, newest 2026-01-30 at $200
+- **CGC 10**: 11 sales, newest 2026-04-26 at $384
+- **CGC 9**: 7 sales, newest 2026-11-11 at $269
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $228
+- **CGC 7**: 1 sale, newest 2025-08-02 at $199
+- **BGS 10**: 2 sales, newest 2023-01-22 at $290
+- **BGS 9.5**: 3 sales, newest 2026-08-04 at $800
+- **BGS 9**: 4 sales, newest 2026-08-26 at $316
+- **BGS 8.5**: 2 sales, newest 2026-08-24 at $350
+- **CGC 7.5**: 2 sales, newest 2026-12-02 at $205
+- **CGC Authentic**: 1 sale, newest 2025-06-08 at $94
+- **CGC Pristine 10**: 3 sales, newest 2026-04-23 at $1,300
+- **PSA 8.5**: 1 sale, newest 2022-12-15 at $50
+- **SGC 8**: 2 sales, newest 2026-09-04 at $219
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Gengar/Mimikyu Gx #186
 `gengar-mimikyu-gx-team-up-186` · checked 2026-12-25 · https://alt.xyz/itm/2c0459ed-3ce0-4e0b-89f6-c986a8f70ef7/sold, https://alt.xyz/itm/e81d156e-abfd-4d84-a23e-6e75b4b07349/sold

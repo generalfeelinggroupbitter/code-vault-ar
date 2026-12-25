@@ -14727,3 +14727,5 @@ mew-mewtwo-gx-unified-minds-242 | ONEREAD-DONE | 2026-12-25 | replaced 41 sales 
 mew-mewtwo-gx-unified-minds-222 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 32 grades
 gardevoir-sylveon-gx-japanese-night-unison-61 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 30 grades
 charizard-reshiram-gx-japanese-double-blaze-97 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 24 grades
+magikarp-hidden-fates-reverse-holo-15 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 16 grades
+eevee-snorlax-gx-team-up-191 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 31 grades
