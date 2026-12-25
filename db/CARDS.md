@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596303 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596369 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122548,9 +122548,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $62
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Pikachu #032
-`pikachu-japanese-card-game-gx-starter-decks-32` · checked 2026-12-24 · https://alt.xyz/itm/06444cc5-12cc-4700-afcd-fe0ee56f262b/sold
+`pikachu-japanese-card-game-gx-starter-decks-32` · checked 2026-12-25 · https://alt.xyz/itm/06444cc5-12cc-4700-afcd-fe0ee56f262b/sold, https://alt.xyz/itm/3787540b-b2a3-4bf1-a289-258066e84824/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $100
+- **PSA 10**: 16 sales, newest 2026-12-20 at $32
+- **PSA 9**: 5 sales, newest 2026-12-04 at $22
+- **PSA 7**: 1 sale, newest 2026-09-30 at $11
+- **CGC 10**: 5 sales, newest 2026-12-20 at $12
+- **CGC 9**: 1 sale, newest 2026-05-16 at $25
+- **CGC 8.5**: 1 sale, newest 2025-04-18 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-05-25 at $32
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Rayquaza #099
 `rayquaza-japanese-card-game-gx-starter-decks-99` · checked 2026-12-25 · https://alt.xyz/itm/9f463857-1c7a-4e4e-b5f3-4c1972c02975/sold, https://alt.xyz/itm/1ec1bca6-5142-4bc7-82da-c5baca078965/sold
@@ -126424,11 +126430,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-21 at $610
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Hyper Rare Suicune Gx #106
-`suicune-gx-japanese-super-burst-impact-106` · checked 2026-12-24 · https://alt.xyz/itm/1afb9fba-adfb-428e-8c44-eb0fde520c06/sold
+`suicune-gx-japanese-super-burst-impact-106` · checked 2026-12-25 · https://alt.xyz/itm/1afb9fba-adfb-428e-8c44-eb0fde520c06/sold, https://alt.xyz/itm/bc4618c4-6667-46bc-a0d2-665d40925f77/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-17 at $200
-- **PSA 9**: 2 sales, newest 2026-12-17 at $135
-- **CGC 10**: 1 sale, newest 2026-10-19 at $150
+- **PSA 10**: 15 sales, newest 2026-11-17 at $200
+- **PSA 9**: 15 sales, newest 2026-12-17 at $135
+- **PSA 8**: 3 sales, newest 2026-08-19 at $70
+- **CGC 10**: 12 sales, newest 2026-10-19 at $150
+- **CGC 9.5**: 1 sale, newest 2025-10-10 at $36
+- **CGC 9**: 2 sales, newest 2026-01-25 at $36
+- **CGC Pristine 10**: 4 sales, newest 2025-12-21 at $72
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Hyper Rare Tyranitar Gx #107
 `tyranitar-gx-japanese-super-burst-impact-107` · checked 2026-12-25 · https://alt.xyz/itm/0c4ba492-2963-4216-9edf-20be59e1b852/sold, https://alt.xyz/itm/efe9f347-ba4b-429b-8251-cef12af892d0/sold

@@ -14437,3 +14437,5 @@ rainbow-energy-japanese-strength-expansion-pack-champion-road-86 | ONEREAD-DONE 
 latias-latios-gx-japanese-tag-bolt-60 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 31 grades
 lucario-ultra-shiny-gx-reverse-holo-56 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 8 grades
 shaymin-ultra-shiny-gx-6 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 18 grades
+pikachu-japanese-card-game-gx-starter-decks-32 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 19 grades
+suicune-gx-japanese-super-burst-impact-106 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 13 grades
