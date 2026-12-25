@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599237 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599290 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124180,9 +124180,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-22 at $95
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Scizor Gx #041
-`scizor-gx-japanese-champion-road-41` · checked 2026-12-24 · https://alt.xyz/itm/5faf5739-7d4d-4094-be70-d8d2346d820a/sold
+`scizor-gx-japanese-champion-road-41` · checked 2026-12-25 · https://alt.xyz/itm/5faf5739-7d4d-4094-be70-d8d2346d820a/sold, https://alt.xyz/itm/2b94ba3a-20b6-4359-bbe6-780594f4a748/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $105
+- **PSA 10**: 16 sales, newest 2026-11-14 at $105
+- **PSA 9**: 3 sales, newest 2024-02-28 at $30
+- **CGC 10**: 14 sales, newest 2026-12-09 at $18
+- **CGC 9.5**: 1 sale, newest 2026-01-25 at $12
+- **CGC 9**: 4 sales, newest 2026-09-27 at $11
+- **BGS 9.5**: 1 sale, newest 2024-08-18 at $20
+- **CGC 7.5**: 1 sale, newest 2026-04-19 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-27 at $35
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Torchic #011
 `torchic-japanese-champion-road-11` · checked 2026-12-25 · https://alt.xyz/itm/5dba8067-5fd6-4b33-8d25-d12ba91c6a36/sold, https://alt.xyz/itm/0c13e7c3-c88a-48a9-9ebb-9ab5eeda098b/sold
