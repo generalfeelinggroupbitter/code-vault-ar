@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636583 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636695 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132327,9 +132327,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-07-26 at $24
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzzlord Gx/Naganadel #158
-`guzzlord-gx-naganadel-cosmic-eclipse-158` · checked 2026-12-24 · https://alt.xyz/itm/322c22cd-8ca4-428a-a88c-7eacb2dce8be/sold
+`guzzlord-gx-naganadel-cosmic-eclipse-158` · checked 2026-12-25 · https://alt.xyz/itm/322c22cd-8ca4-428a-a88c-7eacb2dce8be/sold, https://alt.xyz/itm/76d4c70f-d0e8-4ce0-a137-ee14cf322737/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-12 at $180
+- **PSA 10**: 15 sales, newest 2026-12-12 at $180
+- **PSA 9**: 16 sales, newest 2026-12-19 at $50
+- **PSA 8**: 15 sales, newest 2026-12-05 at $11
+- **PSA 7**: 8 sales, newest 2026-07-16 at $22
+- **PSA 6**: 2 sales, newest 2025-11-10 at $8
+- **PSA 5**: 1 sale, newest 2023-11-27 at $6
+- **PSA 1**: 1 sale, newest 2026-11-29 at $30
+- **CGC 10**: 16 sales, newest 2026-11-29 at $25
+- **CGC 9.5**: 4 sales, newest 2026-05-31 at $22
+- **CGC 9**: 16 sales, newest 2026-12-13 at $11
+- **CGC 8.5**: 8 sales, newest 2026-12-06 at $19
+- **CGC 8**: 1 sale, newest 2025-08-17 at $11
+- **BGS 8.5**: 1 sale, newest 2021-12-04 at $36
+- **CGC 6**: 1 sale, newest 2026-08-27 at $8
+- **CGC Authentic**: 5 sales, newest 2026-09-09 at $27
+- **CGC Pristine 10**: 8 sales, newest 2026-05-31 at $66
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzzlord Gx/Naganadel #223
 `guzzlord-gx-naganadel-cosmic-eclipse-223` · checked 2026-12-25 · https://alt.xyz/itm/ba97c027-1342-42f7-a798-e495373f4c6c/sold, https://alt.xyz/itm/8960141a-7e58-4180-8e9e-9befbf02e809/sold
