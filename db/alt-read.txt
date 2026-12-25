@@ -14731,3 +14731,5 @@ magikarp-hidden-fates-reverse-holo-15 | ONEREAD-DONE | 2026-12-25 | replaced 5 s
 eevee-snorlax-gx-team-up-191 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 31 grades
 lapras-unified-minds-reverse-holo-36 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 12 grades
 dragonite-gx-unified-minds-248 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 27 grades
+sightseer-japanese-tag-team-gx-all-stars-192 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 32 grades
+mew-unbroken-bonds-holo-76 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades

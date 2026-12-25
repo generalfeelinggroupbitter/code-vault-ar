@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 613436 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 613601 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133149,13 +133149,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-20 at $475
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Sightseer #192
-`sightseer-japanese-tag-team-gx-all-stars-192` · checked 2026-12-24 · https://alt.xyz/itm/7c371628-99f9-42a8-8eb8-4c37011692e0/sold
+`sightseer-japanese-tag-team-gx-all-stars-192` · checked 2026-12-25 · https://alt.xyz/itm/7c371628-99f9-42a8-8eb8-4c37011692e0/sold, https://alt.xyz/itm/4f543694-1067-47f1-be62-391dcf6f56be/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-18 at $1,200
-- **PSA 9**: 13 sales, newest 2026-12-22 at $530
-- **PSA 8**: 1 sale, newest 2026-11-26 at $383
-- **CGC 10**: 1 sale, newest 2026-10-10 at $869
-- **BGS 9.5**: 1 sale, newest 2026-10-05 at $1,000
+- **PSA 10**: 16 sales, newest 2026-12-24 at $1,284
+- **PSA 9**: 16 sales, newest 2026-12-22 at $530
+- **PSA 8**: 9 sales, newest 2026-11-26 at $383
+- **PSA 7**: 2 sales, newest 2023-02-24 at $477
+- **PSA 6**: 2 sales, newest 2025-10-19 at $385
+- **PSA 5**: 3 sales, newest 2025-10-19 at $410
+- **CGC 10**: 16 sales, newest 2026-10-10 at $869
+- **CGC 9.5**: 1 sale, newest 2025-09-14 at $630
+- **CGC 9**: 8 sales, newest 2026-09-16 at $405
+- **CGC 8**: 1 sale, newest 2025-05-29 at $531
+- **BGS 10**: 15 sales, newest 2026-08-28 at $1,550
+- **BGS 9.5**: 14 sales, newest 2026-10-05 at $1,000
+- **BGS 9**: 10 sales, newest 2026-03-28 at $900
+- **CGC Pristine 10**: 13 sales, newest 2026-10-12 at $1,183
+- **SGC 10**: 3 sales, newest 2025-07-31 at $900
+- **SGC 9.5**: 1 sale, newest 2024-07-24 at $550
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Victini #21
 `victini-japanese-tag-team-gx-all-stars-21` · checked 2026-12-24 · https://alt.xyz/itm/5006de99-c653-4e00-b71e-5333e6fb4bb2/sold
@@ -133933,10 +133944,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-08-25 at $66
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Holo Mew #76
-`mew-unbroken-bonds-holo-76` · checked 2026-12-24 · https://alt.xyz/itm/1d712988-3c6b-43aa-951f-29bc71e90b09/sold
+`mew-unbroken-bonds-holo-76` · checked 2026-12-25 · https://alt.xyz/itm/1d712988-3c6b-43aa-951f-29bc71e90b09/sold, https://alt.xyz/itm/6cf6de64-bdb4-4197-a938-a9025b807bd0/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-02 at $1,500
-- **PSA 9**: 3 sales, newest 2026-12-15 at $153
+- **PSA 10**: 15 sales, newest 2026-12-02 at $1,500
+- **PSA 9**: 15 sales, newest 2026-12-15 at $153
+- **PSA 8**: 16 sales, newest 2026-12-16 at $26
+- **CGC 10**: 4 sales, newest 2026-04-12 at $40
+- **CGC 9.5**: 1 sale, newest 2023-09-26 at $8
+- **CGC 9**: 7 sales, newest 2026-12-20 at $13
+- **CGC 8**: 1 sale, newest 2026-02-22 at $11
+- **CGC 7**: 1 sale, newest 2024-04-07 at $7
+- **BGS 9**: 2 sales, newest 2026-08-16 at $25
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $10
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $16
+- **CGC Pristine 10**: 1 sale, newest 2024-12-26 at $275
+- **PSA 8.5**: 1 sale, newest 2026-10-16 at $130
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Holo Snorlax #158
 `snorlax-unbroken-bonds-holo-158` · checked 2026-12-25 · https://alt.xyz/itm/04ff1a95-bb9a-487f-b80e-dc31d1a4d6f9/sold, https://alt.xyz/itm/684e6dd2-c749-4f26-a4f5-0af1a2eeb3ae/sold
