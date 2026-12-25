@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641045 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641101 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130623,9 +130623,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-13 at $275
 
 ## 2019 Pokémon Japanese Sun & Moon Strength Expansion Pack Night Unison Quagsire #22
-`quagsire-japanese-strength-expansion-pack-night-unison-22` · checked 2026-12-24 · https://alt.xyz/itm/4e29672b-ca39-4443-851a-52d915213248/sold
+`quagsire-japanese-strength-expansion-pack-night-unison-22` · checked 2026-12-25 · https://alt.xyz/itm/4e29672b-ca39-4443-851a-52d915213248/sold, https://alt.xyz/itm/625b5ace-649e-494b-8f0b-b3fb93bc5188/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $160
+- **PSA 10**: 4 sales, newest 2026-12-11 at $160
 
 ## 2019 Pokémon Japanese Sun and Moon Double Blaze Alolan Muk Gx/Muk #099
 `alolan-muk-gx-muk-japanese-double-blaze-99` · checked 2026-12-24 · https://alt.xyz/itm/b0097d21-38c9-4197-8708-878092d41eaf/sold
@@ -137817,9 +137817,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2024-09-18 at $8
 
 ## 2019 Pokémon Sun and Moon Unified Minds Aerodactyl Gx #106
-`aerodactyl-gx-unified-minds-106` · checked 2026-12-24 · https://alt.xyz/itm/205d0698-10e6-4612-9cb9-ee187736f56c/sold
+`aerodactyl-gx-unified-minds-106` · checked 2026-12-25 · https://alt.xyz/itm/205d0698-10e6-4612-9cb9-ee187736f56c/sold, https://alt.xyz/itm/05890e09-f872-4b92-85cf-3789d1fefa3b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $200
+- **PSA 10**: 16 sales, newest 2026-10-13 at $200
+- **PSA 9**: 14 sales, newest 2026-09-09 at $35
+- **PSA 8**: 3 sales, newest 2026-04-01 at $20
+- **PSA 7**: 1 sale, newest 2024-05-09 at $5
+- **PSA 5**: 1 sale, newest 2022-07-02 at $7
+- **CGC 10**: 9 sales, newest 2026-12-16 at $20
+- **CGC 9**: 5 sales, newest 2026-11-15 at $11
+- **CGC 8**: 3 sales, newest 2026-10-23 at $7
+- **BGS 9.5**: 1 sale, newest 2024-01-21 at $18
+- **BGS 8**: 2 sales, newest 2022-10-20 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-09-07 at $82
 
 ## 2019 Pokémon Sun and Moon Unified Minds Aerodactyl Gx #224
 `aerodactyl-gx-unified-minds-224` · checked 2026-12-25 · https://alt.xyz/itm/658d4e83-13e8-4679-b14e-e7e60094e0b5/sold, https://alt.xyz/itm/d7644236-1969-4766-8fee-9e3df71c261b/sold
