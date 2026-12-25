@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 609501 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 609505 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130216,9 +130216,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-30 at $70
 
 ## 2019 Pokémon Indonesian Sun & Moon Hidden Shadow Set A Fa/Tyranitar Gx-Hyp. #214
-`fa-tyranitar-gx-hyp-indonesian-hidden-shadow-214` · checked 2026-12-24 · https://alt.xyz/itm/8de8c47d-a279-4837-b2ef-345bfb9d83e2/sold
+`fa-tyranitar-gx-hyp-indonesian-hidden-shadow-214` · checked 2026-12-25 · https://alt.xyz/itm/8de8c47d-a279-4837-b2ef-345bfb9d83e2/sold, https://alt.xyz/itm/c768dfc6-f50f-4517-8496-71958b20c30e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-01 at $3,000
+- **PSA 10**: 3 sales, newest 2026-10-01 at $3,000
 
 ## 2019 Pokémon Japanese Miracle Twins Misty's Favor #104
 `mistys-favor-japanese-104` · checked 2026-12-24 · https://alt.xyz/itm/011d4da9-2760-440a-b2c1-c021679212e5/sold
@@ -130531,12 +130531,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-12 at $200
 
 ## 2019 Pokémon Sm Black Star Promo World 19-Top Thrity-Two Champions Festival #SM231
-`champions-festival-star-promo-sm231` · checked 2026-12-24 · https://alt.xyz/itm/ec43f675-e100-4c6c-8da1-ee605b0cb502/sold, https://alt.xyz/itm/92668ada-1b4b-4c5c-8190-d2aebd6c4cb1/sold, https://alt.xyz/itm/19095e22-55b9-4f4e-b0c0-b6350c640e5e/sold
+`champions-festival-star-promo-sm231` · checked 2026-12-25 · https://alt.xyz/itm/ec43f675-e100-4c6c-8da1-ee605b0cb502/sold, https://alt.xyz/itm/92668ada-1b4b-4c5c-8190-d2aebd6c4cb1/sold, https://alt.xyz/itm/19095e22-55b9-4f4e-b0c0-b6350c640e5e/sold, https://alt.xyz/itm/c6e27ec8-2271-40d7-9ca0-8e5fd8665d21/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $2,760
-- **PSA 9**: 2 sales, newest 2026-12-20 at $1,525
+- **PSA 10**: 6 sales, newest 2026-11-15 at $2,760
+- **PSA 9**: 1 sale, newest 2025-07-17 at $260
 - **PSA 8**: 1 sale, newest 2026-12-20 at $372
-- **BGS 7.5**: 1 sale, newest 2026-10-20 at $164
 
 ## 2019 Pokémon Stars Collection Set A Traditional Chinese Umbreon Gx #176
 `umbreon-gx-stars-collection-set-a-traditional-chinese-176` · checked 2026-12-24 · https://alt.xyz/itm/ed4d28e0-4176-4ded-86a5-0871461a8f4c/sold

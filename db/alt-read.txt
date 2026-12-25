@@ -14685,3 +14685,5 @@ psyduck-star-promo-holo-sm199 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (la
 gengar-mimikyu-gx-team-up-53 | ONEREAD-DONE | 2026-12-25 | replaced 80 sales (last 12 months + Alt's span per grade) with 263 from Alt; pop 40 grades
 charizard-team-up-reverse-holo-14 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 30 grades
 detective-pikachu-star-promo-sm190 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 233 from Alt; pop 36 grades
+fa-tyranitar-gx-hyp-indonesian-hidden-shadow-214 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 1 grades
+champions-festival-star-promo-sm231 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
