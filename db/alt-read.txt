@@ -14557,3 +14557,5 @@ buzzwole-ultra-62 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months
 eevee-gx-japanese-starter-set-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 13 grades
 beldum-ultra-190 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
 sceptile-gx-japanese-enhanced-expansion-pack-fairy-rise-51 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 14 grades
+kyogre-japanese-sky-splitting-charisma-32 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 11 grades
+gyarados-japanese-dragon-storm-16 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades

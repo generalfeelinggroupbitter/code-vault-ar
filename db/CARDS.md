@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601406 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601486 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122842,9 +122842,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $120
 
 ## 2018 Pokémon Dragon Storm Japanese Gyarados #16
-`gyarados-japanese-dragon-storm-16` · checked 2026-12-24 · https://alt.xyz/itm/9ffb66e3-3593-4001-b828-275309cffa94/sold
+`gyarados-japanese-dragon-storm-16` · checked 2026-12-25 · https://alt.xyz/itm/9ffb66e3-3593-4001-b828-275309cffa94/sold, https://alt.xyz/itm/f58aa580-da1f-4810-962a-4f81a93e3c89/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $70
+- **PSA 10**: 14 sales, newest 2026-12-20 at $70
+- **PSA 9**: 8 sales, newest 2026-10-04 at $20
+- **PSA 8**: 1 sale, newest 2026-09-20 at $12
+- **CGC 10**: 8 sales, newest 2026-12-08 at $40
+- **CGC 9**: 4 sales, newest 2026-05-28 at $10
+- **CGC 8.5**: 1 sale, newest 2026-04-28 at $10
+- **CGC Pristine 10**: 8 sales, newest 2026-10-16 at $65
 
 ## 2018 Pokémon Dragon Storm Japanese Holo Charizard #3
 `charizard-japanese-dragon-storm-holo-3` · checked 2026-12-25 · https://alt.xyz/itm/25e584fc-afbd-4dcf-b702-b54b7f1e11da/sold, https://alt.xyz/itm/51b95056-fee6-468e-9833-12f875190b90/sold
@@ -128554,9 +128560,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-02 at $60
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Kyogre #032
-`kyogre-japanese-sky-splitting-charisma-32` · checked 2026-12-24 · https://alt.xyz/itm/4241a641-bb25-4c86-ad56-2237dc427ecd/sold
+`kyogre-japanese-sky-splitting-charisma-32` · checked 2026-12-25 · https://alt.xyz/itm/4241a641-bb25-4c86-ad56-2237dc427ecd/sold, https://alt.xyz/itm/80dc3b1e-9359-4acd-8434-0c97aa6d14aa/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-12 at $100
+- **PSA 10**: 16 sales, newest 2026-12-21 at $41
+- **PSA 9**: 3 sales, newest 2024-12-18 at $6
+- **PSA 8**: 1 sale, newest 2024-06-19 at $20
+- **CGC 10**: 15 sales, newest 2026-11-21 at $24
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $30
+- **CGC 9**: 2 sales, newest 2026-11-01 at $15
+- **CGC 8.5**: 1 sale, newest 2026-05-17 at $9
+- **CGC Pristine 10**: 7 sales, newest 2026-10-14 at $70
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Latias #066
 `latias-japanese-sky-splitting-charisma-66` · checked 2026-12-25 · https://alt.xyz/itm/2f817de3-6864-4704-b250-c9b4ff82bcdb/sold, https://alt.xyz/itm/a1a3a42c-b68f-4116-b561-882e2b78faec/sold
