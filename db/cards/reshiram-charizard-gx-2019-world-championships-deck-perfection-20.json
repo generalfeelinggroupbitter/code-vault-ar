@@ -16,10 +16,16 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-23",
+   "d": "2026-12-24",
    "g": "PSA 10",
-   "usd": 178,
+   "usd": 240,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-12-23",
@@ -28,9 +34,27 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-23",
+   "g": "PSA 10",
+   "usd": 178,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 9",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-03",
    "g": "PSA 10",
    "usd": 275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 2",
+   "usd": 28,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -54,19 +78,25 @@
   {
    "d": "2026-10-18",
    "g": "PSA 10",
-   "usd": 233,
-   "v": "Alt-reported eBay (auction)"
+   "usd": 264,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-18",
    "g": "PSA 10",
-   "usd": 264,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+   "usd": 233,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-17",
    "g": "PSA 10",
    "usd": 245,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 1",
+   "usd": 84,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -90,25 +120,49 @@
   {
    "d": "2026-09-29",
    "g": "PSA 10",
-   "usd": 239,
+   "usd": 248,
    "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-29",
    "g": "PSA 10",
-   "usd": 248,
+   "usd": 239,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-28",
-   "g": "PSA 10",
-   "usd": 248,
+   "d": "2026-08-20",
+   "g": "PSA 5",
+   "usd": 30,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-28",
-   "g": "PSA 10",
-   "usd": 250,
+   "d": "2026-07-08",
+   "g": "PSA 8",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 9",
+   "usd": 110,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 7",
+   "usd": 33,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-26",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-10-22",
+   "g": "PSA 8",
+   "usd": 48,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -116,8 +170,51 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/05ca3136-3536-4def-93a7-f133d42cd4dc/sold"
+  "https://alt.xyz/itm/05ca3136-3536-4def-93a7-f133d42cd4dc/sold",
+  "https://alt.xyz/itm/da23f786-e1c7-450c-bd49-a024f3653bf1/sold"
  ],
  "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   210
+  ],
+  [
+   "PSA 9",
+   120
+  ],
+  [
+   "PSA 8",
+   20
+  ],
+  [
+   "PSA 7",
+   4
+  ],
+  [
+   "PSA 6",
+   10
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ]
+ ]
 }

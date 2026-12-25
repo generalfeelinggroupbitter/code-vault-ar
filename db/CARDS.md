@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 633864 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 633920 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129667,9 +129667,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-05 at $175
 
 ## 2019 Pokémon 2019 World Championships Deck: Perfection Reshiram Charizard Gx #20
-`reshiram-charizard-gx-2019-world-championships-deck-perfection-20` · checked 2026-12-24 · https://alt.xyz/itm/05ca3136-3536-4def-93a7-f133d42cd4dc/sold
+`reshiram-charizard-gx-2019-world-championships-deck-perfection-20` · checked 2026-12-25 · https://alt.xyz/itm/05ca3136-3536-4def-93a7-f133d42cd4dc/sold, https://alt.xyz/itm/da23f786-e1c7-450c-bd49-a024f3653bf1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $178
+- **PSA 10**: 16 sales, newest 2026-12-24 at $240
+- **PSA 9**: 3 sales, newest 2026-12-06 at $56
+- **PSA 8**: 2 sales, newest 2026-07-08 at $67
+- **PSA 7**: 1 sale, newest 2026-05-10 at $33
+- **PSA 5**: 1 sale, newest 2026-08-20 at $30
+- **PSA 2**: 1 sale, newest 2026-10-30 at $28
+- **PSA 1**: 1 sale, newest 2026-10-17 at $84
 
 ## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Mew #76
 `mew-2019-world-championships-deck-pikarom-judge-76` · checked 2026-12-25 · https://alt.xyz/itm/f9a66b5f-2c5d-4c38-bf9f-a8aa615d569e/sold, https://alt.xyz/itm/a1cf9a55-8e9d-442e-a986-4e06c62975c6/sold
@@ -137812,9 +137818,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-02 at $225
 
 ## 2019 Pokémon Unbroken Bonds Venomoth Gx #193
-`venomoth-gx-unbroken-bonds-193` · checked 2026-12-24 · https://alt.xyz/itm/b2ae1921-b938-42ba-b5f9-ec118df59ec3/sold
+`venomoth-gx-unbroken-bonds-193` · checked 2026-12-25 · https://alt.xyz/itm/b2ae1921-b938-42ba-b5f9-ec118df59ec3/sold, https://alt.xyz/itm/749a62c8-7b21-4b59-a2b5-d5a21237a0bc/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-16 at $215
+- **PSA 10**: 16 sales, newest 2026-12-16 at $215
+- **PSA 9**: 15 sales, newest 2026-09-20 at $30
+- **PSA 8**: 2 sales, newest 2026-09-24 at $18
+- **PSA 7**: 2 sales, newest 2026-05-12 at $6
+- **CGC 10**: 7 sales, newest 2026-12-10 at $52
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $11
+- **CGC 9**: 3 sales, newest 2026-08-22 at $16
+- **CGC 8**: 2 sales, newest 2026-10-22 at $12
+- **BGS 9.5**: 1 sale, newest 2022-03-10 at $33
+- **CGC Authentic**: 1 sale, newest 2025-11-23 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-11-28 at $80
+- **TAG 10**: 1 sale, newest 2026-03-12 at $19
 
 ## 2019 Pokémon Unified Minds Psyduck/Slowpoke Gx #217
 `psyduck-slowpoke-gx-unified-minds-217` · checked 2026-12-25 · https://alt.xyz/itm/b06aff08-1197-4c2c-8831-c591dd237f13/sold, https://alt.xyz/itm/69d77135-fae1-4a50-9561-357b20d85d43/sold
