@@ -14380,3 +14380,5 @@ lady-japanese-forbidden-light-sm6-holo-100 | ONEREAD-DONE | 2026-12-25 | replace
 zeraora-gx-lost-thunder-86 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
 shiftry-gx-celestial-storm-169 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 15 grades
 lugia-japanese-gx-starter-deck-purchase-campaign-237 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 22 grades
+mr-mime-gx-celestial-storm-56 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades
+banette-gx-celestial-storm-66 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 21 grades

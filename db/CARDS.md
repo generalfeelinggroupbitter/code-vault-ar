@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594132 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594211 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123614,9 +123614,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2021-05-31 at $44
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Banette Gx #66
-`banette-gx-celestial-storm-66` · checked 2026-12-24 · https://alt.xyz/itm/47444179-93ac-41f6-a612-782639699b92/sold
+`banette-gx-celestial-storm-66` · checked 2026-12-25 · https://alt.xyz/itm/47444179-93ac-41f6-a612-782639699b92/sold, https://alt.xyz/itm/9a3099f2-0af1-455c-b5df-09c9ec972867/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $275
+- **PSA 10**: 15 sales, newest 2026-10-17 at $275
+- **PSA 9**: 4 sales, newest 2024-02-22 at $11
+- **PSA 8**: 3 sales, newest 2023-09-03 at $8
+- **CGC 10**: 3 sales, newest 2026-01-03 at $25
+- **CGC 9**: 3 sales, newest 2026-10-31 at $15
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $18
+- **CGC 8**: 2 sales, newest 2026-06-01 at $9
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $7
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Electrode Gx #155
 `electrode-gx-celestial-storm-155` · checked 2026-12-25 · https://alt.xyz/itm/18bea985-8513-4c47-a97f-533904fa5ff5/sold, https://alt.xyz/itm/e7499931-008b-4863-822d-604c4f3b611b/sold
@@ -123667,9 +123674,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-02-07 at $75
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Mr. Mime Gx #56
-`mr-mime-gx-celestial-storm-56` · checked 2026-12-24 · https://alt.xyz/itm/e3793763-a640-4260-b322-a8ec897d932c/sold
+`mr-mime-gx-celestial-storm-56` · checked 2026-12-25 · https://alt.xyz/itm/e3793763-a640-4260-b322-a8ec897d932c/sold, https://alt.xyz/itm/f1155bb7-268f-408e-865a-500f4b10df2f/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-21 at $150
+- **PSA 10**: 15 sales, newest 2026-12-21 at $150
+- **PSA 9**: 15 sales, newest 2026-07-16 at $27
+- **PSA 8**: 5 sales, newest 2026-06-09 at $19
+- **PSA 7**: 2 sales, newest 2026-08-10 at $29
+- **PSA 6**: 3 sales, newest 2026-12-06 at $18
+- **PSA 2**: 1 sale, newest 2026-06-24 at $17
+- **CGC 10**: 2 sales, newest 2026-05-24 at $23
+- **CGC 9**: 5 sales, newest 2026-11-08 at $16
+- **CGC 8**: 1 sale, newest 2026-05-10 at $7
+- **CGC 7**: 1 sale, newest 2026-09-27 at $6
+- **BGS 9**: 1 sale, newest 2023-03-19 at $14
+- **CGC 7.5**: 3 sales, newest 2026-03-08 at $10
+- **CGC Authentic**: 1 sale, newest 2026-08-14 at $5
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Rainbow Energy #183
 `rainbow-energy-celestial-storm-183` · checked 2026-12-24 · https://alt.xyz/itm/29e74cb9-1e6d-4a79-88cd-f9e6db89ac0a/sold
