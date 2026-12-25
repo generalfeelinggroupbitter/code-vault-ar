@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 637216 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637301 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132924,9 +132924,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-02-07 at $90
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Silvally Gx #262
-`silvally-gx-cosmic-eclipse-262` · checked 2026-12-24 · https://alt.xyz/itm/d3124671-00b4-45a4-8203-ec16f3e567ad/sold
+`silvally-gx-cosmic-eclipse-262` · checked 2026-12-25 · https://alt.xyz/itm/d3124671-00b4-45a4-8203-ec16f3e567ad/sold, https://alt.xyz/itm/9a744995-0a1b-4a8d-9274-f4e498973666/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $204
+- **PSA 9**: 16 sales, newest 2026-11-15 at $51
+- **PSA 8**: 7 sales, newest 2026-08-27 at $38
+- **PSA 7**: 1 sale, newest 2026-12-09 at $21
+- **PSA 6**: 1 sale, newest 2026-07-02 at $26
+- **CGC 10**: 8 sales, newest 2026-11-12 at $55
+- **CGC 9**: 4 sales, newest 2026-05-07 at $18
+- **CGC 8**: 1 sale, newest 2024-07-02 at $15
+- **BGS 9.5**: 1 sale, newest 2024-05-14 at $16
+- **CGC Authentic**: 2 sales, newest 2026-07-30 at $17
+- **SGC 9.5**: 1 sale, newest 2026-08-05 at $25
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Steelix #247
 `steelix-cosmic-eclipse-247` · checked 2026-12-25 · https://alt.xyz/itm/147bcc2a-8d25-4d48-88f7-b3e77a07827e/sold, https://alt.xyz/itm/11c5e770-a9d6-4701-98e2-91ea55001bd4/sold
@@ -133736,9 +133746,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-14 at $235
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Alolan Raichu Gx/Raichu #56
-`alolan-raichu-gx-raichu-japanese-gg-end-56` · checked 2026-12-24 · https://alt.xyz/itm/9ae5c43a-36b2-4442-94bb-d85d04b2024e/sold
+`alolan-raichu-gx-raichu-japanese-gg-end-56` · checked 2026-12-25 · https://alt.xyz/itm/9ae5c43a-36b2-4442-94bb-d85d04b2024e/sold, https://alt.xyz/itm/30f3a635-cc78-4674-a7da-ba4bef1f5bf2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $250
+- **PSA 10**: 16 sales, newest 2026-11-13 at $250
+- **PSA 9**: 16 sales, newest 2026-12-20 at $40
+- **PSA 8**: 5 sales, newest 2024-09-02 at $15
+- **CGC 10**: 2 sales, newest 2026-04-19 at $46
+- **CGC 9.5**: 2 sales, newest 2026-09-13 at $40
+- **CGC 9**: 1 sale, newest 2025-04-09 at $23
+- **CGC 8.5**: 1 sale, newest 2025-10-05 at $17
+- **CGC 8**: 1 sale, newest 2025-06-03 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $160
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Alolan Raichu Gx/Raichu #64
 `alolan-raichu-gx-raichu-japanese-gg-end-64` · checked 2026-12-25 · https://alt.xyz/itm/9a674672-ab79-4bb5-bca9-12dbeb8a1115/sold, https://alt.xyz/itm/b39ae70f-c65d-4f77-a00f-b476a9d8d6f7/sold
