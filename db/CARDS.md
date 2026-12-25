@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587112 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587209 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123447,11 +123447,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-29 at $100
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Secret Rare Articuno Gx #171
-`articuno-gx-celestial-storm-171` · checked 2026-12-24 · https://alt.xyz/itm/d4cc90be-1c63-4006-bbf2-5df76cf7d409/sold
+`articuno-gx-celestial-storm-171` · checked 2026-12-25 · https://alt.xyz/itm/d4cc90be-1c63-4006-bbf2-5df76cf7d409/sold, https://alt.xyz/itm/fcb2bcf1-fc25-4a47-b883-82677a739f37/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $575
-- **PSA 9**: 5 sales, newest 2026-11-13 at $100
-- **PSA 8**: 1 sale, newest 2026-10-12 at $115
+- **PSA 9**: 15 sales, newest 2026-11-13 at $100
+- **PSA 8**: 15 sales, newest 2026-10-12 at $115
+- **PSA 7**: 2 sales, newest 2026-06-04 at $51
+- **PSA 4**: 1 sale, newest 2021-09-27 at $13
+- **PSA 3**: 1 sale, newest 2023-11-13 at $13
+- **CGC 10**: 3 sales, newest 2026-04-12 at $220
+- **CGC 9.5**: 3 sales, newest 2026-07-07 at $72
+- **CGC 9**: 2 sales, newest 2026-03-09 at $47
+- **CGC 8.5**: 1 sale, newest 2024-01-17 at $11
+- **BGS 10**: 2 sales, newest 2025-10-12 at $265
+- **BGS 9.5**: 2 sales, newest 2025-12-08 at $70
+- **CGC Pristine 10**: 1 sale, newest 2024-03-27 at $125
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Secret Rare Blaziken Gx #170
 `blaziken-gx-celestial-storm-170` · checked 2026-12-25 · https://alt.xyz/itm/59590aa8-47d8-4de0-a168-5cfaa88a74ac/sold, https://alt.xyz/itm/ad566695-d0fb-4742-a3c1-99d80fffb2c6/sold
@@ -126846,11 +126856,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3.5**: 1 sale, newest 2026-04-17 at $23
 
 ## 2018 Ultra Prism English Holo Lunala #62
-`lunala-ultra-prism-holo-62` · checked 2026-12-24 · https://alt.xyz/itm/e75f6f27-3b67-4541-83cf-f6b467ead988/sold
+`lunala-ultra-prism-holo-62` · checked 2026-12-25 · https://alt.xyz/itm/e75f6f27-3b67-4541-83cf-f6b467ead988/sold, https://alt.xyz/itm/13642644-d752-46bb-adcc-b93a6c995897/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $900
-- **PSA 9**: 5 sales, newest 2026-12-20 at $140
-- **CGC 10**: 1 sale, newest 2026-11-08 at $228
+- **PSA 10**: 16 sales, newest 2026-12-19 at $800
+- **PSA 9**: 14 sales, newest 2026-12-20 at $140
+- **PSA 8**: 8 sales, newest 2026-09-30 at $20
+- **PSA 7**: 1 sale, newest 2026-10-11 at $40
+- **CGC 10**: 8 sales, newest 2026-11-08 at $228
+- **CGC 9.5**: 3 sales, newest 2025-08-01 at $10
+- **CGC 9**: 3 sales, newest 2026-08-02 at $8
+- **CGC 8.5**: 4 sales, newest 2026-12-13 at $13
+- **BGS 9**: 1 sale, newest 2021-07-02 at $25
+- **CGC 6.5**: 1 sale, newest 2026-11-30 at $5
+- **CGC Pristine 10**: 3 sales, newest 2025-07-20 at $110
 
 ## 2018 Ultra Prism English Solgaleo Gx #173
 `solgaleo-gx-ultra-prism-173` · checked 2026-12-24 · https://alt.xyz/itm/ef591ed5-34ff-463e-a632-4cd3bfc78d26/sold

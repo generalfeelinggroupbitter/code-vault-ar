@@ -14219,3 +14219,5 @@ reshiram-gx-dragon-majesty-11 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (l
 salamence-gx-dragon-majesty-73 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 28 grades
 eevee-japanese-promo-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 14 grades
 arceus-japanese-strength-expansion-pack-ultra-force-37 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 13 grades
+articuno-gx-celestial-storm-171 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 27 grades
+lunala-ultra-prism-holo-62 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 20 grades
