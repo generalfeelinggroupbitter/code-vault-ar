@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627798 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627897 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129583,9 +129583,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-23 at $319
 
 ## 2019 Miracle Twin - Sm11 Japanese Psyduck/Slowpoke Gx #107
-`psyduck-slowpoke-gx-japanese-miracle-twin-sm11-107` · checked 2026-12-24 · https://alt.xyz/itm/2ac2f369-4271-4b4e-80ce-78e8b775d786/sold
+`psyduck-slowpoke-gx-japanese-miracle-twin-sm11-107` · checked 2026-12-25 · https://alt.xyz/itm/2ac2f369-4271-4b4e-80ce-78e8b775d786/sold, https://alt.xyz/itm/264e7dcd-daad-4100-ad4e-e35efc5be06b/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $330
+- **PSA 10**: 16 sales, newest 2026-12-20 at $330
+- **PSA 9**: 16 sales, newest 2026-07-19 at $152
+- **PSA 8**: 4 sales, newest 2026-08-02 at $153
+- **CGC 10**: 1 sale, newest 2025-09-08 at $195
+- **CGC 9**: 2 sales, newest 2026-07-05 at $99
+- **CGC Pristine 10**: 1 sale, newest 2026-10-12 at $464
 
 ## 2019 Panini Certified Pokémon Sun and Moon Champion's League 2019 Tournament 8 Play Point Prize Sylveon Gx #323SMP
 `sylveon-gx-panini-certified-323` · checked 2026-12-24 · https://alt.xyz/itm/11c11a84-d1da-49c2-97dd-00592afe49d7/sold
@@ -132811,9 +132816,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-11-29 at $145
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Ditto #17
-`ditto-detective-pikachu-holo-17` · checked 2026-12-24 · https://alt.xyz/itm/0731dedb-fdb1-40ab-af57-ae059fb3bf6c/sold
+`ditto-detective-pikachu-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/0731dedb-fdb1-40ab-af57-ae059fb3bf6c/sold, https://alt.xyz/itm/480fb95e-bd62-461d-ba6d-5056b7aca78c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-22 at $370
+- **PSA 10**: 16 sales, newest 2026-12-22 at $370
+- **PSA 9**: 14 sales, newest 2026-12-13 at $30
+- **PSA 8**: 16 sales, newest 2026-10-06 at $23
+- **PSA 7**: 3 sales, newest 2026-12-05 at $11
+- **PSA 6**: 1 sale, newest 2026-03-11 at $15
+- **CGC 10**: 1 sale, newest 2025-01-01 at $40
+- **CGC 9.5**: 1 sale, newest 2026-12-20 at $16
+- **CGC 9**: 9 sales, newest 2026-08-29 at $19
+- **CGC 8**: 2 sales, newest 2026-12-06 at $11
+- **BGS 9.5**: 1 sale, newest 2021-12-01 at $30
+- **CGC Authentic**: 2 sales, newest 2026-03-29 at $6
+- **PSA 8.5**: 1 sale, newest 2022-04-07 at $8
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Greninja #9
 `greninja-detective-pikachu-holo-9` · checked 2026-12-25 · https://alt.xyz/itm/8fc164ee-4175-498f-98dc-0e60308b4f20/sold, https://alt.xyz/itm/8084c18b-b9f2-4d5a-bc1e-cf8ebccb4391/sold

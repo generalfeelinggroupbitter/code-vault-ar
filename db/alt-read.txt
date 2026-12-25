@@ -14933,3 +14933,5 @@ honchkrow-gx-unbroken-bonds-202 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (
 cubone-hidden-fates-reverse-holo-37 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 12 grades
 whimsicott-gx-unbroken-bonds-226 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades
 gardevoir-sylveon-gx-unbroken-bonds-130 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 36 grades
+psyduck-slowpoke-gx-japanese-miracle-twin-sm11-107 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 14 grades
+ditto-detective-pikachu-holo-17 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
