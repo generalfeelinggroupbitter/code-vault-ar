@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598052 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598097 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126643,12 +126643,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-09-06 at $71
 
 ## 2018 Pokémon Sun and Moon Super-Burst Impact Japanese Tyranitar Gx #099
-`tyranitar-gx-japanese-super-burst-impact-99` · checked 2026-12-24 · https://alt.xyz/itm/bd41e7f8-1374-466c-9440-bdaad94c2361/sold
+`tyranitar-gx-japanese-super-burst-impact-99` · checked 2026-12-25 · https://alt.xyz/itm/bd41e7f8-1374-466c-9440-bdaad94c2361/sold, https://alt.xyz/itm/7e95da0c-0f34-4e8b-add3-73e3256da7e9/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-21 at $122
-- **PSA 9**: 1 sale, newest 2026-11-01 at $82
-- **CGC 10**: 1 sale, newest 2026-11-17 at $50
-- **CGC 9**: 1 sale, newest 2026-09-30 at $55
+- **PSA 10**: 16 sales, newest 2026-12-21 at $122
+- **PSA 9**: 16 sales, newest 2026-11-01 at $82
+- **PSA 8**: 4 sales, newest 2025-10-05 at $31
+- **CGC 10**: 5 sales, newest 2026-11-17 at $50
+- **CGC 9.5**: 6 sales, newest 2026-11-15 at $18
+- **CGC 9**: 3 sales, newest 2026-09-30 at $55
+- **CGC 8**: 1 sale, newest 2024-03-31 at $10
+- **CGC Authentic**: 1 sale, newest 2026-03-03 at $24
+- **CGC Pristine 10**: 3 sales, newest 2026-03-22 at $50
 
 ## 2018 Pokémon Sun and Moon Super-Burst Impact Japanese Umbreon #58
 `umbreon-japanese-super-burst-impact-58` · checked 2026-12-24 · https://alt.xyz/itm/fab447ab-0e3b-4a5b-8755-54704499264b/sold
