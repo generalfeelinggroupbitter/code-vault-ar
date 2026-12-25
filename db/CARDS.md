@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600432 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600463 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124897,9 +124897,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-02-20 at $9
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Sylveon #61
-`sylveon-japanese-forbidden-light-61` · checked 2026-12-24 · https://alt.xyz/itm/8fa7e236-e741-457e-be00-39d11f270642/sold
+`sylveon-japanese-forbidden-light-61` · checked 2026-12-25 · https://alt.xyz/itm/8fa7e236-e741-457e-be00-39d11f270642/sold, https://alt.xyz/itm/6ba88f65-68a9-4442-960b-7cd0b031069a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $120
+- **PSA 10**: 10 sales, newest 2026-11-27 at $120
+- **PSA 9**: 3 sales, newest 2026-05-20 at $75
+- **PSA 8**: 1 sale, newest 2026-04-12 at $16
+- **PSA 6**: 1 sale, newest 2026-03-26 at $8
+- **CGC 10**: 2 sales, newest 2026-02-08 at $10
+- **CGC 9**: 5 sales, newest 2026-12-20 at $6
+- **BGS 9.5**: 1 sale, newest 2026-12-13 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $55
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Volcanion #27
 `volcanion-japanese-forbidden-light-27` · checked 2026-12-25 · https://alt.xyz/itm/2dc6552b-763c-4216-a891-18d359a02b24/sold, https://alt.xyz/itm/e07826e3-f552-4a2f-86b7-1d3921e95571/sold
@@ -128748,9 +128755,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-23 at $63
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Zorua #69
-`zorua-ultra-69` · checked 2026-12-24 · https://alt.xyz/itm/e2574c6f-d4b4-4f70-a772-b9744d51980b/sold, https://alt.xyz/itm/fbac82d0-2080-4148-ac70-23a1c6e0416c/sold
+`zorua-ultra-69` · checked 2026-12-25 · https://alt.xyz/itm/e2574c6f-d4b4-4f70-a772-b9744d51980b/sold, https://alt.xyz/itm/fbac82d0-2080-4148-ac70-23a1c6e0416c/sold, https://alt.xyz/itm/93438dc6-8657-4654-bb6e-454a8640c02f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-15 at $80
+- **PSA 10**: 9 sales, newest 2026-11-17 at $120
+- **PSA 8**: 1 sale, newest 2025-08-27 at $27
+- **CGC 9**: 1 sale, newest 2026-04-05 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-02-11 at $21
 
 ## 2018 Ultra Pokémon Gx Shiny Ralts #194
 `ralts-ultra-194` · checked 2026-12-24 · https://alt.xyz/itm/f6e6bc6d-88b9-4c3c-a836-b34033e093ee/sold
