@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594211 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594312 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126300,13 +126300,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-17 at $58
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Whitney #101
-`whitney-japanese-super-burst-impact-101` · checked 2026-12-24 · https://alt.xyz/itm/ce9cbe2a-9805-48b4-8b65-1c90921e329b/sold
+`whitney-japanese-super-burst-impact-101` · checked 2026-12-25 · https://alt.xyz/itm/ce9cbe2a-9805-48b4-8b65-1c90921e329b/sold, https://alt.xyz/itm/f01cd20e-bb5d-4831-ac35-b0613f90dc5d/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-17 at $258
-- **PSA 9**: 1 sale, newest 2026-10-04 at $87
-- **CGC 10**: 1 sale, newest 2026-12-05 at $135
+- **PSA 10**: 14 sales, newest 2026-12-17 at $299
+- **PSA 9**: 14 sales, newest 2026-11-27 at $41
+- **PSA 8**: 3 sales, newest 2024-06-28 at $70
+- **PSA 5**: 1 sale, newest 2025-07-26 at $35
+- **CGC 10**: 6 sales, newest 2026-12-05 at $135
 - **CGC 9.5**: 1 sale, newest 2026-11-25 at $74
-- **CGC 9**: 1 sale, newest 2026-11-17 at $75
+- **CGC 9**: 2 sales, newest 2026-11-17 at $75
+- **BGS 10**: 2 sales, newest 2025-07-14 at $228
+- **BGS 9.5**: 7 sales, newest 2026-05-06 at $56
+- **BGS 9**: 2 sales, newest 2024-09-15 at $32
+- **BGS Black Label 10**: 1 sale, newest 2026-08-24 at $4,600
+- **CGC Pristine 10**: 6 sales, newest 2026-09-06 at $71
 
 ## 2018 Pokémon Sun and Moon Super-Burst Impact Japanese Tyranitar Gx #099
 `tyranitar-gx-japanese-super-burst-impact-99` · checked 2026-12-24 · https://alt.xyz/itm/bd41e7f8-1374-466c-9440-bdaad94c2361/sold
@@ -127592,12 +127599,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-09 at $90
 
 ## 2018 Tag Bolt - Sm9 Japanese Latias/Latios Gx #104
-`latias-latios-gx-japanese-tag-bolt-sm9-104` · checked 2026-12-24 · https://alt.xyz/itm/c9202661-6990-4e44-b9e5-a468cf54e694/sold
+`latias-latios-gx-japanese-tag-bolt-sm9-104` · checked 2026-12-25 · https://alt.xyz/itm/c9202661-6990-4e44-b9e5-a468cf54e694/sold, https://alt.xyz/itm/fe0c3b32-5637-4f1b-a0b7-9a1a7df56c87/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-07 at $223
-- **PSA 9**: 2 sales, newest 2026-12-13 at $51
-- **PSA 8**: 1 sale, newest 2026-09-26 at $59
-- **CGC 10**: 3 sales, newest 2026-12-20 at $53
+- **PSA 10**: 16 sales, newest 2026-12-07 at $223
+- **PSA 9**: 15 sales, newest 2026-12-23 at $55
+- **PSA 8**: 10 sales, newest 2026-09-26 at $59
+- **CGC 10**: 13 sales, newest 2026-12-20 at $53
+- **CGC 9.5**: 1 sale, newest 2026-08-01 at $70
+- **CGC 9**: 1 sale, newest 2025-05-03 at $26
+- **BGS 9.5**: 2 sales, newest 2026-03-06 at $51
+- **CGC Pristine 10**: 9 sales, newest 2026-12-11 at $156
 
 ## 2018 Thunderclap Spark - Sm7a Japanese Holo Ditto #43
 `ditto-japanese-thunderclap-spark-sm7a-holo-43` · checked 2026-12-24 · https://alt.xyz/itm/20b47d35-52d9-4a3e-ab43-fde5fa96d338/sold

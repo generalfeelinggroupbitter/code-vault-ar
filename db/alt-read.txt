@@ -14382,3 +14382,5 @@ shiftry-gx-celestial-storm-169 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (l
 lugia-japanese-gx-starter-deck-purchase-campaign-237 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 22 grades
 mr-mime-gx-celestial-storm-56 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades
 banette-gx-celestial-storm-66 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 21 grades
+latias-latios-gx-japanese-tag-bolt-sm9-104 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 20 grades
+whitney-japanese-super-burst-impact-101 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 21 grades
