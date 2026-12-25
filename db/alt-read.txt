@@ -14362,3 +14362,5 @@ eevee-snorlax-gx-japanese-tag-bolt-106 | ONEREAD-DONE | 2026-12-25 | replaced 19
 pheromosa-gx-ultra-158 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 16 grades
 lysandre-japanese-forbidden-light-89 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades
 venusaur-ultra-shiny-gx-reverse-holo-3 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 11 grades
+quagsire-ultra-24 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 8 grades
+greninja-gx-japanese-forbidden-light-95 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades

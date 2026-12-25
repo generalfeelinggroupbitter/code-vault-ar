@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593338 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593390 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124429,9 +124429,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-03 at $120
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Greninja Gx #95
-`greninja-gx-japanese-forbidden-light-95` · checked 2026-12-24 · https://alt.xyz/itm/caf3f364-fb48-4e2f-a23d-e16eb76aa08e/sold
+`greninja-gx-japanese-forbidden-light-95` · checked 2026-12-25 · https://alt.xyz/itm/caf3f364-fb48-4e2f-a23d-e16eb76aa08e/sold, https://alt.xyz/itm/a0283e2f-c337-43cf-bd64-231130b01cf0/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $143
+- **PSA 10**: 16 sales, newest 2026-12-13 at $143
+- **PSA 9**: 10 sales, newest 2026-10-07 at $34
+- **PSA 8**: 2 sales, newest 2026-11-18 at $21
+- **PSA 7**: 1 sale, newest 2024-01-21 at $15
+- **CGC 8.5**: 1 sale, newest 2025-09-10 at $30
+- **CGC 8**: 1 sale, newest 2026-01-24 at $28
+- **BGS 10**: 2 sales, newest 2025-09-17 at $140
+- **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $72
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Lysandre #89
 `lysandre-japanese-forbidden-light-89` · checked 2026-12-25 · https://alt.xyz/itm/56fe8b20-0821-4935-be9a-376941b32754/sold, https://alt.xyz/itm/383249ed-1eb8-4cab-99dc-4651edff2cba/sold
@@ -127650,11 +127657,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-13 at $160
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Quagsire #24
-`quagsire-ultra-24` · checked 2026-12-24 · https://alt.xyz/itm/39e959ab-6b10-45c6-b47f-9c9ce37029ea/sold
+`quagsire-ultra-24` · checked 2026-12-25 · https://alt.xyz/itm/39e959ab-6b10-45c6-b47f-9c9ce37029ea/sold, https://alt.xyz/itm/31c984ea-9497-49bf-aae0-979931c50449/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $325
-- **PSA 9**: 1 sale, newest 2026-11-04 at $85
-- **CGC 10**: 1 sale, newest 2026-12-10 at $58
+- **PSA 10**: 16 sales, newest 2026-11-29 at $325
+- **PSA 9**: 4 sales, newest 2026-11-04 at $85
+- **CGC 10**: 4 sales, newest 2026-12-10 at $58
+- **CGC 9.5**: 1 sale, newest 2026-09-27 at $19
+- **CGC 9**: 1 sale, newest 2025-03-09 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-10-21 at $145
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Raikou #34
 `raikou-ultra-34` · checked 2026-12-24 · https://alt.xyz/itm/5a47f581-def2-42c4-9d10-9d38bd188950/sold
