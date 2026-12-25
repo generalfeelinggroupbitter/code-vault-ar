@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595728 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595842 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126695,10 +126695,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-28 at $80
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Gyarados #028
-`gyarados-japanese-tag-bolt-holo-28` · checked 2026-12-24 · https://alt.xyz/itm/de3a4a7a-529a-4c9f-bb4c-24d5702d4b4f/sold
+`gyarados-japanese-tag-bolt-holo-28` · checked 2026-12-25 · https://alt.xyz/itm/de3a4a7a-529a-4c9f-bb4c-24d5702d4b4f/sold, https://alt.xyz/itm/779748ae-664b-42ee-a995-80283606e411/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $76
-- **CGC 10**: 1 sale, newest 2026-11-27 at $50
+- **PSA 10**: 12 sales, newest 2026-12-22 at $76
+- **PSA 9**: 16 sales, newest 2026-12-02 at $25
+- **PSA 8**: 2 sales, newest 2026-11-19 at $16
+- **CGC 10**: 15 sales, newest 2026-11-27 at $50
+- **CGC 9.5**: 8 sales, newest 2026-08-22 at $2
+- **CGC 9**: 7 sales, newest 2026-10-13 at $13
+- **CGC 8.5**: 1 sale, newest 2025-11-16 at $10
+- **CGC 8**: 1 sale, newest 2026-08-01 at $14
+- **CGC 7**: 2 sales, newest 2026-04-19 at $6
+- **BGS 10**: 2 sales, newest 2024-05-02 at $16
+- **BGS 9.5**: 2 sales, newest 2025-08-25 at $15
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-26 at $42
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Moltres #018
 `moltres-japanese-tag-bolt-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/2dca5842-264a-4a21-a57d-b7805d9b35a5/sold
@@ -127014,9 +127025,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-13 at $10
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Dusk Mane Necrozma Gx #90
-`dusk-mane-necrozma-gx-ultra-prism-90` · checked 2026-12-24 · https://alt.xyz/itm/07b565b9-c28f-4ea0-b595-234bf7272c3a/sold
+`dusk-mane-necrozma-gx-ultra-prism-90` · checked 2026-12-25 · https://alt.xyz/itm/07b565b9-c28f-4ea0-b595-234bf7272c3a/sold, https://alt.xyz/itm/57001da6-e4eb-491a-bb3a-e58166a94361/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-01 at $178
+- **PSA 10**: 14 sales, newest 2026-11-01 at $178
+- **PSA 9**: 15 sales, newest 2026-11-04 at $35
+- **PSA 8**: 7 sales, newest 2026-04-07 at $14
+- **PSA 6**: 1 sale, newest 2022-10-14 at $10
+- **CGC 10**: 3 sales, newest 2026-06-28 at $20
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $16
+- **CGC 9**: 2 sales, newest 2026-07-12 at $10
+- **CGC 8.5**: 3 sales, newest 2025-06-08 at $16
+- **CGC 8**: 1 sale, newest 2025-05-11 at $10
+- **CGC 7**: 1 sale, newest 2024-11-25 at $10
+- **CGC Pristine 10**: 1 sale, newest 2024-07-13 at $120
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Full Art Dawn Wings Necrozma Gx #143
 `dawn-wings-necrozma-gx-ultra-prism-143` · checked 2026-12-24 · https://alt.xyz/itm/94ea2f90-2954-4a4c-852d-d37084106dde/sold
