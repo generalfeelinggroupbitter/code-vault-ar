@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 634295 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 634575 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132187,9 +132187,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-12-01 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Braixen Gx/Charizard #22
-`braixen-gx-charizard-cosmic-eclipse-22` · checked 2026-12-24 · https://alt.xyz/itm/530fec9b-d0b8-493b-8d03-0463195c8edc/sold
+`braixen-gx-charizard-cosmic-eclipse-22` · checked 2026-12-25 · https://alt.xyz/itm/530fec9b-d0b8-493b-8d03-0463195c8edc/sold, https://alt.xyz/itm/ebe77b3e-8e45-4c84-b790-18871f72c7ac/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $225
+- **PSA 10**: 16 sales, newest 2026-12-24 at $200
+- **PSA 9**: 15 sales, newest 2026-12-23 at $100
+- **PSA 8**: 16 sales, newest 2026-12-21 at $60
+- **PSA 7**: 13 sales, newest 2026-07-16 at $32
+- **PSA 6**: 15 sales, newest 2026-12-20 at $40
+- **PSA 5**: 16 sales, newest 2026-06-04 at $17
+- **PSA 4**: 5 sales, newest 2026-04-04 at $26
+- **PSA 2**: 2 sales, newest 2026-06-07 at $48
+- **PSA 1**: 6 sales, newest 2026-11-21 at $103
+- **CGC 10**: 15 sales, newest 2026-12-16 at $65
+- **CGC 9.5**: 16 sales, newest 2026-10-13 at $73
+- **CGC 9**: 16 sales, newest 2026-12-20 at $53
+- **CGC 8.5**: 16 sales, newest 2026-12-16 at $13
+- **CGC 8**: 15 sales, newest 2026-10-25 at $24
+- **CGC 7**: 4 sales, newest 2026-09-24 at $33
+- **BGS 10**: 5 sales, newest 2025-10-12 at $211
+- **BGS 9.5**: 15 sales, newest 2026-06-04 at $160
+- **BGS 9**: 15 sales, newest 2026-12-19 at $56
+- **BGS 8.5**: 4 sales, newest 2025-08-04 at $24
+- **BGS 7**: 1 sale, newest 2021-11-22 at $15
+- **CGC 4.5**: 3 sales, newest 2026-03-01 at $12
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $24
+- **CGC 6**: 2 sales, newest 2026-02-22 at $18
+- **CGC 6.5**: 5 sales, newest 2026-10-25 at $16
+- **CGC 7.5**: 4 sales, newest 2026-08-13 at $32
+- **CGC Authentic**: 4 sales, newest 2026-07-19 at $276
+- **CGC Pristine 10**: 9 sales, newest 2026-11-15 at $150
+- **PSA 8.5**: 1 sale, newest 2021-08-28 at $29
+- **SGC 10**: 5 sales, newest 2025-09-17 at $128
+- **SGC 8.5**: 1 sale, newest 2022-07-09 at $21
+- **SGC 9**: 3 sales, newest 2024-05-24 at $8
+- **SGC 9.5**: 2 sales, newest 2025-09-24 at $50
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Braixen/Charizard Gx #212
 `braixen-charizard-gx-cosmic-eclipse-212` · checked 2026-12-25 · https://alt.xyz/itm/e8f477e7-28a1-488b-8069-37db9f2a0153/sold, https://alt.xyz/itm/690cbd5a-5709-4b4d-811f-c200eb6c3d02/sold
@@ -133736,9 +133767,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $140
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Clefable #40
-`clefable-hidden-fates-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/c8b7aa49-f48b-4d41-9acb-96f3167b5b8f/sold
+`clefable-hidden-fates-reverse-holo-40` · checked 2026-12-25 · https://alt.xyz/itm/c8b7aa49-f48b-4d41-9acb-96f3167b5b8f/sold, https://alt.xyz/itm/dcd836aa-77cf-4db3-80d4-884e74da9873/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-09 at $300
+- **PSA 10**: 15 sales, newest 2026-10-09 at $300
+- **PSA 9**: 10 sales, newest 2026-09-09 at $30
+- **PSA 8**: 3 sales, newest 2025-09-13 at $5
+- **PSA 7**: 1 sale, newest 2026-11-04 at $14
+- **CGC 9**: 1 sale, newest 2026-08-09 at $7
+- **BGS 9.5**: 1 sale, newest 2022-06-19 at $12
+- **BGS 9**: 2 sales, newest 2026-03-24 at $13
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Cubone #37
 `cubone-hidden-fates-reverse-holo-37` · checked 2026-12-25 · https://alt.xyz/itm/9f2c488b-e27f-4937-89c7-2d139439efc3/sold, https://alt.xyz/itm/8b8a424e-4e1b-428f-b48c-027a72b2faf2/sold
