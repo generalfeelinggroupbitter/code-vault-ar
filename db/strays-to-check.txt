@@ -4102,3 +4102,7 @@ reshiram-zekrom-gx-cosmic-eclipse-222 | CGC 9.5 | $100 | 2024-09-10 | Alt-report
 reshiram-zekrom-gx-cosmic-eclipse-222 | CGC 9.5 | $65 | 2024-05-04 | Alt-reported eBay (auction) | grade median $408 | OPEN
 pikachu-star-team-up-promo-holo-sm162 | BGS 9.5 | $49 | 2023-12-24 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $421 | OPEN
 pikachu-star-team-up-promo-holo-sm162 | BGS 9.5 | $56 | 2022-06-01 | Alt-reported eBay (auction) | grade median $421 | OPEN
+gengar-mimikyu-gx-team-up-164 | CGC 9 | $67 | 2024-09-01 | Alt-reported eBay (auction) | grade median $288 | OPEN
+gengar-mimikyu-gx-team-up-164 | BGS 10 | $240 | 2023-07-05 | Alt-reported eBay (best offer) | grade median $1,000 | OPEN
+gengar-mimikyu-gx-team-up-164 | BGS 10 | $194 | 2022-10-09 | Alt-reported eBay (auction) | grade median $1,000 | OPEN
+gengar-mimikyu-gx-team-up-164 | BGS 10 | $199 | 2022-02-14 | Alt-reported eBay (best offer) | grade median $1,000 | OPEN

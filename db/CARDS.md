@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 610738 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 610929 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130727,9 +130727,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2023-07-16 at $10
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Eevee Gx Special Collection Pikachu Gx #SM232
-`pikachu-gx-star-promo-sm232` · checked 2026-12-24 · https://alt.xyz/itm/ff49c69f-4091-4158-919b-28ee638bf129/sold
+`pikachu-gx-star-promo-sm232` · checked 2026-12-25 · https://alt.xyz/itm/ff49c69f-4091-4158-919b-28ee638bf129/sold, https://alt.xyz/itm/d1795fb8-461d-41a0-893e-e3ba5280c239/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-29 at $869
+- **PSA 10**: 16 sales, newest 2026-12-24 at $1,750
+- **PSA 9**: 13 sales, newest 2026-12-13 at $71
+- **PSA 8**: 15 sales, newest 2026-11-28 at $29
+- **PSA 7**: 3 sales, newest 2024-10-16 at $11
+- **PSA 6**: 2 sales, newest 2026-12-06 at $30
+- **PSA 1**: 1 sale, newest 2026-09-09 at $110
+- **CGC 10**: 10 sales, newest 2026-12-20 at $62
+- **CGC 9.5**: 3 sales, newest 2026-03-10 at $58
+- **CGC 9**: 16 sales, newest 2026-12-20 at $21
+- **CGC 8.5**: 11 sales, newest 2026-10-18 at $20
+- **CGC 8**: 6 sales, newest 2026-10-15 at $23
+- **BGS 9**: 1 sale, newest 2023-04-03 at $12
+- **BGS 8.5**: 1 sale, newest 2023-08-04 at $10
+- **BGS 4**: 1 sale, newest 2023-04-02 at $6
+- **CGC 5.5**: 2 sales, newest 2026-12-20 at $6
+- **CGC 7.5**: 1 sale, newest 2026-06-14 at $13
+- **CGC Authentic**: 5 sales, newest 2026-11-22 at $11
+- **PSA 8.5**: 3 sales, newest 2026-05-31 at $34
+- **SGC 9**: 3 sales, newest 2026-02-18 at $21
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Fall Collector Chest Armored Mewtwo #SM228
 `armored-mewtwo-star-promo-sm228` · checked 2026-12-25 · https://alt.xyz/itm/373b06df-671c-4dcb-bb58-edfd6708c84b/sold, https://alt.xyz/itm/98973aa6-d682-47d7-a183-036d4ce0be8d/sold
@@ -133032,19 +133050,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $145
 
 ## 2019 Pokémon Sun and Moon Team Up Gengar/Mimikyu Gx #164
-`gengar-mimikyu-gx-team-up-164` · checked 2026-12-24 · https://alt.xyz/itm/76ffc029-658e-4ea9-98d7-d6d5acce2cbe/sold
+`gengar-mimikyu-gx-team-up-164` · checked 2026-12-25 · https://alt.xyz/itm/76ffc029-658e-4ea9-98d7-d6d5acce2cbe/sold, https://alt.xyz/itm/b87ed107-2834-44ac-a5f2-9bc9e09f695f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,425
+- **PSA 10**: 15 sales, newest 2026-12-24 at $1,499
 - **PSA 9**: 16 sales, newest 2026-12-21 at $510
-- **PSA 8**: 4 sales, newest 2026-11-16 at $400
-- **PSA 7**: 1 sale, newest 2026-11-23 at $310
-- **CGC 10**: 1 sale, newest 2026-10-03 at $556
-- **CGC 9.5**: 1 sale, newest 2026-10-21 at $660
-- **CGC 9**: 2 sales, newest 2026-12-20 at $400
-- **CGC 8.5**: 2 sales, newest 2026-11-09 at $274
-- **BGS 10**: 1 sale, newest 2026-10-22 at $1,856
-- **BGS 9.5**: 1 sale, newest 2026-11-29 at $601
+- **PSA 8**: 14 sales, newest 2026-11-16 at $400
+- **PSA 7**: 9 sales, newest 2026-11-23 at $310
+- **PSA 6**: 4 sales, newest 2026-03-17 at $140
+- **PSA 1**: 2 sales, newest 2026-05-25 at $225
+- **CGC 10**: 14 sales, newest 2026-10-03 at $556
+- **CGC 9.5**: 6 sales, newest 2026-10-21 at $660
+- **CGC 9**: 9 sales, newest 2026-12-20 at $400
+- **CGC 8.5**: 6 sales, newest 2026-11-09 at $274
+- **CGC 8**: 3 sales, newest 2026-06-23 at $400
+- **BGS 10**: 12 sales, newest 2026-10-22 at $1,856
+- **BGS 9.5**: 7 sales, newest 2026-11-29 at $601
+- **BGS 9**: 7 sales, newest 2026-09-06 at $396
+- **BGS 8.5**: 1 sale, newest 2025-09-20 at $255
+- **BGS Black Label 10**: 1 sale, newest 2023-03-30 at $1,205
+- **CGC 7.5**: 2 sales, newest 2026-03-02 at $250
+- **CGC Authentic**: 2 sales, newest 2025-08-20 at $300
+- **CGC Pristine 10**: 4 sales, newest 2026-10-10 at $1,700
+- **PSA 8.5**: 1 sale, newest 2025-09-24 at $360
+- **SGC 10**: 1 sale, newest 2026-05-17 at $700
 - **SGC 3**: 1 sale, newest 2026-11-06 at $170
+- **SGC 9**: 1 sale, newest 2026-05-11 at $300
 
 ## 2019 Pokémon Sun and Moon Team Up Gengar/Mimikyu Gx #165
 `gengar-mimikyu-gx-team-up-165` · checked 2026-12-25 · https://alt.xyz/itm/fd7dc440-a348-49a9-9f96-f4a540023228/sold, https://alt.xyz/itm/567e0bed-ef58-4bf0-a7f2-c7d88351a21d/sold
