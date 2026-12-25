@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584702 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584795 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122601,12 +122601,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-05 at $159
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Shiny Super Rare Rayquaza Gx #240
-`rayquaza-gx-japanese-ultra-shiny-240` · checked 2026-12-24 · https://alt.xyz/itm/38505c80-3b70-49c8-ac9f-179d27343d38/sold
+`rayquaza-gx-japanese-ultra-shiny-240` · checked 2026-12-25 · https://alt.xyz/itm/38505c80-3b70-49c8-ac9f-179d27343d38/sold, https://alt.xyz/itm/7840b798-a28d-4ef6-a81a-bb78a0035d65/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-20 at $1,300
-- **PSA 9**: 8 sales, newest 2026-12-20 at $215
-- **PSA 8**: 1 sale, newest 2026-11-10 at $235
+- **PSA 10**: 14 sales, newest 2026-12-20 at $1,300
+- **PSA 9**: 15 sales, newest 2026-12-20 at $215
+- **PSA 8**: 8 sales, newest 2026-11-10 at $235
+- **PSA 6**: 1 sale, newest 2022-11-09 at $70
+- **PSA 5**: 1 sale, newest 2026-02-28 at $206
 - **PSA 1**: 1 sale, newest 2026-12-07 at $249
+- **CGC 10**: 5 sales, newest 2026-01-25 at $444
+- **CGC 9.5**: 1 sale, newest 2024-09-22 at $62
+- **CGC 9**: 1 sale, newest 2023-12-23 at $140
+- **BGS 10**: 7 sales, newest 2026-07-08 at $1,403
+- **BGS 9.5**: 4 sales, newest 2026-04-14 at $650
+- **BGS 9**: 3 sales, newest 2026-09-08 at $500
+- **BGS 8.5**: 1 sale, newest 2023-05-19 at $45
+- **BGS Black Label 10**: 3 sales, newest 2026-08-20 at $9,217
+- **CGC Pristine 10**: 6 sales, newest 2026-12-14 at $1,300
+- **SGC 10**: 1 sale, newest 2023-02-04 at $175
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Ultra Necrozma Gx #250
 `ultra-necrozma-gx-japanese-shiny-250` · checked 2026-12-24 · https://alt.xyz/itm/2664d9cc-9848-4b35-a8ac-d4526d6a41e0/sold
@@ -123537,17 +123549,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-15 at $123
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Dragonite Gx #67
-`dragonite-gx-dragon-majesty-67` · checked 2026-12-24 · https://alt.xyz/itm/e92090e1-0626-4e4b-9335-e67ab8ad4068/sold
+`dragonite-gx-dragon-majesty-67` · checked 2026-12-25 · https://alt.xyz/itm/e92090e1-0626-4e4b-9335-e67ab8ad4068/sold, https://alt.xyz/itm/bb5fdd79-92f9-4cbd-a9d4-06a1065505f4/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $760
-- **PSA 9**: 16 sales, newest 2026-12-15 at $125
-- **PSA 8**: 2 sales, newest 2026-11-08 at $79
-- **PSA 6**: 1 sale, newest 2026-12-20 at $53
-- **CGC 10**: 4 sales, newest 2026-11-05 at $168
+- **PSA 9**: 15 sales, newest 2026-12-15 at $125
+- **PSA 8**: 14 sales, newest 2026-12-23 at $75
+- **PSA 7**: 1 sale, newest 2023-12-30 at $20
+- **PSA 6**: 2 sales, newest 2026-12-20 at $53
+- **PSA 1**: 1 sale, newest 2026-03-12 at $140
+- **CGC 10**: 12 sales, newest 2026-11-05 at $168
 - **CGC 9.5**: 1 sale, newest 2026-12-13 at $65
-- **CGC 9**: 1 sale, newest 2026-11-26 at $70
-- **CGC 8.5**: 1 sale, newest 2026-12-20 at $70
+- **CGC 9**: 9 sales, newest 2026-11-26 at $70
+- **CGC 8.5**: 3 sales, newest 2026-12-20 at $70
 - **CGC 8**: 1 sale, newest 2026-12-13 at $65
+- **CGC 7**: 1 sale, newest 2025-05-04 at $17
+- **BGS 10**: 1 sale, newest 2022-12-04 at $94
+- **BGS 9.5**: 3 sales, newest 2026-09-01 at $203
+- **CGC 5.5**: 1 sale, newest 2025-04-16 at $13
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $42
+- **CGC Pristine 10**: 4 sales, newest 2026-10-16 at $650
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Altaria #40
 `altaria-dragon-majesty-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/4ad452c6-2612-4f9a-ad95-222689a89c25/sold
