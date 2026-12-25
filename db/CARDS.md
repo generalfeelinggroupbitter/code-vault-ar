@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582755 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582821 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123937,12 +123937,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-21 at $433
 
 ## 2018 Pokémon Sun and Moon Japanese Team Rainbow Rocket's Ambition Pretend Boss Pikachu Team Galactic #194
-`pretend-boss-pikachu-team-galactic-japanese-194` · checked 2026-12-24 · https://alt.xyz/itm/b29e6a2e-d00a-40d3-9c95-d9344a92cd73/sold
+`pretend-boss-pikachu-team-galactic-japanese-194` · checked 2026-12-25 · https://alt.xyz/itm/b29e6a2e-d00a-40d3-9c95-d9344a92cd73/sold, https://alt.xyz/itm/3566c2c8-0c37-4b20-87ae-a9f738f1cd44/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-06 at $2,250
-- **PSA 9**: 3 sales, newest 2026-11-15 at $762
-- **PSA 8**: 1 sale, newest 2026-12-21 at $524
-- **PSA 6**: 1 sale, newest 2026-11-22 at $395
+- **PSA 10**: 14 sales, newest 2026-12-06 at $2,250
+- **PSA 9**: 16 sales, newest 2026-11-15 at $762
+- **PSA 8**: 6 sales, newest 2026-12-21 at $524
+- **PSA 7**: 8 sales, newest 2026-03-29 at $574
+- **PSA 6**: 3 sales, newest 2026-11-22 at $395
+- **PSA 1**: 1 sale, newest 2026-08-09 at $400
+- **BGS 10**: 4 sales, newest 2025-09-28 at $1,662
+- **BGS 9**: 2 sales, newest 2025-02-13 at $143
 
 ## 2018 Pokémon Sun and Moon Japanese Ultra Shiny Gx Charizard Gx #209
 `charizard-gx-japanese-209` · checked 2026-12-24 · https://alt.xyz/itm/a54a3494-c9b6-4faf-abf6-d6bcbca24fa9/sold
@@ -124778,13 +124782,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-08-27 at $150
 
 ## 2018 Pokémon Sun and Moon Promos Japanese Team Rainbow Rocket's Ambition Pretend Boss Pikachu Team Skull #197
-`pretend-boss-pikachu-team-skull-japanese-promo-197` · checked 2026-12-24 · https://alt.xyz/itm/c3dbe93f-6586-4e79-b99c-b1bd7c1176f0/sold
+`pretend-boss-pikachu-team-skull-japanese-promo-197` · checked 2026-12-25 · https://alt.xyz/itm/c3dbe93f-6586-4e79-b99c-b1bd7c1176f0/sold, https://alt.xyz/itm/a3e8b4d5-2b6f-4b8f-93b0-6e64ba6a47a4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $2,199
-- **PSA 9**: 2 sales, newest 2026-11-26 at $815
-- **PSA 8**: 3 sales, newest 2026-12-02 at $530
-- **PSA 7**: 1 sale, newest 2026-11-15 at $389
+- **PSA 10**: 15 sales, newest 2026-12-19 at $2,336
+- **PSA 9**: 15 sales, newest 2026-11-26 at $815
+- **PSA 8**: 10 sales, newest 2026-12-02 at $540
+- **PSA 7**: 5 sales, newest 2026-11-15 at $389
+- **PSA 6**: 3 sales, newest 2026-06-30 at $500
 - **PSA 4**: 1 sale, newest 2026-11-03 at $504
+- **CGC 10**: 3 sales, newest 2026-03-08 at $1,326
+- **CGC 8.5**: 1 sale, newest 2026-06-21 at $1,037
+- **BGS 9.5**: 1 sale, newest 2024-03-17 at $336
+- **CGC 6.5**: 1 sale, newest 2024-08-10 at $108
 
 ## 2018 Pokémon Sun and Moon Sky Splitting Charisma Japanese Holo Jirachi #057
 `jirachi-japanese-sky-splitting-charisma-holo-57` · checked 2026-12-24 · https://alt.xyz/itm/7c3684e3-bd96-49f2-bef9-1175672e39d5/sold

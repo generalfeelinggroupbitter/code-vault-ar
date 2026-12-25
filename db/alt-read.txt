@@ -14125,3 +14125,5 @@ pretend-boss-pikachu-team-plasma-japanese-promo-195 | ONEREAD-DONE | 2026-12-25 
 salamence-holo-star-promo-holo-sm140 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades
 mimikyu-gx-lost-thunder-226 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 28 grades
 professor-elms-lecture-lost-thunder-188 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 11 grades
+pretend-boss-pikachu-team-skull-japanese-promo-197 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 26 grades
+pretend-boss-pikachu-team-galactic-japanese-194 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 15 grades
