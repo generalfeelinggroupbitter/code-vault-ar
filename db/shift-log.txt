@@ -180,4 +180,4 @@
 2026-12-25 03:20 SGT | 2026-12-25 05:12 SGT | 112 | 114 | STOPPED BECAUSE: shift time up (stopped at minute ~110; 122 cards left in queue) | Alt rests: 36
 2026-12-25 05:21 SGT | 2026-12-25 07:12 SGT | 111 | 86 | STOPPED BECAUSE: shift time up (stopped at minute ~110; ~32 cards left unread in queue) | Alt rests: 43
 2026-12-25 07:20 SGT | 2026-12-25 09:06 SGT | 106 | 114 | STOPPED BECAUSE: shift time up (stopped at minute ~105; ~24 cards left unread in queue; Alt tab closed itself once at ~07:41, reopened and restarted via shift_start) | Alt rests: 25
-2026-12-25 09:20 SGT | 2026-12-25 11:06 SGT | 106 | 112 | STOPPED BECAUSE: shift time up (stopped at minute ~104; queue refilled once at ~02:57 UTC, rest of refill left unread; one batch damaged in copy at ~09:46, its 2 cards re-queued) | Alt rests: 31
+2026-12-25 09:20 SGT | 2026-12-25 11:06 SGT | 106 | 112 | STOPPED BECAUSE: shift time up (stopped at minute ~104; queue refilled once at ~02:57 UTC, rest of refill left unread; one batch damaged in copy at ~09:46, its 2 cards (psyduck-mcdonalds-collection-2018-holo-2, reshiram-gx-dragon-majesty-71) re-queued but not reached before stop) | Alt rests: 31
