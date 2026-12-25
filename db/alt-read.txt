@@ -14338,3 +14338,5 @@ volcanion-japanese-forbidden-light-27 | ONEREAD-DONE | 2026-12-25 | replaced 4 s
 espeon-gx-japanese-ultra-shiny-220 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 21 grades
 cyrus-ultra-120 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
 professor-elms-lecture-rev-foil-lost-thunder-188 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
+pikachu-jp-tag-bolt-aeon-special-pack-promo-holo-307 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
+leafeon-gx-star-evolution-celebration-tins-promo-sm146 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 26 grades

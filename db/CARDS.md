@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592201 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592373 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123444,11 +123444,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-03 at $7
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Evolution Celebration Tins Leafeon Gx #SM146
-`leafeon-gx-star-evolution-celebration-tins-promo-sm146` · checked 2026-12-24 · https://alt.xyz/itm/5c3c134d-b1e8-4f24-945a-99ec38f07d09/sold
+`leafeon-gx-star-evolution-celebration-tins-promo-sm146` · checked 2026-12-25 · https://alt.xyz/itm/5c3c134d-b1e8-4f24-945a-99ec38f07d09/sold, https://alt.xyz/itm/20c3e4a7-85f6-4ecc-89d9-7ef82043c8fa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $380
-- **PSA 9**: 1 sale, newest 2026-11-02 at $110
-- **CGC 10**: 3 sales, newest 2026-11-02 at $73
+- **PSA 10**: 16 sales, newest 2026-11-15 at $380
+- **PSA 9**: 16 sales, newest 2026-11-02 at $110
+- **PSA 8**: 15 sales, newest 2026-12-17 at $31
+- **PSA 7**: 6 sales, newest 2026-12-21 at $30
+- **PSA 6**: 16 sales, newest 2026-12-06 at $22
+- **PSA 5**: 12 sales, newest 2026-06-13 at $15
+- **PSA 4**: 1 sale, newest 2022-11-11 at $4
+- **CGC 10**: 8 sales, newest 2026-11-29 at $49
+- **CGC 9.5**: 5 sales, newest 2026-11-27 at $22
+- **CGC 9**: 13 sales, newest 2026-12-09 at $18
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $10
+- **CGC 8**: 2 sales, newest 2026-12-20 at $6
+- **CGC 7**: 4 sales, newest 2026-11-01 at $8
+- **BGS 9**: 1 sale, newest 2024-10-11 at $15
+- **BGS 8**: 2 sales, newest 2022-06-26 at $16
+- **CGC 6.5**: 3 sales, newest 2026-09-27 at $6
+- **CGC 7.5**: 3 sales, newest 2026-11-22 at $10
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-11-28 at $165
+- **SGC 8**: 1 sale, newest 2023-04-23 at $6
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Holo Celestial Storm Prerelease Staff Kyogre #SM129
 `kyogre-star-promo-staff-prerelease-holo-sm129` · checked 2026-12-25 · https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold, https://alt.xyz/itm/f8114d1b-06ff-4282-bd54-b3f98761c635/sold
@@ -125446,12 +125463,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $60
 
 ## 2018 Pokémon Sun and Moon Promo Holo Tag Bolt Release Commemoration Aeon Limited Special Pack Japanese Pikachu #307SMP
-`pikachu-jp-tag-bolt-aeon-special-pack-promo-holo-307` · checked 2026-12-24 · https://alt.xyz/itm/934632a1-5fd7-43b3-af38-35cf1e9eb2a1/sold
+`pikachu-jp-tag-bolt-aeon-special-pack-promo-holo-307` · checked 2026-12-25 · https://alt.xyz/itm/934632a1-5fd7-43b3-af38-35cf1e9eb2a1/sold, https://alt.xyz/itm/70e61028-fe7a-4a85-a516-d5976ba10fd9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $250
-- **PSA 9**: 2 sales, newest 2026-12-20 at $66
-- **PSA 8**: 2 sales, newest 2026-11-27 at $67
-- **CGC 10**: 1 sale, newest 2026-11-21 at $181
+- **PSA 10**: 16 sales, newest 2026-12-21 at $299
+- **PSA 9**: 15 sales, newest 2026-12-20 at $66
+- **PSA 8**: 6 sales, newest 2026-11-27 at $67
+- **PSA 7**: 2 sales, newest 2021-10-17 at $25
+- **PSA 6**: 2 sales, newest 2025-10-20 at $30
+- **PSA 5**: 2 sales, newest 2026-08-23 at $55
+- **CGC 10**: 5 sales, newest 2026-11-21 at $181
+- **CGC 9.5**: 1 sale, newest 2026-03-31 at $110
+- **CGC 9**: 2 sales, newest 2025-10-01 at $30
+- **CGC 8**: 1 sale, newest 2026-04-26 at $25
+- **BGS 9.5**: 2 sales, newest 2026-09-06 at $162
+- **CGC Authentic**: 1 sale, newest 2025-01-15 at $29
+- **CGC Pristine 10**: 12 sales, newest 2026-12-09 at $145
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Corocoro Ichiban February '19 Zapdos #305SMP
 `zapdos-japanese-promo-305` · checked 2026-12-24 · https://alt.xyz/itm/eb5491c8-8a59-4918-9c30-cfddd1e31985/sold

@@ -3892,3 +3892,6 @@ cyrus-ultra-120 | PSA 10 | $7 | 2023-11-28 | Alt-reported eBay (auction) | grade
 cyrus-ultra-120 | PSA 8 | $3 | 2023-06-15 | Alt-reported eBay (auction) | grade median $14 | OPEN
 cyrus-ultra-120 | BGS 9 | $2 | 2021-10-14 | Alt-reported eBay (auction) | grade median $16 | OPEN
 professor-elms-lecture-rev-foil-lost-thunder-188 | PSA 10 | $32 | 2023-06-04 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $240 | OPEN
+pikachu-jp-tag-bolt-aeon-special-pack-promo-holo-307 | PSA 9 | $17 | 2025-12-09 | Alt-reported eBay (auction) | grade median $100 | OPEN
+leafeon-gx-star-evolution-celebration-tins-promo-sm146 | CGC 7 | $2 | 2026-09-19 | Alt-reported eBay (auction) | grade median $10 | OPEN
+leafeon-gx-star-evolution-celebration-tins-promo-sm146 | PSA 6 | $2 | 2026-07-13 | Alt-reported eBay (auction) | grade median $9 | OPEN
