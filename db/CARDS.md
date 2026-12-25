@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591820 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591922 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127007,11 +127007,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-22 at $127
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Sylveon Gx #238
-`sylveon-gx-japanese-ultra-shiny-238` · checked 2026-12-24 · https://alt.xyz/itm/cfd4f360-af3d-4d73-b4b2-0ac1373296b1/sold
+`sylveon-gx-japanese-ultra-shiny-238` · checked 2026-12-25 · https://alt.xyz/itm/cfd4f360-af3d-4d73-b4b2-0ac1373296b1/sold, https://alt.xyz/itm/27172eef-98cc-4f13-acb4-0ae1ac941fd6/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-14 at $330
-- **PSA 9**: 3 sales, newest 2026-12-22 at $91
-- **CGC 9**: 1 sale, newest 2026-11-06 at $125
+- **PSA 10**: 14 sales, newest 2026-12-14 at $330
+- **PSA 9**: 15 sales, newest 2026-12-22 at $91
+- **PSA 8**: 13 sales, newest 2026-10-11 at $41
+- **PSA 7**: 1 sale, newest 2026-09-24 at $70
+- **PSA 6**: 2 sales, newest 2025-03-29 at $50
+- **CGC 10**: 9 sales, newest 2026-06-17 at $180
+- **CGC 9.5**: 5 sales, newest 2026-09-03 at $170
+- **CGC 9**: 10 sales, newest 2026-11-06 at $125
+- **BGS 10**: 6 sales, newest 2026-08-06 at $775
+- **BGS 9.5**: 7 sales, newest 2025-09-28 at $168
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $46
+- **CGC Pristine 10**: 4 sales, newest 2026-09-06 at $444
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Umbreon Gx #229
 `umbreon-gx-japanese-ultra-shiny-229` · checked 2026-12-25 · https://alt.xyz/itm/a2435de0-752c-4492-bf3d-fb4fbb670aae/sold, https://alt.xyz/itm/788df887-b2c2-423c-b547-0d02c10b5eaf/sold
@@ -127477,10 +127486,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-20 at $65
 
 ## 2018 Ultra Pokémon Gx Shiny Torchic #12
-`torchic-ultra-12` · checked 2026-12-24 · https://alt.xyz/itm/bbe64493-c3e1-473e-825d-f1139310e030/sold
+`torchic-ultra-12` · checked 2026-12-25 · https://alt.xyz/itm/bbe64493-c3e1-473e-825d-f1139310e030/sold, https://alt.xyz/itm/770c7c14-cc18-4c2f-81c0-38bf0629c43e/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-19 at $65
-- **PSA 9**: 2 sales, newest 2026-11-23 at $60
+- **PSA 10**: 16 sales, newest 2026-12-19 at $65
+- **PSA 9**: 8 sales, newest 2026-11-23 at $60
+- **PSA 8**: 2 sales, newest 2026-11-23 at $44
+- **PSA 6**: 1 sale, newest 2026-09-28 at $12
+- **CGC 10**: 1 sale, newest 2026-09-20 at $13
+- **CGC 9**: 2 sales, newest 2026-10-11 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $17
 
 ## 2018 Ultra Pokémon Gx Shiny Xurkitree Rev.Foil #38
 `xurkitree-rev-foil-ultra-38` · checked 2026-12-24 · https://alt.xyz/itm/daab3fc4-5c21-473a-a599-fb4b194ce883/sold
