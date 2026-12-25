@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602475 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122187,9 +122187,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-06-17 at $80
 
 ## 2018 Eevee Gx Starter Sets Japanese Eevee #16
-`eevee-japanese-gx-starter-sets-16` · checked 2026-12-24 · https://alt.xyz/itm/045eedc6-6cbf-4c93-94b6-3e876388f876/sold
+`eevee-japanese-gx-starter-sets-16` · checked 2026-12-25 · https://alt.xyz/itm/045eedc6-6cbf-4c93-94b6-3e876388f876/sold, https://alt.xyz/itm/a4f0febc-6c08-487a-b28b-926a62a1110f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $83
+- **PSA 10**: 11 sales, newest 2026-10-11 at $83
+- **PSA 9**: 1 sale, newest 2026-10-20 at $33
+- **PSA 7**: 1 sale, newest 2022-02-13 at $14
+- **CGC 10**: 2 sales, newest 2026-09-21 at $20
+- **CGC Pristine 10**: 5 sales, newest 2026-12-20 at $14
 
 ## 2018 Forbidden Light - Sm6 Japanese Super Rare Holo Lady #100
 `lady-japanese-forbidden-light-sm6-holo-100` · checked 2026-12-25 · https://alt.xyz/itm/20909683-ccb1-4a5a-b96d-923fa681faf3/sold, https://alt.xyz/itm/84e96c11-1a76-484a-9c29-244953458de2/sold
@@ -124388,10 +124392,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-06-08 at $14
 
 ## 2018 Pokémon Sun and Moon Daiichi Pan December 2018 Pokémon Promotion Rowlet #292SMP
-`rowlet-daiichi-pan-december-2018-promotion-292` · checked 2026-12-24 · https://alt.xyz/itm/d23fb314-12c3-4b16-ab0b-336faaa7d549/sold
+`rowlet-daiichi-pan-december-2018-promotion-292` · checked 2026-12-25 · https://alt.xyz/itm/d23fb314-12c3-4b16-ab0b-336faaa7d549/sold, https://alt.xyz/itm/41231f64-daac-489a-b42d-0f0defdc4c26/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $80
+- **PSA 10**: 11 sales, newest 2026-09-27 at $80
 - **PSA 9**: 1 sale, newest 2026-10-25 at $59
+- **BGS 9.5**: 2 sales, newest 2025-03-22 at $7
+- **BGS 8.5**: 1 sale, newest 2025-04-25 at $14
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Ampharos Gx #53
 `ampharos-gx-dark-order-expansion-53` · checked 2026-12-25 · https://alt.xyz/itm/aeb7d3ed-3eeb-4286-a379-a6cdd70ad304/sold, https://alt.xyz/itm/c977160d-5759-4691-afa6-dcaf02c4573a/sold
