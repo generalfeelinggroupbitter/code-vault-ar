@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 640695 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 640843 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129581,9 +129581,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $315
 
 ## 2019 Hidden Fates English Holo Alolan Vulpix #SV8
-`alolan-vulpix-hidden-fates-holo-sv8` · checked 2026-12-24 · https://alt.xyz/itm/b6742a79-09a4-4498-affb-84c196f9a9db/sold
+`alolan-vulpix-hidden-fates-holo-sv8` · checked 2026-12-25 · https://alt.xyz/itm/b6742a79-09a4-4498-affb-84c196f9a9db/sold, https://alt.xyz/itm/2d0dd1d3-dc54-4f68-8c7d-23897477c77d/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-18 at $200
+- **PSA 10**: 16 sales, newest 2026-12-18 at $200
+- **PSA 9**: 14 sales, newest 2026-12-11 at $35
+- **PSA 8**: 16 sales, newest 2025-10-20 at $6
+- **PSA 7**: 1 sale, newest 2022-03-07 at $9
+- **PSA 6**: 1 sale, newest 2022-10-25 at $5
+- **PSA 3**: 1 sale, newest 2024-07-21 at $10
+- **CGC 10**: 15 sales, newest 2026-11-24 at $22
+- **CGC 9.5**: 1 sale, newest 2024-09-14 at $1
+- **CGC 9**: 15 sales, newest 2026-12-13 at $25
+- **CGC 8.5**: 4 sales, newest 2026-05-31 at $8
+- **BGS 9.5**: 3 sales, newest 2025-08-12 at $25
+- **BGS 9**: 5 sales, newest 2023-12-28 at $20
+- **BGS 8.5**: 2 sales, newest 2026-05-09 at $10
+- **CGC Authentic**: 2 sales, newest 2026-07-19 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-09-06 at $38
 
 ## 2019 Hidden Fates English Holo Wooper #SV9
 `wooper-hidden-fates-holo-sv9` · checked 2026-12-25 · https://alt.xyz/itm/d75252db-732d-4f0a-9781-77ec8d28740c/sold, https://alt.xyz/itm/21b7dcee-b155-4715-99c5-5372108c0b92/sold
@@ -131144,9 +131158,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-22 at $150
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Jigglypuff Gx/Mega Lopunny #114
-`jigglypuff-gx-mega-lopunny-alter-genesis-114` · checked 2026-12-24 · https://alt.xyz/itm/0609296e-6d86-4182-8437-8168868ee6bd/sold
+`jigglypuff-gx-mega-lopunny-alter-genesis-114` · checked 2026-12-25 · https://alt.xyz/itm/0609296e-6d86-4182-8437-8168868ee6bd/sold, https://alt.xyz/itm/f985f38a-8518-4363-bf74-55b1dfd46152/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-14 at $135
+- **PSA 10**: 16 sales, newest 2026-10-25 at $102
+- **PSA 9**: 7 sales, newest 2026-12-03 at $50
+- **CGC 10**: 8 sales, newest 2026-12-14 at $42
+- **BGS 9.5**: 2 sales, newest 2026-09-12 at $46
+- **CGC 7.5**: 1 sale, newest 2025-08-17 at $23
+- **CGC Pristine 10**: 10 sales, newest 2026-10-04 at $65
 
 ## 2019 Pokémon Sun and Moon Black Star Hidden Fates Pin Collection Promo Holo Mew #SM215
 `mew-star-hidden-fates-pin-collection-promo-holo-sm215` · checked 2026-12-25 · https://alt.xyz/itm/7d36f46e-6e98-405a-addd-e0e6d631e0f7/sold, https://alt.xyz/itm/c159d680-78b6-434c-9297-d005ab6d4144/sold
