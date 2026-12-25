@@ -14546,3 +14546,5 @@ eevee-gx-japanese-17 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 mon
 volkner-ultra-prism-156 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 19 grades
 totodile-water-lapras-gx-japanese-card-game-starter-decks-24 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 2 grades
 umbreon-japanese-super-burst-impact-58 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 22 grades
+hitmonchan-japanese-tag-bolt-55 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 9 grades
+hoopa-gx-dark-order-expansion-60 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades

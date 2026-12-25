@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600897 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600967 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124326,9 +124326,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-03 at $102
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Hoopa Gx #60
-`hoopa-gx-dark-order-expansion-60` · checked 2026-12-24 · https://alt.xyz/itm/47c04444-7c31-47a8-bbb3-b5265d574efa/sold
+`hoopa-gx-dark-order-expansion-60` · checked 2026-12-25 · https://alt.xyz/itm/47c04444-7c31-47a8-bbb3-b5265d574efa/sold, https://alt.xyz/itm/6c8711a7-2d3b-4f8a-945b-e581a2fc5462/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-11 at $110
+- **PSA 10**: 16 sales, newest 2026-11-11 at $110
+- **PSA 9**: 1 sale, newest 2025-11-26 at $11
+- **CGC Pristine 10**: 5 sales, newest 2026-10-04 at $55
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Incineroar Gx #61
 `incineroar-gx-dark-order-expansion-61` · checked 2026-12-25 · https://alt.xyz/itm/81e6cda7-4d7b-4850-849c-f527b154c5f2/sold, https://alt.xyz/itm/6e82958c-ce04-4173-8f47-17a530cfa25d/sold
@@ -127213,10 +127215,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 5 sales, newest 2025-12-13 at $875
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Hitmonchan #55
-`hitmonchan-japanese-tag-bolt-55` · checked 2026-12-24 · https://alt.xyz/itm/4647a026-4d62-4d9a-9cfd-bd016260d572/sold
+`hitmonchan-japanese-tag-bolt-55` · checked 2026-12-25 · https://alt.xyz/itm/4647a026-4d62-4d9a-9cfd-bd016260d572/sold, https://alt.xyz/itm/e7de0e2e-1fff-454e-949f-fd4643d2d318/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $111
-- **CGC 10**: 1 sale, newest 2026-10-04 at $55
+- **PSA 10**: 6 sales, newest 2026-09-28 at $111
+- **PSA 9**: 2 sales, newest 2026-05-01 at $20
+- **CGC 10**: 16 sales, newest 2026-11-29 at $30
+- **CGC 9**: 12 sales, newest 2026-10-06 at $13
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-11-06 at $80
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Blastoise #23
 `blastoise-japanese-tag-bolt-holo-23` · checked 2026-12-24 · https://alt.xyz/itm/912f287a-7b29-426c-b9cf-630563c9e783/sold
