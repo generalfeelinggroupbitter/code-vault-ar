@@ -14866,3 +14866,5 @@ machamp-marshadow-gx-unbroken-bonds-221 | ONEREAD-DONE | 2026-12-25 | replaced 3
 alolan-raichu-gx-raichu-unified-minds-241 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 1 from Alt
 keldeo-gx-unified-minds-219 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades
 charizard-gx-reshiram-unbroken-bonds-194 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 3 from Alt
+arceus-dialga-palkia-gx-cosmic-eclipse-258 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 28 grades
+latios-gx-unified-minds-78 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 25 grades
