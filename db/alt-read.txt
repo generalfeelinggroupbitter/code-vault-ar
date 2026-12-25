@@ -14457,3 +14457,5 @@ moltres-panini-limited-277 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 
 eevee-snorlax-gx-japanese-tag-bolt-66 | ONEREAD-DONE | 2026-12-25 | replaced 38 sales (last 12 months + Alt's span per grade) with 202 from Alt; pop 30 grades
 zapdos-panini-limited-279 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 11 grades
 lugia-gx-japanese-super-burst-impact-72 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 22 grades
+alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-59 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 11 grades
+lance-dragon-majesty-holo-61 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 17 grades

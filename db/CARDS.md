@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597200 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597292 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124337,10 +124337,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-12-28 at $6
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Lance #61
-`lance-dragon-majesty-holo-61` · checked 2026-12-24 · https://alt.xyz/itm/43b48eaf-754c-4cdb-95c5-d8a0f267d075/sold
+`lance-dragon-majesty-holo-61` · checked 2026-12-25 · https://alt.xyz/itm/43b48eaf-754c-4cdb-95c5-d8a0f267d075/sold, https://alt.xyz/itm/a368f376-0bab-4899-aaa5-055a67d476ac/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-15 at $100
-- **CGC 10**: 1 sale, newest 2026-10-02 at $193
+- **PSA 10**: 1 sale, newest 2021-06-28 at $108
+- **PSA 9**: 16 sales, newest 2026-10-15 at $100
+- **PSA 8**: 12 sales, newest 2026-12-19 at $24
+- **PSA 7**: 2 sales, newest 2025-03-09 at $7
+- **CGC 10**: 3 sales, newest 2026-10-02 at $193
+- **CGC 9.5**: 1 sale, newest 2026-06-28 at $10
+- **CGC 9**: 7 sales, newest 2026-11-01 at $31
+- **CGC 8.5**: 1 sale, newest 2024-05-30 at $6
+- **CGC 8**: 2 sales, newest 2026-10-13 at $28
+- **BGS 9**: 2 sales, newest 2023-05-28 at $7
+- **CGC 7.5**: 1 sale, newest 2024-05-30 at $6
+- **CGC Authentic**: 11 sales, newest 2026-10-27 at $6
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Victini #7
 `victini-dragon-majesty-holo-7` · checked 2026-12-25 · https://alt.xyz/itm/597986b8-d34a-4828-83f2-09d00f044b21/sold, https://alt.xyz/itm/e6bbb21d-d36a-47b8-a583-e1fb74f123df/sold
@@ -124509,9 +124519,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-12 at $50
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Alolan Ninetales Gx #059
-`alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-59` · checked 2026-12-24 · https://alt.xyz/itm/e7a8165e-c666-44e4-9208-891447fefb40/sold
+`alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-59` · checked 2026-12-25 · https://alt.xyz/itm/e7a8165e-c666-44e4-9208-891447fefb40/sold, https://alt.xyz/itm/63548e66-0572-4262-94d6-cb539a073ea9/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-04 at $138
+- **PSA 10**: 16 sales, newest 2026-11-04 at $138
+- **PSA 9**: 15 sales, newest 2026-01-24 at $36
+- **PSA 8**: 2 sales, newest 2023-12-16 at $25
+- **CGC 10**: 1 sale, newest 2025-10-16 at $128
+- **CGC 9**: 1 sale, newest 2026-09-06 at $19
+- **CGC Pristine 10**: 3 sales, newest 2026-09-28 at $103
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Gardevoir #030
 `gardevoir-japanese-enhanced-expansion-pack-fairy-rise-30` · checked 2026-12-24 · https://alt.xyz/itm/3ce0d4dd-7e52-4c0b-97f8-01f628fabd62/sold
