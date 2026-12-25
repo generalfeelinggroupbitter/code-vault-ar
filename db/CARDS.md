@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603475 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603508 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123159,9 +123159,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-19 at $3,000
 
 ## 2018 Pokémon Japanese Sm Promo Pokémon Card Gym Cynthia #266
-`cynthia-japanese-promo-266` · checked 2026-12-24 · https://alt.xyz/itm/011db8d6-59c4-486f-921b-2b80e7078db0/sold
+`cynthia-japanese-promo-266` · checked 2026-12-25 · https://alt.xyz/itm/011db8d6-59c4-486f-921b-2b80e7078db0/sold, https://alt.xyz/itm/e29e342f-b7d6-436b-a3f5-201f5fbaf15d/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-13 at $60
+- **PSA 10**: 10 sales, newest 2025-09-01 at $202
+- **PSA 9**: 10 sales, newest 2026-12-13 at $60
+- **PSA 8**: 2 sales, newest 2025-04-27 at $30
 
 ## 2018 Pokémon Japanese Sm Promo Pokémon Card Gym Jolteon #299
 `jolteon-japanese-promo-299` · checked 2026-12-25 · https://alt.xyz/itm/49b639a4-2ee9-4e72-919f-519333e9c04a/sold, https://alt.xyz/itm/9fa1a2fe-4b70-47d4-9f09-9180fb76a826/sold
@@ -128919,9 +128921,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-25 at $91
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Riolu #29
-`riolu-japanese-ultra-29` · checked 2026-12-24 · https://alt.xyz/itm/5542f5ee-237b-452e-bbd9-bbbea94a4780/sold
+`riolu-japanese-ultra-29` · checked 2026-12-25 · https://alt.xyz/itm/5542f5ee-237b-452e-bbd9-bbbea94a4780/sold, https://alt.xyz/itm/05e0b3ea-e9df-488d-a368-9eb6bed1730f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $60
+- **PSA 10**: 9 sales, newest 2026-10-19 at $60
+- **PSA 9**: 6 sales, newest 2026-10-11 at $23
 
 ## 2018 Ultra Pokémon Gx Shiny Alolan Marowak #40
 `alolan-marowak-ultra-40` · checked 2026-12-25 · https://alt.xyz/itm/fb4400b8-9d32-4c76-87c1-d7d99855e5c6/sold, https://alt.xyz/itm/ac11466c-ee97-4116-9a42-eb3054b73a80/sold
