@@ -14281,3 +14281,5 @@ tauros-gx-japanese-promo-263 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (las
 lucario-gx-japanese-strength-expansion-pack-ultra-force-59 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 15 grades
 lucario-star-promo-prerelease-sm95 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 17 grades
 tyranitar-celestial-storm-reverse-holo-87 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 12 grades
+ultra-necrozma-gx-forbidden-light-95 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
+eevee-daiichi-pan-december-2018-promotion-295 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 17 grades
