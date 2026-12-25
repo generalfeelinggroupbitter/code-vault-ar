@@ -14153,3 +14153,5 @@ yokohamas-pikachu-japanese-promo-283 | ONEREAD-DONE | 2026-12-25 | replaced 45 s
 blissey-lost-thunder-cosmos-holo-153 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 1 from Alt
 suicune-gx-lost-thunder-220 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 28 grades
 lucario-gx-forbidden-light-135 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 26 grades
+raikou-lost-thunder-staff-prerelease-holo-sm150 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 15 grades
+magikarp-wailord-gx-japanese-tag-bolt-99 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 28 grades

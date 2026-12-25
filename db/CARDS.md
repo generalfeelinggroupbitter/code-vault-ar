@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584139 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584263 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123070,13 +123070,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-30 at $50
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Holo Prerelease Staff Raikou #SM150
-`raikou-lost-thunder-staff-prerelease-holo-sm150` · checked 2026-12-24 · https://alt.xyz/itm/c42fad57-d888-4b62-8a91-bbf51eb1eb66/sold
+`raikou-lost-thunder-staff-prerelease-holo-sm150` · checked 2026-12-25 · https://alt.xyz/itm/c42fad57-d888-4b62-8a91-bbf51eb1eb66/sold, https://alt.xyz/itm/dc5f2da1-4111-40fa-81a1-97a35f6ee5b2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $1,989
-- **PSA 9**: 2 sales, newest 2026-11-17 at $650
-- **PSA 8**: 2 sales, newest 2026-11-08 at $419
-- **PSA 7**: 2 sales, newest 2026-10-23 at $75
-- **CGC 9**: 2 sales, newest 2026-12-04 at $566
+- **PSA 10**: 12 sales, newest 2026-11-08 at $1,989
+- **PSA 9**: 15 sales, newest 2026-11-17 at $650
+- **PSA 8**: 12 sales, newest 2026-11-08 at $419
+- **PSA 7**: 11 sales, newest 2026-12-11 at $33
+- **PSA 6**: 3 sales, newest 2026-08-16 at $71
+- **CGC 9**: 10 sales, newest 2026-12-04 at $566
+- **CGC 8.5**: 2 sales, newest 2026-07-31 at $71
+- **CGC 8**: 2 sales, newest 2026-10-30 at $42
+- **BGS 9**: 3 sales, newest 2023-08-10 at $60
+- **BGS 8.5**: 1 sale, newest 2026-01-14 at $66
+- **CGC 6.5**: 1 sale, newest 2025-07-27 at $13
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Yellow A Alternate Art-1st Place-League Challenge Professor Elm's Lecture #188a
 `professor-elms-lecture-lost-thunder-188` · checked 2026-12-25 · https://alt.xyz/itm/e7088771-80fc-49dc-b300-ba79785c1af1/sold, https://alt.xyz/itm/d78bf786-a853-4cb7-a365-57e57dd49f54/sold, https://alt.xyz/itm/113dfb00-f99d-4819-aa6a-dcb59c448a03/sold, https://alt.xyz/itm/bd72e6ee-9b84-4ffa-86c1-f53a80a10bb4/sold
@@ -125451,12 +125457,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-18 at $55
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Magikarp/Wailord Gx #99
-`magikarp-wailord-gx-japanese-tag-bolt-99` · checked 2026-12-24 · https://alt.xyz/itm/c9709526-453e-4129-889b-3b312ddff2a3/sold
+`magikarp-wailord-gx-japanese-tag-bolt-99` · checked 2026-12-25 · https://alt.xyz/itm/c9709526-453e-4129-889b-3b312ddff2a3/sold, https://alt.xyz/itm/a4193cb7-d5f0-43d4-8040-9450ce3cbc2c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,713
-- **PSA 9**: 9 sales, newest 2026-12-13 at $449
-- **PSA 8**: 2 sales, newest 2026-11-08 at $448
-- **BGS 9.5**: 2 sales, newest 2026-11-29 at $780
+- **PSA 10**: 13 sales, newest 2026-12-06 at $1,868
+- **PSA 9**: 14 sales, newest 2026-12-13 at $449
+- **PSA 8**: 15 sales, newest 2026-11-08 at $448
+- **PSA 7**: 2 sales, newest 2026-08-11 at $285
+- **PSA 6**: 3 sales, newest 2025-12-08 at $181
+- **PSA 5**: 1 sale, newest 2024-04-20 at $61
+- **PSA 1**: 1 sale, newest 2025-09-23 at $315
+- **CGC 10**: 14 sales, newest 2026-09-03 at $1,005
+- **CGC 9.5**: 1 sale, newest 2025-08-04 at $288
+- **CGC 9**: 9 sales, newest 2026-01-13 at $310
+- **BGS 10**: 3 sales, newest 2026-05-05 at $3,215
+- **BGS 9.5**: 4 sales, newest 2026-11-29 at $780
+- **BGS 9**: 2 sales, newest 2025-08-07 at $300
+- **BGS 8**: 1 sale, newest 2023-12-23 at $119
+- **BGS Black Label 10**: 2 sales, newest 2026-09-20 at $55,200
+- **CGC 6.5**: 1 sale, newest 2024-12-29 at $48
+- **CGC Pristine 10**: 4 sales, newest 2026-12-20 at $1,350
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Pikachu/Zekrom Gx #031
 `pikachu-zekrom-gx-japanese-tag-bolt-31` · checked 2026-12-24 · https://alt.xyz/itm/9cb11f3f-b7f2-4611-bfb0-73579f918153/sold
