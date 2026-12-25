@@ -14882,3 +14882,5 @@ cobalion-gx-team-up-168 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 
 venomoth-gx-unbroken-bonds-216 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
 gardevoir-sylveon-gx-unbroken-bonds-204 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 27 grades
 detective-pikachu-japanese-promo-337 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 20 grades
+lunala-solgaleo-gx-japanese-dream-league-63 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 27 grades
+mega-sableye-tyranitar-gx-unified-minds-245 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 28 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 624420 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 624585 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132825,14 +132825,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-05 at $482
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Lunala/Solgaleo Gx #063
-`lunala-solgaleo-gx-japanese-dream-league-63` · checked 2026-12-24 · https://alt.xyz/itm/6d1a1ad9-84f2-4905-8f0f-1867b959c9b4/sold
+`lunala-solgaleo-gx-japanese-dream-league-63` · checked 2026-12-25 · https://alt.xyz/itm/6d1a1ad9-84f2-4905-8f0f-1867b959c9b4/sold, https://alt.xyz/itm/c6535f36-0e29-4aad-9a84-ca1664623832/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-23 at $409
-- **PSA 9**: 4 sales, newest 2026-12-23 at $150
-- **PSA 8**: 1 sale, newest 2026-12-06 at $144
-- **CGC 10**: 2 sales, newest 2026-12-11 at $228
-- **CGC 9**: 1 sale, newest 2026-10-20 at $138
-- **BGS 10**: 1 sale, newest 2026-11-29 at $456
+- **PSA 9**: 15 sales, newest 2026-12-23 at $150
+- **PSA 8**: 8 sales, newest 2026-12-06 at $144
+- **PSA 7**: 4 sales, newest 2026-01-02 at $195
+- **PSA 6**: 2 sales, newest 2026-09-04 at $114
+- **PSA 5**: 1 sale, newest 2025-06-14 at $68
+- **PSA 4**: 1 sale, newest 2025-01-17 at $75
+- **PSA 3**: 2 sales, newest 2025-10-19 at $51
+- **CGC 10**: 16 sales, newest 2026-12-12 at $132
+- **CGC 9**: 3 sales, newest 2026-10-20 at $138
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $222
+- **BGS 10**: 14 sales, newest 2026-11-29 at $456
+- **BGS 9.5**: 15 sales, newest 2026-08-13 at $262
+- **BGS 9**: 1 sale, newest 2025-06-15 at $167
+- **BGS Black Label 10**: 3 sales, newest 2025-12-14 at $3,100
+- **CGC 5.5**: 1 sale, newest 2026-06-14 at $124
+- **CGC 7.5**: 1 sale, newest 2024-08-06 at $21
+- **CGC Pristine 10**: 15 sales, newest 2026-12-17 at $391
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Mimikyu #058
 `mimikyu-japanese-dream-league-58` · checked 2026-12-25 · https://alt.xyz/itm/2af88ff3-65b5-4e17-a82a-eebb46496d5f/sold, https://alt.xyz/itm/852b5d8e-6026-415c-9b86-e5ae852b2696/sold
@@ -136655,11 +136667,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-18 at $135
 
 ## 2019 Unified Minds English Mega Sableye/Tyranitar Gx #245
-`mega-sableye-tyranitar-gx-unified-minds-245` · checked 2026-12-24 · https://alt.xyz/itm/96d02688-ae8d-43bd-802c-c7a060e5f615/sold
+`mega-sableye-tyranitar-gx-unified-minds-245` · checked 2026-12-25 · https://alt.xyz/itm/96d02688-ae8d-43bd-802c-c7a060e5f615/sold, https://alt.xyz/itm/d6e94cb5-743c-4f83-b1f5-e6caea1646b0/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $599
-- **PSA 9**: 3 sales, newest 2026-11-01 at $155
-- **CGC 10**: 1 sale, newest 2026-09-27 at $156
+- **PSA 10**: 14 sales, newest 2026-12-20 at $599
+- **PSA 9**: 15 sales, newest 2026-12-03 at $115
+- **PSA 8**: 16 sales, newest 2026-09-26 at $61
+- **PSA 7**: 2 sales, newest 2026-07-02 at $75
+- **PSA 6**: 1 sale, newest 2024-02-25 at $13
+- **PSA 5**: 2 sales, newest 2023-10-01 at $8
+- **PSA 1**: 1 sale, newest 2025-12-17 at $52
+- **CGC 10**: 10 sales, newest 2026-09-27 at $156
+- **CGC 9.5**: 1 sale, newest 2026-03-01 at $56
+- **CGC 9**: 12 sales, newest 2026-12-13 at $113
+- **CGC 8.5**: 4 sales, newest 2026-04-26 at $62
+- **CGC 8**: 2 sales, newest 2025-11-05 at $52
+- **BGS 9**: 1 sale, newest 2022-09-17 at $60
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $58
 
 ## 2019 World Championship Decks English Pikarom Judge Haruki Miyamoto Alolan Raichu Gx #54
 `alolan-raichu-gx-world-championship-decks-54` · checked 2026-12-24 · https://alt.xyz/itm/63b8953c-5b52-4cfd-84e3-89861284fb2d/sold
