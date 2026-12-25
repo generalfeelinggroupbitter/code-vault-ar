@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623338 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623399 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135173,9 +135173,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-23 at $720
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #221
-`machamp-marshadow-gx-unbroken-bonds-221` · checked 2026-12-24 · https://alt.xyz/itm/796bcfcb-d1fc-4df0-981f-c2920fe2fc58/sold
+`machamp-marshadow-gx-unbroken-bonds-221` · checked 2026-12-25 · https://alt.xyz/itm/796bcfcb-d1fc-4df0-981f-c2920fe2fc58/sold, https://alt.xyz/itm/4bc10191-267a-4965-9b17-202d2cba88ba/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-12 at $430
+- **PSA 10**: 16 sales, newest 2026-12-12 at $430
+- **PSA 9**: 16 sales, newest 2026-12-21 at $115
+- **PSA 8**: 15 sales, newest 2025-05-01 at $39
+- **PSA 7**: 3 sales, newest 2026-02-25 at $60
+- **PSA 6**: 1 sale, newest 2024-12-12 at $22
+- **PSA 5**: 1 sale, newest 2024-12-25 at $20
+- **CGC 10**: 6 sales, newest 2026-10-01 at $103
+- **CGC 9.5**: 1 sale, newest 2024-11-15 at $14
+- **CGC 9**: 5 sales, newest 2026-10-25 at $48
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $36
+- **CGC 8**: 1 sale, newest 2026-09-27 at $49
+- **BGS 9.5**: 4 sales, newest 2025-01-21 at $107
+- **BGS 9**: 2 sales, newest 2022-06-26 at $30
+- **BGS 8**: 1 sale, newest 2024-03-10 at $22
+- **CGC 7.5**: 2 sales, newest 2026-03-01 at $46
+- **CGC Authentic**: 1 sale, newest 2025-03-30 at $26
+- **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $275
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #82
 `machamp-marshadow-gx-unbroken-bonds-82` · checked 2026-12-24 · https://alt.xyz/itm/2d9f4255-cfd9-47b2-9c5c-1a88808c33df/sold
@@ -135513,10 +135529,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-10 at $510
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Raichu Gx/Raichu #241
-`alolan-raichu-gx-raichu-unified-minds-241` · checked 2026-12-24 · https://alt.xyz/itm/8d123af3-9228-4bda-ac00-4fabe671fe06/sold
+`alolan-raichu-gx-raichu-unified-minds-241` · checked 2026-12-25 · https://alt.xyz/itm/8d123af3-9228-4bda-ac00-4fabe671fe06/sold, https://alt.xyz/itm/406aed3b-60da-4f65-a47b-1ca89155329d/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-23 at $613
-- **PSA 9**: 4 sales, newest 2026-12-01 at $170
+- **SGC 9**: 1 sale, newest 2025-07-30 at $75
 
 ## 2019 Pokémon Sun and Moon Unified Minds Alolan Raichu/Raichu Gx #220
 `alolan-raichu-raichu-gx-unified-minds-220` · checked 2026-12-24 · https://alt.xyz/itm/ebc589d7-45b9-4ce9-8dc5-ce1ab994859f/sold

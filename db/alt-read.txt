@@ -14862,3 +14862,5 @@ vileplume-gx-cosmic-eclipse-211 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales 
 cleffa-igglybuff-gx-togepi-japanese-tag-team-all-stars-185 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 15 grades
 garchomp-giratina-gx-japanese-gg-end-60 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 23 grades
 giratina-japanese-tag-team-gx-all-stars-58 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 15 grades
+machamp-marshadow-gx-unbroken-bonds-221 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 26 grades
+alolan-raichu-gx-raichu-unified-minds-241 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 1 from Alt
