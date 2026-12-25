@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591713 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591820 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126171,11 +126171,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-20 at $66
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Eevee/Snorlax Gx #115
-`eevee-snorlax-gx-japanese-tag-bolt-115` · checked 2026-12-24 · https://alt.xyz/itm/f5e8f931-0f54-4806-9733-1e6200864799/sold
+`eevee-snorlax-gx-japanese-tag-bolt-115` · checked 2026-12-25 · https://alt.xyz/itm/f5e8f931-0f54-4806-9733-1e6200864799/sold, https://alt.xyz/itm/e011ca9a-d135-4679-ada2-d39c4bd6e621/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-15 at $420
-- **PSA 9**: 3 sales, newest 2026-12-17 at $100
-- **CGC 9**: 1 sale, newest 2026-11-02 at $127
+- **PSA 10**: 15 sales, newest 2026-12-24 at $280
+- **PSA 9**: 16 sales, newest 2026-12-17 at $100
+- **PSA 8**: 5 sales, newest 2025-08-08 at $50
+- **PSA 7**: 1 sale, newest 2023-06-19 at $31
+- **CGC 10**: 8 sales, newest 2026-08-19 at $250
+- **CGC 9.5**: 1 sale, newest 2025-05-12 at $99
+- **CGC 9**: 4 sales, newest 2026-11-02 at $127
+- **BGS 10**: 3 sales, newest 2024-07-23 at $233
+- **BGS 9.5**: 2 sales, newest 2023-05-28 at $56
+- **CGC Pristine 10**: 15 sales, newest 2026-12-23 at $369
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Electrode #037
 `electrode-japanese-tag-bolt-37` · checked 2026-12-24 · https://alt.xyz/itm/50f32a30-92a0-4a88-87a1-6e7fc5205317/sold
@@ -126602,11 +126609,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-09-27 at $23
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Glaceon Gx #39
-`glaceon-gx-ultra-prism-39` · checked 2026-12-24 · https://alt.xyz/itm/6b46fb1a-2330-4f77-8862-b9d72b79f413/sold
+`glaceon-gx-ultra-prism-39` · checked 2026-12-25 · https://alt.xyz/itm/6b46fb1a-2330-4f77-8862-b9d72b79f413/sold, https://alt.xyz/itm/2535c649-e3ce-440d-8acd-877a2615893a/sold
 
 - **PSA 10**: 13 sales, newest 2026-11-18 at $375
-- **PSA 9**: 1 sale, newest 2026-10-27 at $59
-- **CGC 10**: 1 sale, newest 2026-11-28 at $100
+- **PSA 9**: 14 sales, newest 2026-10-27 at $59
+- **PSA 8**: 16 sales, newest 2026-12-11 at $18
+- **PSA 7**: 3 sales, newest 2026-08-16 at $11
+- **PSA 6**: 3 sales, newest 2026-10-17 at $17
+- **CGC 10**: 4 sales, newest 2026-11-28 at $100
+- **CGC 9**: 4 sales, newest 2026-08-24 at $18
+- **CGC 8.5**: 2 sales, newest 2025-12-06 at $10
+- **CGC 8**: 2 sales, newest 2025-07-27 at $9
+- **CGC 7**: 1 sale, newest 2026-08-03 at $6
+- **BGS 9.5**: 1 sale, newest 2022-03-30 at $31
+- **CGC 6.5**: 1 sale, newest 2024-12-26 at $9
+- **CGC 7.5**: 1 sale, newest 2025-09-21 at $10
+- **CGC Authentic**: 3 sales, newest 2026-11-02 at $7
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Holo Giratina #58
 `giratina-ultra-prism-holo-58` · checked 2026-12-25 · https://alt.xyz/itm/c634c585-e6ca-4cc9-b4af-d1217b0f97fe/sold, https://alt.xyz/itm/33049deb-2c7d-417d-be08-99e5e1a3fb5a/sold

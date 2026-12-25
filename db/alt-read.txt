@@ -14326,3 +14326,5 @@ blaines-last-stand-japanese-dragon-storm-58 | ONEREAD-DONE | 2026-12-25 | replac
 leafeon-gx-ultra-prism-13 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
 dusk-mane-necrozma-gx-ultra-prism-163 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 21 grades
 escape-board-ultra-prism-staff-122 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 10 grades
+glaceon-gx-ultra-prism-39 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades
+eevee-snorlax-gx-japanese-tag-bolt-115 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
