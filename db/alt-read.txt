@@ -14579,3 +14579,4 @@ emmet-ingo-ultra-155 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 mon
 squirtle-japanese-tag-bolt-21 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 14 grades
 vaporeon-gx-japanese-7 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 20 grades
 ralts-ultra-194 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 12 grades
+stevens-resolve-japanese-sky-splitting-charisma-102 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 15 grades

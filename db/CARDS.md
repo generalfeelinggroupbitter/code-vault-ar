@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602273 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602295 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128694,9 +128694,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-01 at $55
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Steven's Resolve #102
-`stevens-resolve-japanese-sky-splitting-charisma-102` · checked 2026-12-24 · https://alt.xyz/itm/0a6642a6-b024-4c45-8adb-eff221412081/sold
+`stevens-resolve-japanese-sky-splitting-charisma-102` · checked 2026-12-25 · https://alt.xyz/itm/0a6642a6-b024-4c45-8adb-eff221412081/sold, https://alt.xyz/itm/222daef6-affa-4636-8f83-317d1c6ead87/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $90
+- **PSA 10**: 16 sales, newest 2026-10-09 at $90
+- **PSA 9**: 4 sales, newest 2025-12-07 at $44
+- **CGC 10**: 1 sale, newest 2025-04-06 at $106
+- **CGC 7.5**: 1 sale, newest 2025-11-09 at $40
+- **CGC Pristine 10**: 2 sales, newest 2026-06-30 at $145
 
 ## 2018 Tag Bolt - Sm9 Japanese Latias/Latios Gx #104
 `latias-latios-gx-japanese-tag-bolt-sm9-104` · checked 2026-12-25 · https://alt.xyz/itm/c9202661-6990-4e44-b9e5-a468cf54e694/sold, https://alt.xyz/itm/fe0c3b32-5637-4f1b-a0b7-9a1a7df56c87/sold
