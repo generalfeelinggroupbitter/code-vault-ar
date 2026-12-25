@@ -15106,3 +15106,5 @@ eevee-japanese-promo-326 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12
 articuno-moltres-zapdos-gx-hidden-fates-elite-trainer-box-sm210 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 18 grades
 volcanion-holo-unbroken-bonds-holo-25 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
 incineroar-gx-team-up-97 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 20 grades
+greninja-zoroark-gx-night-unison-58 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
+articuno-moltres-zapdos-gx-hidden-fates-69 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 239 from Alt; pop 39 grades

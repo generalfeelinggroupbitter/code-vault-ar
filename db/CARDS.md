@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639580 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 639856 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134288,9 +134288,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-06-24 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Secret Rare Articuno/Moltres/Zapdos Gx #69
-`articuno-moltres-zapdos-gx-hidden-fates-69` · checked 2026-12-24 · https://alt.xyz/itm/b1fc066e-6fac-4f9d-95df-d6ccb6c4ed46/sold
+`articuno-moltres-zapdos-gx-hidden-fates-69` · checked 2026-12-25 · https://alt.xyz/itm/b1fc066e-6fac-4f9d-95df-d6ccb6c4ed46/sold, https://alt.xyz/itm/b0bbc3bd-c1e6-431d-a98f-3ab56e35332c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $158
+- **PSA 10**: 15 sales, newest 2026-12-24 at $160
+- **PSA 9**: 16 sales, newest 2026-12-24 at $50
+- **PSA 8**: 16 sales, newest 2026-11-29 at $41
+- **PSA 7**: 16 sales, newest 2026-10-31 at $37
+- **PSA 6**: 3 sales, newest 2026-10-30 at $48
+- **PSA 5**: 3 sales, newest 2025-09-07 at $21
+- **PSA 3**: 1 sale, newest 2025-11-17 at $19
+- **PSA 1**: 4 sales, newest 2026-11-08 at $37
+- **CGC 10**: 16 sales, newest 2026-12-20 at $55
+- **CGC 9.5**: 15 sales, newest 2026-11-20 at $33
+- **CGC 9**: 15 sales, newest 2026-12-20 at $24
+- **CGC 8.5**: 16 sales, newest 2026-10-18 at $23
+- **CGC 8**: 10 sales, newest 2026-05-30 at $25
+- **CGC 7**: 1 sale, newest 2026-07-26 at $28
+- **BGS 10**: 14 sales, newest 2026-06-28 at $383
+- **BGS 9.5**: 16 sales, newest 2026-11-25 at $66
+- **BGS 9**: 15 sales, newest 2026-12-13 at $42
+- **BGS 8.5**: 10 sales, newest 2025-09-14 at $37
+- **BGS 8**: 3 sales, newest 2026-09-15 at $36
+- **BGS Black Label 10**: 1 sale, newest 2021-05-06 at $1,300
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $31
+- **CGC 7.5**: 2 sales, newest 2026-01-03 at $22
+- **CGC Authentic**: 7 sales, newest 2026-08-11 at $70
+- **CGC Pristine 10**: 13 sales, newest 2026-12-20 at $91
+- **PSA Authentic**: 1 sale, newest 2022-04-12 at $151
+- **SGC 10**: 3 sales, newest 2024-02-24 at $15
+- **SGC 8.5**: 1 sale, newest 2025-09-14 at $43
+- **SGC 9**: 2 sales, newest 2023-03-14 at $23
+- **SGC 9.5**: 2 sales, newest 2022-02-25 at $20
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Electrode Gx #SV57
 `electrode-gx-hidden-fates-sv57` · checked 2026-12-24 · https://alt.xyz/itm/0b4bb4ee-fdad-496b-8ba0-046b0999effd/sold
@@ -134689,9 +134717,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2022-12-16 at $350
 
 ## 2019 Pokémon Sun and Moon Night Unison Greninja/Zoroark Gx #58
-`greninja-zoroark-gx-night-unison-58` · checked 2026-12-24 · https://alt.xyz/itm/11922a93-ecf5-4b8a-8890-e4c9098e63bc/sold
+`greninja-zoroark-gx-night-unison-58` · checked 2026-12-25 · https://alt.xyz/itm/11922a93-ecf5-4b8a-8890-e4c9098e63bc/sold, https://alt.xyz/itm/d5247624-9a9e-4775-8f30-4c1b74d4873a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-01 at $214
+- **PSA 10**: 16 sales, newest 2026-12-01 at $214
+- **PSA 9**: 16 sales, newest 2026-12-19 at $41
+- **PSA 8**: 7 sales, newest 2025-09-24 at $30
+- **PSA 6**: 1 sale, newest 2023-09-24 at $13
+- **CGC 10**: 6 sales, newest 2026-12-17 at $55
+- **CGC 9.5**: 4 sales, newest 2026-08-23 at $50
+- **CGC 9**: 1 sale, newest 2026-06-12 at $30
+- **BGS 9.5**: 1 sale, newest 2023-11-15 at $17
+- **CGC Pristine 10**: 3 sales, newest 2025-12-22 at $78
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Double Rare Gardevoir/Sylveon Gx #031
 `gardevoir-sylveon-gx-japanese-night-unison-31` · checked 2026-12-24 · https://alt.xyz/itm/59ae6cfd-e9a2-48fa-8a19-69ef2214f07f/sold
