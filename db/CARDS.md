@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598271 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598295 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122875,9 +122875,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-23 at $125
 
 ## 2018 Pokémon Dragon Storm Japanese Zekrom #33
-`zekrom-japanese-dragon-storm-33` · checked 2026-12-24 · https://alt.xyz/itm/19faee5c-e663-4eb3-9248-4b1b95971409/sold
+`zekrom-japanese-dragon-storm-33` · checked 2026-12-25 · https://alt.xyz/itm/19faee5c-e663-4eb3-9248-4b1b95971409/sold, https://alt.xyz/itm/0ec09e53-be45-459c-9626-ed610aab59bc/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-24 at $68
+- **PSA 10**: 10 sales, newest 2026-11-24 at $68
+- **PSA 9**: 4 sales, newest 2026-11-11 at $42
+- **PSA 8**: 1 sale, newest 2023-12-17 at $12
+- **CGC 10**: 6 sales, newest 2026-12-13 at $10
+- **CGC 9**: 1 sale, newest 2026-01-11 at $7
+- **CGC 8.5**: 1 sale, newest 2026-01-11 at $6
+- **CGC Pristine 10**: 6 sales, newest 2026-10-01 at $28
 
 ## 2018 Pokémon Dragon Storm Japanese Zinnia #59
 `zinnia-japanese-dragon-storm-59` · checked 2026-12-25 · https://alt.xyz/itm/281e08b4-820d-4bd2-abda-e27c62d6772c/sold, https://alt.xyz/itm/819fcd92-fa53-480e-9f40-eea2cf7632fd/sold
