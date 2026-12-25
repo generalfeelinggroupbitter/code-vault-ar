@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601595 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601668 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128680,10 +128680,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-20 at $57
 
 ## 2018 Ultra Pokémon Gx Shiny Alolan Ninetales #89
-`alolan-ninetales-ultra-89` · checked 2026-12-24 · https://alt.xyz/itm/164b6841-e159-4834-9fbf-38de25150587/sold, https://alt.xyz/itm/95934b4e-bd05-4796-9a90-d3d7bf985316/sold
+`alolan-ninetales-ultra-89` · checked 2026-12-25 · https://alt.xyz/itm/164b6841-e159-4834-9fbf-38de25150587/sold, https://alt.xyz/itm/95934b4e-bd05-4796-9a90-d3d7bf985316/sold, https://alt.xyz/itm/7a186c4c-05e6-4d08-9f02-4e4704fc0d03/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-30 at $99
-- **PSA 9**: 1 sale, newest 2026-11-25 at $51
+- **PSA 10**: 16 sales, newest 2026-10-30 at $99
+- **PSA 9**: 16 sales, newest 2026-07-28 at $18
+- **PSA 8**: 6 sales, newest 2026-06-25 at $21
+- **CGC 10**: 16 sales, newest 2026-12-06 at $14
+- **CGC 9**: 3 sales, newest 2026-11-15 at $11
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $7
+- **CGC Authentic**: 1 sale, newest 2026-08-11 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $20
 
 ## 2018 Ultra Pokémon Gx Shiny Alolan Ninetales Gx #213
 `alolan-ninetales-gx-ultra-213` · checked 2026-12-25 · https://alt.xyz/itm/9c8ee435-754f-41d9-ab93-aca88ea6180c/sold, https://alt.xyz/itm/4da2cfa1-d275-420f-b68d-7d02987a4f8d/sold
@@ -128977,9 +128983,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $67
 
 ## 2018 Ultra Pokémon Gx Shiny Zweilous-Rev.Foil #72
-`zweilous-rev-foil-ultra-72` · checked 2026-12-24 · https://alt.xyz/itm/01f15678-03b6-4043-b47a-2214a22217d1/sold
+`zweilous-rev-foil-ultra-72` · checked 2026-12-25 · https://alt.xyz/itm/01f15678-03b6-4043-b47a-2214a22217d1/sold, https://alt.xyz/itm/4cb69908-1f3f-4fa1-96db-d38086f7eab2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $100
+- **PSA 10**: 5 sales, newest 2026-11-23 at $100
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Celesteela Gx #144
 `celesteela-gx-ultra-144` · checked 2026-12-25 · https://alt.xyz/itm/b8a966a7-4eb2-4496-80d4-8c7cc9755807/sold, https://alt.xyz/itm/9477adc0-87b0-46e9-a21b-3d2ed301f2d3/sold

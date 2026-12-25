@@ -14563,3 +14563,5 @@ piplup-ultra-31 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months +
 jolteon-japanese-promo-299 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 15 grades
 charmander-japanese-dragon-storm-1 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 14 grades
 magikarp-japanese-dragon-storm-15 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
+zweilous-rev-foil-ultra-72 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 2 grades
+alolan-ninetales-ultra-89 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 15 grades
