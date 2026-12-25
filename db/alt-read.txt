@@ -14637,3 +14637,5 @@ blaziken-japanese-champion-road-13 | MACHINE-FAIL | 2026-12-25 | no exact match 
 genesect-gx-japanese-enhanced-expansion-pack-thunderclap-spark-64 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
 typhlosion-star-promo-holo-sm185 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 19 grades
 dragonite-unified-minds-151 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 24 grades
+lillies-full-force-japanese-dream-league-68 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 28 grades
+giratina-unified-minds-holo-86 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
