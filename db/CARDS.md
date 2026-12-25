@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 609505 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 609677 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130664,13 +130664,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-14 at $135
 
 ## 2019 Pokémon Sun and Moon Black Star Hidden Fates Pin Collection Promo Holo Mew #SM215
-`mew-star-hidden-fates-pin-collection-promo-holo-sm215` · checked 2026-12-24 · https://alt.xyz/itm/7d36f46e-6e98-405a-addd-e0e6d631e0f7/sold
+`mew-star-hidden-fates-pin-collection-promo-holo-sm215` · checked 2026-12-25 · https://alt.xyz/itm/7d36f46e-6e98-405a-addd-e0e6d631e0f7/sold, https://alt.xyz/itm/c159d680-78b6-434c-9297-d005ab6d4144/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $2,850
+- **PSA 10**: 15 sales, newest 2026-11-21 at $2,850
 - **PSA 9**: 16 sales, newest 2026-12-23 at $175
-- **PSA 8**: 1 sale, newest 2026-11-22 at $157
-- **CGC 10**: 4 sales, newest 2026-12-06 at $220
-- **CGC 9**: 1 sale, newest 2026-11-26 at $135
+- **PSA 8**: 14 sales, newest 2026-12-20 at $75
+- **PSA 7**: 15 sales, newest 2026-12-16 at $60
+- **PSA 6**: 12 sales, newest 2026-08-15 at $24
+- **PSA 1**: 1 sale, newest 2026-02-01 at $60
+- **CGC 10**: 11 sales, newest 2026-12-06 at $220
+- **CGC 9.5**: 6 sales, newest 2026-11-15 at $74
+- **CGC 9**: 16 sales, newest 2026-12-13 at $48
+- **CGC 8.5**: 15 sales, newest 2026-11-10 at $28
+- **CGC 8**: 10 sales, newest 2026-12-02 at $27
+- **CGC 7**: 3 sales, newest 2026-12-06 at $25
+- **BGS 9.5**: 1 sale, newest 2024-06-30 at $24
+- **BGS 8.5**: 2 sales, newest 2024-01-28 at $19
+- **CGC 5.5**: 1 sale, newest 2026-06-14 at $12
+- **CGC 6**: 1 sale, newest 2026-07-30 at $20
+- **CGC 6.5**: 3 sales, newest 2026-10-11 at $16
+- **CGC 7.5**: 6 sales, newest 2026-11-02 at $38
+- **CGC Authentic**: 4 sales, newest 2026-08-18 at $36
+- **CGC Pristine 10**: 1 sale, newest 2025-04-07 at $200
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Cosmic Eclipse Prerelease Entei #SM219
 `entei-star-promo-prerelease-sm219` · checked 2026-12-24 · https://alt.xyz/itm/bc5c311a-b416-44cb-b968-e46ed046e0f7/sold
@@ -132886,11 +132901,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-12 at $270
 
 ## 2019 Pokémon Sun and Moon Team Up Cracked Ice Holo Blastoise #25
-`blastoise-team-up-cracked-ice-holo-25` · checked 2026-12-24 · https://alt.xyz/itm/f49b0851-1649-4d94-9063-82a822173926/sold
+`blastoise-team-up-cracked-ice-holo-25` · checked 2026-12-25 · https://alt.xyz/itm/f49b0851-1649-4d94-9063-82a822173926/sold, https://alt.xyz/itm/e68ad783-e9f7-454e-bcdc-0521018234b5/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $2,550
-- **PSA 9**: 4 sales, newest 2026-10-20 at $750
-- **PSA 8**: 1 sale, newest 2026-12-08 at $300
+- **PSA 10**: 14 sales, newest 2026-11-29 at $2,550
+- **PSA 9**: 15 sales, newest 2026-10-20 at $750
+- **PSA 8**: 16 sales, newest 2026-12-08 at $300
+- **PSA 7**: 3 sales, newest 2026-09-04 at $38
+- **PSA 6**: 2 sales, newest 2026-08-27 at $26
+- **PSA 3**: 2 sales, newest 2026-06-21 at $64
+- **PSA 1**: 1 sale, newest 2026-08-18 at $115
 
 ## 2019 Pokémon Sun and Moon Team Up Eevee/Snorlax Gx #120
 `eevee-snorlax-gx-team-up-120` · checked 2026-12-24 · https://alt.xyz/itm/dac8a55a-668a-4001-8697-07a5f2aa672c/sold
