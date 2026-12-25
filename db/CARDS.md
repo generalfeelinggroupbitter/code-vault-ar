@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599551 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599621 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128421,10 +128421,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-25 at $51
 
 ## 2018 Ultra Pokémon Gx Shiny Alolan Ninetales Gx #213
-`alolan-ninetales-gx-ultra-213` · checked 2026-12-24 · https://alt.xyz/itm/9c8ee435-754f-41d9-ab93-aca88ea6180c/sold
+`alolan-ninetales-gx-ultra-213` · checked 2026-12-25 · https://alt.xyz/itm/9c8ee435-754f-41d9-ab93-aca88ea6180c/sold, https://alt.xyz/itm/4da2cfa1-d275-420f-b68d-7d02987a4f8d/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-31 at $140
+- **PSA 10**: 15 sales, newest 2026-10-31 at $140
+- **PSA 9**: 16 sales, newest 2026-10-12 at $33
+- **PSA 8**: 13 sales, newest 2026-06-17 at $70
+- **PSA 7**: 1 sale, newest 2024-09-12 at $22
+- **CGC 10**: 8 sales, newest 2026-09-06 at $25
 - **CGC 9.5**: 1 sale, newest 2026-11-24 at $75
+- **CGC 9**: 5 sales, newest 2026-11-04 at $33
+- **CGC 8.5**: 1 sale, newest 2024-09-21 at $10
+- **BGS 10**: 1 sale, newest 2022-09-16 at $99
+- **BGS 9.5**: 3 sales, newest 2025-06-04 at $41
+- **BGS 9**: 2 sales, newest 2026-05-21 at $29
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $16
+- **CGC Pristine 10**: 6 sales, newest 2026-12-12 at $108
 
 ## 2018 Ultra Pokémon Gx Shiny Articuno Gx #214
 `articuno-gx-ultra-214` · checked 2026-12-25 · https://alt.xyz/itm/653b4158-2002-43fe-8f15-b17d47f3253e/sold, https://alt.xyz/itm/591a5bd3-ad5f-4a17-9a1b-eeaa6b758547/sold
