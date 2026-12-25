@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625839 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625927 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135035,9 +135035,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-08-29 at $40
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Cobalion Gx #189
-`cobalion-gx-team-up-189` · checked 2026-12-24 · https://alt.xyz/itm/68dc7c66-22ec-4edd-ba9d-c4a1d9d001f3/sold
+`cobalion-gx-team-up-189` · checked 2026-12-25 · https://alt.xyz/itm/68dc7c66-22ec-4edd-ba9d-c4a1d9d001f3/sold, https://alt.xyz/itm/05d93a2a-6af1-45d7-981c-fdc346c69980/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $276
+- **PSA 10**: 16 sales, newest 2026-12-20 at $276
+- **PSA 9**: 15 sales, newest 2026-10-11 at $40
+- **PSA 8**: 4 sales, newest 2026-05-19 at $40
+- **PSA 6**: 1 sale, newest 2026-09-22 at $28
+- **CGC 8**: 1 sale, newest 2026-12-13 at $20
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Eevee/Snorlax Gx #191
 `eevee-snorlax-gx-team-up-191` · checked 2026-12-25 · https://alt.xyz/itm/b70637d2-a385-44b3-bb74-2a8bf063ed5e/sold, https://alt.xyz/itm/56918db3-2041-41b4-9fe2-dc51d5e54d78/sold
@@ -136294,9 +136298,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-28 at $250
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Aerodactyl Gx #244
-`aerodactyl-gx-unified-minds-244` · checked 2026-12-24 · https://alt.xyz/itm/dd115d69-2709-4944-bcf3-5eed747b1481/sold
+`aerodactyl-gx-unified-minds-244` · checked 2026-12-25 · https://alt.xyz/itm/dd115d69-2709-4944-bcf3-5eed747b1481/sold, https://alt.xyz/itm/8a635fbb-3731-4bdd-81ae-791b818f00c2/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-20 at $288
+- **PSA 10**: 16 sales, newest 2026-12-20 at $395
+- **PSA 9**: 12 sales, newest 2026-12-13 at $53
+- **PSA 8**: 13 sales, newest 2026-03-09 at $55
+- **PSA 6**: 3 sales, newest 2026-07-12 at $10
+- **PSA 5**: 1 sale, newest 2023-10-11 at $23
+- **CGC 10**: 7 sales, newest 2026-10-18 at $115
+- **CGC 9**: 5 sales, newest 2026-12-13 at $13
+- **CGC 8.5**: 5 sales, newest 2026-10-11 at $30
+- **CGC 8**: 2 sales, newest 2026-12-14 at $16
+- **BGS 9**: 1 sale, newest 2025-08-14 at $25
+- **CGC 6.5**: 1 sale, newest 2026-06-01 at $14
+- **CGC Pristine 10**: 5 sales, newest 2026-11-17 at $336
+- **TAG 10**: 1 sale, newest 2026-02-26 at $54
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Alolan Exeggutor Gx/Rowlet #237
 `alolan-exeggutor-gx-rowlet-unified-minds-237` · checked 2026-12-24 · https://alt.xyz/itm/07c1aead-90e5-4331-8a78-60dc8b1b9faa/sold
