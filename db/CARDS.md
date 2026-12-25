@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636911 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636950 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -138423,9 +138423,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $166
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Celebration #306SP
-`celebration-japanese-sword-shield-promo-306` · checked 2026-12-24 · https://alt.xyz/itm/9bac8dd2-f091-4b81-98f2-3c81c5cdbe1f/sold
+`celebration-japanese-sword-shield-promo-306` · checked 2026-12-25 · https://alt.xyz/itm/9bac8dd2-f091-4b81-98f2-3c81c5cdbe1f/sold, https://alt.xyz/itm/5039ae59-c5ea-407b-b018-7c8a9a4cd493/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-05 at $199
+- **PSA 10**: 16 sales, newest 2026-12-20 at $197
+- **PSA 9**: 9 sales, newest 2024-10-30 at $90
+- **PSA 8**: 3 sales, newest 2024-08-02 at $20
+- **PSA 7**: 1 sale, newest 2023-03-01 at $57
+- **CGC 10**: 4 sales, newest 2026-01-17 at $59
+- **CGC 9**: 2 sales, newest 2026-02-06 at $70
+- **CGC 8.5**: 2 sales, newest 2026-01-28 at $52
+- **BGS 9**: 1 sale, newest 2026-02-19 at $100
+- **CGC Pristine 10**: 6 sales, newest 2026-05-17 at $5,612
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Galarian Slowpoke #172SP
 `galarian-slowpoke-japanese-sword-shield-promo-172` · checked 2026-12-25 · https://alt.xyz/itm/835fcc2b-3294-4b98-b2d1-9709ba74a5fa/sold, https://alt.xyz/itm/4fb7bf11-aafc-4455-9f39-09d04ce0c3b3/sold
