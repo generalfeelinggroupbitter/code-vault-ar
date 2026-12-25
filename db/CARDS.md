@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 610929 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 611134 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131514,22 +131514,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-29 at $190
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Lunala/Solgaleo Gx #216
-`lunala-solgaleo-gx-cosmic-eclipse-216` · checked 2026-12-24 · https://alt.xyz/itm/c4abe3e8-643e-4489-91e4-60f8034d4598/sold
+`lunala-solgaleo-gx-cosmic-eclipse-216` · checked 2026-12-25 · https://alt.xyz/itm/c4abe3e8-643e-4489-91e4-60f8034d4598/sold, https://alt.xyz/itm/3a4763a7-d795-4731-ad10-1db5d4d60b51/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,281
-- **PSA 9**: 16 sales, newest 2026-12-20 at $280
-- **PSA 8**: 3 sales, newest 2026-12-17 at $233
-- **PSA 7**: 1 sale, newest 2026-11-13 at $250
-- **PSA 6**: 1 sale, newest 2026-12-07 at $230
-- **CGC 10**: 5 sales, newest 2026-12-21 at $515
-- **CGC 9.5**: 1 sale, newest 2026-10-28 at $490
-- **CGC 9**: 2 sales, newest 2026-11-24 at $320
-- **CGC 8.5**: 2 sales, newest 2026-12-13 at $234
-- **CGC 8**: 1 sale, newest 2026-11-03 at $270
-- **BGS 9.5**: 1 sale, newest 2026-10-25 at $623
-- **BGS 9**: 1 sale, newest 2026-10-22 at $425
+- **PSA 10**: 16 sales, newest 2026-12-24 at $1,000
+- **PSA 9**: 14 sales, newest 2026-12-20 at $280
+- **PSA 8**: 16 sales, newest 2026-12-24 at $300
+- **PSA 7**: 16 sales, newest 2026-11-13 at $250
+- **PSA 6**: 5 sales, newest 2026-12-07 at $230
+- **PSA 5**: 1 sale, newest 2025-02-21 at $137
+- **PSA 4**: 2 sales, newest 2025-11-21 at $100
+- **PSA 1**: 5 sales, newest 2025-11-30 at $400
+- **CGC 10**: 16 sales, newest 2026-12-21 at $515
+- **CGC 9.5**: 11 sales, newest 2026-10-28 at $490
+- **CGC 9**: 15 sales, newest 2026-11-24 at $320
+- **CGC 8.5**: 10 sales, newest 2026-12-13 at $234
+- **CGC 8**: 3 sales, newest 2026-11-03 at $270
+- **BGS 9.5**: 10 sales, newest 2026-10-25 at $623
+- **BGS 9**: 7 sales, newest 2026-10-22 at $425
+- **BGS 8.5**: 3 sales, newest 2024-10-27 at $95
+- **BGS 8**: 1 sale, newest 2023-11-26 at $185
+- **BGS 7.5**: 1 sale, newest 2023-05-07 at $120
+- **CGC 3.5**: 1 sale, newest 2024-12-26 at $43
 - **CGC 5**: 1 sale, newest 2026-10-25 at $200
-- **CGC 6**: 1 sale, newest 2026-12-19 at $226
+- **CGC 6**: 2 sales, newest 2026-12-19 at $226
+- **CGC 6.5**: 2 sales, newest 2026-05-03 at $235
+- **CGC 7.5**: 2 sales, newest 2026-04-19 at $216
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $252
+- **CGC Pristine 10**: 7 sales, newest 2026-11-04 at $1,395
+- **PSA 8.5**: 1 sale, newest 2025-06-23 at $330
+- **PSA Authentic**: 2 sales, newest 2026-12-20 at $252
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Lunala/Solgaleo Gx #75
 `lunala-solgaleo-gx-cosmic-eclipse-75` · checked 2026-12-24 · https://alt.xyz/itm/d4fc8622-b30e-498d-8171-cde25939ab0b/sold
@@ -132675,12 +132688,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-19 at $143
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Braixen/Charizard Gx #68
-`braixen-charizard-gx-japanese-remix-bout-68` · checked 2026-12-24 · https://alt.xyz/itm/59292c24-ef7e-447a-83d8-33a7aa38462d/sold
+`braixen-charizard-gx-japanese-remix-bout-68` · checked 2026-12-25 · https://alt.xyz/itm/59292c24-ef7e-447a-83d8-33a7aa38462d/sold, https://alt.xyz/itm/23d25f85-4b51-440b-804e-4eed3fd7024f/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $710
-- **PSA 9**: 2 sales, newest 2026-12-10 at $142
-- **CGC 10**: 2 sales, newest 2026-12-11 at $199
-- **BBlack Label 10**: 1 sale, newest 2026-11-26 at $2,315
+- **PSA 10**: 13 sales, newest 2026-12-16 at $710
+- **PSA 9**: 16 sales, newest 2026-12-15 at $91
+- **PSA 8**: 8 sales, newest 2026-07-02 at $81
+- **PSA 6**: 1 sale, newest 2021-10-17 at $27
+- **PSA 5**: 2 sales, newest 2023-07-05 at $30
+- **PSA 4**: 1 sale, newest 2025-10-18 at $31
+- **PSA 2**: 1 sale, newest 2026-08-16 at $21
+- **CGC 10**: 15 sales, newest 2026-12-11 at $199
+- **CGC 9.5**: 1 sale, newest 2024-10-27 at $23
+- **CGC 9**: 4 sales, newest 2026-03-27 at $55
+- **BGS 10**: 7 sales, newest 2026-01-29 at $680
+- **BGS 9.5**: 10 sales, newest 2026-08-16 at $292
+- **BGS Black Label 10**: 3 sales, newest 2026-11-26 at $2,315
+- **CGC Pristine 10**: 16 sales, newest 2026-12-17 at $565
+- **SGC 10**: 1 sale, newest 2022-10-29 at $75
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Braixen/Charizard Gx #75
 `braixen-charizard-gx-japanese-remix-bout-75` · checked 2026-12-24 · https://alt.xyz/itm/b2c30eb4-a960-45d5-944c-0cebdb294825/sold

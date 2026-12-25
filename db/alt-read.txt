@@ -14705,3 +14705,5 @@ reshiram-zekrom-gx-cosmic-eclipse-222 | ONEREAD-DONE | 2026-12-25 | replaced 53 
 pikachu-star-team-up-promo-holo-sm162 | ONEREAD-DONE | 2026-12-25 | replaced 112 sales (last 12 months + Alt's span per grade) with 279 from Alt; pop 37 grades
 gengar-mimikyu-gx-team-up-164 | ONEREAD-DONE | 2026-12-25 | replaced 46 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 33 grades
 pikachu-gx-star-promo-sm232 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 34 grades
+lunala-solgaleo-gx-cosmic-eclipse-216 | ONEREAD-DONE | 2026-12-25 | replaced 52 sales (last 12 months + Alt's span per grade) with 171 from Alt; pop 37 grades
+braixen-charizard-gx-japanese-remix-bout-68 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 23 grades
