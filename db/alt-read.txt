@@ -14287,3 +14287,5 @@ thundurus-gx-star-promo-sm133 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (la
 white-kyurem-gx-star-promo-sm141 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 3 grades
 glaceon-gx-star-evolution-celebration-tins-promo-sm147 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 29 grades
 kyogre-star-promo-prerelease-sm129 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 15 grades
+reshiram-gx-japanese-dragon-storm-60 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 12 grades
+virizion-gx-lost-thunder-197 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades

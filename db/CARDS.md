@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 590146 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 590203 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122683,10 +122683,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-06 at $55
 
 ## 2018 Pokémon Dragon Storm Japanese Reshiram Gx #60
-`reshiram-gx-japanese-dragon-storm-60` · checked 2026-12-24 · https://alt.xyz/itm/fceef24a-aa56-4aaa-b8f2-f039bcfb5b5a/sold
+`reshiram-gx-japanese-dragon-storm-60` · checked 2026-12-25 · https://alt.xyz/itm/fceef24a-aa56-4aaa-b8f2-f039bcfb5b5a/sold, https://alt.xyz/itm/688232a0-47b6-4099-82d9-2b4bb6fc666e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $441
-- **PSA 9**: 2 sales, newest 2026-11-12 at $71
+- **PSA 10**: 16 sales, newest 2026-11-22 at $441
+- **PSA 9**: 10 sales, newest 2026-11-12 at $71
+- **CGC 10**: 3 sales, newest 2026-07-08 at $51
+- **CGC 9**: 1 sale, newest 2024-12-01 at $17
+- **CGC Pristine 10**: 1 sale, newest 2024-04-08 at $57
 
 ## 2018 Pokémon Dragon Storm Japanese White Kyurem Gx #35
 `white-kyurem-gx-japanese-dragon-storm-35` · checked 2026-12-24 · https://alt.xyz/itm/b12a5cf5-bfb4-49d6-8440-f1aef412910d/sold
@@ -125202,10 +125205,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-04-16 at $8
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Virizion Gx #197
-`virizion-gx-lost-thunder-197` · checked 2026-12-24 · https://alt.xyz/itm/a7409474-496d-4dec-9a5b-3fc54e2791d7/sold
+`virizion-gx-lost-thunder-197` · checked 2026-12-25 · https://alt.xyz/itm/a7409474-496d-4dec-9a5b-3fc54e2791d7/sold, https://alt.xyz/itm/6290d73a-9c0d-40ed-8291-bfd0361c2d0c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $388
-- **PSA 9**: 1 sale, newest 2026-10-14 at $60
+- **PSA 10**: 14 sales, newest 2026-11-19 at $388
+- **PSA 9**: 13 sales, newest 2026-12-13 at $41
+- **PSA 8**: 1 sale, newest 2021-04-25 at $25
+- **PSA 6**: 1 sale, newest 2025-11-18 at $30
+- **CGC 10**: 2 sales, newest 2026-09-08 at $18
+- **CGC 8.5**: 1 sale, newest 2026-06-07 at $10
+- **CGC 8**: 2 sales, newest 2026-01-05 at $28
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Virizion Gx #34
 `virizion-gx-lost-thunder-34` · checked 2026-12-24 · https://alt.xyz/itm/b977d048-825d-41f0-bf84-56568f953fcc/sold
