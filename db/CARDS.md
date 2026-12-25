@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636950 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 637001 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132293,9 +132293,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-05-17 at $36
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Flygon Gx #110
-`flygon-gx-cosmic-eclipse-110` · checked 2026-12-24 · https://alt.xyz/itm/6c665925-580a-4c62-a240-aa6a2f2af9b1/sold
+`flygon-gx-cosmic-eclipse-110` · checked 2026-12-25 · https://alt.xyz/itm/6c665925-580a-4c62-a240-aa6a2f2af9b1/sold, https://alt.xyz/itm/7b1c1362-18fc-4de8-8183-4b2182d18851/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-31 at $240
+- **PSA 10**: 16 sales, newest 2026-12-06 at $113
+- **PSA 9**: 16 sales, newest 2026-09-04 at $35
+- **PSA 8**: 4 sales, newest 2026-05-01 at $8
+- **PSA 7**: 2 sales, newest 2025-09-18 at $9
+- **PSA 6**: 1 sale, newest 2025-11-03 at $5
+- **CGC 10**: 3 sales, newest 2026-10-11 at $31
+- **CGC 8.5**: 3 sales, newest 2026-05-17 at $10
+- **CGC 7**: 1 sale, newest 2026-07-02 at $7
+- **BGS 9**: 1 sale, newest 2022-01-24 at $30
+- **BGS 7**: 1 sale, newest 2025-01-05 at $6
+- **CGC 7.5**: 1 sale, newest 2026-02-24 at $3
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $74
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Flygon Gx #218
 `flygon-gx-cosmic-eclipse-218` · checked 2026-12-25 · https://alt.xyz/itm/4678b597-47a6-48a0-be41-c619e42d7f63/sold, https://alt.xyz/itm/3e15843e-8b1f-45b2-bd81-b43aa4fab1e8/sold
