@@ -14567,3 +14567,5 @@ zweilous-rev-foil-ultra-72 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 
 alolan-ninetales-ultra-89 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 15 grades
 gardevoir-japanese-enhanced-expansion-pack-fairy-rise-30 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 11 grades
 flareon-japanese-promo-274 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
+lucario-gx-japanese-30 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 10 grades
+evelyn-japanese-mooon-ultra-shiny-gx-159 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 12 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601757 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601848 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125387,9 +125387,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-25 at $230
 
 ## 2018 Pokémon Sun and Moon Japanese Strength Expansion Pack Ultra Force Lucario Gx #30
-`lucario-gx-japanese-30` · checked 2026-12-24 · https://alt.xyz/itm/af539d24-3fee-46f4-98d1-2e14b63e0d92/sold
+`lucario-gx-japanese-30` · checked 2026-12-25 · https://alt.xyz/itm/af539d24-3fee-46f4-98d1-2e14b63e0d92/sold, https://alt.xyz/itm/d0fa48c2-63f1-482a-9e9f-86376aff511d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $100
+- **PSA 10**: 16 sales, newest 2026-11-03 at $100
+- **PSA 9**: 3 sales, newest 2026-06-09 at $14
+- **PSA 8**: 1 sale, newest 2026-09-20 at $14
+- **CGC 10**: 10 sales, newest 2026-12-23 at $26
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $10
+- **CGC 9**: 6 sales, newest 2026-10-18 at $7
+- **CGC 8.5**: 3 sales, newest 2026-10-08 at $7
+- **CGC 8**: 1 sale, newest 2026-10-18 at $10
+- **CGC Pristine 10**: 15 sales, newest 2026-10-22 at $49
 
 ## 2018 Pokémon Sun and Moon Japanese Team Aqua Team Rainbow Rocket's Ambition Campaign Pretend Boss Pikachu #192
 `pretend-boss-pikachu-japanese-192` · checked 2026-12-25 · https://alt.xyz/itm/c1ba7144-e48d-4732-804c-fbe73e7eda58/sold, https://alt.xyz/itm/09c23b0b-dde1-45b9-a415-1d7ddd485942/sold
@@ -128401,10 +128409,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-10-28 at $338
 
 ## 2018 Pokémon Sun and Mooon Ultra Shiny Gx Japanese Evelyn #159
-`evelyn-japanese-mooon-ultra-shiny-gx-159` · checked 2026-12-24 · https://alt.xyz/itm/30230a6f-b1f0-42bf-a3bf-3ad8dadf3638/sold
+`evelyn-japanese-mooon-ultra-shiny-gx-159` · checked 2026-12-25 · https://alt.xyz/itm/30230a6f-b1f0-42bf-a3bf-3ad8dadf3638/sold, https://alt.xyz/itm/dc2e5ec1-fed4-4b77-aae4-310e22ede419/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $98
-- **PSA 8**: 1 sale, newest 2026-10-12 at $50
+- **PSA 10**: 16 sales, newest 2026-09-27 at $98
+- **PSA 9**: 16 sales, newest 2026-07-01 at $69
+- **PSA 8**: 4 sales, newest 2026-10-12 at $50
+- **BGS 10**: 1 sale, newest 2026-08-30 at $162
+- **BGS 9.5**: 1 sale, newest 2023-11-04 at $55
+- **BGS 7.5**: 1 sale, newest 2025-03-17 at $12
 
 ## 2018 Pokémon Super Burst Impact Japanese Super Rare Lugia Gx #100
 `lugia-gx-japanese-super-burst-impact-100` · checked 2026-12-25 · https://alt.xyz/itm/051c5042-5e45-4dc4-9cf5-79e3084a3142/sold, https://alt.xyz/itm/d326b325-5bdf-4457-b826-8463a69fc526/sold
