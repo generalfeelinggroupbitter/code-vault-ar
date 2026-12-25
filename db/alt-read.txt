@@ -14354,3 +14354,5 @@ dawn-wings-necrozma-gx-ultra-prism-161 | ONEREAD-DONE | 2026-12-25 | replaced 9 
 greninja-gx-japanese-ultra-shiny-216 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
 zinnia-japanese-dragon-storm-59 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 22 grades
 scizor-gx-japanese-strength-expansion-pack-champion-road-71 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
+diancie-forbidden-light-74 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
+gardenia-ultra-prism-149 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 23 grades

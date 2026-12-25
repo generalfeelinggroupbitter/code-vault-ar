@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592963 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593073 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123324,10 +123324,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-20 at $55
 
 ## 2018 Pokémon Sun & Moon Forbidden Light Diancie #74
-`diancie-forbidden-light-74` · checked 2026-12-24 · https://alt.xyz/itm/f9f3b0ce-eb2e-4d6c-9ef2-425ee205ff36/sold
+`diancie-forbidden-light-74` · checked 2026-12-25 · https://alt.xyz/itm/f9f3b0ce-eb2e-4d6c-9ef2-425ee205ff36/sold, https://alt.xyz/itm/93668a0c-d029-4d84-9816-6ad188bb36b6/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-06 at $126
+- **PSA 10**: 7 sales, newest 2026-03-01 at $36
+- **PSA 9**: 13 sales, newest 2026-12-06 at $126
+- **PSA 8**: 6 sales, newest 2026-05-05 at $42
 - **PSA 7**: 1 sale, newest 2026-10-11 at $76
+- **CGC 10**: 1 sale, newest 2025-08-17 at $10
+- **CGC 9**: 1 sale, newest 2026-10-16 at $35
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $8
 
 ## 2018 Pokémon Sun & Moon Forbidden Light Lysandre #110
 `lysandre-forbidden-light-110` · checked 2026-12-24 · https://alt.xyz/itm/d28a33e1-a66e-4b74-83b4-abaf3ed81296/sold
@@ -126713,11 +126718,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-10 at $60
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Gardenia #149
-`gardenia-ultra-prism-149` · checked 2026-12-24 · https://alt.xyz/itm/d726763f-4269-4f45-b8fb-027fd12a1f0e/sold
+`gardenia-ultra-prism-149` · checked 2026-12-25 · https://alt.xyz/itm/d726763f-4269-4f45-b8fb-027fd12a1f0e/sold, https://alt.xyz/itm/3961ccb3-dbdc-49f4-8864-f7529638aaa6/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $350
-- **PSA 9**: 2 sales, newest 2026-10-13 at $70
-- **CGC 10**: 1 sale, newest 2026-10-30 at $51
+- **PSA 10**: 16 sales, newest 2026-12-16 at $350
+- **PSA 9**: 15 sales, newest 2026-10-13 at $70
+- **PSA 8**: 15 sales, newest 2026-04-26 at $80
+- **PSA 7**: 4 sales, newest 2026-11-23 at $32
+- **PSA 6**: 3 sales, newest 2026-06-07 at $36
+- **PSA 3**: 1 sale, newest 2026-05-08 at $30
+- **CGC 10**: 9 sales, newest 2026-11-26 at $41
+- **CGC 9.5**: 1 sale, newest 2025-04-06 at $48
+- **CGC 9**: 11 sales, newest 2026-05-17 at $37
+- **CGC 8.5**: 3 sales, newest 2025-11-13 at $43
+- **CGC 8**: 3 sales, newest 2026-08-02 at $32
+- **BGS 9.5**: 1 sale, newest 2023-02-12 at $49
+- **BGS 9**: 4 sales, newest 2025-09-28 at $60
+- **CGC Pristine 10**: 3 sales, newest 2026-11-20 at $160
+- **SGC 10**: 2 sales, newest 2025-05-19 at $165
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Glaceon Gx #141
 `glaceon-gx-ultra-prism-141` · checked 2026-12-25 · https://alt.xyz/itm/f192ea39-9045-410e-ab8d-805b68ac8039/sold, https://alt.xyz/itm/9197ec67-a743-4ae6-8ce9-92bf0c559d1e/sold
