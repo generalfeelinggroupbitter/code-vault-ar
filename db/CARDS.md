@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595883 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595932 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123017,11 +123017,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-26 at $125
 
 ## 2018 Pokémon Japanese Sun & Moon Dragon Storm Reshiram Gx #54
-`reshiram-gx-japanese-dragon-storm-54` · checked 2026-12-24 · https://alt.xyz/itm/56896379-4091-446f-8ed4-287b49cde7ff/sold
+`reshiram-gx-japanese-dragon-storm-54` · checked 2026-12-25 · https://alt.xyz/itm/56896379-4091-446f-8ed4-287b49cde7ff/sold, https://alt.xyz/itm/143fe1f6-a48e-4a79-a109-c6d766f7e348/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-09 at $180
-- **PSA 9**: 2 sales, newest 2026-10-19 at $75
-- **BGS 10**: 1 sale, newest 2026-11-21 at $164
+- **PSA 10**: 15 sales, newest 2026-11-09 at $180
+- **PSA 9**: 11 sales, newest 2026-12-07 at $32
+- **CGC 10**: 4 sales, newest 2026-09-09 at $24
+- **CGC 9**: 2 sales, newest 2025-07-11 at $27
+- **BGS 10**: 3 sales, newest 2026-11-21 at $164
+- **CGC Pristine 10**: 4 sales, newest 2026-10-15 at $110
 
 ## 2018 Pokémon Japanese Sun & Moon Promo Center 20th Anniversary Pikachu #224
 `20th-anniversary-pikachu-sm-promo-center-224` · checked 2026-12-16 · https://alt.xyz/itm/a5b44258-9e55-4011-81c7-fe2087451f23/sold
@@ -127857,10 +127860,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-18 at $84
 
 ## 2018 Thunderclap Spark Japanese Hyper Rare Holo Zeraora #69
-`zeraora-japanese-thunderclap-spark-holo-69` · checked 2026-12-24 · https://alt.xyz/itm/707662d4-0638-429a-a1a1-da57510fe599/sold
+`zeraora-japanese-thunderclap-spark-holo-69` · checked 2026-12-25 · https://alt.xyz/itm/707662d4-0638-429a-a1a1-da57510fe599/sold, https://alt.xyz/itm/edbbe8e1-df54-4e4f-916e-1860bd1f453c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-18 at $235
-- **CGC 10**: 1 sale, newest 2026-10-01 at $96
+- **PSA 10**: 15 sales, newest 2026-11-18 at $235
+- **PSA 8**: 2 sales, newest 2024-08-24 at $14
+- **CGC 10**: 2 sales, newest 2026-10-01 at $96
+- **CGC Pristine 10**: 1 sale, newest 2026-03-04 at $120
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Dialga Gx #54
 `dialga-gx-japanese-ultra-54` · checked 2026-12-25 · https://alt.xyz/itm/c6e5b6ce-024f-499b-ba75-81aba087455d/sold, https://alt.xyz/itm/f54c2f99-fd53-4bb6-a978-884092b602ca/sold
