@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 618058 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 618273 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132470,14 +132470,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-17 at $148
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Reshiram/Zekrom Gx #064
-`reshiram-zekrom-gx-japanese-dream-league-64` · checked 2026-12-24 · https://alt.xyz/itm/3f40824b-5d10-4715-9788-2d1604d52af5/sold
+`reshiram-zekrom-gx-japanese-dream-league-64` · checked 2026-12-25 · https://alt.xyz/itm/3f40824b-5d10-4715-9788-2d1604d52af5/sold, https://alt.xyz/itm/954c2c2e-fee1-4c39-aa69-999e8cc0e9ba/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $338
-- **PSA 8**: 1 sale, newest 2026-10-18 at $150
-- **PSA 6**: 1 sale, newest 2026-11-05 at $138
-- **CGC 10**: 2 sales, newest 2026-12-11 at $199
-- **BGS 10**: 1 sale, newest 2026-10-10 at $925
+- **PSA 9**: 16 sales, newest 2026-09-02 at $138
+- **PSA 8**: 3 sales, newest 2026-10-18 at $150
+- **PSA 7**: 1 sale, newest 2024-03-16 at $50
+- **PSA 6**: 2 sales, newest 2026-11-05 at $138
+- **PSA 5**: 1 sale, newest 2026-02-22 at $105
+- **CGC 10**: 15 sales, newest 2026-12-11 at $199
+- **CGC 9**: 4 sales, newest 2026-11-19 at $130
+- **BGS 10**: 8 sales, newest 2026-10-10 at $925
+- **BGS 9.5**: 11 sales, newest 2026-06-02 at $390
+- **BGS 9**: 2 sales, newest 2025-11-13 at $112
+- **CGC 6.5**: 1 sale, newest 2024-12-15 at $24
 - **CGC 7.5**: 1 sale, newest 2026-11-12 at $220
+- **CGC Pristine 10**: 16 sales, newest 2026-12-23 at $350
 
 ## 2019 Pokémon Sun and Moon Enhanced Expansion Pack Gg End Japanese Tag Team Alolan Raichu Gx/Raichu #57
 `alolan-raichu-gx-raichu-japanese-enhanced-expansion-pack-gg-end-57` · checked 2026-12-25 · https://alt.xyz/itm/1efc9b3f-d0fa-4d4f-91b0-a43eb7806cd8/sold, https://alt.xyz/itm/c511fcb4-8900-4008-819f-a43742050c07/sold
@@ -133327,11 +133335,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-30 at $3,300
 
 ## 2019 Pokémon Sun and Moon Tag Team Generations Premium Collection Braixen/Charizard Gx #SM230
-`braixen-charizard-gx-tag-team-generations-premium-collection-sm230` · checked 2026-12-24 · https://alt.xyz/itm/4991fccf-0599-449c-80e7-43e8e5d05faf/sold
+`braixen-charizard-gx-tag-team-generations-premium-collection-sm230` · checked 2026-12-25 · https://alt.xyz/itm/4991fccf-0599-449c-80e7-43e8e5d05faf/sold, https://alt.xyz/itm/72b82b5d-796e-4abb-b92c-da495969696b/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $600
-- **PSA 9**: 5 sales, newest 2026-12-12 at $166
-- **CGC 10**: 3 sales, newest 2026-12-14 at $188
+- **PSA 9**: 16 sales, newest 2026-12-23 at $113
+- **PSA 8**: 16 sales, newest 2026-12-03 at $118
+- **PSA 7**: 8 sales, newest 2026-11-15 at $62
+- **PSA 6**: 5 sales, newest 2025-12-03 at $40
+- **PSA 5**: 1 sale, newest 2026-07-19 at $50
+- **PSA 4**: 2 sales, newest 2026-01-27 at $35
+- **PSA 1**: 3 sales, newest 2026-09-17 at $130
+- **CGC 10**: 15 sales, newest 2026-12-14 at $188
+- **CGC 9.5**: 5 sales, newest 2026-11-15 at $114
+- **CGC 9**: 16 sales, newest 2026-12-20 at $79
+- **CGC 8.5**: 15 sales, newest 2026-12-19 at $70
+- **CGC 8**: 9 sales, newest 2026-12-11 at $80
+- **CGC 7**: 2 sales, newest 2026-09-15 at $82
+- **BGS 10**: 3 sales, newest 2023-05-21 at $163
+- **BGS 9.5**: 3 sales, newest 2026-09-01 at $405
+- **BGS 9**: 1 sale, newest 2025-03-28 at $40
+- **CGC 2.5**: 1 sale, newest 2025-11-02 at $23
+- **CGC 4.5**: 2 sales, newest 2026-05-03 at $38
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $37
+- **CGC 6**: 2 sales, newest 2026-08-16 at $89
+- **CGC 7.5**: 7 sales, newest 2026-12-14 at $40
+- **CGC Authentic**: 7 sales, newest 2026-11-24 at $80
+- **CGC Pristine 10**: 7 sales, newest 2026-12-07 at $510
+- **SGC 8.5**: 1 sale, newest 2025-02-07 at $19
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Articuno/Moltres/Zapdos Gx #102
 `articuno-moltres-zapdos-gx-japanese-tag-team-all-stars-102` · checked 2026-12-24 · https://alt.xyz/itm/e6698323-7a2e-4072-bdb9-004903d2e345/sold
