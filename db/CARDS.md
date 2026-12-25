@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 606465 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 606525 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131086,10 +131086,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-22 at $735
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Staff Champions Festival #SM231
-`champions-festival-star-promo-staff-sm231` · checked 2026-12-24 · https://alt.xyz/itm/dfa8648c-91b4-42cf-8939-fcd150d1d3ab/sold
+`champions-festival-star-promo-staff-sm231` · checked 2026-12-25 · https://alt.xyz/itm/dfa8648c-91b4-42cf-8939-fcd150d1d3ab/sold, https://alt.xyz/itm/2c7b570a-0a3d-4295-b72b-7ff7bfcd6324/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $5,000
-- **CGC 9**: 1 sale, newest 2026-11-28 at $610
+- **PSA 10**: 16 sales, newest 2026-10-12 at $5,000
+- **PSA 9**: 16 sales, newest 2026-06-26 at $700
+- **PSA 8**: 4 sales, newest 2026-08-19 at $500
+- **PSA 7**: 1 sale, newest 2026-07-09 at $451
+- **CGC 10**: 6 sales, newest 2026-03-08 at $690
+- **CGC 9**: 2 sales, newest 2026-11-28 at $610
+- **CGC Authentic**: 1 sale, newest 2026-01-25 at $300
+- **CGC Pristine 10**: 4 sales, newest 2026-12-21 at $2,650
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Team Up Prerelease Staff Holo Charizard #SM158
 `charizard-star-promo-staff-prerelease-holo-sm158` · checked 2026-12-25 · https://alt.xyz/itm/45beb3c6-1c0d-4ed1-b0c8-bb2010dd4491/sold, https://alt.xyz/itm/ab682974-7362-4019-9e62-e0b23cc80b4e/sold
@@ -132965,9 +132971,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-09 at $350
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Psyduck #26
-`psyduck-team-up-reverse-holo-26` · checked 2026-12-24 · https://alt.xyz/itm/5a7b5e02-b64c-4e98-87fc-c8aaf6a21049/sold
+`psyduck-team-up-reverse-holo-26` · checked 2026-12-25 · https://alt.xyz/itm/5a7b5e02-b64c-4e98-87fc-c8aaf6a21049/sold, https://alt.xyz/itm/bb48dc16-aab8-4f63-80a6-d24a052d99a6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $4,000
+- **PSA 10**: 5 sales, newest 2026-11-30 at $4,000
+- **PSA 9**: 3 sales, newest 2026-07-29 at $500
+- **PSA 8**: 3 sales, newest 2026-04-02 at $36
+- **CGC 10**: 1 sale, newest 2024-07-24 at $25
+- **CGC 9**: 1 sale, newest 2026-12-20 at $8
+- **CGC 8.5**: 1 sale, newest 2025-11-27 at $7
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $12
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Squirtle #22
 `squirtle-team-up-reverse-holo-22` · checked 2026-12-24 · https://alt.xyz/itm/3bde650c-276b-489b-8c57-24864f486600/sold
