@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593625 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593710 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126695,9 +126695,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $65
 
 ## 2018 Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Articuno #278SMP
-`articuno-toys-r-us-278` · checked 2026-12-24 · https://alt.xyz/itm/ea8ca82a-aeed-4df4-95e3-2f4559bbc36f/sold
+`articuno-toys-r-us-278` · checked 2026-12-25 · https://alt.xyz/itm/ea8ca82a-aeed-4df4-95e3-2f4559bbc36f/sold, https://alt.xyz/itm/55ff9a66-33ea-4f69-afd4-fd5686debc0d/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-04 at $310
+- **PSA 10**: 15 sales, newest 2026-12-04 at $310
+- **PSA 9**: 9 sales, newest 2026-09-13 at $28
+- **PSA 5**: 1 sale, newest 2023-09-09 at $17
+- **CGC 10**: 3 sales, newest 2026-11-15 at $20
+- **CGC Pristine 10**: 5 sales, newest 2026-11-23 at $140
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Cynthia #148
 `cynthia-ultra-prism-148` · checked 2026-12-25 · https://alt.xyz/itm/cb544705-21ff-4903-a6fa-0794de85ea62/sold, https://alt.xyz/itm/054bf3fc-c6b4-4818-95e9-c89082794384/sold
@@ -127001,9 +127005,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 2.5**: 1 sale, newest 2026-09-18 at $6
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Pokémon Fan Club #155
-`pokemon-fan-club-ultra-prism-155` · checked 2026-12-24 · https://alt.xyz/itm/a4e74b4c-b4cd-4220-93cc-b5460002d231/sold
+`pokemon-fan-club-ultra-prism-155` · checked 2026-12-25 · https://alt.xyz/itm/a4e74b4c-b4cd-4220-93cc-b5460002d231/sold, https://alt.xyz/itm/9e5151dd-f852-4577-9038-b077fa1d04e2/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-06 at $235
+- **PSA 10**: 15 sales, newest 2026-12-06 at $235
+- **PSA 9**: 16 sales, newest 2026-09-25 at $99
+- **PSA 8**: 16 sales, newest 2026-09-20 at $33
+- **PSA 7**: 3 sales, newest 2025-04-05 at $30
+- **PSA 6**: 1 sale, newest 2026-07-12 at $18
+- **CGC 9**: 4 sales, newest 2026-11-02 at $39
+- **CGC 8**: 1 sale, newest 2026-01-06 at $38
+- **BGS 9**: 1 sale, newest 2023-09-05 at $21
+- **BGS 8**: 2 sales, newest 2026-03-04 at $25
+- **CGC Authentic**: 2 sales, newest 2026-12-10 at $38
+- **CGC Pristine 10**: 4 sales, newest 2026-01-14 at $125
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Dawn Wings Necrozma Gx #161
 `dawn-wings-necrozma-gx-ultra-prism-161` · checked 2026-12-25 · https://alt.xyz/itm/b9f0f1e1-995c-4608-bd78-02ce51152af2/sold, https://alt.xyz/itm/6feee0c7-5ce9-4b68-af63-64b656687989/sold
