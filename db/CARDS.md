@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 604071 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 604155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130356,10 +130356,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-10-17 at $800
 
 ## 2019 Pokémon Promo Japanese Extra Battle Day Lillie #397/SM-P
-`lillie-japanese-promo-397` · checked 2026-12-24 · https://alt.xyz/itm/9622510b-dc0b-4433-adcf-8b6f8d46940d/sold
+`lillie-japanese-promo-397` · checked 2026-12-25 · https://alt.xyz/itm/9622510b-dc0b-4433-adcf-8b6f8d46940d/sold, https://alt.xyz/itm/b0667e29-d84d-4f41-b822-f53d368a54f2/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $60,601
-- **PSA 9**: 1 sale, newest 2026-11-08 at $20,000
+- **PSA 10**: 11 sales, newest 2026-12-03 at $60,601
+- **PSA 9**: 3 sales, newest 2026-11-08 at $20,000
+- **BGS 9.5**: 1 sale, newest 2021-03-26 at $9,900
 
 ## 2019 Pokémon Promo Japanese Mewtwo Strikes Back Evolution Ancient Mew
 `ancient-mew-japanese-promo` · checked 2026-12-24 · https://alt.xyz/itm/364ecad4-4617-4c66-8a66-391d8aa6098f/sold
@@ -130880,18 +130881,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-11-22 at $153
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Towering Splash Gx Box Magikarp/Wailord Gx #SM166
-`magikarp-wailord-gx-star-promo-sm166` · checked 2026-12-24 · https://alt.xyz/itm/b1e1197f-1793-4f5a-9036-b38c82cef7e4/sold
+`magikarp-wailord-gx-star-promo-sm166` · checked 2026-12-25 · https://alt.xyz/itm/b1e1197f-1793-4f5a-9036-b38c82cef7e4/sold, https://alt.xyz/itm/93808b18-fb1e-4264-80e2-9dd4295bde0e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $78,000
-- **PSA 9**: 11 sales, newest 2026-12-09 at $1,500
-- **PSA 8**: 16 sales, newest 2026-12-22 at $450
-- **PSA 7**: 5 sales, newest 2026-11-03 at $258
-- **PSA 6**: 2 sales, newest 2026-12-08 at $150
-- **CGC 9**: 1 sale, newest 2026-10-01 at $1,001
-- **CGC 8**: 1 sale, newest 2026-11-15 at $138
-- **BGS 9**: 2 sales, newest 2026-10-18 at $1,900
+- **PSA 10**: 5 sales, newest 2026-10-25 at $78,000
+- **PSA 9**: 16 sales, newest 2026-12-09 at $1,500
+- **PSA 8**: 15 sales, newest 2026-12-22 at $450
+- **PSA 7**: 14 sales, newest 2026-11-03 at $258
+- **PSA 6**: 12 sales, newest 2026-12-08 at $150
+- **PSA 5**: 2 sales, newest 2026-10-30 at $61
+- **PSA 3**: 1 sale, newest 2026-06-02 at $70
+- **PSA 2**: 3 sales, newest 2026-06-09 at $76
+- **PSA 1**: 4 sales, newest 2026-06-04 at $200
+- **CGC 9**: 4 sales, newest 2026-10-01 at $1,001
+- **CGC 8.5**: 9 sales, newest 2026-07-21 at $92
+- **CGC 8**: 7 sales, newest 2026-11-15 at $138
+- **CGC 7**: 1 sale, newest 2026-05-25 at $105
+- **BGS 9**: 5 sales, newest 2026-10-18 at $1,900
 - **BGS 8.5**: 1 sale, newest 2026-10-09 at $850
 - **BGS 8**: 2 sales, newest 2026-10-24 at $255
+- **CGC 5.5**: 3 sales, newest 2026-12-22 at $80
+- **CGC 6**: 1 sale, newest 2026-10-04 at $74
+- **CGC 6.5**: 2 sales, newest 2026-09-28 at $90
+- **CGC 7.5**: 2 sales, newest 2026-05-25 at $115
+- **CGC Authentic**: 2 sales, newest 2026-12-06 at $115
+- **SGC 6.5**: 1 sale, newest 2024-06-20 at $6
+- **SGC 9**: 2 sales, newest 2026-07-16 at $232
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Dusknoir/Trevenant Gx #SM217
 `dusknoir-trevenant-gx-star-promo-sm217` · checked 2026-12-24 · https://alt.xyz/itm/b0eb091e-2570-4d6e-a92c-859d53ff44ec/sold

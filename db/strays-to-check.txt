@@ -3951,3 +3951,9 @@ mew-mewtwo-gx-star-promo-sm191 | PSA 1 | $50 | 2024-06-01 | Alt-reported eBay (b
 mew-mewtwo-gx-star-promo-sm191 | PSA 5 | $21 | 2023-09-29 | Alt-reported eBay (auction) | grade median $203 | OPEN
 mew-mewtwo-gx-star-promo-sm191 | PSA 5 | $17 | 2023-05-29 | Alt-reported eBay (auction) | grade median $203 | OPEN
 mew-mewtwo-gx-star-promo-sm191 | PSA 6 | $20 | 2022-10-27 | Alt-reported eBay (auction) | grade median $185 | OPEN
+magikarp-wailord-gx-star-promo-sm166 | PSA 10 | $100 | 2025-01-27 | Alt-reported eBay (auction) | grade median $37,210 | OPEN
+magikarp-wailord-gx-star-promo-sm166 | CGC 8.5 | $16 | 2024-08-19 | Alt-reported eBay (auction) | grade median $100 | OPEN
+magikarp-wailord-gx-star-promo-sm166 | BGS 9 | $20 | 2023-04-30 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $990 | OPEN
+magikarp-wailord-gx-star-promo-sm166 | BGS 9 | $19 | 2023-04-30 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $990 | OPEN
+magikarp-wailord-gx-star-promo-sm166 | PSA 10 | $288 | 2022-08-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $37,210 | OPEN
+lillie-japanese-promo-397 | PSA 9 | $750 | 2023-06-08 | Alt-reported eBay (auction) | grade median $7,877 | OPEN
