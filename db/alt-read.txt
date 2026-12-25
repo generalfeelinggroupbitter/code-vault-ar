@@ -14247,3 +14247,5 @@ eevee-snorlax-gx-japanese-tag-bolt-booster-box-campaign-297 | ONEREAD-DONE | 202
 lucario-star-promo-staff-prerelease-sm95 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 17 grades
 zygarde-gx-forbidden-light-123 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 21 grades
 virizion-gx-lost-thunder-217 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 16 grades
+greninja-gx-forbidden-light-holo-24 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 24 grades
+latias-japanese-sky-splitting-charisma-66 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 16 grades

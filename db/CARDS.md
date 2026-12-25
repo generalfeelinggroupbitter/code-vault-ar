@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588488 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588552 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122219,11 +122219,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2025-11-27 at $28
 
 ## 2018 Forbidden Light English Ultra Rare Holo Greninja Gx #24
-`greninja-gx-forbidden-light-holo-24` · checked 2026-12-24 · https://alt.xyz/itm/e35397d2-98f1-4c2f-add5-03bcdb046753/sold
+`greninja-gx-forbidden-light-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/e35397d2-98f1-4c2f-add5-03bcdb046753/sold, https://alt.xyz/itm/5790f91c-9fca-48e3-9488-adbf13483f51/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-17 at $438
-- **PSA 9**: 3 sales, newest 2026-12-12 at $56
-- **CGC 10**: 1 sale, newest 2026-11-04 at $100
+- **PSA 10**: 15 sales, newest 2026-11-17 at $438
+- **PSA 9**: 16 sales, newest 2026-12-12 at $56
+- **PSA 8**: 6 sales, newest 2026-07-05 at $39
+- **PSA 7**: 2 sales, newest 2025-10-30 at $21
+- **PSA 6**: 1 sale, newest 2026-05-15 at $16
+- **CGC 10**: 3 sales, newest 2026-11-04 at $100
+- **CGC 9**: 5 sales, newest 2026-09-23 at $33
+- **CGC 8.5**: 1 sale, newest 2026-08-21 at $22
+- **BGS 8.5**: 1 sale, newest 2022-08-11 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-10-23 at $330
 
 ## 2018 Forbidden Light English Ultra Rare Holo Xerneas #126
 `xerneas-forbidden-light-holo-126` · checked 2026-12-24 · https://alt.xyz/itm/83b1b37f-711b-4029-9d14-94d38add5d33/sold
@@ -126725,13 +126732,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-12 at $100
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Latias #066
-`latias-japanese-sky-splitting-charisma-66` · checked 2026-12-24 · https://alt.xyz/itm/2f817de3-6864-4704-b250-c9b4ff82bcdb/sold
+`latias-japanese-sky-splitting-charisma-66` · checked 2026-12-25 · https://alt.xyz/itm/2f817de3-6864-4704-b250-c9b4ff82bcdb/sold, https://alt.xyz/itm/a1a3a42c-b68f-4116-b561-882e2b78faec/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $300
-- **PSA 9**: 6 sales, newest 2026-12-18 at $70
-- **CGC 10**: 1 sale, newest 2026-10-20 at $345
-- **CGC 9**: 1 sale, newest 2026-10-29 at $100
+- **PSA 10**: 15 sales, newest 2026-12-13 at $315
+- **PSA 9**: 15 sales, newest 2026-12-18 at $70
+- **PSA 6**: 1 sale, newest 2022-12-24 at $35
+- **CGC 10**: 9 sales, newest 2026-10-20 at $345
+- **CGC 9.5**: 4 sales, newest 2026-12-13 at $25
+- **CGC 9**: 3 sales, newest 2026-12-13 at $26
 - **BGS 9**: 1 sale, newest 2026-10-09 at $65
+- **CGC Pristine 10**: 7 sales, newest 2026-10-08 at $1,200
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Liza/Tate #103
 `liza-tate-japanese-sky-splitting-charisma-103` · checked 2026-12-24 · https://alt.xyz/itm/3dcab00c-c1e2-40c6-9553-37f2af64ccda/sold
