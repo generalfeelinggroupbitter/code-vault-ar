@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599623 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599678 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124661,10 +124661,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-21 at $67
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Giratina #017
-`giratina-japanese-enhanced-expansion-pack-fairy-rise-17` · checked 2026-12-24 · https://alt.xyz/itm/0ee163a6-789a-46ca-91ab-4338ee478f54/sold
+`giratina-japanese-enhanced-expansion-pack-fairy-rise-17` · checked 2026-12-25 · https://alt.xyz/itm/0ee163a6-789a-46ca-91ab-4338ee478f54/sold, https://alt.xyz/itm/7c30b730-8198-44cd-8527-03e00123ebb3/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-13 at $85
-- **PSA 9**: 1 sale, newest 2026-10-11 at $81
+- **PSA 10**: 16 sales, newest 2026-12-13 at $85
+- **PSA 9**: 11 sales, newest 2026-10-11 at $81
+- **PSA 8**: 3 sales, newest 2026-10-11 at $19
+- **CGC 10**: 15 sales, newest 2026-12-13 at $12
+- **CGC 9.5**: 2 sales, newest 2026-07-04 at $17
+- **CGC 9**: 6 sales, newest 2026-08-06 at $8
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC 8**: 1 sale, newest 2026-06-14 at $13
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $48
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Mimikyu Gx #038
 `mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-38` · checked 2026-12-25 · https://alt.xyz/itm/db3c0e9f-f877-40b9-bf17-1857b5c1954b/sold, https://alt.xyz/itm/d212ab75-7155-42d4-abcd-49ad4f0e246b/sold
