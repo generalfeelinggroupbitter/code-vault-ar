@@ -14493,3 +14493,4 @@ rayquaza-gx-japanese-high-class-pack-ultra-shiny-98 | ONEREAD-DONE | 2026-12-25 
 jirachi-japanese-strength-expansion-pack-dark-order-holo-34 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 17 grades
 pachirisu-ultra-35 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 7 grades
 empoleon-japanese-strength-expansion-pack-ultra-force-34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 2 grades
+lusamine-ultra-136 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 4 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598665 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598690 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128426,9 +128426,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-06-30 at $50
 
 ## 2018 Ultra Pokémon Gx Shiny Lusamine #136
-`lusamine-ultra-136` · checked 2026-12-24 · https://alt.xyz/itm/892b7d8d-4dbb-4467-a02b-8c68f19d198f/sold
+`lusamine-ultra-136` · checked 2026-12-25 · https://alt.xyz/itm/892b7d8d-4dbb-4467-a02b-8c68f19d198f/sold, https://alt.xyz/itm/3bebc108-db7c-4079-a3cd-26ea777f5266/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $60
+- **PSA 10**: 11 sales, newest 2026-10-24 at $60
+- **PSA 9**: 11 sales, newest 2026-11-01 at $20
+- **PSA 8**: 4 sales, newest 2026-12-13 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-07-20 at $120
 
 ## 2018 Ultra Pokémon Gx Shiny Metang #191
 `metang-ultra-191` · checked 2026-12-24 · https://alt.xyz/itm/ca33c1a9-7033-4e50-b8fa-014038e2d84e/sold
