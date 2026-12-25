@@ -14890,3 +14890,5 @@ pikachu-indonesian-promo-9 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 
 charizard-gx-star-detective-pikachu-promo-sm195 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 200 from Alt; pop 35 grades
 celebi-venusaur-gx-team-up-1 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 32 grades
 incineroar-gx-team-up-167 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 16 grades
+volcarona-gx-cosmic-eclipse-213 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 16 grades
+greninja-zoroark-gx-unbroken-bonds-222 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 27 grades

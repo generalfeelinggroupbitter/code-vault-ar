@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625103 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625218 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132551,9 +132551,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-01 at $210
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Volcarona Gx #213
-`volcarona-gx-cosmic-eclipse-213` · checked 2026-12-24 · https://alt.xyz/itm/893a51bb-2dc2-4c47-8484-4fd30a78b470/sold
+`volcarona-gx-cosmic-eclipse-213` · checked 2026-12-25 · https://alt.xyz/itm/893a51bb-2dc2-4c47-8484-4fd30a78b470/sold, https://alt.xyz/itm/28d067a7-4e8b-41fe-a808-135c485ef89f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $215
+- **PSA 10**: 15 sales, newest 2026-12-19 at $215
+- **PSA 9**: 16 sales, newest 2026-09-20 at $39
+- **PSA 8**: 12 sales, newest 2026-03-29 at $11
+- **PSA 5**: 1 sale, newest 2024-11-27 at $21
+- **CGC 10**: 2 sales, newest 2026-02-16 at $40
+- **CGC 9.5**: 1 sale, newest 2024-11-19 at $32
+- **CGC 9**: 5 sales, newest 2025-11-02 at $30
+- **CGC 8.5**: 1 sale, newest 2026-12-20 at $8
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $7
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Yellow A Alternate Art Small But Mighty Premium Collection Cleffa/Igglybuff/Togepi Gx #143a
 `cleffa-igglybuff-togepi-gx-cosmic-eclipse-143` · checked 2026-12-25 · https://alt.xyz/itm/8d4a3b4f-2433-4490-b618-ed08a4f2a4d3/sold, https://alt.xyz/itm/10efa83a-c874-448c-b72e-978984e2d560/sold, https://alt.xyz/itm/7caaa9d8-0a66-4e24-a4e5-03134aff8815/sold
@@ -135273,10 +135281,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-20 at $399
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Greninja/Zoroark Gx #222
-`greninja-zoroark-gx-unbroken-bonds-222` · checked 2026-12-24 · https://alt.xyz/itm/d7a14e05-6899-4180-b704-2bef66c930ed/sold
+`greninja-zoroark-gx-unbroken-bonds-222` · checked 2026-12-25 · https://alt.xyz/itm/d7a14e05-6899-4180-b704-2bef66c930ed/sold, https://alt.xyz/itm/72e68429-465b-4c84-9b73-6e267e3f604a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $355
-- **PSA 9**: 1 sale, newest 2026-10-22 at $136
+- **PSA 10**: 16 sales, newest 2026-12-24 at $366
+- **PSA 9**: 16 sales, newest 2026-11-29 at $108
+- **PSA 8**: 15 sales, newest 2026-10-29 at $100
+- **PSA 7**: 3 sales, newest 2026-10-08 at $85
+- **PSA 6**: 1 sale, newest 2025-03-27 at $55
+- **PSA 5**: 1 sale, newest 2023-09-21 at $11
+- **PSA 1**: 1 sale, newest 2026-12-16 at $60
+- **CGC 10**: 1 sale, newest 2026-02-14 at $83
+- **CGC 9**: 11 sales, newest 2026-09-21 at $109
+- **CGC 8.5**: 2 sales, newest 2026-11-07 at $77
+- **CGC 8**: 2 sales, newest 2026-08-31 at $60
+- **BGS 10**: 1 sale, newest 2025-11-30 at $275
+- **BGS 9.5**: 3 sales, newest 2025-07-06 at $125
+- **BGS 9**: 3 sales, newest 2024-03-05 at $30
+- **BGS 8.5**: 1 sale, newest 2026-05-03 at $62
+- **CGC Authentic**: 1 sale, newest 2025-09-21 at $49
+- **CGC Pristine 10**: 3 sales, newest 2026-01-22 at $299
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Holo Greninja #117
 `greninja-unbroken-bonds-holo-117` · checked 2026-12-25 · https://alt.xyz/itm/9be4034f-3e2b-463f-b2f9-ede7a069c32d/sold, https://alt.xyz/itm/9bf8cabf-65fc-4fbd-a027-a4058c564ecb/sold
