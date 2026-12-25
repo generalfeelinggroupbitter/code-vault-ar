@@ -14103,3 +14103,5 @@ eevee-japanese-munch-a-retrospective-promo-287 | ONEREAD-DONE | 2026-12-25 | rep
 celebi-lost-thunder-holo-19 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 27 grades
 latias-latios-gx-japanese-tag-bolt-105 | ONEREAD-DONE | 2026-12-25 | replaced 45 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 35 grades
 giratina-lost-thunder-holo-97 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
+giratina-lost-thunder-reverse-holo-97 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 11 grades
+rowlet-japanese-munch-a-retrospective-promo-290 | ONEREAD-DONE | 2026-12-25 | replaced 57 sales (last 12 months + Alt's span per grade) with 174 from Alt; pop 38 grades
