@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603196 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603304 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125332,9 +125332,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $51
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Lucario #56
-`lucario-japanese-high-class-pack-gx-ultra-shiny-56` · checked 2026-12-24 · https://alt.xyz/itm/2f7e73bf-ab36-4de1-aed5-a74f09471b6c/sold
+`lucario-japanese-high-class-pack-gx-ultra-shiny-56` · checked 2026-12-25 · https://alt.xyz/itm/2f7e73bf-ab36-4de1-aed5-a74f09471b6c/sold, https://alt.xyz/itm/9aa98430-f7ab-45c2-b6d6-0c247fd9dc55/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $70
+- **PSA 10**: 14 sales, newest 2026-11-09 at $70
+- **PSA 9**: 3 sales, newest 2025-06-03 at $18
+- **CGC 10**: 11 sales, newest 2026-12-16 at $15
+- **CGC 9**: 4 sales, newest 2026-10-18 at $10
+- **CGC 8.5**: 3 sales, newest 2026-09-15 at $13
+- **CGC Pristine 10**: 14 sales, newest 2026-12-13 at $17
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Metagross Gx #234
 `metagross-gx-japanese-high-class-pack-ultra-shiny-234` · checked 2026-12-25 · https://alt.xyz/itm/be56874c-570d-440b-b91a-9ebf79ed7f31/sold, https://alt.xyz/itm/cb3e7c80-e25f-4308-81fc-c2a0b7921ca1/sold
@@ -128354,11 +128359,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-01-24 at $80
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Charmeleon #167
-`charmeleon-japanese-ultra-shiny-gx-167` · checked 2026-12-24 · https://alt.xyz/itm/82219922-4df2-4d76-ae5c-6f511a792754/sold
+`charmeleon-japanese-ultra-shiny-gx-167` · checked 2026-12-25 · https://alt.xyz/itm/82219922-4df2-4d76-ae5c-6f511a792754/sold, https://alt.xyz/itm/63ded4d5-36c7-441e-a302-103afb7440a3/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $53
-- **PSA 9**: 1 sale, newest 2026-10-08 at $69
-- **CGC 9**: 1 sale, newest 2026-10-25 at $50
+- **PSA 10**: 16 sales, newest 2026-11-22 at $43
+- **PSA 9**: 16 sales, newest 2026-10-25 at $42
+- **PSA 8**: 2 sales, newest 2026-05-10 at $14
+- **PSA 6**: 1 sale, newest 2021-10-17 at $10
+- **CGC 10**: 10 sales, newest 2026-12-13 at $17
+- **CGC 9**: 7 sales, newest 2026-10-25 at $50
+- **CGC 8.5**: 1 sale, newest 2026-11-21 at $17
+- **BGS 10**: 1 sale, newest 2021-10-17 at $101
+- **BGS 9.5**: 4 sales, newest 2023-03-17 at $16
+- **BGS Black Label 10**: 2 sales, newest 2025-06-08 at $393
+- **CGC Pristine 10**: 6 sales, newest 2026-09-13 at $27
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Cynthia #153
 `cynthia-japanese-ultra-shiny-gx-153` · checked 2026-12-25 · https://alt.xyz/itm/fad49506-dd05-4331-896b-27d4a9ac1566/sold, https://alt.xyz/itm/8f7639b4-fbf6-42b3-b5fd-12441e441e92/sold

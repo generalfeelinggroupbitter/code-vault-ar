@@ -14598,3 +14598,5 @@ jolteon-gx-japanese-eevee-starter-set-13 | ONEREAD-DONE | 2026-12-25 | replaced 
 gardevoir-gx-japanese-ultra-shiny-92 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 17 grades
 dawn-wings-necrozma-gx-ultra-prism-143 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 15 grades
 tapu-fini-gx-ultra-245 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 14 grades
+lucario-japanese-high-class-pack-gx-ultra-shiny-56 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 13 grades
+charmeleon-japanese-ultra-shiny-gx-167 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 17 grades
