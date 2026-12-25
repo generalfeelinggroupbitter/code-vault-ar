@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 644370 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 644738 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33777,22 +33777,56 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-08-09 at $22
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Holo
-`charizard-skyridge-crystal-holo-146` · checked 2026-12-04 · eBay (3-year), Fanatics, Goldin
+`charizard-skyridge-crystal-holo-146` · checked 2026-12-26 · eBay (3-year), Fanatics, Goldin, https://alt.xyz/itm/5f68e42f-2067-45a4-bef6-ad5edb64f550/sold
 
-- **PSA 10**: 13 sales, newest 2026-10-26 at $195,200
-- **PSA 9**: 15 sales, newest 2026-11-22 at $28,100
-- **PSA 8**: 2 sales, newest 2026-08-18 at $21,000
-- **PSA 6**: 1 sale, newest 2026-10-16 at $16,500
-- **PSA 5**: 1 sale, newest 2026-11-15 at $7,200
-- **PSA 4**: 4 sales, newest 2026-11-29 at $7,952
-- **PSA 3**: 3 sales, newest 2026-10-10 at $8,999
-- **PSA 2**: 4 sales, newest 2026-09-10 at $6,300
-- **PSA 1**: 10 sales, newest 2026-11-26 at $4,200
-- **BGS 9.5**: 3 sales, newest 2026-08-10 at $34,771
-- **BGS 9**: 1 sale, newest 2026-05-25 at $18,686
-- **BGS 8.5**: 1 sale, newest 2026-11-23 at $13,200
-- **BGS 6.5**: 1 sale, newest 2023-06-08 at $2,160
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $79,300
+- **PSA 10**: 20 sales, newest 2026-12-20 at $109,800
+- **PSA 9**: 17 sales, newest 2026-12-23 at $30,000
+- **PSA 8**: 16 sales, newest 2026-12-23 at $17,600
+- **PSA 7**: 13 sales, newest 2026-12-15 at $16,637
+- **PSA 6**: 15 sales, newest 2026-11-27 at $9,437
+- **PSA 5**: 15 sales, newest 2026-12-03 at $11,200
+- **PSA 4**: 16 sales, newest 2026-11-29 at $7,952
+- **PSA 3**: 15 sales, newest 2026-12-20 at $8,000
+- **PSA 2**: 14 sales, newest 2026-09-10 at $6,300
+- **PSA 1**: 13 sales, newest 2026-12-21 at $2,750
+- **CGC 10**: 13 sales, newest 2026-12-18 at $33,000
+- **CGC 9**: 1 sale, newest 2026-11-01 at $23,300
+- **CGC 8.5**: 2 sales, newest 2026-10-06 at $16,301
+- **CGC 8**: 4 sales, newest 2026-08-08 at $17,999
+- **CGC 7**: 1 sale, newest 2026-11-28 at $9,388
+- **BGS 9.5**: 15 sales, newest 2026-10-29 at $33,703
+- **BGS 9**: 16 sales, newest 2026-12-03 at $18,600
+- **BGS 8.5**: 14 sales, newest 2026-11-22 at $13,200
+- **BGS 8**: 13 sales, newest 2026-07-02 at $12,605
+- **BGS 2**: 1 sale, newest 2025-08-20 at $2,562
+- **BGS 2.5**: 1 sale, newest 2023-05-31 at $818
+- **BGS 4**: 7 sales, newest 2025-07-21 at $3,100
+- **BGS 4.5**: 4 sales, newest 2025-01-31 at $2,425
+- **BGS 5**: 5 sales, newest 2026-12-20 at $6,900
+- **BGS 5.5**: 2 sales, newest 2026-05-07 at $8,030
+- **BGS 6**: 1 sale, newest 2025-01-11 at $2,800
+- **BGS 6.5**: 7 sales, newest 2025-05-04 at $4,250
+- **BGS 7**: 8 sales, newest 2025-05-11 at $5,500
+- **BGS 7.5**: 5 sales, newest 2025-03-14 at $4,150
+- **CGC 1**: 1 sale, newest 2024-02-27 at $1,125
+- **CGC 2**: 1 sale, newest 2026-08-30 at $4,920
+- **CGC 2.5**: 3 sales, newest 2025-12-15 at $2,500
+- **CGC 3**: 1 sale, newest 2024-04-21 at $1,025
+- **CGC 3.5**: 2 sales, newest 2025-10-19 at $3,000
+- **CGC 4**: 4 sales, newest 2026-10-12 at $9,499
+- **CGC 4.5**: 4 sales, newest 2026-11-15 at $7,500
+- **CGC 5**: 3 sales, newest 2026-01-27 at $4,600
+- **CGC 5.5**: 2 sales, newest 2026-11-08 at $8,700
+- **CGC 6**: 1 sale, newest 2025-05-04 at $3,700
+- **CGC 6.5**: 1 sale, newest 2026-10-18 at $13,000
+- **CGC 7.5**: 3 sales, newest 2024-11-14 at $3,250
+- **CGC Authentic**: 2 sales, newest 2025-07-12 at $4,896
+- **CGC Pristine 10**: 6 sales, newest 2026-08-31 at $94,050
+- **PSA 2.5**: 1 sale, newest 2025-05-06 at $2,249
+- **PSA 8.5**: 6 sales, newest 2026-11-16 at $22,800
+- **PSA Authentic**: 1 sale, newest 2021-10-24 at $642
+- **SGC 1**: 1 sale, newest 2026-10-25 at $3,000
+- **SGC 7**: 1 sale, newest 2023-12-13 at $2,500
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Reverse Holo
 `charizard-skyridge-crystal-reverse-holo-146` · checked 2026-12-20 · eBay (3-year), Fanatics, Goldin, https://alt.xyz/itm/1fa82ffe-4221-460e-b866-87ccd9c681a0/sold
@@ -136371,9 +136405,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-18 at $100
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Starter Set Japanese Espeon and Deoxys Gx Deck Jirachi Gx #002
-`jirachi-gx-japanese-tag-team-starter-set-2` · checked 2026-12-24 · https://alt.xyz/itm/c4bd17e0-2752-4274-bb94-05bac3fa3743/sold
+`jirachi-gx-japanese-tag-team-starter-set-2` · checked 2026-12-26 · https://alt.xyz/itm/c4bd17e0-2752-4274-bb94-05bac3fa3743/sold, https://alt.xyz/itm/481c152b-524e-4799-a830-d13821f2fc4a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $135
+- **PSA 10**: 14 sales, newest 2026-12-24 at $65
+- **PSA 9**: 16 sales, newest 2026-10-11 at $25
+- **PSA 8**: 6 sales, newest 2026-09-11 at $19
+- **PSA 7**: 2 sales, newest 2024-09-24 at $4
+- **CGC 10**: 16 sales, newest 2026-10-20 at $23
+- **CGC 9.5**: 4 sales, newest 2026-04-30 at $12
+- **CGC 9**: 16 sales, newest 2026-11-14 at $20
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $12
+- **CGC 8**: 2 sales, newest 2026-06-23 at $15
+- **CGC Authentic**: 4 sales, newest 2026-03-22 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $35
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Tag All Stars Japanese Red's Challenge #201
 `reds-challenge-japanese-tag-team-gx-tag-all-stars-201` · checked 2026-12-25 · https://alt.xyz/itm/9bfb3a2f-aeeb-4fe5-b171-1bc30cfcad96/sold, https://alt.xyz/itm/23d63be2-6afe-4f93-987d-9cdb5d493b79/sold
