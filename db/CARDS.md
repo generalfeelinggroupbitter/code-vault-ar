@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593893 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124703,10 +124703,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-05 at $65
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Holo Solgaleo #82
-`solgaleo-japanese-high-class-pack-gx-ultra-shiny-holo-82` · checked 2026-12-24 · https://alt.xyz/itm/beebece0-3073-4d62-91e4-addccadaccac/sold
+`solgaleo-japanese-high-class-pack-gx-ultra-shiny-holo-82` · checked 2026-12-25 · https://alt.xyz/itm/beebece0-3073-4d62-91e4-addccadaccac/sold, https://alt.xyz/itm/c4ad5922-bf57-48de-905f-88660711b67b/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-14 at $205
-- **CGC 10**: 1 sale, newest 2026-12-03 at $126
+- **PSA 10**: 15 sales, newest 2026-12-14 at $205
+- **PSA 9**: 6 sales, newest 2026-07-20 at $21
+- **CGC 10**: 15 sales, newest 2026-12-03 at $126
+- **CGC 9.5**: 3 sales, newest 2026-12-15 at $25
+- **CGC 9**: 5 sales, newest 2026-10-13 at $29
+- **CGC 8.5**: 3 sales, newest 2026-03-28 at $10
+- **BGS 9.5**: 1 sale, newest 2026-02-22 at $13
+- **CGC 7.5**: 1 sale, newest 2026-12-19 at $11
+- **CGC Authentic**: 1 sale, newest 2025-12-09 at $5
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $51
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Lucario #56
 `lucario-japanese-high-class-pack-gx-ultra-shiny-56` · checked 2026-12-24 · https://alt.xyz/itm/2f7e73bf-ab36-4de1-aed5-a74f09471b6c/sold
@@ -126222,11 +126230,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-04 at $53
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Professor Elm's Lecture #102
-`professor-elms-lecture-japanese-super-burst-impact-102` · checked 2026-12-24 · https://alt.xyz/itm/4728fc6e-05d8-44b8-b860-21d73fd8c28b/sold
+`professor-elms-lecture-japanese-super-burst-impact-102` · checked 2026-12-25 · https://alt.xyz/itm/4728fc6e-05d8-44b8-b860-21d73fd8c28b/sold, https://alt.xyz/itm/3da2cdb5-ff9a-4aa5-9979-cbc5d8d81c26/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $199
-- **PSA 9**: 1 sale, newest 2026-11-22 at $73
-- **CGC 10**: 1 sale, newest 2026-12-13 at $67
+- **PSA 10**: 16 sales, newest 2026-11-19 at $199
+- **PSA 9**: 16 sales, newest 2026-11-22 at $73
+- **PSA 8**: 8 sales, newest 2026-07-10 at $52
+- **PSA 7**: 1 sale, newest 2026-02-22 at $64
+- **CGC 10**: 10 sales, newest 2026-12-13 at $67
+- **CGC 9.5**: 1 sale, newest 2025-01-01 at $45
+- **CGC 9**: 4 sales, newest 2026-08-02 at $54
+- **CGC 8.5**: 1 sale, newest 2024-04-21 at $24
+- **CGC 7**: 1 sale, newest 2026-12-03 at $40
+- **BGS 9.5**: 3 sales, newest 2025-03-26 at $100
+- **CGC Pristine 10**: 4 sales, newest 2026-11-04 at $154
 
 ## 2018 Pokémon Sun and Moon Super Burst Impact Japanese Tyranitar Gx #59
 `tyranitar-gx-japanese-super-burst-impact-59` · checked 2026-12-24 · https://alt.xyz/itm/073401c9-5607-47d6-91b4-8a71226da908/sold
