@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 631492 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 631570 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134747,9 +134747,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-11-29 at $219
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Jirachi #91
-`jirachi-japanese-tag-team-gx-all-stars-holo-91` · checked 2026-12-24 · https://alt.xyz/itm/760b04b2-5a68-4bab-a8f9-48d66c88906d/sold
+`jirachi-japanese-tag-team-gx-all-stars-holo-91` · checked 2026-12-25 · https://alt.xyz/itm/760b04b2-5a68-4bab-a8f9-48d66c88906d/sold, https://alt.xyz/itm/1a51e950-7fc1-4499-98f7-66ea9e30723e/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-17 at $203
+- **PSA 10**: 15 sales, newest 2026-12-17 at $203
+- **PSA 9**: 6 sales, newest 2026-10-03 at $50
+- **CGC 10**: 10 sales, newest 2026-12-21 at $49
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $17
+- **CGC 9**: 1 sale, newest 2026-05-27 at $18
+- **CGC 8.5**: 2 sales, newest 2026-05-27 at $14
+- **CGC 8**: 2 sales, newest 2026-02-16 at $8
+- **BGS 9.5**: 1 sale, newest 2023-06-29 at $11
+- **CGC Pristine 10**: 10 sales, newest 2026-10-29 at $120
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Mew #055
 `mew-japanese-tag-team-gx-all-stars-holo-55` · checked 2026-12-24 · https://alt.xyz/itm/9aedc873-c3bb-417d-9dfa-8d9000f32b9d/sold
@@ -137148,9 +137156,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-11-08 at $79
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Heatran Gx #238
-`heatran-gx-unified-minds-238` · checked 2026-12-24 · https://alt.xyz/itm/6f6a87d7-86fa-41e6-bdda-f20c964f81eb/sold
+`heatran-gx-unified-minds-238` · checked 2026-12-25 · https://alt.xyz/itm/6f6a87d7-86fa-41e6-bdda-f20c964f81eb/sold, https://alt.xyz/itm/cf9ba9e6-0184-4cbc-9cc1-8c7a2abb286b/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $300
+- **PSA 10**: 16 sales, newest 2026-12-23 at $281
+- **PSA 9**: 16 sales, newest 2026-07-18 at $35
+- **PSA 8**: 5 sales, newest 2026-09-07 at $18
+- **CGC 10**: 2 sales, newest 2026-04-09 at $37
+- **CGC 9.5**: 2 sales, newest 2026-11-08 at $12
+- **CGC 9**: 5 sales, newest 2026-05-17 at $21
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $113
 
 ## 2019 Pokémon Sun and Moon Unified Minds Secret Rare Latios Gx #243
 `latios-gx-unified-minds-243` · checked 2026-12-25 · https://alt.xyz/itm/17cd5657-64d0-4d48-a9aa-fe40fb1e43f8/sold, https://alt.xyz/itm/7e117813-42ca-477e-ac0b-4e718f24bde0/sold
