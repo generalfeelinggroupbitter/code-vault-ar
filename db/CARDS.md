@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594312 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594375 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122150,9 +122150,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $78
 
 ## 2018 Dragon Majesty English Altaria Gx #41
-`altaria-gx-dragon-majesty-41` · checked 2026-12-24 · https://alt.xyz/itm/0bf4df6e-8617-4fde-8084-97c719b79338/sold
+`altaria-gx-dragon-majesty-41` · checked 2026-12-25 · https://alt.xyz/itm/0bf4df6e-8617-4fde-8084-97c719b79338/sold, https://alt.xyz/itm/45278bbe-ccc8-4d8e-b010-901d01ea47f0/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-22 at $250
+- **PSA 10**: 15 sales, newest 2026-12-22 at $250
+- **PSA 9**: 14 sales, newest 2026-11-01 at $22
+- **PSA 8**: 2 sales, newest 2025-05-18 at $20
+- **CGC 10**: 5 sales, newest 2026-12-15 at $35
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $13
+- **CGC 9**: 3 sales, newest 2026-08-23 at $10
+- **CGC 8.5**: 1 sale, newest 2024-09-10 at $11
+- **CGC 8**: 1 sale, newest 2025-09-25 at $14
+- **CGC 6**: 2 sales, newest 2026-09-14 at $12
+- **CGC Authentic**: 3 sales, newest 2026-06-14 at $7
+- **CGC Pristine 10**: 5 sales, newest 2026-10-21 at $90
 
 ## 2018 Dragon Majesty English Secret Rare Holo Ultra Necrozma Gx #78
 `ultra-necrozma-gx-dragon-majesty-holo-78` · checked 2026-12-25 · https://alt.xyz/itm/ed413b50-a858-412c-9f5a-a5db900dea42/sold, https://alt.xyz/itm/058f42d4-a3d1-4cc5-9384-ab4db1f5f4c6/sold
@@ -123285,10 +123295,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-28 at $85
 
 ## 2018 Pokémon Sm Black Star Promo Ultra Prism Prerelease-Staff Heatran #SM96
-`heatran-star-promo-staff-prerelease-sm96` · checked 2026-12-24 · https://alt.xyz/itm/d55f11e2-f7be-4815-970f-882c181f238b/sold
+`heatran-star-promo-staff-prerelease-sm96` · checked 2026-12-25 · https://alt.xyz/itm/d55f11e2-f7be-4815-970f-882c181f238b/sold, https://alt.xyz/itm/3531d16c-b9de-4ddf-b41d-61fe6c0c5194/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-09 at $295
-- **PSA 8**: 1 sale, newest 2026-10-11 at $100
+- **PSA 10**: 1 sale, newest 2025-09-07 at $186
+- **PSA 9**: 8 sales, newest 2026-10-09 at $295
+- **PSA 8**: 4 sales, newest 2026-10-11 at $100
+- **CGC 9**: 2 sales, newest 2026-04-29 at $130
+- **CGC 8.5**: 1 sale, newest 2025-09-23 at $30
+- **CGC 7**: 1 sale, newest 2026-12-03 at $25
+- **BGS 9.5**: 1 sale, newest 2025-09-14 at $83
+- **CGC 6**: 1 sale, newest 2026-12-24 at $25
+- **CGC 7.5**: 1 sale, newest 2026-12-07 at $19
 
 ## 2018 Pokémon Sm Black Star Promo Ultra Prism Prerelease-Staff Lucario #SM95
 `lucario-star-promo-staff-prerelease-sm95` · checked 2026-12-25 · https://alt.xyz/itm/b619934b-12ad-42b6-837d-de55bbf66a72/sold, https://alt.xyz/itm/329ee6bb-75e7-4862-afb2-7cd418fbd542/sold
