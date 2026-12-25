@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 606711 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 606845 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131177,17 +131177,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-18 at $460
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Arceus/Dialga/Palkia Gx #221
-`arceus-dialga-palkia-gx-cosmic-eclipse-221` · checked 2026-12-24 · https://alt.xyz/itm/eb78cc83-eff0-49e6-b602-ab894568d4e3/sold
+`arceus-dialga-palkia-gx-cosmic-eclipse-221` · checked 2026-12-25 · https://alt.xyz/itm/eb78cc83-eff0-49e6-b602-ab894568d4e3/sold, https://alt.xyz/itm/283d4948-2b07-44e4-8176-e5751f710683/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $2,298
-- **PSA 9**: 16 sales, newest 2026-12-14 at $670
-- **PSA 8**: 8 sales, newest 2026-12-08 at $592
-- **PSA 7**: 1 sale, newest 2026-11-25 at $420
-- **PSA 6**: 1 sale, newest 2026-10-29 at $476
-- **PSA 1**: 2 sales, newest 2026-12-20 at $299
-- **CGC 10**: 2 sales, newest 2026-11-02 at $1,233
-- **CGC 9**: 3 sales, newest 2026-12-06 at $650
-- **CGC 8.5**: 2 sales, newest 2026-12-20 at $384
+- **PSA 10**: 16 sales, newest 2026-12-17 at $3,000
+- **PSA 9**: 12 sales, newest 2026-12-23 at $530
+- **PSA 8**: 14 sales, newest 2026-12-08 at $592
+- **PSA 7**: 11 sales, newest 2026-12-17 at $55
+- **PSA 6**: 8 sales, newest 2026-10-29 at $476
+- **PSA 5**: 1 sale, newest 2024-02-13 at $104
+- **PSA 4**: 1 sale, newest 2024-05-01 at $55
+- **PSA 2**: 1 sale, newest 2026-06-12 at $304
+- **PSA 1**: 10 sales, newest 2026-12-20 at $299
+- **CGC 10**: 16 sales, newest 2026-11-02 at $1,233
+- **CGC 9.5**: 8 sales, newest 2026-06-13 at $650
+- **CGC 9**: 16 sales, newest 2026-12-06 at $650
+- **CGC 8.5**: 9 sales, newest 2026-12-20 at $384
+- **CGC 8**: 3 sales, newest 2026-03-27 at $400
+- **BGS 10**: 3 sales, newest 2023-06-11 at $1,150
+- **BGS 9.5**: 16 sales, newest 2026-05-16 at $2,200
+- **BGS 9**: 4 sales, newest 2026-07-25 at $1,000
+- **BGS 8.5**: 1 sale, newest 2023-05-26 at $192
+- **BGS 8**: 1 sale, newest 2026-02-04 at $415
+- **CGC 2.5**: 1 sale, newest 2025-02-10 at $100
+- **CGC 7.5**: 3 sales, newest 2026-06-12 at $401
+- **CGC Authentic**: 4 sales, newest 2026-06-21 at $810
+- **CGC Pristine 10**: 5 sales, newest 2025-11-23 at $1,470
+- **PSA 8.5**: 1 sale, newest 2026-09-05 at $705
+- **SGC 10**: 3 sales, newest 2025-01-23 at $400
+- **SGC 8.5**: 1 sale, newest 2023-01-05 at $75
+- **SGC 9**: 1 sale, newest 2022-12-07 at $100
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Blastoise/Piplup Gx #214
 `blastoise-piplup-gx-cosmic-eclipse-214` · checked 2026-12-24 · https://alt.xyz/itm/b3b125e9-4465-415d-9e97-8cfdc6defb78/sold
@@ -131348,10 +131366,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-06 at $1,110
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Marshadow #103
-`marshadow-cosmic-eclipse-reverse-holo-103` · checked 2026-12-24 · https://alt.xyz/itm/d38f2685-e36f-41d9-8744-0ae12162de2c/sold
+`marshadow-cosmic-eclipse-reverse-holo-103` · checked 2026-12-25 · https://alt.xyz/itm/d38f2685-e36f-41d9-8744-0ae12162de2c/sold, https://alt.xyz/itm/b20c1021-0287-42ff-975b-e3b502ee3ef5/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $2,550
-- **PSA 9**: 1 sale, newest 2026-10-22 at $255
+- **PSA 10**: 5 sales, newest 2026-12-10 at $2,550
+- **PSA 9**: 5 sales, newest 2026-10-22 at $255
+- **PSA 8**: 3 sales, newest 2026-09-06 at $37
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $16
+- **CGC 8**: 1 sale, newest 2026-01-18 at $10
+- **BGS 9**: 1 sale, newest 2026-12-13 at $26
+- **BGS 8.5**: 1 sale, newest 2026-09-20 at $11
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $8
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Pikachu #66
 `pikachu-cosmic-eclipse-reverse-holo-66` · checked 2026-12-24 · https://alt.xyz/itm/8984d618-5490-42d1-8c2f-18003d037da0/sold
