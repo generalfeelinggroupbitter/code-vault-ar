@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642267 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642351 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131006,9 +131006,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-20 at $372
 
 ## 2019 Pokémon Stars Collection Set A Traditional Chinese Umbreon Gx #176
-`umbreon-gx-stars-collection-set-a-traditional-chinese-176` · checked 2026-12-24 · https://alt.xyz/itm/ed4d28e0-4176-4ded-86a5-0871461a8f4c/sold
+`umbreon-gx-stars-collection-set-a-traditional-chinese-176` · checked 2026-12-26 · https://alt.xyz/itm/ed4d28e0-4176-4ded-86a5-0871461a8f4c/sold, https://alt.xyz/itm/6f0a300f-5bf3-467f-9a67-fe17483f7561/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-14 at $138
+- **PSA 10**: 16 sales, newest 2026-12-14 at $138
+- **PSA 9**: 2 sales, newest 2025-01-19 at $44
+- **CGC 10**: 5 sales, newest 2025-01-28 at $27
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $15
+- **BGS 9**: 1 sale, newest 2025-03-05 at $19
+- **CGC Pristine 10**: 1 sale, newest 2024-03-17 at $61
 
 ## 2019 Pokémon Sun & Moon Cosmic Eclipse Pokémon Club Cosmog #99
 `cosmog-cosmic-eclipse-99` · checked 2026-12-25 · https://alt.xyz/itm/330f4b4e-be3d-4c87-b202-0881393de76d/sold, https://alt.xyz/itm/81776dca-adab-4959-8e0b-b113ca2a2010/sold
@@ -135941,9 +135946,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-04-29 at $39
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Jirachi Gx #180
-`jirachi-gx-japanese-tag-team-all-stars-180` · checked 2026-12-24 · https://alt.xyz/itm/ecbe13bd-f097-400e-aa0c-72f86018020b/sold
+`jirachi-gx-japanese-tag-team-all-stars-180` · checked 2026-12-26 · https://alt.xyz/itm/ecbe13bd-f097-400e-aa0c-72f86018020b/sold, https://alt.xyz/itm/f27ea1e2-a627-4fdf-83f6-79a29e12ffcb/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-06 at $143
+- **PSA 10**: 16 sales, newest 2026-12-20 at $115
+- **PSA 9**: 16 sales, newest 2026-11-30 at $39
+- **PSA 8**: 1 sale, newest 2024-10-12 at $14
+- **CGC 10**: 13 sales, newest 2026-07-05 at $32
+- **CGC 9**: 4 sales, newest 2026-08-04 at $20
+- **BGS 9.5**: 1 sale, newest 2023-05-16 at $30
+- **BGS 9**: 1 sale, newest 2024-03-01 at $10
+- **BGS 8.5**: 1 sale, newest 2022-10-03 at $9
+- **BGS 8**: 1 sale, newest 2023-10-15 at $5
+- **CGC Authentic**: 1 sale, newest 2025-04-06 at $8
+- **CGC Pristine 10**: 10 sales, newest 2026-12-01 at $110
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Jirachi Gx #214
 `jirachi-gx-japanese-tag-team-all-stars-214` · checked 2026-12-25 · https://alt.xyz/itm/be62c4b9-b706-4657-a511-e1f350d231de/sold, https://alt.xyz/itm/6eb4cfdc-71f2-4b4e-8598-154f25a07787/sold
