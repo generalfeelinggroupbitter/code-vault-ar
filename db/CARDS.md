@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591463 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591517 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125945,9 +125945,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-04 at $22
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Mudkip #022
-`mudkip-japanese-sky-splitting-charisma-22` · checked 2026-12-24 · https://alt.xyz/itm/2a7888a1-50db-4201-99ef-d5cc072885fb/sold
+`mudkip-japanese-sky-splitting-charisma-22` · checked 2026-12-25 · https://alt.xyz/itm/2a7888a1-50db-4201-99ef-d5cc072885fb/sold, https://alt.xyz/itm/1ce8b66b-921f-47d2-81e9-b7b52151a7fd/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-26 at $300
+- **PSA 10**: 14 sales, newest 2026-12-23 at $123
+- **PSA 9**: 2 sales, newest 2026-05-01 at $28
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Swampert #024
 `swampert-japanese-sky-splitting-charisma-24` · checked 2026-12-24 · https://alt.xyz/itm/dfdb35a6-dfc1-45db-800f-11db6b4e211b/sold
@@ -126519,10 +126520,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2022-07-10 at $74
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Dawn Wings Necrozma Gx #63
-`dawn-wings-necrozma-gx-63` · checked 2026-12-24 · https://alt.xyz/itm/670c0dde-8872-4108-acd7-2bb0ed5fd5fa/sold
+`dawn-wings-necrozma-gx-63` · checked 2026-12-25 · https://alt.xyz/itm/670c0dde-8872-4108-acd7-2bb0ed5fd5fa/sold, https://alt.xyz/itm/4789d148-67d8-47f4-9640-e4ef596c28b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $450
-- **CGC 10**: 1 sale, newest 2026-10-09 at $75
+- **PSA 10**: 15 sales, newest 2026-12-06 at $450
+- **PSA 9**: 16 sales, newest 2026-12-04 at $28
+- **PSA 8**: 6 sales, newest 2026-04-02 at $8
+- **PSA 7**: 3 sales, newest 2026-02-26 at $12
+- **PSA 5**: 1 sale, newest 2026-05-19 at $5
+- **CGC 10**: 3 sales, newest 2026-10-25 at $14
+- **CGC 9**: 2 sales, newest 2025-01-22 at $5
+- **CGC 8.5**: 1 sale, newest 2024-09-26 at $9
+- **CGC 6.5**: 1 sale, newest 2026-12-19 at $4
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Dialga Gx #100
 `dialga-gx-ultra-prism-100` · checked 2026-12-25 · https://alt.xyz/itm/42537e15-e515-4f9b-bf10-9583cefd7b7f/sold, https://alt.xyz/itm/e7213aff-e452-456c-bf98-f2957ed20690/sold

@@ -14318,3 +14318,5 @@ celebi-venusaur-gx-japanese-tag-bolt-97 | ONEREAD-DONE | 2026-12-25 | replaced 1
 cynthia-japanese-ultra-shiny-gx-153 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 14 grades
 mewtwo-gx-japanese-high-class-pack-ultra-shiny-219 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 26 grades
 dusk-mane-necrozma-gx-ultra-145 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 22 grades
+mudkip-japanese-sky-splitting-charisma-22 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 3 grades
+dawn-wings-necrozma-gx-63 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
