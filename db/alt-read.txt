@@ -15035,3 +15035,5 @@ victini-sky-legend-booster-box-purchase-campaign-340 | ONEREAD-DONE | 2026-12-25
 buzzwole-pheromosa-gx-unbroken-bonds-191 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
 celebi-star-promo-sm224 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 20 grades
 mew-tag-team-gx-deluxe-starter-set-342 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 19 grades
+snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 15 grades
+meowth-japanese-double-blaze-67 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 14 grades

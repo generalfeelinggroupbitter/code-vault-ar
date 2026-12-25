@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 634825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 634928 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133417,9 +133417,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $264
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Meowth #67
-`meowth-japanese-double-blaze-67` · checked 2026-12-24 · https://alt.xyz/itm/e5bd0844-3e50-41ba-8e5e-b04d44d19617/sold
+`meowth-japanese-double-blaze-67` · checked 2026-12-25 · https://alt.xyz/itm/e5bd0844-3e50-41ba-8e5e-b04d44d19617/sold, https://alt.xyz/itm/ebc2b97b-010d-4529-a5d3-89bc3e755237/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-21 at $220
+- **PSA 10**: 16 sales, newest 2026-12-22 at $80
+- **PSA 9**: 9 sales, newest 2026-12-22 at $40
+- **PSA 8**: 3 sales, newest 2026-10-30 at $20
+- **PSA 7**: 1 sale, newest 2026-01-18 at $5
+- **CGC 10**: 5 sales, newest 2026-12-20 at $12
+- **CGC 9.5**: 1 sale, newest 2025-06-29 at $6
+- **CGC 9**: 1 sale, newest 2026-08-30 at $13
+- **CGC Pristine 10**: 9 sales, newest 2026-10-19 at $33
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Red's Challenge #107
 `reds-challenge-japanese-double-blaze-107` · checked 2026-12-24 · https://alt.xyz/itm/1988c8ba-461c-4817-b3de-0bfade3ebdbf/sold
@@ -137813,9 +137820,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-11 at $150
 
 ## 2019 Pokémon Sword and Shield Vivid Voltage Black Star Promo Prerelease Snorlax #SWSH068
-`snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068` · checked 2026-12-24 · https://alt.xyz/itm/c886c409-e766-45b3-b85f-11aa0f6b5658/sold
+`snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068` · checked 2026-12-25 · https://alt.xyz/itm/c886c409-e766-45b3-b85f-11aa0f6b5658/sold, https://alt.xyz/itm/7f7a6f1c-d1d1-423e-996a-68259aee19e3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $185
+- **PSA 10**: 16 sales, newest 2026-12-16 at $199
+- **PSA 9**: 16 sales, newest 2026-12-06 at $35
+- **PSA 8**: 14 sales, newest 2026-11-16 at $25
+- **PSA 6**: 3 sales, newest 2026-08-09 at $42
+- **PSA 5**: 1 sale, newest 2023-01-20 at $10
+- **PSA 2**: 3 sales, newest 2022-05-14 at $12
+- **BGS 10**: 2 sales, newest 2022-09-26 at $255
+- **BGS 9.5**: 11 sales, newest 2026-05-12 at $80
+- **BGS 9**: 7 sales, newest 2025-01-17 at $20
+- **Factory Sealed**: 3 sales, newest 2026-11-11 at $65
 
 ## 2019 Pokémon Tag All Stars Japanese Hyper Rare Eevee Gx #219
 `eevee-gx-japanese-tag-all-stars-219` · checked 2026-12-25 · https://alt.xyz/itm/58298c76-c82b-4d37-b4d4-79996ac5213f/sold, https://alt.xyz/itm/38b77f45-6e28-4813-92a1-f80709ca84fe/sold
