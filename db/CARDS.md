@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 605882 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 606155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130815,16 +130815,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-14 at $149
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Pikachu/Eevee Gx Special Collection Eevee Gx #SM233
-`eevee-gx-star-promo-sm233` · checked 2026-12-24 · https://alt.xyz/itm/4223a475-1c79-4254-bc3f-a35ad10e977e/sold
+`eevee-gx-star-promo-sm233` · checked 2026-12-25 · https://alt.xyz/itm/4223a475-1c79-4254-bc3f-a35ad10e977e/sold, https://alt.xyz/itm/4caecfd7-8ad4-41e6-83c4-f6fbad795a94/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-12 at $4,928
-- **PSA 9**: 16 sales, newest 2026-12-21 at $238
-- **PSA 8**: 3 sales, newest 2026-11-06 at $143
-- **PSA 1**: 3 sales, newest 2026-12-14 at $170
-- **CGC 10**: 2 sales, newest 2026-12-10 at $480
-- **CGC 9.5**: 1 sale, newest 2026-09-29 at $220
-- **CGC 9**: 3 sales, newest 2026-12-21 at $155
-- **BGS 8.5**: 1 sale, newest 2026-12-05 at $140
+- **PSA 10**: 13 sales, newest 2026-11-10 at $4,200
+- **PSA 9**: 12 sales, newest 2026-12-21 at $238
+- **PSA 8**: 15 sales, newest 2026-12-14 at $130
+- **PSA 7**: 16 sales, newest 2026-12-16 at $75
+- **PSA 6**: 15 sales, newest 2026-11-30 at $80
+- **PSA 5**: 5 sales, newest 2026-10-21 at $90
+- **PSA 4**: 1 sale, newest 2022-12-13 at $16
+- **PSA 3**: 1 sale, newest 2026-02-11 at $50
+- **PSA 1**: 9 sales, newest 2026-12-14 at $170
+- **CGC 10**: 10 sales, newest 2026-12-10 at $480
+- **CGC 9.5**: 3 sales, newest 2026-09-29 at $220
+- **CGC 9**: 13 sales, newest 2026-12-21 at $155
+- **CGC 8.5**: 16 sales, newest 2026-11-28 at $90
+- **CGC 8**: 11 sales, newest 2026-12-22 at $88
+- **CGC 7**: 1 sale, newest 2026-08-16 at $123
+- **BGS 9**: 2 sales, newest 2025-10-02 at $200
+- **BGS 8.5**: 5 sales, newest 2026-12-05 at $140
+- **BGS 8**: 1 sale, newest 2023-07-16 at $22
+- **BGS 7**: 1 sale, newest 2024-12-31 at $35
+- **CGC 5.5**: 2 sales, newest 2026-04-14 at $87
+- **CGC 7.5**: 1 sale, newest 2025-02-22 at $48
+- **CGC Authentic**: 8 sales, newest 2026-11-07 at $75
+- **PSA 8.5**: 4 sales, newest 2026-02-22 at $52
+- **SGC 5**: 1 sale, newest 2023-05-20 at $13
+- **SGC 6**: 3 sales, newest 2025-06-05 at $33
+- **SGC 8.5**: 1 sale, newest 2026-09-03 at $165
+- **SGC 9**: 2 sales, newest 2025-02-16 at $60
+- **SGC 9.5**: 2 sales, newest 2024-12-19 at $70
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Power Partnership Tins Garchomp/Giratina Gx #SM193
 `garchomp-giratina-gx-star-promo-sm193` · checked 2026-12-24 · https://alt.xyz/itm/2eac1391-ada7-46eb-a736-74e4284080de/sold
@@ -130932,17 +130952,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-12-14 at $227
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Holo Charizard #SM158
-`charizard-star-promo-prerelease-holo-sm158` · checked 2026-12-24 · https://alt.xyz/itm/030770e6-2eaf-4fe1-9869-7df789a16330/sold
+`charizard-star-promo-prerelease-holo-sm158` · checked 2026-12-25 · https://alt.xyz/itm/030770e6-2eaf-4fe1-9869-7df789a16330/sold, https://alt.xyz/itm/01fbdefe-e1b4-4252-9a4b-9057f8c0ea4c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-08 at $2,000
-- **PSA 9**: 11 sales, newest 2026-12-05 at $200
-- **PSA 8**: 4 sales, newest 2026-12-02 at $200
-- **PSA 7**: 1 sale, newest 2026-11-05 at $142
-- **CGC 9**: 1 sale, newest 2026-10-14 at $200
-- **CGC 8.5**: 3 sales, newest 2026-12-02 at $138
-- **CGC 8**: 1 sale, newest 2026-12-01 at $150
-- **BGS 9**: 1 sale, newest 2026-10-02 at $178
-- **CGC 7.5**: 1 sale, newest 2026-11-01 at $153
+- **PSA 10**: 14 sales, newest 2026-12-08 at $2,000
+- **PSA 9**: 14 sales, newest 2026-12-05 at $210
+- **PSA 8**: 16 sales, newest 2026-12-13 at $105
+- **PSA 7**: 15 sales, newest 2026-12-14 at $95
+- **PSA 6**: 8 sales, newest 2026-11-16 at $100
+- **PSA 5**: 5 sales, newest 2025-03-02 at $20
+- **CGC 10**: 3 sales, newest 2025-09-17 at $250
+- **CGC 9.5**: 9 sales, newest 2025-12-07 at $61
+- **CGC 9**: 13 sales, newest 2026-10-14 at $200
+- **CGC 8.5**: 16 sales, newest 2026-12-12 at $114
+- **CGC 8**: 16 sales, newest 2026-12-01 at $150
+- **CGC 7**: 3 sales, newest 2026-01-02 at $36
+- **BGS 9.5**: 2 sales, newest 2023-03-05 at $65
+- **BGS 9**: 4 sales, newest 2026-10-02 at $178
+- **BGS 8.5**: 5 sales, newest 2026-01-29 at $56
+- **CGC 4.5**: 1 sale, newest 2023-12-10 at $11
+- **CGC 5**: 1 sale, newest 2026-12-02 at $75
+- **CGC 6.5**: 6 sales, newest 2026-05-22 at $80
+- **CGC 7.5**: 16 sales, newest 2026-11-01 at $153
+- **CGC Authentic**: 3 sales, newest 2025-08-10 at $55
+- **Factory Sealed**: 3 sales, newest 2026-11-20 at $248
+- **PSA 8.5**: 3 sales, newest 2021-12-08 at $43
+- **SGC 9**: 2 sales, newest 2022-06-05 at $77
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Holo Zapdos #SM159
 `zapdos-star-promo-prerelease-holo-sm159` · checked 2026-12-24 · https://alt.xyz/itm/a9ed00a7-11a8-4301-8759-f8c6d1d6f338/sold
