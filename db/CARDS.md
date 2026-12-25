@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 583033 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 583083 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122839,11 +122839,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $60
 
 ## 2018 Pokémon Sm Black Star Promo Celestial Storm Prerelease-Staff Delcatty #SM132
-`delcatty-star-promo-staff-prerelease-sm132` · checked 2026-12-24 · https://alt.xyz/itm/471146a5-1140-4868-ac9c-d74be4e346c0/sold
+`delcatty-star-promo-staff-prerelease-sm132` · checked 2026-12-25 · https://alt.xyz/itm/471146a5-1140-4868-ac9c-d74be4e346c0/sold, https://alt.xyz/itm/1b265dbe-0985-453f-81b1-313637637f49/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $3,120
-- **PSA 9**: 2 sales, newest 2026-12-03 at $150
-- **PSA 8**: 1 sale, newest 2026-11-03 at $103
+- **PSA 10**: 2 sales, newest 2026-11-08 at $3,120
+- **PSA 9**: 9 sales, newest 2026-12-03 at $150
+- **PSA 8**: 16 sales, newest 2026-11-03 at $103
+- **PSA 7**: 3 sales, newest 2026-08-05 at $101
 - **CGC 7**: 1 sale, newest 2026-12-03 at $51
 
 ## 2018 Pokémon Sm Black Star Promo Dragon Majesty Special Collection Kyurem-Holo #SM142
@@ -126111,9 +126112,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-01 at $350
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Lucario #67
-`lucario-ultra-67` · checked 2026-12-24 · https://alt.xyz/itm/104566ea-ed08-4d4d-b2c4-0b3e3974f279/sold
+`lucario-ultra-67` · checked 2026-12-25 · https://alt.xyz/itm/104566ea-ed08-4d4d-b2c4-0b3e3974f279/sold, https://alt.xyz/itm/4b285d50-e54d-4880-8ecb-de11d07828ed/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $3,001
+- **PSA 10**: 13 sales, newest 2026-11-24 at $3,001
+- **PSA 9**: 8 sales, newest 2026-06-19 at $17
+- **PSA 8**: 1 sale, newest 2025-06-16 at $5
+- **PSA 7**: 2 sales, newest 2026-04-12 at $9
+- **CGC 10**: 2 sales, newest 2026-10-25 at $35
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Pheromosa Gx #158
 `pheromosa-gx-ultra-158` · checked 2026-12-24 · https://alt.xyz/itm/3ff7668a-07e1-4cbe-83b0-cad5083a7b0c/sold
