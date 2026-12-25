@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591592 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591666 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122668,11 +122668,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-11-30 at $73
 
 ## 2018 Pokémon Dragon Storm Japanese Blaine's Last Stand #58
-`blaines-last-stand-japanese-dragon-storm-58` · checked 2026-12-24 · https://alt.xyz/itm/84756da3-0a84-45b9-b903-2f02f1499cb0/sold
+`blaines-last-stand-japanese-dragon-storm-58` · checked 2026-12-25 · https://alt.xyz/itm/84756da3-0a84-45b9-b903-2f02f1499cb0/sold, https://alt.xyz/itm/d3dda639-156b-4175-950b-b61ce469ce74/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-10 at $449
-- **CGC 10**: 2 sales, newest 2026-10-20 at $139
+- **PSA 10**: 16 sales, newest 2026-10-10 at $449
+- **PSA 9**: 7 sales, newest 2026-09-06 at $34
+- **PSA 8**: 1 sale, newest 2026-06-14 at $60
+- **CGC 10**: 3 sales, newest 2026-10-20 at $139
 - **BGS 10**: 1 sale, newest 2026-11-19 at $209
+- **PSA Authentic**: 2 sales, newest 2026-01-11 at $3,000
 
 ## 2018 Pokémon Dragon Storm Japanese Charmander #1
 `charmander-japanese-dragon-storm-1` · checked 2026-12-24 · https://alt.xyz/itm/32d39981-f130-4d03-9939-c0c9e8b75c9e/sold
@@ -126636,10 +126639,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-18 at $50
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Leafeon Gx #13
-`leafeon-gx-ultra-prism-13` · checked 2026-12-24 · https://alt.xyz/itm/176af801-12ff-4d5d-a825-a7a5eccd582a/sold
+`leafeon-gx-ultra-prism-13` · checked 2026-12-25 · https://alt.xyz/itm/176af801-12ff-4d5d-a825-a7a5eccd582a/sold, https://alt.xyz/itm/6bd2398c-f616-4f64-b8bb-e7c21c421631/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $300
-- **PSA 9**: 4 sales, newest 2026-10-31 at $75
+- **PSA 10**: 12 sales, newest 2026-12-13 at $300
+- **PSA 9**: 15 sales, newest 2026-10-31 at $82
+- **PSA 8**: 11 sales, newest 2026-11-04 at $39
+- **PSA 7**: 4 sales, newest 2026-08-16 at $18
+- **PSA 6**: 1 sale, newest 2026-12-23 at $21
+- **CGC 10**: 6 sales, newest 2026-01-24 at $40
+- **CGC 9.5**: 2 sales, newest 2025-12-03 at $13
+- **CGC 9**: 5 sales, newest 2025-08-03 at $7
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $10
+- **CGC 8**: 1 sale, newest 2025-04-20 at $8
+- **BGS 9.5**: 1 sale, newest 2025-12-11 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-10-12 at $55
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Leafeon Gx #139
 `leafeon-gx-ultra-prism-139` · checked 2026-12-25 · https://alt.xyz/itm/61804d62-5791-49a6-bba7-d1373c9059f0/sold, https://alt.xyz/itm/937eb491-ae1e-4398-994e-2d3be1c8b5f4/sold
