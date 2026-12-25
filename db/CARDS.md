@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598388 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598397 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124282,9 +124282,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-10-25 at $17
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Zoroark Gx #26
-`zoroark-gx-dark-order-expansion-26` · checked 2026-12-24 · https://alt.xyz/itm/de355f0f-d49e-4944-9587-6ca76801987d/sold
+`zoroark-gx-dark-order-expansion-26` · checked 2026-12-25 · https://alt.xyz/itm/de355f0f-d49e-4944-9587-6ca76801987d/sold, https://alt.xyz/itm/2f3a31df-6e91-489f-bdf8-c150ae4df780/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $105
+- **PSA 10**: 7 sales, newest 2026-12-17 at $105
+- **CGC 10**: 3 sales, newest 2026-12-01 at $31
+- **CGC 9**: 1 sale, newest 2026-04-28 at $11
+- **CGC 8**: 1 sale, newest 2026-10-11 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-09-12 at $25
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Altaria Gx #68
 `altaria-gx-dragon-majesty-68` · checked 2026-12-25 · https://alt.xyz/itm/36295b36-406a-4cbb-ac4f-4d9d106d05cc/sold, https://alt.xyz/itm/b630154f-eff8-4569-87af-2f48dd241041/sold

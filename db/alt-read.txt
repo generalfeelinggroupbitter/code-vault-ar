@@ -14485,3 +14485,4 @@ celesteela-gx-ultra-144 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 
 zekrom-japanese-dragon-storm-33 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 10 grades
 leafeon-gx-japanese-206 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 17 grades
 reshiram-gx-japanese-ultra-shiny-211 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 19 grades
+zoroark-gx-dark-order-expansion-26 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 8 grades
