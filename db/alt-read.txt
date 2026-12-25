@@ -15019,3 +15019,5 @@ quagsire-v-japanese-sword-shield-promo-311 | ONEREAD-DONE | 2026-12-25 | replace
 arceus-dialga-palkia-gx-japanese-alter-genesis-99 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 17 grades
 greninja-zoroark-gx-unbroken-bonds-107 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 34 grades
 pikachu-japanese-sword-shield-promo-24 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 27 grades
+guzzlord-naganadel-gx-cosmic-eclipse-260 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 25 grades
+rshrm-charizard-gx-2019-world-championships-deck-fire-box-20 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 633792 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 633864 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129637,10 +129637,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-21 at $48
 
 ## 2019 Pokémon 2019 World Championships Deck: Fire Box Rshrm. Charizard Gx #20
-`rshrm-charizard-gx-2019-world-championships-deck-fire-box-20` · checked 2026-12-24 · https://alt.xyz/itm/c10a482f-07d7-49dc-b438-5a789fcf5892/sold
+`rshrm-charizard-gx-2019-world-championships-deck-fire-box-20` · checked 2026-12-25 · https://alt.xyz/itm/c10a482f-07d7-49dc-b438-5a789fcf5892/sold, https://alt.xyz/itm/ecc87b2e-5bd2-46c7-b95e-0eed06e6a665/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-23 at $158
-- **PSA 9**: 1 sale, newest 2026-09-26 at $150
+- **PSA 10**: 16 sales, newest 2026-12-24 at $192
+- **PSA 9**: 6 sales, newest 2026-12-03 at $80
+- **PSA 8**: 5 sales, newest 2026-11-29 at $44
+- **PSA 7**: 1 sale, newest 2026-04-25 at $28
+- **PSA 4**: 1 sale, newest 2026-07-15 at $40
 
 ## 2019 Pokémon 2019 World Championships Deck: Fire Box Victini #7
 `victini-2019-world-championships-deck-fire-box-7` · checked 2026-12-25 · https://alt.xyz/itm/0ecbc6aa-4fa0-491b-bd06-6916a2f4cb62/sold, https://alt.xyz/itm/f5a733c2-5871-4a7b-bf11-2dd2c9f91949/sold
@@ -132505,9 +132508,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 9 sales, newest 2026-06-24 at $26
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rainbow Rare Guzzlord/Naganadel Gx #260
-`guzzlord-naganadel-gx-cosmic-eclipse-260` · checked 2026-12-24 · https://alt.xyz/itm/c1db81d1-58d3-49f9-84e5-472a70836fe1/sold
+`guzzlord-naganadel-gx-cosmic-eclipse-260` · checked 2026-12-25 · https://alt.xyz/itm/c1db81d1-58d3-49f9-84e5-472a70836fe1/sold, https://alt.xyz/itm/94f53059-7d0c-44ca-932c-ac02a4ababc2/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $178
+- **PSA 10**: 16 sales, newest 2026-12-24 at $200
+- **PSA 9**: 16 sales, newest 2026-12-18 at $44
+- **PSA 8**: 8 sales, newest 2025-09-07 at $41
+- **PSA 7**: 2 sales, newest 2026-05-05 at $21
+- **PSA 6**: 1 sale, newest 2021-10-29 at $6
+- **CGC 10**: 3 sales, newest 2025-12-28 at $49
+- **CGC 9**: 4 sales, newest 2026-08-09 at $32
+- **CGC 8.5**: 5 sales, newest 2025-08-16 at $23
+- **BGS 9**: 2 sales, newest 2026-03-27 at $23
+- **CGC Pristine 10**: 1 sale, newest 2025-11-13 at $200
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Alolan Persian Gx #257
 `alolan-persian-gx-cosmic-eclipse-257` · checked 2026-12-24 · https://alt.xyz/itm/12e0533c-ee8a-4133-b0df-b2194f225dc8/sold
