@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584510 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584702 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124790,14 +124790,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-07-24 at $205
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Reopening Yokohama's Pikachu #282SMP
-`yokohamas-pikachu-japanese-promo-282` · checked 2026-12-24 · https://alt.xyz/itm/21af5f7e-440b-4946-a5d9-20c0c9fa933f/sold
+`yokohamas-pikachu-japanese-promo-282` · checked 2026-12-25 · https://alt.xyz/itm/21af5f7e-440b-4946-a5d9-20c0c9fa933f/sold, https://alt.xyz/itm/1a342df5-be0e-4a65-96d4-61cc68d27a4a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $1,251
-- **PSA 9**: 4 sales, newest 2026-11-25 at $410
-- **PSA 8**: 4 sales, newest 2026-12-19 at $275
-- **PSA 7**: 1 sale, newest 2026-11-18 at $191
-- **PSA 5**: 1 sale, newest 2026-10-20 at $225
-- **CGC 10**: 1 sale, newest 2026-11-01 at $510
+- **PSA 10**: 15 sales, newest 2026-12-21 at $1,251
+- **PSA 9**: 14 sales, newest 2026-12-23 at $288
+- **PSA 8**: 15 sales, newest 2026-12-19 at $275
+- **PSA 7**: 13 sales, newest 2026-11-18 at $191
+- **PSA 6**: 5 sales, newest 2026-09-07 at $257
+- **PSA 5**: 2 sales, newest 2026-10-20 at $225
+- **PSA 4**: 7 sales, newest 2026-09-04 at $220
+- **PSA 1**: 2 sales, newest 2026-07-27 at $311
+- **CGC 10**: 7 sales, newest 2026-11-01 at $510
+- **CGC 9.5**: 1 sale, newest 2026-04-15 at $691
+- **CGC 9**: 2 sales, newest 2026-03-14 at $450
+- **CGC 8**: 1 sale, newest 2026-05-03 at $252
+- **BGS 9.5**: 1 sale, newest 2023-12-31 at $136
+- **BGS 8.5**: 1 sale, newest 2025-11-30 at $181
+- **BGS 7.5**: 1 sale, newest 2025-12-15 at $223
+- **BGS Black Label 10**: 1 sale, newest 2023-03-13 at $1,210
+- **CGC 6.5**: 1 sale, newest 2024-05-19 at $38
+- **CGC Pristine 10**: 3 sales, newest 2026-08-24 at $1,570
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Pokémon Center Yokohama Special Box Yokohama's Pikachu #280SMP
 `yokohamas-pikachu-japanese-promo-280` · checked 2026-12-25 · https://alt.xyz/itm/cc74ffdd-8f4b-4448-8932-b9282eeaf3c4/sold, https://alt.xyz/itm/31c52f54-39f9-4129-9ded-95f06ee6fc4c/sold
@@ -125694,23 +125706,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-02 at $55
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Lillie #151
-`lillie-151` · checked 2026-12-24 · https://alt.xyz/itm/b46cf5f3-087d-4e60-b865-c2f0a506d936/sold
+`lillie-151` · checked 2026-12-25 · https://alt.xyz/itm/b46cf5f3-087d-4e60-b865-c2f0a506d936/sold, https://alt.xyz/itm/6dd69667-734e-4478-9f51-ac3404d4e557/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $1,073
-- **PSA 9**: 16 sales, newest 2026-12-13 at $250
-- **PSA 8**: 5 sales, newest 2026-12-03 at $357
-- **PSA 7**: 2 sales, newest 2026-10-19 at $227
-- **PSA 5**: 1 sale, newest 2026-11-08 at $202
-- **PSA 3**: 1 sale, newest 2026-11-09 at $250
-- **PSA 1**: 1 sale, newest 2026-12-13 at $105
-- **CGC 10**: 4 sales, newest 2026-12-13 at $408
-- **CGC 9.5**: 1 sale, newest 2026-12-10 at $451
-- **CGC 9**: 1 sale, newest 2026-11-09 at $280
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $310
-- **BGS 9.5**: 2 sales, newest 2026-12-15 at $510
+- **PSA 10**: 15 sales, newest 2026-12-21 at $1,073
+- **PSA 9**: 14 sales, newest 2026-12-23 at $470
+- **PSA 8**: 15 sales, newest 2026-12-03 at $357
+- **PSA 7**: 16 sales, newest 2026-10-19 at $227
+- **PSA 6**: 9 sales, newest 2026-07-02 at $320
+- **PSA 5**: 2 sales, newest 2026-11-08 at $202
+- **PSA 4**: 2 sales, newest 2026-03-14 at $320
+- **PSA 3**: 2 sales, newest 2026-11-09 at $250
+- **PSA 1**: 6 sales, newest 2026-12-23 at $130
+- **CGC 10**: 16 sales, newest 2026-12-13 at $408
+- **CGC 9.5**: 4 sales, newest 2026-12-10 at $451
+- **CGC 9**: 10 sales, newest 2026-11-09 at $280
+- **CGC 8.5**: 9 sales, newest 2026-11-08 at $310
+- **CGC 8**: 2 sales, newest 2026-07-05 at $400
+- **BGS 10**: 4 sales, newest 2026-07-26 at $2,400
+- **BGS 9.5**: 15 sales, newest 2026-12-15 at $510
+- **BGS 9**: 9 sales, newest 2026-02-25 at $555
+- **BGS 8.5**: 1 sale, newest 2021-02-21 at $200
+- **BGS 8**: 4 sales, newest 2024-05-19 at $288
+- **BGS 7.5**: 4 sales, newest 2025-09-11 at $360
+- **BGS Black Label 10**: 3 sales, newest 2026-03-29 at $10,500
 - **CGC 4.5**: 1 sale, newest 2026-12-20 at $86
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $156
-- **SGC 10**: 1 sale, newest 2026-11-08 at $500
+- **CGC 7.5**: 3 sales, newest 2025-11-16 at $252
+- **CGC Authentic**: 2 sales, newest 2025-08-17 at $564
+- **CGC Pristine 10**: 2 sales, newest 2025-11-02 at $2,279
+- **PSA 8.5**: 1 sale, newest 2024-09-15 at $228
+- **PSA Authentic**: 2 sales, newest 2025-02-26 at $1,047
+- **SGC 10**: 4 sales, newest 2026-11-08 at $500
+- **SGC 6**: 1 sale, newest 2024-12-30 at $200
+- **SGC 8.5**: 1 sale, newest 2022-02-04 at $260
+- **SGC 9.5**: 1 sale, newest 2026-03-22 at $450
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Looker #152
 `looker-ultra-prism-152` · checked 2026-12-24 · https://alt.xyz/itm/8895f09a-fc83-40da-b0b3-55829d597e8e/sold
