@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 607657 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 607801 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133121,15 +133121,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-02 at $205
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Gengar/Mimikyu Gx #186
-`gengar-mimikyu-gx-team-up-186` · checked 2026-12-24 · https://alt.xyz/itm/2c0459ed-3ce0-4e0b-89f6-c986a8f70ef7/sold
+`gengar-mimikyu-gx-team-up-186` · checked 2026-12-25 · https://alt.xyz/itm/2c0459ed-3ce0-4e0b-89f6-c986a8f70ef7/sold, https://alt.xyz/itm/e81d156e-abfd-4d84-a23e-6e75b4b07349/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $2,177
-- **PSA 9**: 16 sales, newest 2026-12-17 at $589
-- **PSA 8**: 2 sales, newest 2026-12-18 at $465
-- **PSA 6**: 2 sales, newest 2026-11-04 at $305
-- **PSA 5**: 1 sale, newest 2026-12-19 at $275
-- **CGC 10**: 2 sales, newest 2026-12-20 at $541
-- **BGS 8.5**: 1 sale, newest 2026-11-23 at $525
+- **PSA 10**: 14 sales, newest 2026-12-22 at $2,177
+- **PSA 9**: 13 sales, newest 2026-12-17 at $589
+- **PSA 8**: 16 sales, newest 2026-12-18 at $465
+- **PSA 7**: 4 sales, newest 2026-07-28 at $337
+- **PSA 6**: 3 sales, newest 2026-11-04 at $305
+- **PSA 5**: 3 sales, newest 2026-12-19 at $275
+- **PSA 3**: 2 sales, newest 2026-05-11 at $295
+- **PSA 1**: 1 sale, newest 2026-07-12 at $208
+- **CGC 10**: 11 sales, newest 2026-12-20 at $541
+- **CGC 9.5**: 2 sales, newest 2026-03-12 at $365
+- **CGC 9**: 5 sales, newest 2025-11-03 at $350
+- **CGC 8.5**: 7 sales, newest 2026-03-03 at $249
+- **CGC 8**: 4 sales, newest 2026-08-23 at $328
+- **CGC 7**: 1 sale, newest 2026-09-13 at $425
+- **BGS 10**: 1 sale, newest 2021-12-28 at $700
+- **BGS 9.5**: 7 sales, newest 2026-05-03 at $625
+- **BGS 9**: 6 sales, newest 2026-07-05 at $400
+- **BGS 8.5**: 3 sales, newest 2026-11-23 at $525
+- **BGS 8**: 1 sale, newest 2023-04-15 at $90
+- **BGS 7**: 1 sale, newest 2025-02-07 at $150
+- **BGS 7.5**: 1 sale, newest 2026-05-03 at $286
+- **CGC 6.5**: 1 sale, newest 2026-04-19 at $228
+- **CGC Authentic**: 2 sales, newest 2025-05-18 at $156
+- **CGC Pristine 10**: 2 sales, newest 2026-02-06 at $1,300
+- **SGC 9.5**: 2 sales, newest 2026-07-12 at $600
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Incineroar Gx #188
 `incineroar-gx-team-up-188` · checked 2026-12-24 · https://alt.xyz/itm/e085b2be-638e-4afb-8bea-8ba355e8cb11/sold
@@ -134180,11 +134198,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-17 at $183
 
 ## 2019 Unbroken Bonds English Cr. Ice Holo Battle Mind Theme Deck Mewtwo #75
-`mewtwo-unbroken-bonds-holo-75` · checked 2026-12-24 · https://alt.xyz/itm/8ce55e86-496e-4794-89c9-ac2a30771f67/sold
+`mewtwo-unbroken-bonds-holo-75` · checked 2026-12-25 · https://alt.xyz/itm/8ce55e86-496e-4794-89c9-ac2a30771f67/sold, https://alt.xyz/itm/d3d8de79-4a6d-480d-a6d1-4537624d9763/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $3,900
-- **PSA 9**: 2 sales, newest 2026-10-24 at $160
-- **CGC 9**: 1 sale, newest 2026-10-25 at $312
+- **PSA 10**: 16 sales, newest 2026-10-07 at $2,100
+- **PSA 9**: 11 sales, newest 2026-12-22 at $179
+- **PSA 8**: 12 sales, newest 2026-12-23 at $41
+- **PSA 7**: 4 sales, newest 2026-12-12 at $31
+- **PSA 6**: 1 sale, newest 2023-05-21 at $11
+- **CGC 10**: 10 sales, newest 2026-12-20 at $132
+- **CGC 9.5**: 10 sales, newest 2026-08-30 at $20
+- **CGC 9**: 7 sales, newest 2026-10-25 at $40
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $12
+- **CGC 7.5**: 4 sales, newest 2026-09-22 at $40
 
 ## 2019 Unbroken Bonds English Dedenne Gx #195
 `dedenne-gx-unbroken-bonds-195` · checked 2026-12-24 · https://alt.xyz/itm/4fa044e9-21c4-4440-b105-a526de5e7ce8/sold

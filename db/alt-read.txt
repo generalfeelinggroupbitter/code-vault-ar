@@ -14663,3 +14663,5 @@ mimikyu-japanese-dream-league-58 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales
 espeon-sword-shield-star-promo-swsh174 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 31 grades
 magikarp-wailord-gx-team-up-161 | ONEREAD-DONE | 2026-12-25 | replaced 51 sales (last 12 months + Alt's span per grade) with 201 from Alt; pop 39 grades
 gyarados-team-up-reverse-holo-30 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 14 grades
+mewtwo-unbroken-bonds-holo-75 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 14 grades
+gengar-mimikyu-gx-team-up-186 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 34 grades
