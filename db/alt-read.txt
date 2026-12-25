@@ -14551,3 +14551,5 @@ hoopa-gx-dark-order-expansion-60 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales 
 charizard-japanese-dragon-storm-holo-3 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 28 grades
 full-art-energy-recycler-japanese-strength-expansion-pack-ultra-force-61 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
 blaziken-gx-japanese-sky-splitting-charisma-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 18 grades
+electrode-japanese-champion-road-holo-79 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 6 grades
+blastoise-japanese-tag-bolt-holo-23 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 21 grades
