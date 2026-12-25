@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 621545 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 621640 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132878,9 +132878,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-05 at $500
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Butterfree #3
-`butterfree-hidden-fates-reverse-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/34a6919c-235e-4edb-bfe7-7e36886afd2a/sold
+`butterfree-hidden-fates-reverse-holo-3` · checked 2026-12-25 · https://alt.xyz/itm/34a6919c-235e-4edb-bfe7-7e36886afd2a/sold, https://alt.xyz/itm/ac3b45b1-8ecd-42b8-8245-8d883ad4e658/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $750
+- **PSA 10**: 13 sales, newest 2026-12-05 at $750
+- **PSA 9**: 6 sales, newest 2026-09-25 at $16
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Chansey #46
 `chansey-hidden-fates-reverse-holo-46` · checked 2026-12-25 · https://alt.xyz/itm/013ed03a-5f47-4418-881a-91a6f7f1660f/sold, https://alt.xyz/itm/0be09988-5360-46cc-bf5c-bb857d03d1b0/sold
@@ -133520,14 +133521,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-21 at $148
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #70
-`blastoise-piplup-gx-japanese-remix-bout-70` · checked 2026-12-24 · https://alt.xyz/itm/cf6b248a-98fe-4fc6-9393-6141e23ef635/sold
+`blastoise-piplup-gx-japanese-remix-bout-70` · checked 2026-12-25 · https://alt.xyz/itm/cf6b248a-98fe-4fc6-9393-6141e23ef635/sold, https://alt.xyz/itm/a655cf2a-f407-41d7-bb8e-82be8cb19aa8/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-22 at $600
-- **PSA 9**: 7 sales, newest 2026-12-20 at $236
-- **PSA 8**: 1 sale, newest 2026-12-09 at $133
-- **CGC 10**: 4 sales, newest 2026-10-25 at $264
-- **CGC 9**: 1 sale, newest 2026-10-13 at $184
-- **BGS 9.5**: 1 sale, newest 2026-10-08 at $324
+- **PSA 10**: 16 sales, newest 2026-12-22 at $650
+- **PSA 9**: 15 sales, newest 2026-12-20 at $236
+- **PSA 8**: 8 sales, newest 2026-12-09 at $133
+- **PSA 7**: 1 sale, newest 2024-09-28 at $32
+- **PSA 6**: 2 sales, newest 2026-06-03 at $211
+- **CGC 10**: 15 sales, newest 2026-10-25 at $264
+- **CGC 9.5**: 1 sale, newest 2025-09-21 at $192
+- **CGC 9**: 12 sales, newest 2026-10-13 at $184
+- **BGS 10**: 5 sales, newest 2026-01-25 at $438
+- **BGS 9.5**: 9 sales, newest 2026-10-08 at $324
+- **BGS 9**: 5 sales, newest 2026-05-24 at $234
+- **BGS 8.5**: 1 sale, newest 2025-06-22 at $76
+- **CGC Pristine 10**: 15 sales, newest 2026-12-17 at $419
+- **SGC 9.5**: 1 sale, newest 2022-10-15 at $40
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #76
 `blastoise-piplup-gx-japanese-remix-bout-76` · checked 2026-12-24 · https://alt.xyz/itm/a04db415-2e94-4cd3-98ed-375669087669/sold
