@@ -18,7 +18,7 @@
   {
    "d": "2026-12-23",
    "g": "PSA 10",
-   "usd": 168,
+   "usd": 179,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -30,7 +30,7 @@
   {
    "d": "2026-12-23",
    "g": "PSA 10",
-   "usd": 179,
+   "usd": 168,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -66,13 +66,13 @@
   {
    "d": "2026-12-07",
    "g": "PSA 10",
-   "usd": 322,
+   "usd": 327,
    "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-12-07",
    "g": "PSA 10",
-   "usd": 327,
+   "usd": 322,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -98,14 +98,51 @@
    "g": "PSA 10",
    "usd": 308,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 270,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "PSA 10",
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/54aab49d-a1f8-436b-ba4b-db2e848cda38/sold"
+  "https://alt.xyz/itm/54aab49d-a1f8-436b-ba4b-db2e848cda38/sold",
+  "https://alt.xyz/itm/242d81f7-d237-4578-b0f1-4b2832182210/sold"
  ],
  "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   80
+  ],
+  [
+   "PSA 9",
+   25
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   1
+  ]
+ ]
 }

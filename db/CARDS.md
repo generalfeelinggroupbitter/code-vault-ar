@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625587 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625579 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129573,9 +129573,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $180
 
 ## 2019 Pokémon 2019 World Championships Deck: Mind Blown Mew #76
-`mew-2019-world-championships-deck-mind-blown-76` · checked 2026-12-24 · https://alt.xyz/itm/54aab49d-a1f8-436b-ba4b-db2e848cda38/sold
+`mew-2019-world-championships-deck-mind-blown-76` · checked 2026-12-25 · https://alt.xyz/itm/54aab49d-a1f8-436b-ba4b-db2e848cda38/sold, https://alt.xyz/itm/242d81f7-d237-4578-b0f1-4b2832182210/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-23 at $168
+- **PSA 10**: 16 sales, newest 2026-12-23 at $179
+- **PSA 9**: 1 sale, newest 2026-10-13 at $75
 
 ## 2019 Pokémon 2019 World Championships Deck: Mind Blown Naganadel Gx #160
 `naganadel-gx-2019-world-championships-deck-mind-blown-160` · checked 2026-12-24 · https://alt.xyz/itm/8cf7ddf0-efbb-4365-b1f9-1d22e13d661e/sold
@@ -132020,9 +132021,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-23 at $88
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Jigglypuff Gx/Mega Lopunny #165
-`jigglypuff-gx-mega-lopunny-cosmic-eclipse-165` · checked 2026-12-24 · https://alt.xyz/itm/29c221d2-4073-4440-9022-5d1339b2653c/sold
+`jigglypuff-gx-mega-lopunny-cosmic-eclipse-165` · checked 2026-12-25 · https://alt.xyz/itm/29c221d2-4073-4440-9022-5d1339b2653c/sold, https://alt.xyz/itm/e0edb432-3d57-4649-a902-c1808d07accc/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-12 at $250
+- **SGC 10**: 2 sales, newest 2026-11-27 at $32
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Jigglypuff Gx/Mega Lopunny #225
 `jigglypuff-gx-mega-lopunny-cosmic-eclipse-225` · checked 2026-12-24 · https://alt.xyz/itm/503e896d-209d-4728-ac16-d52d246dc449/sold
