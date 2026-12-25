@@ -30,7 +30,7 @@
       while (p < maxPages) { let L = [], t0 = Date.now();
         while (Date.now() - t0 < 30000) { L = S.docs(); if (L.length && L[0].id !== last) break; await sl(400); }
         if (!L.length || L[0].id === last) { rest++; if (rest > 4) { S.note = "STOPPED: no new page"; break; } await sl(20000 * rest);
-          const nx = document.querySelector('button[aria-label="Go to next page"]'); if (nx) nx.click(); continue; }
+          if (rest >= 3) { const nx = document.querySelector('button[aria-label="Go to next page"]'); if (nx) nx.click(); } continue; } // wait for a slow page instead of clicking past it (clicking at once skipped pages)
         rest = 0; last = L[0].id; L.forEach((d) => { if ((!yr || String(d.year) === String(yr)) && (!keep || keep(d))) S.add(d); }); p++; S.pages++;
         S.lastPrice = +L[L.length - 1].price; if (min && S.lastPrice < min) { S.note = "DONE below " + min; break; }
         const nx = document.querySelector('button[aria-label="Go to next page"]'); if (!nx || nx.disabled) { S.note = "DONE last page"; break; }
