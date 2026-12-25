@@ -14183,3 +14183,5 @@ blaziken-gx-celestial-storm-170 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales 
 suicune-gx-lost-thunder-200 | ONEREAD-DONE | 2026-12-25 | replaced 30 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades
 alolan-ninetales-gx-lost-thunder-225 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 23 grades
 sceptile-gx-lost-thunder-196 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 21 grades
+celesteela-star-promo-staff-prerelease-sm131 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
+palkia-gx-forbidden-light-119 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades

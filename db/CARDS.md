@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585426 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585490 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122918,11 +122918,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-03-30 at $31
 
 ## 2018 Pokémon Sm Black Star Promo Celestial Storm Prerelease-Staff Celesteela #SM131
-`celesteela-star-promo-staff-prerelease-sm131` · checked 2026-12-24 · https://alt.xyz/itm/c59245a3-e2cf-41e4-8d25-cb8e003be2e8/sold
+`celesteela-star-promo-staff-prerelease-sm131` · checked 2026-12-25 · https://alt.xyz/itm/c59245a3-e2cf-41e4-8d25-cb8e003be2e8/sold, https://alt.xyz/itm/02f9329c-841f-46ac-ad89-ce45fa145cd7/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $1,200
-- **PSA 9**: 1 sale, newest 2026-10-11 at $220
+- **PSA 10**: 5 sales, newest 2026-10-18 at $1,200
+- **PSA 9**: 12 sales, newest 2026-10-11 at $220
+- **PSA 8**: 6 sales, newest 2026-09-01 at $57
+- **CGC 9**: 3 sales, newest 2026-07-12 at $42
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $60
+- **CGC 7.5**: 1 sale, newest 2026-04-21 at $35
 
 ## 2018 Pokémon Sm Black Star Promo Celestial Storm Prerelease-Staff Delcatty #SM132
 `delcatty-star-promo-staff-prerelease-sm132` · checked 2026-12-25 · https://alt.xyz/itm/471146a5-1140-4868-ac9c-d74be4e346c0/sold, https://alt.xyz/itm/1b265dbe-0985-453f-81b1-313637637f49/sold
@@ -123925,13 +123928,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-07 at $108
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Palkia Gx #119
-`palkia-gx-forbidden-light-119` · checked 2026-12-24 · https://alt.xyz/itm/e147c3da-8455-43d4-b03a-b02369b234a7/sold
+`palkia-gx-forbidden-light-119` · checked 2026-12-25 · https://alt.xyz/itm/e147c3da-8455-43d4-b03a-b02369b234a7/sold, https://alt.xyz/itm/d1421162-8e76-455d-b173-a0fa9654bea2/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $460
-- **PSA 9**: 7 sales, newest 2026-12-22 at $270
-- **PSA 8**: 1 sale, newest 2026-10-12 at $60
-- **CGC 10**: 2 sales, newest 2026-10-19 at $163
-- **CGC 9**: 1 sale, newest 2026-12-17 at $80
+- **PSA 10**: 13 sales, newest 2026-12-13 at $460
+- **PSA 9**: 16 sales, newest 2026-12-22 at $270
+- **PSA 8**: 9 sales, newest 2026-10-12 at $60
+- **PSA 7**: 2 sales, newest 2026-11-17 at $50
+- **PSA 4**: 1 sale, newest 2026-10-22 at $31
+- **CGC 10**: 7 sales, newest 2026-10-19 at $163
+- **CGC 9.5**: 2 sales, newest 2024-11-25 at $32
+- **CGC 9**: 5 sales, newest 2026-12-17 at $80
+- **CGC 8**: 1 sale, newest 2026-11-02 at $26
+- **CGC Pristine 10**: 1 sale, newest 2026-03-16 at $262
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Palkia Gx #20
 `palkia-gx-forbidden-light-20` · checked 2026-12-24 · https://alt.xyz/itm/45695b30-2aa1-42b7-a42d-fa2abad75138/sold
