@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589840 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589870 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125243,9 +125243,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-19 at $156
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Gx Starter Deck Campaign Tauros Gx #263SMP
-`tauros-gx-japanese-promo-263` · checked 2026-12-24 · https://alt.xyz/itm/51cc11e3-3ca9-4f7b-95b6-c8b4ec733eaa/sold
+`tauros-gx-japanese-promo-263` · checked 2026-12-25 · https://alt.xyz/itm/51cc11e3-3ca9-4f7b-95b6-c8b4ec733eaa/sold, https://alt.xyz/itm/61f523fc-c473-4c5b-93bd-06556bc398d9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $408
+- **PSA 10**: 8 sales, newest 2026-12-06 at $408
+- **PSA 9**: 5 sales, newest 2026-08-07 at $240
+- **BGS 9**: 1 sale, newest 2026-08-10 at $100
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Holo Breath Anime Edition Eevee #018
 `eevee-japanese-promo-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/76608a3d-a392-4e62-bf55-33afc6df21ec/sold, https://alt.xyz/itm/54f015b5-ab9f-43b8-b8c7-94b7d823afb6/sold
@@ -125794,10 +125796,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-15 at $81
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Ultra Force Japanese Hyper Rare Lucario Gx #59
-`lucario-gx-japanese-strength-expansion-pack-ultra-force-59` · checked 2026-12-24 · https://alt.xyz/itm/b88c533b-f2ec-412f-ad50-c69ee88be2f2/sold
+`lucario-gx-japanese-strength-expansion-pack-ultra-force-59` · checked 2026-12-25 · https://alt.xyz/itm/b88c533b-f2ec-412f-ad50-c69ee88be2f2/sold, https://alt.xyz/itm/be7c9056-a52e-4173-a673-2be0ff9fad9f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $610
-- **PSA 9**: 1 sale, newest 2026-10-30 at $138
+- **PSA 10**: 15 sales, newest 2026-11-30 at $610
+- **PSA 9**: 3 sales, newest 2026-10-30 at $138
+- **CGC Pristine 10**: 2 sales, newest 2025-07-27 at $250
 
 ## 2018 Pokémon Sun and Moon Strength Expansion Pack Ultra Force Japanese Palkia Gx #51
 `palkia-gx-japanese-strength-expansion-pack-ultra-force-51` · checked 2026-12-24 · https://alt.xyz/itm/693c01c0-6eed-4401-b3b3-0db9a0ac2070/sold

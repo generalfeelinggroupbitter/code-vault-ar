@@ -14277,3 +14277,5 @@ xerneas-japanese-enhanced-expansion-pack-fairy-rise-33 | ONEREAD-DONE | 2026-12-
 tornadus-gx-star-promo-sm134 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 14 grades
 mr-mime-gx-celestial-storm-156 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
 zeraora-gx-lost-thunder-201 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
+tauros-gx-japanese-promo-263 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 5 grades
+lucario-gx-japanese-strength-expansion-pack-ultra-force-59 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 15 grades
