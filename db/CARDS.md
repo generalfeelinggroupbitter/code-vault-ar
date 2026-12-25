@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598457 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598571 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125082,10 +125082,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $299
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Rayquaza Gx #98
-`rayquaza-gx-japanese-high-class-pack-ultra-shiny-98` · checked 2026-12-24 · https://alt.xyz/itm/cac23bb3-68cb-4277-a394-99f7ffb58977/sold
+`rayquaza-gx-japanese-high-class-pack-ultra-shiny-98` · checked 2026-12-25 · https://alt.xyz/itm/cac23bb3-68cb-4277-a394-99f7ffb58977/sold, https://alt.xyz/itm/3e658c0c-0e92-40bb-800a-b3cb6c435566/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $50
-- **PSA 9**: 4 sales, newest 2026-11-20 at $100
+- **PSA 10**: 15 sales, newest 2026-12-20 at $50
+- **PSA 9**: 15 sales, newest 2026-12-20 at $33
+- **PSA 8**: 13 sales, newest 2026-06-20 at $29
+- **PSA 7**: 2 sales, newest 2024-01-23 at $16
+- **PSA 6**: 1 sale, newest 2026-10-08 at $17
+- **PSA 5**: 1 sale, newest 2025-10-30 at $10
+- **CGC 10**: 16 sales, newest 2026-12-06 at $22
+- **CGC 9.5**: 7 sales, newest 2026-09-27 at $14
+- **CGC 9**: 16 sales, newest 2026-11-08 at $11
+- **CGC 8.5**: 7 sales, newest 2026-11-01 at $18
+- **CGC 8**: 2 sales, newest 2025-07-13 at $12
+- **CGC 7**: 2 sales, newest 2026-08-02 at $10
+- **BGS 10**: 1 sale, newest 2023-04-23 at $28
+- **BGS 9.5**: 5 sales, newest 2026-06-20 at $37
+- **BGS 9**: 1 sale, newest 2023-05-28 at $16
+- **CGC 7.5**: 6 sales, newest 2026-10-24 at $13
+- **CGC Pristine 10**: 16 sales, newest 2026-12-15 at $51
+- **SGC 10**: 1 sale, newest 2024-12-15 at $17
+- **SGC 9.5**: 2 sales, newest 2026-08-17 at $20
 
 ## 2018 Pokémon Sun and Moon Japanese 7-11 Pikachu '18 Special Set Holo Pikachu #242SMP
 `pikachu-japanese-holo-242` · checked 2026-12-24 · https://alt.xyz/itm/ac7d5dbb-c808-402b-90ef-395d33f53099/sold
