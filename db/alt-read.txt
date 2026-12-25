@@ -15174,3 +15174,5 @@ emmet-ingo-team-up-176 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 m
 charizard-gx-japanese-detective-pikachu-7 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 26 grades
 mina-japanese-tag-team-gx-tag-all-stars-sm12a-198 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
 jigglypuff-mega-lopunny-gx-japanese-alter-genesis-73 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 23 grades
+electrode-gx-hidden-fates-sv57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 22 grades
+darkrai-japanese-card-game-extra-regulation-box-12 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 12 grades

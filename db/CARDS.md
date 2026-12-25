@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 644226 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 644370 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129851,9 +129851,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-15 at $11
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Darkrai #012
-`darkrai-japanese-card-game-extra-regulation-box-12` · checked 2026-12-24 · https://alt.xyz/itm/fdbac7db-70d6-4805-861a-b39f170fd137/sold
+`darkrai-japanese-card-game-extra-regulation-box-12` · checked 2026-12-26 · https://alt.xyz/itm/fdbac7db-70d6-4805-861a-b39f170fd137/sold, https://alt.xyz/itm/d2e94143-836b-452d-84c5-15de86d8e7b5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $135
+- **PSA 10**: 16 sales, newest 2026-12-16 at $123
+- **PSA 9**: 12 sales, newest 2026-11-01 at $31
+- **PSA 8**: 1 sale, newest 2026-11-17 at $36
+- **CGC 10**: 7 sales, newest 2026-10-20 at $75
+- **CGC 9**: 3 sales, newest 2026-04-19 at $91
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-10-27 at $225
 
 ## 2019 Pokémon Card Game XY Promos Japanese Mew #009
 `mew-japanese-card-game-promo-9` · checked 2026-12-25 · https://alt.xyz/itm/750b04dd-9773-4718-b747-3b16c1017e93/sold, https://alt.xyz/itm/52b5d3dc-6cbe-4e18-9e70-1af283bbc24b/sold
@@ -134668,10 +134674,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2022-02-25 at $20
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Electrode Gx #SV57
-`electrode-gx-hidden-fates-sv57` · checked 2026-12-24 · https://alt.xyz/itm/0b4bb4ee-fdad-496b-8ba0-046b0999effd/sold
+`electrode-gx-hidden-fates-sv57` · checked 2026-12-26 · https://alt.xyz/itm/0b4bb4ee-fdad-496b-8ba0-046b0999effd/sold, https://alt.xyz/itm/770b4644-9b07-47b8-b70f-0a65f7f7594f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $133
-- **BGS 10**: 1 sale, newest 2026-10-07 at $138
+- **PSA 10**: 14 sales, newest 2026-12-22 at $120
+- **PSA 9**: 16 sales, newest 2026-12-24 at $38
+- **PSA 8**: 16 sales, newest 2026-12-09 at $23
+- **PSA 5**: 1 sale, newest 2023-05-02 at $10
+- **CGC 10**: 16 sales, newest 2026-12-05 at $44
+- **CGC 9.5**: 1 sale, newest 2025-03-13 at $16
+- **CGC 9**: 13 sales, newest 2026-10-26 at $29
+- **CGC 8.5**: 1 sale, newest 2024-10-20 at $11
+- **BGS 10**: 6 sales, newest 2026-10-07 at $138
+- **BGS 9.5**: 4 sales, newest 2023-09-03 at $38
+- **BGS 9**: 3 sales, newest 2025-04-27 at $13
+- **BGS 8.5**: 1 sale, newest 2025-09-27 at $12
+- **BGS Black Label 10**: 1 sale, newest 2021-07-18 at $575
+- **CGC Pristine 10**: 5 sales, newest 2026-12-13 at $64
+- **SGC 10**: 2 sales, newest 2026-09-30 at $23
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Tag Team Articuno/Moltres/Zapdos Gx #66
 `articuno-moltres-zapdos-gx-hidden-fates-tag-team-66` · checked 2026-12-25 · https://alt.xyz/itm/cd9f70a4-2190-4243-9c8b-59c19b160f0e/sold, https://alt.xyz/itm/73c37d08-0d9f-4796-b425-cd2defebfd07/sold
