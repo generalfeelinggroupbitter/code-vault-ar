@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 629571 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 629710 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132353,9 +132353,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2025-09-16 at $16
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Excadrill #246
-`excadrill-cosmic-eclipse-246` · checked 2026-12-24 · https://alt.xyz/itm/6d17796c-b9ac-41bc-9ca6-99681198813c/sold
+`excadrill-cosmic-eclipse-246` · checked 2026-12-25 · https://alt.xyz/itm/6d17796c-b9ac-41bc-9ca6-99681198813c/sold, https://alt.xyz/itm/0673ea2c-f926-4511-ba20-e53b2878827b/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-15 at $280
+- **PSA 10**: 16 sales, newest 2026-11-15 at $300
+- **PSA 9**: 12 sales, newest 2026-12-05 at $18
+- **PSA 8**: 16 sales, newest 2026-11-18 at $14
+- **PSA 7**: 6 sales, newest 2026-08-13 at $19
+- **PSA 5**: 1 sale, newest 2022-12-04 at $10
+- **CGC 10**: 12 sales, newest 2026-12-16 at $35
+- **CGC 9.5**: 1 sale, newest 2025-11-23 at $8
+- **CGC 9**: 16 sales, newest 2026-11-12 at $9
+- **CGC 8.5**: 7 sales, newest 2026-10-22 at $13
+- **BGS 9.5**: 1 sale, newest 2025-08-03 at $19
+- **BGS 9**: 2 sales, newest 2024-06-30 at $12
+- **CGC Authentic**: 9 sales, newest 2026-06-24 at $26
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rainbow Rare Guzzlord/Naganadel Gx #260
 `guzzlord-naganadel-gx-cosmic-eclipse-260` · checked 2026-12-24 · https://alt.xyz/itm/c1db81d1-58d3-49f9-84e5-472a70836fe1/sold
@@ -136243,10 +136254,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-09 at $190
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Persian Gx #227
-`persian-gx-unbroken-bonds-227` · checked 2026-12-24 · https://alt.xyz/itm/40697f8c-70ec-414d-a6c7-0c14a3854ff2/sold
+`persian-gx-unbroken-bonds-227` · checked 2026-12-25 · https://alt.xyz/itm/40697f8c-70ec-414d-a6c7-0c14a3854ff2/sold, https://alt.xyz/itm/9f0f723b-ab9a-4783-8ef0-a69df7ccdb57/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $331
-- **CGC 10**: 1 sale, newest 2026-10-22 at $150
+- **PSA 10**: 16 sales, newest 2026-12-20 at $331
+- **PSA 9**: 15 sales, newest 2026-10-03 at $30
+- **PSA 8**: 16 sales, newest 2026-09-22 at $13
+- **PSA 7**: 2 sales, newest 2021-09-27 at $25
+- **CGC 10**: 3 sales, newest 2026-11-01 at $66
+- **CGC 9**: 3 sales, newest 2024-10-14 at $19
+- **CGC 8.5**: 1 sale, newest 2025-07-27 at $14
+- **CGC 8**: 1 sale, newest 2026-11-01 at $42
+- **BGS 9.5**: 1 sale, newest 2023-12-17 at $26
+- **CGC 7.5**: 1 sale, newest 2026-08-29 at $11
+- **SGC 10**: 1 sale, newest 2022-11-19 at $18
+- **SGC 9.5**: 2 sales, newest 2025-07-19 at $17
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Whimsicott Gx #226
 `whimsicott-gx-unbroken-bonds-226` · checked 2026-12-25 · https://alt.xyz/itm/5dc30a9f-1a94-460a-9362-22805b858d8c/sold, https://alt.xyz/itm/a1bbffdc-b131-411e-a5d3-95f2ed71c64e/sold
