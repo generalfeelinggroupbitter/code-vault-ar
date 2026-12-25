@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596006 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596041 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122536,9 +122536,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-20 at $85
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Mimikyu/(Psychic - Mewtwo Gx) #051
-`mimikyu-psychic-mewtwo-gx-japanese-card-game-starter-decks-51` · checked 2026-12-24 · https://alt.xyz/itm/048241df-6143-4ccd-bb61-e5139f1c78d0/sold
+`mimikyu-psychic-mewtwo-gx-japanese-card-game-starter-decks-51` · checked 2026-12-25 · https://alt.xyz/itm/048241df-6143-4ccd-bb61-e5139f1c78d0/sold, https://alt.xyz/itm/2933d107-833c-4a38-aad6-5c5ce64e6be8/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-30 at $220
+- **PSA 9**: 2 sales, newest 2026-09-23 at $21
+- **PSA 8**: 1 sale, newest 2026-11-15 at $17
+- **PSA 6**: 1 sale, newest 2026-04-13 at $25
+- **CGC 10**: 1 sale, newest 2026-11-22 at $19
+- **CGC 9**: 1 sale, newest 2026-12-13 at $6
+- **CGC 8**: 1 sale, newest 2026-12-06 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $62
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Pikachu #032
 `pikachu-japanese-card-game-gx-starter-decks-32` · checked 2026-12-24 · https://alt.xyz/itm/06444cc5-12cc-4700-afcd-fe0ee56f262b/sold
@@ -123009,12 +123016,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-07 at $90
 
 ## 2018 Pokémon Japanese Sun & Moon Dragon Storm Dragonite Gx #62
-`dragonite-gx-japanese-dragon-storm-62` · checked 2026-12-24 · https://alt.xyz/itm/266aa184-db71-4bb4-85ba-f1a9f55a8f6d/sold
+`dragonite-gx-japanese-dragon-storm-62` · checked 2026-12-25 · https://alt.xyz/itm/266aa184-db71-4bb4-85ba-f1a9f55a8f6d/sold, https://alt.xyz/itm/a77321d0-ccfc-49dc-8f14-073ecfa1b5ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $223
-- **PSA 9**: 1 sale, newest 2026-12-11 at $160
-- **PSA 8**: 1 sale, newest 2026-09-27 at $91
+- **PSA 10**: 16 sales, newest 2026-12-10 at $223
+- **PSA 9**: 10 sales, newest 2026-12-11 at $160
+- **PSA 8**: 3 sales, newest 2026-09-27 at $91
 - **CGC 10**: 1 sale, newest 2026-10-26 at $125
+- **BGS 9**: 1 sale, newest 2022-05-09 at $23
+- **CGC 6.5**: 1 sale, newest 2024-11-15 at $30
 
 ## 2018 Pokémon Japanese Sun & Moon Dragon Storm Reshiram Gx #54
 `reshiram-gx-japanese-dragon-storm-54` · checked 2026-12-25 · https://alt.xyz/itm/56896379-4091-446f-8ed4-287b49cde7ff/sold, https://alt.xyz/itm/143fe1f6-a48e-4a79-a109-c6d766f7e348/sold
