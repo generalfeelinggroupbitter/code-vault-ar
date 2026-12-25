@@ -14217,3 +14217,5 @@ gengar-mimikyu-gx-japanese-tag-bolt-113 | ONEREAD-DONE | 2026-12-25 | replaced 2
 scizor-gx-celestial-storm-158 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades
 reshiram-gx-dragon-majesty-11 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 21 grades
 salamence-gx-dragon-majesty-73 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 28 grades
+eevee-japanese-promo-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 14 grades
+arceus-japanese-strength-expansion-pack-ultra-force-37 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 13 grades

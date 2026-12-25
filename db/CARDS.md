@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586998 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587112 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122865,11 +122865,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $58
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Ultra Force Arceus #37
-`arceus-japanese-strength-expansion-pack-ultra-force-37` · checked 2026-12-24 · https://alt.xyz/itm/a2736e85-3a3f-4c8c-90fa-846e5c32754e/sold
+`arceus-japanese-strength-expansion-pack-ultra-force-37` · checked 2026-12-25 · https://alt.xyz/itm/a2736e85-3a3f-4c8c-90fa-846e5c32754e/sold, https://alt.xyz/itm/a55d3e6f-2464-4898-b8e0-cdb1bb37805d/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-17 at $380
-- **PSA 9**: 1 sale, newest 2026-11-11 at $58
-- **CGC 10**: 3 sales, newest 2026-12-22 at $60
+- **PSA 10**: 15 sales, newest 2026-12-09 at $360
+- **PSA 9**: 16 sales, newest 2026-11-11 at $58
+- **PSA 8**: 1 sale, newest 2025-01-26 at $16
+- **PSA 7**: 1 sale, newest 2024-03-15 at $10
+- **PSA 6**: 1 sale, newest 2026-03-23 at $10
+- **CGC 10**: 13 sales, newest 2026-11-24 at $145
+- **CGC 9.5**: 2 sales, newest 2026-06-07 at $28
+- **CGC 9**: 2 sales, newest 2026-04-12 at $7
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-09-24 at $200
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Ultra Force Empoleon #34
 `empoleon-japanese-strength-expansion-pack-ultra-force-34` · checked 2026-12-24 · https://alt.xyz/itm/e69642cd-13cd-432b-9e93-62728842d59e/sold
@@ -124928,9 +124935,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $408
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Holo Breath Anime Edition Eevee #018
-`eevee-japanese-promo-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/76608a3d-a392-4e62-bf55-33afc6df21ec/sold
+`eevee-japanese-promo-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/76608a3d-a392-4e62-bf55-33afc6df21ec/sold, https://alt.xyz/itm/54f015b5-ab9f-43b8-b8c7-94b7d823afb6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $580
+- **PSA 10**: 16 sales, newest 2026-12-08 at $580
+- **PSA 9**: 14 sales, newest 2026-07-19 at $400
+- **PSA 8**: 16 sales, newest 2025-05-30 at $90
+- **PSA 7**: 5 sales, newest 2026-05-04 at $215
+- **PSA 6**: 10 sales, newest 2026-04-15 at $100
+- **PSA 5**: 7 sales, newest 2026-05-07 at $200
+- **PSA 4**: 1 sale, newest 2026-04-10 at $140
+- **BGS 9.5**: 2 sales, newest 2026-01-25 at $200
+- **BGS 9**: 2 sales, newest 2026-07-14 at $331
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Holo Card Friendly Shop Pikachu #200SMP
 `pikachu-japanese-promo-holo-200` · checked 2026-12-25 · https://alt.xyz/itm/6a84217b-d1d3-49ad-b655-1a61f1459bfe/sold, https://alt.xyz/itm/2c571034-fc45-4bb4-929a-04968d593e3e/sold
