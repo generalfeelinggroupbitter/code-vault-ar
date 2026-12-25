@@ -14517,3 +14517,8 @@ stakataka-gx-celestial-storm-102 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales 
 slowpoke-japanese-253 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades
 looker-ultra-prism-152 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 17 grades
 eevee-ultra-105 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 13 grades
+blaziken-gx-japanese-sky-splitting-charisma-98 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+plusle-japanese-sky-splitting-charisma-35 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+electrode-japanese-tag-bolt-37 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: nothing
+treecko-japanese-enhanced-expansion-pack-fairy-rise-3 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 1999 Pokemon Natta Wake Promo Japanese Volume 2 Psyduck #054
+gabite-reverse-foil-ultra-reverse-holo-100 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2018 Ultra Pokemon Gx Shiny Parallel Foil Gabite #100
