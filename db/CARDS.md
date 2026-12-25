@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 611242 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 611478 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131201,13 +131201,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-09-10 at $1,560
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Single Pack Blisters Holo Mimikyu #SM163
-`mimikyu-star-promo-holo-sm163` · checked 2026-12-24 · https://alt.xyz/itm/5769b044-4cab-4fa4-a43f-0f1be8bc1e7d/sold
+`mimikyu-star-promo-holo-sm163` · checked 2026-12-25 · https://alt.xyz/itm/5769b044-4cab-4fa4-a43f-0f1be8bc1e7d/sold, https://alt.xyz/itm/65a20c36-07d2-4c3b-b5e3-c37be189c04c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,399
-- **PSA 9**: 16 sales, newest 2026-12-23 at $167
-- **CGC 10**: 16 sales, newest 2026-12-22 at $200
-- **CGC 9.5**: 3 sales, newest 2026-11-19 at $144
-- **BGS 9.5**: 3 sales, newest 2026-11-22 at $153
+- **PSA 10**: 13 sales, newest 2026-12-24 at $1,133
+- **PSA 9**: 14 sales, newest 2026-12-23 at $167
+- **PSA 8**: 16 sales, newest 2026-12-24 at $70
+- **PSA 7**: 14 sales, newest 2026-12-16 at $79
+- **PSA 6**: 16 sales, newest 2026-12-23 at $55
+- **PSA 5**: 8 sales, newest 2026-10-15 at $50
+- **PSA 4**: 4 sales, newest 2026-12-07 at $40
+- **CGC 10**: 11 sales, newest 2026-12-22 at $200
+- **CGC 9.5**: 16 sales, newest 2026-11-22 at $67
+- **CGC 9**: 13 sales, newest 2026-12-02 at $64
+- **CGC 8.5**: 16 sales, newest 2026-11-02 at $62
+- **CGC 8**: 13 sales, newest 2026-12-20 at $47
+- **CGC 7**: 9 sales, newest 2026-12-12 at $55
+- **BGS 9.5**: 5 sales, newest 2026-11-22 at $153
+- **BGS 9**: 1 sale, newest 2026-08-10 at $89
+- **BGS 8**: 1 sale, newest 2026-01-29 at $30
+- **CGC 5.5**: 2 sales, newest 2026-07-31 at $36
+- **CGC 6**: 1 sale, newest 2026-09-10 at $30
+- **CGC 6.5**: 2 sales, newest 2026-11-18 at $41
+- **CGC 7.5**: 9 sales, newest 2026-11-22 at $53
+- **CGC Authentic**: 8 sales, newest 2026-11-02 at $52
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $1,349
+- **PSA 7.5**: 1 sale, newest 2026-07-15 at $154
+- **PSA 8.5**: 4 sales, newest 2026-08-22 at $78
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Towering Splash Gx Box Magikarp/Wailord Gx #SM166
 `magikarp-wailord-gx-star-promo-sm166` · checked 2026-12-25 · https://alt.xyz/itm/b1e1197f-1793-4f5a-9036-b38c82cef7e4/sold, https://alt.xyz/itm/93808b18-fb1e-4264-80e2-9dd4295bde0e/sold
@@ -132009,12 +132028,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-22 at $126
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Hyper Rare Reshiram/Zekrom Gx #71
-`reshiram-zekrom-gx-japanese-dream-league-71` · checked 2026-12-24 · https://alt.xyz/itm/c5049482-5c61-4962-898a-fd6e55fcb08a/sold
+`reshiram-zekrom-gx-japanese-dream-league-71` · checked 2026-12-25 · https://alt.xyz/itm/c5049482-5c61-4962-898a-fd6e55fcb08a/sold, https://alt.xyz/itm/adb4b943-a3c7-4322-91ec-61f34e104fed/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-04 at $194
-- **PSA 9**: 1 sale, newest 2026-11-20 at $140
-- **BGS 9.5**: 1 sale, newest 2026-11-15 at $191
-- **BBlack Label 10**: 1 sale, newest 2026-10-09 at $2,200
+- **PSA 10**: 16 sales, newest 2026-12-04 at $194
+- **PSA 9**: 16 sales, newest 2026-12-19 at $97
+- **PSA 8**: 1 sale, newest 2023-04-17 at $58
+- **PSA 7**: 1 sale, newest 2024-12-29 at $40
+- **PSA 6**: 1 sale, newest 2023-10-16 at $23
+- **CGC 10**: 14 sales, newest 2026-11-28 at $113
+- **CGC 9.5**: 1 sale, newest 2024-12-03 at $119
+- **CGC 9**: 6 sales, newest 2026-08-02 at $118
+- **CGC 8.5**: 1 sale, newest 2024-05-08 at $40
+- **CGC 8**: 1 sale, newest 2023-08-30 at $46
+- **BGS 10**: 4 sales, newest 2025-08-21 at $207
+- **BGS 9.5**: 8 sales, newest 2026-11-15 at $191
+- **BGS 9**: 1 sale, newest 2026-02-08 at $118
+- **BGS 8.5**: 1 sale, newest 2026-11-01 at $78
+- **BGS Black Label 10**: 4 sales, newest 2026-10-09 at $2,200
+- **CGC Pristine 10**: 15 sales, newest 2026-10-18 at $199
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Lillie's Full Force #068
 `lillies-full-force-japanese-dream-league-68` · checked 2026-12-25 · https://alt.xyz/itm/e8ef0b64-a9c7-4b47-bf90-fcb9750b29a2/sold, https://alt.xyz/itm/ee5810b3-75cf-4c83-bc05-78fafa796790/sold
