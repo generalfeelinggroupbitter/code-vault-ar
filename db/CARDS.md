@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584968 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585035 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122048,11 +122048,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-21 at $170
 
 ## 2018 Black Star Promos - Sun & Moon English Forbidden Light Prerelease Staff Lycanroc #SM118
-`lycanroc-star-promo-staff-prerelease-sm118` · checked 2026-12-24 · https://alt.xyz/itm/78b9fc34-0646-4fb9-ac8e-cce16662fda3/sold
+`lycanroc-star-promo-staff-prerelease-sm118` · checked 2026-12-25 · https://alt.xyz/itm/78b9fc34-0646-4fb9-ac8e-cce16662fda3/sold, https://alt.xyz/itm/5e0b6813-f5c3-4263-906c-a283691ffec5/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-15 at $1,410
-- **PSA 8**: 1 sale, newest 2026-11-27 at $100
-- **CGC 8**: 1 sale, newest 2026-11-11 at $150
+- **PSA 9**: 7 sales, newest 2026-08-23 at $118
+- **PSA 8**: 4 sales, newest 2026-11-27 at $100
+- **CGC 9**: 1 sale, newest 2026-06-23 at $200
+- **CGC 8.5**: 3 sales, newest 2026-08-07 at $170
+- **CGC 8**: 3 sales, newest 2026-11-11 at $150
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $36
 
 ## 2018 Black Star Promos - Sun & Moon English Necrozma Prism Tins Dawn Wings Necrozma Gx #SM101
 `dawn-wings-necrozma-gx-star-promo-sm101` · checked 2026-12-24 · https://alt.xyz/itm/dbd35c2e-a998-461b-8ecd-efcbb87c04b0/sold
@@ -122284,12 +122288,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-08-12 at $39
 
 ## 2018 Lost Thunder English Tyranitar Gx #203
-`tyranitar-gx-lost-thunder-203` · checked 2026-12-24 · https://alt.xyz/itm/eba550a2-b1a3-42f5-8574-5e8025287195/sold
+`tyranitar-gx-lost-thunder-203` · checked 2026-12-25 · https://alt.xyz/itm/eba550a2-b1a3-42f5-8574-5e8025287195/sold, https://alt.xyz/itm/7802d2ac-9c1b-47b0-b790-97d343faab2b/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-21 at $1,000
-- **PSA 9**: 8 sales, newest 2026-12-02 at $93
-- **CGC 10**: 3 sales, newest 2026-12-07 at $225
+- **PSA 10**: 15 sales, newest 2026-12-21 at $1,000
+- **PSA 9**: 15 sales, newest 2026-12-02 at $93
+- **PSA 8**: 16 sales, newest 2026-08-24 at $38
+- **PSA 7**: 4 sales, newest 2026-11-08 at $36
+- **CGC 10**: 10 sales, newest 2026-12-07 at $225
 - **CGC 9.5**: 1 sale, newest 2026-10-27 at $101
+- **CGC 9**: 1 sale, newest 2026-12-15 at $29
+- **CGC 8.5**: 2 sales, newest 2026-02-27 at $45
+- **CGC 8**: 1 sale, newest 2023-09-28 at $12
+- **BGS 8.5**: 1 sale, newest 2026-06-23 at $25
+- **BGS 7.5**: 1 sale, newest 2023-04-21 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-07-26 at $425
 
 ## 2018 Lost Thunder English Zeraora Gx #86
 `zeraora-gx-lost-thunder-86` · checked 2026-12-24 · https://alt.xyz/itm/18548e9a-2dea-4ddb-a2be-d96c72956883/sold
