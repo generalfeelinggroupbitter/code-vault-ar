@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616817 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 616953 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132568,9 +132568,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-05 at $750
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Chansey #46
-`chansey-hidden-fates-reverse-holo-46` · checked 2026-12-24 · https://alt.xyz/itm/013ed03a-5f47-4418-881a-91a6f7f1660f/sold
+`chansey-hidden-fates-reverse-holo-46` · checked 2026-12-25 · https://alt.xyz/itm/013ed03a-5f47-4418-881a-91a6f7f1660f/sold, https://alt.xyz/itm/0be09988-5360-46cc-bf5c-bb857d03d1b0/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $504
+- **PSA 10**: 16 sales, newest 2026-12-13 at $504
+- **PSA 9**: 12 sales, newest 2026-11-03 at $30
+- **PSA 8**: 3 sales, newest 2026-10-02 at $27
+- **CGC 10**: 1 sale, newest 2026-05-17 at $19
+- **CGC 9**: 4 sales, newest 2026-10-04 at $8
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $8
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $5
+- **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $140
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Clefable #40
 `clefable-hidden-fates-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/c8b7aa49-f48b-4d41-9acb-96f3167b5b8f/sold
@@ -133487,14 +133494,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $135
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Tag All Stars Japanese Red's Challenge #201
-`reds-challenge-japanese-tag-team-gx-tag-all-stars-201` · checked 2026-12-24 · https://alt.xyz/itm/9bfb3a2f-aeeb-4fe5-b171-1bc30cfcad96/sold
+`reds-challenge-japanese-tag-team-gx-tag-all-stars-201` · checked 2026-12-25 · https://alt.xyz/itm/9bfb3a2f-aeeb-4fe5-b171-1bc30cfcad96/sold, https://alt.xyz/itm/23d63be2-6afe-4f93-987d-9cdb5d493b79/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $420
-- **PSA 9**: 11 sales, newest 2026-12-15 at $200
-- **CGC 10**: 2 sales, newest 2026-12-06 at $299
-- **CGC 9**: 1 sale, newest 2026-11-08 at $144
-- **BGS 10**: 1 sale, newest 2026-12-09 at $1,065
-- **BGS 9.5**: 3 sales, newest 2026-12-16 at $178
+- **PSA 9**: 15 sales, newest 2026-12-16 at $119
+- **PSA 8**: 15 sales, newest 2026-09-23 at $280
+- **PSA 7**: 3 sales, newest 2024-12-09 at $80
+- **PSA 6**: 2 sales, newest 2025-04-15 at $68
+- **PSA 5**: 2 sales, newest 2023-08-04 at $76
+- **CGC 10**: 14 sales, newest 2026-12-06 at $299
+- **CGC 9.5**: 3 sales, newest 2026-09-07 at $167
+- **CGC 9**: 10 sales, newest 2026-11-08 at $144
+- **CGC 8.5**: 3 sales, newest 2026-02-14 at $165
+- **CGC 8**: 2 sales, newest 2024-04-01 at $80
+- **BGS 10**: 11 sales, newest 2026-12-09 at $1,065
+- **BGS 9.5**: 16 sales, newest 2026-12-16 at $214
+- **BGS 9**: 1 sale, newest 2024-04-14 at $86
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $58
+- **CGC Pristine 10**: 15 sales, newest 2026-12-17 at $325
+- **PSA Authentic**: 1 sale, newest 2023-06-03 at $700
+- **SGC 10**: 1 sale, newest 2022-06-05 at $77
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Tag All-Stars High Class Expansion Japanese Deoxys Gx/Espeon #176
 `deoxys-gx-espeon-japanese-tag-team-tag-all-stars-high-class-expansion-176` · checked 2026-12-24 · https://alt.xyz/itm/f006b6eb-ca5a-4485-99fd-537b3a3c91e1/sold
