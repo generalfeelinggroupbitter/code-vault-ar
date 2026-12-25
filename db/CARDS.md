@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 608129 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 608199 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130542,11 +130542,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-29 at $162
 
 ## 2019 Pokémon Sun & Moon Unified Minds Cracked Ice Dragonite #151
-`dragonite-unified-minds-cracked-ice-151` · checked 2026-12-24 · https://alt.xyz/itm/c8320ca8-5fb6-47fb-b68c-e054460d24f1/sold
+`dragonite-unified-minds-cracked-ice-151` · checked 2026-12-25 · https://alt.xyz/itm/c8320ca8-5fb6-47fb-b68c-e054460d24f1/sold, https://alt.xyz/itm/5f5424d5-6dd1-4290-8724-e04dfbaf7f9c/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $3,619
-- **PSA 9**: 3 sales, newest 2026-10-13 at $396
-- **PSA 8**: 1 sale, newest 2026-10-08 at $165
+- **PSA 10**: 16 sales, newest 2026-09-27 at $3,619
+- **PSA 9**: 14 sales, newest 2026-10-13 at $396
+- **PSA 8**: 7 sales, newest 2026-10-08 at $165
+- **PSA 7**: 4 sales, newest 2026-12-24 at $100
+- **PSA 6**: 2 sales, newest 2025-11-23 at $14
+- **PSA 5**: 3 sales, newest 2026-01-01 at $35
+- **PSA 1**: 1 sale, newest 2026-08-30 at $75
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $36
+- **CGC 7**: 1 sale, newest 2025-01-09 at $2
 
 ## 2019 Pokémon Sun & Moon Unified Minds Unm-Csms-'21 Kanto 5-Tin Dragonite #151
 `dragonite-unified-minds-151` · checked 2026-12-25 · https://alt.xyz/itm/65650cc4-94bc-4611-be59-6084497cb8fc/sold, https://alt.xyz/itm/527d88f7-4e14-4a37-bebc-725a08609f7a/sold, https://alt.xyz/itm/5f5424d5-6dd1-4290-8724-e04dfbaf7f9c/sold
@@ -132379,9 +132385,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-07 at $200
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Two Hour Competition Mewtwo Gx #363
-`mewtwo-gx-japanese-promo-363` · checked 2026-12-24 · https://alt.xyz/itm/dfcd128c-52f5-4593-8e13-428c86241794/sold
+`mewtwo-gx-japanese-promo-363` · checked 2026-12-25 · https://alt.xyz/itm/dfcd128c-52f5-4593-8e13-428c86241794/sold, https://alt.xyz/itm/bf7850b1-7919-4141-9427-aa6d55e4c65e/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-04 at $2,272
+- **PSA 10**: 16 sales, newest 2026-12-04 at $2,272
+- **PSA 9**: 15 sales, newest 2026-04-06 at $1,026
+- **PSA 8**: 2 sales, newest 2025-10-11 at $700
 - **CGC 9**: 1 sale, newest 2026-10-18 at $630
 
 ## 2019 Pokémon Sun and Moon Promo Limited Collection Master Battle Set Japanese Alola Friends #401SMP
