@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 638556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 638721 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129817,9 +129817,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-03-09 at $125
 
 ## 2019 Pokémon Card Game XY Promos Japanese Rayquaza Ex #019
-`rayquaza-ex-japanese-card-game-promo-19` · checked 2026-12-24 · https://alt.xyz/itm/219952aa-e5da-4787-83a5-d1155bcea5ae/sold
+`rayquaza-ex-japanese-card-game-promo-19` · checked 2026-12-25 · https://alt.xyz/itm/219952aa-e5da-4787-83a5-d1155bcea5ae/sold, https://alt.xyz/itm/47540ad7-d689-48bc-a791-5f8d9a4d0f92/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $138
+- **PSA 10**: 16 sales, newest 2026-12-20 at $114
+- **PSA 9**: 15 sales, newest 2026-12-15 at $41
+- **PSA 8**: 3 sales, newest 2026-11-05 at $39
+- **PSA 7**: 2 sales, newest 2026-10-15 at $44
+- **PSA 6**: 1 sale, newest 2024-01-21 at $22
+- **CGC 10**: 7 sales, newest 2026-12-16 at $31
+- **CGC 9**: 1 sale, newest 2026-06-18 at $30
+- **BGS 9**: 1 sale, newest 2026-12-18 at $30
+- **CGC Authentic**: 1 sale, newest 2025-11-06 at $9
+- **CGC Pristine 10**: 8 sales, newest 2026-11-01 at $210
 
 ## 2019 Pokémon Cosmic Eclipse Secret Rare Braixen Gx/Charizard #251
 `braixen-gx-charizard-cosmic-eclipse-251` · checked 2026-12-25 · https://alt.xyz/itm/45c94a75-9988-4c17-a754-c9e567e88f8a/sold, https://alt.xyz/itm/669e8a63-dad6-491b-bf72-48228bd418c2/sold
@@ -138778,9 +138787,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 8 sales, newest 2026-12-03 at $10
 
 ## 2019 Pokémon XY Sword and Shield Promo V Starter Sets Purchase Campaign Japanese Holo Rayquaza #003SP
-`rayquaza-japanese-sword-shield-v-starter-sets-purchase-campaign-promo-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/b65c6fa2-af64-47d6-a78b-a014cb940be6/sold
+`rayquaza-japanese-sword-shield-v-starter-sets-purchase-campaign-promo-holo-3` · checked 2026-12-25 · https://alt.xyz/itm/b65c6fa2-af64-47d6-a78b-a014cb940be6/sold, https://alt.xyz/itm/5c3ccf27-51fc-478d-a701-49f2c5a36fa0/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-19 at $160
+- **PSA 10**: 16 sales, newest 2026-12-24 at $152
+- **PSA 9**: 15 sales, newest 2026-11-09 at $19
+- **PSA 8**: 13 sales, newest 2026-08-07 at $16
+- **PSA 7**: 2 sales, newest 2023-08-19 at $11
+- **PSA 6**: 3 sales, newest 2026-10-15 at $11
+- **CGC 10**: 16 sales, newest 2026-11-19 at $34
+- **CGC 9.5**: 1 sale, newest 2026-03-08 at $11
+- **CGC 9**: 16 sales, newest 2026-11-29 at $10
+- **CGC 8.5**: 6 sales, newest 2026-07-09 at $8
+- **CGC 8**: 3 sales, newest 2025-12-07 at $11
+- **CGC 7**: 1 sale, newest 2026-12-15 at $5
+- **BGS 10**: 4 sales, newest 2026-09-06 at $83
+- **BGS 9.5**: 12 sales, newest 2026-11-07 at $31
+- **BGS 9**: 1 sale, newest 2024-08-03 at $10
+- **CGC 7.5**: 2 sales, newest 2026-12-14 at $25
+- **CGC Authentic**: 7 sales, newest 2026-11-08 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $112
+- **PSA Authentic**: 1 sale, newest 2025-01-08 at $225
 
 ## 2019 Star Pokémon Sword and Shield Black Champion's Path Special Pin Collection Promos Coalossal #SWSH054
 `coalossal-star-promo-swsh054` · checked 2026-12-25 · https://alt.xyz/itm/f71914f1-c593-4925-b3e3-64d3f654d70a/sold, https://alt.xyz/itm/520ff549-1cd3-44fe-8c19-a6717d642de9/sold
