@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593710 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593782 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124141,10 +124141,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-06-12 at $17
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Kingdra Gx #18
-`kingdra-gx-dragon-majesty-18` · checked 2026-12-24 · https://alt.xyz/itm/8dcf099c-f2cd-412d-8a5d-51a0e0604182/sold
+`kingdra-gx-dragon-majesty-18` · checked 2026-12-25 · https://alt.xyz/itm/8dcf099c-f2cd-412d-8a5d-51a0e0604182/sold, https://alt.xyz/itm/edd32ae6-e5ec-42f5-8f4b-60c6bcf4e7c1/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-06 at $300
-- **PSA 9**: 1 sale, newest 2026-10-31 at $50
+- **PSA 10**: 16 sales, newest 2026-12-06 at $300
+- **PSA 9**: 6 sales, newest 2026-10-31 at $50
+- **PSA 8**: 2 sales, newest 2025-03-02 at $16
+- **PSA 7**: 1 sale, newest 2026-01-12 at $16
+- **CGC 10**: 1 sale, newest 2025-11-03 at $37
+- **CGC 9**: 4 sales, newest 2026-11-10 at $7
+- **CGC 8.5**: 1 sale, newest 2026-09-03 at $10
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-11-04 at $109
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Kingdra Gx #66
 `kingdra-gx-dragon-majesty-66` · checked 2026-12-25 · https://alt.xyz/itm/568c265b-804f-4014-a485-eee6bb49f78e/sold, https://alt.xyz/itm/991549a4-17c3-44c0-bc71-cc318f9f6f63/sold
@@ -127615,9 +127622,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $162
 
 ## 2018 Ultra Pokémon Gx Shiny Darkrai #68
-`darkrai-ultra-68` · checked 2026-12-24 · https://alt.xyz/itm/430b4b16-37ee-44fe-9d48-3de3270eebfa/sold, https://alt.xyz/itm/a887cf11-ba69-4af7-8753-35e4c170a2b6/sold
+`darkrai-ultra-68` · checked 2026-12-25 · https://alt.xyz/itm/430b4b16-37ee-44fe-9d48-3de3270eebfa/sold, https://alt.xyz/itm/a887cf11-ba69-4af7-8753-35e4c170a2b6/sold, https://alt.xyz/itm/8f2092c5-11fd-43bf-8d8b-cb7eafbfa4fe/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-12 at $52
+- **PSA 10**: 16 sales, newest 2026-12-12 at $52
+- **PSA 9**: 7 sales, newest 2026-11-08 at $36
+- **CGC 10**: 16 sales, newest 2026-12-13 at $10
+- **CGC 9**: 6 sales, newest 2026-10-16 at $11
+- **CGC Pristine 10**: 10 sales, newest 2026-10-13 at $62
 
 ## 2018 Ultra Pokémon Gx Shiny Diancie #58
 `diancie-ultra-58` · checked 2026-12-24 · https://alt.xyz/itm/291f8d1a-45f8-4031-906a-25e825b55945/sold
