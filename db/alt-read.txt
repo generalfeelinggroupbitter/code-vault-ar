@@ -14713,3 +14713,5 @@ mimikyu-star-promo-holo-sm163 | ONEREAD-DONE | 2026-12-25 | replaced 54 sales (l
 reshiram-zekrom-gx-japanese-dream-league-71 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 22 grades
 armored-mewtwo-japanese-promo-365 | ONEREAD-DONE | 2026-12-25 | replaced 43 sales (last 12 months + Alt's span per grade) with 406 from Alt; pop 49 grades
 eevee-star-promo-holo-sm235 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 23 grades
+dragonite-team-up-cosmos-holo-119 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 27 grades
+mewtwo-unbroken-bonds-cosmos-holo-75 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 14 grades

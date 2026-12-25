@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 611917 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 612083 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133118,11 +133118,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-12 at $600
 
 ## 2019 Pokémon Sun and Moon Team Up Cosmos Holo Dragonite #119
-`dragonite-team-up-cosmos-holo-119` · checked 2026-12-24 · https://alt.xyz/itm/8e4e08f4-95b6-4607-8b6d-a6bf0df83ab7/sold
+`dragonite-team-up-cosmos-holo-119` · checked 2026-12-25 · https://alt.xyz/itm/8e4e08f4-95b6-4607-8b6d-a6bf0df83ab7/sold, https://alt.xyz/itm/16ae4f8e-8b0f-46e3-9bf6-4c715338e2b1/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-17 at $888
-- **PSA 9**: 8 sales, newest 2026-12-14 at $140
-- **CGC 10**: 1 sale, newest 2026-11-12 at $270
+- **PSA 10**: 13 sales, newest 2026-12-24 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-21 at $125
+- **PSA 8**: 14 sales, newest 2026-12-14 at $60
+- **PSA 7**: 16 sales, newest 2026-12-19 at $39
+- **PSA 6**: 10 sales, newest 2026-12-19 at $38
+- **PSA 5**: 1 sale, newest 2026-09-20 at $22
+- **CGC 10**: 8 sales, newest 2026-11-12 at $270
+- **CGC 9.5**: 5 sales, newest 2026-04-24 at $35
+- **CGC 9**: 15 sales, newest 2026-11-15 at $12
+- **CGC 8.5**: 6 sales, newest 2026-12-20 at $12
+- **CGC 8**: 9 sales, newest 2026-12-11 at $8
+- **CGC 7**: 1 sale, newest 2026-07-14 at $16
+- **BGS 9.5**: 1 sale, newest 2024-12-23 at $16
+- **BGS 9**: 2 sales, newest 2023-04-23 at $11
+- **BGS Authentic**: 1 sale, newest 2026-03-20 at $80
+- **CGC 7.5**: 4 sales, newest 2026-10-01 at $10
+- **CGC Authentic**: 3 sales, newest 2026-07-12 at $7
+- **PSA 8.5**: 1 sale, newest 2022-09-22 at $12
 
 ## 2019 Pokémon Sun and Moon Team Up Cracked Ice Holo Blastoise #25
 `blastoise-team-up-cracked-ice-holo-25` · checked 2026-12-25 · https://alt.xyz/itm/f49b0851-1649-4d94-9063-82a822173926/sold, https://alt.xyz/itm/e68ad783-e9f7-454e-bcdc-0521018234b5/sold
@@ -133691,12 +133706,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-26 at $900
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Cosmos 2021 Kanto 5 Tin Exclusive Holo Mewtwo #75
-`mewtwo-unbroken-bonds-cosmos-holo-75` · checked 2026-12-24 · https://alt.xyz/itm/141765a0-6de0-4b39-8dce-18f861ea56c3/sold
+`mewtwo-unbroken-bonds-cosmos-holo-75` · checked 2026-12-25 · https://alt.xyz/itm/141765a0-6de0-4b39-8dce-18f861ea56c3/sold, https://alt.xyz/itm/d3d8de79-4a6d-480d-a6d1-4537624d9763/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-07 at $2,100
-- **PSA 9**: 10 sales, newest 2026-12-22 at $179
-- **PSA 8**: 1 sale, newest 2026-10-16 at $200
-- **CGC 10**: 1 sale, newest 2026-09-30 at $600
+- **PSA 10**: 16 sales, newest 2026-10-07 at $2,100
+- **PSA 9**: 11 sales, newest 2026-12-22 at $179
+- **PSA 8**: 12 sales, newest 2026-12-23 at $41
+- **PSA 7**: 4 sales, newest 2026-12-12 at $31
+- **PSA 6**: 1 sale, newest 2023-05-21 at $11
+- **CGC 10**: 10 sales, newest 2026-12-20 at $132
+- **CGC 9.5**: 10 sales, newest 2026-08-30 at $20
+- **CGC 9**: 7 sales, newest 2026-10-25 at $40
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $12
+- **CGC 7.5**: 4 sales, newest 2026-09-22 at $40
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Dedenne Gx #57
 `dedenne-gx-unbroken-bonds-57` · checked 2026-12-24 · https://alt.xyz/itm/387b5e87-31f5-4345-8ef1-88befaa6d7b1/sold
