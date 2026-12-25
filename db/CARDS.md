@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601547 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601595 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122812,9 +122812,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-01-11 at $3,000
 
 ## 2018 Pokémon Dragon Storm Japanese Charmander #1
-`charmander-japanese-dragon-storm-1` · checked 2026-12-24 · https://alt.xyz/itm/32d39981-f130-4d03-9939-c0c9e8b75c9e/sold
+`charmander-japanese-dragon-storm-1` · checked 2026-12-25 · https://alt.xyz/itm/32d39981-f130-4d03-9939-c0c9e8b75c9e/sold, https://alt.xyz/itm/24e3ddbc-7d13-4d35-b790-c8e4c2a80351/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-24 at $100
+- **PSA 10**: 15 sales, newest 2026-12-20 at $46
+- **PSA 9**: 4 sales, newest 2026-11-15 at $21
+- **CGC 10**: 8 sales, newest 2026-11-27 at $19
+- **CGC 9**: 4 sales, newest 2026-09-14 at $17
+- **CGC 8**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-10-05 at $49
 
 ## 2018 Pokémon Dragon Storm Japanese Dragonite Gx #28
 `dragonite-gx-japanese-dragon-storm-28` · checked 2026-12-25 · https://alt.xyz/itm/1aa47f4c-d453-4000-bc20-3d1246d75765/sold, https://alt.xyz/itm/ac255962-8d64-4b98-8652-394b9f69dd75/sold
@@ -122900,9 +122905,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-23 at $67
 
 ## 2018 Pokémon Dragon Storm Japanese Magikarp #15
-`magikarp-japanese-dragon-storm-15` · checked 2026-12-24 · https://alt.xyz/itm/007085fd-0ff3-4218-bf22-db2a9e05656e/sold
+`magikarp-japanese-dragon-storm-15` · checked 2026-12-25 · https://alt.xyz/itm/007085fd-0ff3-4218-bf22-db2a9e05656e/sold, https://alt.xyz/itm/0f26ffb3-3c1e-462d-ab47-c218b4250b16/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-06 at $55
+- **PSA 10**: 16 sales, newest 2026-12-11 at $40
+- **PSA 9**: 5 sales, newest 2026-12-13 at $32
+- **CGC 10**: 3 sales, newest 2026-10-25 at $10
+- **CGC 9**: 1 sale, newest 2026-01-25 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-02-15 at $83
 
 ## 2018 Pokémon Dragon Storm Japanese Reshiram Gx #60
 `reshiram-gx-japanese-dragon-storm-60` · checked 2026-12-25 · https://alt.xyz/itm/fceef24a-aa56-4aaa-b8f2-f039bcfb5b5a/sold, https://alt.xyz/itm/688232a0-47b6-4099-82d9-2b4bb6fc666e/sold

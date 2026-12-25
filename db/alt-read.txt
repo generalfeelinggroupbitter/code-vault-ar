@@ -14561,3 +14561,5 @@ kyogre-japanese-sky-splitting-charisma-32 | ONEREAD-DONE | 2026-12-25 | replaced
 gyarados-japanese-dragon-storm-16 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
 piplup-ultra-31 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 9 grades
 jolteon-japanese-promo-299 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 15 grades
+charmander-japanese-dragon-storm-1 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 14 grades
+magikarp-japanese-dragon-storm-15 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
