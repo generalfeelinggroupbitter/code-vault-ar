@@ -14786,3 +14786,5 @@ ampharos-gx-team-up-163 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12
 mew-mewtwo-gx-unified-minds-71 | ONEREAD-DONE | 2026-12-25 | replaced 46 sales (last 12 months + Alt's span per grade) with 200 from Alt; pop 37 grades
 chansey-hidden-fates-reverse-holo-46 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 14 grades
 reds-challenge-japanese-tag-team-gx-tag-all-stars-201 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 23 grades
+vaporeon-gx-star-special-collection-promo-sm172 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 5 grades
+mew-mewtwo-gx-japanese-miracle-twins-108 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 26 grades

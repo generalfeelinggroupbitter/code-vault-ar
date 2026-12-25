@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 616953 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 617017 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130588,10 +130588,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-12-13 at $85
 
 ## 2019 Pokémon Sm Black Star Promo Vaporeon Gx Special Collection Vaporeon Gx #SM172
-`vaporeon-gx-star-special-collection-promo-sm172` · checked 2026-12-24 · https://alt.xyz/itm/719245db-8c7d-4467-9888-6459cb3324df/sold
+`vaporeon-gx-star-special-collection-promo-sm172` · checked 2026-12-25 · https://alt.xyz/itm/719245db-8c7d-4467-9888-6459cb3324df/sold, https://alt.xyz/itm/23cfc88d-f04d-460b-bd3e-e9f756ef9ce4/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-22 at $850
-- **CGC 10**: 1 sale, newest 2026-10-12 at $200
+- **PSA 10**: 5 sales, newest 2026-12-23 at $1,026
+- **PSA 9**: 3 sales, newest 2026-08-11 at $85
+- **PSA 8**: 1 sale, newest 2026-04-12 at $67
+- **PSA 6**: 1 sale, newest 2023-09-12 at $50
 
 ## 2019 Pokémon Sm Black Star Promo World 19-Top Thrity-Two Champions Festival #SM231
 `champions-festival-star-promo-sm231` · checked 2026-12-25 · https://alt.xyz/itm/ec43f675-e100-4c6c-8da1-ee605b0cb502/sold, https://alt.xyz/itm/92668ada-1b4b-4c5c-8190-d2aebd6c4cb1/sold, https://alt.xyz/itm/19095e22-55b9-4f4e-b0c0-b6350c640e5e/sold, https://alt.xyz/itm/c6e27ec8-2271-40d7-9ca0-8e5fd8665d21/sold
@@ -132831,11 +132833,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-10 at $187
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Hyper Rare Mew/Mewtwo Gx #108
-`mew-mewtwo-gx-japanese-miracle-twins-108` · checked 2026-12-24 · https://alt.xyz/itm/1cda5838-6a82-4647-bca2-a12cb7eeb7f8/sold
+`mew-mewtwo-gx-japanese-miracle-twins-108` · checked 2026-12-25 · https://alt.xyz/itm/1cda5838-6a82-4647-bca2-a12cb7eeb7f8/sold, https://alt.xyz/itm/9d1b32db-3e2a-4b0e-861e-0c3bed405296/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-21 at $533
-- **CGC 10**: 1 sale, newest 2026-10-25 at $180
+- **PSA 10**: 16 sales, newest 2026-12-21 at $533
+- **PSA 9**: 16 sales, newest 2026-09-20 at $189
+- **PSA 8**: 16 sales, newest 2026-07-09 at $171
+- **PSA 7**: 1 sale, newest 2025-10-23 at $85
+- **CGC 10**: 8 sales, newest 2026-10-25 at $180
+- **CGC 9.5**: 3 sales, newest 2026-08-30 at $162
+- **CGC 9**: 5 sales, newest 2026-07-26 at $119
+- **CGC 8.5**: 1 sale, newest 2026-03-01 at $89
+- **CGC 8**: 1 sale, newest 2024-12-03 at $70
+- **BGS 10**: 3 sales, newest 2026-01-11 at $324
 - **BGS 9.5**: 1 sale, newest 2026-11-21 at $262
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $55
+- **CGC Authentic**: 1 sale, newest 2025-05-10 at $100
+- **CGC Pristine 10**: 2 sales, newest 2026-12-20 at $600
+- **SGC 8.5**: 1 sale, newest 2022-03-13 at $35
+- **SGC 9**: 1 sale, newest 2022-03-13 at $62
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Mega Sableye/Tyranitar Gx #054
 `mega-sableye-tyranitar-gx-japanese-miracle-twins-54` · checked 2026-12-24 · https://alt.xyz/itm/b1428f3d-3258-4969-9b1a-6d98ef30be33/sold
