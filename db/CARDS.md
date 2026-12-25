@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599079 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599097 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128545,9 +128545,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-21 at $145
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Raikou #34
-`raikou-ultra-34` · checked 2026-12-24 · https://alt.xyz/itm/5a47f581-def2-42c4-9d10-9d38bd188950/sold
+`raikou-ultra-34` · checked 2026-12-25 · https://alt.xyz/itm/5a47f581-def2-42c4-9d10-9d38bd188950/sold, https://alt.xyz/itm/e036d3f1-23aa-4a4f-8d54-e66917fde438/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $150
+- **PSA 10**: 12 sales, newest 2026-11-12 at $150
+- **PSA 9**: 3 sales, newest 2026-09-24 at $65
+- **PSA 8**: 1 sale, newest 2026-12-08 at $16
+- **CGC 8**: 1 sale, newest 2025-04-18 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-11-03 at $185
 
 ## 2018 Ultra Pokémon Gx Shiny Parallel Foil Ralts #90
 `ralts-ultra-90` · checked 2026-12-24 · https://alt.xyz/itm/6d35ff81-55fd-4d2f-8466-f70dfa3f4a6c/sold, https://alt.xyz/itm/5c70a42f-99b3-4ff4-aefa-961a7de81cc5/sold
