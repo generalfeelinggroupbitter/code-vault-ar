@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623033 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 623115 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130693,11 +130693,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-14 at $138
 
 ## 2019 Pokémon Sun & Moon Cosmic Eclipse Pokémon Club Cosmog #99
-`cosmog-cosmic-eclipse-99` · checked 2026-12-24 · https://alt.xyz/itm/330f4b4e-be3d-4c87-b202-0881393de76d/sold
+`cosmog-cosmic-eclipse-99` · checked 2026-12-25 · https://alt.xyz/itm/330f4b4e-be3d-4c87-b202-0881393de76d/sold, https://alt.xyz/itm/81776dca-adab-4959-8e0b-b113ca2a2010/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-10 at $700
 - **PSA 9**: 1 sale, newest 2026-11-23 at $150
-- **CGC 9**: 1 sale, newest 2026-11-26 at $150
+- **PSA 8**: 1 sale, newest 2026-10-31 at $125
+- **PSA 7**: 1 sale, newest 2026-09-16 at $100
+- **CGC 9**: 2 sales, newest 2026-11-26 at $150
+- **PSA 8.5**: 1 sale, newest 2024-04-09 at $75
 
 ## 2019 Pokémon Sun & Moon Cosmic Eclipse Towering Heights Cracked Ice Holo Groudon #113
 `groudon-cosmic-eclipse-cracked-ice-holo-113` · checked 2026-12-24 · https://alt.xyz/itm/bbaccbeb-1a10-4435-a268-d2035191c541/sold
@@ -135324,11 +135327,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-01-04 at $25
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Blastoise Gx #218
-`blastoise-gx-unbroken-bonds-218` · checked 2026-12-24 · https://alt.xyz/itm/7ea7cf86-7dac-4161-98af-9d228b04b298/sold
+`blastoise-gx-unbroken-bonds-218` · checked 2026-12-25 · https://alt.xyz/itm/7ea7cf86-7dac-4161-98af-9d228b04b298/sold, https://alt.xyz/itm/61ff534e-a717-4e0a-82cc-9a49eb81e6ff/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-10 at $500
-- **PSA 9**: 6 sales, newest 2026-12-22 at $225
-- **PSA 8**: 1 sale, newest 2026-12-14 at $135
+- **PSA 9**: 16 sales, newest 2026-12-22 at $225
+- **PSA 8**: 16 sales, newest 2026-12-14 at $135
+- **PSA 7**: 4 sales, newest 2025-03-13 at $70
+- **PSA 6**: 3 sales, newest 2026-07-02 at $76
+- **PSA 5**: 1 sale, newest 2023-05-25 at $24
+- **CGC 10**: 10 sales, newest 2026-09-06 at $153
+- **CGC 9.5**: 1 sale, newest 2026-08-08 at $120
+- **CGC 9**: 11 sales, newest 2026-12-05 at $84
+- **CGC 8.5**: 2 sales, newest 2026-06-02 at $81
+- **CGC 8**: 2 sales, newest 2025-06-06 at $80
+- **CGC 7**: 1 sale, newest 2025-10-13 at $65
+- **BGS 10**: 1 sale, newest 2024-07-30 at $315
+- **BGS 9.5**: 3 sales, newest 2026-05-25 at $200
+- **BGS 9**: 6 sales, newest 2026-10-08 at $120
+- **BGS 8**: 3 sales, newest 2022-12-07 at $36
+- **BGS 7.5**: 2 sales, newest 2025-04-14 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-07-19 at $630
+- **SGC 10**: 1 sale, newest 2024-03-19 at $91
+- **SGC 8**: 1 sale, newest 2025-12-28 at $65
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Charizard/Reshiram Gx #217
 `charizard-reshiram-gx-unbroken-bonds-217` · checked 2026-12-25 · https://alt.xyz/itm/52310919-9058-4448-8019-6b4223dab2da/sold, https://alt.xyz/itm/f6c240df-7a14-4285-8bef-aaf5ba0c8fbb/sold

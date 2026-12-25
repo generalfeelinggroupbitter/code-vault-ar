@@ -14856,3 +14856,5 @@ magikarp-wailord-gx-team-up-183 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales 
 mewtwo-holo-japanese-promo-holo-405 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 6 grades
 dedenne-gx-unbroken-bonds-195 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
 hoopa-gx-team-up-187 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades
+cosmog-cosmic-eclipse-99 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
+blastoise-gx-unbroken-bonds-218 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 33 grades
