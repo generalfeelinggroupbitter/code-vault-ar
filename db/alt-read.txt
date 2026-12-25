@@ -14269,3 +14269,5 @@ shuckle-gx-lost-thunder-215 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last
 raikou-gx-star-promo-holo-sm121 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 29 grades
 ultra-necrozma-gx-forbidden-light-127 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 22 grades
 pikachu-japanese-promo-holo-227 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 183 from Alt; pop 30 grades
+shiftry-gx-celestial-storm-152 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
+leafeon-gx-ultra-prism-157 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 32 grades

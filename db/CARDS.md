@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589543 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589619 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123653,10 +123653,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-05-03 at $400
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Shiftry Gx #152
-`shiftry-gx-celestial-storm-152` · checked 2026-12-24 · https://alt.xyz/itm/463efa4f-1ab6-40f2-b198-97602f7a774b/sold
+`shiftry-gx-celestial-storm-152` · checked 2026-12-25 · https://alt.xyz/itm/463efa4f-1ab6-40f2-b198-97602f7a774b/sold, https://alt.xyz/itm/d6feb979-d85f-43d0-9e25-889590c81596/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $350
-- **CGC 10**: 4 sales, newest 2026-11-26 at $70
+- **PSA 10**: 16 sales, newest 2026-12-13 at $350
+- **PSA 9**: 12 sales, newest 2026-03-21 at $11
+- **PSA 8**: 2 sales, newest 2026-08-19 at $24
+- **CGC 10**: 6 sales, newest 2026-11-26 at $70
+- **CGC Pristine 10**: 1 sale, newest 2026-03-15 at $41
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Shiftry Gx #169
 `shiftry-gx-celestial-storm-169` · checked 2026-12-24 · https://alt.xyz/itm/40baf260-5f1c-45ce-827c-81029e61c6c6/sold
@@ -126554,12 +126557,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-15 at $359
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Leafeon Gx #157
-`leafeon-gx-ultra-prism-157` · checked 2026-12-24 · https://alt.xyz/itm/58c63577-b8cd-48f4-a61c-809902da95a9/sold
+`leafeon-gx-ultra-prism-157` · checked 2026-12-25 · https://alt.xyz/itm/58c63577-b8cd-48f4-a61c-809902da95a9/sold, https://alt.xyz/itm/5763ce03-e289-4cbd-af77-612cd028357c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-11 at $617
-- **PSA 9**: 9 sales, newest 2026-12-13 at $108
-- **PSA 8**: 3 sales, newest 2026-12-10 at $100
-- **CGC 10**: 1 sale, newest 2026-11-10 at $120
+- **PSA 10**: 15 sales, newest 2026-12-11 at $617
+- **PSA 9**: 15 sales, newest 2026-12-13 at $108
+- **PSA 8**: 15 sales, newest 2026-12-10 at $100
+- **PSA 7**: 5 sales, newest 2024-09-06 at $31
+- **PSA 6**: 1 sale, newest 2021-12-07 at $20
+- **CGC 10**: 5 sales, newest 2026-11-10 at $120
+- **CGC 9.5**: 1 sale, newest 2024-04-07 at $41
+- **CGC 9**: 6 sales, newest 2026-08-27 at $48
+- **CGC 8.5**: 2 sales, newest 2026-07-19 at $62
+- **CGC 8**: 2 sales, newest 2025-03-13 at $55
+- **BGS 9.5**: 3 sales, newest 2024-05-17 at $86
+- **BGS Black Label 10**: 2 sales, newest 2025-09-04 at $1,620
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $89
+- **CGC Pristine 10**: 1 sale, newest 2026-07-23 at $398
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Lunala Gx #172
 `lunala-gx-ultra-prism-172` · checked 2026-12-24 · https://alt.xyz/itm/e1db86b1-ba35-4b1d-a857-1b1ab5d4163b/sold
