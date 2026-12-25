@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 635880 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 635974 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133703,9 +133703,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $630
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Hyper Rare Garchomp/Giratina Gx #66
-`garchomp-giratina-gx-japanese-gg-end-66` · checked 2026-12-24 · https://alt.xyz/itm/ac581139-4841-4782-8a71-8d6a063e6c79/sold
+`garchomp-giratina-gx-japanese-gg-end-66` · checked 2026-12-25 · https://alt.xyz/itm/ac581139-4841-4782-8a71-8d6a063e6c79/sold, https://alt.xyz/itm/fdb9e69e-a22f-4f18-9199-3edfcbd479de/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $270
+- **PSA 10**: 15 sales, newest 2026-10-28 at $270
+- **PSA 9**: 14 sales, newest 2026-09-05 at $54
+- **PSA 8**: 4 sales, newest 2026-02-01 at $36
+- **CGC 10**: 6 sales, newest 2026-12-06 at $58
+- **CGC 9**: 2 sales, newest 2025-12-25 at $37
+- **BGS 9.5**: 1 sale, newest 2026-12-14 at $80
+- **CGC 6.5**: 2 sales, newest 2026-11-18 at $25
+- **CGC Pristine 10**: 6 sales, newest 2026-10-27 at $175
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Articuno/Moltres/Zapdos Gx #44
 `articuno-moltres-zapdos-gx-hidden-fates-44` · checked 2026-12-24 · https://alt.xyz/itm/68aae439-50e6-4dc0-9af1-390b42185a6d/sold
@@ -137892,9 +137899,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-06-11 at $16
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Deoxys Vmax #SWSH267
-`deoxys-vmax-sword-shield-star-promo-swsh267` · checked 2026-12-24 · https://alt.xyz/itm/a5bd8f7d-809c-4563-a489-acb03511c592/sold
+`deoxys-vmax-sword-shield-star-promo-swsh267` · checked 2026-12-25 · https://alt.xyz/itm/a5bd8f7d-809c-4563-a489-acb03511c592/sold, https://alt.xyz/itm/15ecb7a2-3381-4c27-ad77-1d7ff86028fa/sold
 
 - **PSA 10**: 14 sales, newest 2026-12-12 at $223
+- **PSA 9**: 16 sales, newest 2026-12-19 at $21
+- **PSA 8**: 5 sales, newest 2026-10-07 at $36
+- **PSA 6**: 1 sale, newest 2026-09-17 at $14
+- **CGC 10**: 8 sales, newest 2026-12-06 at $34
+- **CGC 9**: 4 sales, newest 2026-10-29 at $29
+- **CGC 8.5**: 2 sales, newest 2026-04-05 at $11
+- **CGC 5.5**: 1 sale, newest 2024-09-09 at $2
+- **CGC Pristine 10**: 9 sales, newest 2026-11-22 at $84
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Prerelease Machamp #SWSH243
 `machamp-sword-shield-star-promo-prerelease-swsh243` · checked 2026-12-25 · https://alt.xyz/itm/34fc6602-4783-4240-a24f-1d5196a3ba8c/sold, https://alt.xyz/itm/0b013650-3c6f-47a0-913e-d7a41dd9be5d/sold

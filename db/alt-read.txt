@@ -15051,3 +15051,5 @@ vileplume-gx-cosmic-eclipse-4 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (l
 vileplume-gx-japanese-dream-league-69 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 18 grades
 blastoise-piplup-gx-japanese-remix-bout-76 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
 gardevoir-japanese-promo-408 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 21 grades
+garchomp-giratina-gx-japanese-gg-end-66 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 17 grades
+deoxys-vmax-sword-shield-star-promo-swsh267 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
