@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 641490 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 641702 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135238,9 +135238,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $150
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #016
-`blastoise-piplup-gx-japanese-remix-bout-16` · checked 2026-12-24 · https://alt.xyz/itm/ac069bb3-62b2-4074-81b3-5ca6fd22f7cd/sold
+`blastoise-piplup-gx-japanese-remix-bout-16` · checked 2026-12-25 · https://alt.xyz/itm/ac069bb3-62b2-4074-81b3-5ca6fd22f7cd/sold, https://alt.xyz/itm/2c84b3c0-5d73-4efb-b3c4-b58a9a76fdc1/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-28 at $160
+- **PSA 10**: 14 sales, newest 2026-12-21 at $98
+- **PSA 9**: 15 sales, newest 2026-12-01 at $80
+- **PSA 8**: 6 sales, newest 2026-11-02 at $49
+- **PSA 7**: 1 sale, newest 2026-04-03 at $30
+- **PSA 6**: 2 sales, newest 2026-10-01 at $30
+- **CGC 10**: 16 sales, newest 2026-12-20 at $36
+- **CGC 9.5**: 13 sales, newest 2026-12-20 at $23
+- **CGC 9**: 16 sales, newest 2026-12-22 at $28
+- **CGC 8.5**: 10 sales, newest 2026-12-20 at $14
+- **CGC 8**: 6 sales, newest 2026-09-27 at $22
+- **CGC 7**: 2 sales, newest 2026-09-08 at $16
+- **BGS 10**: 6 sales, newest 2026-09-03 at $123
+- **BGS 9.5**: 16 sales, newest 2026-11-29 at $46
+- **BGS 9**: 2 sales, newest 2024-02-01 at $22
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $55
+- **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $123
+- **PSA Authentic**: 1 sale, newest 2023-10-21 at $513
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #069
 `blastoise-piplup-gx-japanese-remix-bout-69` · checked 2026-12-25 · https://alt.xyz/itm/36981844-6e83-4971-8af3-5ac56946b70f/sold, https://alt.xyz/itm/087d8a17-6d49-4865-ad09-04d9b6fc89f2/sold
@@ -138775,9 +138791,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-13 at $350
 
 ## 2019 Pokémon Tag Team Gx All Stars Japanese Lucario/Melmetal Gx #224
-`lucario-melmetal-gx-japanese-tag-team-all-stars-224` · checked 2026-12-24 · https://alt.xyz/itm/f2348e2a-7b92-45b8-ae63-62ea2dd56304/sold
+`lucario-melmetal-gx-japanese-tag-team-all-stars-224` · checked 2026-12-25 · https://alt.xyz/itm/f2348e2a-7b92-45b8-ae63-62ea2dd56304/sold, https://alt.xyz/itm/7dc780b2-8f75-4895-bb1f-7f7b69d72c4e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $144
+- **PSA 10**: 16 sales, newest 2026-11-15 at $117
+- **PSA 9**: 16 sales, newest 2026-11-04 at $103
+- **PSA 8**: 2 sales, newest 2026-09-27 at $43
+- **PSA 7**: 1 sale, newest 2023-09-24 at $21
+- **CGC 10**: 9 sales, newest 2026-06-24 at $111
+- **CGC 9.5**: 1 sale, newest 2025-11-09 at $42
+- **CGC 9**: 2 sales, newest 2026-07-19 at $69
+- **CGC 8.5**: 1 sale, newest 2025-05-11 at $61
+- **BGS 10**: 5 sales, newest 2026-06-15 at $108
+- **BGS 9.5**: 14 sales, newest 2026-12-20 at $76
+- **BGS 9**: 1 sale, newest 2023-05-19 at $80
+- **CGC 3**: 1 sale, newest 2025-12-10 at $10
+- **CGC 6**: 1 sale, newest 2023-12-10 at $12
+- **CGC Pristine 10**: 11 sales, newest 2026-10-11 at $169
 
 ## 2019 Pokémon Tag Team Gx: Tag All Stars Japanese Articuno/Moltres/Zapdos Gx #226
 `articuno-moltres-zapdos-gx-japanese-tag-team-tag-all-stars-226` · checked 2026-12-25 · https://alt.xyz/itm/b1916726-4503-4531-946a-5602c70bf0f4/sold, https://alt.xyz/itm/657cf413-edcf-454c-a1d9-2797e592b662/sold
