@@ -15005,3 +15005,5 @@ victini-japanese-tag-team-gx-all-stars-21 | ONEREAD-DONE | 2026-12-25 | replaced
 guzma-hala-cosmic-eclipse-229 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 23 grades
 ampharos-gx-team-up-43 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 22 grades
 zeraora-gx-2019-world-championships-deck-pikarom-judge-86 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 4 grades
+charmander-detective-pikachu-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades
+glaceon-gx-japan-championships-2019-8-play-point-prize-269 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades

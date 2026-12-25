@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632740 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 632876 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133088,9 +133088,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-07-07 at $10
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Charmander #4
-`charmander-detective-pikachu-holo-4` · checked 2026-12-24 · https://alt.xyz/itm/953009d3-416b-409f-87b9-bfe55970c530/sold
+`charmander-detective-pikachu-holo-4` · checked 2026-12-25 · https://alt.xyz/itm/953009d3-416b-409f-87b9-bfe55970c530/sold, https://alt.xyz/itm/599b679b-3e36-4ed4-b87d-cc77e1aa6170/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-29 at $145
+- **PSA 10**: 14 sales, newest 2026-11-29 at $145
+- **PSA 9**: 15 sales, newest 2026-11-30 at $20
+- **PSA 8**: 16 sales, newest 2026-11-03 at $22
+- **PSA 7**: 5 sales, newest 2026-08-02 at $9
+- **PSA 6**: 2 sales, newest 2026-11-21 at $14
+- **PSA 1**: 1 sale, newest 2026-05-03 at $50
+- **CGC 10**: 13 sales, newest 2026-12-09 at $17
+- **CGC 9.5**: 13 sales, newest 2026-12-13 at $11
+- **CGC 9**: 16 sales, newest 2026-12-20 at $7
+- **CGC 8.5**: 9 sales, newest 2026-11-10 at $9
+- **CGC 8**: 3 sales, newest 2026-12-10 at $5
+- **CGC 7**: 2 sales, newest 2026-10-27 at $9
+- **BGS 9.5**: 2 sales, newest 2025-08-11 at $9
+- **BGS 9**: 1 sale, newest 2022-06-12 at $20
+- **CGC 4.5**: 1 sale, newest 2024-10-27 at $3
+- **CGC 7.5**: 1 sale, newest 2026-03-30 at $16
+- **CGC Authentic**: 9 sales, newest 2026-11-02 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $112
+- **PSA 7.5**: 2 sales, newest 2025-11-08 at $17
+- **PSA 8.5**: 1 sale, newest 2025-08-06 at $13
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Holo Ditto #17
 `ditto-detective-pikachu-holo-17` · checked 2026-12-25 · https://alt.xyz/itm/0731dedb-fdb1-40ab-af57-ae059fb3bf6c/sold, https://alt.xyz/itm/480fb95e-bd62-461d-ba6d-5056b7aca78c/sold
@@ -134190,9 +134209,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-19 at $140
 
 ## 2019 Pokémon Sun and Moon Pokémon Japan Championships 2019 8 Play Point Prize Glaceon Gx #269SMP
-`glaceon-gx-japan-championships-2019-8-play-point-prize-269` · checked 2026-12-24 · https://alt.xyz/itm/69a01e31-47ba-4ec5-b852-02f73872290e/sold
+`glaceon-gx-japan-championships-2019-8-play-point-prize-269` · checked 2026-12-25 · https://alt.xyz/itm/69a01e31-47ba-4ec5-b852-02f73872290e/sold, https://alt.xyz/itm/a754ecda-4dd0-45e6-a4e9-df9af77622da/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $177
+- **PSA 10**: 16 sales, newest 2026-11-15 at $177
+- **PSA 9**: 8 sales, newest 2026-12-14 at $125
+- **PSA 8**: 3 sales, newest 2025-12-28 at $170
 
 ## 2019 Pokémon Sun and Moon Promo Indonesian Indomaret Booster Pack Pikachu #9
 `pikachu-indonesian-promo-9` · checked 2026-12-25 · https://alt.xyz/itm/eb91697a-ed5f-425d-9d6e-8821d53c77b2/sold, https://alt.xyz/itm/e7626a37-0a3c-4c08-9389-23cdbec4c5bf/sold
