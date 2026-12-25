@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601486 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601547 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123122,9 +123122,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-13 at $60
 
 ## 2018 Pokémon Japanese Sm Promo Pokémon Card Gym Jolteon #299
-`jolteon-japanese-promo-299` · checked 2026-12-24 · https://alt.xyz/itm/49b639a4-2ee9-4e72-919f-519333e9c04a/sold
+`jolteon-japanese-promo-299` · checked 2026-12-25 · https://alt.xyz/itm/49b639a4-2ee9-4e72-919f-519333e9c04a/sold, https://alt.xyz/itm/9fa1a2fe-4b70-47d4-9f09-9180fb76a826/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-07 at $90
+- **PSA 10**: 15 sales, newest 2026-11-07 at $90
+- **PSA 9**: 6 sales, newest 2026-09-27 at $40
+- **PSA 5**: 1 sale, newest 2024-06-10 at $9
+- **CGC 10**: 8 sales, newest 2026-09-20 at $13
+- **CGC 9.5**: 3 sales, newest 2026-09-26 at $9
+- **CGC 9**: 4 sales, newest 2026-10-05 at $9
+- **CGC 8.5**: 7 sales, newest 2026-09-03 at $14
+- **CGC 8**: 6 sales, newest 2026-12-20 at $6
+- **CGC 7**: 3 sales, newest 2026-09-02 at $13
+- **BGS 9**: 2 sales, newest 2026-09-27 at $13
+- **BGS 8.5**: 1 sale, newest 2026-08-16 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-07-12 at $118
 
 ## 2018 Pokémon Japanese Sun & Moon Dragon Storm Dragonite Gx #62
 `dragonite-gx-japanese-dragon-storm-62` · checked 2026-12-25 · https://alt.xyz/itm/266aa184-db71-4bb4-85ba-f1a9f55a8f6d/sold, https://alt.xyz/itm/a77321d0-ccfc-49dc-8f14-073ecfa1b5ac/sold
@@ -129053,9 +129064,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $114
 
 ## 2018 Ultra Pokémon Sun and Moon Prism Piplup #31
-`piplup-ultra-31` · checked 2026-12-24 · https://alt.xyz/itm/2065dfb8-0faf-4b80-a219-37b0e7217e99/sold
+`piplup-ultra-31` · checked 2026-12-25 · https://alt.xyz/itm/2065dfb8-0faf-4b80-a219-37b0e7217e99/sold, https://alt.xyz/itm/a6b1086c-e5d4-4517-ac43-beb88982016c/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-04 at $100
+- **PSA 10**: 1 sale, newest 2022-02-16 at $25
+- **PSA 9**: 2 sales, newest 2026-05-11 at $30
+- **PSA 8**: 3 sales, newest 2026-11-04 at $100
 - **CGC 6**: 1 sale, newest 2026-10-27 at $102
 
 ## 2018 Ultra Prism English Holo Darkrai #77
