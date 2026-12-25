@@ -14441,3 +14441,5 @@ pikachu-japanese-card-game-gx-starter-decks-32 | ONEREAD-DONE | 2026-12-25 | rep
 suicune-gx-japanese-super-burst-impact-106 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 13 grades
 dragonite-gx-japanese-dragon-storm-56 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
 articuno-gx-ultra-214 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
+virizion-gx-lost-thunder-34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 19 grades
+suicune-lost-thunder-cosmos-59 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades

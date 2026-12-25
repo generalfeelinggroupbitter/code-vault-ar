@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596457 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596521 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123509,10 +123509,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-09-27 at $5
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Cosmos Suicune #59
-`suicune-lost-thunder-cosmos-59` · checked 2026-12-24 · https://alt.xyz/itm/3f668d63-8fb1-47eb-8d74-516508014b81/sold
+`suicune-lost-thunder-cosmos-59` · checked 2026-12-25 · https://alt.xyz/itm/3f668d63-8fb1-47eb-8d74-516508014b81/sold, https://alt.xyz/itm/ea5a5b97-ab7c-4f61-b0b0-847b70c4e03c/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $200
-- **PSA 8**: 1 sale, newest 2026-10-22 at $88
+- **PSA 10**: 10 sales, newest 2026-08-17 at $700
+- **PSA 9**: 14 sales, newest 2026-12-21 at $70
+- **PSA 8**: 5 sales, newest 2026-08-09 at $12
+- **PSA 7**: 2 sales, newest 2026-10-24 at $14
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Cracked Ice Storm Caller Theme Deck Raikou #79
 `raikou-lost-thunder-cracked-ice-79` · checked 2026-12-25 · https://alt.xyz/itm/d2244284-8442-45bb-9983-a26520f4998a/sold, https://alt.xyz/itm/cccdcd22-a906-40ef-8240-12a9b4380bf3/sold
@@ -125700,9 +125702,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-01-05 at $28
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Virizion Gx #34
-`virizion-gx-lost-thunder-34` · checked 2026-12-24 · https://alt.xyz/itm/b977d048-825d-41f0-bf84-56568f953fcc/sold
+`virizion-gx-lost-thunder-34` · checked 2026-12-25 · https://alt.xyz/itm/b977d048-825d-41f0-bf84-56568f953fcc/sold, https://alt.xyz/itm/39bef0f8-c5ab-4805-936b-a5ba08c56621/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-10 at $200
+- **PSA 10**: 14 sales, newest 2026-10-10 at $200
+- **PSA 9**: 14 sales, newest 2026-10-31 at $25
+- **PSA 7**: 1 sale, newest 2022-10-20 at $12
+- **PSA 6**: 1 sale, newest 2026-06-24 at $14
+- **CGC 10**: 1 sale, newest 2026-07-05 at $28
+- **CGC 9**: 2 sales, newest 2026-05-17 at $10
+- **CGC 8**: 1 sale, newest 2025-03-31 at $8
+- **BGS 9**: 3 sales, newest 2024-05-28 at $10
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Zeraora Gx #201
 `zeraora-gx-lost-thunder-201` · checked 2026-12-25 · https://alt.xyz/itm/775fbf6d-205f-4aa9-8617-987b70694a1e/sold, https://alt.xyz/itm/5f114132-510c-4f32-9bcd-55ec868ba0e1/sold
