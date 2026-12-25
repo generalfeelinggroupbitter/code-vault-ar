@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 614028 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 614196 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130552,10 +130552,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-09 at $1,300
 
 ## 2019 Pokémon Sm Black Star Promo Unified Minds Prerelease-Staff Amoonguss #SM202
-`amoonguss-star-promo-staff-prerelease-sm202` · checked 2026-12-24 · https://alt.xyz/itm/eb58af60-a2be-48a2-8ebc-37a58b1d88cf/sold
+`amoonguss-star-promo-staff-prerelease-sm202` · checked 2026-12-25 · https://alt.xyz/itm/eb58af60-a2be-48a2-8ebc-37a58b1d88cf/sold, https://alt.xyz/itm/eb1e4506-d3a8-4008-921e-130894e123be/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $1,499
-- **PSA 9**: 1 sale, newest 2026-10-06 at $200
+- **PSA 10**: 2 sales, newest 2026-10-03 at $1,499
+- **PSA 9**: 10 sales, newest 2026-12-13 at $128
+- **PSA 8**: 2 sales, newest 2024-08-20 at $25
+- **PSA 7**: 1 sale, newest 2024-11-16 at $10
+- **PSA 4**: 1 sale, newest 2024-03-03 at $27
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $60
+- **CGC 8**: 1 sale, newest 2026-07-12 at $25
 
 ## 2019 Pokémon Sm Black Star Promo Vaporeon Gx Special Collection Eevee Gx #SM175
 `eevee-gx-star-promo-sm175` · checked 2026-12-25 · https://alt.xyz/itm/141b0dae-4497-4cd0-8c13-3354e40394eb/sold, https://alt.xyz/itm/80bf0a21-c7a5-4224-b430-51cfbaf902ad/sold
@@ -131406,15 +131411,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-25 at $650
 
 ## 2019 Pokémon Sun and Moon Black Star Tag Team Tins Promo Celebi/Venusaur Gx #SM167
-`celebi-venusaur-gx-star-tag-team-tins-promo-sm167` · checked 2026-12-24 · https://alt.xyz/itm/cd59a1fb-2387-4a00-8ffc-e0b86483566a/sold
+`celebi-venusaur-gx-star-tag-team-tins-promo-sm167` · checked 2026-12-25 · https://alt.xyz/itm/cd59a1fb-2387-4a00-8ffc-e0b86483566a/sold, https://alt.xyz/itm/e0987762-f153-44c0-8ae8-ac08127c5f36/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $580
-- **PSA 9**: 16 sales, newest 2026-12-09 at $135
-- **PSA 8**: 2 sales, newest 2026-11-05 at $170
-- **PSA 1**: 1 sale, newest 2026-10-03 at $200
-- **CGC 10**: 13 sales, newest 2026-12-20 at $252
-- **CGC 9.5**: 1 sale, newest 2026-12-20 at $135
-- **CGC 9**: 1 sale, newest 2026-10-30 at $140
+- **PSA 10**: 14 sales, newest 2026-12-24 at $600
+- **PSA 9**: 16 sales, newest 2026-12-24 at $111
+- **PSA 8**: 14 sales, newest 2026-12-21 at $63
+- **PSA 7**: 15 sales, newest 2026-12-23 at $73
+- **PSA 6**: 10 sales, newest 2026-11-22 at $70
+- **PSA 5**: 7 sales, newest 2026-12-09 at $96
+- **PSA 4**: 2 sales, newest 2025-09-21 at $61
+- **PSA 3**: 2 sales, newest 2026-02-08 at $50
+- **PSA 2**: 1 sale, newest 2026-11-12 at $76
+- **PSA 1**: 4 sales, newest 2026-12-21 at $95
+- **CGC 10**: 15 sales, newest 2026-12-20 at $252
+- **CGC 9.5**: 16 sales, newest 2026-12-20 at $135
+- **CGC 9**: 16 sales, newest 2026-12-18 at $100
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $67
+- **CGC 8**: 7 sales, newest 2026-11-15 at $105
+- **CGC 7**: 2 sales, newest 2026-06-11 at $68
+- **BGS 9.5**: 4 sales, newest 2025-01-31 at $63
+- **BGS 9**: 9 sales, newest 2026-10-18 at $114
+- **BGS 8.5**: 5 sales, newest 2026-09-28 at $76
+- **BGS 8**: 1 sale, newest 2023-12-22 at $12
+- **CGC 5**: 1 sale, newest 2026-02-06 at $33
+- **CGC 6.5**: 1 sale, newest 2025-06-30 at $42
+- **CGC 7.5**: 4 sales, newest 2026-04-26 at $49
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $59
+- **CGC Pristine 10**: 10 sales, newest 2026-12-18 at $495
+- **PSA Authentic**: 1 sale, newest 2024-02-27 at $29
+- **SGC 10**: 1 sale, newest 2023-05-14 at $56
+- **SGC 8**: 1 sale, newest 2025-05-15 at $43
+- **SGC 9**: 4 sales, newest 2026-09-02 at $61
 
 ## 2019 Pokémon Sun and Moon Black Star Unified Minds Single Pack Blisters Holo Pikachu #SM206
 `pikachu-star-unified-minds-single-pack-blisters-holo-sm206` · checked 2026-12-25 · https://alt.xyz/itm/34691fc6-c37d-45b5-bbc6-3c420c6a3d71/sold, https://alt.xyz/itm/99b2b737-51fe-467e-b7a7-339a40aae9d9/sold
