@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 607801 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 608011 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130046,12 +130046,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-09-13 at $79
 
 ## 2019 Pokémon Hidden Fates Premium Collection Holo Mewtwo #SM214
-`mewtwo-hidden-fates-premium-collection-holo-sm214` · checked 2026-12-24 · https://alt.xyz/itm/9b22c0be-c794-441e-8edc-d5e4fef36855/sold
+`mewtwo-hidden-fates-premium-collection-holo-sm214` · checked 2026-12-25 · https://alt.xyz/itm/9b22c0be-c794-441e-8edc-d5e4fef36855/sold, https://alt.xyz/itm/e19dc892-0b00-48ea-b92d-a1b30f248c9c/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-06 at $3,200
-- **PSA 9**: 16 sales, newest 2026-12-13 at $163
-- **CGC 10**: 4 sales, newest 2026-12-22 at $800
-- **CGC 9.5**: 1 sale, newest 2026-11-23 at $190
+- **PSA 10**: 15 sales, newest 2026-12-06 at $3,200
+- **PSA 9**: 12 sales, newest 2026-12-13 at $163
+- **PSA 8**: 16 sales, newest 2026-12-18 at $56
+- **PSA 7**: 16 sales, newest 2026-12-24 at $100
+- **PSA 6**: 3 sales, newest 2026-10-25 at $34
+- **PSA 5**: 3 sales, newest 2026-10-21 at $42
+- **CGC 10**: 14 sales, newest 2026-12-22 at $800
+- **CGC 9.5**: 3 sales, newest 2026-11-23 at $190
+- **CGC 9**: 15 sales, newest 2026-12-12 at $48
+- **CGC 8.5**: 16 sales, newest 2026-10-11 at $12
+- **CGC 8**: 14 sales, newest 2026-12-06 at $30
+- **CGC 7**: 2 sales, newest 2026-04-05 at $14
+- **BGS 9**: 2 sales, newest 2021-09-30 at $31
+- **CGC 6.5**: 3 sales, newest 2026-09-22 at $40
+- **CGC 7.5**: 3 sales, newest 2026-10-01 at $18
+- **CGC Authentic**: 8 sales, newest 2026-10-11 at $14
+- **CGC Pristine 10**: 1 sale, newest 2024-12-08 at $53
 
 ## 2019 Pokémon Hidden Fates Quagsire #SV10/SV94 Shiny Vault Holo
 `quagsire-hidden-fates-shiny-vault-sv10` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/69a23e08-80bf-4b6e-b7ec-6ee71acd56ec/sold
@@ -133877,18 +133890,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-29 at $652
 
 ## 2019 Pokémon Sun and Moon Unified Minds Ultra Rare Alolan Raichu Gx/Raichu #221
-`alolan-raichu-gx-raichu-unified-minds-221` · checked 2026-12-24 · https://alt.xyz/itm/0d237c26-7d87-494f-a794-57ec034342e2/sold
+`alolan-raichu-gx-raichu-unified-minds-221` · checked 2026-12-25 · https://alt.xyz/itm/0d237c26-7d87-494f-a794-57ec034342e2/sold, https://alt.xyz/itm/be08f365-5d66-4a00-b1ba-016517ad32e9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,650
-- **PSA 9**: 16 sales, newest 2026-12-16 at $451
-- **PSA 8**: 6 sales, newest 2026-12-15 at $330
-- **PSA 5**: 1 sale, newest 2026-11-22 at $203
-- **PSA 1**: 1 sale, newest 2026-12-03 at $221
-- **CGC 10**: 2 sales, newest 2026-11-15 at $600
-- **CGC 9.5**: 1 sale, newest 2026-09-27 at $480
-- **CGC 9**: 3 sales, newest 2026-11-15 at $252
-- **BGS 9.5**: 1 sale, newest 2026-11-23 at $374
-- **BGS 9**: 2 sales, newest 2026-10-26 at $365
+- **PSA 10**: 16 sales, newest 2026-12-24 at $1,890
+- **PSA 9**: 14 sales, newest 2026-12-16 at $459
+- **PSA 8**: 16 sales, newest 2026-12-15 at $330
+- **PSA 7**: 6 sales, newest 2026-06-14 at $340
+- **PSA 6**: 1 sale, newest 2025-05-14 at $150
+- **PSA 5**: 2 sales, newest 2026-11-22 at $203
+- **PSA 4**: 1 sale, newest 2025-09-10 at $150
+- **PSA 1**: 5 sales, newest 2026-12-03 at $221
+- **CGC 10**: 13 sales, newest 2026-11-15 at $600
+- **CGC 9.5**: 6 sales, newest 2026-09-27 at $480
+- **CGC 9**: 15 sales, newest 2026-11-15 at $252
+- **CGC 8.5**: 10 sales, newest 2026-09-11 at $350
+- **CGC 8**: 2 sales, newest 2026-08-27 at $295
+- **CGC 7**: 1 sale, newest 2024-02-07 at $75
+- **BGS 10**: 2 sales, newest 2023-05-21 at $810
+- **BGS 9.5**: 12 sales, newest 2026-11-23 at $374
+- **BGS 9**: 5 sales, newest 2026-10-26 at $365
+- **BGS 8.5**: 1 sale, newest 2024-04-08 at $82
+- **BGS Black Label 10**: 1 sale, newest 2024-07-20 at $2,135
+- **CGC 1**: 1 sale, newest 2026-07-18 at $150
+- **CGC Authentic**: 1 sale, newest 2025-03-30 at $186
+- **CGC Pristine 10**: 1 sale, newest 2026-12-22 at $1,583
+- **PSA 8.5**: 1 sale, newest 2024-01-25 at $89
+- **PSA Authentic**: 1 sale, newest 2024-04-29 at $120
+- **SGC 10**: 7 sales, newest 2024-09-25 at $165
+- **SGC 9.5**: 1 sale, newest 2023-10-16 at $150
 
 ## 2019 Pokémon Sword & Shield Sword Japanese Sword Gengar #25
 `gengar-japanese-sword-shield-sword-25` · checked 2026-12-24 · https://alt.xyz/itm/a240c124-2d92-4e9d-867d-6be7d99b436d/sold

@@ -14665,3 +14665,5 @@ magikarp-wailord-gx-team-up-161 | ONEREAD-DONE | 2026-12-25 | replaced 51 sales 
 gyarados-team-up-reverse-holo-30 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 14 grades
 mewtwo-unbroken-bonds-holo-75 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 14 grades
 gengar-mimikyu-gx-team-up-186 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 34 grades
+alolan-raichu-gx-raichu-unified-minds-221 | ONEREAD-DONE | 2026-12-25 | replaced 49 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 39 grades
+mewtwo-hidden-fates-premium-collection-holo-sm214 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 22 grades
