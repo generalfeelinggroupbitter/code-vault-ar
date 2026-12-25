@@ -14796,3 +14796,5 @@ eevee-gx-star-promo-sm174 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 1
 jirachi-gx-unified-minds-79 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 21 grades
 arbok-hidden-fates-reverse-holo-27 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 13 grades
 mew-hidden-fates-reverse-holo-32 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 21 grades
+james-jessie-hidden-fates-68 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 212 from Alt; pop 37 grades
+jolteon-hidden-fates-reverse-holo-23 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 17 grades

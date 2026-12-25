@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 617575 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 617823 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132628,9 +132628,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $575
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Jolteon #23
-`jolteon-hidden-fates-reverse-holo-23` · checked 2026-12-24 · https://alt.xyz/itm/105815d1-7123-4b6d-bcb4-9a756759b0e4/sold
+`jolteon-hidden-fates-reverse-holo-23` · checked 2026-12-25 · https://alt.xyz/itm/105815d1-7123-4b6d-bcb4-9a756759b0e4/sold, https://alt.xyz/itm/ffb2d1e3-1d30-4a1c-bfa5-0bcc73a084e8/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-09 at $210
+- **PSA 10**: 15 sales, newest 2026-10-09 at $380
+- **PSA 9**: 16 sales, newest 2026-11-28 at $20
+- **PSA 8**: 10 sales, newest 2026-08-11 at $10
+- **PSA 7**: 1 sale, newest 2023-11-19 at $9
+- **CGC 10**: 3 sales, newest 2026-10-04 at $35
+- **CGC 9.5**: 1 sale, newest 2024-05-05 at $7
+- **CGC 9**: 5 sales, newest 2026-08-16 at $7
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $8
+- **BGS 10**: 1 sale, newest 2023-10-08 at $22
+- **BGS 9.5**: 3 sales, newest 2023-10-29 at $12
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Kangaskhan #47
 `kangaskhan-hidden-fates-reverse-holo-47` · checked 2026-12-24 · https://alt.xyz/itm/96d2b4dc-2ea9-4546-882d-4249857c8729/sold
@@ -132711,11 +132720,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-12-27 at $54
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Ultra Rare James/Jessie #68
-`james-jessie-hidden-fates-68` · checked 2026-12-24 · https://alt.xyz/itm/d6cc01f8-59a3-4885-bafa-5c9a73333754/sold
+`james-jessie-hidden-fates-68` · checked 2026-12-25 · https://alt.xyz/itm/d6cc01f8-59a3-4885-bafa-5c9a73333754/sold, https://alt.xyz/itm/b891811b-0513-4237-b48f-42211a7e7e89/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $154
-- **PSA 9**: 1 sale, newest 2026-10-14 at $150
-- **BGS 9.5**: 1 sale, newest 2026-10-07 at $152
+- **PSA 10**: 16 sales, newest 2026-12-24 at $185
+- **PSA 9**: 14 sales, newest 2026-12-22 at $65
+- **PSA 8**: 15 sales, newest 2026-12-20 at $56
+- **PSA 7**: 15 sales, newest 2026-09-30 at $51
+- **PSA 6**: 7 sales, newest 2026-05-27 at $57
+- **PSA 5**: 3 sales, newest 2025-12-13 at $21
+- **CGC 10**: 14 sales, newest 2026-12-16 at $75
+- **CGC 9.5**: 16 sales, newest 2026-12-03 at $64
+- **CGC 9**: 15 sales, newest 2026-12-19 at $50
+- **CGC 8.5**: 14 sales, newest 2026-09-18 at $79
+- **CGC 8**: 6 sales, newest 2026-06-09 at $65
+- **BGS 10**: 8 sales, newest 2026-08-13 at $483
+- **BGS 9.5**: 16 sales, newest 2026-11-29 at $79
+- **BGS 9**: 12 sales, newest 2026-11-10 at $70
+- **BGS 8.5**: 5 sales, newest 2026-05-10 at $66
+- **BGS 8**: 1 sale, newest 2022-05-27 at $13
+- **BGS 6**: 1 sale, newest 2022-02-08 at $15
+- **BGS 7**: 1 sale, newest 2022-06-20 at $14
+- **BGS 7.5**: 1 sale, newest 2026-03-08 at $36
+- **CGC 6**: 1 sale, newest 2026-10-25 at $65
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $50
+- **CGC Authentic**: 2 sales, newest 2026-12-13 at $47
+- **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $130
+- **PSA Authentic**: 12 sales, newest 2026-05-16 at $1,750
 
 ## 2019 Pokémon Sun and Moon High Class Pack Tag Team Gx All Stars Japanese Darkrai/Umbreon Gx #182
 `darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182` · checked 2026-12-25 · https://alt.xyz/itm/36e5341e-59fd-4829-b073-6401982ef8d0/sold, https://alt.xyz/itm/3fa56401-0dfc-498c-a8d4-534fd2ffe1dc/sold
