@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 591139 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 591248 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123669,12 +123669,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2024-12-20 at $71
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Scizor Gx #90
-`scizor-gx-celestial-storm-90` · checked 2026-12-24 · https://alt.xyz/itm/010e6511-c8fb-495b-9ee6-401d99a4e80d/sold
+`scizor-gx-celestial-storm-90` · checked 2026-12-25 · https://alt.xyz/itm/010e6511-c8fb-495b-9ee6-401d99a4e80d/sold, https://alt.xyz/itm/02dbff2d-5092-4274-bc4a-ee3c7f09a99d/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-05 at $195
-- **PSA 9**: 2 sales, newest 2026-10-29 at $52
-- **CGC 10**: 1 sale, newest 2026-12-06 at $60
+- **PSA 10**: 16 sales, newest 2026-12-05 at $195
+- **PSA 9**: 15 sales, newest 2026-10-29 at $52
+- **PSA 8**: 7 sales, newest 2026-09-11 at $20
+- **PSA 7**: 4 sales, newest 2026-09-26 at $33
+- **PSA 6**: 1 sale, newest 2026-09-05 at $10
+- **CGC 10**: 9 sales, newest 2026-12-06 at $60
+- **CGC 9.5**: 1 sale, newest 2023-09-25 at $15
+- **CGC 9**: 5 sales, newest 2026-10-25 at $11
+- **CGC 8.5**: 4 sales, newest 2026-04-26 at $7
 - **BGS 9.5**: 1 sale, newest 2026-10-29 at $100
+- **BGS 9**: 1 sale, newest 2026-08-20 at $20
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-10-30 at $83
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Secret Rare Articuno Gx #171
 `articuno-gx-celestial-storm-171` · checked 2026-12-25 · https://alt.xyz/itm/d4cc90be-1c63-4006-bbf2-5df76cf7d409/sold, https://alt.xyz/itm/fcb2bcf1-fc25-4a47-b883-82677a739f37/sold
@@ -126500,10 +126509,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-09 at $75
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Dialga Gx #100
-`dialga-gx-ultra-prism-100` · checked 2026-12-24 · https://alt.xyz/itm/42537e15-e515-4f9b-bf10-9583cefd7b7f/sold
+`dialga-gx-ultra-prism-100` · checked 2026-12-25 · https://alt.xyz/itm/42537e15-e515-4f9b-bf10-9583cefd7b7f/sold, https://alt.xyz/itm/e7213aff-e452-456c-bf98-f2957ed20690/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-18 at $257
-- **CGC 10**: 3 sales, newest 2026-12-20 at $74
+- **PSA 10**: 15 sales, newest 2026-12-18 at $257
+- **PSA 9**: 16 sales, newest 2026-12-01 at $40
+- **PSA 8**: 8 sales, newest 2026-08-26 at $26
+- **PSA 7**: 5 sales, newest 2026-05-22 at $18
+- **PSA 3**: 1 sale, newest 2023-10-08 at $6
+- **CGC 10**: 5 sales, newest 2026-12-20 at $74
+- **CGC 9.5**: 1 sale, newest 2025-03-15 at $25
+- **CGC 9**: 7 sales, newest 2026-10-25 at $16
+- **CGC 8.5**: 6 sales, newest 2026-09-03 at $15
+- **CGC 8**: 2 sales, newest 2026-09-26 at $12
+- **BGS 9**: 2 sales, newest 2023-12-25 at $9
+- **CGC 5**: 1 sale, newest 2026-11-22 at $6
+- **CGC Authentic**: 1 sale, newest 2026-02-13 at $10
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Dusk Mane Necrozma Gx #90
 `dusk-mane-necrozma-gx-ultra-prism-90` · checked 2026-12-24 · https://alt.xyz/itm/07b565b9-c28f-4ea0-b595-234bf7272c3a/sold
