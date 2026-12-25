@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 643295 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 643379 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129921,9 +129921,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-07-14 at $113
 
 ## 2019 Pokémon Dreams Come True Collection Set B Traditional Chinese Rayquaza Gx #224
-`rayquaza-gx-dreams-come-true-collection-set-b-traditional-chinese-224` · checked 2026-12-24 · https://alt.xyz/itm/d3906c53-39b2-48ed-a6de-2ef5d4d28160/sold
+`rayquaza-gx-dreams-come-true-collection-set-b-traditional-chinese-224` · checked 2026-12-26 · https://alt.xyz/itm/d3906c53-39b2-48ed-a6de-2ef5d4d28160/sold, https://alt.xyz/itm/7b92cec0-11a2-4995-ba4b-5b3e4f7f3a21/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $140
+- **PSA 10**: 16 sales, newest 2026-12-20 at $74
+- **PSA 9**: 6 sales, newest 2026-11-24 at $63
+- **PSA 8**: 2 sales, newest 2026-04-19 at $85
+- **CGC 10**: 6 sales, newest 2026-09-10 at $51
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $82
+- **CGC 9**: 1 sale, newest 2026-10-16 at $33
+- **BGS 10**: 1 sale, newest 2021-12-08 at $375
+- **BGS 9.5**: 5 sales, newest 2026-08-03 at $86
+- **BGS 9**: 1 sale, newest 2025-09-06 at $18
+- **CGC Pristine 10**: 4 sales, newest 2026-09-10 at $143
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Alolan Raichu/Raichu Gx #008
 `alolan-raichu-raichu-gx-japanese-enhanced-expansion-pack-gg-end-8` · checked 2026-12-25 · https://alt.xyz/itm/d8eaffad-ae87-494f-b72b-be274522c746/sold, https://alt.xyz/itm/0dc8d736-55e2-4058-b0c4-c64600436cf3/sold
@@ -137304,9 +137313,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-12 at $340
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Celesteela Gx #208
-`celesteela-gx-unbroken-bonds-208` · checked 2026-12-24 · https://alt.xyz/itm/88cfda14-c455-4a4c-96dc-5a631373c85e/sold
+`celesteela-gx-unbroken-bonds-208` · checked 2026-12-26 · https://alt.xyz/itm/88cfda14-c455-4a4c-96dc-5a631373c85e/sold, https://alt.xyz/itm/2269b595-54fd-4a17-b44a-fb7b6c86c431/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $157
+- **PSA 10**: 15 sales, newest 2026-12-06 at $103
+- **PSA 9**: 16 sales, newest 2026-12-24 at $13
+- **PSA 8**: 6 sales, newest 2025-11-07 at $24
+- **CGC 10**: 4 sales, newest 2026-02-08 at $13
+- **CGC 9**: 1 sale, newest 2026-09-13 at $8
+- **BGS 9.5**: 1 sale, newest 2022-08-19 at $30
+- **BGS 9**: 1 sale, newest 2022-04-19 at $27
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $80
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Celesteela Gx #228
 `celesteela-gx-unbroken-bonds-228` · checked 2026-12-25 · https://alt.xyz/itm/fd0ff2d8-f257-4ea5-b930-e17807a42ed7/sold, https://alt.xyz/itm/0bcbd372-5919-4258-81d0-cbf75d656cc3/sold
