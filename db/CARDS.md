@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 634685 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 634825 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130750,10 +130750,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-19 at $152
 
 ## 2019 Pokémon Sm Black Star Promo Cosmic Eclipse Single Pack Blisters Celebi #SM224
-`celebi-star-promo-sm224` · checked 2026-12-24 · https://alt.xyz/itm/ec579d89-6e40-48ec-9a2a-0f1102bb5328/sold
+`celebi-star-promo-sm224` · checked 2026-12-25 · https://alt.xyz/itm/ec579d89-6e40-48ec-9a2a-0f1102bb5328/sold, https://alt.xyz/itm/6813e730-ed73-42bd-9f85-9b66cb0a3134/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-13 at $250
-- **PSA 8**: 1 sale, newest 2026-09-26 at $150
+- **PSA 10**: 10 sales, newest 2026-05-25 at $1,175
+- **PSA 9**: 16 sales, newest 2026-12-13 at $250
+- **PSA 8**: 16 sales, newest 2026-09-27 at $95
+- **PSA 7**: 13 sales, newest 2026-11-19 at $46
+- **PSA 6**: 9 sales, newest 2026-09-27 at $30
+- **PSA 5**: 1 sale, newest 2025-12-28 at $14
+- **CGC 10**: 1 sale, newest 2025-07-04 at $175
+- **CGC 9.5**: 2 sales, newest 2026-06-19 at $49
+- **CGC 9**: 3 sales, newest 2025-08-04 at $17
+- **CGC 8.5**: 4 sales, newest 2026-10-11 at $36
+- **CGC 8**: 2 sales, newest 2026-10-25 at $10
+- **CGC 7**: 1 sale, newest 2026-09-26 at $20
+- **BGS 8.5**: 1 sale, newest 2022-08-11 at $6
+- **CGC 6**: 2 sales, newest 2026-09-27 at $20
+- **CGC 7.5**: 4 sales, newest 2026-12-20 at $8
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $13
 
 ## 2019 Pokémon Sm Black Star Promo Detective Pikachu Store Event Holo Psyduck #SM199
 `psyduck-star-promo-holo-sm199` · checked 2026-12-25 · https://alt.xyz/itm/06601409-e2c9-4be5-b220-f87eb0afcba6/sold, https://alt.xyz/itm/c5451852-d4b7-49b3-b268-d8ab8f8d1c42/sold
@@ -135204,10 +135218,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-20 at $138
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Deluxe Starter Set Mew #342SMP
-`mew-tag-team-gx-deluxe-starter-set-342` · checked 2026-12-24 · https://alt.xyz/itm/83a978c4-9129-4195-92e4-c7b1b57b543b/sold
+`mew-tag-team-gx-deluxe-starter-set-342` · checked 2026-12-25 · https://alt.xyz/itm/83a978c4-9129-4195-92e4-c7b1b57b543b/sold, https://alt.xyz/itm/021fa970-8112-4c65-80c9-1c3f4f87a3d5/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-21 at $191
-- **PSA 9**: 1 sale, newest 2026-12-13 at $160
+- **PSA 10**: 16 sales, newest 2026-12-21 at $191
+- **PSA 9**: 15 sales, newest 2026-12-13 at $160
+- **PSA 8**: 9 sales, newest 2026-10-31 at $120
+- **PSA 7**: 3 sales, newest 2026-08-07 at $25
+- **PSA 6**: 3 sales, newest 2026-11-15 at $21
+- **PSA 5**: 1 sale, newest 2023-02-22 at $20
+- **CGC 10**: 5 sales, newest 2026-09-06 at $49
+- **CGC 9**: 11 sales, newest 2026-08-23 at $56
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $35
+- **BGS 10**: 3 sales, newest 2025-11-14 at $37
+- **BGS 9.5**: 1 sale, newest 2025-08-29 at $30
+- **BGS 7**: 2 sales, newest 2024-08-18 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-02-04 at $62
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Starter Set Japanese Darkrai/Umbreon Gx #10
 `darkrai-umbreon-gx-japanese-tag-team-starter-set-10` · checked 2026-12-25 · https://alt.xyz/itm/9df4ac15-afba-49c9-9e75-dda8ee518b6e/sold, https://alt.xyz/itm/a081c23f-c868-45d9-a7ec-56264b821424/sold
