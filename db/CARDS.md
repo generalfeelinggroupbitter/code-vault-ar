@@ -128625,7 +128625,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $17
 
 ## 2018 Ultra Pokémon Gx Shiny Xurkitree Rev.Foil #38
-`xurkitree-rev-foil-ultra-38` · checked 2026-12-24 · https://alt.xyz/itm/daab3fc4-5c21-473a-a599-fb4b194ce883/sold
+`xurkitree-rev-foil-ultra-38` · checked 2026-12-25 · https://alt.xyz/itm/daab3fc4-5c21-473a-a599-fb4b194ce883/sold, https://alt.xyz/itm/06b4a618-3061-464d-850d-0b8b76e98192/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-31 at $150
 
