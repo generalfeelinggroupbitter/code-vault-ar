@@ -14929,3 +14929,5 @@ hoopa-gx-team-up-166 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 mon
 espeon-deoxys-gx-world-championships-promo-72 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
 mistys-favor-japanese-104 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 26 grades
 alolan-muk-muk-gx-unbroken-bonds-196 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
+honchkrow-gx-unbroken-bonds-202 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 14 grades
+cubone-hidden-fates-reverse-holo-37 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 12 grades

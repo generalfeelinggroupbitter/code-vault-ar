@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627557 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627643 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133273,10 +133273,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-09 at $300
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Cubone #37
-`cubone-hidden-fates-reverse-holo-37` · checked 2026-12-24 · https://alt.xyz/itm/9f2c488b-e27f-4937-89c7-2d139439efc3/sold
+`cubone-hidden-fates-reverse-holo-37` · checked 2026-12-25 · https://alt.xyz/itm/9f2c488b-e27f-4937-89c7-2d139439efc3/sold, https://alt.xyz/itm/8b8a424e-4e1b-428f-b48c-027a72b2faf2/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $450
-- **PSA 9**: 2 sales, newest 2026-11-16 at $150
+- **PSA 10**: 16 sales, newest 2026-10-02 at $450
+- **PSA 9**: 14 sales, newest 2026-11-16 at $150
+- **PSA 8**: 3 sales, newest 2026-07-15 at $17
+- **PSA 7**: 2 sales, newest 2026-08-13 at $30
+- **CGC 10**: 1 sale, newest 2026-03-25 at $22
+- **CGC 9**: 4 sales, newest 2026-11-23 at $30
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Eevee #49
 `eevee-hidden-fates-reverse-holo-49` · checked 2026-12-25 · https://alt.xyz/itm/60d693e4-ed17-4ec7-8e82-14bed57a84d6/sold, https://alt.xyz/itm/eb29a865-fcbd-474b-80ef-3f9d681dfaa0/sold
@@ -135654,9 +135658,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-17 at $167
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Honchkrow Gx #202
-`honchkrow-gx-unbroken-bonds-202` · checked 2026-12-24 · https://alt.xyz/itm/fb48bbfa-7414-41d0-9634-dd4912201c46/sold
+`honchkrow-gx-unbroken-bonds-202` · checked 2026-12-25 · https://alt.xyz/itm/fb48bbfa-7414-41d0-9634-dd4912201c46/sold, https://alt.xyz/itm/ac5c71f9-5bdc-43cb-ae28-5c5f97be689c/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-14 at $350
+- **PSA 10**: 16 sales, newest 2026-12-14 at $350
+- **PSA 9**: 15 sales, newest 2026-10-03 at $32
+- **PSA 8**: 3 sales, newest 2024-08-14 at $8
+- **PSA 7**: 2 sales, newest 2026-11-05 at $23
+- **CGC 10**: 5 sales, newest 2026-12-20 at $50
+- **CGC 9**: 2 sales, newest 2026-02-10 at $7
+- **CGC 8.5**: 1 sale, newest 2026-07-26 at $10
+- **CGC 8**: 1 sale, newest 2026-01-25 at $12
+- **BGS 9.5**: 4 sales, newest 2026-04-12 at $17
+- **BGS 8**: 1 sale, newest 2022-07-25 at $12
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $113
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Honchkrow Gx #223
 `honchkrow-gx-unbroken-bonds-223` · checked 2026-12-24 · https://alt.xyz/itm/534191ca-37a6-42de-b4ce-d1a82f8797f9/sold
