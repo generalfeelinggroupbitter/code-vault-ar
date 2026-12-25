@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595413 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595532 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127424,10 +127424,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-01 at $72
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Dusk Mane Necrozma Gx #86
-`dusk-mane-necrozma-gx-japanese-ultra-shiny-86` · checked 2026-12-24 · https://alt.xyz/itm/b06a2bea-8dda-4ec5-a08d-de176ec7b7c2/sold
+`dusk-mane-necrozma-gx-japanese-ultra-shiny-86` · checked 2026-12-25 · https://alt.xyz/itm/b06a2bea-8dda-4ec5-a08d-de176ec7b7c2/sold, https://alt.xyz/itm/e452f305-a94c-4041-8e95-373b6166c262/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $144
-- **BGS 9.5**: 1 sale, newest 2026-12-04 at $250
+- **PSA 10**: 15 sales, newest 2026-12-17 at $144
+- **PSA 9**: 4 sales, newest 2025-06-12 at $15
+- **PSA 5**: 1 sale, newest 2025-02-10 at $4
+- **CGC 10**: 16 sales, newest 2026-10-26 at $21
+- **CGC 9.5**: 5 sales, newest 2026-11-01 at $11
+- **CGC 9**: 11 sales, newest 2026-12-02 at $24
+- **CGC 8.5**: 1 sale, newest 2025-02-21 at $10
+- **CGC 8**: 1 sale, newest 2026-05-31 at $8
+- **CGC 7**: 1 sale, newest 2026-05-31 at $7
+- **BGS 10**: 1 sale, newest 2024-11-23 at $20
+- **BGS 9.5**: 3 sales, newest 2026-12-04 at $250
+- **BGS 9**: 3 sales, newest 2026-01-12 at $15
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $36
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Eevee #201
 `eevee-japanese-ultra-shiny-gx-201` · checked 2026-12-25 · https://alt.xyz/itm/0f841885-da07-4880-bd02-48aa656965f6/sold, https://alt.xyz/itm/de7d721b-aea4-440b-bb24-82cf2b732d1c/sold
@@ -128196,10 +128208,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2023-09-03 at $40
 
 ## 2018 Ultra Prism English Xurkitree Gx #160
-`xurkitree-gx-ultra-prism-160` · checked 2026-12-24 · https://alt.xyz/itm/a399c41a-36d7-4edc-bd07-8a4fafbb012b/sold
+`xurkitree-gx-ultra-prism-160` · checked 2026-12-25 · https://alt.xyz/itm/a399c41a-36d7-4edc-bd07-8a4fafbb012b/sold, https://alt.xyz/itm/ed7117e3-732e-4899-ab78-d929c38bb5ac/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $250
+- **PSA 10**: 15 sales, newest 2026-10-11 at $250
+- **PSA 9**: 14 sales, newest 2026-09-27 at $35
+- **PSA 8**: 11 sales, newest 2026-11-18 at $21
 - **CGC 10**: 1 sale, newest 2026-10-20 at $58
+- **CGC 9**: 1 sale, newest 2026-02-23 at $20
+- **CGC 8**: 1 sale, newest 2023-09-03 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $203
 
 ## 2019 Card Game Sun and Moon Family Pokémon Card Game Japanese Mew #026
 `mew-japanese-card-game-family-card-game-26` · checked 2026-12-24 · https://alt.xyz/itm/fdf9a5da-94a9-4975-bebc-2db419f2adf0/sold
