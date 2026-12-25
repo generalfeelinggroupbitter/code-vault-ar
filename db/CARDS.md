@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598409 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598431 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123175,9 +123175,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-03-03 at $28
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Dark Order Cobalion Gx #62
-`cobalion-gx-japanese-strength-expansion-pack-dark-order-62` · checked 2026-12-24 · https://alt.xyz/itm/f5c3b19c-1b4b-481e-9e2b-e4c38ae19682/sold
+`cobalion-gx-japanese-strength-expansion-pack-dark-order-62` · checked 2026-12-25 · https://alt.xyz/itm/f5c3b19c-1b4b-481e-9e2b-e4c38ae19682/sold, https://alt.xyz/itm/9d80eb74-b3ad-42d7-bf73-087dc638b0b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $162
+- **PSA 10**: 12 sales, newest 2026-12-06 at $162
+- **PSA 9**: 3 sales, newest 2026-06-14 at $25
+- **PSA 8**: 2 sales, newest 2023-04-10 at $21
+- **CGC 10**: 2 sales, newest 2025-10-05 at $23
+- **CGC 8.5**: 1 sale, newest 2025-11-24 at $3
+- **CGC Pristine 10**: 4 sales, newest 2026-09-06 at $37
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Fairy Rise Mimikyu Gx #54
 `mimikyu-gx-japanese-strength-expansion-pack-fairy-rise-54` · checked 2026-12-25 · https://alt.xyz/itm/c0cbf939-ca80-46b2-8904-9d336c1db6e3/sold, https://alt.xyz/itm/093b9f72-63bd-4069-941a-fd4ad7293d1c/sold
