@@ -15178,3 +15178,5 @@ electrode-gx-hidden-fates-sv57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (l
 darkrai-japanese-card-game-extra-regulation-box-12 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 12 grades
 jirachi-gx-japanese-tag-team-starter-set-2 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 21 grades
 charizard-skyridge-crystal-holo-146 | ONEREAD-DONE | 2026-12-26 | replaced 51 sales (last 12 months + Alt's span per grade) with 309 from Alt; pop 54 grades
+dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 24 grades
+lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | ONEREAD-DONE | 2026-12-26 | replaced 13 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 19 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 644738 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 644883 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6505,16 +6505,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-10 at $14
 
 ## 1998 Pokémon Japanese Kuchiba City Gym Deck Lt. Surge's Magneton #82 Holo
-`lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo` · checked 2026-12-04 · Alt, eBay
+`lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo` · checked 2026-12-26 · Alt, eBay, https://alt.xyz/itm/28267fc6-731e-40fa-b6df-280f32ef11a0/sold
 
 - **PSA 10**: 1 sale, newest 2025-10-05 at $150
-- **CGC 9**: 1 sale, newest 2026-11-18 at $65
-- **CGC 8**: 2 sales, newest 2026-11-29 at $28
-- **CGC 7**: 3 sales, newest 2026-11-29 at $14
-- **CGC 5**: 1 sale, newest 2026-11-09 at $25
-- **CGC 6**: 1 sale, newest 2026-11-08 at $14
-- **CGC 6.5**: 2 sales, newest 2026-12-02 at $15
-- **CGC 7.5**: 3 sales, newest 2026-11-29 at $22
+- **CGC 10**: 1 sale, newest 2025-06-01 at $49
+- **CGC 9.5**: 1 sale, newest 2026-09-03 at $78
+- **CGC 9**: 4 sales, newest 2026-11-18 at $65
+- **CGC 8.5**: 9 sales, newest 2026-12-04 at $45
+- **CGC 8**: 6 sales, newest 2026-11-29 at $28
+- **CGC 7**: 7 sales, newest 2026-11-29 at $14
+- **CGC 4**: 1 sale, newest 2025-12-21 at $8
+- **CGC 5**: 3 sales, newest 2026-11-09 at $25
+- **CGC 5.5**: 2 sales, newest 2026-02-07 at $15
+- **CGC 6**: 5 sales, newest 2026-11-08 at $14
+- **CGC 6.5**: 8 sales, newest 2026-12-20 at $11
+- **CGC 7.5**: 8 sales, newest 2026-12-19 at $13
+- **CGC Authentic**: 2 sales, newest 2026-06-14 at $14
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Brock's Ninetales #38 Holo
 `brock-s-ninetales-japanese-leaders-stadium-38-holo` · checked 2026-12-16 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/72b4860b-0ba1-48d8-9eee-77e3336c6d52/sold
@@ -8270,9 +8276,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-27 at $250
 
 ## 1998 Pokémon Japanese Vending Series 3 Dugtrio 3v3 Team Battle (Extra Rule)
-`dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-26 · eBay, https://alt.xyz/itm/3e9c32ed-2e89-48fa-b5ab-2756393702e0/sold
 
-- **PSA 10**: 3 sales, newest 2026-03-22 at $186
+- **PSA 10**: 16 sales, newest 2026-11-15 at $217
+- **PSA 9**: 16 sales, newest 2026-11-09 at $65
+- **PSA 8**: 16 sales, newest 2026-12-15 at $56
+- **PSA 7**: 8 sales, newest 2026-12-11 at $35
+- **PSA 6**: 2 sales, newest 2026-09-20 at $33
+- **PSA 5**: 2 sales, newest 2026-04-21 at $15
+- **PSA 3**: 2 sales, newest 2024-05-05 at $6
+- **CGC 10**: 16 sales, newest 2026-10-05 at $70
+- **CGC 9.5**: 2 sales, newest 2026-03-05 at $43
+- **CGC 9**: 10 sales, newest 2026-12-20 at $20
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $14
+- **BGS 10**: 3 sales, newest 2026-10-18 at $510
+- **CGC 3.5**: 3 sales, newest 2026-08-09 at $12
+- **CGC 5.5**: 1 sale, newest 2025-09-07 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-09-27 at $190
 
 ## 1998 Pokémon Japanese Vending Series 3 Gastly #092
 `gastly-japanese-vending-series-3-92` · checked 2026-12-16 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/731bd0d0-30b2-4adb-b26c-185a33a14b24/sold
