@@ -14,24 +14,151 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-12",
-   "g": "PSA 10",
-   "usd": 166,
+   "d": "2026-12-20",
+   "g": "CGC 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "CGC 10",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 10",
+   "usd": 26,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "CGC 10",
+   "usd": 103,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-07",
-   "g": "PSA 10",
-   "usd": 169,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-08-09",
+   "g": "CGC 10",
+   "usd": 36,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 10",
+   "usd": 34,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 10",
+   "usd": 32,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 10",
+   "usd": 29,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC Pristine 10",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC Pristine 10",
+   "usd": 56,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 9",
+   "usd": 28,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 9",
+   "usd": 14,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 8.5",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 8",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-04-24",
+   "g": "CGC 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-04-10",
+   "g": "CGC Authentic",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "CGC 10",
+   "usd": 36,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-09-18",
+   "g": "CGC 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/1e672e9c-ddfa-4458-b439-a936ab158633/sold"
+  "https://alt.xyz/itm/1e672e9c-ddfa-4458-b439-a936ab158633/sold",
+  "https://alt.xyz/itm/e38d6f9a-9595-4d96-885b-0eb7707d32cd/sold"
  ],
  "note": "Era sweep 2019 part 1 ($133 and up): new cards from Alt sold listings (90 days), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-26",
+ "pop": [
+  [
+   "CGC 10",
+   25
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   19
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   8
+  ]
+ ]
 }

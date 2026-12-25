@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 642622 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 642798 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134006,9 +134006,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $154
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Reshiram/Zekrom Gx #036
-`reshiram-zekrom-gx-japanese-dream-league-36` · checked 2026-12-24 · https://alt.xyz/itm/c7cc898f-765d-403e-8faf-cd21afe01d2d/sold
+`reshiram-zekrom-gx-japanese-dream-league-36` · checked 2026-12-26 · https://alt.xyz/itm/c7cc898f-765d-403e-8faf-cd21afe01d2d/sold, https://alt.xyz/itm/2834d06e-c96d-4485-80b8-85a2da4d5c83/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $148
+- **PSA 10**: 14 sales, newest 2026-12-23 at $80
+- **PSA 9**: 16 sales, newest 2026-12-24 at $35
+- **PSA 8**: 10 sales, newest 2026-09-30 at $38
+- **PSA 7**: 4 sales, newest 2026-08-11 at $46
+- **PSA 6**: 3 sales, newest 2026-09-02 at $37
+- **PSA 5**: 3 sales, newest 2026-01-11 at $16
+- **PSA 1**: 1 sale, newest 2025-12-06 at $50
+- **CGC 10**: 16 sales, newest 2026-12-20 at $32
+- **CGC 9.5**: 15 sales, newest 2026-12-15 at $35
+- **CGC 9**: 15 sales, newest 2026-12-08 at $17
+- **CGC 8.5**: 12 sales, newest 2026-12-13 at $24
+- **CGC 8**: 6 sales, newest 2026-11-08 at $20
+- **CGC 7**: 1 sale, newest 2026-06-14 at $34
+- **BGS 10**: 13 sales, newest 2026-08-30 at $94
+- **BGS 9.5**: 14 sales, newest 2026-08-30 at $34
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $32
+- **CGC 7.5**: 3 sales, newest 2026-07-15 at $30
+- **CGC Authentic**: 1 sale, newest 2025-03-02 at $22
+- **CGC Pristine 10**: 16 sales, newest 2026-12-23 at $75
+- **PSA Authentic**: 1 sale, newest 2025-03-22 at $1,125
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Reshiram/Zekrom Gx #064
 `reshiram-zekrom-gx-japanese-dream-league-64` · checked 2026-12-25 · https://alt.xyz/itm/3f40824b-5d10-4715-9788-2d1604d52af5/sold, https://alt.xyz/itm/954c2c2e-fee1-4c39-aa69-999e8cc0e9ba/sold
@@ -139235,9 +139254,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-05 at $143
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promo Extra Battle Day Cynthia #155SP
-`cynthia-japanese-sword-shield-promo-155` · checked 2026-12-24 · https://alt.xyz/itm/1e672e9c-ddfa-4458-b439-a936ab158633/sold
+`cynthia-japanese-sword-shield-promo-155` · checked 2026-12-26 · https://alt.xyz/itm/1e672e9c-ddfa-4458-b439-a936ab158633/sold, https://alt.xyz/itm/e38d6f9a-9595-4d96-885b-0eb7707d32cd/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $166
+- **CGC 10**: 10 sales, newest 2026-12-20 at $60
+- **CGC 9**: 3 sales, newest 2026-08-09 at $28
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $17
+- **CGC 8**: 1 sale, newest 2026-08-09 at $17
+- **CGC Authentic**: 1 sale, newest 2025-04-10 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $65
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Celebration #306SP
 `celebration-japanese-sword-shield-promo-306` · checked 2026-12-25 · https://alt.xyz/itm/9bac8dd2-f091-4b81-98f2-3c81c5cdbe1f/sold, https://alt.xyz/itm/5039ae59-c5ea-407b-b018-7c8a9a4cd493/sold
