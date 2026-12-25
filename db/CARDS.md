@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584263 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584374 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123252,12 +123252,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $174
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Rayquaza Gx #109
-`rayquaza-gx-celestial-storm-109` · checked 2026-12-24 · https://alt.xyz/itm/4f6288e9-0774-447d-83a9-48f11d9a2dd3/sold
+`rayquaza-gx-celestial-storm-109` · checked 2026-12-25 · https://alt.xyz/itm/4f6288e9-0774-447d-83a9-48f11d9a2dd3/sold, https://alt.xyz/itm/c8569e6f-f4a4-46c2-b397-91b9da8f7daa/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-01 at $620
-- **PSA 9**: 16 sales, newest 2026-12-15 at $120
-- **PSA 8**: 1 sale, newest 2026-12-21 at $63
+- **PSA 10**: 12 sales, newest 2026-12-01 at $620
+- **PSA 9**: 16 sales, newest 2026-12-15 at $130
+- **PSA 8**: 16 sales, newest 2026-12-21 at $63
+- **PSA 7**: 14 sales, newest 2026-11-29 at $30
+- **PSA 6**: 4 sales, newest 2026-04-15 at $25
+- **PSA 4**: 2 sales, newest 2023-06-25 at $7
+- **PSA 3**: 1 sale, newest 2026-09-25 at $24
+- **PSA 1**: 1 sale, newest 2026-04-30 at $100
+- **CGC 10**: 8 sales, newest 2026-09-13 at $110
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $36
+- **CGC 9**: 7 sales, newest 2026-12-06 at $42
+- **CGC 8.5**: 10 sales, newest 2026-12-11 at $42
+- **CGC 8**: 6 sales, newest 2026-08-23 at $26
+- **CGC 7**: 3 sales, newest 2026-09-03 at $22
+- **BGS 9.5**: 1 sale, newest 2023-11-04 at $30
 - **BGS 9**: 2 sales, newest 2026-11-05 at $140
+- **BGS 8.5**: 2 sales, newest 2026-12-06 at $41
+- **CGC 3**: 1 sale, newest 2026-06-09 at $18
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $30
+- **CGC Pristine 10**: 1 sale, newest 2024-11-19 at $100
+- **SGC 10**: 1 sale, newest 2023-04-13 at $30
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Rayquaza Gx #160
 `rayquaza-gx-celestial-storm-160` · checked 2026-12-25 · https://alt.xyz/itm/103d6fe8-9e9e-4557-91a3-50dbfc3d5515/sold, https://alt.xyz/itm/3aabd31f-fd86-440d-9feb-13e99b841dad/sold
@@ -123534,10 +123551,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-15 at $90
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Feraligatr #24
-`feraligatr-dragon-majesty-holo-24` · checked 2026-12-24 · https://alt.xyz/itm/3ef3ac3c-a239-4c83-ba06-a4a3999bf954/sold
+`feraligatr-dragon-majesty-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/3ef3ac3c-a239-4c83-ba06-a4a3999bf954/sold, https://alt.xyz/itm/b987d1ca-82ae-426d-9af1-43cbee27df2f/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-20 at $920
-- **PSA 9**: 1 sale, newest 2026-10-23 at $220
+- **PSA 10**: 16 sales, newest 2026-12-20 at $920
+- **PSA 9**: 14 sales, newest 2026-10-23 at $220
+- **PSA 8**: 1 sale, newest 2024-08-25 at $11
+- **PSA 7**: 1 sale, newest 2026-03-31 at $14
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $8
+- **CGC 9**: 5 sales, newest 2026-09-26 at $12
+- **CGC 8.5**: 5 sales, newest 2026-09-27 at $8
+- **CGC 7.5**: 2 sales, newest 2025-09-25 at $11
 
 ## 2018 Pokémon Sun and Moon Dragon Majesty Holo Gyarados #20
 `gyarados-dragon-majesty-holo-20` · checked 2026-12-24 · https://alt.xyz/itm/67c7ef81-6941-4222-9521-9507182b8524/sold
