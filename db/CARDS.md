@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 608304 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 608421 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130457,9 +130457,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-07 at $138
 
 ## 2019 Pokémon Sm Black Star Promo Jolteon Gx Special Collection Eevee Gx #SM176
-`eevee-gx-star-promo-sm176` · checked 2026-12-24 · https://alt.xyz/itm/c28ba54e-ee52-42ff-a6ba-c1e8f2995235/sold
+`eevee-gx-star-promo-sm176` · checked 2026-12-25 · https://alt.xyz/itm/c28ba54e-ee52-42ff-a6ba-c1e8f2995235/sold, https://alt.xyz/itm/d28927d9-793e-44a6-853c-d659d3c414ef/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-22 at $3,500
+- **PSA 10**: 16 sales, newest 2026-12-22 at $3,500
+- **PSA 9**: 16 sales, newest 2026-08-27 at $67
+- **PSA 8**: 6 sales, newest 2026-07-20 at $19
+- **PSA 7**: 1 sale, newest 2026-10-11 at $60
+- **CGC 9**: 5 sales, newest 2026-09-20 at $34
+- **CGC 8.5**: 1 sale, newest 2026-03-18 at $36
+- **BGS 9**: 1 sale, newest 2023-07-28 at $10
+- **CGC 7.5**: 1 sale, newest 2026-05-24 at $20
 
 ## 2019 Pokémon Sm Black Star Promo Melmetal-Gx Box Melmetal Gx #SM178
 `melmetal-gx-star-promo-sm178` · checked 2026-12-24 · https://alt.xyz/itm/69969a3d-f698-4993-a4eb-953a693a4802/sold
@@ -134067,13 +134074,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-27 at $270
 
 ## 2019 Pokémon Team Up Relentless Flame Cracked Ice Holo Charizard #14
-`charizard-team-up-relentless-flame-cracked-ice-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/68b58858-2e52-415f-b04c-95779d0ac2b6/sold
+`charizard-team-up-relentless-flame-cracked-ice-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/68b58858-2e52-415f-b04c-95779d0ac2b6/sold, https://alt.xyz/itm/8c873181-39ef-4a88-a8c6-8ecf707e5f99/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $2,160
-- **PSA 9**: 12 sales, newest 2026-12-17 at $200
-- **PSA 8**: 4 sales, newest 2026-11-06 at $308
-- **PSA 7**: 1 sale, newest 2026-11-12 at $150
-- **CGC 9**: 1 sale, newest 2026-10-25 at $144
+- **PSA 10**: 14 sales, newest 2026-12-13 at $2,160
+- **PSA 9**: 14 sales, newest 2026-12-17 at $200
+- **PSA 8**: 15 sales, newest 2026-11-06 at $308
+- **PSA 7**: 15 sales, newest 2026-11-12 at $150
+- **PSA 6**: 6 sales, newest 2026-11-15 at $100
+- **PSA 5**: 2 sales, newest 2026-11-16 at $50
+- **PSA 3**: 1 sale, newest 2025-05-07 at $11
+- **CGC 10**: 4 sales, newest 2026-04-26 at $206
+- **CGC 9.5**: 2 sales, newest 2024-07-31 at $30
+- **CGC 9**: 9 sales, newest 2026-10-25 at $144
+- **CGC 8.5**: 7 sales, newest 2026-12-24 at $100
+- **CGC 8**: 1 sale, newest 2024-05-21 at $5
+- **CGC 7**: 1 sale, newest 2025-10-29 at $7
+- **CGC 6**: 1 sale, newest 2026-12-13 at $7
+- **CGC 7.5**: 1 sale, newest 2026-12-02 at $19
+- **CGC Authentic**: 3 sales, newest 2026-09-28 at $30
+- **PSA Authentic**: 4 sales, newest 2026-04-12 at $409
+- **SGC 9.5**: 2 sales, newest 2023-11-02 at $60
+- **TAG 8.5**: 1 sale, newest 2026-08-20 at $41
 
 ## 2019 Pokémon Thai Sun & Moon Legends Awakened Set A Shining Lugia #136
 `shining-lugia-thai-legends-awakened-136` · checked 2026-12-24 · https://alt.xyz/itm/19486684-a42b-421a-b30b-cb50c4276923/sold
