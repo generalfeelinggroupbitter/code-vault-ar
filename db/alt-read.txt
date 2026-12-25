@@ -14105,3 +14105,5 @@ latias-latios-gx-japanese-tag-bolt-105 | ONEREAD-DONE | 2026-12-25 | replaced 45
 giratina-lost-thunder-holo-97 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
 giratina-lost-thunder-reverse-holo-97 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 11 grades
 rowlet-japanese-munch-a-retrospective-promo-290 | ONEREAD-DONE | 2026-12-25 | replaced 57 sales (last 12 months + Alt's span per grade) with 174 from Alt; pop 38 grades
+kyogre-star-promo-staff-prerelease-holo-sm129 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 14 grades
+umbreon-lost-thunder-cosmos-holo-120 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 17 grades

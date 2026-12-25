@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581733 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 581848 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123057,10 +123057,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-11-02 at $73
 
 ## 2018 Pokémon Sun and Moon Black Star Promo Holo Celestial Storm Prerelease Staff Kyogre #SM129
-`kyogre-star-promo-staff-prerelease-holo-sm129` · checked 2026-12-24 · https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold
+`kyogre-star-promo-staff-prerelease-holo-sm129` · checked 2026-12-25 · https://alt.xyz/itm/c1e2653b-55ac-428c-9967-ed7fa9977153/sold, https://alt.xyz/itm/f8114d1b-06ff-4282-bd54-b3f98761c635/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $5,758
-- **PSA 9**: 1 sale, newest 2026-12-10 at $347
+- **PSA 10**: 8 sales, newest 2026-12-10 at $5,758
+- **PSA 9**: 16 sales, newest 2026-12-10 at $347
+- **PSA 8**: 9 sales, newest 2026-08-10 at $70
+- **PSA 7**: 4 sales, newest 2026-10-11 at $275
+- **PSA 6**: 1 sale, newest 2023-09-28 at $39
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $375
+- **CGC 9**: 3 sales, newest 2026-07-12 at $276
+- **CGC 8.5**: 3 sales, newest 2026-05-27 at $300
 
 ## 2018 Pokémon Sun and Moon Black Star Promos French Champions Festival #SM148
 `champions-festival-star-french-promo-sm148` · checked 2026-12-24 · https://alt.xyz/itm/34330bac-6cdc-46fe-9a4a-0cf0a09e68a3/sold
@@ -123945,14 +123951,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-17 at $61
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Cosmos Holo Umbreon #120
-`umbreon-lost-thunder-cosmos-holo-120` · checked 2026-12-24 · https://alt.xyz/itm/b6daf09e-1a9a-458c-927a-302a1616fa8b/sold
+`umbreon-lost-thunder-cosmos-holo-120` · checked 2026-12-25 · https://alt.xyz/itm/b6daf09e-1a9a-458c-927a-302a1616fa8b/sold, https://alt.xyz/itm/a10eec2f-cca3-4eca-ab6c-b4b3221376a7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $5,056
-- **PSA 9**: 8 sales, newest 2026-12-04 at $228
-- **PSA 8**: 7 sales, newest 2026-12-20 at $138
-- **PSA 7**: 1 sale, newest 2026-12-21 at $60
-- **PSA 6**: 1 sale, newest 2026-10-24 at $75
-- **CGC 8.5**: 1 sale, newest 2026-10-09 at $116
+- **PSA 10**: 15 sales, newest 2026-12-03 at $5,056
+- **PSA 9**: 16 sales, newest 2026-12-04 at $228
+- **PSA 8**: 13 sales, newest 2026-12-20 at $138
+- **PSA 7**: 14 sales, newest 2026-12-21 at $60
+- **PSA 6**: 8 sales, newest 2026-10-24 at $75
+- **PSA 5**: 1 sale, newest 2026-09-25 at $32
+- **CGC 10**: 1 sale, newest 2024-10-01 at $51
+- **CGC 9.5**: 2 sales, newest 2024-08-25 at $33
+- **CGC 9**: 3 sales, newest 2026-03-19 at $70
+- **CGC 8.5**: 8 sales, newest 2026-10-09 at $116
+- **CGC 8**: 3 sales, newest 2026-11-17 at $16
+- **CGC 7**: 3 sales, newest 2026-04-05 at $17
+- **CGC 7.5**: 3 sales, newest 2025-12-21 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-03-24 at $1,350
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Cracked Ice Holo Eevee #155
 `eevee-lost-thunder-cracked-ice-holo-155` · checked 2026-12-24 · https://alt.xyz/itm/fc1a574c-a65b-432f-a841-228b92829e47/sold
