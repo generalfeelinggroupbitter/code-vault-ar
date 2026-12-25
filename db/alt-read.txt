@@ -14447,3 +14447,5 @@ wailord-water-lapras-gx-japanese-card-game-starter-decks-28 | ONEREAD-DONE | 202
 necrozma-gx-champions-league-2018-nagoya-kyoto-8-play-point-prize-220 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 7 grades
 garchomp-ultra-101 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 7 grades
 articuno-star-promo-sm144 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 20 grades
+ampharos-gx-japanese-strength-expansion-pack-dark-order-59 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
+tyranitar-japanese-dark-order-expansion-20 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 16 grades

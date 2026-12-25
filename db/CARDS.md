@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 596615 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 596720 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123122,9 +123122,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $230
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Dark Order Ampharos Gx #59
-`ampharos-gx-japanese-strength-expansion-pack-dark-order-59` · checked 2026-12-24 · https://alt.xyz/itm/15dfb94a-3530-4723-ad4c-ea62d261f762/sold
+`ampharos-gx-japanese-strength-expansion-pack-dark-order-59` · checked 2026-12-25 · https://alt.xyz/itm/15dfb94a-3530-4723-ad4c-ea62d261f762/sold, https://alt.xyz/itm/24d59c63-f654-493c-af86-97a30db03ca1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $165
+- **PSA 10**: 15 sales, newest 2026-11-22 at $165
+- **PSA 9**: 6 sales, newest 2026-04-21 at $50
+- **PSA 8**: 4 sales, newest 2025-10-26 at $19
+- **CGC 10**: 3 sales, newest 2026-06-16 at $50
+- **CGC 9**: 1 sale, newest 2024-11-03 at $12
+- **BGS 9.5**: 1 sale, newest 2024-03-03 at $28
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Dark Order Cobalion Gx #62
 `cobalion-gx-japanese-strength-expansion-pack-dark-order-62` · checked 2026-12-24 · https://alt.xyz/itm/f5c3b19c-1b4b-481e-9e2b-e4c38ae19682/sold
@@ -124172,10 +124177,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-17 at $130
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Japanese Tyranitar #020
-`tyranitar-japanese-dark-order-expansion-20` · checked 2026-12-24 · https://alt.xyz/itm/df89bf47-9dc3-4c43-9344-83c2d0ec9993/sold
+`tyranitar-japanese-dark-order-expansion-20` · checked 2026-12-25 · https://alt.xyz/itm/df89bf47-9dc3-4c43-9344-83c2d0ec9993/sold, https://alt.xyz/itm/3de90192-7c3a-4a0a-a789-4ef1969dc7f2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $106
+- **PSA 10**: 15 sales, newest 2026-11-10 at $106
+- **PSA 9**: 7 sales, newest 2026-10-06 at $30
+- **PSA 8**: 2 sales, newest 2026-10-10 at $30
+- **CGC 10**: 16 sales, newest 2026-12-07 at $13
+- **CGC 9.5**: 11 sales, newest 2026-06-12 at $15
+- **CGC 9**: 11 sales, newest 2026-11-18 at $6
+- **CGC 8.5**: 1 sale, newest 2025-01-26 at $8
+- **CGC 8**: 1 sale, newest 2026-09-13 at $10
 - **BGS 10**: 1 sale, newest 2026-10-08 at $200
+- **BGS 9.5**: 1 sale, newest 2023-03-26 at $14
+- **CGC 5.5**: 1 sale, newest 2026-07-06 at $3
+- **CGC Pristine 10**: 14 sales, newest 2026-11-06 at $68
 
 ## 2018 Pokémon Sun and Moon Dark Order Expansion Japanese Zapdos #003
 `zapdos-japanese-dark-order-expansion-3` · checked 2026-12-24 · https://alt.xyz/itm/74dac733-2762-4326-b5f7-50086271239f/sold
