@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-28",
+   "g": "CGC 10",
+   "usd": 35,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-10-23",
    "g": "PSA 10",
    "usd": 140,
@@ -24,14 +30,135 @@
    "g": "PSA 10",
    "usd": 107,
    "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 37,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-01",
+   "g": "PSA 10",
+   "usd": 121,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 115,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 9",
+   "usd": 45,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-11-22",
+   "g": "PSA 9",
+   "usd": 27,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-07-03",
+   "g": "PSA 10",
+   "usd": 136,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-05-07",
+   "g": "PSA 9",
+   "usd": 15,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-12-30",
+   "g": "CGC 8.5",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-12-29",
+   "g": "PSA 9",
+   "usd": 27,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-22",
+   "g": "PSA 10",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-12",
+   "g": "PSA 10",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/46168ec8-105b-4d75-9182-26ecc2cc7a90/sold"
+  "https://alt.xyz/itm/46168ec8-105b-4d75-9182-26ecc2cc7a90/sold",
+  "https://alt.xyz/itm/001227b3-6516-457b-8253-70d721e89481/sold"
  ],
  "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   30
+  ],
+  [
+   "PSA 9",
+   9
+  ],
+  [
+   "CGC 10",
+   3
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   4
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   1
+  ]
+ ]
 }

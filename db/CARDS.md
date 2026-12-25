@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599456 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599472 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125067,9 +125067,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-06-12 at $60
 
 ## 2018 Pokémon Sun and Moon Gx Ultra Shiny High-Class Expansion Japanese Reverse Holo Froakie #031
-`froakie-japanese-gx-ultra-shiny-high-class-expansion-reverse-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/46168ec8-105b-4d75-9182-26ecc2cc7a90/sold
+`froakie-japanese-gx-ultra-shiny-high-class-expansion-reverse-holo-31` · checked 2026-12-25 · https://alt.xyz/itm/46168ec8-105b-4d75-9182-26ecc2cc7a90/sold, https://alt.xyz/itm/001227b3-6516-457b-8253-70d721e89481/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $140
+- **PSA 10**: 11 sales, newest 2026-10-23 at $140
+- **PSA 9**: 5 sales, newest 2026-09-24 at $37
+- **CGC 10**: 1 sale, newest 2026-10-28 at $35
+- **CGC 8.5**: 1 sale, newest 2024-12-30 at $10
 
 ## 2018 Pokémon Sun and Moon High Class Pack Gx Ultra Shiny Japanese Glaceon Gx #027
 `glaceon-gx-japanese-high-class-pack-ultra-shiny-27` · checked 2026-12-24 · https://alt.xyz/itm/7667bcb6-1a3f-4ec0-8732-182385d36206/sold
