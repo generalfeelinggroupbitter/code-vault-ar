@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599706 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599725 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125203,9 +125203,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-12-22 at $61
 
 ## 2018 Pokémon Sun and Moon Japanese Pokémon Card Gym Pack Slowpoke #253SMP
-`slowpoke-japanese-253` · checked 2026-12-24 · https://alt.xyz/itm/510987ff-0aed-4b53-8443-045d6778cfab/sold
+`slowpoke-japanese-253` · checked 2026-12-25 · https://alt.xyz/itm/510987ff-0aed-4b53-8443-045d6778cfab/sold, https://alt.xyz/itm/0cadc239-e8ee-453c-b1a6-7e47f3f28e00/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $133
+- **PSA 10**: 16 sales, newest 2026-12-10 at $133
+- **PSA 9**: 4 sales, newest 2026-11-09 at $12
+- **PSA 8**: 1 sale, newest 2026-07-09 at $22
+- **PSA 6**: 1 sale, newest 2026-11-08 at $9
 
 ## 2018 Pokémon Sun and Moon Japanese Shiny Gx Leafeon Gx #206
 `leafeon-gx-japanese-206` · checked 2026-12-25 · https://alt.xyz/itm/7f916c4a-ab29-4c70-b2dd-e8fe0333fddc/sold, https://alt.xyz/itm/8200cde8-73d4-452c-ad84-5f54ae71a26a/sold
