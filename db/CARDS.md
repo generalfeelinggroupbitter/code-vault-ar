@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 624314 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 624420 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130318,9 +130318,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-11-29 at $552
 
 ## 2019 Pokémon Japanese Sm Promo Detective Pikachu Limited Edition Pamphlet Detective Pikachu #337
-`detective-pikachu-japanese-promo-337` · checked 2026-12-24 · https://alt.xyz/itm/9cb38b9f-4491-435d-8613-a69a734b20aa/sold
+`detective-pikachu-japanese-promo-337` · checked 2026-12-25 · https://alt.xyz/itm/9cb38b9f-4491-435d-8613-a69a734b20aa/sold, https://alt.xyz/itm/9c3c0b53-8ccb-4244-8db9-2da20614e4d1/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-06 at $395
+- **PSA 10**: 15 sales, newest 2026-12-06 at $395
+- **PSA 9**: 14 sales, newest 2026-10-30 at $125
+- **PSA 8**: 2 sales, newest 2026-04-18 at $128
+- **PSA 7**: 1 sale, newest 2025-02-16 at $13
+- **PSA 4**: 1 sale, newest 2026-07-12 at $65
+- **PSA 1**: 1 sale, newest 2026-05-03 at $100
 
 ## 2019 Pokémon Japanese Sun & Moon Alter Genesis Arceus/Dialga/Palkia Gx #99
 `arceus-dialga-palkia-gx-japanese-alter-genesis-99` · checked 2026-12-24 · https://alt.xyz/itm/a2dde310-4afc-4c56-baa5-d6124989cb8d/sold
@@ -136350,13 +136355,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-07-17 at $34
 
 ## 2019 Pokémon Unbroken Bonds Gardevoir/Sylveon Gx #204
-`gardevoir-sylveon-gx-unbroken-bonds-204` · checked 2026-12-24 · https://alt.xyz/itm/e9cdcb7e-d782-44da-8e0d-d6ec4618ae02/sold
+`gardevoir-sylveon-gx-unbroken-bonds-204` · checked 2026-12-25 · https://alt.xyz/itm/e9cdcb7e-d782-44da-8e0d-d6ec4618ae02/sold, https://alt.xyz/itm/e3ef67eb-e326-4dd6-87c1-a9dc300fe621/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-19 at $340
-- **PSA 9**: 2 sales, newest 2026-12-17 at $143
-- **PSA 8**: 1 sale, newest 2026-11-01 at $140
-- **CGC 10**: 2 sales, newest 2026-11-04 at $200
-- **BGS 9.5**: 1 sale, newest 2026-11-07 at $136
+- **PSA 10**: 15 sales, newest 2026-12-19 at $340
+- **PSA 9**: 16 sales, newest 2026-12-17 at $143
+- **PSA 8**: 16 sales, newest 2026-11-01 at $140
+- **PSA 7**: 3 sales, newest 2026-06-21 at $89
+- **CGC 10**: 16 sales, newest 2026-11-29 at $118
+- **CGC 9.5**: 3 sales, newest 2026-11-26 at $70
+- **CGC 9**: 12 sales, newest 2026-11-12 at $91
+- **CGC 8.5**: 5 sales, newest 2026-12-18 at $90
+- **CGC 8**: 2 sales, newest 2026-07-03 at $61
+- **BGS 9.5**: 4 sales, newest 2026-11-07 at $136
+- **BGS 9**: 2 sales, newest 2026-08-25 at $100
+- **CGC 7.5**: 2 sales, newest 2026-06-16 at $61
+- **CGC Pristine 10**: 1 sale, newest 2026-06-26 at $400
+- **SGC 8**: 1 sale, newest 2026-01-25 at $55
+- **SGC 9**: 2 sales, newest 2025-05-01 at $60
 
 ## 2019 Pokémon Unbroken Bonds Ultra Rare Holo Persian #207
 `persian-unbroken-bonds-holo-207` · checked 2026-12-24 · https://alt.xyz/itm/d8795f5d-ec69-42ab-b21e-785f3633ee22/sold
