@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625994 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 626079 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130921,11 +130921,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-05 at $163
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Cosmic Eclipse Prerelease Staff Entei #SM219
-`entei-star-promo-staff-prerelease-sm219` · checked 2026-12-24 · https://alt.xyz/itm/2a7035e9-10e1-429f-8cac-e4dbf74fd2ff/sold
+`entei-star-promo-staff-prerelease-sm219` · checked 2026-12-25 · https://alt.xyz/itm/2a7035e9-10e1-429f-8cac-e4dbf74fd2ff/sold, https://alt.xyz/itm/a0da6ee9-42cf-47eb-9cb5-a5b0cc15d5a9/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-05 at $500
-- **PSA 8**: 4 sales, newest 2026-10-16 at $214
-- **CGC 8**: 1 sale, newest 2026-11-13 at $220
+- **PSA 9**: 16 sales, newest 2026-10-05 at $500
+- **PSA 8**: 14 sales, newest 2026-10-16 at $214
+- **PSA 7**: 8 sales, newest 2026-06-08 at $103
+- **PSA 6**: 1 sale, newest 2025-03-27 at $50
+- **CGC 9**: 2 sales, newest 2024-12-08 at $24
+- **CGC 8.5**: 3 sales, newest 2026-07-19 at $150
+- **CGC 8**: 4 sales, newest 2026-11-13 at $220
+- **PSA 8.5**: 1 sale, newest 2022-02-06 at $100
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Detective Pikachu Greninja Gx Greninja Gx #SM197
 `greninja-gx-star-promo-sm197` · checked 2026-12-25 · https://alt.xyz/itm/13640d7d-4749-458a-8372-49ef9433a148/sold, https://alt.xyz/itm/e862cf66-971b-445c-be2c-c0ade8f103f1/sold
@@ -136435,9 +136440,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-29 at $170
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Darkness Ablaze Prerelease Kangaskhan #SWSH038
-`kangaskhan-sword-shield-star-darkness-ablaze-promo-prerelease-swsh038` · checked 2026-12-24 · https://alt.xyz/itm/75505747-5e68-4dd0-bdea-9c7d7c32fbea/sold
+`kangaskhan-sword-shield-star-darkness-ablaze-promo-prerelease-swsh038` · checked 2026-12-25 · https://alt.xyz/itm/75505747-5e68-4dd0-bdea-9c7d7c32fbea/sold, https://alt.xyz/itm/2383fd3c-172e-48ef-9183-39aa8c917253/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-18 at $492
+- **PSA 10**: 16 sales, newest 2026-12-18 at $492
+- **PSA 9**: 14 sales, newest 2026-10-15 at $45
+- **PSA 8**: 1 sale, newest 2025-01-19 at $50
+- **PSA 7**: 1 sale, newest 2022-01-28 at $27
+- **CGC 10**: 1 sale, newest 2025-11-23 at $16
+- **CGC 9.5**: 4 sales, newest 2026-11-21 at $23
+- **CGC 9**: 5 sales, newest 2025-12-21 at $60
+- **BGS 8.5**: 3 sales, newest 2026-06-11 at $16
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Deoxys Vmax #SWSH267
 `deoxys-vmax-sword-shield-star-promo-swsh267` · checked 2026-12-24 · https://alt.xyz/itm/a5bd8f7d-809c-4563-a489-acb03511c592/sold
