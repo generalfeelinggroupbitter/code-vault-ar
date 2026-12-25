@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 588307 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 588408 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123127,11 +123127,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-11 at $100
 
 ## 2018 Pokémon Sm Black Star Promo Ultra Prism Prerelease-Staff Lucario #SM95
-`lucario-star-promo-staff-prerelease-sm95` · checked 2026-12-24 · https://alt.xyz/itm/b619934b-12ad-42b6-837d-de55bbf66a72/sold
+`lucario-star-promo-staff-prerelease-sm95` · checked 2026-12-25 · https://alt.xyz/itm/b619934b-12ad-42b6-837d-de55bbf66a72/sold, https://alt.xyz/itm/329ee6bb-75e7-4862-afb2-7cd418fbd542/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-08 at $666
-- **CGC 9**: 1 sale, newest 2026-10-13 at $499
-- **BGS 9.5**: 1 sale, newest 2026-11-15 at $750
+- **PSA 10**: 1 sale, newest 2023-09-30 at $160
+- **PSA 9**: 10 sales, newest 2026-12-08 at $666
+- **PSA 8**: 2 sales, newest 2026-06-30 at $248
+- **PSA 4**: 1 sale, newest 2024-04-20 at $62
+- **CGC 9**: 2 sales, newest 2026-10-13 at $499
+- **CGC 8.5**: 3 sales, newest 2026-06-30 at $250
+- **CGC 8**: 1 sale, newest 2026-02-01 at $120
+- **CGC 7**: 1 sale, newest 2026-06-15 at $125
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $750
+- **CGC 6**: 1 sale, newest 2026-05-18 at $116
+- **CGC 7.5**: 1 sale, newest 2026-04-21 at $200
 
 ## 2018 Pokémon Sm Black Star Promo World 18-Champion Champions Festival #SM148
 `champions-festival-star-promo-sm148` · checked 2026-12-25 · https://alt.xyz/itm/4a717fa4-fe62-40ba-b05d-5f08c56578b6/sold, https://alt.xyz/itm/3738e512-614c-4b6c-ad89-6a73c21998cd/sold, https://alt.xyz/itm/0596068d-fdf8-4fbe-97d9-99180cfc5dab/sold, https://alt.xyz/itm/fb9ec5cd-3fc3-4dc2-a50b-4e62a092e4be/sold
@@ -125728,13 +125736,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-26 at $90
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Booster Box Campaign Japanese Eevee/Snorlax Gx #297
-`eevee-snorlax-gx-japanese-tag-bolt-booster-box-campaign-297` · checked 2026-12-24 · https://alt.xyz/itm/94713816-b383-45d2-9a3a-ea3ce6aa8620/sold
+`eevee-snorlax-gx-japanese-tag-bolt-booster-box-campaign-297` · checked 2026-12-25 · https://alt.xyz/itm/94713816-b383-45d2-9a3a-ea3ce6aa8620/sold, https://alt.xyz/itm/6f7b9ad7-090b-4f1d-a7b6-f6c533ca452f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $462
-- **PSA 9**: 11 sales, newest 2026-12-17 at $159
-- **PSA 8**: 2 sales, newest 2026-11-14 at $97
-- **CGC 9**: 2 sales, newest 2026-12-11 at $163
-- **BGS 10**: 1 sale, newest 2026-11-08 at $760
+- **PSA 10**: 13 sales, newest 2026-12-19 at $466
+- **PSA 9**: 14 sales, newest 2026-12-17 at $159
+- **PSA 8**: 9 sales, newest 2026-11-14 at $97
+- **PSA 7**: 5 sales, newest 2026-04-04 at $85
+- **PSA 6**: 1 sale, newest 2025-12-26 at $53
+- **PSA 5**: 1 sale, newest 2025-11-16 at $78
+- **CGC 10**: 16 sales, newest 2026-09-20 at $222
+- **CGC 9.5**: 3 sales, newest 2025-09-21 at $110
+- **CGC 9**: 12 sales, newest 2026-12-11 at $163
+- **CGC 8.5**: 1 sale, newest 2024-08-06 at $22
+- **BGS 10**: 8 sales, newest 2026-11-08 at $760
+- **BGS 9.5**: 4 sales, newest 2026-04-12 at $193
+- **BGS 9**: 3 sales, newest 2026-08-30 at $150
+- **BGS Black Label 10**: 2 sales, newest 2025-12-14 at $2,225
+- **CGC 7.5**: 1 sale, newest 2024-09-13 at $12
+- **CGC Authentic**: 2 sales, newest 2026-11-29 at $110
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $690
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Brooklet Hill #118
 `brooklet-hill-japanese-tag-bolt-118` · checked 2026-12-24 · https://alt.xyz/itm/657a4d64-9345-4aa4-9bd5-c8e56d86038b/sold

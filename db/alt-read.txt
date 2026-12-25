@@ -14243,3 +14243,5 @@ lugia-gx-japanese-super-burst-impact-108 | ONEREAD-DONE | 2026-12-25 | replaced 
 cubone-ultra-53 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades
 articuno-gx-celestial-storm-154 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
 yveltal-gx-forbidden-light-79 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
+eevee-snorlax-gx-japanese-tag-bolt-booster-box-campaign-297 | ONEREAD-DONE | 2026-12-25 | replaced 32 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 27 grades
+lucario-star-promo-staff-prerelease-sm95 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 17 grades
