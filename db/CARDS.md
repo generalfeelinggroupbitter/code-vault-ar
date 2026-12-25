@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592556 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592659 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122827,11 +122827,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-20 at $144
 
 ## 2018 Pokémon Gx Ultra Shiny Reverse Holo Alolan Marowak #40
-`alolan-marowak-gx-ultra-shiny-reverse-holo-40` · checked 2026-12-24 · https://alt.xyz/itm/767b4cde-037e-4996-b2ae-793c5391f920/sold
+`alolan-marowak-gx-ultra-shiny-reverse-holo-40` · checked 2026-12-25 · https://alt.xyz/itm/767b4cde-037e-4996-b2ae-793c5391f920/sold, https://alt.xyz/itm/d2edfb94-9d76-47fd-9319-475bcbab60a0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $281
-- **PSA 9**: 2 sales, newest 2026-11-05 at $71
-- **CGC 10**: 1 sale, newest 2026-11-18 at $90
+- **PSA 10**: 15 sales, newest 2026-11-29 at $281
+- **PSA 9**: 10 sales, newest 2026-11-05 at $71
+- **PSA 8**: 1 sale, newest 2024-11-19 at $17
+- **CGC 10**: 4 sales, newest 2026-11-18 at $90
+- **CGC Pristine 10**: 2 sales, newest 2026-11-03 at $190
+- **SGC 9.5**: 1 sale, newest 2025-02-13 at $5
 
 ## 2018 Pokémon Japanese SM Promo Center 20th Anniversary Full Art Red's Pikachu #270
 `20th-anniversary-full-art-reds-pikachu-promo-center-270` · checked 2026-12-16 · https://alt.xyz/itm/42218632-a36a-4b55-9fff-7f99b2112593/sold
@@ -124267,10 +124270,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $81
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Mimikyu Gx #038
-`mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-38` · checked 2026-12-24 · https://alt.xyz/itm/db3c0e9f-f877-40b9-bf17-1857b5c1954b/sold
+`mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-38` · checked 2026-12-25 · https://alt.xyz/itm/db3c0e9f-f877-40b9-bf17-1857b5c1954b/sold, https://alt.xyz/itm/d212ab75-7155-42d4-abcd-49ad4f0e246b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $90
-- **PSA 9**: 1 sale, newest 2026-12-01 at $50
+- **PSA 10**: 15 sales, newest 2026-12-23 at $90
+- **PSA 9**: 15 sales, newest 2026-12-19 at $50
+- **PSA 8**: 3 sales, newest 2025-11-02 at $9
+- **PSA 7**: 1 sale, newest 2025-03-01 at $10
+- **PSA 5**: 1 sale, newest 2023-10-31 at $10
+- **CGC 10**: 13 sales, newest 2026-12-11 at $36
+- **CGC 9.5**: 7 sales, newest 2026-07-12 at $55
+- **CGC 9**: 15 sales, newest 2026-12-08 at $20
+- **CGC 8.5**: 3 sales, newest 2026-09-21 at $43
+- **CGC 8**: 1 sale, newest 2026-06-17 at $25
+- **CGC 7**: 1 sale, newest 2025-04-18 at $10
+- **BGS 9.5**: 2 sales, newest 2023-04-08 at $11
+- **CGC 7.5**: 1 sale, newest 2025-01-12 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-12-10 at $71
+- **SGC 10**: 1 sale, newest 2023-10-22 at $18
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Mimikyu Gx #60
 `mimikyu-gx-japanese-enhanced-expansion-pack-fairy-rise-60` · checked 2026-12-25 · https://alt.xyz/itm/4ed6eeaf-d144-413e-8284-7404af9769c3/sold, https://alt.xyz/itm/7c0c1ae9-5405-4745-a3a6-057ea5b25e30/sold
