@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627897 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628086 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134213,12 +134213,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-21 at $70
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Charizard/Reshiram Gx #220
-`charizard-reshiram-gx-japanese-tag-team-all-stars-220` · checked 2026-12-24 · https://alt.xyz/itm/0b629370-958c-430a-8fe3-741590dc8408/sold
+`charizard-reshiram-gx-japanese-tag-team-all-stars-220` · checked 2026-12-25 · https://alt.xyz/itm/0b629370-958c-430a-8fe3-741590dc8408/sold, https://alt.xyz/itm/e57ce33b-2fda-4c92-9a3d-03ec02be7030/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-21 at $336
-- **PSA 9**: 2 sales, newest 2026-11-29 at $138
-- **BGS 10**: 1 sale, newest 2026-10-25 at $324
-- **BGS 9**: 1 sale, newest 2026-12-20 at $153
+- **PSA 10**: 16 sales, newest 2026-12-21 at $336
+- **PSA 9**: 15 sales, newest 2026-11-29 at $138
+- **PSA 8**: 14 sales, newest 2026-08-02 at $120
+- **PSA 7**: 1 sale, newest 2024-10-24 at $26
+- **PSA 6**: 1 sale, newest 2023-11-08 at $72
+- **CGC 10**: 10 sales, newest 2026-05-31 at $192
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $60
+- **CGC 9**: 4 sales, newest 2026-12-13 at $110
+- **BGS 10**: 15 sales, newest 2026-10-25 at $324
+- **BGS 9.5**: 15 sales, newest 2026-05-31 at $282
+- **BGS 9**: 3 sales, newest 2026-12-20 at $153
+- **BGS 8.5**: 3 sales, newest 2026-05-26 at $289
+- **BGS Black Label 10**: 5 sales, newest 2025-02-28 at $2,550
+- **CGC 6.5**: 1 sale, newest 2024-05-16 at $23
+- **CGC 7.5**: 1 sale, newest 2025-04-30 at $20
+- **CGC Authentic**: 1 sale, newest 2025-09-14 at $53
+- **CGC Pristine 10**: 15 sales, newest 2026-08-16 at $415
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Cleffa/Igglybuff/Togepi #186
 `cleffa-igglybuff-togepi-japanese-tag-team-gx-all-stars-186` · checked 2026-12-25 · https://alt.xyz/itm/fb49ff23-5815-40c9-825a-121d1c60e1b2/sold, https://alt.xyz/itm/ccc581cb-10ca-4e73-9d6b-79af52b7c90f/sold
@@ -136822,13 +136835,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-08 at $144
 
 ## 2019 Pokémon Tag Team Gx: Tag All Stars Japanese Articuno/Moltres/Zapdos Gx #226
-`articuno-moltres-zapdos-gx-japanese-tag-team-tag-all-stars-226` · checked 2026-12-24 · https://alt.xyz/itm/b1916726-4503-4531-946a-5602c70bf0f4/sold
+`articuno-moltres-zapdos-gx-japanese-tag-team-tag-all-stars-226` · checked 2026-12-25 · https://alt.xyz/itm/b1916726-4503-4531-946a-5602c70bf0f4/sold, https://alt.xyz/itm/657cf413-edcf-454c-a1d9-2797e592b662/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $203
-- **PSA 9**: 2 sales, newest 2026-11-28 at $175
-- **PSA 8**: 1 sale, newest 2026-12-06 at $138
-- **CGC 10**: 2 sales, newest 2026-11-15 at $150
+- **PSA 10**: 15 sales, newest 2026-12-13 at $203
+- **PSA 9**: 16 sales, newest 2026-11-28 at $175
+- **PSA 8**: 3 sales, newest 2026-12-06 at $138
+- **PSA 5**: 1 sale, newest 2024-12-14 at $50
+- **CGC 10**: 16 sales, newest 2026-11-15 at $150
+- **CGC 9.5**: 1 sale, newest 2025-10-30 at $140
+- **CGC 9**: 1 sale, newest 2025-06-24 at $69
+- **CGC 7**: 1 sale, newest 2025-06-22 at $43
+- **BGS 10**: 12 sales, newest 2026-08-20 at $300
+- **BGS 9.5**: 10 sales, newest 2026-08-30 at $205
+- **BGS 9**: 3 sales, newest 2026-05-03 at $120
 - **BGS 8.5**: 1 sale, newest 2026-11-23 at $133
+- **BGS 4**: 1 sale, newest 2024-04-29 at $35
+- **BGS Black Label 10**: 3 sales, newest 2024-11-28 at $1,732
+- **CGC Authentic**: 1 sale, newest 2025-08-17 at $37
+- **CGC Pristine 10**: 15 sales, newest 2026-08-23 at $348
 
 ## 2019 Pokémon Tag Team Gx: Tag All Stars Japanese Deoxys Gx/Espeon #177
 `deoxys-gx-espeon-japanese-tag-team-tag-all-stars-177` · checked 2026-12-25 · https://alt.xyz/itm/8f5312d1-4957-46c1-b2e1-f2ee68664c68/sold, https://alt.xyz/itm/451b73b7-bf1c-4178-a277-bf06d6d995c3/sold
