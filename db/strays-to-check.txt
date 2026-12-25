@@ -4041,3 +4041,7 @@ eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | CGC 7.5 | $16 | 2024-04-19 | A
 eevee-snorlax-gx-star-tag-team-tins-promo-sm169 | BGS 9 | $31 | 2022-07-24 | Alt-reported eBay (auction) | grade median $217 | OPEN
 mimikyu-japanese-dream-league-58 | BGS 9.5 | $9 | 2024-02-03 | Alt-reported eBay (auction) | grade median $46 | OPEN
 espeon-sword-shield-star-promo-swsh174 | PSA 7 | $4 | 2024-09-07 | Alt-reported eBay (auction) | grade median $26 | OPEN
+magikarp-wailord-gx-team-up-161 | PSA 6 | $108 | 2024-01-20 | Alt-reported eBay (auction) | grade median $650 | OPEN
+magikarp-wailord-gx-team-up-161 | BGS 10 | $516 | 2023-09-24 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $2,650 | OPEN
+magikarp-wailord-gx-team-up-161 | BGS 8.5 | $39 | 2022-08-17 | Alt-reported eBay (auction) | grade median $527 | OPEN
+magikarp-wailord-gx-team-up-161 | BGS 10 | $300 | 2022-08-07 | Alt-reported eBay (auction) | grade median $2,650 | OPEN

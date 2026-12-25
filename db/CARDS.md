@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 607480 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 607657 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132968,20 +132968,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 10 sales, newest 2026-12-22 at $190
 
 ## 2019 Pokémon Sun and Moon Team Up Magikarp/Wailord Gx #161
-`magikarp-wailord-gx-team-up-161` · checked 2026-12-24 · https://alt.xyz/itm/1ce9f28f-dfe0-4750-8aee-4d8fd0692545/sold, https://alt.xyz/itm/b525217b-8559-4a51-b30a-ec111c9ffda7/sold
+`magikarp-wailord-gx-team-up-161` · checked 2026-12-25 · https://alt.xyz/itm/1ce9f28f-dfe0-4750-8aee-4d8fd0692545/sold, https://alt.xyz/itm/b525217b-8559-4a51-b30a-ec111c9ffda7/sold, https://alt.xyz/itm/30f60be2-0e1e-4038-8065-803b545564b0/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $3,320
-- **PSA 9**: 16 sales, newest 2026-12-20 at $1,190
-- **PSA 8**: 5 sales, newest 2026-12-20 at $770
-- **PSA 7**: 2 sales, newest 2026-12-01 at $666
-- **PSA 6**: 1 sale, newest 2026-12-14 at $700
-- **PSA 3**: 1 sale, newest 2026-12-16 at $555
-- **PSA 2**: 1 sale, newest 2026-11-29 at $212
-- **PSA 1**: 3 sales, newest 2026-12-22 at $560
-- **CGC 8**: 2 sales, newest 2026-11-16 at $776
-- **BGS 10**: 2 sales, newest 2026-12-10 at $4,027
-- **BGS 9.5**: 1 sale, newest 2026-10-18 at $2,000
-- **SGC 10**: 1 sale, newest 2026-11-23 at $1,078
+- **PSA 9**: 14 sales, newest 2026-12-20 at $1,190
+- **PSA 8**: 16 sales, newest 2026-12-20 at $770
+- **PSA 7**: 14 sales, newest 2026-12-01 at $666
+- **PSA 6**: 13 sales, newest 2026-12-14 at $700
+- **PSA 5**: 6 sales, newest 2026-04-16 at $650
+- **PSA 4**: 2 sales, newest 2025-09-03 at $400
+- **PSA 3**: 2 sales, newest 2026-12-16 at $555
+- **PSA 2**: 3 sales, newest 2026-11-29 at $212
+- **PSA 1**: 6 sales, newest 2026-12-22 at $650
+- **CGC 10**: 15 sales, newest 2026-08-15 at $2,150
+- **CGC 9.5**: 2 sales, newest 2024-12-07 at $370
+- **CGC 9**: 14 sales, newest 2026-09-20 at $1,150
+- **CGC 8.5**: 4 sales, newest 2026-07-26 at $660
+- **CGC 8**: 5 sales, newest 2026-11-16 at $776
+- **CGC 7**: 1 sale, newest 2023-08-10 at $153
+- **BGS 10**: 13 sales, newest 2026-12-10 at $4,027
+- **BGS 9.5**: 16 sales, newest 2026-10-18 at $2,000
+- **BGS 9**: 11 sales, newest 2026-08-12 at $1,599
+- **BGS 8.5**: 3 sales, newest 2026-09-16 at $1,275
+- **BGS 6**: 1 sale, newest 2024-06-20 at $150
+- **BGS 7.5**: 2 sales, newest 2024-11-03 at $240
+- **BGS Black Label 10**: 6 sales, newest 2026-09-20 at $25,200
+- **CGC 5**: 1 sale, newest 2023-08-28 at $150
+- **CGC 6.5**: 1 sale, newest 2026-05-17 at $667
+- **CGC Authentic**: 1 sale, newest 2026-11-29 at $630
+- **CGC Pristine 10**: 11 sales, newest 2026-12-20 at $2,550
+- **SGC 10**: 1 sale, newest 2026-09-06 at $1,775
+- **SGC 8.5**: 1 sale, newest 2025-06-04 at $380
 
 ## 2019 Pokémon Sun and Moon Team Up Mr. Mime Gx #67
 `mr-mime-gx-team-up-67` · checked 2026-12-24 · https://alt.xyz/itm/89481f57-3d2a-4b93-bce9-fcf13e92124f/sold
@@ -133028,9 +133045,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-12-12 at $175
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Gyarados #30
-`gyarados-team-up-reverse-holo-30` · checked 2026-12-24 · https://alt.xyz/itm/c9a9836f-0e2b-498d-8aa1-9e15f43d914e/sold
+`gyarados-team-up-reverse-holo-30` · checked 2026-12-25 · https://alt.xyz/itm/c9a9836f-0e2b-498d-8aa1-9e15f43d914e/sold, https://alt.xyz/itm/6c67de6d-39c9-427f-9caa-7c0cc83c7b58/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $2,500
+- **PSA 10**: 11 sales, newest 2026-12-09 at $2,500
+- **PSA 9**: 9 sales, newest 2026-04-22 at $34
+- **PSA 8**: 5 sales, newest 2026-11-27 at $50
+- **PSA 7**: 1 sale, newest 2026-10-02 at $66
+- **CGC 8.5**: 1 sale, newest 2026-08-02 at $10
+- **CGC 7.5**: 1 sale, newest 2026-07-09 at $7
+- **PSA 8.5**: 1 sale, newest 2026-07-05 at $36
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Lugia #131
 `lugia-team-up-reverse-holo-131` · checked 2026-12-25 · https://alt.xyz/itm/a14dcd42-e046-4da5-a15e-5492c5cb09a6/sold, https://alt.xyz/itm/52a76b0a-7f03-4f1d-b9d4-cdf188fae1c1/sold
