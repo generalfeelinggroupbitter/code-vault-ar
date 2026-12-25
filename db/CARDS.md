@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 643769 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 643875 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130002,9 +130002,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-20 at $230
 
 ## 2019 Pokémon Full Metal Wall Japanese Blastoise Gx #57
-`blastoise-gx-japanese-full-metal-wall-57` · checked 2026-12-24 · https://alt.xyz/itm/8cbbe4a7-fb5e-4ca5-8f6a-1fb37ac956df/sold
+`blastoise-gx-japanese-full-metal-wall-57` · checked 2026-12-26 · https://alt.xyz/itm/8cbbe4a7-fb5e-4ca5-8f6a-1fb37ac956df/sold, https://alt.xyz/itm/1ba869fb-3d29-4164-8530-61ffd1d88a11/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $140
+- **PSA 10**: 16 sales, newest 2026-10-26 at $130
+- **PSA 9**: 16 sales, newest 2026-11-16 at $50
+- **PSA 8**: 5 sales, newest 2023-12-15 at $9
+- **PSA 7**: 1 sale, newest 2021-03-24 at $40
+- **PSA 5**: 1 sale, newest 2024-01-30 at $11
+- **CGC 10**: 16 sales, newest 2026-12-20 at $25
+- **CGC 9.5**: 2 sales, newest 2025-06-15 at $16
+- **CGC 9**: 8 sales, newest 2026-11-22 at $14
+- **CGC 8.5**: 4 sales, newest 2026-07-27 at $17
+- **CGC 8**: 2 sales, newest 2025-12-24 at $21
+- **BGS 10**: 1 sale, newest 2025-08-17 at $47
+- **CGC Pristine 10**: 12 sales, newest 2026-08-23 at $77
 
 ## 2019 Pokémon Hidden Fates Alolan Ninetales GX #SV53/SV94 Shiny Vault Holo
 `alolan-ninetales-gx-hidden-fates-shiny-vault-sv53` · checked 2026-12-16 · Fanatics sales history, https://alt.xyz/itm/9b643a2b-8fb8-40f4-acc4-2be13278177c/sold
@@ -134805,9 +134816,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-30 at $189
 
 ## 2019 Pokémon Sun and Moon Japanese Magikarp #14
-`magikarp-japanese-14` · checked 2026-12-24 · https://alt.xyz/itm/95ad08d7-439e-45b7-9e44-2bbc1f26f527/sold
+`magikarp-japanese-14` · checked 2026-12-26 · https://alt.xyz/itm/95ad08d7-439e-45b7-9e44-2bbc1f26f527/sold, https://alt.xyz/itm/ff230680-9b88-4ca0-abfb-ee8af0b4467c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $133
+- **PSA 10**: 16 sales, newest 2026-12-23 at $91
+- **PSA 9**: 7 sales, newest 2026-12-05 at $20
+- **PSA 8**: 2 sales, newest 2026-09-27 at $25
+- **PSA 7**: 1 sale, newest 2022-03-21 at $17
 
 ## 2019 Pokémon Sun and Moon Japanese Pokémon Card Friendly Shop Eevee #371SMP
 `eevee-japanese-371` · checked 2026-12-25 · https://alt.xyz/itm/6e5166ac-3378-40f3-87f9-e52b0f47dbe2/sold, https://alt.xyz/itm/5a1e5677-f2e5-4107-885b-dc7e6cd06ec1/sold
