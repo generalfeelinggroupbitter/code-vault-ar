@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 618312 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 618712 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131110,12 +131110,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2024-12-19 at $70
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Power Partnership Tins Garchomp/Giratina Gx #SM193
-`garchomp-giratina-gx-star-promo-sm193` · checked 2026-12-24 · https://alt.xyz/itm/2eac1391-ada7-46eb-a736-74e4284080de/sold
+`garchomp-giratina-gx-star-promo-sm193` · checked 2026-12-25 · https://alt.xyz/itm/2eac1391-ada7-46eb-a736-74e4284080de/sold, https://alt.xyz/itm/3f3f541d-5170-4fef-b5d2-a3eec5ac21fa/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $400
-- **PSA 9**: 13 sales, newest 2026-12-05 at $136
-- **PSA 8**: 1 sale, newest 2026-10-20 at $145
-- **CGC 10**: 5 sales, newest 2026-11-09 at $250
+- **PSA 10**: 14 sales, newest 2026-12-21 at $400
+- **PSA 9**: 16 sales, newest 2026-12-22 at $108
+- **PSA 8**: 16 sales, newest 2026-11-26 at $120
+- **PSA 7**: 14 sales, newest 2026-11-23 at $85
+- **PSA 6**: 9 sales, newest 2026-12-06 at $51
+- **PSA 5**: 7 sales, newest 2026-02-14 at $41
+- **PSA 4**: 3 sales, newest 2026-12-24 at $75
+- **PSA 3**: 3 sales, newest 2026-10-30 at $60
+- **PSA 2**: 1 sale, newest 2026-11-27 at $40
+- **PSA 1**: 8 sales, newest 2026-10-26 at $92
+- **CGC 10**: 15 sales, newest 2026-11-09 at $250
+- **CGC 9.5**: 8 sales, newest 2026-02-17 at $112
+- **CGC 9**: 16 sales, newest 2026-12-15 at $100
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $79
+- **CGC 8**: 15 sales, newest 2026-11-04 at $77
+- **CGC 7**: 2 sales, newest 2025-07-13 at $96
+- **BGS 10**: 1 sale, newest 2024-10-13 at $250
+- **BGS 9.5**: 2 sales, newest 2023-06-30 at $50
+- **BGS 9**: 4 sales, newest 2024-06-23 at $23
+- **BGS 8.5**: 1 sale, newest 2026-10-14 at $100
+- **CGC 1.5**: 1 sale, newest 2026-04-26 at $41
+- **CGC 7.5**: 4 sales, newest 2026-11-20 at $106
+- **CGC Authentic**: 5 sales, newest 2026-12-13 at $79
+- **CGC Pristine 10**: 10 sales, newest 2026-12-10 at $548
+- **PSA 1.5**: 2 sales, newest 2026-09-13 at $77
+- **SGC 10**: 4 sales, newest 2025-11-19 at $389
+- **SGC 7**: 1 sale, newest 2025-07-17 at $50
+- **SGC 8**: 2 sales, newest 2024-01-02 at $7
+- **SGC 8.5**: 3 sales, newest 2024-07-28 at $6
+- **SGC 9**: 3 sales, newest 2026-09-19 at $3
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Power Partnership Tins Lucario/Melmetal Gx #SM192
 `lucario-melmetal-gx-star-power-partnership-tins-promo-sm192` · checked 2026-12-24 · https://alt.xyz/itm/65111877-3bc2-47be-850b-76238cc4db60/sold
@@ -134388,11 +134414,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-12-23 at $220
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Charizard/Reshiram Gx #20
-`charizard-reshiram-gx-unbroken-bonds-20` · checked 2026-12-24 · https://alt.xyz/itm/95a87d4f-e16f-46de-b627-a416a5587545/sold
+`charizard-reshiram-gx-unbroken-bonds-20` · checked 2026-12-25 · https://alt.xyz/itm/95a87d4f-e16f-46de-b627-a416a5587545/sold, https://alt.xyz/itm/494ad566-8575-47e8-a65b-819be1a3f693/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $223
-- **CGC 10**: 6 sales, newest 2026-11-23 at $135
-- **BGS 10**: 1 sale, newest 2026-10-26 at $900
+- **PSA 10**: 16 sales, newest 2026-12-24 at $230
+- **PSA 9**: 10 sales, newest 2026-12-22 at $75
+- **PSA 8**: 16 sales, newest 2026-12-18 at $66
+- **PSA 7**: 15 sales, newest 2026-12-20 at $44
+- **PSA 6**: 15 sales, newest 2026-09-13 at $38
+- **PSA 5**: 7 sales, newest 2026-04-06 at $31
+- **PSA 4**: 1 sale, newest 2022-04-17 at $18
+- **PSA 1**: 7 sales, newest 2026-12-08 at $82
+- **CGC 10**: 15 sales, newest 2026-12-09 at $104
+- **CGC 9.5**: 16 sales, newest 2026-04-15 at $76
+- **CGC 9**: 15 sales, newest 2026-12-20 at $60
+- **CGC 8.5**: 16 sales, newest 2026-12-16 at $40
+- **CGC 8**: 14 sales, newest 2026-12-12 at $30
+- **CGC 7**: 4 sales, newest 2026-04-26 at $31
+- **BGS 10**: 11 sales, newest 2026-10-26 at $900
+- **BGS 9.5**: 16 sales, newest 2026-09-23 at $93
+- **BGS 9**: 13 sales, newest 2026-10-10 at $61
+- **BGS 8.5**: 5 sales, newest 2026-10-02 at $60
+- **BGS 8**: 2 sales, newest 2026-10-02 at $46
+- **BGS 7**: 2 sales, newest 2022-01-26 at $17
+- **BGS 7.5**: 1 sale, newest 2024-01-21 at $18
+- **CGC 6.5**: 4 sales, newest 2026-12-20 at $37
+- **CGC 7.5**: 4 sales, newest 2026-05-23 at $30
+- **CGC Authentic**: 6 sales, newest 2026-12-13 at $46
+- **CGC Pristine 10**: 14 sales, newest 2026-12-18 at $250
+- **PSA 8.5**: 2 sales, newest 2023-04-04 at $40
+- **PSA Authentic**: 5 sales, newest 2026-07-05 at $310
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Cosmos 2021 Kanto 5 Tin Exclusive Holo Mewtwo #75
 `mewtwo-unbroken-bonds-cosmos-holo-75` · checked 2026-12-25 · https://alt.xyz/itm/141765a0-6de0-4b39-8dce-18f861ea56c3/sold, https://alt.xyz/itm/d3d8de79-4a6d-480d-a6d1-4537624d9763/sold

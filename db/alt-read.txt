@@ -14806,3 +14806,5 @@ reshiram-zekrom-gx-japanese-dream-league-64 | ONEREAD-DONE | 2026-12-25 | replac
 braixen-charizard-gx-tag-team-generations-premium-collection-sm230 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 164 from Alt; pop 37 grades
 celebi-japanese-promo-361 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades
 pikachu-indonesian-promo-172 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
+charizard-reshiram-gx-unbroken-bonds-20 | ONEREAD-DONE | 2026-12-25 | replaced 23 sales (last 12 months + Alt's span per grade) with 252 from Alt; pop 40 grades
+garchomp-giratina-gx-star-promo-sm193 | ONEREAD-DONE | 2026-12-25 | replaced 35 sales (last 12 months + Alt's span per grade) with 206 from Alt; pop 38 grades

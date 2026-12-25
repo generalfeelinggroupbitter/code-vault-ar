@@ -4180,3 +4180,7 @@ eevee-gx-star-promo-sm174 | PSA 9 | $7 | 2024-06-15 | Alt-reported eBay (auction
 arbok-hidden-fates-reverse-holo-27 | PSA 9 | $3 | 2022-10-10 | Alt-reported eBay (auction) | grade median $15 | OPEN
 james-jessie-hidden-fates-68 | PSA 6 | $3 | 2022-07-12 | Alt-reported eBay (auction) | grade median $18 | OPEN
 braixen-charizard-gx-tag-team-generations-premium-collection-sm230 | BGS 9.5 | $18 | 2023-04-09 | Alt-reported eBay (auction) | grade median $128 | OPEN
+garchomp-giratina-gx-star-promo-sm193 | SGC 9 | $3 | 2026-09-19 | Alt-reported eBay (best offer) | grade median $20 | OPEN
+garchomp-giratina-gx-star-promo-sm193 | CGC 9.5 | $14 | 2024-07-14 | Alt-reported eBay (auction) | grade median $74 | OPEN
+garchomp-giratina-gx-star-promo-sm193 | PSA 6 | $9 | 2024-04-24 | Alt-reported eBay (best offer) | grade median $75 | OPEN
+garchomp-giratina-gx-star-promo-sm193 | PSA 6 | $9 | 2024-04-24 | Alt-reported eBay (best offer) | grade median $75 | OPEN
