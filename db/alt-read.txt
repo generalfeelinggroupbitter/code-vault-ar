@@ -14407,3 +14407,5 @@ darkrai-gx-japanese-ultra-shiny-230 | ONEREAD-DONE | 2026-12-25 | replaced 3 sal
 victini-japanese-dragon-storm-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 13 grades
 rainbow-energy-celestial-storm-183 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades
 alolan-marowak-gx-japanese-promo-252 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
+mars-ultra-prism-154 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 25 grades
+magikarp-wailord-gx-japanese-tag-bolt-98 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 24 grades

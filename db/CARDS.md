@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595098 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595248 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126750,11 +126750,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-10 at $140
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Magikarp/Wailord Gx #098
-`magikarp-wailord-gx-japanese-tag-bolt-98` · checked 2026-12-24 · https://alt.xyz/itm/38e1f0fb-6211-4821-94b7-42885a86c688/sold
+`magikarp-wailord-gx-japanese-tag-bolt-98` · checked 2026-12-25 · https://alt.xyz/itm/38e1f0fb-6211-4821-94b7-42885a86c688/sold, https://alt.xyz/itm/db827341-c705-4761-ba30-6688b5947003/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-21 at $204
-- **PSA 9**: 4 sales, newest 2026-11-12 at $58
-- **CGC 10**: 1 sale, newest 2026-11-12 at $150
+- **PSA 10**: 16 sales, newest 2026-11-21 at $204
+- **PSA 9**: 16 sales, newest 2026-12-23 at $76
+- **PSA 8**: 8 sales, newest 2025-10-13 at $25
+- **PSA 6**: 1 sale, newest 2026-10-28 at $31
+- **CGC 10**: 16 sales, newest 2026-11-12 at $150
+- **CGC 9.5**: 1 sale, newest 2025-06-02 at $29
+- **CGC 9**: 6 sales, newest 2025-12-19 at $50
+- **CGC 8**: 2 sales, newest 2026-01-28 at $30
+- **BGS 10**: 4 sales, newest 2025-05-18 at $101
+- **BGS 9.5**: 4 sales, newest 2026-08-23 at $120
+- **BGS 9**: 1 sale, newest 2025-03-14 at $31
+- **CGC 6**: 1 sale, newest 2025-12-18 at $26
+- **CGC 7.5**: 1 sale, newest 2026-07-27 at $36
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $19
+- **CGC Pristine 10**: 13 sales, newest 2026-09-27 at $183
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Magikarp/Wailord Gx #111
 `magikarp-wailord-gx-japanese-tag-bolt-111` · checked 2026-12-25 · https://alt.xyz/itm/b24d44b3-3840-438f-80bc-fbdbd749b2f6/sold, https://alt.xyz/itm/02072569-9a60-455a-8548-255361966868/sold
@@ -127162,10 +127174,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-04-24 at $62
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Mars #154
-`mars-ultra-prism-154` · checked 2026-12-24 · https://alt.xyz/itm/0827d345-dd69-4397-ab58-8101ad45be2b/sold
+`mars-ultra-prism-154` · checked 2026-12-25 · https://alt.xyz/itm/0827d345-dd69-4397-ab58-8101ad45be2b/sold, https://alt.xyz/itm/fdf4df33-ab53-467d-9a2e-736fd0d06344/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $169
-- **PSA 9**: 6 sales, newest 2026-12-05 at $50
+- **PSA 10**: 14 sales, newest 2026-12-20 at $169
+- **PSA 9**: 16 sales, newest 2026-12-19 at $45
+- **PSA 8**: 16 sales, newest 2026-11-15 at $38
+- **PSA 7**: 4 sales, newest 2025-05-22 at $56
+- **PSA 6**: 2 sales, newest 2023-04-04 at $20
+- **CGC 10**: 8 sales, newest 2026-09-20 at $103
+- **CGC 9.5**: 3 sales, newest 2026-07-01 at $79
+- **CGC 9**: 3 sales, newest 2025-07-14 at $90
+- **CGC 8.5**: 3 sales, newest 2026-04-20 at $40
+- **CGC 8**: 1 sale, newest 2023-09-24 at $37
+- **BGS 9.5**: 2 sales, newest 2026-04-24 at $70
+- **BGS 9**: 1 sale, newest 2025-08-29 at $80
+- **BGS 8**: 1 sale, newest 2024-06-23 at $37
+- **BGS 7.5**: 2 sales, newest 2025-12-10 at $50
+- **CGC 6**: 1 sale, newest 2023-10-26 at $40
+- **CGC 6.5**: 1 sale, newest 2025-02-19 at $25
+- **CGC Authentic**: 1 sale, newest 2025-05-25 at $38
+- **CGC Pristine 10**: 2 sales, newest 2026-12-10 at $128
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Palkia Gx #101
 `palkia-gx-101` · checked 2026-12-25 · https://alt.xyz/itm/e0977d2f-2ed1-4c1d-a433-d1250358a096/sold, https://alt.xyz/itm/091ede9d-5112-44aa-845c-cf17536d6229/sold
