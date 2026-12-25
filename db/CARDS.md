@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 632876 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 632974 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131699,9 +131699,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-13 at $170
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Staff Nidoqueen #SM160
-`nidoqueen-star-promo-staff-prerelease-sm160` · checked 2026-12-24 · https://alt.xyz/itm/d9643004-a0f1-4d37-a316-2c9f260bb98a/sold
+`nidoqueen-star-promo-staff-prerelease-sm160` · checked 2026-12-25 · https://alt.xyz/itm/d9643004-a0f1-4d37-a316-2c9f260bb98a/sold, https://alt.xyz/itm/2b6818ec-4471-4c08-b8b1-cf2811bc2beb/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-19 at $325
+- **PSA 10**: 1 sale, newest 2021-07-29 at $355
+- **PSA 9**: 16 sales, newest 2026-12-19 at $325
+- **PSA 8**: 15 sales, newest 2026-05-14 at $55
+- **PSA 6**: 1 sale, newest 2026-08-10 at $54
+- **CGC 9**: 1 sale, newest 2026-10-13 at $100
+- **CGC 8.5**: 1 sale, newest 2025-09-14 at $75
 - **BGS 9**: 1 sale, newest 2026-11-15 at $223
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Staff Zapdos #SM159
@@ -134810,9 +134815,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-06-30 at $359
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Garchomp/Giratina Gx #225
-`garchomp-giratina-gx-japanese-tag-team-all-stars-225` · checked 2026-12-24 · https://alt.xyz/itm/fb07bcdd-632b-4b2e-aca7-7007d89709fb/sold
+`garchomp-giratina-gx-japanese-tag-team-all-stars-225` · checked 2026-12-25 · https://alt.xyz/itm/fb07bcdd-632b-4b2e-aca7-7007d89709fb/sold, https://alt.xyz/itm/705598a1-2381-4606-97ff-de1d27cf53b0/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $214
+- **PSA 10**: 16 sales, newest 2026-12-22 at $215
+- **PSA 9**: 15 sales, newest 2026-09-23 at $125
+- **PSA 8**: 5 sales, newest 2026-01-29 at $45
+- **PSA 7**: 3 sales, newest 2025-11-09 at $53
+- **PSA 6**: 2 sales, newest 2026-05-24 at $52
+- **PSA 3**: 1 sale, newest 2023-10-21 at $17
+- **CGC 10**: 6 sales, newest 2026-11-11 at $56
+- **CGC 9**: 1 sale, newest 2025-08-31 at $80
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $77
+- **BGS 10**: 5 sales, newest 2025-12-16 at $200
+- **BGS 9.5**: 12 sales, newest 2026-04-26 at $123
+- **BGS 9**: 3 sales, newest 2026-03-01 at $49
+- **CGC Pristine 10**: 14 sales, newest 2026-11-03 at $290
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Giratina #58
 `giratina-japanese-tag-team-gx-all-stars-58` · checked 2026-12-25 · https://alt.xyz/itm/315bd045-3dcc-4575-8ac7-6ee08a88cc7a/sold, https://alt.xyz/itm/918f9e0f-b88b-432d-a032-00a3a7b7618d/sold

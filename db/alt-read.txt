@@ -15007,3 +15007,5 @@ ampharos-gx-team-up-43 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 m
 zeraora-gx-2019-world-championships-deck-pikarom-judge-86 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 4 grades
 charmander-detective-pikachu-holo-4 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades
 glaceon-gx-japan-championships-2019-8-play-point-prize-269 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
+nidoqueen-star-promo-staff-prerelease-sm160 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 14 grades
+garchomp-giratina-gx-japanese-tag-team-all-stars-225 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 21 grades
