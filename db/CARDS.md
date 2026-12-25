@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 630370 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 630437 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130832,11 +130832,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-04-09 at $75
 
 ## 2019 Pokémon Sun & Moon Cosmic Eclipse Towering Heights Cracked Ice Holo Groudon #113
-`groudon-cosmic-eclipse-cracked-ice-holo-113` · checked 2026-12-24 · https://alt.xyz/itm/bbaccbeb-1a10-4435-a268-d2035191c541/sold
+`groudon-cosmic-eclipse-cracked-ice-holo-113` · checked 2026-12-25 · https://alt.xyz/itm/bbaccbeb-1a10-4435-a268-d2035191c541/sold, https://alt.xyz/itm/72e341d7-ce18-40c4-9af8-e7ee1d66342e/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-21 at $300
-- **PSA 8**: 1 sale, newest 2026-10-11 at $170
-- **CGC 10**: 1 sale, newest 2026-10-07 at $375
+- **PSA 10**: 11 sales, newest 2026-08-13 at $800
+- **PSA 9**: 15 sales, newest 2026-10-21 at $300
+- **PSA 8**: 2 sales, newest 2026-10-11 at $170
+- **PSA 7**: 1 sale, newest 2026-03-12 at $10
+- **PSA 5**: 1 sale, newest 2025-11-27 at $11
+- **CGC 10**: 3 sales, newest 2026-10-07 at $375
+- **CGC 9**: 4 sales, newest 2026-10-24 at $125
+- **CGC 8**: 1 sale, newest 2026-10-29 at $57
+- **CGC 7**: 1 sale, newest 2026-08-30 at $6
+- **CGC 6.5**: 1 sale, newest 2026-02-22 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-12-23 at $389
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds Blastoise-Gx Premium Collection Squirtle #33
 `squirtle-unbroken-bonds-33` · checked 2026-12-25 · https://alt.xyz/itm/31d94b09-9dd9-499f-82a9-e80e19118d8a/sold, https://alt.xyz/itm/362f0f4f-c016-4539-87ff-0832504aa077/sold, https://alt.xyz/itm/41fc2422-80e5-445a-9f76-4243aa829678/sold
@@ -137101,9 +137109,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-05-30 at $70
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Prerelease Staff Holo Coalossal #SWSH024
-`coalossal-sword-shield-star-promo-staff-prerelease-holo-swsh024` · checked 2026-12-24 · https://alt.xyz/itm/029cb54c-bfbe-49a0-bf1c-5595a1de0b60/sold
+`coalossal-sword-shield-star-promo-staff-prerelease-holo-swsh024` · checked 2026-12-25 · https://alt.xyz/itm/029cb54c-bfbe-49a0-bf1c-5595a1de0b60/sold, https://alt.xyz/itm/e00d328b-e5a1-40a9-9457-bc2856ec8d6c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $375
+- **PSA 10**: 15 sales, newest 2026-11-30 at $375
+- **PSA 9**: 13 sales, newest 2025-12-29 at $75
+- **PSA 8**: 4 sales, newest 2026-10-17 at $45
+- **CGC 9**: 2 sales, newest 2026-12-13 at $57
+- **BGS 9**: 1 sale, newest 2023-04-13 at $17
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Special Collection Mewtwo V-Union #SWSH160
 `mewtwo-v-union-sword-shield-star-special-collection-promo-swsh160` · checked 2026-12-24 · https://alt.xyz/itm/e97082e0-be4f-4b8e-8c99-39110402981e/sold

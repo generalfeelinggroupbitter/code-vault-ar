@@ -14973,3 +14973,5 @@ greens-exploration-japanese-full-metal-wall-61 | ONEREAD-DONE | 2026-12-25 | rep
 volcarona-gx-cosmic-eclipse-252 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 20 grades
 lucario-melmetal-gx-japanese-full-metal-wall-59 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
 vileplume-gx-cosmic-eclipse-250 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 26 grades
+groudon-cosmic-eclipse-cracked-ice-holo-113 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
+coalossal-sword-shield-star-promo-staff-prerelease-holo-swsh024 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
