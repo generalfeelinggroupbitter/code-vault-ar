@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 584036 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 584139 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122254,12 +122254,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-04-26 at $26
 
 ## 2018 Lost Thunder English Suicune Gx #220
-`suicune-gx-lost-thunder-220` · checked 2026-12-24 · https://alt.xyz/itm/d3be460a-89fc-4557-ac25-5ac0aa6ef04e/sold
+`suicune-gx-lost-thunder-220` · checked 2026-12-25 · https://alt.xyz/itm/d3be460a-89fc-4557-ac25-5ac0aa6ef04e/sold, https://alt.xyz/itm/17950e30-43ae-4fb5-b3b0-244fa06e0a80/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-18 at $990
-- **PSA 9**: 4 sales, newest 2026-11-28 at $250
-- **PSA 8**: 1 sale, newest 2026-10-30 at $185
-- **CGC 10**: 1 sale, newest 2026-10-09 at $331
+- **PSA 10**: 14 sales, newest 2026-11-18 at $990
+- **PSA 9**: 12 sales, newest 2026-11-28 at $250
+- **PSA 8**: 13 sales, newest 2026-10-30 at $185
+- **PSA 7**: 9 sales, newest 2026-08-31 at $70
+- **CGC 10**: 5 sales, newest 2026-10-09 at $331
+- **CGC 9**: 4 sales, newest 2026-06-21 at $76
+- **CGC 8.5**: 1 sale, newest 2026-04-10 at $80
+- **CGC 8**: 1 sale, newest 2025-02-06 at $40
+- **BGS 9.5**: 2 sales, newest 2026-08-06 at $370
+- **BGS 8**: 1 sale, newest 2023-03-21 at $50
+- **BGS 7.5**: 1 sale, newest 2024-01-03 at $55
+- **CGC 5.5**: 1 sale, newest 2025-12-28 at $42
+- **CGC 7.5**: 1 sale, newest 2023-09-01 at $54
+- **CGC Pristine 10**: 1 sale, newest 2026-12-02 at $397
+- **SGC 9**: 1 sale, newest 2022-08-12 at $39
 
 ## 2018 Lost Thunder English Tyranitar Gx #203
 `tyranitar-gx-lost-thunder-203` · checked 2026-12-24 · https://alt.xyz/itm/eba550a2-b1a3-42f5-8574-5e8025287195/sold
@@ -123839,14 +123850,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-09 at $108
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Lucario Gx #135
-`lucario-gx-forbidden-light-135` · checked 2026-12-24 · https://alt.xyz/itm/92a5be27-429c-4ad2-8d90-70d1b213694e/sold
+`lucario-gx-forbidden-light-135` · checked 2026-12-25 · https://alt.xyz/itm/92a5be27-429c-4ad2-8d90-70d1b213694e/sold, https://alt.xyz/itm/1a88f8a8-ef1b-4c77-8eee-1553596ce91d/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-10 at $940
-- **PSA 9**: 10 sales, newest 2026-11-30 at $255
-- **PSA 8**: 6 sales, newest 2026-11-24 at $95
-- **CGC 10**: 1 sale, newest 2026-10-13 at $561
-- **CGC 9.5**: 1 sale, newest 2026-12-20 at $160
-- **CGC 8**: 2 sales, newest 2026-11-10 at $88
+- **PSA 10**: 16 sales, newest 2026-12-10 at $940
+- **PSA 9**: 15 sales, newest 2026-11-30 at $255
+- **PSA 8**: 15 sales, newest 2026-11-24 at $95
+- **PSA 7**: 1 sale, newest 2026-05-01 at $40
+- **PSA 5**: 1 sale, newest 2024-12-26 at $21
+- **PSA 4**: 1 sale, newest 2026-12-10 at $47
+- **PSA 1**: 1 sale, newest 2026-08-23 at $66
+- **CGC 10**: 8 sales, newest 2026-10-13 at $561
+- **CGC 9.5**: 3 sales, newest 2026-12-20 at $160
+- **CGC 9**: 4 sales, newest 2026-07-06 at $145
+- **CGC 8.5**: 3 sales, newest 2026-01-18 at $79
+- **CGC 8**: 4 sales, newest 2026-11-10 at $88
+- **CGC 7**: 2 sales, newest 2026-02-09 at $36
+- **BGS 9.5**: 1 sale, newest 2025-12-31 at $200
+- **BGS 8**: 1 sale, newest 2025-09-14 at $50
+- **CGC 7.5**: 3 sales, newest 2026-09-07 at $50
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Palkia Gx #132
 `palkia-gx-forbidden-light-132` · checked 2026-12-24 · https://alt.xyz/itm/6ce8addc-8c9a-42f9-a306-e32116c267da/sold
