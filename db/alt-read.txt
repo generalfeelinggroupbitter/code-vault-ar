@@ -14824,3 +14824,5 @@ reshiram-zekrom-gx-cosmic-eclipse-157 | ONEREAD-DONE | 2026-12-25 | replaced 29 
 blastoise-piplup-gx-cosmic-eclipse-214 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 30 grades
 greninja-zoroark-gx-japanese-night-unison-59 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 21 grades
 jigglypuff-gx-mega-lopunny-japanese-alter-genesis-104 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 21 grades
+dedenne-gx-unbroken-bonds-219 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 23 grades
+celebi-venusaur-gx-team-up-182 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 28 grades

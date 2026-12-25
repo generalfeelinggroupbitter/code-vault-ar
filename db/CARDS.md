@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 620339 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 620445 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134399,11 +134399,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-20 at $8
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Celebi/Venusaur Gx #182
-`celebi-venusaur-gx-team-up-182` · checked 2026-12-24 · https://alt.xyz/itm/efd36dd2-4785-4c20-ac2d-5ff810823e8c/sold
+`celebi-venusaur-gx-team-up-182` · checked 2026-12-25 · https://alt.xyz/itm/efd36dd2-4785-4c20-ac2d-5ff810823e8c/sold, https://alt.xyz/itm/3b92f648-b363-4794-8735-fe7c9b176bd4/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-20 at $528
-- **PSA 9**: 2 sales, newest 2026-12-17 at $200
-- **CGC 10**: 2 sales, newest 2026-11-01 at $180
+- **PSA 10**: 15 sales, newest 2026-12-20 at $528
+- **PSA 9**: 13 sales, newest 2026-12-17 at $200
+- **PSA 8**: 15 sales, newest 2026-11-13 at $60
+- **PSA 7**: 1 sale, newest 2026-08-09 at $118
+- **PSA 6**: 1 sale, newest 2026-07-04 at $75
+- **CGC 10**: 6 sales, newest 2026-11-01 at $180
+- **CGC 9**: 4 sales, newest 2026-11-27 at $115
+- **CGC 8.5**: 1 sale, newest 2025-11-20 at $60
+- **CGC 8**: 1 sale, newest 2025-02-09 at $38
+- **BGS 9.5**: 2 sales, newest 2025-11-23 at $140
+- **BGS 9**: 1 sale, newest 2022-05-09 at $40
+- **BGS Black Label 10**: 1 sale, newest 2022-11-04 at $520
+- **CGC 6.5**: 1 sale, newest 2024-10-03 at $27
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $98
+- **SGC 10**: 1 sale, newest 2022-08-29 at $40
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Cobalion Gx #189
 `cobalion-gx-team-up-189` · checked 2026-12-24 · https://alt.xyz/itm/68dc7c66-22ec-4edd-ba9d-c4a1d9d001f3/sold
@@ -135000,9 +135012,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-05 at $196
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Dedenne Gx #219
-`dedenne-gx-unbroken-bonds-219` · checked 2026-12-24 · https://alt.xyz/itm/dbe8835d-a768-45b7-b5ba-918d06a3e750/sold
+`dedenne-gx-unbroken-bonds-219` · checked 2026-12-25 · https://alt.xyz/itm/dbe8835d-a768-45b7-b5ba-918d06a3e750/sold, https://alt.xyz/itm/90c0d3a5-3574-47ba-a788-4fc242e97b19/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $499
+- **PSA 10**: 14 sales, newest 2026-12-16 at $499
+- **PSA 9**: 16 sales, newest 2026-12-22 at $92
+- **PSA 8**: 13 sales, newest 2026-08-18 at $28
+- **PSA 7**: 4 sales, newest 2026-10-04 at $44
+- **PSA 6**: 1 sale, newest 2024-12-22 at $9
+- **CGC 9.5**: 2 sales, newest 2026-04-05 at $45
+- **CGC 9**: 5 sales, newest 2026-12-08 at $80
+- **CGC 8.5**: 3 sales, newest 2026-02-23 at $27
+- **CGC 8**: 1 sale, newest 2026-07-26 at $30
+- **BGS 9**: 2 sales, newest 2026-01-04 at $25
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Blastoise Gx #218
 `blastoise-gx-unbroken-bonds-218` · checked 2026-12-24 · https://alt.xyz/itm/7ea7cf86-7dac-4161-98af-9d228b04b298/sold
