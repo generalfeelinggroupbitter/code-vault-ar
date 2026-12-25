@@ -14505,3 +14505,4 @@ naganadel-gx-forbidden-light-56 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (
 lysandre-forbidden-light-110 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 18 grades
 scizor-gx-japanese-champion-road-41 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 15 grades
 zekrom-japanese-ultra-shiny-gx-holo-37 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 11 grades
+nita-japanese-ultra-shiny-gx-160 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades

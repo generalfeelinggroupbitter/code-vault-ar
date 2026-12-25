@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599341 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599381 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128188,9 +128188,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-11-03 at $149
 
 ## 2018 Pokémon Ultra Shiny Gx Japanese Nita #160
-`nita-japanese-ultra-shiny-gx-160` · checked 2026-12-24 · https://alt.xyz/itm/9346ddf4-0534-49ad-ba13-adeae9eb497c/sold
+`nita-japanese-ultra-shiny-gx-160` · checked 2026-12-25 · https://alt.xyz/itm/9346ddf4-0534-49ad-ba13-adeae9eb497c/sold, https://alt.xyz/itm/2418680c-44e7-4ac6-af20-31dd711dbb88/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $56
+- **PSA 10**: 16 sales, newest 2026-12-16 at $24
+- **PSA 9**: 16 sales, newest 2026-07-30 at $64
+- **PSA 8**: 2 sales, newest 2025-11-30 at $24
+- **PSA 7**: 1 sale, newest 2023-09-03 at $61
+- **CGC 10**: 5 sales, newest 2026-05-31 at $51
+- **BGS 10**: 1 sale, newest 2026-05-23 at $150
+- **BGS 9.5**: 1 sale, newest 2023-02-18 at $79
+- **BGS 9**: 1 sale, newest 2023-10-16 at $32
+- **CGC Pristine 10**: 2 sales, newest 2025-07-27 at $82
 
 ## 2018 Pokémon Ultra Shiny Gx Shaymin #6
 `shaymin-ultra-shiny-gx-6` · checked 2026-12-25 · https://alt.xyz/itm/f63ef072-ac4b-4e47-86c4-3b55c086be7a/sold, https://alt.xyz/itm/73dd6c60-1e99-402a-88ec-f1f7391371b5/sold
