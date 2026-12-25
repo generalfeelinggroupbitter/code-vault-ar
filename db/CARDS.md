@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597393 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597515 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122946,9 +122946,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-02-04 at $175
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Ultra Necrozma Gx #250
-`ultra-necrozma-gx-japanese-shiny-250` · checked 2026-12-24 · https://alt.xyz/itm/2664d9cc-9848-4b35-a8ac-d4526d6a41e0/sold
+`ultra-necrozma-gx-japanese-shiny-250` · checked 2026-12-25 · https://alt.xyz/itm/2664d9cc-9848-4b35-a8ac-d4526d6a41e0/sold, https://alt.xyz/itm/d3b70695-1977-4d78-b25a-86cab34d49bc/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $144
+- **PSA 10**: 16 sales, newest 2026-12-20 at $168
+- **PSA 9**: 13 sales, newest 2026-07-12 at $51
+- **CGC 10**: 3 sales, newest 2026-03-21 at $70
+- **CGC 9.5**: 1 sale, newest 2026-08-06 at $36
+- **CGC 9**: 3 sales, newest 2026-07-19 at $31
+- **CGC 8.5**: 2 sales, newest 2025-01-08 at $27
+- **BGS 10**: 1 sale, newest 2025-08-10 at $73
+- **BGS 9.5**: 1 sale, newest 2023-06-25 at $43
+- **CGC Pristine 10**: 4 sales, newest 2026-04-19 at $54
 
 ## 2018 Pokémon Gx Ultra Shiny Reverse Holo Alolan Marowak #40
 `alolan-marowak-gx-ultra-shiny-reverse-holo-40` · checked 2026-12-25 · https://alt.xyz/itm/767b4cde-037e-4996-b2ae-793c5391f920/sold, https://alt.xyz/itm/d2edfb94-9d76-47fd-9319-475bcbab60a0/sold
@@ -127129,11 +127137,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-17 at $60
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Sabrina's Suggestion #109
-`sabrinas-suggestion-japanese-tag-bolt-109` · checked 2026-12-24 · https://alt.xyz/itm/da58cf9b-605b-4617-a507-f3f37c5d5451/sold
+`sabrinas-suggestion-japanese-tag-bolt-109` · checked 2026-12-25 · https://alt.xyz/itm/da58cf9b-605b-4617-a507-f3f37c5d5451/sold, https://alt.xyz/itm/98bfaab0-8099-41b6-9191-8b165bf3c24a/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-22 at $125
-- **PSA 9**: 4 sales, newest 2026-12-09 at $121
-- **CGC 10**: 2 sales, newest 2026-11-23 at $115
+- **PSA 10**: 15 sales, newest 2026-12-22 at $125
+- **PSA 9**: 16 sales, newest 2026-12-09 at $121
+- **PSA 8**: 10 sales, newest 2025-11-20 at $78
+- **PSA 7**: 2 sales, newest 2023-11-12 at $56
+- **PSA 6**: 1 sale, newest 2025-03-05 at $50
+- **PSA 5**: 1 sale, newest 2024-12-30 at $43
+- **PSA 4**: 1 sale, newest 2022-08-08 at $21
+- **CGC 10**: 15 sales, newest 2026-11-23 at $115
+- **CGC 9**: 2 sales, newest 2026-09-21 at $69
+- **CGC 8.5**: 3 sales, newest 2026-03-18 at $69
+- **CGC 8**: 1 sale, newest 2025-11-09 at $49
+- **BGS 10**: 5 sales, newest 2025-12-08 at $174
+- **BGS 9.5**: 12 sales, newest 2025-12-21 at $62
+- **BGS 9**: 1 sale, newest 2021-10-22 at $51
+- **BGS 8.5**: 1 sale, newest 2023-09-07 at $76
+- **CGC 7.5**: 1 sale, newest 2024-07-30 at $48
+- **CGC Pristine 10**: 11 sales, newest 2026-12-23 at $250
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Squirtle #20
 `squirtle-japanese-tag-bolt-20` · checked 2026-12-24 · https://alt.xyz/itm/1ea18fe9-2164-47d6-b608-0ae2858f0124/sold

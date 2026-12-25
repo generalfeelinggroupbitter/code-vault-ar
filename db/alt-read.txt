@@ -14461,3 +14461,5 @@ alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-59 | ONEREAD-DON
 lance-dragon-majesty-holo-61 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 17 grades
 celebi-venusaur-gx-japanese-tag-bolt-96 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 20 grades
 lusamine-japanese-super-burst-impact-holo-92 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
+sabrinas-suggestion-japanese-tag-bolt-109 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 27 grades
+ultra-necrozma-gx-japanese-shiny-250 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 15 grades
