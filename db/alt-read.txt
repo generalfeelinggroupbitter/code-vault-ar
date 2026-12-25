@@ -14697,3 +14697,5 @@ eevee-gx-star-promo-sm175 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 1
 moltres-zapdos-articuno-gx-japanese-sky-legend-tag-team-60 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 27 grades
 mistys-favor-unified-minds-reverse-holo-202 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 15 grades
 eevee-unbroken-bonds-star-promo-holo-sm184 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 28 grades
+psyduck-slowpoke-gx-unified-minds-218 | ONEREAD-DONE | 2026-12-25 | replaced 50 sales (last 12 months + Alt's span per grade) with 137 from Alt; pop 33 grades
+pikachu-zekrom-gx-star-promo-sm168 | ONEREAD-DONE | 2026-12-25 | replaced 94 sales (last 12 months + Alt's span per grade) with 258 from Alt; pop 47 grades

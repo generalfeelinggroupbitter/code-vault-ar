@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 610043 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 610294 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131053,25 +131053,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-12-27 at $40
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Tag Team Tins Pikachu/Zekrom Gx #SM168
-`pikachu-zekrom-gx-star-promo-sm168` · checked 2026-12-24 · https://alt.xyz/itm/e1e4b0a7-dba2-4b49-8e29-24695e0c3a70/sold
+`pikachu-zekrom-gx-star-promo-sm168` · checked 2026-12-25 · https://alt.xyz/itm/e1e4b0a7-dba2-4b49-8e29-24695e0c3a70/sold, https://alt.xyz/itm/2e3a27ff-cbde-4af0-85eb-d36517935ef9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $1,299
-- **PSA 9**: 16 sales, newest 2026-12-22 at $193
-- **PSA 8**: 16 sales, newest 2026-12-20 at $175
-- **PSA 7**: 4 sales, newest 2026-12-21 at $133
-- **PSA 6**: 2 sales, newest 2026-12-06 at $136
-- **PSA 5**: 2 sales, newest 2026-11-04 at $136
-- **PSA 3**: 2 sales, newest 2026-12-03 at $215
-- **CGC 10**: 12 sales, newest 2026-12-17 at $321
-- **CGC 9.5**: 3 sales, newest 2026-12-17 at $250
-- **CGC 9**: 6 sales, newest 2026-12-20 at $239
-- **CGC 8.5**: 2 sales, newest 2026-11-29 at $153
-- **CGC 8**: 1 sale, newest 2026-11-02 at $170
-- **CGC 7**: 2 sales, newest 2026-12-20 at $145
-- **BGS 9.5**: 4 sales, newest 2026-12-07 at $350
-- **BGS 9**: 3 sales, newest 2026-11-15 at $207
-- **CGC 7.5**: 1 sale, newest 2026-11-22 at $134
-- **SGC 9.5**: 2 sales, newest 2026-12-14 at $227
+- **PSA 10**: 16 sales, newest 2026-12-22 at $1,450
+- **PSA 9**: 15 sales, newest 2026-12-22 at $193
+- **PSA 8**: 15 sales, newest 2026-12-20 at $175
+- **PSA 7**: 16 sales, newest 2026-12-21 at $133
+- **PSA 6**: 16 sales, newest 2026-12-06 at $136
+- **PSA 5**: 12 sales, newest 2026-11-04 at $136
+- **PSA 4**: 2 sales, newest 2025-09-10 at $90
+- **PSA 3**: 6 sales, newest 2026-12-03 at $215
+- **PSA 2**: 2 sales, newest 2026-07-21 at $90
+- **PSA 1**: 8 sales, newest 2026-11-24 at $120
+- **CGC 10**: 16 sales, newest 2026-12-17 at $321
+- **CGC 9.5**: 14 sales, newest 2026-12-17 at $250
+- **CGC 9**: 15 sales, newest 2026-12-20 at $239
+- **CGC 8.5**: 14 sales, newest 2026-11-29 at $153
+- **CGC 8**: 12 sales, newest 2026-11-02 at $170
+- **CGC 7**: 9 sales, newest 2026-12-20 at $145
+- **BGS 10**: 1 sale, newest 2026-02-15 at $1,500
+- **BGS 9.5**: 13 sales, newest 2026-12-07 at $350
+- **BGS 9**: 11 sales, newest 2026-11-15 at $350
+- **BGS 8.5**: 2 sales, newest 2024-03-06 at $33
+- **CGC 4**: 1 sale, newest 2026-12-03 at $75
+- **CGC 5.5**: 1 sale, newest 2024-07-22 at $13
+- **CGC 6**: 1 sale, newest 2023-09-08 at $21
+- **CGC 6.5**: 1 sale, newest 2025-09-28 at $132
+- **CGC 7.5**: 3 sales, newest 2026-11-22 at $134
+- **CGC Authentic**: 4 sales, newest 2026-12-13 at $186
+- **CGC Pristine 10**: 16 sales, newest 2026-11-19 at $1,000
+- **PSA 1.5**: 1 sale, newest 2026-03-14 at $148
+- **PSA 7.5**: 2 sales, newest 2026-08-12 at $250
+- **PSA Authentic**: 2 sales, newest 2024-02-27 at $46
+- **SGC 10**: 3 sales, newest 2023-06-24 at $140
+- **SGC 8**: 3 sales, newest 2026-01-11 at $85
+- **SGC 9**: 1 sale, newest 2023-11-10 at $25
+- **SGC 9.5**: 3 sales, newest 2026-12-14 at $227
+- **TAG 10**: 1 sale, newest 2026-11-05 at $1,145
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Team Up Prerelease Holo Charizard #SM158
 `charizard-star-promo-prerelease-holo-sm158` · checked 2026-12-25 · https://alt.xyz/itm/030770e6-2eaf-4fe1-9869-7df789a16330/sold, https://alt.xyz/itm/01fbdefe-e1b4-4252-9a4b-9057f8c0ea4c/sold
@@ -134353,17 +134371,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-08 at $133
 
 ## 2019 Pokémon Unified Minds Psyduck/Slowpoke Gx #218
-`psyduck-slowpoke-gx-unified-minds-218` · checked 2026-12-24 · https://alt.xyz/itm/241bc034-a37e-41e5-91d6-ba7e339a6e3d/sold
+`psyduck-slowpoke-gx-unified-minds-218` · checked 2026-12-25 · https://alt.xyz/itm/241bc034-a37e-41e5-91d6-ba7e339a6e3d/sold, https://alt.xyz/itm/745ce5c7-9e1f-406c-8231-8f45604fc8d4/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $1,825
 - **PSA 9**: 16 sales, newest 2026-12-23 at $485
-- **PSA 8**: 5 sales, newest 2026-11-30 at $360
-- **PSA 7**: 2 sales, newest 2026-12-18 at $500
-- **PSA 4**: 1 sale, newest 2026-12-15 at $233
-- **CGC 10**: 4 sales, newest 2026-11-14 at $740
-- **CGC 9**: 3 sales, newest 2026-12-14 at $400
-- **CGC 8.5**: 2 sales, newest 2026-11-06 at $350
-- **BGS 10**: 1 sale, newest 2026-11-29 at $2,578
+- **PSA 8**: 15 sales, newest 2026-11-30 at $398
+- **PSA 7**: 7 sales, newest 2026-12-18 at $500
+- **PSA 6**: 3 sales, newest 2026-02-12 at $225
+- **PSA 4**: 2 sales, newest 2026-12-15 at $233
+- **PSA 1**: 2 sales, newest 2026-04-18 at $200
+- **CGC 10**: 16 sales, newest 2026-11-14 at $740
+- **CGC 9.5**: 8 sales, newest 2026-09-12 at $523
+- **CGC 9**: 15 sales, newest 2026-12-14 at $400
+- **CGC 8.5**: 8 sales, newest 2026-11-06 at $350
+- **CGC 8**: 3 sales, newest 2025-10-12 at $222
+- **BGS 10**: 2 sales, newest 2026-11-29 at $2,578
+- **BGS 9.5**: 9 sales, newest 2026-06-08 at $625
+- **BGS 9**: 3 sales, newest 2026-08-12 at $566
+- **BGS 8.5**: 2 sales, newest 2026-12-23 at $445
+- **CGC 6.5**: 1 sale, newest 2025-07-27 at $168
+- **CGC Pristine 10**: 8 sales, newest 2026-10-19 at $2,000
+- **SGC 9.5**: 1 sale, newest 2023-03-19 at $75
 
 ## 2019 Pokémon Unified Minds Secret Rare Psyduck/Slowpoke Gx #239
 `psyduck-slowpoke-gx-unified-minds-239` · checked 2026-12-24 · https://alt.xyz/itm/38a00c87-0199-4950-b9db-e93b4ec93207/sold
