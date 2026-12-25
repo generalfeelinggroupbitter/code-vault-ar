@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598860 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598881 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123720,9 +123720,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-05-27 at $300
 
 ## 2018 Pokémon Sun and Moon Black Star Promos French Champions Festival #SM148
-`champions-festival-star-french-promo-sm148` · checked 2026-12-24 · https://alt.xyz/itm/34330bac-6cdc-46fe-9a4a-0cf0a09e68a3/sold
+`champions-festival-star-french-promo-sm148` · checked 2026-12-25 · https://alt.xyz/itm/34330bac-6cdc-46fe-9a4a-0cf0a09e68a3/sold, https://alt.xyz/itm/c32059f3-c2e7-405b-8410-f1208b9a4193/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-04 at $159
+- **PSA 10**: 1 sale, newest 2023-04-18 at $220
+- **PSA 9**: 9 sales, newest 2024-02-07 at $118
+- **PSA 8**: 8 sales, newest 2026-11-04 at $159
+- **PSA 7**: 2 sales, newest 2026-04-26 at $35
+- **CGC 9.5**: 1 sale, newest 2024-07-18 at $74
+- **CGC 9**: 1 sale, newest 2025-02-23 at $41
 - **CGC 8**: 1 sale, newest 2026-10-11 at $62
 
 ## 2018 Pokémon Sun and Moon Black Star Promos Legends of Johto Gx Premium Collection Holo Raikou Gx #SM121
