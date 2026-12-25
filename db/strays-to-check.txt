@@ -4013,3 +4013,21 @@ snorlax-unbroken-bonds-reverse-holo-158 | PSA 8 | $20 | 2024-12-14 | Alt-reporte
 snorlax-unbroken-bonds-reverse-holo-158 | PSA 10 | $30 | 2023-08-04 | Alt-reported eBay (auction) | grade median $130 | OPEN
 snorlax-unbroken-bonds-reverse-holo-158 | PSA 10 | $26 | 2022-03-15 | Alt-reported eBay (auction) | grade median $130 | OPEN
 eevee-gx-star-promo-sm233 | PSA 5 | $10 | 2024-03-06 | Alt-reported eBay (auction) | grade median $70 | OPEN
+gardevoir-sylveon-gx-unbroken-bonds-205 | PSA 7 | $103 | 2024-08-08 | Alt-reported eBay (auction) | grade median $488 | OPEN
+gardevoir-sylveon-gx-unbroken-bonds-205 | PSA 7 | $79 | 2024-05-19 | Alt-reported eBay (auction) | grade median $488 | OPEN
+gardevoir-sylveon-gx-unbroken-bonds-205 | CGC Pristine 10 | $305 | 2024-05-05 | Alt-reported eBay (auction) | grade median $1,862 | OPEN
+gardevoir-sylveon-gx-unbroken-bonds-205 | PSA 6 | $61 | 2023-12-21 | Alt-reported Goldin (auction) | grade median $420 | OPEN
+gardevoir-sylveon-gx-unbroken-bonds-205 | PSA 7 | $55 | 2022-04-07 | Alt-reported eBay (best offer) | grade median $488 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 8 | $70 | 2026-05-31 | Alt-reported eBay (best offer) | grade median $299 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 8 | $15 | 2026-04-29 | Alt-reported eBay (auction) | grade median $299 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 8 | $25 | 2026-04-12 | Alt-reported eBay (auction) | grade median $299 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 9 | $50 | 2026-03-27 | Alt-reported eBay (best offer) | grade median $225 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 8 | $13 | 2025-04-19 | Alt-reported eBay (auction) | grade median $299 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 10 | $80 | 2024-11-03 | Alt-reported eBay (best offer) | grade median $512 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 10 | $86 | 2024-04-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $512 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 8 | $5 | 2024-02-27 | Alt-reported eBay (best offer) | grade median $299 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 10 | $40 | 2023-05-21 | Alt-reported eBay (auction) | grade median $512 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 9 | $27 | 2023-03-03 | Alt-reported eBay (best offer) | grade median $225 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 9 | $10 | 2022-11-06 | Alt-reported eBay (auction) | grade median $225 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 9 | $10 | 2022-10-23 | Alt-reported eBay (auction) | grade median $225 | OPEN
+lugia-team-up-reverse-holo-131 | PSA 10 | $67 | 2022-06-14 | Alt-reported eBay (auction) | grade median $512 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 606319 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 606465 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132940,11 +132940,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-09 at $2,500
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Lugia #131
-`lugia-team-up-reverse-holo-131` · checked 2026-12-24 · https://alt.xyz/itm/a14dcd42-e046-4da5-a15e-5492c5cb09a6/sold
+`lugia-team-up-reverse-holo-131` · checked 2026-12-25 · https://alt.xyz/itm/a14dcd42-e046-4da5-a15e-5492c5cb09a6/sold, https://alt.xyz/itm/52a76b0a-7f03-4f1d-b9d4-cdf188fae1c1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $5,100
-- **PSA 9**: 7 sales, newest 2026-12-14 at $338
-- **PSA 8**: 6 sales, newest 2026-12-15 at $299
+- **PSA 10**: 16 sales, newest 2026-11-15 at $5,100
+- **PSA 9**: 15 sales, newest 2026-12-14 at $338
+- **PSA 8**: 11 sales, newest 2026-12-15 at $299
+- **PSA 7**: 2 sales, newest 2026-11-01 at $80
+- **PSA 6**: 1 sale, newest 2026-10-14 at $42
+- **CGC 10**: 7 sales, newest 2026-07-05 at $300
+- **CGC 8.5**: 5 sales, newest 2026-11-18 at $76
+- **BGS 9**: 1 sale, newest 2026-07-01 at $399
+- **CGC 6**: 2 sales, newest 2026-12-14 at $50
+- **SGC 8.5**: 1 sale, newest 2026-08-21 at $60
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Magikarp #29
 `magikarp-team-up-reverse-holo-29` · checked 2026-12-24 · https://alt.xyz/itm/42878130-442b-4d47-a435-00c0318026e1/sold
@@ -133126,19 +133133,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-11-04 at $135
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Gardevoir/Sylveon Gx #205
-`gardevoir-sylveon-gx-unbroken-bonds-205` · checked 2026-12-24 · https://alt.xyz/itm/0e76a667-7278-42aa-869a-3f3010d6bf3d/sold
+`gardevoir-sylveon-gx-unbroken-bonds-205` · checked 2026-12-25 · https://alt.xyz/itm/0e76a667-7278-42aa-869a-3f3010d6bf3d/sold, https://alt.xyz/itm/2b01a6da-eadc-4b39-9881-a805ad16a1ad/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $2,425
 - **PSA 9**: 16 sales, newest 2026-12-22 at $900
-- **PSA 8**: 7 sales, newest 2026-12-16 at $650
-- **PSA 7**: 2 sales, newest 2026-12-12 at $750
-- **PSA 6**: 1 sale, newest 2026-11-22 at $485
-- **PSA 4**: 1 sale, newest 2026-11-16 at $400
-- **CGC 10**: 1 sale, newest 2026-11-27 at $965
-- **CGC 9**: 3 sales, newest 2026-10-26 at $900
-- **CGC 8.5**: 2 sales, newest 2026-12-20 at $588
-- **CGC 8**: 1 sale, newest 2026-11-02 at $730
-- **BGS 9.5**: 1 sale, newest 2026-10-25 at $1,380
+- **PSA 8**: 14 sales, newest 2026-12-16 at $650
+- **PSA 7**: 12 sales, newest 2026-12-12 at $750
+- **PSA 6**: 6 sales, newest 2026-11-22 at $485
+- **PSA 4**: 2 sales, newest 2026-11-16 at $400
+- **PSA 2**: 1 sale, newest 2024-05-14 at $110
+- **PSA 1**: 1 sale, newest 2026-09-06 at $500
+- **CGC 10**: 14 sales, newest 2026-11-27 at $965
+- **CGC 9.5**: 3 sales, newest 2026-04-01 at $665
+- **CGC 9**: 10 sales, newest 2026-10-26 at $900
+- **CGC 8.5**: 10 sales, newest 2026-12-20 at $588
+- **CGC 8**: 2 sales, newest 2026-11-02 at $730
+- **BGS 10**: 2 sales, newest 2024-03-04 at $480
+- **BGS 9.5**: 11 sales, newest 2026-10-25 at $1,380
+- **BGS 9**: 10 sales, newest 2026-08-03 at $1,100
+- **BGS 8.5**: 2 sales, newest 2024-03-25 at $146
+- **BGS 8**: 2 sales, newest 2026-01-27 at $635
+- **BGS 7.5**: 1 sale, newest 2023-08-27 at $101
+- **CGC 6.5**: 1 sale, newest 2024-03-01 at $103
+- **CGC Authentic**: 4 sales, newest 2026-07-26 at $348
+- **CGC Pristine 10**: 10 sales, newest 2026-11-26 at $1,620
+- **SGC 10**: 1 sale, newest 2026-06-08 at $1,200
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Greninja/Zoroark Gx #107
 `greninja-zoroark-gx-unbroken-bonds-107` · checked 2026-12-24 · https://alt.xyz/itm/ad701322-b83b-4d17-a7bc-95d9dd5f8802/sold

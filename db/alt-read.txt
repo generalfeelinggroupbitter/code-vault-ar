@@ -14649,3 +14649,5 @@ eevee-gx-star-promo-sm233 | ONEREAD-DONE | 2026-12-25 | replaced 40 sales (last 
 charizard-star-promo-prerelease-holo-sm158 | ONEREAD-DONE | 2026-12-25 | replaced 39 sales (last 12 months + Alt's span per grade) with 178 from Alt; pop 30 grades
 pikachu-korean-dream-league-54 | ONEREAD-DONE | 2026-12-25 | replaced 13 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 26 grades
 pikachu-japanese-54 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 15 grades
+gardevoir-sylveon-gx-unbroken-bonds-205 | ONEREAD-DONE | 2026-12-25 | replaced 51 sales (last 12 months + Alt's span per grade) with 151 from Alt; pop 35 grades
+lugia-team-up-reverse-holo-131 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 18 grades
