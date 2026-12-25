@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 592804 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 592901 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126927,10 +126927,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-06 at $235
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Dawn Wings Necrozma Gx #161
-`dawn-wings-necrozma-gx-ultra-prism-161` · checked 2026-12-24 · https://alt.xyz/itm/b9f0f1e1-995c-4608-bd78-02ce51152af2/sold
+`dawn-wings-necrozma-gx-ultra-prism-161` · checked 2026-12-25 · https://alt.xyz/itm/b9f0f1e1-995c-4608-bd78-02ce51152af2/sold, https://alt.xyz/itm/6feee0c7-5ce9-4b68-af63-64b656687989/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $324
-- **PSA 9**: 1 sale, newest 2026-11-30 at $60
+- **PSA 10**: 16 sales, newest 2026-12-20 at $324
+- **PSA 9**: 11 sales, newest 2026-11-30 at $60
+- **PSA 8**: 16 sales, newest 2026-10-25 at $25
+- **CGC 10**: 6 sales, newest 2026-02-17 at $105
+- **CGC 9**: 1 sale, newest 2023-09-03 at $19
+- **CGC 7**: 1 sale, newest 2026-12-11 at $25
+- **BGS 9**: 1 sale, newest 2022-10-04 at $18
+- **CGC 6.5**: 1 sale, newest 2024-06-03 at $12
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $18
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Dialga Gx #164
 `dialga-gx-ultra-prism-164` · checked 2026-12-25 · https://alt.xyz/itm/11c96bbe-c244-4713-ac1b-1892600a7b36/sold, https://alt.xyz/itm/9a8bb727-2686-4310-a750-7f32a7b506ec/sold
@@ -127265,9 +127272,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2022-12-28 at $17
 
 ## 2018 Pokémon Ultra Shiny Gx Japanese Greninja Gx #216
-`greninja-gx-japanese-ultra-shiny-216` · checked 2026-12-24 · https://alt.xyz/itm/ea07a52a-5c21-422d-b91b-3261a4ae3ab7/sold
+`greninja-gx-japanese-ultra-shiny-216` · checked 2026-12-25 · https://alt.xyz/itm/ea07a52a-5c21-422d-b91b-3261a4ae3ab7/sold, https://alt.xyz/itm/54bcb709-5681-4aa2-990a-f74fd24e1ad2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $245
+- **PSA 10**: 15 sales, newest 2026-11-14 at $245
+- **PSA 9**: 16 sales, newest 2026-09-19 at $110
+- **PSA 8**: 15 sales, newest 2026-10-04 at $21
+- **PSA 7**: 2 sales, newest 2026-03-14 at $80
+- **PSA 6**: 1 sale, newest 2024-06-09 at $16
+- **PSA 4**: 1 sale, newest 2025-07-14 at $20
+- **CGC 10**: 1 sale, newest 2024-09-21 at $104
+- **CGC 9**: 3 sales, newest 2026-07-12 at $53
+- **BGS 9.5**: 1 sale, newest 2025-11-03 at $149
 
 ## 2018 Pokémon Ultra Shiny Gx Japanese Nita #160
 `nita-japanese-ultra-shiny-gx-160` · checked 2026-12-24 · https://alt.xyz/itm/9346ddf4-0534-49ad-ba13-adeae9eb497c/sold

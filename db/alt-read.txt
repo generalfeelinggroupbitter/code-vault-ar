@@ -14350,3 +14350,5 @@ brooklet-hill-japanese-tag-bolt-118 | ONEREAD-DONE | 2026-12-25 | replaced 2 sal
 greninja-gx-japanese-forbidden-light-103 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 16 grades
 pikachu-japanese-249 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 22 grades
 genesect-gx-lost-thunder-224 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
+dawn-wings-necrozma-gx-ultra-prism-161 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades
+greninja-gx-japanese-ultra-shiny-216 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
