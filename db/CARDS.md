@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601668 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601757 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124744,9 +124744,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-28 at $103
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Gardevoir #030
-`gardevoir-japanese-enhanced-expansion-pack-fairy-rise-30` · checked 2026-12-24 · https://alt.xyz/itm/3ce0d4dd-7e52-4c0b-97f8-01f628fabd62/sold
+`gardevoir-japanese-enhanced-expansion-pack-fairy-rise-30` · checked 2026-12-25 · https://alt.xyz/itm/3ce0d4dd-7e52-4c0b-97f8-01f628fabd62/sold, https://alt.xyz/itm/4ceaabb6-4d6f-4abe-94d5-04cf71dca9a1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $67
+- **PSA 10**: 15 sales, newest 2026-11-21 at $67
+- **PSA 9**: 5 sales, newest 2026-11-15 at $15
+- **PSA 8**: 3 sales, newest 2026-05-03 at $20
+- **CGC 10**: 13 sales, newest 2026-10-25 at $11
+- **CGC 9.5**: 4 sales, newest 2026-08-31 at $11
+- **CGC 9**: 2 sales, newest 2026-08-17 at $8
+- **CGC 8**: 2 sales, newest 2026-10-11 at $8
+- **CGC 7.5**: 1 sale, newest 2025-04-26 at $8
+- **CGC Pristine 10**: 13 sales, newest 2026-10-21 at $46
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Giratina #017
 `giratina-japanese-enhanced-expansion-pack-fairy-rise-17` · checked 2026-12-25 · https://alt.xyz/itm/0ee163a6-789a-46ca-91ab-4338ee478f54/sold, https://alt.xyz/itm/7c30b730-8198-44cd-8527-03e00123ebb3/sold
@@ -126473,9 +126481,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-03-19 at $450
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Starter Set Flareon #274SMP
-`flareon-japanese-promo-274` · checked 2026-12-24 · https://alt.xyz/itm/224749bf-1be8-4cfa-9517-24f4b771ea88/sold
+`flareon-japanese-promo-274` · checked 2026-12-25 · https://alt.xyz/itm/224749bf-1be8-4cfa-9517-24f4b771ea88/sold, https://alt.xyz/itm/692c58d2-79af-409f-852f-10013a77d819/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-23 at $100
+- **PSA 10**: 16 sales, newest 2026-12-23 at $100
+- **PSA 9**: 9 sales, newest 2026-06-27 at $40
+- **PSA 8**: 2 sales, newest 2025-11-28 at $15
+- **CGC 10**: 1 sale, newest 2026-02-14 at $9
+- **CGC 9.5**: 1 sale, newest 2025-06-22 at $8
+- **CGC 9**: 1 sale, newest 2025-02-02 at $7
+- **CGC 8.5**: 1 sale, newest 2026-06-29 at $8
+- **CGC 7.5**: 1 sale, newest 2026-07-26 at $6
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $31
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Team Rainbow Rocket's Ambition Campaign Pretend Boss Pikachu #191SMP
 `pretend-boss-pikachu-japanese-promo-191` · checked 2026-12-25 · https://alt.xyz/itm/919fc9d9-8737-47c9-86d5-043fa4fba4b8/sold, https://alt.xyz/itm/86a29cde-95a8-4980-9dac-a84ecbf59466/sold
