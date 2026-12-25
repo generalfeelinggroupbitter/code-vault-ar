@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 608199 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 608304 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132402,14 +132402,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-30 at $664
 
 ## 2019 Pokémon Sun and Moon Promo Together With the Wind Japanese Holo Pikachu #369
-`pikachu-japanese-together-with-wind-promo-holo-369` · checked 2026-12-24 · https://alt.xyz/itm/9b02e85c-aedf-4ea9-b1e4-807b44379162/sold
+`pikachu-japanese-together-with-wind-promo-holo-369` · checked 2026-12-25 · https://alt.xyz/itm/9b02e85c-aedf-4ea9-b1e4-807b44379162/sold, https://alt.xyz/itm/a395912b-e255-438b-824c-d4ccc11a122e/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-22 at $1,300
-- **PSA 9**: 3 sales, newest 2026-12-13 at $800
-- **PSA 8**: 2 sales, newest 2026-12-20 at $228
-- **PSA 5**: 1 sale, newest 2026-09-26 at $330
-- **CGC 9**: 1 sale, newest 2026-12-14 at $499
+- **PSA 10**: 16 sales, newest 2026-12-22 at $1,300
+- **PSA 9**: 16 sales, newest 2026-12-13 at $800
+- **PSA 8**: 11 sales, newest 2026-12-20 at $228
+- **PSA 7**: 13 sales, newest 2026-04-23 at $350
+- **PSA 6**: 8 sales, newest 2025-06-15 at $146
+- **PSA 5**: 6 sales, newest 2026-09-26 at $330
+- **PSA 4**: 1 sale, newest 2023-03-25 at $24
+- **CGC 10**: 4 sales, newest 2026-07-19 at $456
+- **CGC 9**: 3 sales, newest 2026-12-14 at $499
+- **CGC 8.5**: 1 sale, newest 2025-02-02 at $114
 - **CGC 8**: 1 sale, newest 2026-12-04 at $299
+- **BGS 10**: 1 sale, newest 2025-02-25 at $280
+- **BGS 9.5**: 1 sale, newest 2023-11-08 at $225
+- **BGS 9**: 3 sales, newest 2026-09-06 at $420
+- **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $1,140
+- **PSA Authentic**: 3 sales, newest 2025-08-27 at $344
 
 ## 2019 Pokémon Sun and Moon Promos Indonesian Tag Team Collection Set B Umbreon/Darkrai Gx #177SMP
 `umbreon-darkrai-gx-indonesian-promo-177` · checked 2026-12-24 · https://alt.xyz/itm/fc43958d-9e17-4260-83e7-23e04325533b/sold
@@ -133133,11 +133143,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-10 at $12
 
 ## 2019 Pokémon Sun and Moon Team Up Reverse Holo Squirtle #22
-`squirtle-team-up-reverse-holo-22` · checked 2026-12-24 · https://alt.xyz/itm/3bde650c-276b-489b-8c57-24864f486600/sold
+`squirtle-team-up-reverse-holo-22` · checked 2026-12-25 · https://alt.xyz/itm/3bde650c-276b-489b-8c57-24864f486600/sold, https://alt.xyz/itm/d4c9aa56-2e9d-457d-bfc5-98b2f8e688b0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $3,550
-- **PSA 9**: 1 sale, newest 2026-10-25 at $178
-- **CGC 10**: 1 sale, newest 2026-10-04 at $202
+- **PSA 10**: 11 sales, newest 2026-10-04 at $3,550
+- **PSA 9**: 12 sales, newest 2026-12-22 at $100
+- **PSA 8**: 6 sales, newest 2026-07-19 at $99
+- **PSA 7**: 1 sale, newest 2022-11-04 at $10
+- **CGC 10**: 3 sales, newest 2026-10-04 at $202
+- **CGC 9.5**: 1 sale, newest 2024-08-27 at $49
+- **CGC 9**: 1 sale, newest 2026-08-16 at $18
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $13
+- **BGS 9**: 1 sale, newest 2026-09-27 at $19
+- **CGC 7.5**: 1 sale, newest 2026-12-20 at $8
 
 ## 2019 Pokémon Sun and Moon Team Up Secret Rare Celebi/Venusaur Gx #182
 `celebi-venusaur-gx-team-up-182` · checked 2026-12-24 · https://alt.xyz/itm/efd36dd2-4785-4c20-ac2d-5ff810823e8c/sold

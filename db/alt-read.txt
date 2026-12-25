@@ -14671,3 +14671,5 @@ mimikyu-team-up-reverse-holo-112 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales 
 dusknoir-trevenant-gx-star-promo-sm217 | ONEREAD-DONE | 2026-12-25 | replaced 19 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 32 grades
 mewtwo-gx-japanese-promo-363 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades
 dragonite-unified-minds-cracked-ice-151 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 24 grades
+pikachu-japanese-together-with-wind-promo-holo-369 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 22 grades
+squirtle-team-up-reverse-holo-22 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
