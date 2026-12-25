@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602295 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602383 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122576,9 +122576,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-02-10 at $26
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Feraligatr/(Water - Lapras Gx) #026
-`feraligatr-water-lapras-gx-japanese-card-game-starter-decks-26` · checked 2026-12-24 · https://alt.xyz/itm/06aa7f2e-4555-493e-a5f5-4f962207e5a6/sold
+`feraligatr-water-lapras-gx-japanese-card-game-starter-decks-26` · checked 2026-12-25 · https://alt.xyz/itm/06aa7f2e-4555-493e-a5f5-4f962207e5a6/sold, https://alt.xyz/itm/0b4d5035-20fb-4465-86f3-d3661ba14bb6/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $85
+- **PSA 10**: 3 sales, newest 2026-12-20 at $85
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Mimikyu/(Psychic - Mewtwo Gx) #051
 `mimikyu-psychic-mewtwo-gx-japanese-card-game-starter-decks-51` · checked 2026-12-25 · https://alt.xyz/itm/048241df-6143-4ccd-bb61-e5139f1c78d0/sold, https://alt.xyz/itm/2933d107-833c-4a38-aad6-5c5ce64e6be8/sold
@@ -124730,10 +124730,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-03-01 at $10
 
 ## 2018 Pokémon Sun and Moon Eevee Gx Starter Set Japanese Flareon Gx #1
-`flareon-gx-japanese-eevee-starter-set-1` · checked 2026-12-24 · https://alt.xyz/itm/b5adaa7f-9b22-4964-8784-9be86bdaafd6/sold
+`flareon-gx-japanese-eevee-starter-set-1` · checked 2026-12-25 · https://alt.xyz/itm/b5adaa7f-9b22-4964-8784-9be86bdaafd6/sold, https://alt.xyz/itm/ea1e82dc-2ba9-4033-8b86-c3f6b564f2c8/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-19 at $50
-- **CGC 10**: 1 sale, newest 2026-10-19 at $71
+- **PSA 10**: 16 sales, newest 2026-12-19 at $50
+- **PSA 9**: 16 sales, newest 2026-11-15 at $26
+- **PSA 8**: 4 sales, newest 2026-10-29 at $30
+- **PSA 7**: 3 sales, newest 2026-02-16 at $13
+- **CGC 10**: 15 sales, newest 2026-11-23 at $16
+- **CGC 9.5**: 8 sales, newest 2026-10-25 at $10
+- **CGC 9**: 12 sales, newest 2026-09-27 at $20
+- **CGC 8.5**: 1 sale, newest 2025-10-05 at $13
+- **CGC 8**: 2 sales, newest 2025-09-06 at $16
+- **CGC 7**: 2 sales, newest 2025-10-05 at $11
+- **CGC 5.5**: 1 sale, newest 2026-04-01 at $5
+- **CGC 6.5**: 2 sales, newest 2024-02-12 at $13
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-17 at $40
 
 ## 2018 Pokémon Sun and Moon Eevee Gx Starter Set Japanese Jolteon Gx #13
 `jolteon-gx-japanese-eevee-starter-set-13` · checked 2026-12-24 · https://alt.xyz/itm/3bc3e8c6-360f-4807-9129-d56fb15b8f81/sold

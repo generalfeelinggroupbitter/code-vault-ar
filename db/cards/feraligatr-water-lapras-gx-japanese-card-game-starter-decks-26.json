@@ -24,14 +24,27 @@
    "g": "PSA 10",
    "usd": 71,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/06aa7f2e-4555-493e-a5f5-4f962207e5a6/sold"
+  "https://alt.xyz/itm/06aa7f2e-4555-493e-a5f5-4f962207e5a6/sold",
+  "https://alt.xyz/itm/0b4d5035-20fb-4465-86f3-d3661ba14bb6/sold"
  ],
  "note": "Era sweep 2018: new cards from Alt sold listings (90 days, $50+), queued for the Miner",
- "asOf": "2026-12-24"
+ "asOf": "2026-12-25",
+ "pop": [
+  [
+   "PSA 10",
+   6
+  ]
+ ]
 }

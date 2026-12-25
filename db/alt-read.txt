@@ -14580,3 +14580,5 @@ squirtle-japanese-tag-bolt-21 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (la
 vaporeon-gx-japanese-7 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 20 grades
 ralts-ultra-194 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 12 grades
 stevens-resolve-japanese-sky-splitting-charisma-102 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 15 grades
+feraligatr-water-lapras-gx-japanese-card-game-starter-decks-26 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 1 grades
+flareon-gx-japanese-eevee-starter-set-1 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 18 grades
