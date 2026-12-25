@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586335 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586433 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122188,10 +122188,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-05 at $130
 
 ## 2018 Forbidden Light English Ultra Necrozma Gx #140
-`ultra-necrozma-gx-forbidden-light-140` · checked 2026-12-24 · https://alt.xyz/itm/9009179f-fea1-4cd7-b153-e47b9642d3d3/sold
+`ultra-necrozma-gx-forbidden-light-140` · checked 2026-12-25 · https://alt.xyz/itm/9009179f-fea1-4cd7-b153-e47b9642d3d3/sold, https://alt.xyz/itm/50361123-d4d0-4ca8-ac16-1b6791e90a97/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $430
-- **PSA 9**: 1 sale, newest 2026-12-22 at $55
+- **PSA 10**: 15 sales, newest 2026-12-13 at $430
+- **PSA 9**: 15 sales, newest 2026-12-22 at $55
+- **PSA 8**: 12 sales, newest 2026-11-18 at $30
+- **PSA 7**: 2 sales, newest 2026-10-19 at $18
+- **PSA 6**: 1 sale, newest 2023-01-21 at $12
+- **PSA 5**: 1 sale, newest 2021-03-14 at $35
+- **CGC 10**: 2 sales, newest 2026-09-20 at $125
+- **CGC 9.5**: 1 sale, newest 2025-07-10 at $55
+- **CGC 9**: 3 sales, newest 2025-12-18 at $17
+- **CGC 8.5**: 5 sales, newest 2026-11-04 at $42
+- **BGS 9**: 1 sale, newest 2025-11-27 at $28
 
 ## 2018 Forbidden Light English Ultra Rare Holo Greninja Gx #24
 `greninja-gx-forbidden-light-holo-24` · checked 2026-12-24 · https://alt.xyz/itm/e35397d2-98f1-4c2f-add5-03bcdb046753/sold
@@ -124010,12 +124019,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-09 at $529
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Greninja Gx #133
-`greninja-gx-forbidden-light-133` · checked 2026-12-24 · https://alt.xyz/itm/1f727120-120b-4bb5-a35d-d673dbbc3a89/sold
+`greninja-gx-forbidden-light-133` · checked 2026-12-25 · https://alt.xyz/itm/1f727120-120b-4bb5-a35d-d673dbbc3a89/sold, https://alt.xyz/itm/cb8020c0-c84b-4ac8-bb93-e62bc262751c/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $760
-- **PSA 9**: 8 sales, newest 2026-12-14 at $225
-- **PSA 8**: 3 sales, newest 2026-12-06 at $150
-- **PSA 7**: 2 sales, newest 2026-12-09 at $108
+- **PSA 10**: 16 sales, newest 2026-12-13 at $760
+- **PSA 9**: 16 sales, newest 2026-12-14 at $225
+- **PSA 8**: 15 sales, newest 2026-12-06 at $150
+- **PSA 7**: 7 sales, newest 2026-12-09 at $108
+- **PSA 5**: 1 sale, newest 2026-11-27 at $30
+- **CGC 10**: 5 sales, newest 2026-03-13 at $98
+- **CGC 9.5**: 2 sales, newest 2024-03-17 at $49
+- **CGC 9**: 3 sales, newest 2026-03-16 at $125
+- **CGC 8.5**: 2 sales, newest 2025-12-10 at $60
+- **CGC 8**: 2 sales, newest 2026-03-29 at $74
+- **BGS 9**: 1 sale, newest 2022-11-30 at $137
+- **BGS 8**: 1 sale, newest 2025-09-28 at $42
+- **CGC 6.5**: 1 sale, newest 2026-08-07 at $60
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Secret Rare Lucario Gx #135
 `lucario-gx-forbidden-light-135` · checked 2026-12-25 · https://alt.xyz/itm/92a5be27-429c-4ad2-8d90-70d1b213694e/sold, https://alt.xyz/itm/1a88f8a8-ef1b-4c77-8eee-1553596ce91d/sold

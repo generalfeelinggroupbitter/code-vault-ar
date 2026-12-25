@@ -14203,3 +14203,5 @@ piplup-ultra-prism-cosmos-holo-32 | ONEREAD-DONE | 2026-12-25 | replaced 11 sale
 dialga-gx-ultra-prism-164 | ONEREAD-DONE | 2026-12-25 | replaced 27 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 29 grades
 alolan-ninetales-gx-lost-thunder-205 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
 leafeon-gx-ultra-prism-139 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 26 grades
+greninja-gx-forbidden-light-133 | ONEREAD-DONE | 2026-12-25 | replaced 25 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 29 grades
+ultra-necrozma-gx-forbidden-light-140 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 22 grades
