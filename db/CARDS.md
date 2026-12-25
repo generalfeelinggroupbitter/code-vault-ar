@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598661 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598665 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123219,9 +123219,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-24 at $200
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Ultra Force Empoleon #34
-`empoleon-japanese-strength-expansion-pack-ultra-force-34` · checked 2026-12-24 · https://alt.xyz/itm/e69642cd-13cd-432b-9e93-62728842d59e/sold
+`empoleon-japanese-strength-expansion-pack-ultra-force-34` · checked 2026-12-25 · https://alt.xyz/itm/e69642cd-13cd-432b-9e93-62728842d59e/sold, https://alt.xyz/itm/71b0cf4b-c808-42c3-9e9b-b9b36c1dd9da/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $160
+- **PSA 10**: 5 sales, newest 2026-11-16 at $160
+- **PSA 9**: 1 sale, newest 2026-03-11 at $19
 
 ## 2018 Pokémon Japanese Sun & Moon Strength Expansion Pack Ultra Force Full Art/Energy Recycler #61
 `full-art-energy-recycler-japanese-strength-expansion-pack-ultra-force-61` · checked 2026-12-24 · https://alt.xyz/itm/829ba734-1933-444f-9951-cc809ab6341a/sold
