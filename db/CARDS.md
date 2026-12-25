@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598397 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 598409 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127773,9 +127773,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-25 at $85
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx High Class Expansion Japanese Reverse Holo Blaziken #014
-`blaziken-japanese-ultra-shiny-gx-high-class-expansion-reverse-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/d23a939c-05b4-4cb5-b832-c0d6eee4fcc3/sold
+`blaziken-japanese-ultra-shiny-gx-high-class-expansion-reverse-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/d23a939c-05b4-4cb5-b832-c0d6eee4fcc3/sold, https://alt.xyz/itm/5a56aef5-9f64-4ec0-89d7-199ebad8f094/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $125
+- **PSA 10**: 16 sales, newest 2026-12-12 at $125
+- **PSA 9**: 1 sale, newest 2025-01-01 at $37
+- **PSA 8**: 1 sale, newest 2025-11-22 at $10
+- **PSA 7**: 1 sale, newest 2026-08-30 at $16
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Charmander #166
 `charmander-japanese-ultra-shiny-gx-166` · checked 2026-12-25 · https://alt.xyz/itm/2ed2540d-08d3-4227-8384-b21b4c98ba34/sold, https://alt.xyz/itm/09415ea1-db4d-4512-ac8c-3add8a6596a9/sold
