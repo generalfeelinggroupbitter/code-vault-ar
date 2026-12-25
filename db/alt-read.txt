@@ -15184,3 +15184,5 @@ charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | ONEREAD-DONE | 2026
 entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | ONEREAD-DONE | 2026-12-26 | replaced 6 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 35 grades
 gengar-bandai-carddass-vending-1996-green-prism | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 209 from Alt; pop 36 grades
 kyogre-japanese-shiny-star-v-amazing-rare-036 | ONEREAD-DONE | 2026-12-26 | replaced 8 sales (last 12 months + Alt's span per grade) with 151 from Alt; pop 30 grades
+moltres-bandai-carddass-vending-1996-red-prism | ONEREAD-DONE | 2026-12-26 | replaced 0 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 31 grades
+rayquaza-vmax-japanese-vmax-climax-csr-252 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 23 grades

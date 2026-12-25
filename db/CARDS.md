@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 645466 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 645778 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1325,9 +1325,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 3 sales, newest 2026-11-30 at $225
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Moltres
-`moltres-bandai-carddass-vending-1996-red-prism` · checked 2026-12-05 · -
+`moltres-bandai-carddass-vending-1996-red-prism` · checked 2026-12-26 · https://alt.xyz/itm/b8c69998-f205-496e-b938-1bd6656e33c1/sold
 
-- **PSA 9**: 1 sale, newest 2024-05-16 at $170
+- **PSA 10**: 16 sales, newest 2026-10-10 at $8,188
+- **PSA 9**: 17 sales, newest 2026-12-20 at $379
+- **PSA 8**: 16 sales, newest 2026-12-17 at $190
+- **PSA 7**: 14 sales, newest 2026-12-17 at $53
+- **PSA 6**: 16 sales, newest 2026-11-26 at $145
+- **PSA 5**: 11 sales, newest 2026-11-29 at $48
+- **PSA 4**: 2 sales, newest 2025-11-02 at $26
+- **PSA 3**: 1 sale, newest 2022-08-20 at $28
+- **CGC 10**: 15 sales, newest 2026-10-01 at $840
+- **CGC 9.5**: 1 sale, newest 2025-02-09 at $43
+- **CGC 9**: 12 sales, newest 2026-12-02 at $191
+- **CGC 8.5**: 3 sales, newest 2025-02-21 at $46
+- **CGC 8**: 10 sales, newest 2026-12-11 at $72
+- **CGC 7**: 3 sales, newest 2026-01-26 at $31
+- **BGS 9.5**: 1 sale, newest 2024-08-25 at $108
+- **BGS 9**: 4 sales, newest 2026-11-09 at $405
+- **BGS 8.5**: 4 sales, newest 2026-08-26 at $150
+- **CGC 3.5**: 1 sale, newest 2025-08-17 at $20
+- **CGC 6**: 2 sales, newest 2026-11-30 at $123
+- **CGC 6.5**: 1 sale, newest 2024-08-25 at $10
+- **CGC 7.5**: 6 sales, newest 2026-11-30 at $110
+- **CGC Pristine 10**: 3 sales, newest 2026-06-05 at $1,100
+- **SGC 6**: 1 sale, newest 2026-11-02 at $125
+- **SGC 9**: 1 sale, newest 2022-12-10 at $128
 
 ## 1996 Pokémon Japanese Base Set Alakazam #065 Holo
 `alakazam-japanese-base-set-65-holo` · checked 2026-12-16 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/be8d2aae-1bac-4331-8ddc-96d66d288687/external
@@ -141133,9 +141156,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2025-02-03 at $31
 
 ## 2021 Pokémon Japanese VMAX Climax Rayquaza VMAX #252/184 CSR
-`rayquaza-vmax-japanese-vmax-climax-csr-252` · checked 2026-12-07 · -
+`rayquaza-vmax-japanese-vmax-climax-csr-252` · checked 2026-12-26 · https://alt.xyz/itm/a0c0a9fd-ec6c-4278-b74b-423324f0bbbf/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-19 at $175
+- **PSA 10**: 25 sales, newest 2026-12-24 at $175
+- **PSA 9**: 16 sales, newest 2026-12-24 at $65
+- **PSA 8**: 15 sales, newest 2026-12-24 at $61
+- **PSA 7**: 5 sales, newest 2026-07-30 at $57
+- **PSA 6**: 5 sales, newest 2025-07-27 at $40
+- **PSA 4**: 1 sale, newest 2026-04-18 at $40
+- **CGC 10**: 15 sales, newest 2026-11-27 at $108
+- **CGC 9.5**: 12 sales, newest 2026-11-22 at $41
+- **CGC 9**: 9 sales, newest 2026-09-12 at $73
+- **CGC 8.5**: 4 sales, newest 2026-06-07 at $140
+- **CGC 8**: 2 sales, newest 2026-02-28 at $70
+- **CGC 7**: 1 sale, newest 2026-02-08 at $20
+- **BGS 10**: 3 sales, newest 2026-11-27 at $227
+- **BGS 9.5**: 16 sales, newest 2026-12-12 at $110
+- **BGS 9**: 13 sales, newest 2026-10-15 at $68
+- **CGC Authentic**: 1 sale, newest 2025-01-21 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-12-22 at $209
+- **SGC 10**: 3 sales, newest 2025-10-05 at $75
+- **SGC 9.5**: 1 sale, newest 2025-09-20 at $51
 
 ## 2021 Pokémon Japanese VMAX Climax Zekrom CHR #195/184
 `zekrom-chr-japanese-vmax-climax-195` · checked 2026-12-16 · https://alt.xyz/itm/880e74c5-fcdb-4e86-bf46-61a0ec91e7b8/sold
