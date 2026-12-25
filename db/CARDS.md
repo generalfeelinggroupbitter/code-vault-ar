@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585553 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585666 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123043,13 +123043,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2025-03-01 at $1,166
 
 ## 2018 Pokémon Sm Promo Staff Champions Festival #SM148
-`champions-festival-promo-staff-sm148` · checked 2026-12-24 · https://alt.xyz/itm/2f7e3fa8-6f9d-4054-8697-566e4f6e48b4/sold
+`champions-festival-promo-staff-sm148` · checked 2026-12-25 · https://alt.xyz/itm/2f7e3fa8-6f9d-4054-8697-566e4f6e48b4/sold, https://alt.xyz/itm/1fd1c293-9ecd-45f5-a6b3-4f72808cc8a1/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-06 at $650
-- **PSA 8**: 3 sales, newest 2026-12-11 at $700
-- **CGC 9**: 2 sales, newest 2026-12-13 at $616
-- **CGC 8.5**: 1 sale, newest 2026-12-21 at $305
+- **PSA 10**: 3 sales, newest 2025-08-28 at $1,606
+- **PSA 9**: 10 sales, newest 2026-10-06 at $650
+- **PSA 8**: 16 sales, newest 2026-12-11 at $700
+- **PSA 7**: 14 sales, newest 2026-07-09 at $580
+- **PSA 6**: 1 sale, newest 2021-08-22 at $223
+- **PSA 5**: 1 sale, newest 2023-10-26 at $220
+- **CGC 9**: 11 sales, newest 2026-12-13 at $616
+- **CGC 8.5**: 5 sales, newest 2026-12-21 at $305
 - **CGC 8**: 1 sale, newest 2026-11-28 at $325
+- **PSA 7.5**: 1 sale, newest 2026-07-26 at $300
 
 ## 2018 Pokémon Starter Set Japanese Eevee Gx #019
 `eevee-gx-japanese-starter-set-19` · checked 2026-12-24 · https://alt.xyz/itm/12e7215d-1a94-4e02-8e46-7b8ef8782ec7/sold
@@ -124600,16 +124605,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-15 at $357
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Tyranitar Gx #223
-`tyranitar-gx-lost-thunder-223` · checked 2026-12-24 · https://alt.xyz/itm/6c0ab55f-d70d-43d7-9a5a-355de06cc32a/sold
+`tyranitar-gx-lost-thunder-223` · checked 2026-12-25 · https://alt.xyz/itm/6c0ab55f-d70d-43d7-9a5a-355de06cc32a/sold, https://alt.xyz/itm/cb724c7f-0cd4-4c63-bd7f-3d1643b56f9c/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-24 at $1,000
-- **PSA 9**: 9 sales, newest 2026-12-12 at $168
-- **PSA 8**: 1 sale, newest 2026-10-08 at $140
-- **CGC 10**: 1 sale, newest 2026-10-11 at $375
-- **CGC 9**: 1 sale, newest 2026-12-12 at $101
-- **CGC 8.5**: 1 sale, newest 2026-12-20 at $110
-- **CGC 8**: 1 sale, newest 2026-11-03 at $110
+- **PSA 10**: 15 sales, newest 2026-11-24 at $1,000
+- **PSA 9**: 16 sales, newest 2026-12-23 at $130
+- **PSA 8**: 16 sales, newest 2026-10-08 at $140
+- **PSA 7**: 3 sales, newest 2024-07-31 at $25
+- **PSA 6**: 3 sales, newest 2026-12-20 at $41
+- **CGC 10**: 10 sales, newest 2026-10-11 at $375
+- **CGC 9.5**: 2 sales, newest 2026-06-09 at $180
+- **CGC 9**: 5 sales, newest 2026-12-12 at $101
+- **CGC 8.5**: 3 sales, newest 2026-12-20 at $110
+- **CGC 8**: 2 sales, newest 2026-11-03 at $110
 - **CGC 7**: 1 sale, newest 2026-11-30 at $80
+- **BGS 9.5**: 2 sales, newest 2026-07-21 at $255
+- **BGS 9**: 3 sales, newest 2026-07-12 at $102
+- **BGS 8.5**: 1 sale, newest 2023-06-03 at $36
+- **BGS 8**: 1 sale, newest 2026-08-09 at $79
+- **CGC 7.5**: 1 sale, newest 2026-03-15 at $71
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Virizion Gx #217
 `virizion-gx-lost-thunder-217` · checked 2026-12-24 · https://alt.xyz/itm/a9136fba-abd8-4ff9-b497-01749346d080/sold

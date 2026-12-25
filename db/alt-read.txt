@@ -14187,3 +14187,5 @@ celesteela-star-promo-staff-prerelease-sm131 | ONEREAD-DONE | 2026-12-25 | repla
 palkia-gx-forbidden-light-119 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
 palkia-gx-ultra-prism-147 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 22 grades
 altaria-dragon-majesty-holo-40 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+tyranitar-gx-lost-thunder-223 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 25 grades
+champions-festival-promo-staff-sm148 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 19 grades
