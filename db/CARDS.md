@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582633 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122855,11 +122855,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-08-02 at $21
 
 ## 2018 Pokémon Sm Black Star Promo Dragon Majesty Special Collection Salamence-Holo #SM140
-`salamence-holo-star-promo-holo-sm140` · checked 2026-12-24 · https://alt.xyz/itm/ce5ab0e6-e2f5-4b49-a43a-e7fea4839a92/sold
+`salamence-holo-star-promo-holo-sm140` · checked 2026-12-25 · https://alt.xyz/itm/ce5ab0e6-e2f5-4b49-a43a-e7fea4839a92/sold, https://alt.xyz/itm/499d42fe-644a-4ffb-8987-041feb2f2470/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $3,700
-- **PSA 9**: 1 sale, newest 2026-10-28 at $117
-- **PSA 8**: 1 sale, newest 2026-10-24 at $185
+- **PSA 10**: 8 sales, newest 2026-10-14 at $3,700
+- **PSA 9**: 8 sales, newest 2026-10-28 at $117
+- **PSA 8**: 5 sales, newest 2026-10-24 at $185
+- **CGC 9**: 3 sales, newest 2026-02-15 at $26
+- **CGC 8.5**: 2 sales, newest 2026-05-27 at $35
+- **CGC 6**: 1 sale, newest 2026-09-14 at $25
 
 ## 2018 Pokémon Sm Black Star Promo Dragon Majesty Special Collection-Jumbo Salamence Gx #SM139
 `salamence-gx-star-promo-sm139` · checked 2026-12-24 · https://alt.xyz/itm/824ef250-e543-4579-9496-4307f7b876b8/sold, https://alt.xyz/itm/97f66790-df26-48c6-8ffd-584727f1afde/sold
@@ -124630,10 +124633,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-24 at $640
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Team Rainbow Rocket's Ambition Pretend Boss Pikachu Team Plasma #195
-`pretend-boss-pikachu-team-plasma-japanese-promo-195` · checked 2026-12-24 · https://alt.xyz/itm/66d8046a-c5cc-4e29-8776-837d7f703e41/sold
+`pretend-boss-pikachu-team-plasma-japanese-promo-195` · checked 2026-12-25 · https://alt.xyz/itm/66d8046a-c5cc-4e29-8776-837d7f703e41/sold, https://alt.xyz/itm/aa5a3e82-2064-4538-ae36-22d1c4f81538/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-22 at $2,500
-- **PSA 9**: 1 sale, newest 2026-10-07 at $750
+- **PSA 10**: 15 sales, newest 2026-12-22 at $2,500
+- **PSA 9**: 16 sales, newest 2026-10-07 at $750
+- **PSA 8**: 9 sales, newest 2026-08-09 at $576
+- **PSA 7**: 5 sales, newest 2026-09-21 at $636
+- **PSA 6**: 7 sales, newest 2026-06-27 at $490
+- **PSA 5**: 2 sales, newest 2026-06-30 at $550
+- **CGC 10**: 3 sales, newest 2026-04-28 at $809
+- **CGC 9**: 2 sales, newest 2025-07-14 at $500
+- **CGC 8**: 1 sale, newest 2025-07-20 at $391
+- **BGS 9.5**: 2 sales, newest 2026-09-06 at $1,170
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $288
+- **SGC 10**: 1 sale, newest 2022-01-21 at $250
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Thunderclap Spark Booster Box Zekrom Gx #238
 `zekrom-gx-japanese-promo-238` · checked 2026-12-24 · https://alt.xyz/itm/2f004539-55fa-4c1b-9ebd-e675a18dbef9/sold
