@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 585666 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 585738 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123246,10 +123246,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-07 at $142
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Banette Gx #174
-`banette-gx-celestial-storm-174` · checked 2026-12-24 · https://alt.xyz/itm/d21667f4-2149-499c-9366-ebf0b895b588/sold
+`banette-gx-celestial-storm-174` · checked 2026-12-25 · https://alt.xyz/itm/d21667f4-2149-499c-9366-ebf0b895b588/sold, https://alt.xyz/itm/fe45f818-3e35-4a2e-82f2-e850f9e65204/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $425
-- **PSA 9**: 2 sales, newest 2026-11-30 at $150
+- **PSA 10**: 15 sales, newest 2026-12-16 at $425
+- **PSA 9**: 16 sales, newest 2026-11-30 at $150
+- **PSA 8**: 2 sales, newest 2023-09-03 at $11
+- **CGC 10**: 2 sales, newest 2026-05-31 at $43
+- **CGC 8**: 2 sales, newest 2026-09-13 at $28
+- **BGS 9**: 1 sale, newest 2024-09-22 at $8
+- **BGS 8.5**: 1 sale, newest 2021-05-31 at $44
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Banette Gx #66
 `banette-gx-celestial-storm-66` · checked 2026-12-24 · https://alt.xyz/itm/47444179-93ac-41f6-a612-782639699b92/sold
@@ -125958,13 +125963,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-11 at $76
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Glaceon Gx #159
-`glaceon-gx-ultra-prism-159` · checked 2026-12-24 · https://alt.xyz/itm/b9354b53-e1b8-4d4d-9774-124a5695525a/sold
+`glaceon-gx-ultra-prism-159` · checked 2026-12-25 · https://alt.xyz/itm/b9354b53-e1b8-4d4d-9774-124a5695525a/sold, https://alt.xyz/itm/2e43fab4-2802-4133-aa0e-7f56160d1f77/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $390
-- **PSA 9**: 8 sales, newest 2026-11-30 at $100
-- **PSA 8**: 5 sales, newest 2026-12-13 at $60
-- **PSA 7**: 1 sale, newest 2026-10-03 at $50
-- **CGC 10**: 2 sales, newest 2026-12-20 at $100
+- **PSA 10**: 15 sales, newest 2026-12-21 at $390
+- **PSA 9**: 16 sales, newest 2026-11-30 at $100
+- **PSA 8**: 15 sales, newest 2026-12-13 at $60
+- **PSA 7**: 3 sales, newest 2026-10-03 at $50
+- **PSA 6**: 2 sales, newest 2026-03-28 at $30
+- **PSA 5**: 1 sale, newest 2023-12-30 at $19
+- **PSA 4**: 1 sale, newest 2025-09-02 at $30
+- **PSA 2**: 1 sale, newest 2025-02-01 at $10
+- **CGC 10**: 6 sales, newest 2026-12-20 at $100
+- **CGC 9.5**: 2 sales, newest 2026-04-26 at $54
+- **CGC 9**: 3 sales, newest 2026-11-22 at $35
+- **CGC 8.5**: 1 sale, newest 2026-05-17 at $47
+- **CGC 8**: 2 sales, newest 2026-10-30 at $30
+- **BGS 9.5**: 2 sales, newest 2026-05-23 at $150
+- **CGC Pristine 10**: 2 sales, newest 2026-12-15 at $359
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Secret Rare Leafeon Gx #157
 `leafeon-gx-ultra-prism-157` · checked 2026-12-24 · https://alt.xyz/itm/58c63577-b8cd-48f4-a61c-809902da95a9/sold
