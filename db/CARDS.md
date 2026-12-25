@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 623932 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 624155 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131964,10 +131964,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-22 at $350
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Guzzlord/Naganadel Gx #224
-`guzzlord-naganadel-gx-cosmic-eclipse-224` · checked 2026-12-24 · https://alt.xyz/itm/8a7aff9f-9650-479d-afce-6f71d729fc6a/sold
+`guzzlord-naganadel-gx-cosmic-eclipse-224` · checked 2026-12-25 · https://alt.xyz/itm/8a7aff9f-9650-479d-afce-6f71d729fc6a/sold, https://alt.xyz/itm/6e8ffa00-b48b-47d1-8199-9fa0fca262e4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $380
-- **CGC 10**: 1 sale, newest 2026-10-18 at $203
+- **PSA 10**: 16 sales, newest 2026-12-24 at $575
+- **PSA 9**: 16 sales, newest 2026-12-22 at $128
+- **PSA 8**: 16 sales, newest 2026-12-05 at $73
+- **PSA 7**: 7 sales, newest 2026-11-29 at $69
+- **PSA 6**: 4 sales, newest 2026-02-01 at $66
+- **PSA 5**: 1 sale, newest 2026-08-15 at $30
+- **PSA 4**: 3 sales, newest 2026-06-29 at $40
+- **CGC 10**: 15 sales, newest 2026-11-29 at $81
+- **CGC 9.5**: 3 sales, newest 2026-10-23 at $88
+- **CGC 9**: 15 sales, newest 2026-12-11 at $90
+- **CGC 8.5**: 3 sales, newest 2026-07-19 at $74
+- **CGC 8**: 6 sales, newest 2026-08-16 at $79
+- **CGC 7**: 2 sales, newest 2026-09-15 at $37
+- **BGS 10**: 1 sale, newest 2026-08-22 at $826
+- **BGS 9.5**: 4 sales, newest 2026-04-26 at $160
+- **BGS 8.5**: 4 sales, newest 2026-05-17 at $73
+- **CGC 6.5**: 1 sale, newest 2025-02-21 at $26
+- **CGC Authentic**: 2 sales, newest 2025-05-04 at $37
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $550
+- **PSA 8.5**: 1 sale, newest 2026-09-23 at $88
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Jigglypuff Gx/Mega Lopunny #165
 `jigglypuff-gx-mega-lopunny-cosmic-eclipse-165` · checked 2026-12-24 · https://alt.xyz/itm/29c221d2-4073-4440-9022-5d1339b2653c/sold
@@ -133587,14 +133605,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-19 at $270
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Pokémon Center Midsummer Shining Grand Plan Booster Pack Playing In the Sea Pikachu #392
-`playing-in-the-sea-pikachu-japanese-promo-392` · checked 2026-12-24 · https://alt.xyz/itm/54decb69-a898-4549-ba68-dceabe7dcfae/sold
+`playing-in-the-sea-pikachu-japanese-promo-392` · checked 2026-12-25 · https://alt.xyz/itm/54decb69-a898-4549-ba68-dceabe7dcfae/sold, https://alt.xyz/itm/6dacd286-bcc8-4dd0-960d-67fb01e96adf/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-22 at $408
-- **PSA 9**: 16 sales, newest 2026-12-22 at $151
-- **PSA 8**: 2 sales, newest 2026-12-02 at $169
-- **PSA 7**: 2 sales, newest 2026-11-16 at $139
-- **CGC 10**: 3 sales, newest 2026-11-09 at $230
-- **CGC 9**: 1 sale, newest 2026-11-22 at $170
+- **PSA 9**: 14 sales, newest 2026-12-22 at $151
+- **PSA 8**: 15 sales, newest 2026-12-10 at $88
+- **PSA 7**: 15 sales, newest 2026-11-16 at $139
+- **PSA 6**: 2 sales, newest 2023-09-10 at $19
+- **PSA 5**: 3 sales, newest 2026-12-08 at $89
+- **PSA 4**: 1 sale, newest 2026-01-14 at $80
+- **PSA 1**: 1 sale, newest 2026-08-16 at $171
+- **CGC 10**: 15 sales, newest 2026-11-09 at $230
+- **CGC 9.5**: 14 sales, newest 2026-08-23 at $336
+- **CGC 9**: 13 sales, newest 2026-12-09 at $110
+- **CGC 8.5**: 10 sales, newest 2026-07-26 at $150
+- **CGC 8**: 2 sales, newest 2026-07-05 at $116
+- **CGC 7**: 1 sale, newest 2026-08-16 at $86
+- **BGS 10**: 3 sales, newest 2025-01-20 at $100
+- **BGS 9.5**: 10 sales, newest 2026-07-13 at $286
+- **BGS 9**: 3 sales, newest 2025-11-13 at $106
+- **CGC 6**: 1 sale, newest 2025-10-12 at $60
+- **CGC Authentic**: 3 sales, newest 2026-04-19 at $98
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $336
+- **SGC 10**: 1 sale, newest 2025-03-06 at $75
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Special Jumbo Card Pack Mewtwo Gx Version Detective Pikachu #339SMP
 `detective-pikachu-japanese-promo-339` · checked 2026-12-24 · https://alt.xyz/itm/52f80afa-eeaf-4d96-8d55-aa14e835433e/sold
