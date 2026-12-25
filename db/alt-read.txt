@@ -14925,3 +14925,5 @@ rayquaza-gx-hidden-fates-german-177 | ONEREAD-DONE | 2026-12-25 | replaced 2 sal
 garchomp-giratina-gx-unified-minds-146 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 30 grades
 venusaur-snivy-gx-cosmic-eclipse-249 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 29 grades
 psyduck-detective-pikachu-holo-7 | MACHINE-FAIL | 2026-12-25 | no exact match in Alt search; Alt showed: 2019 Pokemon Sun and Moon Black Star Promo Detective Pikachu On the Case Figure Collection Holo Psyduck #SM199
+hoopa-gx-team-up-166 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 17 grades
+espeon-deoxys-gx-world-championships-promo-72 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades

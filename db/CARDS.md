@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 627347 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 627405 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136956,9 +136956,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-20 at $408
 
 ## 2019 Pokémon World Championships Promo World Champ-Perfection Espeon & Deoxys Gx #72
-`espeon-deoxys-gx-world-championships-promo-72` · checked 2026-12-24 · https://alt.xyz/itm/0c7d54f3-964c-4672-9d1a-be05fe450795/sold
+`espeon-deoxys-gx-world-championships-promo-72` · checked 2026-12-25 · https://alt.xyz/itm/0c7d54f3-964c-4672-9d1a-be05fe450795/sold, https://alt.xyz/itm/7a7578ed-6daf-4fda-885b-a3ba13e672b9/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-23 at $275
+- **PSA 10**: 16 sales, newest 2026-12-23 at $275
+- **PSA 9**: 8 sales, newest 2026-12-06 at $41
+- **PSA 8**: 3 sales, newest 2026-04-09 at $41
+- **PSA 7**: 1 sale, newest 2026-10-04 at $43
+- **CGC 10**: 4 sales, newest 2026-12-06 at $74
+- **CGC 9.5**: 1 sale, newest 2026-08-21 at $109
+- **CGC 5.5**: 1 sale, newest 2026-03-15 at $19
+- **CGC 7.5**: 2 sales, newest 2026-12-02 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-04-05 at $143
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promo Extra Battle Day Cynthia #155SP
 `cynthia-japanese-sword-shield-promo-155` · checked 2026-12-24 · https://alt.xyz/itm/1e672e9c-ddfa-4458-b439-a936ab158633/sold
@@ -137072,9 +137080,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $135
 
 ## 2019 Team Up English Hoopa Gx #166
-`hoopa-gx-team-up-166` · checked 2026-12-24 · https://alt.xyz/itm/3e8b04dd-9a7f-4f84-a801-94371cd6a37e/sold
+`hoopa-gx-team-up-166` · checked 2026-12-25 · https://alt.xyz/itm/3e8b04dd-9a7f-4f84-a801-94371cd6a37e/sold, https://alt.xyz/itm/50a1493a-20ae-45b9-8566-08b050cacbdc/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-08 at $343
+- **PSA 10**: 16 sales, newest 2026-12-08 at $343
+- **PSA 9**: 15 sales, newest 2026-09-29 at $35
+- **PSA 8**: 4 sales, newest 2026-06-17 at $39
+- **CGC 10**: 4 sales, newest 2026-11-29 at $49
+- **CGC 9**: 1 sale, newest 2026-08-23 at $17
+- **CGC 8.5**: 1 sale, newest 2026-01-03 at $10
+- **CGC 8**: 1 sale, newest 2026-11-17 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-02-08 at $84
 
 ## 2019 Team Up English Hoopa Gx #96
 `hoopa-gx-team-up-96` · checked 2026-12-24 · https://alt.xyz/itm/f445946a-4406-4d0d-8b61-6487baef6c14/sold
