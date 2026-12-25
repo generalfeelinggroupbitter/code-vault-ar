@@ -14553,3 +14553,5 @@ full-art-energy-recycler-japanese-strength-expansion-pack-ultra-force-61 | ONERE
 blaziken-gx-japanese-sky-splitting-charisma-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 18 grades
 electrode-japanese-champion-road-holo-79 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 6 grades
 blastoise-japanese-tag-bolt-holo-23 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 21 grades
+buzzwole-ultra-62 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 6 grades
+eevee-gx-japanese-starter-set-18 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 13 grades

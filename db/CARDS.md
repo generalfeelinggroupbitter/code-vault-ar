@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601259 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601322 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123591,9 +123591,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-04-22 at $32
 
 ## 2018 Pokémon Sun & Moon Eevee Gx Starter Set Japanese Eevee Gx #18
-`eevee-gx-japanese-starter-set-18` · checked 2026-12-24 · https://alt.xyz/itm/0fbfbb5d-aab4-4dd0-bdc8-3d5b42838779/sold
+`eevee-gx-japanese-starter-set-18` · checked 2026-12-25 · https://alt.xyz/itm/0fbfbb5d-aab4-4dd0-bdc8-3d5b42838779/sold, https://alt.xyz/itm/f4226d20-6e7b-4855-97f8-cadf10fcbf02/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $55
+- **PSA 10**: 15 sales, newest 2026-12-20 at $55
+- **PSA 9**: 16 sales, newest 2026-12-10 at $14
+- **PSA 8**: 2 sales, newest 2022-07-27 at $15
+- **CGC 10**: 14 sales, newest 2026-12-23 at $36
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $10
+- **CGC 9**: 2 sales, newest 2026-10-27 at $14
+- **CGC 6**: 2 sales, newest 2026-04-21 at $7
+- **CGC Pristine 10**: 12 sales, newest 2026-09-15 at $53
 
 ## 2018 Pokémon Sun & Moon Forbidden Light Diancie #74
 `diancie-forbidden-light-74` · checked 2026-12-25 · https://alt.xyz/itm/f9f3b0ce-eb2e-4d6c-9ef2-425ee205ff36/sold, https://alt.xyz/itm/93668a0c-d029-4d84-9816-6ad188bb36b6/sold
@@ -128698,9 +128705,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-17 at $15
 
 ## 2018 Ultra Pokémon Gx Shiny Buzzwole #62
-`buzzwole-ultra-62` · checked 2026-12-24 · https://alt.xyz/itm/689700f2-61ce-4237-a05d-7309c678f81c/sold
+`buzzwole-ultra-62` · checked 2026-12-25 · https://alt.xyz/itm/689700f2-61ce-4237-a05d-7309c678f81c/sold, https://alt.xyz/itm/df650f05-885e-4810-96b9-19d76f0313ee/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $70
+- **PSA 10**: 3 sales, newest 2026-11-01 at $70
+- **CGC Pristine 10**: 1 sale, newest 2026-08-12 at $17
 
 ## 2018 Ultra Pokémon Gx Shiny Cubone #53
 `cubone-ultra-53` · checked 2026-12-25 · https://alt.xyz/itm/7187316c-cc1c-43be-8f29-789bda74a7bc/sold, https://alt.xyz/itm/c4b774d1-b724-42d2-8076-abd52c91c36a/sold
