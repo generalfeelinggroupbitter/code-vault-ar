@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 631570 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 631705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136896,9 +136896,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2026-05-10 at $19
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mega Sableye/Tyranitar Gx #126
-`mega-sableye-tyranitar-gx-unified-minds-126` · checked 2026-12-24 · https://alt.xyz/itm/d1857d07-cfaf-4e41-95b5-a73274578813/sold
+`mega-sableye-tyranitar-gx-unified-minds-126` · checked 2026-12-25 · https://alt.xyz/itm/d1857d07-cfaf-4e41-95b5-a73274578813/sold, https://alt.xyz/itm/0618a5d8-6b12-4306-87d2-e10bd8ac6ce6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $276
+- **PSA 10**: 14 sales, newest 2026-12-06 at $276
+- **PSA 9**: 13 sales, newest 2026-12-19 at $59
+- **PSA 8**: 16 sales, newest 2026-12-15 at $47
+- **PSA 7**: 6 sales, newest 2026-11-01 at $47
+- **PSA 6**: 5 sales, newest 2026-12-10 at $48
+- **PSA 5**: 1 sale, newest 2026-04-19 at $20
+- **PSA 4**: 1 sale, newest 2025-12-16 at $100
+- **PSA 1**: 2 sales, newest 2026-09-24 at $90
+- **CGC 10**: 16 sales, newest 2026-12-11 at $55
+- **CGC 9.5**: 8 sales, newest 2026-09-13 at $44
+- **CGC 9**: 16 sales, newest 2026-12-06 at $39
+- **CGC 8.5**: 5 sales, newest 2026-09-11 at $40
+- **CGC 8**: 4 sales, newest 2026-10-22 at $47
+- **CGC 7**: 1 sale, newest 2025-11-02 at $17
+- **BGS 9.5**: 7 sales, newest 2024-07-18 at $30
+- **BGS 9**: 4 sales, newest 2026-02-12 at $51
+- **CGC 7.5**: 1 sale, newest 2026-12-12 at $32
+- **CGC Authentic**: 1 sale, newest 2025-09-28 at $72
+- **CGC Pristine 10**: 6 sales, newest 2026-08-25 at $310
+- **SGC 10**: 2 sales, newest 2025-02-27 at $60
+- **SGC 9.5**: 1 sale, newest 2024-03-12 at $49
 
 ## 2019 Pokémon Sun and Moon Unified Minds Mega Sableye/Tyranitar Gx #225
 `mega-sableye-tyranitar-gx-unified-minds-225` · checked 2026-12-25 · https://alt.xyz/itm/6c5baf57-aa38-423f-a1bb-aefa4a225af3/sold, https://alt.xyz/itm/abf9221a-cfb0-4d83-a07d-44ce338c3e7c/sold
@@ -137832,9 +137852,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $58
 
 ## 2019 World Championship Decks English Pikarom Judge Haruki Miyamoto Alolan Raichu Gx #54
-`alolan-raichu-gx-world-championship-decks-54` · checked 2026-12-24 · https://alt.xyz/itm/63b8953c-5b52-4cfd-84e3-89861284fb2d/sold
+`alolan-raichu-gx-world-championship-decks-54` · checked 2026-12-25 · https://alt.xyz/itm/63b8953c-5b52-4cfd-84e3-89861284fb2d/sold, https://alt.xyz/itm/9f39f696-7891-469d-b460-c6a9678ef0e0/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-23 at $171
+- **PSA 10**: 16 sales, newest 2026-12-24 at $178
+- **PSA 9**: 7 sales, newest 2026-10-09 at $65
+- **PSA 8**: 2 sales, newest 2026-09-14 at $45
+- **PSA 7**: 2 sales, newest 2026-11-04 at $37
+- **PSA 5**: 2 sales, newest 2026-06-15 at $40
+- **CGC 10**: 3 sales, newest 2026-04-26 at $45
+- **CGC Authentic**: 1 sale, newest 2025-08-17 at $19
+- **CGC Pristine 10**: 1 sale, newest 2025-04-10 at $90
 
 ## 2020 Pokémon Japanese Shiny Star V Charizard V #307/190 SSR
 `charizard-v-japanese-shiny-star-v-ssr-307` · checked 2026-12-16 · https://alt.xyz/itm/30106b50-07cd-4c0c-8cf8-8aef11a8e88e/sold
