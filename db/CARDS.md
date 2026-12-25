@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 626079 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 626256 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135217,9 +135217,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $153
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Blastoise Gx #35
-`blastoise-gx-unbroken-bonds-35` · checked 2026-12-24 · https://alt.xyz/itm/042e87f2-ea3d-4521-9ee5-6104c369bdae/sold
+`blastoise-gx-unbroken-bonds-35` · checked 2026-12-25 · https://alt.xyz/itm/042e87f2-ea3d-4521-9ee5-6104c369bdae/sold, https://alt.xyz/itm/d795953e-0b56-4e83-98d0-62c033e4ce77/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $265
+- **PSA 9**: 16 sales, newest 2026-12-22 at $42
+- **PSA 8**: 15 sales, newest 2026-12-08 at $29
+- **PSA 7**: 9 sales, newest 2026-12-19 at $20
+- **PSA 6**: 1 sale, newest 2024-12-04 at $15
+- **PSA 5**: 1 sale, newest 2026-11-17 at $16
+- **PSA 1**: 1 sale, newest 2026-10-24 at $25
+- **CGC 10**: 16 sales, newest 2026-10-10 at $60
+- **CGC 9.5**: 2 sales, newest 2026-05-03 at $13
+- **CGC 9**: 13 sales, newest 2026-12-20 at $21
+- **CGC 8.5**: 6 sales, newest 2026-12-15 at $15
+- **CGC 8**: 3 sales, newest 2026-12-06 at $16
+- **BGS 10**: 5 sales, newest 2026-04-28 at $250
+- **BGS 9.5**: 2 sales, newest 2024-12-19 at $35
+- **BGS 9**: 2 sales, newest 2026-10-21 at $31
+- **BGS 8**: 1 sale, newest 2023-02-04 at $11
+- **CGC 5.5**: 1 sale, newest 2024-11-06 at $8
+- **CGC 6.5**: 1 sale, newest 2026-09-02 at $21
+- **CGC Authentic**: 1 sale, newest 2025-11-09 at $8
+- **CGC Pristine 10**: 10 sales, newest 2026-12-18 at $175
+- **PSA 8.5**: 1 sale, newest 2025-09-25 at $25
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Buzzwole/Pheromosa Gx #1
 `buzzwole-pheromosa-gx-unbroken-bonds-1` · checked 2026-12-24 · https://alt.xyz/itm/16b34800-fac7-43ad-8097-812f8ed47e54/sold
@@ -136856,11 +136876,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-11 at $133
 
 ## 2019 Tag Team Gx: Tag All Stars - Sm12a Japanese Darkrai/Umbreon Gx #215
-`darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-sm12a-215` · checked 2026-12-24 · https://alt.xyz/itm/e8ecad90-c77f-48ab-84d0-4bbfc05599eb/sold
+`darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-sm12a-215` · checked 2026-12-25 · https://alt.xyz/itm/e8ecad90-c77f-48ab-84d0-4bbfc05599eb/sold, https://alt.xyz/itm/3919e92d-17cf-42b6-bc96-a3b6b4f2615a/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-21 at $385
-- **PSA 9**: 2 sales, newest 2026-11-08 at $163
-- **CGC 10**: 1 sale, newest 2026-12-07 at $205
+- **PSA 9**: 16 sales, newest 2026-12-15 at $140
+- **PSA 8**: 7 sales, newest 2026-11-02 at $103
+- **PSA 7**: 1 sale, newest 2023-06-04 at $30
+- **PSA 5**: 1 sale, newest 2023-05-05 at $13
+- **CGC 10**: 15 sales, newest 2026-12-09 at $98
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $91
+- **CGC 9**: 3 sales, newest 2026-04-25 at $210
+- **CGC 7**: 1 sale, newest 2026-10-11 at $132
+- **BGS 10**: 7 sales, newest 2025-02-13 at $220
+- **BGS 9.5**: 5 sales, newest 2026-07-29 at $225
+- **BGS 8.5**: 1 sale, newest 2026-02-13 at $77
+- **BGS Black Label 10**: 2 sales, newest 2024-07-20 at $673
+- **CGC Pristine 10**: 13 sales, newest 2026-11-04 at $463
 
 ## 2019 Tag Team Gx: Tag All Stars - Sm12a Japanese Mina #198
 `mina-japanese-tag-team-gx-tag-all-stars-sm12a-198` · checked 2026-12-24 · https://alt.xyz/itm/3bec9cae-a8bb-44cb-8191-03d5bba74dff/sold
