@@ -3776,3 +3776,6 @@ mimikyu-gx-lost-thunder-206 | PSA 7 | $9 | 2024-11-01 | Alt-reported eBay (aucti
 mimikyu-gx-lost-thunder-206 | PSA 8 | $6 | 2024-09-11 | Alt-reported eBay (auction) | grade median $109 | OPEN
 groudon-celestial-storm-81 | PSA 9 | $16 | 2025-05-02 | Alt-reported eBay (auction) | grade median $72 | OPEN
 groudon-celestial-storm-81 | PSA 7 | $6 | 2024-09-10 | Alt-reported eBay (auction) | grade median $30 | OPEN
+xerneas-lost-thunder-holo-144 | PSA 7 | $3 | 2026-04-25 | Alt-reported eBay (auction) | grade median $16 | OPEN
+xerneas-lost-thunder-holo-144 | PSA 8 | $4 | 2025-11-16 | Alt-reported eBay (auction) | grade median $25 | OPEN
+xerneas-lost-thunder-holo-144 | PSA 7 | $2 | 2025-10-30 | Alt-reported eBay (best offer) | grade median $16 | OPEN

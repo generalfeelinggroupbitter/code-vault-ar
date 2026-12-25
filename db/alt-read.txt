@@ -14109,3 +14109,5 @@ kyogre-star-promo-staff-prerelease-holo-sm129 | ONEREAD-DONE | 2026-12-25 | repl
 umbreon-lost-thunder-cosmos-holo-120 | ONEREAD-DONE | 2026-12-25 | replaced 20 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 17 grades
 mimikyu-gx-lost-thunder-206 | ONEREAD-DONE | 2026-12-25 | replaced 29 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 26 grades
 groudon-celestial-storm-81 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 19 grades
+slowpoke-lost-thunder-reverse-holo-54 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 11 grades
+xerneas-lost-thunder-holo-144 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 21 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 581957 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582026 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122238,14 +122238,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 5 sales, newest 2026-11-29 at $174
 
 ## 2018 Lost Thunder English Holo Xerneas #144
-`xerneas-lost-thunder-holo-144` · checked 2026-12-24 · https://alt.xyz/itm/0e491716-cfcd-4ea7-873a-642800f7afaf/sold
+`xerneas-lost-thunder-holo-144` · checked 2026-12-25 · https://alt.xyz/itm/0e491716-cfcd-4ea7-873a-642800f7afaf/sold, https://alt.xyz/itm/24bb0704-d5c5-42a3-b358-386cdc34e03c/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-12 at $2,300
-- **PSA 9**: 2 sales, newest 2026-10-31 at $400
-- **PSA 8**: 2 sales, newest 2026-11-03 at $81
-- **PSA 7**: 1 sale, newest 2026-12-07 at $125
-- **CGC 9**: 1 sale, newest 2026-11-01 at $60
-- **CGC 8**: 1 sale, newest 2026-10-19 at $55
+- **PSA 10**: 15 sales, newest 2026-12-12 at $2,300
+- **PSA 9**: 16 sales, newest 2026-10-31 at $400
+- **PSA 8**: 15 sales, newest 2026-12-03 at $120
+- **PSA 7**: 4 sales, newest 2026-12-07 at $125
+- **PSA 6**: 2 sales, newest 2026-10-09 at $20
+- **CGC 10**: 3 sales, newest 2026-03-09 at $250
+- **CGC 9**: 10 sales, newest 2026-12-13 at $26
+- **CGC 8.5**: 2 sales, newest 2026-12-21 at $19
+- **CGC 8**: 3 sales, newest 2026-10-19 at $55
+- **BGS 9**: 1 sale, newest 2025-11-02 at $11
+- **CGC 7.5**: 1 sale, newest 2024-08-30 at $3
+- **CGC Pristine 10**: 1 sale, newest 2024-04-26 at $26
 
 ## 2018 Lost Thunder English Suicune Gx #220
 `suicune-gx-lost-thunder-220` · checked 2026-12-24 · https://alt.xyz/itm/d3be460a-89fc-4557-ac25-5ac0aa6ef04e/sold
@@ -124129,12 +124135,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-04 at $56
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Slowpoke #54
-`slowpoke-lost-thunder-reverse-holo-54` · checked 2026-12-24 · https://alt.xyz/itm/8270cedd-87e0-4289-b113-225084ea6074/sold
+`slowpoke-lost-thunder-reverse-holo-54` · checked 2026-12-25 · https://alt.xyz/itm/8270cedd-87e0-4289-b113-225084ea6074/sold, https://alt.xyz/itm/57372e22-816c-46bd-9d2e-f9469d7a424c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $5,000
-- **PSA 9**: 1 sale, newest 2026-10-25 at $385
-- **PSA 8**: 1 sale, newest 2026-12-19 at $274
-- **CGC 9**: 1 sale, newest 2026-11-16 at $150
+- **PSA 10**: 2 sales, newest 2026-10-05 at $5,000
+- **PSA 9**: 2 sales, newest 2026-10-25 at $385
+- **PSA 8**: 2 sales, newest 2026-12-19 at $274
+- **CGC 9**: 3 sales, newest 2026-12-13 at $40
+- **CGC 8.5**: 3 sales, newest 2026-12-20 at $17
 - **PSA 8.5**: 1 sale, newest 2026-10-21 at $138
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Reverse Holo Umbreon #120
