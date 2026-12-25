@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601892 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602019 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122975,9 +122975,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-05-02 at $11
 
 ## 2018 Pokémon Gx Ultra Shiny Greninja Gx #33
-`greninja-gx-ultra-shiny-33` · checked 2026-12-24 · https://alt.xyz/itm/f266df56-086b-4133-b919-f86c83cc2193/sold
+`greninja-gx-ultra-shiny-33` · checked 2026-12-25 · https://alt.xyz/itm/f266df56-086b-4133-b919-f86c83cc2193/sold, https://alt.xyz/itm/db12af0c-f592-472c-8df5-f143c028b93a/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-15 at $60
+- **PSA 10**: 15 sales, newest 2026-12-15 at $60
+- **PSA 9**: 16 sales, newest 2026-10-05 at $33
+- **PSA 8**: 6 sales, newest 2026-02-03 at $11
+- **PSA 6**: 1 sale, newest 2025-04-30 at $9
+- **CGC 10**: 16 sales, newest 2026-12-06 at $14
+- **CGC 9.5**: 7 sales, newest 2026-08-17 at $12
+- **CGC 9**: 16 sales, newest 2026-11-29 at $20
+- **CGC 8.5**: 1 sale, newest 2025-08-10 at $13
+- **CGC 8**: 3 sales, newest 2026-06-07 at $11
+- **BGS 10**: 1 sale, newest 2026-10-21 at $30
+- **BGS 9.5**: 2 sales, newest 2024-03-28 at $11
+- **CGC 4.5**: 2 sales, newest 2026-04-27 at $7
+- **CGC 5**: 1 sale, newest 2026-08-16 at $5
+- **CGC 6.5**: 2 sales, newest 2026-08-30 at $8
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $7
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $14
 
 ## 2018 Pokémon Gx Ultra Shiny Japanese Glaceon Gx #215
 `glaceon-gx-japanese-ultra-shiny-215` · checked 2026-12-25 · https://alt.xyz/itm/663211af-e169-4ec7-833b-e5a7d6970798/sold, https://alt.xyz/itm/96276c25-8f36-4df6-9865-0a8e2ba8c10d/sold
@@ -124250,9 +124265,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-06 at $77
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Salamence Gx #045
-`salamence-gx-japanese-champion-road-45` · checked 2026-12-24 · https://alt.xyz/itm/3dd37190-bd78-4213-aa21-e1c5430ec9c3/sold
+`salamence-gx-japanese-champion-road-45` · checked 2026-12-25 · https://alt.xyz/itm/3dd37190-bd78-4213-aa21-e1c5430ec9c3/sold, https://alt.xyz/itm/2b69ad4e-1c30-40d3-a3e9-701e824b5412/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $57
+- **PSA 10**: 15 sales, newest 2026-10-20 at $93
+- **PSA 9**: 2 sales, newest 2026-10-22 at $45
+- **PSA 5**: 2 sales, newest 2024-11-08 at $20
+- **CGC 10**: 4 sales, newest 2026-01-11 at $17
+- **CGC 9.5**: 1 sale, newest 2026-11-09 at $39
+- **CGC Pristine 10**: 9 sales, newest 2026-11-09 at $51
 
 ## 2018 Pokémon Sun and Moon Champion Road Japanese Salamence Gx #072
 `salamence-gx-japanese-champion-road-72` · checked 2026-12-25 · https://alt.xyz/itm/73ac9866-e3c4-4045-b264-0976db05f154/sold, https://alt.xyz/itm/be9c4250-cdf8-439b-94c3-f2ba23378962/sold
