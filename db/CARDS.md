@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 633318 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 633487 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129476,10 +129476,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-13 at $146
 
 ## 2019 Cosmic Eclipse English Character Rare Silvally Gx #227
-`silvally-gx-cosmic-eclipse-227` · checked 2026-12-24 · https://alt.xyz/itm/a50d9449-2d1d-4e84-8d2a-c9ab59455e56/sold
+`silvally-gx-cosmic-eclipse-227` · checked 2026-12-25 · https://alt.xyz/itm/a50d9449-2d1d-4e84-8d2a-c9ab59455e56/sold, https://alt.xyz/itm/52394a60-677d-4681-a104-a2bb96d0927c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $310
-- **CGC 10**: 1 sale, newest 2026-11-21 at $150
+- **PSA 10**: 14 sales, newest 2026-11-12 at $310
+- **PSA 9**: 16 sales, newest 2026-12-05 at $65
+- **PSA 8**: 13 sales, newest 2026-10-20 at $34
+- **PSA 7**: 2 sales, newest 2022-12-29 at $15
+- **PSA 6**: 1 sale, newest 2022-09-11 at $12
+- **CGC 10**: 9 sales, newest 2026-11-21 at $150
+- **CGC 9.5**: 1 sale, newest 2025-09-28 at $44
+- **CGC 9**: 4 sales, newest 2026-02-08 at $34
+- **CGC 8.5**: 3 sales, newest 2026-04-22 at $40
+- **CGC 8**: 1 sale, newest 2024-07-22 at $14
+- **BGS 9.5**: 2 sales, newest 2024-05-13 at $150
+- **BGS 8.5**: 1 sale, newest 2025-10-15 at $29
+- **CGC Authentic**: 1 sale, newest 2026-03-15 at $32
+- **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $239
 
 ## 2019 Cosmic Eclipse English Venusaur/Snivy Gx #249
 `venusaur-snivy-gx-cosmic-eclipse-249` · checked 2026-12-25 · https://alt.xyz/itm/1b9c5ad5-31f9-4fa5-8ec3-74196ebb46df/sold, https://alt.xyz/itm/abb33e28-b23a-4f01-95d1-c58fbff970db/sold
@@ -133213,10 +133225,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $145
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Detective Yoshida #25
-`detective-yoshida-japanese-pikachu-25` · checked 2026-12-24 · https://alt.xyz/itm/d4a470be-e062-469f-9837-02b7e022f513/sold
+`detective-yoshida-japanese-pikachu-25` · checked 2026-12-25 · https://alt.xyz/itm/d4a470be-e062-469f-9837-02b7e022f513/sold, https://alt.xyz/itm/ba7fc54e-0114-4bb9-b313-e05c20dfd67c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $195
-- **BGS 10**: 2 sales, newest 2026-12-06 at $228
+- **PSA 10**: 16 sales, newest 2026-12-24 at $151
+- **PSA 9**: 15 sales, newest 2026-12-24 at $45
+- **PSA 8**: 16 sales, newest 2026-12-21 at $28
+- **PSA 7**: 1 sale, newest 2025-07-01 at $21
+- **PSA 6**: 3 sales, newest 2026-09-20 at $33
+- **PSA 5**: 1 sale, newest 2026-07-10 at $55
+- **PSA 4**: 1 sale, newest 2024-07-18 at $8
+- **CGC 10**: 16 sales, newest 2026-12-20 at $25
+- **CGC 9.5**: 3 sales, newest 2026-01-04 at $38
+- **CGC 9**: 13 sales, newest 2026-12-20 at $24
+- **CGC 8.5**: 3 sales, newest 2026-12-20 at $13
+- **CGC 8**: 1 sale, newest 2026-01-31 at $45
+- **BGS 10**: 6 sales, newest 2026-12-06 at $228
+- **BGS 9.5**: 8 sales, newest 2026-11-08 at $84
+- **BGS 9**: 1 sale, newest 2024-09-08 at $8
+- **CGC 6.5**: 1 sale, newest 2026-12-20 at $11
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $24
+- **CGC Pristine 10**: 12 sales, newest 2026-11-04 at $178
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Reverse Holo Detective Pikachu #14
 `detective-pikachu-japanese-reverse-holo-14` · checked 2026-12-24 · https://alt.xyz/itm/4a9b9955-7f33-4da0-8f31-6bb4ae39d544/sold
