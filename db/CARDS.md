@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 640607 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 640695 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132179,9 +132179,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 2 sales, newest 2026-10-31 at $910
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Alolan Persian Gx #129
-`alolan-persian-gx-cosmic-eclipse-129` · checked 2026-12-24 · https://alt.xyz/itm/a3fbdc24-71d5-4850-a337-49612897506e/sold
+`alolan-persian-gx-cosmic-eclipse-129` · checked 2026-12-25 · https://alt.xyz/itm/a3fbdc24-71d5-4850-a337-49612897506e/sold, https://alt.xyz/itm/e63ae618-dccd-48ea-8705-6456c3d92cf3/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $200
+- **PSA 10**: 15 sales, newest 2026-11-17 at $200
+- **PSA 9**: 15 sales, newest 2026-06-24 at $19
+- **PSA 8**: 2 sales, newest 2026-06-14 at $9
+- **PSA 7**: 1 sale, newest 2022-02-15 at $11
+- **PSA 5**: 1 sale, newest 2022-06-30 at $3
+- **CGC 10**: 3 sales, newest 2025-06-08 at $12
+- **CGC 9.5**: 1 sale, newest 2025-07-10 at $17
+- **CGC 9**: 8 sales, newest 2026-08-05 at $14
+- **BGS 9.5**: 1 sale, newest 2026-11-30 at $5
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Arceus/Dialga/Palkia Gx #156
 `arceus-dialga-palkia-gx-cosmic-eclipse-156` · checked 2026-12-25 · https://alt.xyz/itm/0f2be952-9393-486d-b9cb-a3e36cfc7036/sold, https://alt.xyz/itm/404497c3-b187-49a1-b116-1f7fc6c87f2c/sold
@@ -138246,9 +138254,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-04 at $89
 
 ## 2019 Pokémon Sun and Moon Unified Minds Naganadel Gx #230
-`naganadel-gx-unified-minds-230` · checked 2026-12-24 · https://alt.xyz/itm/af0b89a7-3167-4b9c-9ba7-2bc864a4e5e6/sold
+`naganadel-gx-unified-minds-230` · checked 2026-12-25 · https://alt.xyz/itm/af0b89a7-3167-4b9c-9ba7-2bc864a4e5e6/sold, https://alt.xyz/itm/f952ccb0-c964-4842-b868-db76172d3e1a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $200
+- **PSA 10**: 16 sales, newest 2026-10-15 at $200
+- **PSA 9**: 16 sales, newest 2026-10-16 at $39
+- **PSA 8**: 5 sales, newest 2026-09-22 at $16
+- **PSA 7**: 2 sales, newest 2026-03-15 at $10
+- **CGC 9**: 2 sales, newest 2026-03-08 at $10
+- **CGC 8.5**: 2 sales, newest 2026-12-04 at $10
+- **BGS 9.5**: 1 sale, newest 2022-03-16 at $35
+- **CGC 7.5**: 1 sale, newest 2024-03-23 at $4
 
 ## 2019 Pokémon Sun and Moon Unified Minds Naganadel Gx #249
 `naganadel-gx-unified-minds-249` · checked 2026-12-25 · https://alt.xyz/itm/102affdb-184f-4abe-b854-a97105ef139f/sold, https://alt.xyz/itm/a3d39571-7094-4c0f-ad07-de480a7fef6a/sold

@@ -15116,3 +15116,5 @@ gyarados-gx-star-hidden-fates-tins-promo-sm212 | ONEREAD-DONE | 2026-12-25 | rep
 articuno-moltres-zapdos-gx-japanese-sky-legend-59 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 20 grades
 heatran-gx-2019-world-championships-deck-mind-blown-25 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
 gible-hidden-fates-holo-sv38 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 23 grades
+alolan-persian-gx-cosmic-eclipse-129 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 19 grades
+naganadel-gx-unified-minds-230 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 16 grades
