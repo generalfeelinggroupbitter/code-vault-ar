@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 639995 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 640180 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134553,10 +134553,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-10-26 at $199
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Latios Gx #034
-`latios-gx-japanese-miracle-twin-34` · checked 2026-12-24 · https://alt.xyz/itm/e82a901f-c536-4a26-b9b0-e28d881a16d7/sold
+`latios-gx-japanese-miracle-twin-34` · checked 2026-12-25 · https://alt.xyz/itm/e82a901f-c536-4a26-b9b0-e28d881a16d7/sold, https://alt.xyz/itm/74ebfc0f-b2fd-418c-bb04-289cf026b626/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $204
-- **PSA 9**: 1 sale, newest 2026-11-14 at $189
+- **PSA 10**: 16 sales, newest 2026-12-06 at $62
+- **PSA 9**: 15 sales, newest 2026-11-22 at $33
+- **PSA 8**: 1 sale, newest 2026-08-27 at $15
+- **CGC 10**: 16 sales, newest 2026-12-20 at $12
+- **CGC 9.5**: 10 sales, newest 2026-09-24 at $9
+- **CGC 9**: 15 sales, newest 2026-10-25 at $8
+- **CGC 8.5**: 5 sales, newest 2026-10-16 at $12
+- **CGC 8**: 2 sales, newest 2026-10-04 at $8
+- **BGS 9**: 1 sale, newest 2023-09-10 at $18
+- **CGC Authentic**: 16 sales, newest 2026-09-08 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $26
+- **PSA Authentic**: 1 sale, newest 2026-07-16 at $260
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Mew Gx/Mewtwo #97
 `mew-gx-mewtwo-japanese-miracle-twin-97` · checked 2026-12-25 · https://alt.xyz/itm/72f921a4-1411-4556-8425-2d39f5c7b543/sold, https://alt.xyz/itm/5ea4c5f0-39e5-4618-ae16-c5be1cdbe3f9/sold
@@ -135135,9 +135145,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-05-20 at $35
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Braixen Gx/Charizard #067
-`braixen-gx-charizard-japanese-remix-bout-67` · checked 2026-12-24 · https://alt.xyz/itm/8661b1e0-531a-4f38-ba02-1a265aa7164c/sold
+`braixen-gx-charizard-japanese-remix-bout-67` · checked 2026-12-25 · https://alt.xyz/itm/8661b1e0-531a-4f38-ba02-1a265aa7164c/sold, https://alt.xyz/itm/5fc3c61a-5b41-4653-b93d-e601585769ef/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-19 at $143
+- **PSA 10**: 15 sales, newest 2026-12-19 at $143
+- **PSA 9**: 16 sales, newest 2026-10-28 at $51
+- **PSA 8**: 6 sales, newest 2024-09-04 at $18
+- **PSA 7**: 1 sale, newest 2023-09-20 at $31
+- **CGC 10**: 13 sales, newest 2026-12-03 at $110
+- **CGC 9.5**: 3 sales, newest 2026-07-26 at $33
+- **CGC 9**: 4 sales, newest 2026-05-16 at $50
+- **CGC 8.5**: 2 sales, newest 2026-04-20 at $32
+- **CGC 8**: 1 sale, newest 2025-11-04 at $48
+- **BGS 9.5**: 5 sales, newest 2026-08-17 at $26
+- **BGS 9**: 4 sales, newest 2026-11-08 at $34
+- **CGC 6**: 1 sale, newest 2026-01-04 at $28
+- **CGC Pristine 10**: 12 sales, newest 2026-11-14 at $150
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Braixen/Charizard Gx #68
 `braixen-charizard-gx-japanese-remix-bout-68` · checked 2026-12-25 · https://alt.xyz/itm/59292c24-ef7e-447a-83d8-33a7aa38462d/sold, https://alt.xyz/itm/23d25f85-4b51-440b-804e-4eed3fd7024f/sold

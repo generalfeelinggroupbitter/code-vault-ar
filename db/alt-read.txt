@@ -15110,3 +15110,5 @@ greninja-zoroark-gx-night-unison-58 | ONEREAD-DONE | 2026-12-25 | replaced 2 sal
 articuno-moltres-zapdos-gx-hidden-fates-69 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 239 from Alt; pop 39 grades
 braixen-charizard-gx-japanese-remix-bout-75 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 23 grades
 m-rayquaza-ex-japanese-extra-regulation-box-20 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 13 grades
+braixen-gx-charizard-japanese-remix-bout-67 | ONEREAD-DONE | 2026-12-25 | replaced 10 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 21 grades
+latios-gx-japanese-miracle-twin-34 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 23 grades
