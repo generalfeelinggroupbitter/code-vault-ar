@@ -14937,3 +14937,5 @@ psyduck-slowpoke-gx-japanese-miracle-twin-sm11-107 | ONEREAD-DONE | 2026-12-25 |
 ditto-detective-pikachu-holo-17 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
 charizard-reshiram-gx-japanese-tag-team-all-stars-220 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 28 grades
 articuno-moltres-zapdos-gx-japanese-tag-team-tag-all-stars-226 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 24 grades
+heatran-gx-unified-minds-216 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 16 grades
+alolan-muk-gx-muk-unbroken-bonds-220 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 23 grades

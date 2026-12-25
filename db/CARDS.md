@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628086 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628182 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135385,9 +135385,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-05-11 at $39
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk Gx/Muk #220
-`alolan-muk-gx-muk-unbroken-bonds-220` · checked 2026-12-24 · https://alt.xyz/itm/8f49df07-b3b1-4414-88c3-f80df1b63709/sold
+`alolan-muk-gx-muk-unbroken-bonds-220` · checked 2026-12-25 · https://alt.xyz/itm/8f49df07-b3b1-4414-88c3-f80df1b63709/sold, https://alt.xyz/itm/b236b57c-0289-473e-b505-2bf383f89dc9/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-17 at $375
+- **PSA 10**: 16 sales, newest 2026-12-24 at $300
+- **PSA 9**: 15 sales, newest 2026-12-18 at $45
+- **PSA 8**: 14 sales, newest 2026-11-08 at $39
+- **CGC 10**: 7 sales, newest 2026-10-06 at $92
+- **CGC 9.5**: 4 sales, newest 2026-06-09 at $35
+- **CGC 9**: 4 sales, newest 2026-02-16 at $13
+- **BGS 9.5**: 2 sales, newest 2023-04-06 at $26
+- **BGS 9**: 1 sale, newest 2022-06-14 at $23
+- **CGC 6.5**: 1 sale, newest 2024-11-28 at $15
+- **CGC 7.5**: 1 sale, newest 2026-06-25 at $25
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Alolan Muk/Muk Gx #196
 `alolan-muk-muk-gx-unbroken-bonds-196` · checked 2026-12-25 · https://alt.xyz/itm/641a5a65-acbb-47cf-a327-eec65cebd7f7/sold, https://alt.xyz/itm/940007d0-8c24-402d-ac9e-bf1f63d247f6/sold
@@ -136302,9 +136311,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-01-07 at $30
 
 ## 2019 Pokémon Sun and Moon Unified Minds Heatran Gx #216
-`heatran-gx-unified-minds-216` · checked 2026-12-24 · https://alt.xyz/itm/e3cec775-0a7d-4208-917e-094c74156204/sold
+`heatran-gx-unified-minds-216` · checked 2026-12-25 · https://alt.xyz/itm/e3cec775-0a7d-4208-917e-094c74156204/sold, https://alt.xyz/itm/658e580a-b3e3-4a6b-8584-c9ce2803dc6b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-23 at $375
+- **PSA 10**: 16 sales, newest 2026-12-23 at $375
+- **PSA 9**: 15 sales, newest 2026-10-11 at $40
+- **PSA 8**: 4 sales, newest 2026-06-09 at $20
+- **PSA 7**: 1 sale, newest 2026-06-14 at $8
+- **CGC 9**: 3 sales, newest 2026-05-14 at $14
+- **CGC 8.5**: 3 sales, newest 2026-12-16 at $10
+- **BGS 9.5**: 1 sale, newest 2022-08-28 at $18
 
 ## 2019 Pokémon Sun and Moon Unified Minds Holo Giratina #86
 `giratina-unified-minds-holo-86` · checked 2026-12-25 · https://alt.xyz/itm/1c779d76-65f1-4d7e-bdba-9c4c30bf9445/sold, https://alt.xyz/itm/a6b8d669-6778-44d4-9d6a-3c71eb31b274/sold
