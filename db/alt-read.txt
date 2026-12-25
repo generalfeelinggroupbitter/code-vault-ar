@@ -14465,3 +14465,5 @@ sabrinas-suggestion-japanese-tag-bolt-109 | ONEREAD-DONE | 2026-12-25 | replaced
 ultra-necrozma-gx-japanese-shiny-250 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 15 grades
 tyranitar-celestial-storm-holo-87 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 17 grades
 bulbasaur-ultra-1 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 12 grades
+moltres-japanese-tag-bolt-holo-18 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 16 grades
+sableye-ultra-67 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades

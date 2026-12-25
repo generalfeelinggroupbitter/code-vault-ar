@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 597603 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 597669 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -126897,10 +126897,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-26 at $42
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Holo Moltres #018
-`moltres-japanese-tag-bolt-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/2dca5842-264a-4a21-a57d-b7805d9b35a5/sold
+`moltres-japanese-tag-bolt-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/2dca5842-264a-4a21-a57d-b7805d9b35a5/sold, https://alt.xyz/itm/e505c3c8-764b-45d6-9304-d364496e64cf/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $187
-- **CGC 10**: 1 sale, newest 2026-11-18 at $63
+- **PSA 10**: 13 sales, newest 2026-12-09 at $187
+- **PSA 9**: 6 sales, newest 2026-11-01 at $24
+- **PSA 8**: 1 sale, newest 2025-10-25 at $14
+- **PSA 4**: 1 sale, newest 2021-11-21 at $18
+- **CGC 10**: 16 sales, newest 2026-12-03 at $12
+- **CGC 9.5**: 2 sales, newest 2026-02-20 at $15
+- **CGC 9**: 7 sales, newest 2026-12-16 at $10
+- **CGC 8**: 2 sales, newest 2026-10-01 at $13
+- **BGS 10**: 1 sale, newest 2024-04-17 at $17
+- **BGS 9.5**: 1 sale, newest 2022-09-23 at $28
+- **CGC Pristine 10**: 14 sales, newest 2026-11-21 at $23
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Hyper Rare Gengar/Mimikyu Gx #113
 `gengar-mimikyu-gx-japanese-tag-bolt-113` · checked 2026-12-25 · https://alt.xyz/itm/3434fa5c-77a8-42f0-ab9f-5e44e49cea87/sold, https://alt.xyz/itm/797c20f9-a1fe-4988-8020-0719e3d8662c/sold
@@ -128355,9 +128364,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-07 at $115
 
 ## 2018 Ultra Pokémon Gx Shiny Sableye #67
-`sableye-ultra-67` · checked 2026-12-24 · https://alt.xyz/itm/51ae3e6b-3666-4db8-94a1-a7773aafda5f/sold
+`sableye-ultra-67` · checked 2026-12-25 · https://alt.xyz/itm/51ae3e6b-3666-4db8-94a1-a7773aafda5f/sold, https://alt.xyz/itm/14382566-4bf0-4587-97f3-9d2a9c1b4b28/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $186
+- **PSA 10**: 7 sales, newest 2026-10-25 at $156
+- **PSA 9**: 1 sale, newest 2025-11-14 at $33
+- **PSA 5**: 1 sale, newest 2023-02-15 at $20
 
 ## 2018 Ultra Pokémon Gx Shiny Tapu Bulu Gx #244
 `tapu-bulu-gx-ultra-244` · checked 2026-12-24 · https://alt.xyz/itm/9ced068d-b9a2-4fe5-9f5d-04258c610be6/sold
