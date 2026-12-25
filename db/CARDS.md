@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 643158 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 643295 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133823,9 +133823,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-08-26 at $243
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Mew #37
-`mew-japanese-double-blaze-holo-37` · checked 2026-12-24 · https://alt.xyz/itm/46c5bae9-107b-454a-aa48-bcddf0c02d0e/sold
+`mew-japanese-double-blaze-holo-37` · checked 2026-12-26 · https://alt.xyz/itm/46c5bae9-107b-454a-aa48-bcddf0c02d0e/sold, https://alt.xyz/itm/07bc67dd-33d2-4a3d-9435-2d48e36c6615/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $158
+- **PSA 10**: 15 sales, newest 2026-11-03 at $100
+- **PSA 9**: 16 sales, newest 2026-12-24 at $20
+- **PSA 8**: 6 sales, newest 2026-08-09 at $17
+- **PSA 7**: 2 sales, newest 2026-05-01 at $20
+- **PSA 5**: 1 sale, newest 2026-10-25 at $10
+- **PSA 4**: 1 sale, newest 2026-02-13 at $21
+- **CGC 10**: 16 sales, newest 2026-10-29 at $16
+- **CGC 9.5**: 5 sales, newest 2026-09-28 at $13
+- **CGC 9**: 14 sales, newest 2026-12-09 at $25
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $15
+- **CGC 8**: 4 sales, newest 2025-12-12 at $12
+- **BGS 9.5**: 4 sales, newest 2026-08-30 at $25
+- **CGC Authentic**: 1 sale, newest 2025-11-04 at $6
+- **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $100
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Snorlax #076
 `snorlax-japanese-double-blaze-holo-76` · checked 2026-12-25 · https://alt.xyz/itm/3ca50c32-356b-4692-b56c-91bb9bb400ec/sold, https://alt.xyz/itm/5e76a684-9de1-41f0-b457-86b998162284/sold
@@ -134534,9 +134547,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-19 at $388
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Magmar #10
-`magmar-hidden-fates-reverse-holo-10` · checked 2026-12-24 · https://alt.xyz/itm/f084ae74-42c2-4d1c-afc3-a9bb790f31b3/sold
+`magmar-hidden-fates-reverse-holo-10` · checked 2026-12-26 · https://alt.xyz/itm/f084ae74-42c2-4d1c-afc3-a9bb790f31b3/sold, https://alt.xyz/itm/c712ebd9-63db-48e4-ac3d-9f45af19b217/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-29 at $159
+- **PSA 10**: 16 sales, newest 2026-09-29 at $159
+- **PSA 9**: 16 sales, newest 2026-12-13 at $25
+- **PSA 8**: 5 sales, newest 2026-09-06 at $14
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Mew #32
 `mew-hidden-fates-reverse-holo-32` · checked 2026-12-25 · https://alt.xyz/itm/03db4672-951a-4956-8cea-75ed81903a07/sold, https://alt.xyz/itm/3964565f-0ad0-4b7a-9b56-ffc79c9d73b5/sold
