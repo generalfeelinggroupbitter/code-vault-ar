@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 598881 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599001 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122536,9 +122536,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2026-05-20 at $82
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Charizard Gx #013
-`charizard-gx-japanese-card-game-starter-decks-13` · checked 2026-12-24 · https://alt.xyz/itm/6064f063-f07f-4679-95b5-226e11fb2d26/sold
+`charizard-gx-japanese-card-game-starter-decks-13` · checked 2026-12-25 · https://alt.xyz/itm/6064f063-f07f-4679-95b5-226e11fb2d26/sold, https://alt.xyz/itm/7386b3ab-7c0d-455b-8c1f-a7ec47e2901f/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-13 at $93
+- **PSA 10**: 16 sales, newest 2026-12-13 at $93
+- **PSA 9**: 16 sales, newest 2026-12-08 at $30
+- **PSA 8**: 12 sales, newest 2026-12-08 at $23
+- **PSA 7**: 7 sales, newest 2025-10-28 at $34
+- **PSA 6**: 7 sales, newest 2026-08-06 at $23
+- **PSA 5**: 4 sales, newest 2026-01-20 at $30
+- **PSA 4**: 2 sales, newest 2023-09-24 at $1
+- **PSA 3**: 1 sale, newest 2026-05-01 at $25
+- **PSA 1**: 1 sale, newest 2026-05-06 at $90
+- **CGC 10**: 16 sales, newest 2026-12-10 at $38
+- **CGC 9.5**: 6 sales, newest 2026-11-12 at $25
+- **CGC 9**: 10 sales, newest 2026-11-01 at $13
+- **CGC 8.5**: 6 sales, newest 2026-11-01 at $11
+- **CGC 8**: 2 sales, newest 2026-08-12 at $14
+- **CGC 7**: 4 sales, newest 2026-10-18 at $11
+- **BGS 10**: 1 sale, newest 2023-09-07 at $100
+- **BGS Black Label 10**: 1 sale, newest 2022-04-17 at $958
+- **CGC 5.5**: 2 sales, newest 2026-08-05 at $9
+- **CGC 6**: 2 sales, newest 2026-08-01 at $31
+- **CGC 6.5**: 4 sales, newest 2026-08-26 at $10
+- **CGC 7.5**: 2 sales, newest 2025-03-28 at $27
+- **CGC Pristine 10**: 6 sales, newest 2026-11-08 at $59
+- **SGC 10**: 1 sale, newest 2023-02-10 at $26
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Feraligatr/(Water - Lapras Gx) #026
 `feraligatr-water-lapras-gx-japanese-card-game-starter-decks-26` · checked 2026-12-24 · https://alt.xyz/itm/06aa7f2e-4555-493e-a5f5-4f962207e5a6/sold
