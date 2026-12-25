@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593456 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593555 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122191,9 +122191,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-09 at $80
 
 ## 2018 Forbidden Light English Naganadel Gx #134
-`naganadel-gx-forbidden-light-134` · checked 2026-12-24 · https://alt.xyz/itm/ec241d62-754d-4cf4-8322-c3b829e3509f/sold
+`naganadel-gx-forbidden-light-134` · checked 2026-12-25 · https://alt.xyz/itm/ec241d62-754d-4cf4-8322-c3b829e3509f/sold, https://alt.xyz/itm/7f15b92f-777a-45c5-aedd-62ab1bbed3aa/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $192
+- **PSA 10**: 16 sales, newest 2026-12-20 at $192
+- **PSA 9**: 10 sales, newest 2026-06-21 at $25
+- **PSA 8**: 3 sales, newest 2026-11-15 at $18
+- **PSA 7**: 2 sales, newest 2026-09-11 at $15
+- **BGS 9**: 1 sale, newest 2023-03-12 at $11
+- **BGS 7.5**: 1 sale, newest 2025-09-28 at $13
+- **CGC Pristine 10**: 1 sale, newest 2024-10-27 at $63
 
 ## 2018 Forbidden Light English Sequin Holo General Mills Let's Go Cubone #57
 `cubone-forbidden-light-holo-57` · checked 2026-12-25 · https://alt.xyz/itm/4a010fd8-897e-4191-ada1-aec73fd9445c/sold, https://alt.xyz/itm/f27fc98f-b5a7-486f-9b0c-75a62a7fe78e/sold
@@ -126549,12 +126555,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-12 at $150
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Magikarp/Wailord Gx #111
-`magikarp-wailord-gx-japanese-tag-bolt-111` · checked 2026-12-24 · https://alt.xyz/itm/b24d44b3-3840-438f-80bc-fbdbd749b2f6/sold
+`magikarp-wailord-gx-japanese-tag-bolt-111` · checked 2026-12-25 · https://alt.xyz/itm/b24d44b3-3840-438f-80bc-fbdbd749b2f6/sold, https://alt.xyz/itm/02072569-9a60-455a-8548-255361966868/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $300
-- **PSA 9**: 1 sale, newest 2026-11-27 at $100
-- **CGC 10**: 1 sale, newest 2026-11-02 at $86
-- **CGC 9**: 1 sale, newest 2026-11-10 at $68
+- **PSA 10**: 15 sales, newest 2026-11-30 at $300
+- **PSA 9**: 14 sales, newest 2026-11-27 at $100
+- **PSA 8**: 5 sales, newest 2026-09-08 at $56
+- **PSA 7**: 5 sales, newest 2025-11-09 at $41
+- **CGC 10**: 13 sales, newest 2026-11-02 at $86
+- **CGC 9**: 5 sales, newest 2026-11-10 at $68
+- **CGC 8**: 1 sale, newest 2026-08-16 at $75
+- **BGS 10**: 1 sale, newest 2023-06-25 at $216
+- **BGS 9.5**: 10 sales, newest 2026-05-20 at $285
+- **BGS 7.5**: 1 sale, newest 2025-02-22 at $26
+- **CGC Pristine 10**: 7 sales, newest 2026-11-30 at $350
 
 ## 2018 Pokémon Sun and Moon Tag Bolt Japanese Magikarp/Wailord Gx #19
 `magikarp-wailord-gx-japanese-tag-bolt-19` · checked 2026-12-24 · https://alt.xyz/itm/b6f19f62-2ed6-4b9d-9a6b-6f0feb76b9a9/sold

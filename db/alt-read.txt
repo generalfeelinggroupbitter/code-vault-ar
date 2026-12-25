@@ -14366,3 +14366,5 @@ quagsire-ultra-24 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months
 greninja-gx-japanese-forbidden-light-95 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
 naganadel-gx-forbidden-light-121 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
 eevee-japanese-ultra-shiny-gx-201 | ONEREAD-DONE | 2026-12-25 | replaced 21 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 19 grades
+naganadel-gx-forbidden-light-134 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 24 grades
+magikarp-wailord-gx-japanese-tag-bolt-111 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 18 grades

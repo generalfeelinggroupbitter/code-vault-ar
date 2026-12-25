@@ -3900,3 +3900,4 @@ genesect-gx-lost-thunder-224 | PSA 8 | $4 | 2026-04-13 | Alt-reported eBay (auct
 zinnia-japanese-dragon-storm-59 | PSA 9 | $35 | 2026-11-15 | Alt-reported eBay (auction) | grade median $173 | OPEN
 lucario-gx-ultra-224 | CGC 9 | $11 | 2023-10-24 | Alt-reported eBay (auction) | grade median $45 | OPEN
 lysandre-japanese-forbidden-light-89 | PSA 10 | $42 | 2022-07-24 | Alt-reported eBay (best offer) | grade median $182 | OPEN
+magikarp-wailord-gx-japanese-tag-bolt-111 | CGC 10 | $16 | 2025-05-30 | Alt-reported eBay (auction) | grade median $80 | OPEN
