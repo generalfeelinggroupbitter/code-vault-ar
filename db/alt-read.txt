@@ -14993,3 +14993,5 @@ naganadel-gx-unified-minds-160 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (l
 deoxys-gx-espeon-japanese-tag-team-all-stars-212 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 23 grades
 mewtwo-v-union-sword-shield-star-special-collection-promo-swsh160 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
 psyduck-slowpoke-gx-japanese-miracle-twins-11 | ONEREAD-DONE | 2026-12-25 | replaced 18 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 30 grades
+stoutland-cosmic-eclipse-248 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 25 grades
+cleffa-igglybuff-togepi-gx-japanese-tag-team-all-stars-218 | ONEREAD-DONE | 2026-12-25 | replaced 12 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 18 grades
