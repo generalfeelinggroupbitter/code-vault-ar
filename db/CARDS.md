@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 625638 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 625737 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129480,9 +129480,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-15 at $321
 
 ## 2019 Detective Pikachu English Holo Psyduck #7
-`psyduck-detective-pikachu-holo-7` · checked 2026-12-24 · https://alt.xyz/itm/c324b089-eba7-402d-beca-a117d3272093/sold
+`psyduck-detective-pikachu-holo-7` · checked 2026-12-25 · https://alt.xyz/itm/c324b089-eba7-402d-beca-a117d3272093/sold, https://alt.xyz/itm/f53102fc-e8ac-484b-ab7e-9447348542a3/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-13 at $350
+- **PSA 10**: 16 sales, newest 2026-12-13 at $350
+- **PSA 9**: 16 sales, newest 2026-10-24 at $26
+- **PSA 8**: 16 sales, newest 2026-10-03 at $50
+- **PSA 7**: 6 sales, newest 2026-07-26 at $11
+- **PSA 6**: 4 sales, newest 2026-07-26 at $10
+- **PSA 5**: 2 sales, newest 2026-10-11 at $18
+- **CGC 10**: 12 sales, newest 2026-11-29 at $13
+- **CGC 9.5**: 2 sales, newest 2026-07-02 at $18
+- **CGC 9**: 7 sales, newest 2026-08-17 at $14
+- **CGC 8.5**: 10 sales, newest 2026-11-03 at $18
+- **CGC 8**: 4 sales, newest 2026-11-15 at $15
+- **CGC 7**: 1 sale, newest 2026-08-02 at $7
+- **BGS 9**: 1 sale, newest 2022-06-12 at $21
+- **CGC 6**: 1 sale, newest 2024-12-01 at $6
+- **CGC 7.5**: 3 sales, newest 2025-12-24 at $6
+- **CGC Authentic**: 6 sales, newest 2026-10-25 at $8
+- **SGC 10**: 1 sale, newest 2022-09-08 at $40
 
 ## 2019 Dream League - Sm11b Japanese Lillie's Poke Doll #74
 `lillies-poke-doll-japanese-dream-league-sm11b-74` · checked 2026-12-24 · https://alt.xyz/itm/04a21730-71e6-420e-8c61-86984563188d/sold
