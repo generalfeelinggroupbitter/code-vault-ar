@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 614625 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 614798 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130690,12 +130690,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-12 at $150
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Arceus/Dialga/Palkia Gx #100
-`arceus-dialga-palkia-gx-japanese-alter-genesis-100` · checked 2026-12-24 · https://alt.xyz/itm/4acb3955-d30b-43df-9047-575c4d82640f/sold
+`arceus-dialga-palkia-gx-japanese-alter-genesis-100` · checked 2026-12-25 · https://alt.xyz/itm/4acb3955-d30b-43df-9047-575c4d82640f/sold, https://alt.xyz/itm/f78c7384-9f9d-4bf1-8566-87823a9922ea/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $1,045
-- **PSA 9**: 3 sales, newest 2026-11-06 at $405
-- **BGS 9.5**: 1 sale, newest 2026-12-09 at $620
-- **BGS 9**: 1 sale, newest 2026-12-03 at $426
+- **PSA 10**: 15 sales, newest 2026-12-19 at $1,045
+- **PSA 9**: 15 sales, newest 2026-11-06 at $405
+- **PSA 8**: 3 sales, newest 2025-11-22 at $186
+- **PSA 7**: 1 sale, newest 2023-10-29 at $150
+- **PSA 5**: 1 sale, newest 2026-05-14 at $389
+- **PSA 4**: 1 sale, newest 2026-08-26 at $385
+- **CGC 10**: 1 sale, newest 2024-04-10 at $223
+- **CGC 8.5**: 1 sale, newest 2026-04-26 at $264
+- **BGS 10**: 7 sales, newest 2025-08-03 at $760
+- **BGS 9.5**: 9 sales, newest 2026-12-09 at $620
+- **BGS 9**: 2 sales, newest 2026-12-03 at $426
+- **CGC 7.5**: 1 sale, newest 2025-01-12 at $150
+- **CGC Pristine 10**: 9 sales, newest 2026-12-20 at $1,020
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Caitlin/Cynthia #106
 `caitlin-cynthia-japanese-alter-genesis-106` · checked 2026-12-24 · https://alt.xyz/itm/101a05f2-3299-40c6-a04e-87a091711c11/sold
@@ -131853,12 +131862,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 14 sales, newest 2026-11-25 at $300
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Mimikyu #245
-`mimikyu-cosmic-eclipse-245` · checked 2026-12-24 · https://alt.xyz/itm/7571d868-ea42-49b1-b593-8e84155c08f2/sold
+`mimikyu-cosmic-eclipse-245` · checked 2026-12-25 · https://alt.xyz/itm/7571d868-ea42-49b1-b593-8e84155c08f2/sold, https://alt.xyz/itm/8ddd71b0-4561-41c8-a616-e057d5b8538f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-22 at $999
-- **PSA 9**: 16 sales, newest 2026-12-09 at $140
-- **CGC 10**: 2 sales, newest 2026-11-11 at $164
-- **BGS 9**: 1 sale, newest 2026-10-14 at $156
+- **PSA 10**: 15 sales, newest 2026-12-23 at $1,253
+- **PSA 9**: 13 sales, newest 2026-12-23 at $130
+- **PSA 8**: 15 sales, newest 2026-12-22 at $50
+- **PSA 7**: 13 sales, newest 2026-12-01 at $65
+- **PSA 6**: 2 sales, newest 2026-05-21 at $36
+- **PSA 4**: 3 sales, newest 2026-06-08 at $25
+- **CGC 10**: 15 sales, newest 2026-11-11 at $164
+- **CGC 9.5**: 11 sales, newest 2026-11-29 at $95
+- **CGC 9**: 16 sales, newest 2026-11-28 at $85
+- **CGC 8.5**: 16 sales, newest 2026-11-12 at $64
+- **CGC 8**: 3 sales, newest 2025-12-21 at $29
+- **CGC 7**: 1 sale, newest 2026-12-18 at $50
+- **BGS 9.5**: 7 sales, newest 2026-05-19 at $128
+- **BGS 9**: 8 sales, newest 2026-10-14 at $156
+- **BGS 8.5**: 1 sale, newest 2026-01-20 at $60
+- **CGC 5**: 1 sale, newest 2026-09-10 at $30
+- **CGC 6.5**: 2 sales, newest 2026-08-02 at $41
+- **CGC 7.5**: 3 sales, newest 2026-08-02 at $48
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $38
+- **CGC Pristine 10**: 6 sales, newest 2026-12-13 at $1,620
+- **PSA 8.5**: 2 sales, newest 2025-09-06 at $40
+- **SGC 10**: 4 sales, newest 2026-06-27 at $86
+- **SGC 9**: 2 sales, newest 2025-08-13 at $27
+- **SGC 9.5**: 2 sales, newest 2026-05-05 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Oricorio Gx #255
 `oricorio-gx-cosmic-eclipse-255` · checked 2026-12-24 · https://alt.xyz/itm/8f5dad54-e5dc-480a-b31b-05d7bf5b63f4/sold
