@@ -14378,3 +14378,5 @@ solgaleo-japanese-high-class-pack-gx-ultra-shiny-holo-82 | ONEREAD-DONE | 2026-1
 professor-elms-lecture-japanese-super-burst-impact-102 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 19 grades
 lady-japanese-forbidden-light-sm6-holo-100 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 21 grades
 zeraora-gx-lost-thunder-86 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades
+shiftry-gx-celestial-storm-169 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 15 grades
+lugia-japanese-gx-starter-deck-purchase-campaign-237 | ONEREAD-DONE | 2026-12-25 | replaced 22 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 22 grades

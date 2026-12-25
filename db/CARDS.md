@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593965 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594132 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123861,9 +123861,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-15 at $41
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Shiftry Gx #169
-`shiftry-gx-celestial-storm-169` · checked 2026-12-24 · https://alt.xyz/itm/40baf260-5f1c-45ce-827c-81029e61c6c6/sold
+`shiftry-gx-celestial-storm-169` · checked 2026-12-25 · https://alt.xyz/itm/40baf260-5f1c-45ce-827c-81029e61c6c6/sold, https://alt.xyz/itm/6dcecc7b-9dae-492a-bc7f-88e7e9838c53/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $240
+- **PSA 10**: 16 sales, newest 2026-12-20 at $240
+- **PSA 9**: 15 sales, newest 2026-07-31 at $38
+- **PSA 8**: 8 sales, newest 2026-11-27 at $40
+- **PSA 1**: 1 sale, newest 2026-05-10 at $98
+- **CGC 10**: 3 sales, newest 2026-12-15 at $40
+- **CGC 8.5**: 1 sale, newest 2025-07-16 at $9
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Stakataka Gx #102
 `stakataka-gx-celestial-storm-102` · checked 2026-12-24 · https://alt.xyz/itm/45dfcc16-c3ed-40f6-9e78-24c79da848d3/sold
@@ -124689,11 +124694,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-03-18 at $190
 
 ## 2018 Pokémon Sun and Moon Gx Starter Deck Purchase Campaign Japanese Lugia #237
-`lugia-japanese-gx-starter-deck-purchase-campaign-237` · checked 2026-12-24 · https://alt.xyz/itm/bbaab289-fd8d-4a37-a2ce-e585683d453b/sold
+`lugia-japanese-gx-starter-deck-purchase-campaign-237` · checked 2026-12-25 · https://alt.xyz/itm/bbaab289-fd8d-4a37-a2ce-e585683d453b/sold, https://alt.xyz/itm/3384b0db-b81a-4b5b-9034-988eca4bfa16/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $91
-- **PSA 9**: 4 sales, newest 2026-11-28 at $70
-- **CGC 10**: 2 sales, newest 2026-12-01 at $60
+- **PSA 10**: 15 sales, newest 2026-12-20 at $165
+- **PSA 9**: 16 sales, newest 2026-12-07 at $35
+- **PSA 8**: 16 sales, newest 2026-10-20 at $26
+- **PSA 7**: 6 sales, newest 2025-08-24 at $15
+- **PSA 6**: 2 sales, newest 2023-08-25 at $10
+- **PSA 5**: 2 sales, newest 2025-09-18 at $15
+- **CGC 10**: 16 sales, newest 2026-12-13 at $22
+- **CGC 9.5**: 4 sales, newest 2026-12-15 at $19
+- **CGC 9**: 16 sales, newest 2026-12-06 at $16
+- **CGC 8.5**: 10 sales, newest 2026-10-04 at $1
+- **CGC 8**: 3 sales, newest 2026-05-23 at $4
+- **CGC 7**: 1 sale, newest 2023-12-30 at $15
+- **BGS 10**: 5 sales, newest 2025-12-07 at $109
+- **BGS 9.5**: 11 sales, newest 2025-12-08 at $55
+- **BGS 9**: 2 sales, newest 2026-09-14 at $18
+- **CGC Pristine 10**: 15 sales, newest 2026-12-16 at $115
+- **Factory Sealed**: 7 sales, newest 2026-12-17 at $80
 
 ## 2018 Pokémon Sun and Moon Gx Starter Decks Campaign Lottery Prize Pikachu #262SMP
 `pikachu-gx-starter-decks-campaign-lottery-prize-262` · checked 2026-12-25 · https://alt.xyz/itm/6d6d8a5d-447e-4002-9cc8-cd70b968f094/sold, https://alt.xyz/itm/2f20bd32-1baa-411d-b971-bcb953a946b7/sold
