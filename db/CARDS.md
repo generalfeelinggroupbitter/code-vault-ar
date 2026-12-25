@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 593284 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 593338 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124434,9 +124434,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-13 at $143
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Lysandre #89
-`lysandre-japanese-forbidden-light-89` · checked 2026-12-24 · https://alt.xyz/itm/56fe8b20-0821-4935-be9a-376941b32754/sold
+`lysandre-japanese-forbidden-light-89` · checked 2026-12-25 · https://alt.xyz/itm/56fe8b20-0821-4935-be9a-376941b32754/sold, https://alt.xyz/itm/383249ed-1eb8-4cab-99dc-4651edff2cba/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $182
+- **PSA 10**: 5 sales, newest 2026-12-08 at $182
+- **CGC 10**: 1 sale, newest 2026-01-11 at $10
+- **CGC 9**: 1 sale, newest 2025-02-20 at $9
 
 ## 2018 Pokémon Sun and Moon Forbidden Light Japanese Sylveon #61
 `sylveon-japanese-forbidden-light-61` · checked 2026-12-24 · https://alt.xyz/itm/8fa7e236-e741-457e-be00-39d11f270642/sold
@@ -127240,10 +127242,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-18 at $211
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Reverse Holo Venusaur #3
-`venusaur-ultra-shiny-gx-reverse-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/d3f0fc66-65e4-44ee-9f0e-43b931fe5166/sold
+`venusaur-ultra-shiny-gx-reverse-holo-3` · checked 2026-12-25 · https://alt.xyz/itm/d3f0fc66-65e4-44ee-9f0e-43b931fe5166/sold, https://alt.xyz/itm/f6ed1a48-eade-4e5d-8b3f-514f66334c4a/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $240
-- **PSA 9**: 1 sale, newest 2026-10-11 at $55
+- **PSA 10**: 15 sales, newest 2026-12-10 at $240
+- **PSA 9**: 14 sales, newest 2026-10-24 at $35
+- **PSA 8**: 2 sales, newest 2026-03-08 at $21
+- **PSA 7**: 2 sales, newest 2023-01-30 at $10
+- **CGC 10**: 4 sales, newest 2026-11-08 at $12
+- **CGC 9.5**: 2 sales, newest 2026-10-26 at $13
+- **CGC 9**: 14 sales, newest 2026-11-08 at $10
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-11-08 at $23
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Reverse Holo Wooper #23
 `wooper-ultra-shiny-gx-reverse-holo-23` · checked 2026-12-25 · https://alt.xyz/itm/3361e903-44df-4019-b9d4-cbbcdda611aa/sold, https://alt.xyz/itm/30abdfd6-15b0-40f7-a16f-5c75408703da/sold
