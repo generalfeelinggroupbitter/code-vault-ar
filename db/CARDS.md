@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 595686 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 595728 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122200,10 +122200,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-01-26 at $25
 
 ## 2018 Forbidden Light English Holo Volcanion #31
-`volcanion-forbidden-light-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/7e1d9cd7-d430-4d02-8549-3c4355537c50/sold
+`volcanion-forbidden-light-holo-31` · checked 2026-12-25 · https://alt.xyz/itm/7e1d9cd7-d430-4d02-8549-3c4355537c50/sold, https://alt.xyz/itm/e1815a80-f21e-41a3-92c4-61a65185d183/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $250
-- **PSA 8**: 1 sale, newest 2026-12-09 at $80
+- **PSA 10**: 8 sales, newest 2026-07-31 at $500
+- **PSA 9**: 8 sales, newest 2026-11-15 at $250
+- **PSA 8**: 7 sales, newest 2026-12-09 at $80
+- **PSA 7**: 1 sale, newest 2024-03-03 at $11
+- **PSA 6**: 1 sale, newest 2025-09-29 at $4
+- **CGC 10**: 2 sales, newest 2026-12-06 at $61
+- **CGC 9**: 4 sales, newest 2026-02-11 at $20
+- **CGC 8**: 2 sales, newest 2026-12-13 at $7
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $24
 
 ## 2018 Forbidden Light English Naganadel Gx #134
 `naganadel-gx-forbidden-light-134` · checked 2026-12-25 · https://alt.xyz/itm/ec241d62-754d-4cf4-8322-c3b829e3509f/sold, https://alt.xyz/itm/7f15b92f-777a-45c5-aedd-62ab1bbed3aa/sold
@@ -122789,9 +122796,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-10-26 at $61
 
 ## 2018 Pokémon Dragon Storm Japanese Lance #50
-`lance-japanese-dragon-storm-50` · checked 2026-12-24 · https://alt.xyz/itm/322c0103-c1e0-4227-aa99-f0c0b5d7c89d/sold
+`lance-japanese-dragon-storm-50` · checked 2026-12-25 · https://alt.xyz/itm/322c0103-c1e0-4227-aa99-f0c0b5d7c89d/sold, https://alt.xyz/itm/61ef65e2-3024-49e2-a40d-2b047763a644/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $250
+- **PSA 10**: 5 sales, newest 2026-10-16 at $250
+- **PSA 9**: 1 sale, newest 2026-03-29 at $25
+- **PSA 8**: 1 sale, newest 2026-04-09 at $20
+- **CGC 10**: 1 sale, newest 2025-10-26 at $12
+- **CGC 9.5**: 2 sales, newest 2026-12-13 at $6
+- **CGC 9**: 1 sale, newest 2026-12-06 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $11
 
 ## 2018 Pokémon Dragon Storm Japanese Lapras #17
 `lapras-japanese-dragon-storm-17` · checked 2026-12-24 · https://alt.xyz/itm/38554888-7455-43d3-a384-4c6635e1b784/sold

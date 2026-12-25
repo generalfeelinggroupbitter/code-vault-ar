@@ -14417,3 +14417,5 @@ zekrom-japanese-37 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 month
 tapu-lele-star-promo-staff-prerelease-sm152 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
 shuckle-gx-japanese-super-burst-impact-104 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades
 banette-gx-ultra-221 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 9 grades
+volcanion-forbidden-light-holo-31 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 18 grades
+lance-japanese-dragon-storm-50 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 13 grades
