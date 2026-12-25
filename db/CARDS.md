@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 582705 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 582755 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123036,10 +123036,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-04 at $566
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Yellow A Alternate Art-1st Place-League Challenge Professor Elm's Lecture #188a
-`professor-elms-lecture-lost-thunder-188` · checked 2026-12-24 · https://alt.xyz/itm/e7088771-80fc-49dc-b300-ba79785c1af1/sold, https://alt.xyz/itm/d78bf786-a853-4cb7-a365-57e57dd49f54/sold, https://alt.xyz/itm/113dfb00-f99d-4819-aa6a-dcb59c448a03/sold
+`professor-elms-lecture-lost-thunder-188` · checked 2026-12-25 · https://alt.xyz/itm/e7088771-80fc-49dc-b300-ba79785c1af1/sold, https://alt.xyz/itm/d78bf786-a853-4cb7-a365-57e57dd49f54/sold, https://alt.xyz/itm/113dfb00-f99d-4819-aa6a-dcb59c448a03/sold, https://alt.xyz/itm/bd72e6ee-9b84-4ffa-86c1-f53a80a10bb4/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $2,640
-- **PSA 9**: 2 sales, newest 2026-11-18 at $250
+- **PSA 9**: 3 sales, newest 2026-08-02 at $47
+- **CGC 10**: 1 sale, newest 2026-10-04 at $42
+- **CGC 9**: 2 sales, newest 2026-10-04 at $22
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $19
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $13
+- **CGC Authentic**: 1 sale, newest 2026-11-07 at $17
 
 ## 2018 Pokémon Sun & Moon Lost Thunder Yellow A Alternate Art-4th Place-League Challenge Professor Elm's Lecture-Rev.Foil #188a
 `professor-elms-lecture-rev-foil-lost-thunder-188` · checked 2026-12-24 · https://alt.xyz/itm/b2eadc9f-edcc-4a78-9418-f02d9fbf3cb2/sold
@@ -124256,15 +124260,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-14 at $50
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Mimikyu Gx #226
-`mimikyu-gx-lost-thunder-226` · checked 2026-12-24 · https://alt.xyz/itm/3869f012-32cd-416d-8b5c-ecfd37effa18/sold
+`mimikyu-gx-lost-thunder-226` · checked 2026-12-25 · https://alt.xyz/itm/3869f012-32cd-416d-8b5c-ecfd37effa18/sold, https://alt.xyz/itm/6fd01ae7-af28-49b3-a461-98dc070972de/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-20 at $3,200
-- **PSA 9**: 10 sales, newest 2026-12-08 at $450
-- **PSA 8**: 1 sale, newest 2026-12-01 at $400
-- **CGC 10**: 2 sales, newest 2026-10-31 at $950
-- **CGC 9**: 3 sales, newest 2026-11-22 at $404
-- **CGC 8.5**: 2 sales, newest 2026-11-29 at $345
+- **PSA 10**: 13 sales, newest 2026-12-20 at $3,200
+- **PSA 9**: 14 sales, newest 2026-12-08 at $450
+- **PSA 8**: 16 sales, newest 2026-12-01 at $400
+- **PSA 7**: 3 sales, newest 2026-03-14 at $104
+- **PSA 6**: 1 sale, newest 2024-06-06 at $25
+- **PSA 5**: 2 sales, newest 2023-11-27 at $15
+- **PSA 4**: 1 sale, newest 2025-05-20 at $46
+- **CGC 10**: 7 sales, newest 2026-10-31 at $950
+- **CGC 9.5**: 1 sale, newest 2025-09-28 at $300
+- **CGC 9**: 10 sales, newest 2026-11-22 at $404
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $345
+- **CGC 8**: 5 sales, newest 2026-03-19 at $199
 - **BGS 7.5**: 1 sale, newest 2026-12-21 at $305
+- **SGC 9**: 2 sales, newest 2023-11-17 at $23
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Secret Rare Sigilyph Gx #222
 `sigilyph-gx-lost-thunder-222` · checked 2026-12-24 · https://alt.xyz/itm/1ebf6a9b-2f83-43db-948b-d3ebe8484108/sold

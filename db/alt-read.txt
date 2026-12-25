@@ -14123,3 +14123,5 @@ gengar-mimikyu-gx-japanese-tag-bolt-103 | ONEREAD-DONE | 2026-12-25 | replaced 3
 lugia-gx-lost-thunder-207 | ONEREAD-DONE | 2026-12-25 | replaced 53 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 31 grades
 pretend-boss-pikachu-team-plasma-japanese-promo-195 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 29 grades
 salamence-holo-star-promo-holo-sm140 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades
+mimikyu-gx-lost-thunder-226 | ONEREAD-DONE | 2026-12-25 | replaced 31 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 28 grades
+professor-elms-lecture-lost-thunder-188 | ONEREAD-DONE | 2026-12-25 | replaced 9 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 11 grades
