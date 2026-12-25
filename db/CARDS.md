@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 611478 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 611917 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130930,10 +130930,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-22 at $190
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Pikachu Gx and Eevee Gx Special Collection Holo Eevee #SM235
-`eevee-star-promo-holo-sm235` · checked 2026-12-24 · https://alt.xyz/itm/aeb55d3f-dc81-4b52-b8b3-3a7ebd3054bf/sold
+`eevee-star-promo-holo-sm235` · checked 2026-12-25 · https://alt.xyz/itm/aeb55d3f-dc81-4b52-b8b3-3a7ebd3054bf/sold, https://alt.xyz/itm/6aba4d28-033f-4400-a130-b713f0803036/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $1,710
-- **PSA 9**: 2 sales, newest 2026-12-14 at $149
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,710
+- **PSA 9**: 14 sales, newest 2026-12-14 at $149
+- **PSA 8**: 16 sales, newest 2026-12-16 at $50
+- **PSA 7**: 6 sales, newest 2026-10-30 at $39
+- **PSA 6**: 1 sale, newest 2026-05-05 at $9
+- **CGC 10**: 5 sales, newest 2026-12-15 at $47
+- **CGC 9.5**: 4 sales, newest 2025-11-23 at $13
+- **CGC 9**: 10 sales, newest 2026-12-07 at $43
+- **CGC 8.5**: 5 sales, newest 2026-11-22 at $8
+- **CGC 8**: 2 sales, newest 2026-10-28 at $20
+- **CGC 7**: 1 sale, newest 2025-09-21 at $7
+- **CGC 6.5**: 1 sale, newest 2024-11-10 at $9
+- **CGC Pristine 10**: 2 sales, newest 2025-05-28 at $75
+- **PSA Authentic**: 1 sale, newest 2024-07-22 at $50
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Pikachu/Eevee Gx Special Collection Eevee Gx #SM233
 `eevee-gx-star-promo-sm233` · checked 2026-12-25 · https://alt.xyz/itm/4223a475-1c79-4254-bc3f-a35ad10e977e/sold, https://alt.xyz/itm/4caecfd7-8ad4-41e6-83c4-f6fbad795a94/sold
@@ -132591,16 +132603,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-08-27 at $9,120
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Mewtwo Strikes Back Evolution Armored Mewtwo #365
-`armored-mewtwo-japanese-promo-365` · checked 2026-12-24 · https://alt.xyz/itm/6e4a4b4d-e274-403c-a69c-7098eb09901e/sold
+`armored-mewtwo-japanese-promo-365` · checked 2026-12-25 · https://alt.xyz/itm/6e4a4b4d-e274-403c-a69c-7098eb09901e/sold, https://alt.xyz/itm/ab351d16-dd29-4da7-ac39-de1adc029b61/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $650
-- **PSA 9**: 16 sales, newest 2026-12-21 at $140
-- **PSA 8**: 2 sales, newest 2026-11-20 at $160
-- **PSA 7**: 1 sale, newest 2026-10-31 at $150
-- **PSA 1**: 1 sale, newest 2026-12-02 at $185
-- **CGC 10**: 5 sales, newest 2026-12-19 at $186
-- **BGS 9.5**: 1 sale, newest 2026-11-21 at $397
-- **BGS 9**: 1 sale, newest 2026-10-15 at $166
+- **PSA 10**: 15 sales, newest 2026-12-23 at $665
+- **PSA 9**: 15 sales, newest 2026-12-23 at $114
+- **PSA 8**: 14 sales, newest 2026-12-20 at $70
+- **PSA 7**: 15 sales, newest 2026-12-18 at $54
+- **PSA 6**: 12 sales, newest 2026-12-23 at $60
+- **PSA 5**: 16 sales, newest 2026-12-13 at $43
+- **PSA 4**: 15 sales, newest 2026-12-16 at $56
+- **PSA 3**: 14 sales, newest 2026-10-25 at $36
+- **PSA 2**: 16 sales, newest 2026-11-04 at $68
+- **PSA 1**: 16 sales, newest 2026-12-23 at $68
+- **CGC 10**: 14 sales, newest 2026-12-19 at $186
+- **CGC 9.5**: 5 sales, newest 2025-10-05 at $132
+- **CGC 9**: 16 sales, newest 2026-11-29 at $53
+- **CGC 8.5**: 15 sales, newest 2026-12-20 at $56
+- **CGC 8**: 15 sales, newest 2026-12-20 at $49
+- **CGC 7**: 14 sales, newest 2026-12-06 at $50
+- **BGS 10**: 11 sales, newest 2026-08-02 at $1,150
+- **BGS 9.5**: 14 sales, newest 2026-11-21 at $397
+- **BGS 9**: 16 sales, newest 2026-10-15 at $166
+- **BGS 8.5**: 5 sales, newest 2026-04-06 at $100
+- **BGS 8**: 3 sales, newest 2025-08-29 at $93
+- **BGS 5.5**: 1 sale, newest 2025-10-09 at $36
+- **BGS 6.5**: 1 sale, newest 2022-08-28 at $19
+- **BGS 7.5**: 2 sales, newest 2023-12-10 at $28
+- **CGC 3.5**: 3 sales, newest 2026-11-28 at $60
+- **CGC 4**: 5 sales, newest 2026-11-22 at $43
+- **CGC 4.5**: 2 sales, newest 2026-08-09 at $36
+- **CGC 5**: 6 sales, newest 2026-11-26 at $59
+- **CGC 5.5**: 9 sales, newest 2026-11-08 at $24
+- **CGC 6**: 10 sales, newest 2026-11-03 at $55
+- **CGC 6.5**: 16 sales, newest 2026-12-11 at $62
+- **CGC 7.5**: 16 sales, newest 2026-11-29 at $52
+- **CGC Authentic**: 16 sales, newest 2026-11-23 at $65
+- **CGC Pristine 10**: 13 sales, newest 2026-12-20 at $775
+- **Factory Sealed**: 10 sales, newest 2026-12-23 at $100
+- **PSA 1.5**: 1 sale, newest 2026-05-15 at $230
+- **PSA Authentic**: 6 sales, newest 2026-09-20 at $120
+- **SGC 10**: 2 sales, newest 2025-02-13 at $85
+- **SGC 6**: 2 sales, newest 2024-05-12 at $16
+- **SGC 7**: 1 sale, newest 2024-12-18 at $12
+- **SGC 8**: 3 sales, newest 2025-05-09 at $27
+- **SGC 9**: 5 sales, newest 2026-07-27 at $200
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Pokémon Card Friendly Shop Eevee #306SMP
 `eevee-japanese-promo-306` · checked 2026-12-24 · https://alt.xyz/itm/51037c5f-78f5-4aa3-b840-16bbb26b60b3/sold

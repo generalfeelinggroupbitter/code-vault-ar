@@ -14711,3 +14711,5 @@ mew-unbroken-bonds-reverse-holo-76 | ONEREAD-DONE | 2026-12-25 | replaced 8 sale
 lunala-solgaleo-gx-japanese-dream-league-70 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 20 grades
 mimikyu-star-promo-holo-sm163 | ONEREAD-DONE | 2026-12-25 | replaced 54 sales (last 12 months + Alt's span per grade) with 213 from Alt; pop 33 grades
 reshiram-zekrom-gx-japanese-dream-league-71 | ONEREAD-DONE | 2026-12-25 | replaced 14 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 22 grades
+armored-mewtwo-japanese-promo-365 | ONEREAD-DONE | 2026-12-25 | replaced 43 sales (last 12 months + Alt's span per grade) with 406 from Alt; pop 49 grades
+eevee-star-promo-holo-sm235 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 23 grades
