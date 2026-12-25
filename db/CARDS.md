@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 589870 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 589903 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -123154,10 +123154,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-31 at $90
 
 ## 2018 Pokémon Sm Black Star Promo Ultra Prism Prerelease Lucario #SM95
-`lucario-star-promo-prerelease-sm95` · checked 2026-12-24 · https://alt.xyz/itm/72aa72d3-af1e-4055-bcc1-e7d032de0cff/sold
+`lucario-star-promo-prerelease-sm95` · checked 2026-12-25 · https://alt.xyz/itm/72aa72d3-af1e-4055-bcc1-e7d032de0cff/sold, https://alt.xyz/itm/85674a42-e59a-462b-b516-c5ef05d3b748/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-22 at $600
-- **CGC 8.5**: 2 sales, newest 2026-11-12 at $178
+- **PSA 10**: 2 sales, newest 2024-08-03 at $100
+- **PSA 9**: 9 sales, newest 2026-12-22 at $600
+- **PSA 8**: 8 sales, newest 2026-06-28 at $37
+- **PSA 7**: 1 sale, newest 2024-09-17 at $14
+- **CGC 9**: 1 sale, newest 2026-03-01 at $17
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $178
+- **CGC Authentic**: 1 sale, newest 2026-05-28 at $85
 
 ## 2018 Pokémon Sm Black Star Promo Ultra Prism Prerelease-Staff Heatran #SM96
 `heatran-star-promo-staff-prerelease-sm96` · checked 2026-12-24 · https://alt.xyz/itm/d55f11e2-f7be-4815-970f-882c181f238b/sold
@@ -123554,10 +123559,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $180
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Reverse Holo Tyranitar #87
-`tyranitar-celestial-storm-reverse-holo-87` · checked 2026-12-24 · https://alt.xyz/itm/afa4b00e-8242-4ee5-8fcc-e7c5c710692e/sold
+`tyranitar-celestial-storm-reverse-holo-87` · checked 2026-12-25 · https://alt.xyz/itm/afa4b00e-8242-4ee5-8fcc-e7c5c710692e/sold, https://alt.xyz/itm/43ede77a-3e9c-4743-90cc-d94d1c34c3e5/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-11 at $600
-- **PSA 8**: 1 sale, newest 2026-10-22 at $70
+- **PSA 10**: 2 sales, newest 2026-12-11 at $600
+- **PSA 9**: 7 sales, newest 2026-04-17 at $195
+- **PSA 8**: 4 sales, newest 2026-12-21 at $29
+- **CGC Authentic**: 1 sale, newest 2026-01-15 at $99
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Scizor Gx #158
 `scizor-gx-celestial-storm-158` · checked 2026-12-25 · https://alt.xyz/itm/2b09b535-98e3-41ec-9e45-93a8a997b4ee/sold, https://alt.xyz/itm/dc80c795-5e71-40f1-bf74-6871daab03b4/sold
