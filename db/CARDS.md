@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 636486 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 636583 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133831,9 +133831,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-20 at $133
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Vaporeon #18
-`vaporeon-hidden-fates-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/8997e54b-f304-4670-80b3-85eb49d1407f/sold
+`vaporeon-hidden-fates-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/8997e54b-f304-4670-80b3-85eb49d1407f/sold, https://alt.xyz/itm/b34d0ffa-e86a-4a32-b78a-78d95d561105/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $161
+- **PSA 10**: 16 sales, newest 2026-12-11 at $161
+- **PSA 9**: 16 sales, newest 2026-11-09 at $25
+- **PSA 8**: 16 sales, newest 2026-05-24 at $8
+- **PSA 7**: 1 sale, newest 2026-10-25 at $16
+- **CGC 10**: 12 sales, newest 2026-12-19 at $39
+- **CGC 9.5**: 5 sales, newest 2026-09-27 at $13
+- **CGC 9**: 16 sales, newest 2026-12-15 at $20
+- **CGC 8.5**: 7 sales, newest 2026-09-26 at $10
+- **BGS 9.5**: 7 sales, newest 2023-11-26 at $8
+- **BGS 9**: 2 sales, newest 2023-04-02 at $6
+- **BGS 8.5**: 1 sale, newest 2025-07-10 at $6
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $149
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Zapdos #24
 `zapdos-hidden-fates-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/2b59aba2-b259-41f0-8a9e-1ca56835f6bd/sold, https://alt.xyz/itm/658629fd-d18e-4209-a5a2-b16f198a06f8/sold
