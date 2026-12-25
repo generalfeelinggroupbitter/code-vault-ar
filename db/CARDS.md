@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600133 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600248 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124744,9 +124744,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-21 at $57
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Thunderclap Spark Japanese Holo Suicune #18
-`suicune-japanese-enhanced-expansion-pack-thunderclap-spark-holo-18` · checked 2026-12-24 · https://alt.xyz/itm/7c536e58-61a0-415f-a415-88c7d40b25b6/sold
+`suicune-japanese-enhanced-expansion-pack-thunderclap-spark-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/7c536e58-61a0-415f-a415-88c7d40b25b6/sold, https://alt.xyz/itm/cdfedc43-a145-4a42-b1f8-d946d6b0731c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $91
+- **PSA 10**: 15 sales, newest 2026-12-13 at $91
+- **PSA 9**: 10 sales, newest 2026-10-09 at $45
+- **CGC 10**: 15 sales, newest 2026-12-13 at $6
+- **CGC 9.5**: 1 sale, newest 2024-12-15 at $11
+- **CGC 9**: 7 sales, newest 2026-12-13 at $6
+- **CGC 8.5**: 3 sales, newest 2026-04-19 at $6
+- **CGC 8**: 1 sale, newest 2026-04-19 at $6
+- **BGS 9.5**: 1 sale, newest 2022-08-29 at $25
+- **CGC 6.5**: 1 sale, newest 2024-01-07 at $1
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-07 at $18
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Thunderclap Spark Japanese Zeraora Gx #63
 `zeraora-gx-japanese-enhanced-expansion-pack-thunderclap-spark-63` · checked 2026-12-25 · https://alt.xyz/itm/6ed17ec7-2a5e-48c5-89ab-873f01b40c0e/sold, https://alt.xyz/itm/8ca3cd06-510b-4846-9ffa-186a70b04d2e/sold
@@ -126649,10 +126659,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-22 at $62
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Groudon #050
-`groudon-japanese-sky-splitting-charisma-50` · checked 2026-12-24 · https://alt.xyz/itm/86fd689d-e3df-436b-a1f9-639f30531f41/sold
+`groudon-japanese-sky-splitting-charisma-50` · checked 2026-12-25 · https://alt.xyz/itm/86fd689d-e3df-436b-a1f9-639f30531f41/sold, https://alt.xyz/itm/25d78637-ab16-4358-9237-e8247ef619d5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-11 at $71
-- **CGC 10**: 2 sales, newest 2026-11-23 at $50
+- **PSA 10**: 16 sales, newest 2026-11-11 at $71
+- **PSA 9**: 12 sales, newest 2026-10-13 at $40
+- **PSA 8**: 1 sale, newest 2025-01-01 at $9
+- **CGC 10**: 10 sales, newest 2026-12-10 at $29
+- **CGC 9.5**: 2 sales, newest 2026-07-16 at $21
+- **CGC 9**: 3 sales, newest 2026-11-01 at $24
+- **CGC 8**: 2 sales, newest 2026-05-17 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-10-18 at $28
 
 ## 2018 Pokémon Sun and Moon Sky-Splitting Charisma Unlimited Japanese Mudkip #021
 `mudkip-japanese-sky-splitting-charisma-21` · checked 2026-12-25 · https://alt.xyz/itm/0dcea1c4-49c0-4204-bf49-80f83bd4a51b/sold, https://alt.xyz/itm/d325dd82-98ef-45ab-a433-b15bf64618ef/sold
