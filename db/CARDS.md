@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 601078 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 601143 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -128505,9 +128505,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-12-16 at $99
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Blaziken Gx #018
-`blaziken-gx-japanese-sky-splitting-charisma-18` · checked 2026-12-24 · https://alt.xyz/itm/073a08a8-5c0a-4a96-b842-f20d58151b82/sold
+`blaziken-gx-japanese-sky-splitting-charisma-18` · checked 2026-12-25 · https://alt.xyz/itm/073a08a8-5c0a-4a96-b842-f20d58151b82/sold, https://alt.xyz/itm/973f4b14-5b32-4c98-b8bc-5ebe11c2868f/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-27 at $110
+- **PSA 10**: 16 sales, newest 2026-10-27 at $110
+- **PSA 9**: 7 sales, newest 2025-10-11 at $25
+- **CGC 10**: 16 sales, newest 2026-09-27 at $30
+- **CGC 9.5**: 2 sales, newest 2025-04-20 at $14
+- **CGC 9**: 8 sales, newest 2026-10-10 at $12
+- **CGC 8.5**: 2 sales, newest 2026-07-13 at $12
+- **CGC 8**: 1 sale, newest 2026-10-11 at $10
+- **BGS 9**: 1 sale, newest 2023-12-08 at $8
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-12-10 at $39
 
 ## 2018 Sun and Moon Sky-Splitting Charisma Unlimited Japanese Blaziken Gx #098
 `blaziken-gx-japanese-sky-splitting-charisma-98` · checked 2026-12-24 · https://alt.xyz/itm/5e767a5a-6609-41c2-aaea-8ce45512eb38/sold
