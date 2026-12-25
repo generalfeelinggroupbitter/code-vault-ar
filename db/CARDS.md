@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 628425 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 628643 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131383,10 +131383,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 3 sales, newest 2026-09-19 at $3
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Power Partnership Tins Lucario/Melmetal Gx #SM192
-`lucario-melmetal-gx-star-power-partnership-tins-promo-sm192` · checked 2026-12-24 · https://alt.xyz/itm/65111877-3bc2-47be-850b-76238cc4db60/sold
+`lucario-melmetal-gx-star-power-partnership-tins-promo-sm192` · checked 2026-12-25 · https://alt.xyz/itm/65111877-3bc2-47be-850b-76238cc4db60/sold, https://alt.xyz/itm/abc940d0-4097-46d3-ae97-aeff54238040/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $264
-- **BGS 9.5**: 1 sale, newest 2026-10-08 at $140
+- **PSA 10**: 15 sales, newest 2026-12-21 at $264
+- **PSA 9**: 12 sales, newest 2026-12-19 at $50
+- **PSA 8**: 14 sales, newest 2026-11-15 at $62
+- **PSA 7**: 4 sales, newest 2026-08-04 at $55
+- **PSA 6**: 3 sales, newest 2026-02-20 at $40
+- **PSA 3**: 2 sales, newest 2026-08-09 at $38
+- **PSA 1**: 4 sales, newest 2026-12-14 at $58
+- **CGC 10**: 16 sales, newest 2026-12-24 at $80
+- **CGC 9.5**: 6 sales, newest 2026-04-03 at $31
+- **CGC 9**: 16 sales, newest 2026-11-22 at $47
+- **CGC 8.5**: 14 sales, newest 2026-11-04 at $58
+- **CGC 8**: 5 sales, newest 2026-08-30 at $75
+- **CGC 7**: 2 sales, newest 2026-11-12 at $42
+- **BGS 9.5**: 7 sales, newest 2026-10-08 at $140
+- **BGS 9**: 1 sale, newest 2025-02-20 at $40
+- **CGC 5.5**: 1 sale, newest 2025-05-11 at $29
+- **CGC 7.5**: 9 sales, newest 2026-11-04 at $36
+- **CGC Authentic**: 2 sales, newest 2026-12-13 at $42
+- **CGC Pristine 10**: 15 sales, newest 2026-12-10 at $251
+- **PSA Authentic**: 1 sale, newest 2024-02-27 at $29
+- **SGC 10**: 1 sale, newest 2025-07-03 at $106
+- **SGC 8**: 1 sale, newest 2026-06-19 at $42
+- **SGC 8.5**: 1 sale, newest 2026-03-06 at $41
+- **SGC 9.5**: 2 sales, newest 2025-05-20 at $35
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Power Partnership Tins Mew/Mewtwo Gx #SM191
 `mew-mewtwo-gx-star-promo-sm191` · checked 2026-12-25 · https://alt.xyz/itm/712df551-2987-42dd-ab50-906887cf53d4/sold, https://alt.xyz/itm/49473121-4ef8-486f-8aad-95cf117d8730/sold
@@ -137187,9 +137209,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-02-14 at $670
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Ticket Giveaway Koko #106SP
-`koko-japanese-sword-shield-promo-106` · checked 2026-12-24 · https://alt.xyz/itm/6129a2a2-3ca8-49f9-b393-bd469d65b28c/sold
+`koko-japanese-sword-shield-promo-106` · checked 2026-12-25 · https://alt.xyz/itm/6129a2a2-3ca8-49f9-b393-bd469d65b28c/sold, https://alt.xyz/itm/767e0786-1577-4dda-94a7-26d90f19fa0c/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-30 at $143
+- **PSA 10**: 15 sales, newest 2026-10-30 at $405
+- **PSA 9**: 16 sales, newest 2026-08-13 at $34
+- **PSA 8**: 6 sales, newest 2026-04-08 at $4
+- **PSA 7**: 4 sales, newest 2023-10-22 at $7
+- **PSA 6**: 5 sales, newest 2023-12-04 at $6
+- **PSA 5**: 3 sales, newest 2026-10-14 at $15
+- **CGC 10**: 5 sales, newest 2026-09-11 at $31
+- **CGC 9.5**: 1 sale, newest 2024-07-14 at $10
+- **CGC 9**: 11 sales, newest 2026-10-31 at $15
+- **CGC 8.5**: 4 sales, newest 2026-08-15 at $14
+- **CGC 8**: 2 sales, newest 2026-03-15 at $7
+- **CGC 6.5**: 1 sale, newest 2025-05-07 at $5
+- **CGC 7.5**: 2 sales, newest 2026-12-18 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $32
+- **Factory Sealed**: 8 sales, newest 2026-12-03 at $10
 
 ## 2019 Pokémon XY Sword and Shield Promo V Starter Sets Purchase Campaign Japanese Holo Rayquaza #003SP
 `rayquaza-japanese-sword-shield-v-starter-sets-purchase-campaign-promo-holo-3` · checked 2026-12-24 · https://alt.xyz/itm/b65c6fa2-af64-47d6-a78b-a014cb940be6/sold
