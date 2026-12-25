@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 603117 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603196 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127882,10 +127882,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-07-13 at $120
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Full Art Dawn Wings Necrozma Gx #143
-`dawn-wings-necrozma-gx-ultra-prism-143` · checked 2026-12-24 · https://alt.xyz/itm/94ea2f90-2954-4a4c-852d-d37084106dde/sold
+`dawn-wings-necrozma-gx-ultra-prism-143` · checked 2026-12-25 · https://alt.xyz/itm/94ea2f90-2954-4a4c-852d-d37084106dde/sold, https://alt.xyz/itm/c35939d9-4ae2-485c-bf95-7e0ccaaabbde/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-16 at $74
-- **CGC 10**: 1 sale, newest 2026-12-10 at $60
+- **PSA 10**: 15 sales, newest 2026-09-10 at $200
+- **PSA 9**: 15 sales, newest 2026-10-16 at $74
+- **PSA 8**: 8 sales, newest 2026-08-12 at $9
+- **PSA 7**: 3 sales, newest 2025-07-24 at $35
+- **PSA 5**: 1 sale, newest 2024-05-10 at $8
+- **CGC 10**: 3 sales, newest 2026-12-10 at $60
+- **CGC 8**: 1 sale, newest 2026-07-05 at $9
+- **SGC 9**: 2 sales, newest 2026-11-24 at $19
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Gardenia #149
 `gardenia-ultra-prism-149` · checked 2026-12-25 · https://alt.xyz/itm/d726763f-4269-4f45-b8fb-027fd12a1f0e/sold, https://alt.xyz/itm/3961ccb3-dbdc-49f4-8864-f7529638aaa6/sold
@@ -129176,9 +129182,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-20 at $50
 
 ## 2018 Ultra Pokémon Gx Shiny Tapu Fini Gx #245
-`tapu-fini-gx-ultra-245` · checked 2026-12-24 · https://alt.xyz/itm/cf7d8c4d-4e3c-4730-8d93-5843b9ccb8f1/sold
+`tapu-fini-gx-ultra-245` · checked 2026-12-25 · https://alt.xyz/itm/cf7d8c4d-4e3c-4730-8d93-5843b9ccb8f1/sold, https://alt.xyz/itm/990c233f-9305-448f-a81a-068866723e9b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $72
+- **PSA 10**: 16 sales, newest 2026-12-20 at $72
+- **PSA 9**: 6 sales, newest 2026-09-09 at $18
+- **CGC 10**: 4 sales, newest 2026-06-14 at $35
+- **BGS 9.5**: 1 sale, newest 2021-12-28 at $16
+- **CGC Pristine 10**: 9 sales, newest 2026-08-16 at $67
 
 ## 2018 Ultra Pokémon Gx Shiny Tapu Lele Gx #247
 `tapu-lele-gx-ultra-247` · checked 2026-12-24 · https://alt.xyz/itm/2779ad1b-8d08-415a-8693-a4646a0f977f/sold
