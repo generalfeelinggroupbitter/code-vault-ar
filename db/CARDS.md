@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 615651 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 615655 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134413,9 +134413,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-30 at $15
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Porygon #154
-`porygon-unbroken-bonds-reverse-holo-154` · checked 2026-12-24 · https://alt.xyz/itm/cd7a425d-343a-44f9-9d64-a99f386fdff3/sold
+`porygon-unbroken-bonds-reverse-holo-154` · checked 2026-12-25 · https://alt.xyz/itm/cd7a425d-343a-44f9-9d64-a99f386fdff3/sold, https://alt.xyz/itm/519f235a-fa1a-4d27-990f-d2f2a6fea952/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-07 at $1,000
+- **PSA 9**: 2 sales, newest 2023-11-01 at $4
+- **CGC 9.5**: 1 sale, newest 2026-09-11 at $22
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Snorlax #158
 `snorlax-unbroken-bonds-reverse-holo-158` · checked 2026-12-25 · https://alt.xyz/itm/442c6f39-9755-423f-8122-940cd370424c/sold, https://alt.xyz/itm/ac399235-a921-44b0-a82b-6ad091dff85d/sold
@@ -135047,9 +135049,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $250
 
 ## 2019 Pokémon Thai Sun & Moon Sky Ruler Set A Zekrom Gx #201
-`zekrom-gx-thai-sky-ruler-201` · checked 2026-12-24 · https://alt.xyz/itm/c702156a-038a-41d7-ba43-8c77efe0c36c/sold
+`zekrom-gx-thai-sky-ruler-201` · checked 2026-12-25 · https://alt.xyz/itm/c702156a-038a-41d7-ba43-8c77efe0c36c/sold, https://alt.xyz/itm/116095a0-7993-47e0-ad7a-32a3f941126d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $1,200
+- **PSA 10**: 3 sales, newest 2026-11-25 at $1,200
 
 ## 2019 Pokémon Unbroken Bonds Black Star Promo Holo Single Pack Blisters Eevee #SM184
 `eevee-unbroken-bonds-star-promo-holo-sm184` · checked 2026-12-25 · https://alt.xyz/itm/7c4e3cda-edd9-4bb8-b11b-9bfcecabe6d1/sold, https://alt.xyz/itm/ada3f7fc-0876-40bf-bf52-0a8f88d1baac/sold

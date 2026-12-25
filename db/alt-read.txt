@@ -14760,3 +14760,5 @@ latias-latios-gx-team-up-190 | ONEREAD-DONE | 2026-12-25 | replaced 34 sales (la
 jirachi-star-promo-staff-prerelease-sm161 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 10 grades
 pikachu-zekrom-gx-team-up-184 | ONEREAD-DONE | 2026-12-25 | replaced 24 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 34 grades
 latios-gx-unified-minds-223 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 23 grades
+porygon-unbroken-bonds-reverse-holo-154 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 9 grades
+zekrom-gx-thai-sky-ruler-201 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
