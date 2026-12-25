@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 587712 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 587767 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124256,10 +124256,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-01 at $60
 
 ## 2018 Pokémon Sun and Moon Gx Starter Decks Campaign Lottery Prize Pikachu #262SMP
-`pikachu-gx-starter-decks-campaign-lottery-prize-262` · checked 2026-12-24 · https://alt.xyz/itm/6d6d8a5d-447e-4002-9cc8-cd70b968f094/sold
+`pikachu-gx-starter-decks-campaign-lottery-prize-262` · checked 2026-12-25 · https://alt.xyz/itm/6d6d8a5d-447e-4002-9cc8-cd70b968f094/sold, https://alt.xyz/itm/2f20bd32-1baa-411d-b971-bcb953a946b7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $800
-- **PSA 9**: 1 sale, newest 2026-11-01 at $110
+- **PSA 10**: 16 sales, newest 2026-10-17 at $800
+- **PSA 9**: 7 sales, newest 2026-11-01 at $110
+- **PSA 8**: 2 sales, newest 2025-07-17 at $54
+- **PSA 7**: 1 sale, newest 2023-04-16 at $26
+- **BGS 9.5**: 1 sale, newest 2025-06-12 at $60
 
 ## 2018 Pokémon Sun and Moon Gx Ultra Shiny High-Class Expansion Japanese Reverse Holo Froakie #031
 `froakie-japanese-gx-ultra-shiny-high-class-expansion-reverse-holo-31` · checked 2026-12-24 · https://alt.xyz/itm/46168ec8-105b-4d75-9182-26ecc2cc7a90/sold
@@ -124884,10 +124887,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-25 at $50
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Sigilyph Gx #202
-`sigilyph-gx-lost-thunder-202` · checked 2026-12-24 · https://alt.xyz/itm/0109474a-8487-4cd2-bcc9-c87db3b8c222/sold
+`sigilyph-gx-lost-thunder-202` · checked 2026-12-25 · https://alt.xyz/itm/0109474a-8487-4cd2-bcc9-c87db3b8c222/sold, https://alt.xyz/itm/baa440f0-b3c6-4b4b-a0c8-9e6f29c495ea/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-24 at $415
-- **PSA 9**: 1 sale, newest 2026-10-31 at $56
+- **PSA 10**: 14 sales, newest 2026-10-24 at $415
+- **PSA 9**: 16 sales, newest 2026-10-31 at $56
+- **PSA 8**: 2 sales, newest 2026-06-24 at $14
+- **CGC 10**: 1 sale, newest 2026-02-10 at $17
+- **CGC 9**: 1 sale, newest 2026-02-21 at $25
+- **BGS 8.5**: 1 sale, newest 2024-07-21 at $10
 
 ## 2018 Pokémon Sun and Moon Lost Thunder Suicune Gx #200
 `suicune-gx-lost-thunder-200` · checked 2026-12-25 · https://alt.xyz/itm/9c1a6a13-473e-48e4-b92c-4fcc65f9b688/sold, https://alt.xyz/itm/7edaa21f-dd7e-42b7-8b17-ed9cfcaab626/sold
