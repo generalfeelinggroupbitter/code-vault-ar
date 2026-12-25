@@ -15023,3 +15023,5 @@ guzzlord-naganadel-gx-cosmic-eclipse-260 | ONEREAD-DONE | 2026-12-25 | replaced 
 rshrm-charizard-gx-2019-world-championships-deck-fire-box-20 | ONEREAD-DONE | 2026-12-25 | replaced 11 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
 reshiram-charizard-gx-2019-world-championships-deck-perfection-20 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
 venomoth-gx-unbroken-bonds-193 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 19 grades
+machamp-marshadow-gx-unbroken-bonds-82 | ONEREAD-DONE | 2026-12-25 | replaced 17 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 34 grades
+latios-gx-japanese-miracle-twins-109 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 21 grades

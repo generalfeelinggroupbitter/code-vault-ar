@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 633920 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 634079 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134088,9 +134088,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-04 at $183
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Hyper Rare Latios Gx #109
-`latios-gx-japanese-miracle-twins-109` · checked 2026-12-24 · https://alt.xyz/itm/dd68ae7a-2953-4063-be1f-455f7ea213d0/sold
+`latios-gx-japanese-miracle-twins-109` · checked 2026-12-25 · https://alt.xyz/itm/dd68ae7a-2953-4063-be1f-455f7ea213d0/sold, https://alt.xyz/itm/337a29ae-7c12-4ce6-a4fa-42205af7dda0/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-10 at $187
+- **PSA 10**: 16 sales, newest 2026-12-10 at $187
+- **PSA 9**: 15 sales, newest 2026-11-18 at $30
+- **PSA 8**: 11 sales, newest 2026-04-19 at $24
+- **PSA 5**: 1 sale, newest 2026-03-13 at $27
+- **PSA 4**: 1 sale, newest 2021-03-08 at $37
+- **CGC 10**: 7 sales, newest 2026-12-16 at $75
+- **CGC 9.5**: 1 sale, newest 2026-12-17 at $44
+- **CGC 9**: 1 sale, newest 2026-10-09 at $32
+- **BGS 10**: 1 sale, newest 2024-09-24 at $120
+- **BGS 9.5**: 1 sale, newest 2025-08-03 at $30
+- **BGS 9**: 1 sale, newest 2023-11-15 at $32
+- **CGC Pristine 10**: 8 sales, newest 2026-04-27 at $100
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Hyper Rare Mew/Mewtwo Gx #108
 `mew-mewtwo-gx-japanese-miracle-twins-108` · checked 2026-12-25 · https://alt.xyz/itm/1cda5838-6a82-4647-bca2-a12cb7eeb7f8/sold, https://alt.xyz/itm/9d1b32db-3e2a-4b0e-861e-0c3bed405296/sold
@@ -136504,10 +136515,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $275
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Machamp/Marshadow Gx #82
-`machamp-marshadow-gx-unbroken-bonds-82` · checked 2026-12-24 · https://alt.xyz/itm/2d9f4255-cfd9-47b2-9c5c-1a88808c33df/sold
+`machamp-marshadow-gx-unbroken-bonds-82` · checked 2026-12-25 · https://alt.xyz/itm/2d9f4255-cfd9-47b2-9c5c-1a88808c33df/sold, https://alt.xyz/itm/6a9990c2-a392-4192-bb4d-aed2c742b283/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $248
-- **BGS 9.5**: 1 sale, newest 2026-10-18 at $168
+- **PSA 10**: 16 sales, newest 2026-12-24 at $266
+- **PSA 9**: 13 sales, newest 2026-12-13 at $48
+- **PSA 8**: 15 sales, newest 2026-12-05 at $32
+- **PSA 7**: 6 sales, newest 2026-08-25 at $38
+- **PSA 6**: 3 sales, newest 2026-12-22 at $35
+- **PSA 5**: 1 sale, newest 2026-02-19 at $21
+- **PSA 4**: 1 sale, newest 2024-01-18 at $15
+- **PSA 1**: 1 sale, newest 2023-06-10 at $20
+- **CGC 10**: 16 sales, newest 2026-12-13 at $55
+- **CGC 9.5**: 2 sales, newest 2025-10-12 at $34
+- **CGC 9**: 14 sales, newest 2026-09-13 at $15
+- **CGC 8.5**: 7 sales, newest 2026-12-18 at $19
+- **CGC 8**: 1 sale, newest 2025-02-27 at $12
+- **BGS 9.5**: 3 sales, newest 2026-10-18 at $168
+- **BGS 9**: 1 sale, newest 2026-10-31 at $41
+- **BGS 8.5**: 2 sales, newest 2026-08-26 at $20
+- **BGS 8**: 1 sale, newest 2025-12-07 at $22
+- **CGC 6**: 1 sale, newest 2025-10-12 at $18
+- **CGC 6.5**: 1 sale, newest 2025-03-27 at $6
+- **CGC 7.5**: 1 sale, newest 2026-07-26 at $20
+- **CGC Authentic**: 3 sales, newest 2026-03-29 at $18
+- **CGC Pristine 10**: 9 sales, newest 2026-11-15 at $180
+- **PSA 8.5**: 1 sale, newest 2025-11-14 at $21
+- **SGC 10**: 1 sale, newest 2022-06-29 at $50
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Promo Single Pack Blister Holo Pikachu #SM183
 `pikachu-unbroken-bonds-promo-holo-sm183` · checked 2026-12-25 · https://alt.xyz/itm/9fdeedb8-6216-4c3f-b21b-1b37de07e9c6/sold, https://alt.xyz/itm/b0c28bc5-2fd5-491b-8250-196bf4ecb3c9/sold
