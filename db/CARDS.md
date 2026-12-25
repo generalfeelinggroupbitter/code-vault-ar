@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 594444 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 594516 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -127437,9 +127437,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-07 at $80
 
 ## 2018 Pokémon Sun and Moon Zeraora Special Jumbo Card Pack Japanese Holo Zeraora #241SMP
-`zeraora-japanese-special-jumbo-card-pack-holo-241` · checked 2026-12-24 · https://alt.xyz/itm/1089b707-71c1-4a9b-85eb-4d662425a04f/sold
+`zeraora-japanese-special-jumbo-card-pack-holo-241` · checked 2026-12-25 · https://alt.xyz/itm/1089b707-71c1-4a9b-85eb-4d662425a04f/sold, https://alt.xyz/itm/bbf5fd43-85b9-428d-a73c-527d106679f9/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-26 at $200
+- **PSA 10**: 15 sales, newest 2026-11-26 at $200
+- **PSA 9**: 14 sales, newest 2025-10-12 at $7
+- **PSA 8**: 1 sale, newest 2026-10-27 at $25
+- **PSA 7**: 1 sale, newest 2022-01-13 at $13
+- **CGC 10**: 6 sales, newest 2026-04-05 at $17
+- **CGC 9**: 3 sales, newest 2026-05-24 at $16
+- **CGC 8.5**: 1 sale, newest 2025-10-26 at $10
+- **PSA Authentic**: 2 sales, newest 2026-10-28 at $338
 
 ## 2018 Pokémon Sun and Mooon Ultra Shiny Gx Japanese Evelyn #159
 `evelyn-japanese-mooon-ultra-shiny-gx-159` · checked 2026-12-24 · https://alt.xyz/itm/30230a6f-b1f0-42bf-a3bf-3ad8dadf3638/sold
@@ -127655,10 +127662,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-01 at $96
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Dialga Gx #54
-`dialga-gx-japanese-ultra-54` · checked 2026-12-24 · https://alt.xyz/itm/c6e5b6ce-024f-499b-ba75-81aba087455d/sold
+`dialga-gx-japanese-ultra-54` · checked 2026-12-25 · https://alt.xyz/itm/c6e5b6ce-024f-499b-ba75-81aba087455d/sold, https://alt.xyz/itm/f54c2f99-fd53-4bb6-a978-884092b602ca/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $292
-- **CGC 10**: 4 sales, newest 2026-12-20 at $85
+- **PSA 10**: 13 sales, newest 2026-11-15 at $292
+- **PSA 9**: 9 sales, newest 2026-08-04 at $75
+- **PSA 8**: 2 sales, newest 2025-08-10 at $34
+- **CGC 10**: 12 sales, newest 2026-12-20 at $85
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $25
+- **CGC Pristine 10**: 3 sales, newest 2026-12-05 at $168
 
 ## 2018 Ultra Pokémon Enhanced Expansion Pack Force Japanese Lucario Gx #53
 `lucario-gx-japanese-ultra-53` · checked 2026-12-24 · https://alt.xyz/itm/4c0e0fed-bcd2-466a-aeaa-c7fcadce9ec5/sold
