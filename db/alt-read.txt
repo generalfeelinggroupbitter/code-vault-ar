@@ -14975,3 +14975,5 @@ lucario-melmetal-gx-japanese-full-metal-wall-59 | ONEREAD-DONE | 2026-12-25 | re
 vileplume-gx-cosmic-eclipse-250 | ONEREAD-DONE | 2026-12-25 | replaced 15 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 26 grades
 groudon-cosmic-eclipse-cracked-ice-holo-113 | ONEREAD-DONE | 2026-12-25 | replaced 6 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
 coalossal-sword-shield-star-promo-staff-prerelease-holo-swsh024 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
+greninja-zoroark-gx-unbroken-bonds-200 | ONEREAD-DONE | 2026-12-25 | replaced 16 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 31 grades
+snubbull-detective-pikachu-holo-15 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 20 grades
