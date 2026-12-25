@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602925 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 603117 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124777,9 +124777,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-17 at $40
 
 ## 2018 Pokémon Sun and Moon Eevee Gx Starter Set Japanese Jolteon Gx #13
-`jolteon-gx-japanese-eevee-starter-set-13` · checked 2026-12-24 · https://alt.xyz/itm/3bc3e8c6-360f-4807-9129-d56fb15b8f81/sold
+`jolteon-gx-japanese-eevee-starter-set-13` · checked 2026-12-25 · https://alt.xyz/itm/3bc3e8c6-360f-4807-9129-d56fb15b8f81/sold, https://alt.xyz/itm/925cbafc-9460-45f2-9f64-cee52d2d7e8a/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-18 at $50
+- **PSA 10**: 16 sales, newest 2026-12-20 at $40
+- **PSA 9**: 16 sales, newest 2026-11-15 at $20
+- **PSA 8**: 8 sales, newest 2026-03-10 at $15
+- **PSA 6**: 1 sale, newest 2026-01-18 at $6
+- **CGC 10**: 16 sales, newest 2026-11-19 at $20
+- **CGC 9.5**: 12 sales, newest 2026-08-10 at $12
+- **CGC 9**: 16 sales, newest 2026-11-12 at $13
+- **CGC 8.5**: 6 sales, newest 2026-10-25 at $12
+- **CGC 8**: 3 sales, newest 2026-06-04 at $8
+- **CGC 7**: 1 sale, newest 2026-07-27 at $4
+- **BGS 10**: 1 sale, newest 2023-06-18 at $43
+- **BGS 9.5**: 2 sales, newest 2023-08-27 at $10
+- **CGC 7.5**: 1 sale, newest 2026-05-14 at $9
+- **CGC Pristine 10**: 15 sales, newest 2026-12-11 at $18
 
 ## 2018 Pokémon Sun and Moon Enhanced Expansion Pack Fairy Rise Japanese Alolan Ninetales Gx #053
 `alolan-ninetales-gx-japanese-enhanced-expansion-pack-fairy-rise-53` · checked 2026-12-25 · https://alt.xyz/itm/2f8ccbc6-292d-436b-8e56-90791fa8b033/sold, https://alt.xyz/itm/32dce545-6419-4f00-bec6-24a246d91db9/sold
@@ -128432,9 +128445,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-28 at $145
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Gardevoir Gx #92
-`gardevoir-gx-japanese-ultra-shiny-92` · checked 2026-12-24 · https://alt.xyz/itm/ab7c8feb-5f51-47f2-97c8-8aa26db4d142/sold
+`gardevoir-gx-japanese-ultra-shiny-92` · checked 2026-12-25 · https://alt.xyz/itm/ab7c8feb-5f51-47f2-97c8-8aa26db4d142/sold, https://alt.xyz/itm/ff784ab5-91c0-4b6e-a4b9-ee3ddcf99fb8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $50
+- **PSA 10**: 16 sales, newest 2026-11-29 at $50
+- **PSA 9**: 15 sales, newest 2026-09-11 at $14
+- **PSA 8**: 3 sales, newest 2026-04-26 at $11
+- **CGC 10**: 16 sales, newest 2026-11-23 at $11
+- **CGC 9.5**: 7 sales, newest 2026-11-15 at $10
+- **CGC 9**: 7 sales, newest 2026-09-27 at $8
+- **CGC 8.5**: 6 sales, newest 2026-10-01 at $9
+- **BGS 10**: 1 sale, newest 2025-01-08 at $27
+- **BGS 9.5**: 3 sales, newest 2023-07-19 at $5
+- **CGC Authentic**: 2 sales, newest 2026-07-19 at $6
+- **CGC Pristine 10**: 15 sales, newest 2026-10-05 at $40
+- **SGC 10**: 1 sale, newest 2024-10-02 at $5
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Holo Zekrom #37
 `zekrom-japanese-ultra-shiny-gx-holo-37` · checked 2026-12-25 · https://alt.xyz/itm/3d9712e0-d121-4bd6-a834-6f71ff78ea5b/sold, https://alt.xyz/itm/d55f5d1a-1f21-4700-b0bb-de49f94bc8a9/sold
