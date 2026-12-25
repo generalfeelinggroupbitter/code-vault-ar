@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 602704 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 602765 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122468,9 +122468,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 2 sales, newest 2026-12-21 at $222
 
 ## 2018 Mcdonald's Collection 2018 English Confetti Holo Slowpoke #5
-`slowpoke-mcdonalds-collection-2018-holo-5` · checked 2026-12-24 · https://alt.xyz/itm/8b548520-2ac4-4e93-a170-50886f65cdc6/sold
+`slowpoke-mcdonalds-collection-2018-holo-5` · checked 2026-12-25 · https://alt.xyz/itm/8b548520-2ac4-4e93-a170-50886f65cdc6/sold, https://alt.xyz/itm/4fb0d954-87ba-4ae8-829c-204d7098e61b/sold
 
-- **PSA 7**: 2 sales, newest 2026-11-23 at $78
+- **PSA 9**: 1 sale, newest 2021-05-15 at $55
+- **PSA 8**: 1 sale, newest 2026-06-30 at $200
+- **PSA 7**: 4 sales, newest 2026-11-23 at $78
+- **PSA 6**: 2 sales, newest 2023-01-06 at $10
+- **PSA 4**: 4 sales, newest 2026-08-31 at $15
+- **CGC 5.5**: 1 sale, newest 2026-09-15 at $15
+- **CGC 6**: 1 sale, newest 2026-06-10 at $32
+- **CGC Authentic**: 2 sales, newest 2026-05-11 at $200
 
 ## 2018 Panini Limited Pokémon Sun and Moon Toys R US Eevee Gx Battle Triple Starter Set Moltres #277SMP
 `moltres-panini-limited-277` · checked 2026-12-25 · https://alt.xyz/itm/e99db278-c3b8-48fd-924f-7f9f35a84ee9/sold, https://alt.xyz/itm/02a82612-509a-4754-8b47-65487ac1241c/sold
@@ -128417,9 +128424,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $33
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Morgan #157
-`morgan-japanese-ultra-shiny-gx-157` · checked 2026-12-24 · https://alt.xyz/itm/991e0d21-9a0e-4851-8029-5d4c32a6976c/sold
+`morgan-japanese-ultra-shiny-gx-157` · checked 2026-12-25 · https://alt.xyz/itm/991e0d21-9a0e-4851-8029-5d4c32a6976c/sold, https://alt.xyz/itm/12f4f2f7-8b1e-4347-8ea4-9f8dbc9a48fb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $67
+- **PSA 10**: 16 sales, newest 2026-11-21 at $67
+- **PSA 9**: 14 sales, newest 2026-06-13 at $64
+- **PSA 8**: 3 sales, newest 2023-11-27 at $36
+- **PSA 7**: 1 sale, newest 2023-10-23 at $32
+- **CGC 10**: 6 sales, newest 2026-03-01 at $29
+- **CGC 8.5**: 1 sale, newest 2023-10-13 at $57
+- **BGS 10**: 1 sale, newest 2024-09-08 at $62
+- **BGS 9.5**: 1 sale, newest 2023-10-31 at $58
+- **BGS Black Label 10**: 1 sale, newest 2024-06-30 at $500
+- **CGC Pristine 10**: 5 sales, newest 2026-10-04 at $49
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx Japanese Solgaleo Gx #249
 `solgaleo-gx-japanese-ultra-shiny-249` · checked 2026-12-25 · https://alt.xyz/itm/f670d8eb-e048-4b83-a890-8fb096a9dcb2/sold, https://alt.xyz/itm/49924f2f-c974-4400-a110-e3378f7c8e49/sold
