@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 643379 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 643555 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135093,9 +135093,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2025-12-22 at $78
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Double Rare Gardevoir/Sylveon Gx #031
-`gardevoir-sylveon-gx-japanese-night-unison-31` · checked 2026-12-24 · https://alt.xyz/itm/59ae6cfd-e9a2-48fa-8a19-69ef2214f07f/sold
+`gardevoir-sylveon-gx-japanese-night-unison-31` · checked 2026-12-26 · https://alt.xyz/itm/59ae6cfd-e9a2-48fa-8a19-69ef2214f07f/sold, https://alt.xyz/itm/94ad23d5-dd39-4e8b-be8a-f5ef287f6b5e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $155
+- **PSA 10**: 14 sales, newest 2026-12-20 at $120
+- **PSA 9**: 16 sales, newest 2026-12-20 at $49
+- **PSA 8**: 16 sales, newest 2026-10-04 at $25
+- **PSA 7**: 4 sales, newest 2026-11-08 at $24
+- **PSA 6**: 2 sales, newest 2026-06-15 at $44
+- **CGC 10**: 15 sales, newest 2026-12-14 at $49
+- **CGC 9.5**: 14 sales, newest 2026-10-16 at $27
+- **CGC 9**: 16 sales, newest 2026-12-19 at $14
+- **CGC 8.5**: 16 sales, newest 2026-11-17 at $25
+- **CGC 8**: 11 sales, newest 2026-09-06 at $22
+- **BGS 10**: 1 sale, newest 2025-08-26 at $125
+- **BGS 9.5**: 7 sales, newest 2026-07-02 at $50
+- **BGS 9**: 2 sales, newest 2026-05-29 at $30
+- **CGC 6**: 7 sales, newest 2026-09-20 at $20
+- **CGC 7.5**: 7 sales, newest 2026-06-10 at $24
+- **CGC Authentic**: 5 sales, newest 2026-10-11 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $53
+- **SGC 10**: 2 sales, newest 2024-07-14 at $21
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Gardevoir/Sylveon Gx #061
 `gardevoir-sylveon-gx-japanese-night-unison-61` · checked 2026-12-25 · https://alt.xyz/itm/3fdf0b77-a674-4a0d-8839-0038025de13d/sold, https://alt.xyz/itm/cf03d829-473b-414a-97d1-e2d91a625f9e/sold
@@ -135452,9 +135469,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-08-21 at $150
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Absol #43
-`absol-japanese-remix-bout-43` · checked 2026-12-24 · https://alt.xyz/itm/4f7895a4-2df2-480d-abd9-605868e93a8a/sold
+`absol-japanese-remix-bout-43` · checked 2026-12-26 · https://alt.xyz/itm/4f7895a4-2df2-480d-abd9-605868e93a8a/sold, https://alt.xyz/itm/4eae9b7e-6dab-49e9-a057-d4391f153d0a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $150
+- **PSA 10**: 4 sales, newest 2026-11-15 at $150
+- **CGC 10**: 2 sales, newest 2026-09-11 at $17
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $7
+- **CGC 8**: 1 sale, newest 2026-09-11 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-09-11 at $23
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Blastoise/Piplup Gx #016
 `blastoise-piplup-gx-japanese-remix-bout-16` · checked 2026-12-25 · https://alt.xyz/itm/ac069bb3-62b2-4074-81b3-5ca6fd22f7cd/sold, https://alt.xyz/itm/2c84b3c0-5d73-4efb-b3c4-b58a9a76fdc1/sold

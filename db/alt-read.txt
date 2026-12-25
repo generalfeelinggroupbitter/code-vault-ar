@@ -15164,3 +15164,5 @@ magmar-hidden-fates-reverse-holo-10 | ONEREAD-DONE | 2026-12-26 | replaced 2 sal
 mew-japanese-double-blaze-holo-37 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 19 grades
 celesteela-gx-unbroken-bonds-208 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 19 grades
 rayquaza-gx-dreams-come-true-collection-set-b-traditional-chinese-224 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 19 grades
+gardevoir-sylveon-gx-japanese-night-unison-31 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 171 from Alt; pop 25 grades
+absol-japanese-remix-bout-43 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 6 grades
