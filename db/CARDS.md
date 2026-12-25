@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 600667 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 600793 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -125292,9 +125292,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $168
 
 ## 2018 Pokémon Sun and Moon Japanese Starter Set Eevee Gx #17
-`eevee-gx-japanese-17` · checked 2026-12-24 · https://alt.xyz/itm/9cdb21f2-2940-43b5-97b4-47aeb0699965/sold
+`eevee-gx-japanese-17` · checked 2026-12-25 · https://alt.xyz/itm/9cdb21f2-2940-43b5-97b4-47aeb0699965/sold, https://alt.xyz/itm/c6eb094a-6849-4d8c-940e-7d873c7cf645/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $72
+- **PSA 10**: 16 sales, newest 2026-12-10 at $89
+- **PSA 9**: 16 sales, newest 2026-09-14 at $33
+- **PSA 8**: 1 sale, newest 2025-04-04 at $19
+- **PSA 7**: 1 sale, newest 2022-05-18 at $15
+- **PSA 5**: 1 sale, newest 2025-07-08 at $23
+- **CGC 10**: 16 sales, newest 2026-12-11 at $19
+- **CGC 9.5**: 6 sales, newest 2026-09-27 at $16
+- **CGC 9**: 8 sales, newest 2026-10-29 at $17
+- **CGC 8.5**: 5 sales, newest 2026-07-12 at $10
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $13
+- **CGC Pristine 10**: 15 sales, newest 2026-11-04 at $70
 
 ## 2018 Pokémon Sun and Moon Japanese Strength Expansion Pack Champion Road Copycat #077
 `copycat-japanese-77` · checked 2026-12-25 · https://alt.xyz/itm/056277d0-f5f9-45cb-a5ff-1f6b92faf03e/sold, https://alt.xyz/itm/240b0079-ca79-4be2-bd5e-09858f65a805/sold
@@ -128052,9 +128062,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $29
 
 ## 2018 Pokémon Sun and Moon Ultra Prism Volkner #156
-`volkner-ultra-prism-156` · checked 2026-12-24 · https://alt.xyz/itm/c4c7d405-7cd9-4176-8d41-caca46114f79/sold
+`volkner-ultra-prism-156` · checked 2026-12-25 · https://alt.xyz/itm/c4c7d405-7cd9-4176-8d41-caca46114f79/sold, https://alt.xyz/itm/6c8c6ec2-ee18-4c43-a894-a0f82b8bfec0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-25 at $85
+- **PSA 10**: 16 sales, newest 2026-11-25 at $85
+- **PSA 9**: 16 sales, newest 2026-07-09 at $18
+- **PSA 8**: 9 sales, newest 2026-04-12 at $22
+- **PSA 6**: 1 sale, newest 2024-11-24 at $8
+- **CGC 9.5**: 2 sales, newest 2024-09-22 at $12
+- **CGC 9**: 2 sales, newest 2026-01-03 at $32
+- **CGC 8.5**: 2 sales, newest 2025-03-30 at $18
+- **CGC 8**: 1 sale, newest 2026-05-07 at $22
+- **BGS 8**: 1 sale, newest 2025-09-28 at $19
+- **CGC Authentic**: 1 sale, newest 2026-11-24 at $16
 
 ## 2018 Pokémon Sun and Moon Ultra Shiny Gx High Class Expansion Japanese Reverse Holo Blaziken #014
 `blaziken-japanese-ultra-shiny-gx-high-class-expansion-reverse-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/d23a939c-05b4-4cb5-b832-c0d6eee4fcc3/sold, https://alt.xyz/itm/5a56aef5-9f64-4ec0-89d7-199ebad8f094/sold

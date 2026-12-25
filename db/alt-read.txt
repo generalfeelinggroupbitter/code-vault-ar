@@ -14542,3 +14542,5 @@ swampert-japanese-sky-splitting-charisma-24 | ONEREAD-DONE | 2026-12-25 | replac
 lugia-gx-starter-decks-purchase-campaign-japanese-card-game-p-promo-237 | ONEREAD-DONE | 2026-12-25 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 4 grades
 reshiram-holo-ultra-holo-17 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
 entei-super-burst-impact-holo-22 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 13 grades
+eevee-gx-japanese-17 | ONEREAD-DONE | 2026-12-25 | replaced 7 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 16 grades
+volkner-ultra-prism-156 | ONEREAD-DONE | 2026-12-25 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 19 grades
