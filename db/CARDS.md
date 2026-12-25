@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 586721 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 586828 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122376,16 +122376,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2023-12-30 at $20
 
 ## 2018 Pokémon Black Star Promos Sun and Moon Dragon Majesty Super Premium Collection Dragonite Gx #SM156
-`dragonite-gx-star-promo-sm156` · checked 2026-12-24 · https://alt.xyz/itm/cedda802-26b3-4a4b-88d3-a10d968c8b16/sold
+`dragonite-gx-star-promo-sm156` · checked 2026-12-25 · https://alt.xyz/itm/cedda802-26b3-4a4b-88d3-a10d968c8b16/sold, https://alt.xyz/itm/dc657cc4-341c-44c1-8001-b1f01a918240/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $490
-- **PSA 9**: 10 sales, newest 2026-12-22 at $111
-- **PSA 8**: 4 sales, newest 2026-12-21 at $75
-- **CGC 10**: 4 sales, newest 2026-12-20 at $138
+- **PSA 10**: 15 sales, newest 2026-12-13 at $510
+- **PSA 9**: 12 sales, newest 2026-12-22 at $111
+- **PSA 8**: 14 sales, newest 2026-11-28 at $65
+- **PSA 7**: 9 sales, newest 2026-02-19 at $37
+- **PSA 6**: 5 sales, newest 2026-08-17 at $50
+- **PSA 5**: 3 sales, newest 2026-08-20 at $36
+- **PSA 4**: 1 sale, newest 2024-02-11 at $15
+- **PSA 1**: 3 sales, newest 2026-10-25 at $41
+- **CGC 10**: 14 sales, newest 2026-12-20 at $138
+- **CGC 9.5**: 1 sale, newest 2025-09-28 at $115
+- **CGC 9**: 6 sales, newest 2026-06-21 at $83
+- **CGC 8.5**: 3 sales, newest 2026-05-29 at $55
+- **CGC 8**: 5 sales, newest 2026-02-26 at $63
 - **CGC 7**: 1 sale, newest 2026-10-15 at $60
-- **BGS 9.5**: 1 sale, newest 2026-10-27 at $175
+- **BGS 9.5**: 3 sales, newest 2026-10-27 at $175
+- **BGS 9**: 3 sales, newest 2024-12-13 at $35
 - **CGC 5.5**: 1 sale, newest 2026-12-04 at $111
+- **CGC 6**: 1 sale, newest 2026-04-24 at $40
 - **CGC 6.5**: 1 sale, newest 2026-10-05 at $89
+- **CGC Authentic**: 2 sales, newest 2026-12-06 at $79
+- **CGC Pristine 10**: 1 sale, newest 2024-03-14 at $140
+- **PSA Authentic**: 1 sale, newest 2025-09-13 at $170
+- **SGC 10**: 2 sales, newest 2026-06-12 at $250
+- **SGC 7**: 1 sale, newest 2022-02-28 at $23
+- **SGC 9**: 1 sale, newest 2023-05-10 at $45
+- **SGC 9.5**: 4 sales, newest 2026-05-20 at $82
 
 ## 2018 Pokémon Card Game Sun & Moon Gx Starter Decks Japanese Charizard Gx #013
 `charizard-gx-japanese-card-game-starter-decks-13` · checked 2026-12-24 · https://alt.xyz/itm/6064f063-f07f-4679-95b5-226e11fb2d26/sold
@@ -124898,11 +124916,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-08 at $580
 
 ## 2018 Pokémon Sun and Moon Promo Japanese Holo Card Friendly Shop Pikachu #200SMP
-`pikachu-japanese-promo-holo-200` · checked 2026-12-24 · https://alt.xyz/itm/6a84217b-d1d3-49ad-b655-1a61f1459bfe/sold
+`pikachu-japanese-promo-holo-200` · checked 2026-12-25 · https://alt.xyz/itm/6a84217b-d1d3-49ad-b655-1a61f1459bfe/sold, https://alt.xyz/itm/2c571034-fc45-4bb4-929a-04968d593e3e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $516
-- **PSA 9**: 13 sales, newest 2026-12-23 at $195
-- **PSA 8**: 1 sale, newest 2026-11-02 at $200
+- **PSA 10**: 14 sales, newest 2026-12-20 at $682
+- **PSA 9**: 14 sales, newest 2026-12-23 at $195
+- **PSA 8**: 7 sales, newest 2026-11-02 at $200
+- **PSA 7**: 5 sales, newest 2024-07-14 at $23
+- **PSA 6**: 3 sales, newest 2026-07-12 at $144
+- **PSA 3**: 1 sale, newest 2023-07-18 at $26
+- **CGC 10**: 4 sales, newest 2025-11-23 at $126
+- **CGC 9**: 6 sales, newest 2026-08-25 at $270
+- **CGC 8.5**: 2 sales, newest 2025-11-02 at $81
+- **CGC 8**: 2 sales, newest 2026-03-29 at $153
+- **BGS 9.5**: 2 sales, newest 2025-07-07 at $200
+- **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $400
 - **PSA 8.5**: 1 sale, newest 2026-10-09 at $86
 
 ## 2018 Pokémon Sun and Moon Promo Japanese It's Mimikyu Special Box Pikachu #199SMP
