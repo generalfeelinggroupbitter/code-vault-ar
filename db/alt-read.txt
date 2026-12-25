@@ -14689,3 +14689,5 @@ fa-tyranitar-gx-hyp-indonesian-hidden-shadow-214 | ONEREAD-DONE | 2026-12-25 | r
 champions-festival-star-promo-sm231 | ONEREAD-DONE | 2026-12-25 | replaced 5 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
 mew-star-hidden-fates-pin-collection-promo-holo-sm215 | ONEREAD-DONE | 2026-12-25 | replaced 26 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 26 grades
 blastoise-team-up-cracked-ice-holo-25 | ONEREAD-DONE | 2026-12-25 | replaced 8 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 10 grades
+squirtle-unbroken-bonds-reverse-holo-33 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 12 grades
+cosmog-cosmic-eclipse-reverse-holo-99 | ONEREAD-DONE | 2026-12-25 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 3 grades

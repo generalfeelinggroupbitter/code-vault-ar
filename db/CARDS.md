@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 609677 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 609738 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131501,9 +131501,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-10-20 at $396
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Cosmog #99
-`cosmog-cosmic-eclipse-reverse-holo-99` · checked 2026-12-24 · https://alt.xyz/itm/15534387-319a-462e-882c-1ffacf21d95d/sold
+`cosmog-cosmic-eclipse-reverse-holo-99` · checked 2026-12-25 · https://alt.xyz/itm/15534387-319a-462e-882c-1ffacf21d95d/sold, https://alt.xyz/itm/9627c400-37c0-47dd-9a6d-7e63920b6f7e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-07 at $884
+- **PSA 10**: 10 sales, newest 2026-11-07 at $884
+- **PSA 9**: 8 sales, newest 2026-10-25 at $90
+- **PSA 8**: 2 sales, newest 2026-05-02 at $24
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Jolteon #70
 `jolteon-cosmic-eclipse-reverse-holo-70` · checked 2026-12-24 · https://alt.xyz/itm/60fbf572-e5bc-4337-b3c3-a5ec9a40f600/sold
@@ -133728,9 +133730,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-18 at $234
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Squirtle #33
-`squirtle-unbroken-bonds-reverse-holo-33` · checked 2026-12-24 · https://alt.xyz/itm/cbd761dc-b622-4402-8915-7f6a7985b103/sold
+`squirtle-unbroken-bonds-reverse-holo-33` · checked 2026-12-25 · https://alt.xyz/itm/cbd761dc-b622-4402-8915-7f6a7985b103/sold, https://alt.xyz/itm/1bc30702-954b-42c6-a17d-6a3402f805cc/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $1,380
+- **PSA 10**: 15 sales, newest 2026-10-29 at $1,380
+- **PSA 9**: 16 sales, newest 2026-11-09 at $73
+- **PSA 8**: 6 sales, newest 2025-09-11 at $30
+- **PSA 7**: 1 sale, newest 2022-11-01 at $10
+- **CGC 10**: 5 sales, newest 2026-11-10 at $103
+- **CGC 9**: 2 sales, newest 2026-08-02 at $8
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Reverse Holo Surprise Box #187
 `surprise-box-unbroken-bonds-reverse-holo-187` · checked 2026-12-24 · https://alt.xyz/itm/e17b2eb7-09eb-4099-8525-d2c9805f9814/sold
