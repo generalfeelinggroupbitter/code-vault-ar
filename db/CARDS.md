@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-8803 cards, 599472 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+8803 cards, 599512 verified sales. Updated 2026-12-25. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -122349,10 +122349,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-04 at $299
 
 ## 2018 Impact Pokémon Sun and Moon Super-Burst Shuckle Gx #96
-`shuckle-gx-impact-96` · checked 2026-12-24 · https://alt.xyz/itm/f8c912c4-4ef2-45d1-b970-390acdd845d6/sold
+`shuckle-gx-impact-96` · checked 2026-12-25 · https://alt.xyz/itm/f8c912c4-4ef2-45d1-b970-390acdd845d6/sold, https://alt.xyz/itm/ef473159-4b67-4d13-8b76-b08353034f69/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $140
-- **PSA 9**: 1 sale, newest 2026-10-14 at $50
+- **PSA 10**: 16 sales, newest 2026-10-13 at $140
+- **PSA 9**: 12 sales, newest 2026-11-01 at $39
+- **PSA 8**: 2 sales, newest 2024-06-26 at $18
+- **CGC 10**: 7 sales, newest 2026-12-02 at $35
+- **CGC 9**: 1 sale, newest 2024-07-08 at $9
+- **CGC Pristine 10**: 4 sales, newest 2026-11-05 at $60
 
 ## 2018 Lost Thunder English Holo Ditto #154
 `ditto-lost-thunder-holo-154` · checked 2026-12-25 · https://alt.xyz/itm/e681844a-032a-4ec9-93a7-9cf92841e310/sold, https://alt.xyz/itm/ad6a5a0e-7d97-40bc-9a98-011e2732eaf8/sold
