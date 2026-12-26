@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 651080 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 651201 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134730,10 +134730,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-10-18 at $199
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Koffing #056
-`koffing-japanese-dream-league-56` · checked 2026-12-26 · https://alt.xyz/itm/2c202263-1bb9-482d-9e64-5730b4b3d10f/sold
+`koffing-japanese-dream-league-56` · checked 2026-12-26 · https://alt.xyz/itm/2c202263-1bb9-482d-9e64-5730b4b3d10f/sold, https://alt.xyz/itm/f0c8c54f-4480-40aa-bafc-36b5c8321c0a/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-14 at $85
-- **BGS 10**: 1 sale, newest 2026-10-28 at $106
+- **PSA 10**: 16 sales, newest 2026-12-25 at $75
+- **PSA 9**: 16 sales, newest 2026-09-02 at $43
+- **PSA 8**: 4 sales, newest 2026-03-09 at $14
+- **PSA 7**: 3 sales, newest 2023-12-17 at $8
+- **PSA 6**: 2 sales, newest 2025-05-03 at $11
+- **BGS 10**: 13 sales, newest 2026-10-28 at $106
+- **BGS 9.5**: 6 sales, newest 2026-05-10 at $28
+- **BGS Black Label 10**: 1 sale, newest 2025-02-21 at $400
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Lillie's Full Force #068
 `lillies-full-force-japanese-dream-league-68` · checked 2026-12-25 · https://alt.xyz/itm/e8ef0b64-a9c7-4b47-bf90-fcb9750b29a2/sold, https://alt.xyz/itm/ee5810b3-75cf-4c83-bc05-78fafa796790/sold
@@ -137275,9 +137281,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-09-08 at $348
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Bellelba/Brycen-Man #194
-`bellelba-brycen-man-japanese-tag-team-gx-all-stars-194` · checked 2026-12-26 · https://alt.xyz/itm/d3c9582b-62bd-4ea9-9df1-0b583722422f/sold
+`bellelba-brycen-man-japanese-tag-team-gx-all-stars-194` · checked 2026-12-26 · https://alt.xyz/itm/d3c9582b-62bd-4ea9-9df1-0b583722422f/sold, https://alt.xyz/itm/a0224c7b-fc3d-4ac1-8ed4-f697c485a6d2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $100
+- **PSA 10**: 15 sales, newest 2026-12-13 at $80
+- **PSA 9**: 16 sales, newest 2026-12-11 at $49
+- **PSA 8**: 8 sales, newest 2026-06-14 at $16
+- **PSA 6**: 1 sale, newest 2024-08-13 at $8
+- **CGC 10**: 11 sales, newest 2026-12-13 at $28
+- **CGC 9.5**: 1 sale, newest 2026-01-08 at $59
+- **CGC 9**: 2 sales, newest 2026-10-11 at $46
+- **CGC 8.5**: 1 sale, newest 2024-06-28 at $9
+- **BGS 10**: 1 sale, newest 2025-12-20 at $118
+- **BGS 9.5**: 2 sales, newest 2026-03-01 at $23
+- **BGS 9**: 1 sale, newest 2023-11-27 at $33
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $14
+- **CGC Pristine 10**: 7 sales, newest 2026-11-24 at $115
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Blue's Tactics #193
 `blues-tactics-japanese-tag-team-gx-all-stars-193` · checked 2026-12-25 · https://alt.xyz/itm/728b5284-1925-443a-9257-1e562113d25c/sold, https://alt.xyz/itm/02cce083-11f6-43b9-a10c-c83e7c88bf7f/sold

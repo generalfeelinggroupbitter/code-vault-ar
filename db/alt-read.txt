@@ -15234,3 +15234,5 @@ raichu-gx-star-hidden-fates-tins-promo-sm213 | ONEREAD-DONE | 2026-12-26 | repla
 solgaleo-gx-star-promo-sm104a | ONEREAD-DONE | 2026-12-26 | replaced 9 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 29 grades
 silvally-gx-cosmic-eclipse-184 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 21 grades
 articuno-japanese-card-game-extra-regulation-box-6 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
+koffing-japanese-dream-league-56 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 15 grades
+bellelba-brycen-man-japanese-tag-team-gx-all-stars-194 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 18 grades
