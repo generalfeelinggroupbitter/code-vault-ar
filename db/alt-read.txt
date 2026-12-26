@@ -15186,3 +15186,5 @@ gengar-bandai-carddass-vending-1996-green-prism | ONEREAD-DONE | 2026-12-26 | re
 kyogre-japanese-shiny-star-v-amazing-rare-036 | ONEREAD-DONE | 2026-12-26 | replaced 8 sales (last 12 months + Alt's span per grade) with 151 from Alt; pop 30 grades
 moltres-bandai-carddass-vending-1996-red-prism | ONEREAD-DONE | 2026-12-26 | replaced 0 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 31 grades
 rayquaza-vmax-japanese-vmax-climax-csr-252 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 23 grades
+darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-215 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 21 grades
+rayquaza-spirit-link-japanese-card-game-extra-regulation-box-34 | ONEREAD-DONE | 2026-12-26 | replaced 6 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 12 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 646632 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 646749 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130093,9 +130093,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-13 at $57
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Rayquaza Spirit Link #034
-`rayquaza-spirit-link-japanese-card-game-extra-regulation-box-34` · checked 2026-12-26 · https://alt.xyz/itm/021524dd-a2b2-4363-94f6-f77d4df647f3/sold
+`rayquaza-spirit-link-japanese-card-game-extra-regulation-box-34` · checked 2026-12-26 · https://alt.xyz/itm/021524dd-a2b2-4363-94f6-f77d4df647f3/sold, https://alt.xyz/itm/387199b1-a00a-4e6d-9607-85a02dccb67a/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $93
+- **PSA 10**: 16 sales, newest 2026-12-24 at $75
+- **PSA 9**: 5 sales, newest 2026-11-05 at $22
+- **CGC 10**: 6 sales, newest 2026-11-08 at $13
+- **CGC Pristine 10**: 9 sales, newest 2026-04-14 at $150
 
 ## 2019 Pokémon Card Game XY Promos Japanese Mew #009
 `mew-japanese-card-game-promo-9` · checked 2026-12-25 · https://alt.xyz/itm/750b04dd-9773-4718-b747-3b16c1017e93/sold, https://alt.xyz/itm/52b5d3dc-6cbe-4e18-9e70-1af283bbc24b/sold
@@ -140375,10 +140378,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $85
 
 ## 2019 Pokémon Tag Team Gx Tag All Stars Japanese Darkrai/Umbreon Gx #215
-`darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-215` · checked 2026-12-26 · https://alt.xyz/itm/e8ecad90-c77f-48ab-84d0-4bbfc05599eb/sold
+`darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-215` · checked 2026-12-26 · https://alt.xyz/itm/e8ecad90-c77f-48ab-84d0-4bbfc05599eb/sold, https://alt.xyz/itm/b99305ee-a9dd-4d78-a040-536e53378687/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-24 at $128
+- **PSA 10**: 16 sales, newest 2026-12-21 at $385
+- **PSA 9**: 16 sales, newest 2026-12-15 at $140
+- **PSA 8**: 7 sales, newest 2026-11-02 at $103
+- **PSA 7**: 1 sale, newest 2023-06-04 at $30
+- **PSA 5**: 1 sale, newest 2023-05-05 at $13
+- **CGC 10**: 15 sales, newest 2026-12-09 at $98
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $91
+- **CGC 9**: 3 sales, newest 2026-04-25 at $210
 - **CGC 7**: 1 sale, newest 2026-10-11 at $132
+- **BGS 10**: 7 sales, newest 2025-02-13 at $220
+- **BGS 9.5**: 5 sales, newest 2026-07-29 at $225
+- **BGS 8.5**: 1 sale, newest 2026-02-13 at $77
+- **BGS Black Label 10**: 2 sales, newest 2024-07-20 at $673
+- **CGC Pristine 10**: 13 sales, newest 2026-11-04 at $463
 
 ## 2019 Pokémon Tag Team Gx: Tag All Stars Japanese Articuno/Moltres/Zapdos Gx #226
 `articuno-moltres-zapdos-gx-japanese-tag-team-tag-all-stars-226` · checked 2026-12-25 · https://alt.xyz/itm/b1916726-4503-4531-946a-5602c70bf0f4/sold, https://alt.xyz/itm/657cf413-edcf-454c-a1d9-2797e592b662/sold
