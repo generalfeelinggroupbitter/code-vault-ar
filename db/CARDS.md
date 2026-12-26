@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 663955 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 664071 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134720,9 +134720,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $74
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Charmander #5
-`charmander-japanese-detective-pikachu-5` · checked 2026-12-26 · https://alt.xyz/itm/2df38623-71a4-4171-861f-151c5cdf47b3/sold
+`charmander-japanese-detective-pikachu-5` · checked 2026-12-26 · https://alt.xyz/itm/2df38623-71a4-4171-861f-151c5cdf47b3/sold, https://alt.xyz/itm/bd699614-5290-4e33-a3b7-160beb67d36e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $52
+- **PSA 10**: 16 sales, newest 2026-12-12 at $31
+- **PSA 9**: 15 sales, newest 2026-07-23 at $21
+- **PSA 8**: 2 sales, newest 2025-06-06 at $6
+- **CGC 10**: 16 sales, newest 2026-10-18 at $19
+- **CGC 9.5**: 1 sale, newest 2026-01-19 at $13
+- **CGC 9**: 7 sales, newest 2026-09-28 at $10
+- **CGC 8.5**: 1 sale, newest 2025-07-18 at $10
+- **CGC 8**: 1 sale, newest 2024-10-06 at $6
+- **CGC Authentic**: 16 sales, newest 2026-03-19 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-10-18 at $42
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Detective Yoshida #25
 `detective-yoshida-japanese-pikachu-25` · checked 2026-12-25 · https://alt.xyz/itm/d4a470be-e062-469f-9837-02b7e022f513/sold, https://alt.xyz/itm/ba7fc54e-0114-4bb9-b313-e05c20dfd67c/sold
@@ -136318,9 +136327,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-03-29 at $60
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Slowpoke #12
-`slowpoke-hidden-fates-reverse-holo-12` · checked 2026-12-26 · https://alt.xyz/itm/67b677ec-6f64-414d-aca1-c30f9630e745/sold
+`slowpoke-hidden-fates-reverse-holo-12` · checked 2026-12-26 · https://alt.xyz/itm/67b677ec-6f64-414d-aca1-c30f9630e745/sold, https://alt.xyz/itm/1ab9e2d5-abe5-4024-89c3-7a118a1a8840/sold
 
-- **CGC 10**: 2 sales, newest 2026-10-20 at $50
+- **PSA 10**: 6 sales, newest 2023-04-02 at $31
+- **PSA 9**: 13 sales, newest 2024-06-30 at $1
+- **PSA 8**: 4 sales, newest 2026-04-09 at $21
+- **CGC 10**: 4 sales, newest 2026-10-20 at $50
+- **CGC 9**: 2 sales, newest 2026-10-25 at $7
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Zapdos #24
 `zapdos-hidden-fates-reverse-holo-24` · checked 2026-12-25 · https://alt.xyz/itm/39af257b-1f5c-4a90-8277-70c6d3f9a40e/sold, https://alt.xyz/itm/448e7da9-e224-434c-9c54-93ffac683515/sold
