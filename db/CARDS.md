@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661545 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661650 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132014,9 +132014,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-10-04 at $65
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Volcarona Gx #109
-`volcarona-gx-alter-genesis-109` · checked 2026-12-26 · https://alt.xyz/itm/8087a2dd-c8c5-4af7-a7ae-e62f84a695e4/sold
+`volcarona-gx-alter-genesis-109` · checked 2026-12-26 · https://alt.xyz/itm/8087a2dd-c8c5-4af7-a7ae-e62f84a695e4/sold, https://alt.xyz/itm/853f081e-270e-429f-b8e8-def4691569aa/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $62
+- **PSA 10**: 16 sales, newest 2026-12-07 at $62
+- **PSA 9**: 2 sales, newest 2026-02-12 at $14
+- **CGC 10**: 2 sales, newest 2026-12-01 at $39
+- **BGS 9.5**: 1 sale, newest 2026-02-15 at $14
+- **BGS 9**: 1 sale, newest 2026-02-22 at $12
+- **CGC Pristine 10**: 5 sales, newest 2026-11-22 at $43
 
 ## 2019 Pokémon Sun and Moon Black Star Hidden Fates Pin Collection Promo Holo Mew #SM215
 `mew-star-hidden-fates-pin-collection-promo-holo-sm215` · checked 2026-12-25 · https://alt.xyz/itm/7d36f46e-6e98-405a-addd-e0e6d631e0f7/sold, https://alt.xyz/itm/c159d680-78b6-434c-9297-d005ab6d4144/sold
@@ -136435,9 +136440,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-04 at $56
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Kartana #SV33
-`kartana-hidden-fates-holo-sv33` · checked 2026-12-26 · https://alt.xyz/itm/a0de010b-8fbf-442c-9664-dd3882c4c21e/sold
+`kartana-hidden-fates-holo-sv33` · checked 2026-12-26 · https://alt.xyz/itm/a0de010b-8fbf-442c-9664-dd3882c4c21e/sold, https://alt.xyz/itm/86f3338a-4914-4e3f-b437-c6b45747eae7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $60
+- **PSA 10**: 16 sales, newest 2026-12-14 at $60
+- **PSA 9**: 15 sales, newest 2026-11-30 at $8
+- **PSA 8**: 15 sales, newest 2026-09-07 at $6
+- **PSA 7**: 3 sales, newest 2024-03-16 at $2
+- **PSA 6**: 1 sale, newest 2024-02-11 at $10
+- **PSA 4**: 1 sale, newest 2022-02-11 at $6
+- **CGC 10**: 4 sales, newest 2026-12-13 at $13
+- **CGC 9.5**: 1 sale, newest 2025-01-26 at $10
+- **CGC 9**: 9 sales, newest 2026-10-04 at $8
+- **CGC 8.5**: 2 sales, newest 2026-05-24 at $8
+- **BGS 9.5**: 8 sales, newest 2026-03-12 at $7
+- **BGS 9**: 1 sale, newest 2025-05-01 at $2
+- **BGS 8.5**: 1 sale, newest 2021-11-01 at $11
+- **CGC Pristine 10**: 5 sales, newest 2026-12-13 at $31
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Magnemite #SV27
 `magnemite-hidden-fates-holo-sv27` · checked 2026-12-26 · https://alt.xyz/itm/4a038392-4c64-4df9-8915-3ccc5dcecdb0/sold, https://alt.xyz/itm/a859462b-a4a0-4448-91ee-853d17fd0c01/sold
