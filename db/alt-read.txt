@@ -15362,3 +15362,5 @@ gardevoir-sylveon-gx-japanese-night-unison-sm9a-60 | ONEREAD-DONE | 2026-12-26 |
 slowpoke-japanese-metal-11 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades
 slowpoke-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 21 grades
 charmander-japanese-sword-shield-promo-289 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 125 from Alt; pop 26 grades
+channeler-japanese-miracle-twin-holo-105 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 17 grades
+shaymin-japanese-sword-shield-promo-326 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 8 grades

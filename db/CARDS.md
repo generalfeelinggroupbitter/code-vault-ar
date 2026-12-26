@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661348 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661419 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -137135,9 +137135,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $30
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Holo Channeler #105
-`channeler-japanese-miracle-twin-holo-105` · checked 2026-12-26 · https://alt.xyz/itm/f08cb53d-acc0-4b3c-b490-004bc965b7c5/sold
+`channeler-japanese-miracle-twin-holo-105` · checked 2026-12-26 · https://alt.xyz/itm/f08cb53d-acc0-4b3c-b490-004bc965b7c5/sold, https://alt.xyz/itm/24235933-5436-4d1e-9dc7-633027ace4b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $69
+- **PSA 10**: 16 sales, newest 2026-12-19 at $26
+- **PSA 9**: 16 sales, newest 2026-10-17 at $25
+- **PSA 8**: 4 sales, newest 2024-11-17 at $30
+- **CGC 10**: 6 sales, newest 2026-12-17 at $22
+- **CGC 9.5**: 1 sale, newest 2026-01-10 at $39
+- **CGC 9**: 1 sale, newest 2025-06-08 at $11
+- **BGS 9**: 1 sale, newest 2025-02-15 at $23
+- **CGC Pristine 10**: 1 sale, newest 2025-08-28 at $22
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Lapras #12
 `lapras-japanese-miracle-twin-12` · checked 2026-12-26 · https://alt.xyz/itm/68c0eb46-de3d-47a4-a812-4eb84612f41c/sold, https://alt.xyz/itm/046a89dc-e5fe-4587-b678-67b8751b6594/sold
@@ -142591,10 +142598,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-17 at $51
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Shaymin #326SP
-`shaymin-japanese-sword-shield-promo-326` · checked 2026-12-26 · https://alt.xyz/itm/515d19c4-82fc-42d3-9efe-fd557c557d72/sold
+`shaymin-japanese-sword-shield-promo-326` · checked 2026-12-26 · https://alt.xyz/itm/515d19c4-82fc-42d3-9efe-fd557c557d72/sold, https://alt.xyz/itm/cc98e9f2-4507-4ebb-8547-d8635bf85c6d/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $67
-- **PSA 9**: 1 sale, newest 2026-10-06 at $54
+- **CGC 10**: 10 sales, newest 2026-12-14 at $23
+- **CGC 9**: 1 sale, newest 2025-06-29 at $18
+- **CGC 6**: 2 sales, newest 2025-04-28 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-08-26 at $86
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Card Gym Espeon #179SP
 `espeon-japanese-sword-shield-promo-179` · checked 2026-12-26 · https://alt.xyz/itm/774bb55e-b13e-4390-9d7b-bbc589db2c5a/sold, https://alt.xyz/itm/f72f7977-6038-4984-ba0a-bcb2a926ec45/sold
