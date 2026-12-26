@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 659523 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 659704 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134681,9 +134681,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $34
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Snubbull #21
-`snubbull-japanese-detective-pikachu-21` · checked 2026-12-26 · https://alt.xyz/itm/f2c5f98e-8ee2-42bf-91d9-183a123dd3f6/sold
+`snubbull-japanese-detective-pikachu-21` · checked 2026-12-26 · https://alt.xyz/itm/f2c5f98e-8ee2-42bf-91d9-183a123dd3f6/sold, https://alt.xyz/itm/6e74e51d-8409-431b-9724-f31020b21fbb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-24 at $62
+- **PSA 10**: 16 sales, newest 2026-11-21 at $62
+- **PSA 9**: 4 sales, newest 2026-10-18 at $8
+- **CGC 10**: 14 sales, newest 2026-09-29 at $16
+- **CGC 8.5**: 1 sale, newest 2026-05-14 at $4
+- **CGC 8**: 1 sale, newest 2026-08-27 at $10
+- **CGC Pristine 10**: 15 sales, newest 2026-10-25 at $12
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Special Jumbo Card Pack Charizard-Gx Version Detective Pikachu #338SMP
 `detective-pikachu-special-jumbo-card-pack-charizard-gx-version-338` · checked 2026-12-25 · https://alt.xyz/itm/ec1b94ef-22d7-4c35-a7ab-cbe0ea100f0a/sold, https://alt.xyz/itm/f3ff715d-9dee-49ee-a9e3-c4d1045fb052/sold
@@ -138362,9 +138367,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2025-12-19 at $100
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Dusknoir/Trevenant Gx #053
-`dusknoir-trevenant-gx-japanese-tag-team-all-stars-53` · checked 2026-12-26 · https://alt.xyz/itm/3e4b4b2b-0199-4c2e-aa4c-c4eb49ed9107/sold
+`dusknoir-trevenant-gx-japanese-tag-team-all-stars-53` · checked 2026-12-26 · https://alt.xyz/itm/3e4b4b2b-0199-4c2e-aa4c-c4eb49ed9107/sold, https://alt.xyz/itm/9215d75e-cb59-4df0-9c19-6df155c28bb1/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $78
+- **PSA 10**: 14 sales, newest 2026-12-25 at $55
+- **PSA 9**: 16 sales, newest 2026-10-29 at $20
+- **PSA 8**: 6 sales, newest 2026-05-30 at $15
+- **PSA 7**: 2 sales, newest 2026-05-10 at $11
+- **PSA 6**: 1 sale, newest 2026-01-02 at $11
+- **CGC 10**: 16 sales, newest 2026-12-25 at $22
+- **CGC 9.5**: 3 sales, newest 2026-09-27 at $12
+- **CGC 9**: 14 sales, newest 2026-11-26 at $13
+- **CGC 8.5**: 7 sales, newest 2026-11-05 at $38
+- **CGC 8**: 8 sales, newest 2026-09-06 at $12
+- **CGC 7**: 1 sale, newest 2026-12-20 at $7
+- **BGS 10**: 6 sales, newest 2026-07-05 at $80
+- **BGS 9.5**: 15 sales, newest 2026-12-23 at $24
+- **BGS Black Label 10**: 4 sales, newest 2026-04-05 at $375
+- **CGC 5**: 2 sales, newest 2025-09-01 at $15
+- **CGC 7.5**: 2 sales, newest 2026-07-24 at $13
+- **CGC Authentic**: 3 sales, newest 2026-10-21 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $35
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Dusknoir/Trevenant Gx #179
 `dusknoir-trevenant-gx-japanese-tag-team-all-stars-179` · checked 2026-12-25 · https://alt.xyz/itm/a4a1ca11-3809-4442-b7ba-d7bdfcce872d/sold, https://alt.xyz/itm/6c05388a-da1d-411c-a477-98581d46e77d/sold
