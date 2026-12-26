@@ -15322,3 +15322,5 @@ pinsir-gx-hidden-fates-6 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12
 charmander-japanese-card-game-family-card-game-7 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades
 deoxys-star-promo-holo-sm164 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 16 grades
 poke-ball-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 20 grades
+charmander-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 28 grades
+roxie-japanese-tag-team-gx-all-stars-197 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 17 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 658387 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 658592 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131174,9 +131174,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-10-22 at $64
 
 ## 2019 Pokémon Old Maid Japanese Charmander
-`charmander-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/7aa709f2-f4d5-434f-bc11-3ae63056eee6/sold
+`charmander-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/7aa709f2-f4d5-434f-bc11-3ae63056eee6/sold, https://alt.xyz/itm/8a6dc6d9-fbfd-40bc-b4e5-8ddb711c1b0c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $70
+- **PSA 10**: 16 sales, newest 2026-12-23 at $51
+- **PSA 9**: 14 sales, newest 2026-12-22 at $6
+- **PSA 8**: 4 sales, newest 2026-03-21 at $31
+- **PSA 7**: 1 sale, newest 2025-06-11 at $5
+- **CGC 10**: 16 sales, newest 2026-12-21 at $11
+- **CGC 9.5**: 15 sales, newest 2026-09-13 at $7
+- **CGC 9**: 16 sales, newest 2026-12-15 at $8
+- **CGC 8.5**: 9 sales, newest 2026-11-01 at $7
+- **CGC 8**: 4 sales, newest 2026-09-11 at $9
+- **CGC 7**: 1 sale, newest 2026-03-08 at $7
+- **BGS 10**: 15 sales, newest 2026-12-18 at $36
+- **BGS 9.5**: 15 sales, newest 2026-12-10 at $20
+- **BGS 9**: 3 sales, newest 2025-06-05 at $8
+- **BGS 8.5**: 1 sale, newest 2024-10-27 at $10
+- **BGS 8**: 1 sale, newest 2023-11-05 at $3
+- **BGS Black Label 10**: 7 sales, newest 2026-11-05 at $750
+- **CGC 7.5**: 5 sales, newest 2026-08-23 at $11
+- **CGC Authentic**: 3 sales, newest 2026-08-03 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-12-26 at $25
 
 ## 2019 Pokémon Old Maid Japanese Ditto
 `ditto-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/b6be517b-dfe4-40c0-85ff-434de93ce074/sold
@@ -138777,11 +138795,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-27 at $51
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Roxie #197
-`roxie-japanese-tag-team-gx-all-stars-197` · checked 2026-12-26 · https://alt.xyz/itm/aaa9488f-6369-41cb-a5b0-5c25fffe036a/sold
+`roxie-japanese-tag-team-gx-all-stars-197` · checked 2026-12-26 · https://alt.xyz/itm/aaa9488f-6369-41cb-a5b0-5c25fffe036a/sold, https://alt.xyz/itm/cd60ec08-4784-408f-b7e0-4ba4f82e95b9/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $61
-- **PSA 9**: 1 sale, newest 2026-10-27 at $70
-- **CGC 10**: 1 sale, newest 2026-10-31 at $63
+- **PSA 10**: 16 sales, newest 2026-09-29 at $61
+- **PSA 9**: 16 sales, newest 2026-10-27 at $70
+- **CGC 10**: 7 sales, newest 2026-10-31 at $63
+- **CGC 9**: 1 sale, newest 2025-09-21 at $65
+- **BGS 10**: 1 sale, newest 2025-11-16 at $120
+- **BGS 9.5**: 3 sales, newest 2025-03-02 at $78
+- **CGC Pristine 10**: 4 sales, newest 2026-02-18 at $200
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Sceptile Gx #10
 `sceptile-gx-japanese-tag-team-all-stars-10` · checked 2026-12-26 · https://alt.xyz/itm/31ed4b83-2dfa-4ee5-b315-9363c169e215/sold
