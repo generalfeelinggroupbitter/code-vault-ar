@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 662275 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 662536 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131402,10 +131402,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-23 at $50
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Bulbasaur
-`bulbasaur-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/42535c96-bacb-4ca4-8e83-b5dcf97fcb96/sold
+`bulbasaur-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/42535c96-bacb-4ca4-8e83-b5dcf97fcb96/sold, https://alt.xyz/itm/aeb55031-a4fd-45bc-9463-e39ea91cdce1/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $59
-- **BGS 10**: 1 sale, newest 2026-12-02 at $53
+- **PSA 10**: 16 sales, newest 2026-12-25 at $30
+- **PSA 9**: 16 sales, newest 2026-12-22 at $2
+- **PSA 8**: 3 sales, newest 2026-11-08 at $26
+- **PSA 5**: 2 sales, newest 2025-03-24 at $9
+- **CGC 10**: 16 sales, newest 2026-12-25 at $12
+- **CGC 9.5**: 16 sales, newest 2026-12-07 at $7
+- **CGC 9**: 16 sales, newest 2026-12-04 at $6
+- **CGC 8.5**: 10 sales, newest 2026-08-16 at $8
+- **CGC 8**: 8 sales, newest 2026-12-04 at $3
+- **CGC 7**: 4 sales, newest 2026-08-21 at $9
+- **BGS 10**: 15 sales, newest 2026-12-18 at $37
+- **BGS 9.5**: 15 sales, newest 2026-12-17 at $29
+- **BGS 9**: 5 sales, newest 2024-06-16 at $7
+- **BGS Black Label 10**: 2 sales, newest 2025-01-22 at $50
+- **CGC 7.5**: 4 sales, newest 2026-08-14 at $6
+- **CGC Authentic**: 6 sales, newest 2026-09-04 at $5
+- **CGC Pristine 10**: 13 sales, newest 2026-12-25 at $21
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Eevee
 `eevee-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/2a220137-b4c3-41d1-b90b-a102b2d1ca40/sold
@@ -136363,9 +136378,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-01 at $44
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Guzma #SV84
-`guzma-hidden-fates-sv84` · checked 2026-12-26 · https://alt.xyz/itm/06ebcaf4-0e95-4d62-8f70-323e7dc22c4f/sold
+`guzma-hidden-fates-sv84` · checked 2026-12-26 · https://alt.xyz/itm/06ebcaf4-0e95-4d62-8f70-323e7dc22c4f/sold, https://alt.xyz/itm/43d67976-bbeb-4f29-8186-4f5f2abcd631/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-14 at $55
+- **PSA 10**: 15 sales, newest 2026-12-14 at $55
+- **PSA 9**: 16 sales, newest 2026-12-06 at $11
+- **PSA 8**: 16 sales, newest 2026-04-17 at $15
+- **PSA 7**: 3 sales, newest 2023-11-26 at $12
+- **PSA 6**: 1 sale, newest 2022-04-16 at $15
+- **CGC 10**: 16 sales, newest 2026-11-23 at $11
+- **CGC 9**: 8 sales, newest 2026-03-06 at $7
+- **CGC 8.5**: 3 sales, newest 2026-05-11 at $15
+- **BGS 10**: 3 sales, newest 2025-02-12 at $33
+- **BGS 9.5**: 11 sales, newest 2025-12-07 at $20
+- **BGS 9**: 1 sale, newest 2025-03-27 at $10
+- **CGC Pristine 10**: 10 sales, newest 2026-10-13 at $50
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Guzzlord Gx #SV71
 `guzzlord-gx-hidden-fates-sv71` · checked 2026-12-26 · https://alt.xyz/itm/32790597-8e50-4380-8a16-0861a5050a7f/sold, https://alt.xyz/itm/2873db79-82d8-4ad9-b46b-a33981f50dfc/sold
