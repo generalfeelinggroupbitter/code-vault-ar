@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 657200 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 657242 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -139032,10 +139032,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2025-05-22 at $225
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Gyarados #30
-`gyarados-team-up-holo-30` · checked 2026-12-26 · https://alt.xyz/itm/914e2db0-ca14-4364-b933-ea5810e728db/sold
+`gyarados-team-up-holo-30` · checked 2026-12-26 · https://alt.xyz/itm/914e2db0-ca14-4364-b933-ea5810e728db/sold, https://alt.xyz/itm/9e41ace2-ce0e-4bf6-ace9-5a94c80f0abf/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $75
-- **CGC 10**: 1 sale, newest 2026-10-10 at $71
+- **PSA 10**: 13 sales, newest 2026-11-02 at $1,706
+- **PSA 9**: 16 sales, newest 2026-11-22 at $55
+- **PSA 8**: 8 sales, newest 2026-03-14 at $18
+- **PSA 7**: 2 sales, newest 2025-09-02 at $13
+- **CGC 10**: 3 sales, newest 2026-12-18 at $21
+- **CGC 8.5**: 1 sale, newest 2026-12-08 at $25
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $8
 
 ## 2019 Pokémon Sun and Moon Team Up Holo Jirachi #99
 `jirachi-team-up-holo-99` · checked 2026-12-25 · https://alt.xyz/itm/8fe030ad-7f03-497c-847e-64559314f3b8/sold, https://alt.xyz/itm/bceaecfb-f7b4-43f4-85b0-be2f642667af/sold
