@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 648132 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 648310 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134228,9 +134228,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-02 at $86
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Greninja Gx #13
-`greninja-gx-japanese-detective-pikachu-13` · checked 2026-12-26 · https://alt.xyz/itm/6ca0c98f-623f-4996-8679-8c1e1b6bfb2f/sold
+`greninja-gx-japanese-detective-pikachu-13` · checked 2026-12-26 · https://alt.xyz/itm/6ca0c98f-623f-4996-8679-8c1e1b6bfb2f/sold, https://alt.xyz/itm/8123475e-7d63-41d3-9adf-4b47256441b4/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $105
+- **PSA 10**: 15 sales, newest 2026-12-20 at $55
+- **PSA 9**: 16 sales, newest 2026-11-22 at $29
+- **PSA 8**: 5 sales, newest 2026-08-26 at $50
+- **PSA 7**: 1 sale, newest 2026-10-06 at $11
+- **PSA 6**: 1 sale, newest 2026-01-25 at $8
+- **CGC 10**: 16 sales, newest 2026-11-15 at $20
+- **CGC 9.5**: 4 sales, newest 2025-04-21 at $18
+- **CGC 9**: 8 sales, newest 2026-10-29 at $17
+- **CGC 8.5**: 2 sales, newest 2026-11-25 at $13
+- **CGC 7.5**: 2 sales, newest 2026-04-27 at $8
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-25 at $65
+- **TAG**: 1 sale, newest 2026-03-19 at $76
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Magikarp #011
 `magikarp-japanese-detective-pikachu-11` · checked 2026-12-26 · https://alt.xyz/itm/d59d4fb9-a88f-4f73-a30c-608194b4a809/sold
@@ -135613,9 +135625,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-22 at $55
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Silvally Gx #SV79
-`silvally-gx-hidden-fates-sv79` · checked 2026-12-26 · https://alt.xyz/itm/01300c7a-a2c1-4087-a8cc-2defdac3460d/sold
+`silvally-gx-hidden-fates-sv79` · checked 2026-12-26 · https://alt.xyz/itm/01300c7a-a2c1-4087-a8cc-2defdac3460d/sold, https://alt.xyz/itm/56cfdc0b-f20b-479d-922d-eeb98203cfc8/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-22 at $119
+- **PSA 10**: 15 sales, newest 2026-12-22 at $119
+- **PSA 9**: 16 sales, newest 2026-12-21 at $32
+- **PSA 8**: 16 sales, newest 2025-10-10 at $27
+- **PSA 6**: 2 sales, newest 2025-07-29 at $8
+- **PSA 5**: 1 sale, newest 2021-06-05 at $6
+- **PSA 4**: 1 sale, newest 2023-02-12 at $5
+- **CGC 10**: 16 sales, newest 2026-12-24 at $35
+- **CGC 9.5**: 2 sales, newest 2026-04-23 at $15
+- **CGC 9**: 9 sales, newest 2026-11-28 at $12
+- **CGC 8.5**: 1 sale, newest 2026-04-13 at $15
+- **BGS 9.5**: 4 sales, newest 2023-07-23 at $25
+- **BGS 9**: 5 sales, newest 2026-05-03 at $10
+- **CGC Pristine 10**: 10 sales, newest 2026-09-13 at $80
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Stakataka Gx #SV74
 `stakataka-gx-hidden-fates-sv74` · checked 2026-12-26 · https://alt.xyz/itm/05afc4c9-c85a-4752-89c0-db5312b2d620/sold

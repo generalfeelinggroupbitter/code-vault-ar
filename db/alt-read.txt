@@ -15202,3 +15202,5 @@ rayquaza-v-japanese-sword-shield-promo-210 | ONEREAD-DONE | 2026-12-26 | replace
 eevee-gx-japanese-tag-team-all-stars-187 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 16 grades
 charizard-japanese-detective-pikachu-6 | ONEREAD-DONE | 2026-12-26 | replaced 6 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 26 grades
 scyther-hidden-fates-holo-sv1 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 29 grades
+silvally-gx-hidden-fates-sv79 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 23 grades
+greninja-gx-japanese-detective-pikachu-13 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 19 grades
