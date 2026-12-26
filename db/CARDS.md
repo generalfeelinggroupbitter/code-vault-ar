@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661419 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661517 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134955,9 +134955,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-08-17 at $50
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Honchkrow Gx #102
-`honchkrow-gx-japanese-double-blaze-102` · checked 2026-12-26 · https://alt.xyz/itm/c1732163-c2b7-47e8-9ddf-d2ab9cee66b5/sold
+`honchkrow-gx-japanese-double-blaze-102` · checked 2026-12-26 · https://alt.xyz/itm/c1732163-c2b7-47e8-9ddf-d2ab9cee66b5/sold, https://alt.xyz/itm/f30d150f-71d3-4067-a1cf-de1e0e0e0660/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $67
+- **PSA 10**: 15 sales, newest 2026-10-22 at $67
+- **PSA 9**: 6 sales, newest 2024-11-19 at $10
+- **CGC 10**: 1 sale, newest 2026-01-18 at $17
+- **CGC Pristine 10**: 3 sales, newest 2026-09-13 at $18
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Machamp/Marshadow Gx #042
 `machamp-marshadow-gx-japanese-double-blaze-42` · checked 2026-12-26 · https://alt.xyz/itm/d04c220f-7e87-48a9-b1ec-4dfaee4f58ec/sold, https://alt.xyz/itm/25f1497d-8411-4140-b5d3-66e979e26529/sold
@@ -136348,9 +136351,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-10-11 at $84
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Buzzwole #SV24
-`buzzwole-hidden-fates-holo-sv24` · checked 2026-12-26 · https://alt.xyz/itm/c879835b-e262-468c-a7b6-fc28866894fc/sold
+`buzzwole-hidden-fates-holo-sv24` · checked 2026-12-26 · https://alt.xyz/itm/c879835b-e262-468c-a7b6-fc28866894fc/sold, https://alt.xyz/itm/726b094d-2f8f-46af-a3ec-372f9de215e9/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $66
+- **PSA 10**: 15 sales, newest 2026-11-14 at $40
+- **PSA 9**: 16 sales, newest 2026-12-04 at $15
+- **PSA 8**: 14 sales, newest 2024-12-29 at $11
+- **PSA 7**: 2 sales, newest 2023-02-23 at $10
+- **CGC 10**: 13 sales, newest 2026-12-13 at $8
+- **CGC 9.5**: 1 sale, newest 2026-02-16 at $7
+- **CGC 9**: 6 sales, newest 2026-11-18 at $3
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $8
+- **BGS 9.5**: 2 sales, newest 2022-07-10 at $14
+- **CGC Pristine 10**: 7 sales, newest 2026-09-26 at $21
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Charmeleon #SV7
 `charmeleon-hidden-fates-holo-sv7` · checked 2026-12-26 · https://alt.xyz/itm/3961a988-a1f2-41d3-8b61-ca98710ee265/sold, https://alt.xyz/itm/8397f810-1c56-4e6f-a562-f7e5d2a93dc5/sold
