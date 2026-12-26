@@ -1,0 +1,37 @@
+{
+ "id": "charmander-japanese-card-game-family-card-game-7",
+ "name": "2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Charmander #007",
+ "game": "pokemon",
+ "match": [
+  "CHARMANDER",
+  "CARD GAME FAMILY CARD GAME",
+  "7"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9114f62f-14d9-4a8e-addd-eaa5add6fb9b/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

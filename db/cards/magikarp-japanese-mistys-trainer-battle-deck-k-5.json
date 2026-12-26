@@ -1,0 +1,37 @@
+{
+ "id": "magikarp-japanese-mistys-trainer-battle-deck-k-5",
+ "name": "2019 Misty's Trainer Battle Deck - Sm K - Japanese Magikarp #005",
+ "game": "pokemon",
+ "match": [
+  "MAGIKARP",
+  "MISTYS TRAINER BATTLE DECK K",
+  "5"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 74,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 63,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8cdb4e26-bfa5-4a87-a705-fb719c7a6b45/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

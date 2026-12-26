@@ -1,0 +1,45 @@
+{
+ "id": "pinsir-gx-hidden-fates-6",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Pinsir Gx #6",
+ "game": "pokemon",
+ "match": [
+  "PINSIR GX",
+  "HIDDEN FATES",
+  "6"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-23",
+   "g": "PSA 10",
+   "usd": 64,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/049c76f5-9463-4ae1-8848-80b7070f3d24/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

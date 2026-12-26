@@ -1,0 +1,39 @@
+{
+ "id": "munchlax-unified-minds-reverse-holo-173",
+ "name": "2019 Pokémon Sun and Moon Unified Minds Reverse Holo Munchlax #173",
+ "game": "pokemon",
+ "match": [
+  "MUNCHLAX",
+  "UNIFIED MINDS",
+  "173"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 8",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 8",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7153ba50-8342-4b7d-81e5-baf0850fda9d/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

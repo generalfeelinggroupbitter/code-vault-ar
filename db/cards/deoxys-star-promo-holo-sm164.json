@@ -1,0 +1,40 @@
+{
+ "id": "deoxys-star-promo-holo-sm164",
+ "name": "2019 Black Star Promos - Sun & Moon English Holo Team Up Three Pack Blisters Deoxys #SM164",
+ "game": "pokemon",
+ "match": [
+  "DEOXYS",
+  "STAR",
+  "SM164"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 6",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 8",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0a6c7e34-f735-45d4-9bca-2a2de50a1f94/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

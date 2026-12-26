@@ -1,0 +1,37 @@
+{
+ "id": "snubbull-japanese-detective-pikachu-21",
+ "name": "2019 Pokémon Sun and Moon Detective Pikachu Japanese Snubbull #21",
+ "game": "pokemon",
+ "match": [
+  "SNUBBULL",
+  "DETECTIVE PIKACHU",
+  "21"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f2c5f98e-8ee2-42bf-91d9-183a123dd3f6/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

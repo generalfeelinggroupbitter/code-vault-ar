@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-mcdonalds-collection-holo-6",
+ "name": "2019 Pokémon Mcdonald's Collection Holo Pikachu #6",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "MCDONALDS COLLECTION",
+  "6"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 5",
+   "usd": 64,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 5",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e13d36eb-a6f8-4a16-8cc4-5ee8e37f5ddc/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

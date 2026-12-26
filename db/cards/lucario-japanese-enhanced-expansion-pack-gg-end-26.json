@@ -1,0 +1,37 @@
+{
+ "id": "lucario-japanese-enhanced-expansion-pack-gg-end-26",
+ "name": "2019 Pokémon Enhanced Expansion Pack Gg End Japanese Lucario #26",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO",
+  "ENHANCED EXPANSION PACK GG END",
+  "26"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8df501e2-ac4f-4113-8d62-0692c5494188/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

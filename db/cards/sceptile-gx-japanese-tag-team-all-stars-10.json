@@ -1,0 +1,37 @@
+{
+ "id": "sceptile-gx-japanese-tag-team-all-stars-10",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Sceptile Gx #10",
+ "game": "pokemon",
+ "match": [
+  "SCEPTILE GX",
+  "TAG TEAM ALL STARS",
+  "10"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/31ed4b83-2dfa-4ee5-b315-9363c169e215/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

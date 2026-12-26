@@ -1,0 +1,38 @@
+{
+ "id": "flareon-japanese-tag-team-gx-all-stars-19",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Flareon #19",
+ "game": "pokemon",
+ "match": [
+  "FLAREON",
+  "TAG TEAM GX ALL STARS",
+  "19"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d8100813-ace5-4615-ac3e-2049939f9074/sold",
+  "https://alt.xyz/itm/3619a7e6-718e-4bb6-8861-2db7507c49d8/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}

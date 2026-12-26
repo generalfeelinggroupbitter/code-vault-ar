@@ -1,0 +1,40 @@
+{
+ "id": "magnezone-hidden-fates-holo-sv29",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Holo Magnezone #SV29",
+ "game": "pokemon",
+ "match": [
+  "MAGNEZONE",
+  "HIDDEN FATES",
+  "SV29"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4bc677f0-22ba-49bc-8425-eca884cdc9a4/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $61",
+ "asOf": "2026-12-26"
+}
