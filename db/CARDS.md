@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 657102 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 657200 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129958,9 +129958,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-17 at $84
 
 ## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Dedenne Gx #57
-`dedenne-gx-2019-world-championships-deck-pikarom-judge-57` · checked 2026-12-26 · https://alt.xyz/itm/2c0ca242-512e-441b-bb61-77cc8516657a/sold
+`dedenne-gx-2019-world-championships-deck-pikarom-judge-57` · checked 2026-12-26 · https://alt.xyz/itm/2c0ca242-512e-441b-bb61-77cc8516657a/sold, https://alt.xyz/itm/238286af-d0e5-45e0-bf48-d1c61f7f5d48/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $91
+- **PSA 10**: 10 sales, newest 2026-12-17 at $99
+- **PSA 9**: 3 sales, newest 2026-03-26 at $14
 
 ## 2019 Pokémon 2019 World Championships Deck: Pikarom Judge Mew #76
 `mew-2019-world-championships-deck-pikarom-judge-76` · checked 2026-12-25 · https://alt.xyz/itm/f9a66b5f-2c5d-4c38-bf9f-a8aa615d569e/sold, https://alt.xyz/itm/a1cf9a55-8e9d-442e-a986-4e06c62975c6/sold
@@ -134543,9 +134544,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-28 at $169
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Reverse Holo Psyduck #10
-`psyduck-japanese-detective-pikachu-reverse-holo-10` · checked 2026-12-26 · https://alt.xyz/itm/1e7f9d90-88e8-43e8-8295-d4bd75cedecd/sold
+`psyduck-japanese-detective-pikachu-reverse-holo-10` · checked 2026-12-26 · https://alt.xyz/itm/1e7f9d90-88e8-43e8-8295-d4bd75cedecd/sold, https://alt.xyz/itm/e0b7507b-0756-4973-bf71-5a1175dc274a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $72
+- **PSA 10**: 16 sales, newest 2026-11-20 at $110
+- **PSA 9**: 16 sales, newest 2026-12-16 at $25
+- **PSA 8**: 2 sales, newest 2026-03-03 at $16
+- **PSA 3**: 1 sale, newest 2026-08-25 at $47
+- **CGC 10**: 16 sales, newest 2026-12-11 at $18
+- **CGC 9.5**: 4 sales, newest 2026-11-22 at $7
+- **CGC 9**: 14 sales, newest 2026-12-04 at $14
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $11
+- **CGC 7.5**: 2 sales, newest 2025-12-14 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $34
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Snubbull #21
 `snubbull-japanese-detective-pikachu-21` · checked 2026-12-26 · https://alt.xyz/itm/f2c5f98e-8ee2-42bf-91d9-183a123dd3f6/sold
