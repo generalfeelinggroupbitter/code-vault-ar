@@ -15312,3 +15312,5 @@ psyduck-hidden-fates-reverse-holo-11 | ONEREAD-DONE | 2026-12-26 | replaced 2 sa
 mt-coronet-hidden-fates-sv89 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades
 pheromosa-buzzwole-gx-japanese-full-metal-wall-holo-1 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 25 grades
 gabite-hidden-fates-holo-sv39 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 22 grades
+arceus-dialga-palkia-gx-japanese-alter-genesis-65 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 26 grades
+munchlax-unified-minds-reverse-holo-173 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 11 grades

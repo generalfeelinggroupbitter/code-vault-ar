@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 657702 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 657818 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131738,9 +131738,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-07-17 at $80
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Arceus/Dialga/Palkia Gx #065
-`arceus-dialga-palkia-gx-japanese-alter-genesis-65` · checked 2026-12-26 · https://alt.xyz/itm/0a50d24d-55fc-44cb-983f-fba84915df9b/sold
+`arceus-dialga-palkia-gx-japanese-alter-genesis-65` · checked 2026-12-26 · https://alt.xyz/itm/0a50d24d-55fc-44cb-983f-fba84915df9b/sold, https://alt.xyz/itm/3982708c-a994-4ae5-a35a-46a9fe1bef99/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-03 at $68
+- **PSA 10**: 16 sales, newest 2026-12-24 at $65
+- **PSA 9**: 16 sales, newest 2026-12-24 at $28
+- **PSA 8**: 6 sales, newest 2026-06-20 at $26
+- **PSA 7**: 2 sales, newest 2026-04-12 at $22
+- **PSA 6**: 1 sale, newest 2026-08-31 at $25
+- **PSA 5**: 1 sale, newest 2026-02-08 at $15
+- **CGC 10**: 14 sales, newest 2026-12-16 at $30
+- **CGC 9.5**: 2 sales, newest 2026-10-18 at $14
+- **CGC 9**: 16 sales, newest 2026-12-15 at $11
+- **CGC 8.5**: 3 sales, newest 2026-10-20 at $16
+- **CGC 8**: 3 sales, newest 2026-08-23 at $9
+- **BGS 10**: 4 sales, newest 2024-11-18 at $28
+- **BGS 9.5**: 7 sales, newest 2026-12-10 at $32
+- **BGS Black Label 10**: 2 sales, newest 2026-01-18 at $576
+- **CGC 6.5**: 3 sales, newest 2026-10-30 at $19
+- **CGC 7.5**: 3 sales, newest 2025-02-01 at $10
+- **CGC Authentic**: 3 sales, newest 2026-11-22 at $12
+- **CGC Pristine 10**: 14 sales, newest 2026-12-12 at $34
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Arceus/Dialga/Palkia Gx #100
 `arceus-dialga-palkia-gx-japanese-alter-genesis-100` · checked 2026-12-25 · https://alt.xyz/itm/4acb3955-d30b-43df-9047-575c4d82640f/sold, https://alt.xyz/itm/f78c7384-9f9d-4bf1-8566-87823a9922ea/sold
@@ -141261,9 +141278,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-12-10 at $350
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Munchlax #173
-`munchlax-unified-minds-reverse-holo-173` · checked 2026-12-26 · https://alt.xyz/itm/7153ba50-8342-4b7d-81e5-baf0850fda9d/sold
+`munchlax-unified-minds-reverse-holo-173` · checked 2026-12-26 · https://alt.xyz/itm/7153ba50-8342-4b7d-81e5-baf0850fda9d/sold, https://alt.xyz/itm/238fbaea-7d73-477d-b180-08cbeee6bd80/sold
 
+- **PSA 9**: 1 sale, newest 2025-12-05 at $51
 - **PSA 8**: 1 sale, newest 2026-11-10 at $77
+- **CGC 9**: 1 sale, newest 2026-10-14 at $48
+- **CGC 8.5**: 1 sale, newest 2026-08-30 at $14
 - **CGC 8**: 1 sale, newest 2026-10-30 at $61
 
 ## 2019 Pokémon Sun and Moon Unified Minds Reverse Holo Munna #88
