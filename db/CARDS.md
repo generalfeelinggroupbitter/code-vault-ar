@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661082 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661348 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131308,9 +131308,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-24 at $25
 
 ## 2019 Pokémon Old Maid Japanese Slowpoke
-`slowpoke-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/18789b07-757d-4d05-a7dd-8870f5389417/sold
+`slowpoke-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/18789b07-757d-4d05-a7dd-8870f5389417/sold, https://alt.xyz/itm/b793855e-3c46-4cf3-82f2-cf6b7de7d40d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-21 at $70
+- **PSA 10**: 16 sales, newest 2026-12-22 at $45
+- **PSA 9**: 15 sales, newest 2026-12-22 at $5
+- **CGC 10**: 15 sales, newest 2026-12-24 at $20
+- **CGC 9.5**: 15 sales, newest 2026-09-13 at $9
+- **CGC 9**: 16 sales, newest 2026-12-11 at $7
+- **CGC 8.5**: 4 sales, newest 2026-10-01 at $8
+- **CGC 8**: 7 sales, newest 2026-12-21 at $6
+- **BGS 10**: 14 sales, newest 2026-12-02 at $50
+- **BGS 9.5**: 16 sales, newest 2026-10-05 at $30
+- **BGS 9**: 1 sale, newest 2023-11-05 at $8
+- **BGS Black Label 10**: 4 sales, newest 2026-08-10 at $280
+- **CGC 7.5**: 5 sales, newest 2026-10-04 at $5
+- **CGC Authentic**: 2 sales, newest 2026-08-25 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-12-25 at $15
 
 ## 2019 Pokémon Old Maid Japanese Spare Card
 `spare-card-japanese-old-maid` · checked 2026-12-25 · https://alt.xyz/itm/f77b931d-168d-434b-a580-f992cd32a946/sold, https://alt.xyz/itm/aa5de530-36c0-41b4-8543-0c09e14590e6/sold
@@ -142658,9 +142671,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-12-10 at $492
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Go Gift Campaign Charmander #289SP
-`charmander-japanese-sword-shield-promo-289` · checked 2026-12-26 · https://alt.xyz/itm/46bc451c-b9c1-4a4b-bcc8-c4759469b1ee/sold
+`charmander-japanese-sword-shield-promo-289` · checked 2026-12-26 · https://alt.xyz/itm/46bc451c-b9c1-4a4b-bcc8-c4759469b1ee/sold, https://alt.xyz/itm/5aa8e645-8be0-4e34-bae0-8244cb0bd22f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $56
+- **PSA 10**: 16 sales, newest 2026-12-22 at $50
+- **PSA 9**: 16 sales, newest 2026-12-10 at $22
+- **PSA 8**: 4 sales, newest 2026-12-12 at $2
+- **PSA 7**: 1 sale, newest 2024-01-03 at $12
+- **PSA 5**: 2 sales, newest 2024-01-22 at $6
+- **CGC 10**: 15 sales, newest 2026-12-24 at $26
+- **CGC 9.5**: 6 sales, newest 2026-05-18 at $32
+- **CGC 9**: 16 sales, newest 2026-12-20 at $6
+- **CGC 8.5**: 7 sales, newest 2026-11-08 at $11
+- **CGC 8**: 6 sales, newest 2026-06-14 at $12
+- **BGS 10**: 4 sales, newest 2026-04-26 at $91
+- **BGS 9.5**: 6 sales, newest 2026-07-02 at $20
+- **BGS Black Label 10**: 6 sales, newest 2026-05-07 at $950
+- **CGC 7.5**: 3 sales, newest 2026-08-06 at $11
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $17
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Goi Special Mewtwo V #273SP
 `mewtwo-v-japanese-sword-shield-promo-273` · checked 2026-12-26 · https://alt.xyz/itm/8d43eaa1-0a7a-4208-be97-02c428e119d3/sold, https://alt.xyz/itm/2194b5ff-1df9-48b5-99c9-f54fcd10f0ea/sold

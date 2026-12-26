@@ -15360,3 +15360,5 @@ alolan-muk-gx-muk-japanese-double-blaze-29 | ONEREAD-DONE | 2026-12-26 | replace
 vileplume-gx-japanese-dream-league-3 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 23 grades
 gardevoir-sylveon-gx-japanese-night-unison-sm9a-60 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
 slowpoke-japanese-metal-11 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades
+slowpoke-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 21 grades
+charmander-japanese-sword-shield-promo-289 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 125 from Alt; pop 26 grades
