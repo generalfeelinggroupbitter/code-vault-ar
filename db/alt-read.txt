@@ -15272,3 +15272,5 @@ ditto-japanese-detective-pikachu-23 | ONEREAD-DONE | 2026-12-26 | replaced 2 sal
 ralts-hidden-fates-holo-sv34 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 22 grades
 riolu-hidden-fates-holo-sv21 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 22 grades
 guzma-hala-alter-genesis-105 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
+lady-hidden-fates-sv86 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 24 grades
+lucario-melmetal-gx-japanese-tag-team-all-stars-83 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 25 grades

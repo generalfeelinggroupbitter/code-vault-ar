@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 654562 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 654818 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136068,9 +136068,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-28 at $70
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Lady #SV86
-`lady-hidden-fates-sv86` · checked 2026-12-26 · https://alt.xyz/itm/7fcefb21-97fb-4937-a0cb-88d16f112171/sold
+`lady-hidden-fates-sv86` · checked 2026-12-26 · https://alt.xyz/itm/7fcefb21-97fb-4937-a0cb-88d16f112171/sold, https://alt.xyz/itm/08b800db-2a9f-437f-bf24-9acd5cb5399f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $80
+- **PSA 10**: 16 sales, newest 2026-12-24 at $51
+- **PSA 9**: 16 sales, newest 2026-12-21 at $30
+- **PSA 8**: 16 sales, newest 2026-03-24 at $20
+- **PSA 7**: 1 sale, newest 2023-07-06 at $21
+- **CGC 10**: 16 sales, newest 2026-12-17 at $24
+- **CGC 9.5**: 2 sales, newest 2026-03-21 at $12
+- **CGC 9**: 9 sales, newest 2026-04-05 at $15
+- **CGC 8.5**: 2 sales, newest 2026-06-03 at $9
+- **CGC 8**: 1 sale, newest 2025-11-09 at $10
+- **BGS 10**: 3 sales, newest 2023-09-25 at $100
+- **BGS 9.5**: 12 sales, newest 2024-10-27 at $17
+- **BGS 9**: 6 sales, newest 2023-09-10 at $21
+- **BGS 8.5**: 1 sale, newest 2023-07-23 at $24
+- **CGC Pristine 10**: 11 sales, newest 2026-11-24 at $85
+- **PSA 8.5**: 1 sale, newest 2025-12-30 at $15
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Mt. Coronet #SV89
 `mt-coronet-hidden-fates-sv89` · checked 2026-12-26 · https://alt.xyz/itm/fb2aac10-56ce-4d88-a5f9-6fbec7efd6c5/sold
@@ -138190,9 +138204,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-13 at $600
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Lucario/Melmetal Gx #083
-`lucario-melmetal-gx-japanese-tag-team-all-stars-83` · checked 2026-12-26 · https://alt.xyz/itm/2749422b-139f-427c-949e-7c050ab03877/sold
+`lucario-melmetal-gx-japanese-tag-team-all-stars-83` · checked 2026-12-26 · https://alt.xyz/itm/2749422b-139f-427c-949e-7c050ab03877/sold, https://alt.xyz/itm/2e65800c-a7d5-41e0-8dc5-726f1ee3ed1e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-26 at $83
+- **PSA 10**: 16 sales, newest 2026-12-23 at $60
+- **PSA 9**: 16 sales, newest 2026-12-05 at $31
+- **PSA 8**: 12 sales, newest 2026-07-27 at $30
+- **PSA 7**: 1 sale, newest 2026-05-10 at $16
+- **CGC 10**: 16 sales, newest 2026-12-20 at $16
+- **CGC 9.5**: 11 sales, newest 2026-05-31 at $20
+- **CGC 9**: 14 sales, newest 2026-12-25 at $13
+- **CGC 8.5**: 10 sales, newest 2026-12-20 at $11
+- **CGC 8**: 9 sales, newest 2026-09-06 at $10
+- **BGS 10**: 2 sales, newest 2026-03-12 at $45
+- **BGS 9.5**: 12 sales, newest 2026-12-23 at $21
+- **BGS 9**: 2 sales, newest 2026-09-25 at $25
+- **BGS Black Label 10**: 3 sales, newest 2026-04-08 at $850
+- **CGC 6**: 4 sales, newest 2026-04-20 at $8
+- **CGC 7.5**: 3 sales, newest 2026-09-06 at $8
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $35
+- **PSA Authentic**: 1 sale, newest 2023-10-21 at $300
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Machamp/Marshadow Gx #067
 `machamp-marshadow-gx-japanese-tag-team-all-stars-67` · checked 2026-12-26 · https://alt.xyz/itm/3a61acc4-0035-4274-9513-9d5a369db5e2/sold
