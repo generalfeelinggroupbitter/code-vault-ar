@@ -15258,3 +15258,5 @@ tapu-lele-gx-hidden-fates-sv94 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (l
 froakie-hidden-fates-holo-sv11 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 24 grades
 snivy-venusaur-gx-japanese-remix-bout-1 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 25 grades
 onix-gx-hidden-fates-36 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 23 grades
+tapu-fini-gx-hidden-fates-sv92 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 23 grades
+rowlet-hidden-fates-holo-sv2 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 24 grades
