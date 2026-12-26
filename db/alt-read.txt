@@ -15192,3 +15192,5 @@ pikachu-v-japanese-sword-shield-promo-121 | ONEREAD-DONE | 2026-12-26 | replaced
 braixen-charizard-gx-japanese-remix-bout-holo-8 | ONEREAD-DONE | 2026-12-26 | replaced 13 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 33 grades
 shibuyas-pikachu-japanese-sword-shield-promo-2 | ONEREAD-DONE | 2026-12-26 | replaced 23 sales (last 12 months + Alt's span per grade) with 286 from Alt; pop 43 grades
 arcanine-holo-unbroken-bonds-holo-22 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 8 grades
+brooklet-hill-hidden-fates-sv88 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 20 grades
+mewtwo-gx-japanese-detective-pikachu-17 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 17 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 647269 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 647437 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134217,9 +134217,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-24 at $103
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Mewtwo Gx #017
-`mewtwo-gx-japanese-detective-pikachu-17` · checked 2026-12-26 · https://alt.xyz/itm/0cf2ebf9-2bc9-418f-8c60-1385f3a3ee09/sold
+`mewtwo-gx-japanese-detective-pikachu-17` · checked 2026-12-26 · https://alt.xyz/itm/0cf2ebf9-2bc9-418f-8c60-1385f3a3ee09/sold, https://alt.xyz/itm/3ac6c7dd-73ed-4154-b9de-a0e2481b0adf/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $130
+- **PSA 10**: 16 sales, newest 2026-12-25 at $86
+- **PSA 9**: 15 sales, newest 2026-12-06 at $28
+- **PSA 8**: 4 sales, newest 2024-05-02 at $9
+- **CGC 10**: 16 sales, newest 2026-11-15 at $23
+- **CGC 9.5**: 3 sales, newest 2026-04-13 at $18
+- **CGC 9**: 8 sales, newest 2026-12-25 at $23
+- **BGS 9.5**: 2 sales, newest 2026-02-24 at $37
+- **CGC Authentic**: 9 sales, newest 2026-12-06 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $80
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Psyduck #9
 `psyduck-japanese-detective-pikachu-9` · checked 2026-12-26 · https://alt.xyz/itm/d94ce58d-bdce-4a83-9011-1c3ab55cfd14/sold
@@ -135351,9 +135359,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-01 at $70
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Brooklet Hill #SV88
-`brooklet-hill-hidden-fates-sv88` · checked 2026-12-26 · https://alt.xyz/itm/4e67ac4d-f430-4024-8e55-643c97078d85/sold
+`brooklet-hill-hidden-fates-sv88` · checked 2026-12-26 · https://alt.xyz/itm/4e67ac4d-f430-4024-8e55-643c97078d85/sold, https://alt.xyz/itm/b4b16771-cdbe-4240-b7de-52045c712865/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-21 at $130
+- **PSA 10**: 15 sales, newest 2026-12-13 at $74
+- **PSA 9**: 16 sales, newest 2026-11-03 at $30
+- **PSA 8**: 15 sales, newest 2026-07-19 at $19
+- **PSA 5**: 2 sales, newest 2024-03-24 at $8
+- **CGC 10**: 11 sales, newest 2026-11-08 at $19
+- **CGC 9**: 8 sales, newest 2026-08-21 at $30
+- **CGC 8**: 1 sale, newest 2026-03-06 at $10
+- **BGS 10**: 2 sales, newest 2024-02-25 at $70
+- **BGS 9.5**: 3 sales, newest 2026-01-11 at $19
+- **BGS 9**: 2 sales, newest 2022-08-06 at $20
+- **CGC Pristine 10**: 10 sales, newest 2026-09-13 at $65
+- **SGC 10**: 1 sale, newest 2023-03-28 at $16
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Decidueye Gx #SV47
 `decidueye-gx-hidden-fates-sv47` · checked 2026-12-26 · https://alt.xyz/itm/dc6190ae-73e7-41ba-ac8c-75e6c8bbe1e1/sold
