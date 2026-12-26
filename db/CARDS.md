@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 647889 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 648132 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134152,9 +134152,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-03-28 at $11
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Charizard #6
-`charizard-japanese-detective-pikachu-6` · checked 2026-12-26 · https://alt.xyz/itm/228d0a0d-fa62-4293-b865-1132c7e9faee/sold
+`charizard-japanese-detective-pikachu-6` · checked 2026-12-26 · https://alt.xyz/itm/228d0a0d-fa62-4293-b865-1132c7e9faee/sold, https://alt.xyz/itm/b9922ba1-370a-40d9-9862-eb11b8b028ef/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-22 at $95
+- **PSA 10**: 13 sales, newest 2026-12-22 at $95
+- **PSA 9**: 16 sales, newest 2026-12-13 at $29
+- **PSA 8**: 14 sales, newest 2026-12-12 at $6
+- **PSA 5**: 2 sales, newest 2024-05-27 at $16
+- **PSA 4**: 1 sale, newest 2025-04-27 at $7
+- **CGC 10**: 16 sales, newest 2026-12-20 at $19
+- **CGC 9.5**: 5 sales, newest 2026-12-13 at $18
+- **CGC 9**: 16 sales, newest 2026-12-20 at $14
+- **CGC 8.5**: 8 sales, newest 2026-12-13 at $6
+- **CGC 8**: 4 sales, newest 2026-07-30 at $12
+- **CGC 7**: 1 sale, newest 2026-10-04 at $27
+- **BGS 10**: 1 sale, newest 2022-10-22 at $26
+- **BGS 9.5**: 5 sales, newest 2026-07-21 at $50
+- **BGS 9**: 1 sale, newest 2026-12-21 at $28
+- **BGS Black Label 10**: 1 sale, newest 2022-08-19 at $599
+- **CGC 6.5**: 1 sale, newest 2026-09-03 at $13
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $6
+- **CGC Authentic**: 7 sales, newest 2026-05-31 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $37
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Charizard Gx #7
 `charizard-gx-japanese-detective-pikachu-7` · checked 2026-12-26 · https://alt.xyz/itm/3b6a5bb5-5953-421a-8d06-c1b5a7475898/sold, https://alt.xyz/itm/f9befbc4-8d1c-4b4e-95d7-927901d83006/sold
@@ -135085,9 +135103,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-14 at $91
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Scyther #SV1
-`scyther-hidden-fates-holo-sv1` · checked 2026-12-26 · https://alt.xyz/itm/c673bedb-e785-4812-8b7a-65c69d2cda94/sold
+`scyther-hidden-fates-holo-sv1` · checked 2026-12-26 · https://alt.xyz/itm/c673bedb-e785-4812-8b7a-65c69d2cda94/sold, https://alt.xyz/itm/edd1d993-4de4-41fd-a731-30260c41392a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $128
+- **PSA 10**: 16 sales, newest 2026-12-25 at $94
+- **PSA 9**: 15 sales, newest 2026-11-22 at $24
+- **PSA 8**: 15 sales, newest 2026-05-18 at $11
+- **PSA 7**: 6 sales, newest 2023-11-26 at $12
+- **PSA 6**: 4 sales, newest 2026-08-22 at $20
+- **CGC 10**: 15 sales, newest 2026-10-21 at $35
+- **CGC 9.5**: 4 sales, newest 2026-09-04 at $25
+- **CGC 9**: 16 sales, newest 2026-08-30 at $10
+- **CGC 8.5**: 3 sales, newest 2026-08-30 at $7
+- **CGC 8**: 2 sales, newest 2026-02-15 at $9
+- **BGS 10**: 3 sales, newest 2024-11-07 at $77
+- **BGS 9.5**: 8 sales, newest 2025-01-10 at $24
+- **BGS 9**: 6 sales, newest 2022-09-25 at $13
+- **BGS 8.5**: 2 sales, newest 2022-10-30 at $11
+- **BGS 8**: 1 sale, newest 2022-05-15 at $11
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-29 at $90
+- **CGC Pristine 10**: 16 sales, newest 2026-12-14 at $105
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Shiny Vault Oranguru #SV44
 `oranguru-hidden-fates-holo-sv44` · checked 2026-12-26 · https://alt.xyz/itm/64c1caa4-9088-4cd5-943f-a278647d8ad8/sold
