@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 656463 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 656651 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136244,9 +136244,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-09-13 at $80
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Stakataka Gx #SV74
-`stakataka-gx-hidden-fates-sv74` · checked 2026-12-26 · https://alt.xyz/itm/05afc4c9-c85a-4752-89c0-db5312b2d620/sold
+`stakataka-gx-hidden-fates-sv74` · checked 2026-12-26 · https://alt.xyz/itm/05afc4c9-c85a-4752-89c0-db5312b2d620/sold, https://alt.xyz/itm/9a262507-05c0-4354-8bcf-5a94e238b5c0/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $72
+- **PSA 10**: 13 sales, newest 2026-12-12 at $80
+- **PSA 9**: 16 sales, newest 2026-12-10 at $20
+- **PSA 8**: 16 sales, newest 2026-04-25 at $20
+- **CGC 10**: 14 sales, newest 2026-12-20 at $11
+- **CGC 9.5**: 1 sale, newest 2026-06-26 at $19
+- **CGC 9**: 8 sales, newest 2026-12-18 at $15
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $11
+- **BGS 9**: 3 sales, newest 2025-04-16 at $6
+- **BGS 8.5**: 1 sale, newest 2024-06-02 at $8
+- **CGC Pristine 10**: 7 sales, newest 2026-12-13 at $42
+- **SGC 9**: 1 sale, newest 2024-01-24 at $4
+- **SGC 9.5**: 1 sale, newest 2026-09-22 at $35
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Tapu Fini Gx #SV92
 `tapu-fini-gx-hidden-fates-sv92` · checked 2026-12-26 · https://alt.xyz/itm/f4fb7cb6-77f7-415e-9109-b991fde40439/sold, https://alt.xyz/itm/cec6d4cb-c559-4052-a9e1-21551f3c363d/sold
@@ -136986,10 +136997,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-11 at $1,100
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Greninja/Zoroark Gx #025
-`greninja-zoroark-gx-japanese-night-unison-25` · checked 2026-12-26 · https://alt.xyz/itm/2d5f1ea0-c6d7-4e1b-8dd8-2a35054efbec/sold
+`greninja-zoroark-gx-japanese-night-unison-25` · checked 2026-12-26 · https://alt.xyz/itm/2d5f1ea0-c6d7-4e1b-8dd8-2a35054efbec/sold, https://alt.xyz/itm/d7fe4559-da4c-4501-aa65-aaf33e7e55b0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $75
-- **PSA 9**: 1 sale, newest 2026-12-07 at $70
+- **PSA 10**: 15 sales, newest 2026-12-23 at $56
+- **PSA 9**: 14 sales, newest 2026-12-19 at $32
+- **PSA 8**: 8 sales, newest 2026-05-10 at $32
+- **PSA 7**: 2 sales, newest 2026-04-07 at $20
+- **PSA 6**: 1 sale, newest 2026-04-09 at $17
+- **CGC 10**: 16 sales, newest 2026-12-06 at $28
+- **CGC 9.5**: 9 sales, newest 2026-11-01 at $12
+- **CGC 9**: 16 sales, newest 2026-12-20 at $233
+- **CGC 8.5**: 2 sales, newest 2026-08-11 at $12
+- **BGS 10**: 2 sales, newest 2025-06-27 at $76
+- **BGS 9.5**: 7 sales, newest 2026-01-21 at $24
+- **BGS 9**: 2 sales, newest 2026-01-28 at $16
+- **CGC 7.5**: 1 sale, newest 2025-07-20 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $48
+- **PSA Authentic**: 1 sale, newest 2023-10-21 at $375
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Greninja/Zoroark Gx #059
 `greninja-zoroark-gx-japanese-night-unison-59` · checked 2026-12-25 · https://alt.xyz/itm/0418f1d2-88fd-4a3c-922d-78910b26d5b7/sold, https://alt.xyz/itm/8c343ffa-afdf-4576-baba-bcdd7528d20e/sold
