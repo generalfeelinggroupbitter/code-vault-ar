@@ -15318,3 +15318,5 @@ persian-gx-japanese-double-blaze-104 | ONEREAD-DONE | 2026-12-26 | replaced 2 sa
 type-null-hidden-fates-sv45 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 19 grades
 starmie-gx-hidden-fates-14 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 25 grades
 giratina-japanese-tag-team-gx-all-stars-57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 9 grades
+pinsir-gx-hidden-fates-6 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 24 grades
+charmander-japanese-card-game-family-card-game-7 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 11 grades

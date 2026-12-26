@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 658127 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 658265 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130091,9 +130091,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2023-09-15 at $250
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Charmander #007
-`charmander-japanese-card-game-family-card-game-7` · checked 2026-12-26 · https://alt.xyz/itm/9114f62f-14d9-4a8e-addd-eaa5add6fb9b/sold
+`charmander-japanese-card-game-family-card-game-7` · checked 2026-12-26 · https://alt.xyz/itm/9114f62f-14d9-4a8e-addd-eaa5add6fb9b/sold, https://alt.xyz/itm/7ad9fe02-4107-4230-8288-b05ba4874173/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $72
+- **PSA 10**: 16 sales, newest 2026-12-07 at $48
+- **PSA 9**: 4 sales, newest 2026-09-26 at $21
+- **PSA 7**: 1 sale, newest 2023-11-26 at $6
+- **CGC 10**: 4 sales, newest 2026-05-29 at $25
+- **CGC 9**: 1 sale, newest 2025-11-30 at $8
+- **CGC 8.5**: 1 sale, newest 2025-01-19 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $17
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Eevee #037
 `eevee-japanese-card-game-family-card-game-37` · checked 2026-12-26 · https://alt.xyz/itm/fa80d1d0-2392-4fed-878a-f35b39b12bb3/sold, https://alt.xyz/itm/72384fac-ca1a-4c79-9b95-acbb1c60652b/sold
@@ -135704,9 +135710,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-10-04 at $34
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Pinsir Gx #6
-`pinsir-gx-hidden-fates-6` · checked 2026-12-26 · https://alt.xyz/itm/049c76f5-9463-4ae1-8848-80b7070f3d24/sold
+`pinsir-gx-hidden-fates-6` · checked 2026-12-26 · https://alt.xyz/itm/049c76f5-9463-4ae1-8848-80b7070f3d24/sold, https://alt.xyz/itm/cbe429d2-c38a-48e9-a858-ac18646e2f79/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-23 at $64
+- **PSA 10**: 15 sales, newest 2026-12-23 at $64
+- **PSA 9**: 16 sales, newest 2026-12-18 at $24
+- **PSA 8**: 14 sales, newest 2026-04-29 at $14
+- **PSA 7**: 1 sale, newest 2024-05-12 at $6
+- **PSA 6**: 3 sales, newest 2023-05-13 at $13
+- **CGC 10**: 16 sales, newest 2026-11-23 at $13
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $10
+- **CGC 9**: 11 sales, newest 2026-12-20 at $7
+- **CGC 8.5**: 7 sales, newest 2026-12-20 at $6
+- **CGC 8**: 1 sale, newest 2026-07-12 at $11
+- **CGC 7**: 4 sales, newest 2026-09-14 at $8
+- **BGS 10**: 1 sale, newest 2023-02-26 at $18
+- **BGS 9.5**: 5 sales, newest 2023-06-08 at $4
+- **BGS 9**: 3 sales, newest 2026-06-28 at $3
+- **BGS 8.5**: 1 sale, newest 2023-04-02 at $6
+- **BGS 8**: 1 sale, newest 2022-07-25 at $12
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $10
+- **CGC Pristine 10**: 11 sales, newest 2026-12-18 at $19
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Raichu Gx #20
 `raichu-gx-hidden-fates-20` · checked 2026-12-26 · https://alt.xyz/itm/d8a938b1-0378-46e6-b666-ecd5075ed5e9/sold, https://alt.xyz/itm/704cbac5-3697-4c94-9b22-b52c1b014578/sold
