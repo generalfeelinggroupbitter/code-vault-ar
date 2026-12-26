@@ -4418,3 +4418,4 @@ shuppet-hidden-fates-sv16 | PSA 9 | $3 | 2026-11-04 | Alt-reported eBay (auction
 shuppet-hidden-fates-sv16 | PSA 9 | $3 | 2026-11-04 | Alt-reported eBay (auction) | grade median $13 | OPEN
 xurkitree-hidden-fates-holo-sv14 | CGC 9 | $1 | 2026-06-28 | Alt-reported eBay (auction) | grade median $7 | OPEN
 xurkitree-hidden-fates-holo-sv14 | BGS 9.5 | $4 | 2022-07-04 | Alt-reported eBay (auction) | grade median $17 | OPEN
+eevee-japanese-playing-cards-old-maid | PSA 9 | $2 | 2026-09-12 | Alt-reported eBay (auction) | grade median $12 | OPEN

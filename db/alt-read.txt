@@ -15390,3 +15390,5 @@ kangaskhan-family-gx-start-battle-get-368 | ONEREAD-DONE | 2026-12-26 | replaced
 lucario-melmetal-gx-japanese-full-metal-wall-29 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 24 grades
 weezing-japanese-sky-legend-28 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
 ditto-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 24 grades
+professor-oaks-setup-japanese-remix-bout-72 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 19 grades
+eevee-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 161 from Alt; pop 25 grades

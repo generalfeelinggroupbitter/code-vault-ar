@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 663352 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 663600 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131436,10 +131436,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-25 at $21
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Eevee
-`eevee-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/2a220137-b4c3-41d1-b90b-a102b2d1ca40/sold
+`eevee-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/2a220137-b4c3-41d1-b90b-a102b2d1ca40/sold, https://alt.xyz/itm/0c45d2ff-3e9c-4b3a-8a7f-7a8bf59aa315/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-17 at $50
-- **BGS 10**: 1 sale, newest 2026-11-15 at $66
+- **PSA 10**: 14 sales, newest 2026-12-24 at $45
+- **PSA 9**: 16 sales, newest 2026-12-22 at $9
+- **PSA 8**: 3 sales, newest 2026-03-21 at $11
+- **CGC 10**: 16 sales, newest 2026-12-20 at $7
+- **CGC 9.5**: 16 sales, newest 2026-09-27 at $7
+- **CGC 9**: 16 sales, newest 2026-12-13 at $8
+- **CGC 8.5**: 7 sales, newest 2026-08-30 at $11
+- **CGC 8**: 7 sales, newest 2026-08-23 at $11
+- **BGS 10**: 16 sales, newest 2026-12-20 at $35
+- **BGS 9.5**: 16 sales, newest 2026-12-18 at $19
+- **BGS 9**: 6 sales, newest 2024-06-16 at $13
+- **BGS 8.5**: 2 sales, newest 2025-06-05 at $17
+- **BGS Black Label 10**: 3 sales, newest 2025-12-07 at $250
+- **CGC 5**: 1 sale, newest 2026-08-23 at $7
+- **CGC 7.5**: 3 sales, newest 2026-12-11 at $6
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-12-25 at $16
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Gengar
 `gengar-japanese-playing-cards-old-maid` · checked 2026-12-25 · https://alt.xyz/itm/5a8daf1c-10c4-4aa2-bf42-124cbbb52ff1/sold, https://alt.xyz/itm/b5c42636-0dc4-4414-b484-ab3fb0d676d1/sold
@@ -138288,9 +138303,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-22 at $34
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Super Rare Professor Oak's Setup #072
-`professor-oaks-setup-japanese-remix-bout-72` · checked 2026-12-26 · https://alt.xyz/itm/39e14e1e-3869-4935-a732-5c940a27c177/sold
+`professor-oaks-setup-japanese-remix-bout-72` · checked 2026-12-26 · https://alt.xyz/itm/39e14e1e-3869-4935-a732-5c940a27c177/sold, https://alt.xyz/itm/9e397fc5-27b6-4c64-b0c1-1dd1551bdf8d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $67
+- **PSA 10**: 16 sales, newest 2026-11-28 at $150
+- **PSA 9**: 16 sales, newest 2026-09-09 at $90
+- **PSA 8**: 3 sales, newest 2025-06-14 at $14
+- **PSA 6**: 1 sale, newest 2025-12-28 at $16
+- **PSA 5**: 1 sale, newest 2023-09-17 at $12
+- **CGC 10**: 16 sales, newest 2026-12-21 at $46
+- **CGC 9.5**: 7 sales, newest 2026-09-11 at $39
+- **CGC 9**: 14 sales, newest 2026-10-25 at $16
+- **CGC 8.5**: 1 sale, newest 2025-01-29 at $20
+- **BGS 10**: 3 sales, newest 2026-05-21 at $100
+- **BGS 9.5**: 2 sales, newest 2026-10-16 at $22
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $25
+- **CGC Pristine 10**: 10 sales, newest 2026-12-15 at $60
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Venusaur/Snivy Gx #066
 `venusaur-snivy-gx-japanese-remix-bout-66` · checked 2026-12-25 · https://alt.xyz/itm/c05a32e6-0d1d-40b3-b505-4723e4e19c3d/sold, https://alt.xyz/itm/b201b22a-5b73-4b9a-96ea-98194eb10d65/sold
