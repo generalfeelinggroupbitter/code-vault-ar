@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 660377 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 660552 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131402,10 +131402,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-24 at $25
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Pikachu
-`pikachu-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/94d6eeb4-aa27-4837-8144-f13858a1bbb5/sold
+`pikachu-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/94d6eeb4-aa27-4837-8144-f13858a1bbb5/sold, https://alt.xyz/itm/a349f95d-db1f-4610-8800-ed91e9a3ae68/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $57
-- **BGS 10**: 3 sales, newest 2026-12-08 at $60
+- **PSA 10**: 15 sales, newest 2026-12-25 at $47
+- **PSA 9**: 15 sales, newest 2026-12-22 at $9
+- **PSA 8**: 2 sales, newest 2026-08-20 at $15
+- **PSA 7**: 2 sales, newest 2023-07-27 at $8
+- **PSA 6**: 1 sale, newest 2023-03-31 at $9
+- **CGC 10**: 16 sales, newest 2026-12-22 at $8
+- **CGC 9.5**: 16 sales, newest 2026-06-21 at $8
+- **CGC 9**: 16 sales, newest 2026-12-17 at $5
+- **CGC 8.5**: 9 sales, newest 2026-11-29 at $7
+- **CGC 8**: 2 sales, newest 2026-08-30 at $6
+- **CGC 7**: 1 sale, newest 2025-12-17 at $20
+- **BGS 10**: 16 sales, newest 2026-12-18 at $55
+- **BGS 9.5**: 16 sales, newest 2026-12-17 at $29
+- **BGS 9**: 5 sales, newest 2026-11-14 at $9
+- **BGS 8.5**: 2 sales, newest 2023-02-06 at $24
+- **BGS Black Label 10**: 2 sales, newest 2024-11-11 at $300
+- **CGC 5**: 1 sale, newest 2025-12-07 at $16
+- **CGC 6.5**: 1 sale, newest 2026-03-01 at $8
+- **CGC 7.5**: 1 sale, newest 2026-03-15 at $7
+- **CGC Authentic**: 4 sales, newest 2026-11-22 at $6
+- **CGC Pristine 10**: 6 sales, newest 2026-12-25 at $25
+- **PSA Authentic**: 1 sale, newest 2025-11-02 at $81
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Poke Ball
 `poke-ball-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/71099615-26f2-4e70-b754-5f5d75bf80fe/sold, https://alt.xyz/itm/6c9ad25f-81ed-493a-922a-2254f83cbe6f/sold
@@ -135204,9 +135224,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $31
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Raichu #17
-`raichu-japanese-dream-league-17` · checked 2026-12-26 · https://alt.xyz/itm/405caba2-15a1-4264-8954-8207b8023097/sold
+`raichu-japanese-dream-league-17` · checked 2026-12-26 · https://alt.xyz/itm/405caba2-15a1-4264-8954-8207b8023097/sold, https://alt.xyz/itm/70236a61-9fbc-4ad1-8e45-ee91517b122a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $58
+- **PSA 10**: 13 sales, newest 2026-11-01 at $58
+- **PSA 9**: 2 sales, newest 2026-05-17 at $10
+- **PSA 8**: 1 sale, newest 2026-03-27 at $5
+- **CGC 10**: 6 sales, newest 2026-09-19 at $24
+- **CGC 9.5**: 2 sales, newest 2026-10-28 at $10
+- **CGC 9**: 1 sale, newest 2026-01-07 at $9
+- **CGC Pristine 10**: 7 sales, newest 2026-11-08 at $14
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Reshiram/Zekrom Gx #036
 `reshiram-zekrom-gx-japanese-dream-league-36` · checked 2026-12-26 · https://alt.xyz/itm/c7cc898f-765d-403e-8faf-cd21afe01d2d/sold, https://alt.xyz/itm/2834d06e-c96d-4485-80b8-85a2da4d5c83/sold
