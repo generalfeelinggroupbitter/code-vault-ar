@@ -4352,3 +4352,5 @@ xurkitree-gx-hidden-fates-sv58 | PSA 8 | $1 | 2024-01-21 | Alt-reported eBay (au
 buzzwole-gx-hidden-fates-sv68 | PSA 9 | $6 | 2026-07-05 | Alt-reported eBay (auction) | grade median $32 | OPEN
 giratina-japanese-enhanced-expansion-pack-gg-end-16 | PSA 9 | $5 | 2024-05-26 | Alt-reported eBay (auction) | grade median $26 | OPEN
 charizard-gx-japanese-family-card-game-9 | PSA 8 | $3 | 2022-07-22 | Alt-reported eBay (auction) | grade median $20 | OPEN
+raichu-gx-star-hidden-fates-tins-promo-sm213 | CGC 8.5 | $2 | 2026-08-23 | Alt-reported eBay (auction) | grade median $11 | OPEN
+raichu-gx-star-hidden-fates-tins-promo-sm213 | PSA 5 | $2 | 2021-12-04 | Alt-reported eBay (auction) | grade median $10 | OPEN

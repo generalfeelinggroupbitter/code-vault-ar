@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 650624 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 650962 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132007,9 +132007,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 16 sales, newest 2025-05-31 at $70
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Premium Collection Solgaleo Gx #SM104a
-`solgaleo-gx-star-promo-sm104a` · checked 2026-12-26 · https://alt.xyz/itm/39a7e0b3-6cbd-456c-825d-9cbcecf56dcb/sold
+`solgaleo-gx-star-promo-sm104a` · checked 2026-12-26 · https://alt.xyz/itm/39a7e0b3-6cbd-456c-825d-9cbcecf56dcb/sold, https://alt.xyz/itm/cc84b4b3-7f5f-4fca-853e-c7d22715924d/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-29 at $99
+- **PSA 10**: 15 sales, newest 2026-12-19 at $85
+- **PSA 9**: 16 sales, newest 2026-12-20 at $23
+- **PSA 8**: 15 sales, newest 2026-11-15 at $28
+- **PSA 7**: 1 sale, newest 2021-06-12 at $30
+- **PSA 6**: 2 sales, newest 2024-08-01 at $10
+- **PSA 5**: 2 sales, newest 2026-06-20 at $15
+- **CGC 10**: 16 sales, newest 2026-11-19 at $38
+- **CGC 9.5**: 3 sales, newest 2026-06-14 at $13
+- **CGC 9**: 15 sales, newest 2026-11-19 at $23
+- **CGC 8.5**: 10 sales, newest 2026-10-25 at $11
+- **CGC 8**: 6 sales, newest 2026-11-15 at $3
+- **CGC 7**: 2 sales, newest 2026-07-14 at $4
+- **BGS 10**: 1 sale, newest 2021-11-25 at $180
+- **BGS 9.5**: 6 sales, newest 2023-12-15 at $16
+- **BGS 9**: 1 sale, newest 2021-12-13 at $16
+- **BGS Black Label 10**: 1 sale, newest 2025-01-14 at $710
+- **CGC 6**: 1 sale, newest 2026-04-16 at $11
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $11
+- **CGC Authentic**: 1 sale, newest 2025-09-21 at $13
+- **CGC Pristine 10**: 11 sales, newest 2026-09-13 at $82
+- **SGC 9**: 1 sale, newest 2026-11-02 at $13
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Tins Charizard Gx #SM211
 `charizard-gx-star-promo-sm211` · checked 2026-12-25 · https://alt.xyz/itm/ed8fa96c-c98a-4579-8213-443b3e59921f/sold, https://alt.xyz/itm/1a44e1b6-4aa3-4af6-8d31-913834b2ed32/sold
@@ -132091,9 +132111,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-06-22 at $17
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Hidden Fates Tins Raichu Gx #SM213
-`raichu-gx-star-hidden-fates-tins-promo-sm213` · checked 2026-12-26 · https://alt.xyz/itm/f34e8b62-2baf-44a3-8cb3-7b9fe45e139c/sold
+`raichu-gx-star-hidden-fates-tins-promo-sm213` · checked 2026-12-26 · https://alt.xyz/itm/f34e8b62-2baf-44a3-8cb3-7b9fe45e139c/sold, https://alt.xyz/itm/00834fff-e927-43c5-a7f5-0a2f007b6a3b/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-14 at $80
+- **PSA 10**: 16 sales, newest 2026-12-23 at $74
+- **PSA 9**: 12 sales, newest 2026-12-21 at $24
+- **PSA 8**: 14 sales, newest 2026-12-22 at $21
+- **PSA 7**: 16 sales, newest 2026-12-22 at $15
+- **PSA 6**: 16 sales, newest 2026-12-19 at $11
+- **PSA 5**: 8 sales, newest 2026-05-17 at $16
+- **PSA 4**: 1 sale, newest 2021-03-20 at $25
+- **PSA 3**: 3 sales, newest 2026-07-12 at $11
+- **CGC 10**: 16 sales, newest 2026-12-14 at $34
+- **CGC 9.5**: 15 sales, newest 2026-09-20 at $10
+- **CGC 9**: 15 sales, newest 2026-12-13 at $10
+- **CGC 8.5**: 14 sales, newest 2026-10-28 at $12
+- **CGC 8**: 13 sales, newest 2026-12-14 at $9
+- **CGC 7**: 5 sales, newest 2026-11-22 at $6
+- **BGS 9.5**: 3 sales, newest 2025-09-18 at $22
+- **BGS 9**: 12 sales, newest 2026-12-08 at $12
+- **BGS 8.5**: 4 sales, newest 2024-01-04 at $8
+- **BGS 8**: 2 sales, newest 2023-06-08 at $6
+- **CGC 5**: 2 sales, newest 2026-11-03 at $7
+- **CGC 5.5**: 2 sales, newest 2025-06-29 at $6
+- **CGC 6**: 3 sales, newest 2026-12-13 at $6
+- **CGC 6.5**: 5 sales, newest 2026-08-02 at $6
+- **CGC 7.5**: 10 sales, newest 2026-08-23 at $11
+- **CGC Authentic**: 2 sales, newest 2026-12-21 at $70
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $48
+- **SGC 10**: 1 sale, newest 2024-02-11 at $14
+- **SGC 8.5**: 1 sale, newest 2024-08-01 at $5
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Holo Fall Collector Chest Charizard #SM226
 `charizard-star-promo-holo-sm226` · checked 2026-12-25 · https://alt.xyz/itm/5155fdcf-c23f-4a9f-b4db-d1b40b335627/sold, https://alt.xyz/itm/d1a640d5-13f7-47be-89a8-cff9b57ce0a5/sold
