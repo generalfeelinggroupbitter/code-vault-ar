@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 647773 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 647889 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -137103,9 +137103,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-12-10 at $128
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Eevee Gx #187
-`eevee-gx-japanese-tag-team-all-stars-187` · checked 2026-12-26 · https://alt.xyz/itm/2e825ec6-ce42-43e3-a998-bb38c24e052f/sold
+`eevee-gx-japanese-tag-team-all-stars-187` · checked 2026-12-26 · https://alt.xyz/itm/2e825ec6-ce42-43e3-a998-bb38c24e052f/sold, https://alt.xyz/itm/4d734e81-e72d-4f10-8f9d-85d496687e7d/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-23 at $125
+- **PSA 10**: 15 sales, newest 2026-11-23 at $125
+- **PSA 9**: 16 sales, newest 2026-08-31 at $55
+- **PSA 8**: 6 sales, newest 2025-01-19 at $28
+- **PSA 7**: 3 sales, newest 2026-09-20 at $21
+- **CGC 10**: 5 sales, newest 2026-11-26 at $37
+- **CGC 9**: 1 sale, newest 2025-01-15 at $17
+- **BGS 9.5**: 2 sales, newest 2025-11-29 at $32
+- **BGS 9**: 1 sale, newest 2022-12-11 at $16
+- **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $199
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Eevee Gx #188
 `eevee-gx-japanese-tag-team-all-stars-188` · checked 2026-12-25 · https://alt.xyz/itm/6c9eb0be-0c94-4b0d-8eda-aa9ee01201aa/sold, https://alt.xyz/itm/6da784db-376f-472b-9137-9cdf99ac6452/sold
@@ -140388,9 +140396,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-01 at $58
 
 ## 2019 Pokémon Sword and Shield Promo Japanese Dragon V Campaign Rayquaza V #210SP
-`rayquaza-v-japanese-sword-shield-promo-210` · checked 2026-12-26 · https://alt.xyz/itm/ed84d369-6474-4de5-adeb-67f027fdb2ad/sold
+`rayquaza-v-japanese-sword-shield-promo-210` · checked 2026-12-26 · https://alt.xyz/itm/ed84d369-6474-4de5-adeb-67f027fdb2ad/sold, https://alt.xyz/itm/a8ecb165-5634-4f91-9d4c-c1fad4eb495e/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-20 at $102
+- **PSA 10**: 16 sales, newest 2026-12-25 at $70
+- **PSA 9**: 15 sales, newest 2026-12-05 at $23
+- **PSA 8**: 3 sales, newest 2026-01-18 at $35
+- **CGC 10**: 16 sales, newest 2026-11-14 at $50
+- **CGC 9.5**: 3 sales, newest 2025-07-15 at $15
+- **CGC 9**: 10 sales, newest 2026-03-17 at $14
+- **BGS Authentic**: 1 sale, newest 2025-11-10 at $81
+- **CGC Authentic**: 3 sales, newest 2026-05-27 at $13
+- **CGC Pristine 10**: 15 sales, newest 2026-10-25 at $50
 
 ## 2019 Pokémon Sword and Shield Promo Meowth Special Collection Meowth V #SWSH004
 `meowth-v-sword-shield-promo-swsh004` · checked 2026-12-26 · https://alt.xyz/itm/970ca221-656a-468a-a27e-2c034ec62b6d/sold

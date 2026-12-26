@@ -15198,3 +15198,5 @@ power-plant-cosmic-eclipse-269 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (l
 latios-gx-japanese-miracle-twin-99 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 18 grades
 charmeleon-hidden-fates-holo-sv7 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 26 grades
 vileplume-gx-japanese-dream-league-62 | ONEREAD-DONE | 2026-12-26 | replaced 11 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 24 grades
+rayquaza-v-japanese-sword-shield-promo-210 | ONEREAD-DONE | 2026-12-26 | replaced 15 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 22 grades
+eevee-gx-japanese-tag-team-all-stars-187 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 16 grades
