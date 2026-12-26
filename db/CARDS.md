@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661517 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661545 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130165,15 +130165,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-04 at $36
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Jynx #024
-`jynx-japanese-card-game-family-card-game-24` · checked 2026-12-26 · https://alt.xyz/itm/278675f3-da55-469c-9695-e70aad9b622e/sold
+`jynx-japanese-card-game-family-card-game-24` · checked 2026-12-26 · https://alt.xyz/itm/278675f3-da55-469c-9695-e70aad9b622e/sold, https://alt.xyz/itm/9b5b50e2-80c1-471d-b0ec-bb53c2de2102/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $55
-- **PSA 9**: 1 sale, newest 2026-09-29 at $64
+- **PSA 10**: 8 sales, newest 2026-10-10 at $119
+- **PSA 9**: 1 sale, newest 2026-08-29 at $14
+- **PSA 8**: 1 sale, newest 2026-10-10 at $14
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Lapras #016
-`lapras-japanese-card-game-family-card-game-16` · checked 2026-12-26 · https://alt.xyz/itm/33415b42-3fc6-44b0-9fe9-60524068b635/sold
+`lapras-japanese-card-game-family-card-game-16` · checked 2026-12-26 · https://alt.xyz/itm/33415b42-3fc6-44b0-9fe9-60524068b635/sold, https://alt.xyz/itm/cf7950ec-e378-469d-abc6-ce7652baa476/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $54
+- **PSA 10**: 16 sales, newest 2026-11-27 at $54
+- **PSA 9**: 1 sale, newest 2025-03-09 at $10
+- **PSA 7**: 1 sale, newest 2022-03-21 at $15
+- **CGC 10**: 1 sale, newest 2026-02-20 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-06-14 at $34
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Psyduck #013
 `psyduck-japanese-card-game-family-card-game-13` · checked 2026-12-25 · https://alt.xyz/itm/2e4a04e7-b2c8-4cb2-8e27-ba3c08ccf761/sold, https://alt.xyz/itm/ce3c08f9-46af-48d0-a3cc-61a0a6399b0f/sold
