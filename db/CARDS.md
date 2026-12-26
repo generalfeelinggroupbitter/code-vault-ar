@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 663055 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 663216 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135506,9 +135506,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-08-15 at $65
 
 ## 2019 Pokémon Sun and Moon Family Gx Start Battle Get Kangaskhan Participation Prize Kangaskhan #368SMP
-`kangaskhan-family-gx-start-battle-get-368` · checked 2026-12-26 · https://alt.xyz/itm/43ad9daf-6d2f-44a0-b8ff-bd49c94cba1a/sold
+`kangaskhan-family-gx-start-battle-get-368` · checked 2026-12-26 · https://alt.xyz/itm/43ad9daf-6d2f-44a0-b8ff-bd49c94cba1a/sold, https://alt.xyz/itm/2eed84a0-193b-4e6b-82bc-5c0f6ea90f42/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-17 at $76
+- **PSA 10**: 16 sales, newest 2026-12-01 at $47
+- **PSA 9**: 14 sales, newest 2026-11-16 at $35
+- **CGC 10**: 8 sales, newest 2026-12-01 at $39
+- **CGC 9**: 6 sales, newest 2026-04-26 at $6
+- **CGC 8.5**: 2 sales, newest 2026-02-20 at $14
+- **CGC Pristine 10**: 15 sales, newest 2026-12-19 at $28
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Blastoise Gx #10
 `blastoise-gx-japanese-full-metal-wall-10` · checked 2026-12-26 · https://alt.xyz/itm/df81ccdb-ddfe-4ff8-b668-b6d5163b102a/sold, https://alt.xyz/itm/d335e197-6c9f-48b8-b64f-07976fb4337f/sold
@@ -135561,9 +135566,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-25 at $30
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Lucario/Melmetal Gx #029
-`lucario-melmetal-gx-japanese-full-metal-wall-29` · checked 2026-12-26 · https://alt.xyz/itm/11844006-f08e-467e-a570-d0330342ccf6/sold
+`lucario-melmetal-gx-japanese-full-metal-wall-29` · checked 2026-12-26 · https://alt.xyz/itm/11844006-f08e-467e-a570-d0330342ccf6/sold, https://alt.xyz/itm/a6737c38-cc67-476d-960e-11bbb387155c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-28 at $52
+- **PSA 10**: 16 sales, newest 2026-12-18 at $45
+- **PSA 9**: 16 sales, newest 2026-10-11 at $20
+- **PSA 8**: 3 sales, newest 2026-03-11 at $21
+- **PSA 7**: 1 sale, newest 2026-11-26 at $32
+- **CGC 10**: 16 sales, newest 2026-12-16 at $21
+- **CGC 9.5**: 3 sales, newest 2026-11-06 at $30
+- **CGC 9**: 16 sales, newest 2026-10-24 at $16
+- **CGC 8.5**: 8 sales, newest 2026-11-29 at $14
+- **CGC 8**: 3 sales, newest 2026-08-19 at $15
+- **CGC 7**: 1 sale, newest 2026-03-30 at $13
+- **BGS 10**: 2 sales, newest 2023-12-08 at $20
+- **BGS 9.5**: 4 sales, newest 2026-02-01 at $20
+- **CGC 7.5**: 2 sales, newest 2026-03-12 at $3
+- **CGC Pristine 10**: 15 sales, newest 2026-12-25 at $29
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Lucario/Melmetal Gx #59
 `lucario-melmetal-gx-japanese-full-metal-wall-59` · checked 2026-12-25 · https://alt.xyz/itm/40e5ff66-060b-4210-acf8-973a55950a8c/sold, https://alt.xyz/itm/2318116f-8ec8-4793-a91c-64c0a80e0eb0/sold
