@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 651581 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 651697 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134388,9 +134388,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-13 at $70
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Mewtwo #16
-`mewtwo-japanese-detective-pikachu-16` · checked 2026-12-26 · https://alt.xyz/itm/a1e85907-8b5a-4b79-a06d-acd3e170e43a/sold
+`mewtwo-japanese-detective-pikachu-16` · checked 2026-12-26 · https://alt.xyz/itm/a1e85907-8b5a-4b79-a06d-acd3e170e43a/sold, https://alt.xyz/itm/2e6e3f07-171d-498f-82ba-43765590e907/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $103
+- **PSA 10**: 14 sales, newest 2026-12-05 at $70
+- **PSA 9**: 15 sales, newest 2026-10-11 at $65
+- **PSA 8**: 3 sales, newest 2024-09-30 at $15
+- **CGC 10**: 16 sales, newest 2026-12-06 at $19
+- **CGC 9.5**: 3 sales, newest 2026-07-02 at $20
+- **CGC 9**: 13 sales, newest 2026-12-21 at $6
+- **CGC 8.5**: 1 sale, newest 2026-07-14 at $3
+- **CGC 8**: 3 sales, newest 2026-09-10 at $11
+- **BGS 10**: 1 sale, newest 2025-03-30 at $70
+- **BGS 9.5**: 5 sales, newest 2025-04-18 at $21
+- **BGS 9**: 1 sale, newest 2025-12-11 at $11
+- **CGC Authentic**: 1 sale, newest 2025-10-27 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-10-12 at $55
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Mewtwo Gx #017
 `mewtwo-gx-japanese-detective-pikachu-17` · checked 2026-12-26 · https://alt.xyz/itm/0cf2ebf9-2bc9-418f-8c60-1385f3a3ee09/sold, https://alt.xyz/itm/3ac6c7dd-73ed-4154-b9de-a0e2481b0adf/sold
@@ -137136,9 +137148,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-24 at $55
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Wailmer #19
-`wailmer-japanese-remix-bout-19` · checked 2026-12-26 · https://alt.xyz/itm/3aa2db21-9ce4-448e-84da-62109f3bc358/sold
+`wailmer-japanese-remix-bout-19` · checked 2026-12-26 · https://alt.xyz/itm/3aa2db21-9ce4-448e-84da-62109f3bc358/sold, https://alt.xyz/itm/ab8c4d30-d318-4f1c-bc1a-4b76a4d28e7f/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-21 at $103
+- **PSA 10**: 16 sales, newest 2026-12-23 at $113
+- **PSA 9**: 7 sales, newest 2026-07-24 at $31
+- **PSA 6**: 1 sale, newest 2026-07-23 at $30
+- **CGC 10**: 4 sales, newest 2026-09-30 at $25
+- **CGC 9**: 1 sale, newest 2026-01-25 at $10
+- **BGS 9.5**: 2 sales, newest 2026-03-05 at $30
 
 ## 2019 Pokémon Sun and Moon Shiny Vault Holo Kirlia #SV35
 `kirlia-holo-sv35` · checked 2026-12-26 · https://alt.xyz/itm/528a5442-06ac-40ea-92bc-23c8cbdbcdae/sold
