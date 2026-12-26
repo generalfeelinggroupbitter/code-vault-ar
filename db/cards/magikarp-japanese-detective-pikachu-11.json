@@ -1,0 +1,37 @@
+{
+ "id": "magikarp-japanese-detective-pikachu-11",
+ "name": "2019 Pokémon Sun and Moon Detective Pikachu Japanese Magikarp #011",
+ "game": "pokemon",
+ "match": [
+  "MAGIKARP",
+  "DETECTIVE PIKACHU",
+  "11"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d59d4fb9-a88f-4f73-a30c-608194b4a809/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

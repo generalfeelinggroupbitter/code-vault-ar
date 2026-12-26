@@ -1,0 +1,40 @@
+{
+ "id": "gyarados-team-up-holo-30",
+ "name": "2019 Pokémon Sun and Moon Team Up Holo Gyarados #30",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS",
+  "TEAM UP",
+  "30"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-10",
+   "g": "CGC 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/914e2db0-ca14-4364-b933-ea5810e728db/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

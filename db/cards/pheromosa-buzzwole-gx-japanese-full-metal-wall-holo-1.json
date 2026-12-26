@@ -1,0 +1,39 @@
+{
+ "id": "pheromosa-buzzwole-gx-japanese-full-metal-wall-holo-1",
+ "name": "2019 Pokémon Sun and Moon Full Metal Wall Japanese Holo Pheromosa/Buzzwole Gx #1",
+ "game": "pokemon",
+ "match": [
+  "PHEROMOSA BUZZWOLE GX",
+  "FULL METAL WALL",
+  "1"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a7cb180b-f9c9-4660-afc7-ac3c79f9b5d1/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "machamp-marshadow-gx-japanese-double-blaze-42",
+ "name": "2019 Pokémon Sun and Moon Double Blaze Japanese Machamp/Marshadow Gx #042",
+ "game": "pokemon",
+ "match": [
+  "MACHAMP MARSHADOW GX",
+  "DOUBLE BLAZE",
+  "42"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d04c220f-7e87-48a9-b1ec-4dfaee4f58ec/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

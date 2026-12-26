@@ -1,0 +1,43 @@
+{
+ "id": "arceus-dialga-palkia-gx-japanese-alter-genesis-65",
+ "name": "2019 Pokémon Sun and Moon Alter Genesis Japanese Arceus/Dialga/Palkia Gx #065",
+ "game": "pokemon",
+ "match": [
+  "ARCEUS DIALGA PALKIA GX",
+  "ALTER GENESIS",
+  "65"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0a50d24d-55fc-44cb-983f-fba84915df9b/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

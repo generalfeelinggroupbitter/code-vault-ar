@@ -5839,6 +5839,44 @@ guzma-hala-alter-genesis-105 | ERA SWEEP 2019
 lady-hidden-fates-sv86 | ERA SWEEP 2019
 lucario-melmetal-gx-japanese-tag-team-all-stars-83 | ERA SWEEP 2019
 meowth-v-sword-shield-promo-swsh004 | ERA SWEEP 2019
+blues-tactics-japanese-miracle-twin-106 | ERA SWEEP 2019
+gengar-japanese-old-maid | ERA SWEEP 2019
+espeon-japanese-sword-shield-promo-179 | ERA SWEEP 2019
+pikachu-japanese-night-unison-14 | ERA SWEEP 2019
+eevee-vmax-japanese-sword-shield-start-battle-prize-promo-101 | ERA SWEEP 2019
+ultra-necrozma-japanese-alter-genesis-72 | ERA SWEEP 2019
+psyduck-japanese-old-maid | ERA SWEEP 2019
+victini-japanese-tag-team-gx-all-stars-20 | ERA SWEEP 2019
+machamp-marshadow-gx-japanese-double-blaze-42 | ERA SWEEP 2019
+james-jessie-japanese-sky-legend-holo-48 | ERA SWEEP 2019
+silvally-gx-japanese-dream-league-65 | ERA SWEEP 2019
+altaria-hidden-fates-holo-sv37 | ERA SWEEP 2019
+mega-sableye-tyranitar-gx-japanese-miracle-twin-54 | ERA SWEEP 2019
+blastoise-japanese-tag-team-gx-all-stars-holo-31 | ERA SWEEP 2019
+frogadier-hidden-fates-holo-sv12 | ERA SWEEP 2019
+eevee-japanese-reverse-holo-109 | ERA SWEEP 2019
+dedenne-gx-2019-world-championships-deck-fire-box-57 | ERA SWEEP 2019
+kartana-gx-hidden-fates-sv73 | ERA SWEEP 2019
+magikarp-japanese-detective-pikachu-11 | ERA SWEEP 2019
+reshiram-charizard-gx-world-championship-decks-20 | ERA SWEEP 2019
+greninja-zoroark-gx-japanese-night-unison-25 | ERA SWEEP 2019
+stakataka-gx-hidden-fates-sv74 | ERA SWEEP 2019
+ns-resolve-japanese-dream-league-66 | ERA SWEEP 2019
+reds-challenge-japanese-tag-team-gx-all-stars-holo-159 | ERA SWEEP 2019
+gyarados-team-up-holo-30 | ERA SWEEP 2019
+machamp-marshadow-gx-japanese-tag-team-all-stars-67 | ERA SWEEP 2019
+slowbro-japanese-metal-12 | ERA SWEEP 2019
+psyduck-japanese-detective-pikachu-9 | ERA SWEEP 2019
+guzzlord-hidden-fates-holo-sv26 | ERA SWEEP 2019
+psyduck-japanese-detective-pikachu-reverse-holo-10 | ERA SWEEP 2019
+aether-foundation-employee-hidden-fates-sv81 | ERA SWEEP 2019
+poipole-hidden-fates-holo-sv19 | ERA SWEEP 2019
+psyduck-hidden-fates-reverse-holo-11 | ERA SWEEP 2019
+mt-coronet-hidden-fates-sv89 | ERA SWEEP 2019
+pheromosa-buzzwole-gx-japanese-full-metal-wall-holo-1 | ERA SWEEP 2019
+gabite-hidden-fates-holo-sv39 | ERA SWEEP 2019
+arceus-dialga-palkia-gx-japanese-alter-genesis-65 | ERA SWEEP 2019
+murkrow-japanese-tag-team-gx-starter-set-12 | ERA SWEEP 2019
 aerodactyl-ex-legend-maker-holo-1 | TESTED SET (owner 16:10): its set's names are proven, read every card
 aerodactyl-ex-legend-maker-reverse-holo-1 | TESTED SET (owner 16:10): its set's names are proven, read every card
 aerodactyl-japanese-vending-series-2-142 | TESTED SET (owner 16:10): its set's names are proven, read every card

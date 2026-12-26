@@ -1,0 +1,37 @@
+{
+ "id": "slowbro-japanese-metal-12",
+ "name": "2019 Metal Pokémon Sun and Moon Full Wall Japanese Slowbro #12",
+ "game": "pokemon",
+ "match": [
+  "SLOWBRO",
+  "METAL",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 10",
+   "usd": 74,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9625bb40-7e0d-44ac-a251-f30e3091ad66/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

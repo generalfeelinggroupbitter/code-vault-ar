@@ -1,0 +1,39 @@
+{
+ "id": "reds-challenge-japanese-tag-team-gx-all-stars-holo-159",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mirror Holo Red's Challenge #159",
+ "game": "pokemon",
+ "match": [
+  "REDS CHALLENGE",
+  "TAG TEAM GX ALL STARS",
+  "159"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3a2c6df2-63b4-4332-b7fd-3eeaa929d1a0/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

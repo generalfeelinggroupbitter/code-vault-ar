@@ -1,0 +1,40 @@
+{
+ "id": "poipole-hidden-fates-holo-sv19",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Poipole #SV19",
+ "game": "pokemon",
+ "match": [
+  "POIPOLE",
+  "HIDDEN FATES",
+  "SV19"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/00f71ce0-494c-48ab-af41-954930b99b47/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "psyduck-japanese-detective-pikachu-reverse-holo-10",
+ "name": "2019 Pokémon Sun and Moon Detective Pikachu Japanese Reverse Holo Psyduck #10",
+ "game": "pokemon",
+ "match": [
+  "PSYDUCK",
+  "DETECTIVE PIKACHU",
+  "10"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1e7f9d90-88e8-43e8-8295-d4bd75cedecd/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

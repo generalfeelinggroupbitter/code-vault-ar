@@ -1,0 +1,39 @@
+{
+ "id": "psyduck-hidden-fates-reverse-holo-11",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Psyduck #11",
+ "game": "pokemon",
+ "match": [
+  "PSYDUCK",
+  "HIDDEN FATES",
+  "11"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 10",
+   "usd": 70,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "CGC 10",
+   "usd": 70,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/33903de6-48e9-4714-a7b5-023a50545959/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "dedenne-gx-2019-world-championships-deck-fire-box-57",
+ "name": "2019 Pokémon 2019 World Championships Deck: Fire Box Dedenne Gx #57",
+ "game": "pokemon",
+ "match": [
+  "DEDENNE GX",
+  "2019 WORLD CHAMPIONSHIPS DECK FIRE BOX",
+  "57"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c01b0aa8-83de-4de7-8a12-913a671f00fd/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save: new cards from Alt sold listings (90 days), queued for the Miner",
+ "asOf": "2026-12-26"
+}
