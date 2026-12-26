@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 664322 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 664661 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131410,9 +131410,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-23 at $29
 
 ## 2019 Pokémon Old Maid Japanese Top Player
-`top-player-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/833aea7b-400a-46ec-9480-b6323ba46647/sold
+`top-player-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/833aea7b-400a-46ec-9480-b6323ba46647/sold, https://alt.xyz/itm/bdbc5465-d1ca-417c-b7bd-3002d8795416/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $50
+- **PSA 10**: 15 sales, newest 2026-12-22 at $22
+- **PSA 9**: 16 sales, newest 2026-12-17 at $15
+- **PSA 8**: 1 sale, newest 2024-03-08 at $2
+- **CGC 10**: 16 sales, newest 2026-12-22 at $8
+- **CGC 9.5**: 6 sales, newest 2026-09-13 at $6
+- **CGC 9**: 15 sales, newest 2026-10-21 at $1
+- **CGC 8.5**: 10 sales, newest 2026-09-13 at $6
+- **CGC 8**: 6 sales, newest 2026-05-19 at $3
+- **BGS 10**: 1 sale, newest 2023-01-20 at $50
+- **BGS 9.5**: 6 sales, newest 2023-11-05 at $8
+- **CGC 6**: 1 sale, newest 2025-11-02 at $8
+- **CGC 6.5**: 2 sales, newest 2026-09-24 at $16
+- **CGC 7.5**: 4 sales, newest 2026-07-27 at $5
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-12-25 at $24
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Bulbasaur
 `bulbasaur-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/42535c96-bacb-4ca4-8e83-b5dcf97fcb96/sold, https://alt.xyz/itm/aeb55031-a4fd-45bc-9463-e39ea91cdce1/sold
@@ -131731,9 +131745,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-07-19 at $25
 
 ## 2019 Pokémon Sm Black Star Promo Hidden Fates Collection-Raichu-Gx-Jumbo Raichu Gx #SM213
-`raichu-gx-star-promo-sm213` · checked 2026-12-26 · https://alt.xyz/itm/ed3a3918-f6d8-4eb6-850a-195be4374cb2/sold
+`raichu-gx-star-promo-sm213` · checked 2026-12-26 · https://alt.xyz/itm/ed3a3918-f6d8-4eb6-850a-195be4374cb2/sold, https://alt.xyz/itm/00834fff-e927-43c5-a7f5-0a2f007b6a3b/sold
 
-- **PSA 5**: 2 sales, newest 2026-10-04 at $50
+- **PSA 10**: 16 sales, newest 2026-12-23 at $74
+- **PSA 9**: 12 sales, newest 2026-12-21 at $24
+- **PSA 8**: 14 sales, newest 2026-12-22 at $21
+- **PSA 7**: 16 sales, newest 2026-12-22 at $15
+- **PSA 6**: 16 sales, newest 2026-12-19 at $11
+- **PSA 5**: 8 sales, newest 2026-05-17 at $16
+- **PSA 4**: 1 sale, newest 2021-03-20 at $25
+- **PSA 3**: 3 sales, newest 2026-07-12 at $11
+- **CGC 10**: 16 sales, newest 2026-12-14 at $34
+- **CGC 9.5**: 15 sales, newest 2026-09-20 at $10
+- **CGC 9**: 15 sales, newest 2026-12-13 at $10
+- **CGC 8.5**: 14 sales, newest 2026-10-28 at $12
+- **CGC 8**: 13 sales, newest 2026-12-14 at $9
+- **CGC 7**: 5 sales, newest 2026-11-22 at $6
+- **BGS 9.5**: 3 sales, newest 2025-09-18 at $22
+- **BGS 9**: 12 sales, newest 2026-12-08 at $12
+- **BGS 8.5**: 4 sales, newest 2024-01-04 at $8
+- **BGS 8**: 2 sales, newest 2023-06-08 at $6
+- **CGC 5**: 2 sales, newest 2026-11-03 at $7
+- **CGC 5.5**: 2 sales, newest 2025-06-29 at $6
+- **CGC 6**: 3 sales, newest 2026-12-13 at $6
+- **CGC 6.5**: 5 sales, newest 2026-08-02 at $6
+- **CGC 7.5**: 10 sales, newest 2026-08-23 at $11
+- **CGC Authentic**: 2 sales, newest 2026-12-21 at $70
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $48
+- **SGC 10**: 1 sale, newest 2024-02-11 at $14
+- **SGC 8.5**: 1 sale, newest 2024-08-01 at $5
 
 ## 2019 Pokémon Sm Black Star Promo Jolteon Gx Special Collection Eevee Gx #SM176
 `eevee-gx-star-promo-sm176` · checked 2026-12-25 · https://alt.xyz/itm/c28ba54e-ee52-42ff-a6ba-c1e8f2995235/sold, https://alt.xyz/itm/d28927d9-793e-44a6-853c-d659d3c414ef/sold
