@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 658769 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 658906 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129790,9 +129790,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-13 at $32
 
 ## 2019 Hidden Fates English Holo Magneton #SV28
-`magneton-hidden-fates-holo-sv28` · checked 2026-12-26 · https://alt.xyz/itm/d2629c74-6243-49a7-a9e0-3aba7aaae2cf/sold
+`magneton-hidden-fates-holo-sv28` · checked 2026-12-26 · https://alt.xyz/itm/d2629c74-6243-49a7-a9e0-3aba7aaae2cf/sold, https://alt.xyz/itm/829f3bef-3244-4e14-abb2-022b2854a9eb/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-23 at $61
+- **PSA 10**: 16 sales, newest 2026-12-23 at $61
+- **PSA 9**: 16 sales, newest 2026-12-25 at $21
+- **PSA 8**: 15 sales, newest 2026-01-20 at $19
+- **PSA 7**: 3 sales, newest 2022-11-27 at $13
+- **CGC 10**: 16 sales, newest 2026-07-19 at $12
+- **CGC 9.5**: 2 sales, newest 2025-12-19 at $23
+- **CGC 9**: 14 sales, newest 2026-12-01 at $17
+- **CGC 8.5**: 2 sales, newest 2026-02-16 at $7
+- **CGC 8**: 1 sale, newest 2026-05-24 at $10
+- **CGC 7**: 1 sale, newest 2026-01-11 at $8
+- **BGS 9.5**: 7 sales, newest 2025-11-14 at $28
+- **BGS 9**: 2 sales, newest 2024-10-27 at $10
+- **BGS 8.5**: 1 sale, newest 2021-11-01 at $11
+- **CGC 7.5**: 1 sale, newest 2026-01-04 at $7
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $66
 
 ## 2019 Hidden Fates English Holo Ralts #SV34
 `ralts-hidden-fates-holo-sv34` · checked 2026-12-26 · https://alt.xyz/itm/430906ed-564d-4659-b484-2d248663463a/sold, https://alt.xyz/itm/1f98f4ee-a97b-476a-b063-a57001e94d12/sold
@@ -130343,9 +130357,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-12-20 at $357
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Lucario #26
-`lucario-japanese-enhanced-expansion-pack-gg-end-26` · checked 2026-12-26 · https://alt.xyz/itm/8df501e2-ac4f-4113-8d62-0692c5494188/sold
+`lucario-japanese-enhanced-expansion-pack-gg-end-26` · checked 2026-12-26 · https://alt.xyz/itm/8df501e2-ac4f-4113-8d62-0692c5494188/sold, https://alt.xyz/itm/ad8864a5-c858-4c9e-a468-1d812d25164f/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $66
+- **PSA 10**: 16 sales, newest 2026-12-22 at $60
+- **PSA 9**: 6 sales, newest 2026-09-08 at $20
+- **PSA 8**: 1 sale, newest 2026-03-22 at $10
+- **CGC 10**: 4 sales, newest 2026-09-14 at $22
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-12-07 at $45
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Munchlax #40
 `munchlax-japanese-enhanced-expansion-pack-gg-end-40` · checked 2026-12-26 · https://alt.xyz/itm/6472f741-37ca-4a56-a7ab-7196b5655bd7/sold, https://alt.xyz/itm/da8ed093-58b3-4611-88aa-bda6b3555fc8/sold
