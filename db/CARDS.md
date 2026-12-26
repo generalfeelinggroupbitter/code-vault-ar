@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 659180 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 659380 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135628,9 +135628,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-10-05 at $250
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Magnezone #SV29
-`magnezone-hidden-fates-holo-sv29` · checked 2026-12-26 · https://alt.xyz/itm/4bc677f0-22ba-49bc-8425-eca884cdc9a4/sold
+`magnezone-hidden-fates-holo-sv29` · checked 2026-12-26 · https://alt.xyz/itm/4bc677f0-22ba-49bc-8425-eca884cdc9a4/sold, https://alt.xyz/itm/fca05c80-e5d9-4fc8-97b2-e5a70e788f07/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $62
+- **PSA 10**: 16 sales, newest 2026-12-25 at $60
+- **PSA 9**: 16 sales, newest 2026-12-12 at $18
+- **PSA 8**: 16 sales, newest 2026-01-08 at $14
+- **PSA 7**: 4 sales, newest 2024-06-26 at $3
+- **PSA 6**: 4 sales, newest 2022-11-13 at $21
+- **CGC 10**: 14 sales, newest 2026-10-17 at $20
+- **CGC 9.5**: 2 sales, newest 2026-02-26 at $7
+- **CGC 9**: 7 sales, newest 2026-11-08 at $8
+- **CGC 8.5**: 2 sales, newest 2025-03-02 at $7
+- **BGS 10**: 1 sale, newest 2026-05-24 at $103
+- **BGS 9.5**: 8 sales, newest 2026-03-15 at $20
+- **BGS 9**: 4 sales, newest 2025-03-07 at $15
+- **BGS 8.5**: 2 sales, newest 2026-09-27 at $9
+- **CGC Pristine 10**: 10 sales, newest 2026-12-20 at $23
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Riolu #SV21
 `riolu-hidden-fates-holo-sv21` · checked 2026-12-26 · https://alt.xyz/itm/8a14b2d9-74c5-402a-9c60-af844defed8a/sold, https://alt.xyz/itm/39938251-6b69-49fa-8463-8f9f97fe349f/sold
@@ -141679,9 +141692,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-08-14 at $30
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Crown Zenith Special Collection Pikachu V #SWSH285
-`pikachu-v-sword-shield-star-promo-swsh285` · checked 2026-12-26 · https://alt.xyz/itm/79834666-4dbf-4a52-a9b3-81f932f20df0/sold
+`pikachu-v-sword-shield-star-promo-swsh285` · checked 2026-12-26 · https://alt.xyz/itm/79834666-4dbf-4a52-a9b3-81f932f20df0/sold, https://alt.xyz/itm/d66cff58-bc10-49e3-b1c2-6484c9742d6c/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-22 at $65
+- **CGC 10**: 16 sales, newest 2026-12-20 at $42
+- **CGC 9.5**: 15 sales, newest 2026-12-21 at $11
+- **CGC 9**: 16 sales, newest 2026-12-25 at $8
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $9
+- **CGC 8**: 8 sales, newest 2026-11-04 at $9
+- **CGC 7**: 1 sale, newest 2026-12-07 at $3
+- **BGS 9**: 2 sales, newest 2026-04-19 at $30
+- **BGS 7.5**: 1 sale, newest 2025-02-13 at $12
+- **CGC 5.5**: 2 sales, newest 2026-09-05 at $7
+- **CGC 6**: 2 sales, newest 2026-09-13 at $11
+- **CGC 7.5**: 2 sales, newest 2026-12-02 at $7
+- **CGC Authentic**: 11 sales, newest 2026-11-20 at $6
+- **CGC Pristine 10**: 3 sales, newest 2025-08-15 at $110
+- **SGC 9**: 1 sale, newest 2024-08-01 at $7
+- **SGC 9.5**: 2 sales, newest 2024-06-30 at $8
 
 ## 2019 Pokémon Sword and Shield Black Star Promo Darkness Ablaze Prerelease Kangaskhan #SWSH038
 `kangaskhan-sword-shield-star-darkness-ablaze-promo-prerelease-swsh038` · checked 2026-12-25 · https://alt.xyz/itm/75505747-5e68-4dd0-bdea-9c7d7c32fbea/sold, https://alt.xyz/itm/2383fd3c-172e-48ef-9183-39aa8c917253/sold
