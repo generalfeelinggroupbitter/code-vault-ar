@@ -1,0 +1,40 @@
+{
+ "id": "bulbasaur-star-detective-pikachu-promo-holo-sm198",
+ "name": "2019 Pokémon Sun and Moon Black Star Promo Detective Pikachu Promos Holo Bulbasaur #SM198",
+ "game": "pokemon",
+ "match": [
+  "BULBASAUR",
+  "STAR DETECTIVE PIKACHU",
+  "SM198"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/607f858a-60db-454f-a5fd-2f33c7604c43/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

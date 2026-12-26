@@ -1,0 +1,45 @@
+{
+ "id": "kangaskhan-family-gx-start-battle-get-368",
+ "name": "2019 Pokémon Sun and Moon Family Gx Start Battle Get Kangaskhan Participation Prize Kangaskhan #368SMP",
+ "game": "pokemon",
+ "match": [
+  "KANGASKHAN",
+  "FAMILY GX START BATTLE GET",
+  "368SMP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/43ad9daf-6d2f-44a0-b8ff-bd49c94cba1a/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "roller-skater-japanese-remix-bout-73",
+ "name": "2019 Pokémon Sun and Moon Remix Bout Japanese Roller Skater #73",
+ "game": "pokemon",
+ "match": [
+  "ROLLER SKATER",
+  "REMIX BOUT",
+  "73"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/106c9c37-d3d5-42a3-8926-8550738869f2/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

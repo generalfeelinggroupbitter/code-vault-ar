@@ -1,0 +1,39 @@
+{
+ "id": "giant-hearth-cosmic-eclipse-263",
+ "name": "2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Giant Hearth #263",
+ "game": "pokemon",
+ "match": [
+  "GIANT HEARTH",
+  "COSMIC ECLIPSE",
+  "263"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e689c8a2-e453-458e-8033-f2f2b3d7889d/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

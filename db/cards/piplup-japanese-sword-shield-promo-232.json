@@ -1,0 +1,37 @@
+{
+ "id": "piplup-japanese-sword-shield-promo-232",
+ "name": "2019 Pokémon XY Sword and Shield Japanese Promos Piplup #232SP",
+ "game": "pokemon",
+ "match": [
+  "PIPLUP",
+  "SWORD SHIELD",
+  "232SP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/06fb78f0-8323-4a45-af9c-d6a01694f691/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "volcarona-gx-japanese-alter-genesis-13",
+ "name": "2019 Pokémon Sun and Moon Alter Genesis Japanese Volcarona Gx #13",
+ "game": "pokemon",
+ "match": [
+  "VOLCARONA GX",
+  "ALTER GENESIS",
+  "13"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2c52cbff-a5a7-4ac0-b699-ae53f7761b4d/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

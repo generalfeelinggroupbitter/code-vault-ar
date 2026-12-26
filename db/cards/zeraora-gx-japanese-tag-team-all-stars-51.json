@@ -1,0 +1,37 @@
+{
+ "id": "zeraora-gx-japanese-tag-team-all-stars-51",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Zeraora Gx #051",
+ "game": "pokemon",
+ "match": [
+  "ZERAORA GX",
+  "TAG TEAM ALL STARS",
+  "51"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/524b6c0b-f1c7-4a9f-9041-0b03353df3c6/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "slowpoke-hidden-fates-reverse-holo-12",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Slowpoke #12",
+ "game": "pokemon",
+ "match": [
+  "SLOWPOKE",
+  "HIDDEN FATES",
+  "12"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-20",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "CGC 10",
+   "usd": 59,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/67b677ec-6f64-414d-aca1-c30f9630e745/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}

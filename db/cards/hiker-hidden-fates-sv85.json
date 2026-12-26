@@ -1,0 +1,39 @@
+{
+ "id": "hiker-hidden-fates-sv85",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Hiker #SV85",
+ "game": "pokemon",
+ "match": [
+  "HIKER",
+  "HIDDEN FATES",
+  "SV85"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/60fefb80-b8f1-4ba2-8a97-83fab54df2a7/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), done",
+ "asOf": "2026-12-26"
+}
