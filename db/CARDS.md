@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 650380 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 650624 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136101,9 +136101,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-10-26 at $199
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite Gx #69
-`dragonite-gx-japanese-miracle-twin-69` · checked 2026-12-26 · https://alt.xyz/itm/a777546d-99e1-43f2-b1f9-537999a416ae/sold
+`dragonite-gx-japanese-miracle-twin-69` · checked 2026-12-26 · https://alt.xyz/itm/a777546d-99e1-43f2-b1f9-537999a416ae/sold, https://alt.xyz/itm/fff4d21a-0570-41f2-840e-49aa29f0e4a5/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $104
+- **PSA 10**: 14 sales, newest 2026-12-18 at $69
+- **PSA 9**: 16 sales, newest 2026-12-18 at $30
+- **CGC 10**: 16 sales, newest 2026-12-13 at $13
+- **CGC 9.5**: 9 sales, newest 2026-09-20 at $13
+- **CGC 9**: 16 sales, newest 2026-12-09 at $11
+- **CGC 8.5**: 5 sales, newest 2026-08-09 at $8
+- **CGC 8**: 2 sales, newest 2026-08-30 at $8
+- **BGS 10**: 2 sales, newest 2026-06-14 at $63
+- **BGS 9.5**: 2 sales, newest 2026-02-01 at $22
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $6
+- **CGC Authentic**: 1 sale, newest 2026-01-30 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $30
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Holo Channeler #105
 `channeler-japanese-miracle-twin-holo-105` · checked 2026-12-26 · https://alt.xyz/itm/f08cb53d-acc0-4b3c-b490-004bc965b7c5/sold
@@ -137300,9 +137311,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-06-12 at $76
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Cleffa/Igglybuff/Togepi Gx #94
-`cleffa-igglybuff-togepi-gx-japanese-tag-team-all-stars-94` · checked 2026-12-26 · https://alt.xyz/itm/9b88e1ec-0085-4bb7-bdc6-b34b5a000385/sold
+`cleffa-igglybuff-togepi-gx-japanese-tag-team-all-stars-94` · checked 2026-12-26 · https://alt.xyz/itm/9b88e1ec-0085-4bb7-bdc6-b34b5a000385/sold, https://alt.xyz/itm/3d0a2e13-d25e-4039-b3c6-e75460cd8210/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-24 at $98
+- **PSA 10**: 16 sales, newest 2026-12-24 at $74
+- **PSA 9**: 15 sales, newest 2026-12-21 at $34
+- **PSA 8**: 16 sales, newest 2026-07-24 at $30
+- **PSA 7**: 3 sales, newest 2023-10-28 at $10
+- **CGC 10**: 16 sales, newest 2026-12-21 at $39
+- **CGC 9.5**: 16 sales, newest 2026-12-20 at $12
+- **CGC 9**: 16 sales, newest 2026-12-20 at $11
+- **CGC 8.5**: 14 sales, newest 2026-10-10 at $20
+- **CGC 8**: 7 sales, newest 2026-12-24 at $301
+- **CGC 7**: 2 sales, newest 2026-11-11 at $19
+- **BGS 10**: 3 sales, newest 2025-12-19 at $51
+- **BGS 9.5**: 15 sales, newest 2026-12-23 at $47
+- **BGS 9**: 2 sales, newest 2026-02-16 at $40
+- **BGS 8.5**: 1 sale, newest 2025-05-01 at $15
+- **BGS Black Label 10**: 3 sales, newest 2026-10-04 at $1,170
+- **CGC 6**: 1 sale, newest 2026-04-23 at $14
+- **CGC Authentic**: 1 sale, newest 2026-02-22 at $15
+- **CGC Pristine 10**: 14 sales, newest 2026-12-20 at $43
+- **PSA Authentic**: 1 sale, newest 2025-03-02 at $576
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Darkrai #77
 `darkrai-japanese-tag-team-gx-all-stars-77` · checked 2026-12-25 · https://alt.xyz/itm/456756ba-cf5f-4257-b46c-160c87603656/sold, https://alt.xyz/itm/ac774403-1d0e-4ac1-84be-a5747fe48ae6/sold
