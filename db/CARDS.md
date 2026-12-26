@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 651892 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 652075 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135857,10 +135857,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $55
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Zorua #SV25
-`zorua-hidden-fates-holo-sv25` · checked 2026-12-26 · https://alt.xyz/itm/528e40f1-7840-4056-88d4-78d14c21e1fe/sold
+`zorua-hidden-fates-holo-sv25` · checked 2026-12-26 · https://alt.xyz/itm/528e40f1-7840-4056-88d4-78d14c21e1fe/sold, https://alt.xyz/itm/be10b63e-63fe-405a-b4f9-83ae3097e46c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $88
-- **CGC 10**: 1 sale, newest 2026-12-12 at $100
+- **PSA 10**: 16 sales, newest 2026-12-24 at $74
+- **PSA 9**: 16 sales, newest 2026-12-22 at $40
+- **PSA 8**: 16 sales, newest 2026-11-25 at $19
+- **CGC 10**: 15 sales, newest 2026-12-12 at $100
+- **CGC 9.5**: 1 sale, newest 2026-05-10 at $8
+- **CGC 9**: 6 sales, newest 2026-05-04 at $19
+- **CGC 8.5**: 2 sales, newest 2026-10-06 at $15
+- **CGC 8**: 4 sales, newest 2026-08-18 at $24
+- **BGS 10**: 1 sale, newest 2024-09-08 at $28
+- **BGS 9.5**: 9 sales, newest 2026-08-30 at $22
+- **BGS 9**: 2 sales, newest 2025-02-14 at $20
+- **CGC 5**: 2 sales, newest 2026-09-19 at $15
+- **CGC Pristine 10**: 7 sales, newest 2026-07-19 at $43
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Kartana Gx #SV73
 `kartana-gx-hidden-fates-sv73` · checked 2026-12-26 · https://alt.xyz/itm/39f9ffb4-e8f0-466d-b38a-78358bcbef74/sold
@@ -136016,9 +136027,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-18 at $90
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Turtonator Gx #SV52
-`turtonator-gx-hidden-fates-sv52` · checked 2026-12-26 · https://alt.xyz/itm/5d3a57e8-49d8-4e65-ad24-fee9d0c89a9c/sold
+`turtonator-gx-hidden-fates-sv52` · checked 2026-12-26 · https://alt.xyz/itm/5d3a57e8-49d8-4e65-ad24-fee9d0c89a9c/sold, https://alt.xyz/itm/72a10aa4-6a20-4031-993a-a196a34fc3ed/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $100
+- **PSA 10**: 16 sales, newest 2026-12-20 at $74
+- **PSA 9**: 16 sales, newest 2026-11-03 at $20
+- **PSA 8**: 16 sales, newest 2026-10-29 at $13
+- **PSA 6**: 3 sales, newest 2026-12-13 at $18
+- **PSA 5**: 2 sales, newest 2026-06-15 at $18
+- **PSA 3**: 1 sale, newest 2026-10-18 at $12
+- **CGC 10**: 13 sales, newest 2026-11-09 at $20
+- **CGC 9.5**: 2 sales, newest 2025-02-01 at $12
+- **CGC 9**: 12 sales, newest 2026-09-25 at $14
+- **CGC 8.5**: 1 sale, newest 2025-10-25 at $7
+- **BGS 10**: 1 sale, newest 2022-06-23 at $66
+- **BGS 9.5**: 2 sales, newest 2024-10-27 at $12
+- **BGS 9**: 1 sale, newest 2021-09-25 at $26
+- **BGS 8.5**: 1 sale, newest 2024-01-21 at $18
+- **CGC Pristine 10**: 8 sales, newest 2026-08-29 at $50
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Ultra Premium Collection Rayquaza Gx #177A
 `rayquaza-gx-hidden-fates-ultra-premium-collection-177` · checked 2026-12-25 · https://alt.xyz/itm/b60db31c-5b21-48a8-97c8-2dfa97a29071/sold, https://alt.xyz/itm/f598fab0-6da5-48fd-9090-7fea27c15772/sold
