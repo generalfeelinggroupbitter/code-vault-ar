@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 649521 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 649675 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129806,9 +129806,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-03 at $56
 
 ## 2019 Miracle Twin - Sm11 Japanese Aerodactyl Gx #110
-`aerodactyl-gx-japanese-miracle-twin-sm11-110` · checked 2026-12-26 · https://alt.xyz/itm/052476dc-fad9-4b14-9f7c-2bcfe7d79b8b/sold
+`aerodactyl-gx-japanese-miracle-twin-sm11-110` · checked 2026-12-26 · https://alt.xyz/itm/052476dc-fad9-4b14-9f7c-2bcfe7d79b8b/sold, https://alt.xyz/itm/e2e0ee49-6118-4a5b-ad51-3e2c0dac59c5/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $122
+- **PSA 10**: 16 sales, newest 2026-12-06 at $122
+- **PSA 9**: 16 sales, newest 2026-06-07 at $35
+- **CGC 10**: 3 sales, newest 2026-09-21 at $42
+- **CGC 9.5**: 1 sale, newest 2025-11-16 at $31
+- **CGC 9**: 2 sales, newest 2026-09-07 at $20
+- **CGC 8.5**: 3 sales, newest 2026-10-29 at $15
+- **CGC Pristine 10**: 6 sales, newest 2026-06-24 at $164
 
 ## 2019 Miracle Twin - Sm11 Japanese Psyduck Gx/Slowpoke #95
 `psyduck-gx-slowpoke-japanese-miracle-twin-sm11-95` · checked 2026-12-25 · https://alt.xyz/itm/64645d20-4627-4985-9317-8c1af4d34355/sold, https://alt.xyz/itm/7ce943da-b9c7-494c-aa58-c5e0c3358ca1/sold
@@ -135508,9 +135514,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-09-30 at $23
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Golisopod Gx #SV48
-`golisopod-gx-hidden-fates-sv48` · checked 2026-12-26 · https://alt.xyz/itm/217d932d-e6ac-4874-bf95-023419571dd3/sold
+`golisopod-gx-hidden-fates-sv48` · checked 2026-12-26 · https://alt.xyz/itm/217d932d-e6ac-4874-bf95-023419571dd3/sold, https://alt.xyz/itm/ffb6836b-f8dc-4d3b-a7af-547cf306fd7f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-17 at $122
+- **PSA 10**: 14 sales, newest 2026-12-06 at $55
+- **PSA 9**: 16 sales, newest 2026-12-20 at $35
+- **PSA 8**: 15 sales, newest 2026-07-08 at $13
+- **PSA 7**: 2 sales, newest 2026-07-16 at $15
+- **PSA 6**: 3 sales, newest 2025-05-04 at $17
+- **CGC 10**: 16 sales, newest 2026-11-29 at $14
+- **CGC 9.5**: 3 sales, newest 2026-08-16 at $18
+- **CGC 9**: 14 sales, newest 2026-04-19 at $16
+- **CGC 8.5**: 2 sales, newest 2026-06-09 at $14
+- **CGC 8**: 1 sale, newest 2024-11-17 at $8
+- **BGS 10**: 4 sales, newest 2024-06-09 at $20
+- **BGS 9.5**: 5 sales, newest 2026-02-07 at $41
+- **BGS 9**: 2 sales, newest 2026-04-16 at $17
+- **BGS 8.5**: 2 sales, newest 2022-04-06 at $10
+- **CGC Pristine 10**: 14 sales, newest 2026-11-01 at $44
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Guzma #SV84
 `guzma-hidden-fates-sv84` · checked 2026-12-26 · https://alt.xyz/itm/06ebcaf4-0e95-4d62-8f70-323e7dc22c4f/sold
