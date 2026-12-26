@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 664071 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 664200 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -138322,9 +138322,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-09-27 at $37
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Roller Skater #73
-`roller-skater-japanese-remix-bout-73` · checked 2026-12-26 · https://alt.xyz/itm/106c9c37-d3d5-42a3-8926-8550738869f2/sold
+`roller-skater-japanese-remix-bout-73` · checked 2026-12-26 · https://alt.xyz/itm/106c9c37-d3d5-42a3-8926-8550738869f2/sold, https://alt.xyz/itm/955fa313-373e-4758-bc75-e4c0b37a5f7b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $50
+- **PSA 10**: 16 sales, newest 2026-12-24 at $23
+- **PSA 9**: 15 sales, newest 2025-12-23 at $16
+- **CGC 10**: 11 sales, newest 2026-06-07 at $24
+- **CGC 9.5**: 1 sale, newest 2026-07-22 at $22
+- **CGC 9**: 3 sales, newest 2026-11-15 at $8
+- **BGS 10**: 2 sales, newest 2025-10-07 at $150
+- **BGS Black Label 10**: 1 sale, newest 2024-11-23 at $400
+- **CGC Pristine 10**: 9 sales, newest 2026-12-15 at $50
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Snivy/Venusaur Gx #001
 `snivy-venusaur-gx-japanese-remix-bout-1` · checked 2026-12-26 · https://alt.xyz/itm/2859478b-b508-4ec7-ae40-e7d938c2f096/sold, https://alt.xyz/itm/8512af4d-9238-4a81-b2ec-1aa676f515f9/sold
@@ -142845,9 +142852,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-05-17 at $5,612
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Charmander #112SP
-`charmander-japanese-sword-shield-promo-112` · checked 2026-12-26 · https://alt.xyz/itm/ce4653da-6500-47de-a882-9bf33ab3eca1/sold
+`charmander-japanese-sword-shield-promo-112` · checked 2026-12-26 · https://alt.xyz/itm/ce4653da-6500-47de-a882-9bf33ab3eca1/sold, https://alt.xyz/itm/2ce9b11c-b693-463d-bf17-c2ff061243ba/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $50
+- **PSA 10**: 16 sales, newest 2026-11-23 at $50
+- **PSA 9**: 16 sales, newest 2026-10-25 at $20
+- **PSA 8**: 2 sales, newest 2024-10-07 at $10
+- **PSA 6**: 1 sale, newest 2024-03-03 at $12
+- **PSA 4**: 1 sale, newest 2026-03-29 at $4
+- **CGC 10**: 16 sales, newest 2026-12-13 at $10
+- **CGC 9.5**: 1 sale, newest 2026-12-13 at $7
+- **CGC 9**: 6 sales, newest 2026-11-19 at $18
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $11
+- **CGC 8**: 1 sale, newest 2026-05-31 at $10
+- **BGS 9.5**: 3 sales, newest 2022-06-28 at $19
+- **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $25
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Galarian Slowpoke #172SP
 `galarian-slowpoke-japanese-sword-shield-promo-172` · checked 2026-12-25 · https://alt.xyz/itm/835fcc2b-3294-4b98-b2d1-9709ba74a5fa/sold, https://alt.xyz/itm/4fb7bf11-aafc-4455-9f39-09d04ce0c3b3/sold

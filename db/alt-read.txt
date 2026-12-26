@@ -15400,3 +15400,5 @@ giant-hearth-cosmic-eclipse-263 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (
 volcarona-gx-japanese-alter-genesis-13 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
 slowpoke-hidden-fates-reverse-holo-12 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
 charmander-japanese-detective-pikachu-5 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 14 grades
+charmander-japanese-sword-shield-promo-112 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 17 grades
+roller-skater-japanese-remix-bout-73 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
