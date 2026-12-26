@@ -1,0 +1,37 @@
+{
+ "id": "jynx-japanese-card-game-family-card-game-24",
+ "name": "2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Jynx #024",
+ "game": "pokemon",
+ "match": [
+  "JYNX",
+  "CARD GAME FAMILY CARD GAME",
+  "24"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 64,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/278675f3-da55-469c-9695-e70aad9b622e/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

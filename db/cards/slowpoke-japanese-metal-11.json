@@ -1,0 +1,37 @@
+{
+ "id": "slowpoke-japanese-metal-11",
+ "name": "2019 Metal Pokémon Sun and Moon Full Wall Japanese Slowpoke #11",
+ "game": "pokemon",
+ "match": [
+  "SLOWPOKE",
+  "METAL",
+  "11"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/906beb62-51d8-43a0-8df5-bf30f52c9e4f/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

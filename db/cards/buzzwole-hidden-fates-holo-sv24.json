@@ -1,0 +1,40 @@
+{
+ "id": "buzzwole-hidden-fates-holo-sv24",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Buzzwole #SV24",
+ "game": "pokemon",
+ "match": [
+  "BUZZWOLE",
+  "HIDDEN FATES",
+  "SV24"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c879835b-e262-468c-a7b6-fc28866894fc/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

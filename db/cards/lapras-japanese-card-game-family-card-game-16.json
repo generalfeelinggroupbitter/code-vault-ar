@@ -1,0 +1,37 @@
+{
+ "id": "lapras-japanese-card-game-family-card-game-16",
+ "name": "2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Lapras #016",
+ "game": "pokemon",
+ "match": [
+  "LAPRAS",
+  "CARD GAME FAMILY CARD GAME",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/33415b42-3fc6-44b0-9fe9-60524068b635/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

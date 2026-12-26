@@ -1,0 +1,40 @@
+{
+ "id": "inkay-hidden-fates-holo-sv17",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Inkay #SV17",
+ "game": "pokemon",
+ "match": [
+  "INKAY",
+  "HIDDEN FATES",
+  "SV17"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cd188642-33cd-4a99-84fd-4c595f082c80/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

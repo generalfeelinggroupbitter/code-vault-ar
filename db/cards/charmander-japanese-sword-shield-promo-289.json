@@ -1,0 +1,43 @@
+{
+ "id": "charmander-japanese-sword-shield-promo-289",
+ "name": "2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Go Gift Campaign Charmander #289SP",
+ "game": "pokemon",
+ "match": [
+  "CHARMANDER",
+  "SWORD SHIELD",
+  "289SP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/46bc451c-b9c1-4a4b-bcc8-c4759469b1ee/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

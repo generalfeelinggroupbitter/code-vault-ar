@@ -1,0 +1,40 @@
+{
+ "id": "diancie-hidden-fates-holo-sv36",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Diancie #SV36",
+ "game": "pokemon",
+ "match": [
+  "DIANCIE",
+  "HIDDEN FATES",
+  "SV36"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 59,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/97dbccd6-914f-43dd-8eff-8907f275f715/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

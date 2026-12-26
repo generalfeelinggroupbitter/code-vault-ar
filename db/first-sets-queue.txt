@@ -5923,6 +5923,33 @@ gallade-japanese-dream-league-57 | ERA SWEEP 2019
 buzzwole-pheromosa-gx-japanese-tag-team-all-stars-1 | ERA SWEEP 2019
 alolan-muk-gx-muk-japanese-double-blaze-29 | ERA SWEEP 2019
 vileplume-gx-japanese-dream-league-3 | ERA SWEEP 2019
+gardevoir-sylveon-gx-japanese-night-unison-sm9a-60 | ERA SWEEP 2019
+slowpoke-japanese-metal-11 | ERA SWEEP 2019
+slowpoke-japanese-old-maid | ERA SWEEP 2019
+charmander-japanese-sword-shield-promo-289 | ERA SWEEP 2019
+channeler-japanese-miracle-twin-holo-105 | ERA SWEEP 2019
+shaymin-japanese-sword-shield-promo-326 | ERA SWEEP 2019
+honchkrow-gx-japanese-double-blaze-102 | ERA SWEEP 2019
+buzzwole-hidden-fates-holo-sv24 | ERA SWEEP 2019
+jynx-japanese-card-game-family-card-game-24 | ERA SWEEP 2019
+lapras-japanese-card-game-family-card-game-16 | ERA SWEEP 2019
+volcarona-gx-alter-genesis-109 | ERA SWEEP 2019
+kartana-hidden-fates-holo-sv33 | ERA SWEEP 2019
+seviper-hidden-fates-holo-sv15 | ERA SWEEP 2019
+wishiwashi-japanese-dream-league-53 | ERA SWEEP 2019
+rockruff-hidden-fates-holo-sv23 | ERA SWEEP 2019
+guzzlord-naganadel-gx-japanese-alter-genesis-66 | ERA SWEEP 2019
+jigglypuff-japanese-old-maid | ERA SWEEP 2019
+diancie-hidden-fates-holo-sv36 | ERA SWEEP 2019
+bulbasaur-japanese-playing-cards-old-maid | ERA SWEEP 2019
+guzma-hidden-fates-sv84 | ERA SWEEP 2019
+shuppet-hidden-fates-sv16 | ERA SWEEP 2019
+morpeko-vmax-japanese-shield-69 | ERA SWEEP 2019
+inkay-hidden-fates-holo-sv17 | ERA SWEEP 2019
+torkoal-japanese-dream-league-50 | ERA SWEEP 2019
+triple-acceleration-energy-unbroken-bonds-234 | ERA SWEEP 2019
+xurkitree-hidden-fates-holo-sv14 | ERA SWEEP 2019
+oranguru-hidden-fates-holo-sv44 | ERA SWEEP 2019
 aerodactyl-ex-legend-maker-holo-1 | TESTED SET (owner 16:10): its set's names are proven, read every card
 aerodactyl-ex-legend-maker-reverse-holo-1 | TESTED SET (owner 16:10): its set's names are proven, read every card
 aerodactyl-japanese-vending-series-2-142 | TESTED SET (owner 16:10): its set's names are proven, read every card

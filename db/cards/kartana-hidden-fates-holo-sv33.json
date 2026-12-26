@@ -1,0 +1,40 @@
+{
+ "id": "kartana-hidden-fates-holo-sv33",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Kartana #SV33",
+ "game": "pokemon",
+ "match": [
+  "KARTANA",
+  "HIDDEN FATES",
+  "SV33"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a0de010b-8fbf-442c-9664-dd3882c4c21e/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

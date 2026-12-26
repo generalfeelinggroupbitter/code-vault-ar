@@ -1,0 +1,37 @@
+{
+ "id": "guzzlord-naganadel-gx-japanese-alter-genesis-66",
+ "name": "2019 Pokémon Sun and Moon Alter Genesis Japanese Guzzlord/Naganadel Gx #66",
+ "game": "pokemon",
+ "match": [
+  "GUZZLORD NAGANADEL GX",
+  "ALTER GENESIS",
+  "66"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 59,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fa537f60-0879-45e9-9cac-43e10a76db2a/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

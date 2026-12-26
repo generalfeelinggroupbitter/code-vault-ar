@@ -1,0 +1,39 @@
+{
+ "id": "triple-acceleration-energy-unbroken-bonds-234",
+ "name": "2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Triple Acceleration Energy #234",
+ "game": "pokemon",
+ "match": [
+  "TRIPLE ACCELERATION ENERGY",
+  "UNBROKEN BONDS",
+  "234"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e8dcfb40-1733-4fbb-b5cd-c883b51ebf08/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

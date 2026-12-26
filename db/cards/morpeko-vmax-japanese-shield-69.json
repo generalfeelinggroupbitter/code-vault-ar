@@ -1,0 +1,37 @@
+{
+ "id": "morpeko-vmax-japanese-shield-69",
+ "name": "2019 Pokémon Shield Japanese Morpeko Vmax #69",
+ "game": "pokemon",
+ "match": [
+  "MORPEKO VMAX",
+  "SHIELD",
+  "69"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 53,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 57,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9f252c1b-b60b-4e88-9480-7ba58ec5c5ee/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

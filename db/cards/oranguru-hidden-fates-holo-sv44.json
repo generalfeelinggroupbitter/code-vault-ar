@@ -1,0 +1,40 @@
+{
+ "id": "oranguru-hidden-fates-holo-sv44",
+ "name": "2019 Pokémon Sun and Moon Hidden Fates Holo Shiny Vault Oranguru #SV44",
+ "game": "pokemon",
+ "match": [
+  "ORANGURU",
+  "HIDDEN FATES",
+  "SV44"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/64c1caa4-9088-4cd5-943f-a278647d8ad8/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "jigglypuff-japanese-old-maid",
+ "name": "2019 Pokémon Old Maid Japanese Jigglypuff",
+ "game": "pokemon",
+ "match": [
+  "JIGGLYPUFF",
+  "OLD MAID"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 59,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1163448a-4a74-4c57-abab-c4870cfdcbaa/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $52.81",
+ "asOf": "2026-12-26"
+}
