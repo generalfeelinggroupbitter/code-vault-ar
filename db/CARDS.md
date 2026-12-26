@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 649453 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 649521 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130962,9 +130962,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-20 at $183
 
 ## 2019 Pokémon Japanese Sun & Moon Sky Legend Poke Maniac #61
-`poke-maniac-japanese-sky-legend-61` · checked 2026-12-26 · https://alt.xyz/itm/7da9882a-966d-4e9a-a584-5e3240332730/sold
+`poke-maniac-japanese-sky-legend-61` · checked 2026-12-26 · https://alt.xyz/itm/7da9882a-966d-4e9a-a584-5e3240332730/sold, https://alt.xyz/itm/051f5154-81cf-4b52-b7c4-2e82a6e6f447/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $87
+- **PSA 10**: 16 sales, newest 2026-11-04 at $87
+- **PSA 9**: 16 sales, newest 2026-05-25 at $60
+- **PSA 8**: 3 sales, newest 2026-04-13 at $8
+- **CGC 10**: 7 sales, newest 2026-03-30 at $42
+- **CGC 9.5**: 3 sales, newest 2025-08-04 at $14
+- **CGC 9**: 3 sales, newest 2026-07-31 at $27
+- **CGC Authentic**: 1 sale, newest 2026-08-06 at $5
+- **CGC Pristine 10**: 3 sales, newest 2026-05-10 at $51
 
 ## 2019 Pokémon Japanese Sun & Moon Strength Expansion Pack Night Unison Gardevoir/Sylveon Gx #67
 `gardevoir-sylveon-gx-japanese-strength-expansion-pack-night-unison-67` · checked 2026-12-25 · https://alt.xyz/itm/61de6494-75be-4ed3-a5d7-f84f023e7c62/sold, https://alt.xyz/itm/1acbd5e4-246e-4ea4-900a-24364f653a31/sold
@@ -136012,9 +136019,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $69
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Lapras #12
-`lapras-japanese-miracle-twin-12` · checked 2026-12-26 · https://alt.xyz/itm/68c0eb46-de3d-47a4-a812-4eb84612f41c/sold
+`lapras-japanese-miracle-twin-12` · checked 2026-12-26 · https://alt.xyz/itm/68c0eb46-de3d-47a4-a812-4eb84612f41c/sold, https://alt.xyz/itm/046a89dc-e5fe-4587-b678-67b8751b6594/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $123
+- **PSA 10**: 12 sales, newest 2026-11-19 at $123
+- **PSA 9**: 1 sale, newest 2026-02-13 at $20
+- **CGC 10**: 3 sales, newest 2026-10-04 at $11
+- **CGC 9**: 2 sales, newest 2026-10-05 at $9
+- **CGC Pristine 10**: 2 sales, newest 2026-08-14 at $40
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Latios Gx #034
 `latios-gx-japanese-miracle-twin-34` · checked 2026-12-25 · https://alt.xyz/itm/e82a901f-c536-4a26-b9b0-e28d881a16d7/sold, https://alt.xyz/itm/74ebfc0f-b2fd-418c-bb04-289cf026b626/sold

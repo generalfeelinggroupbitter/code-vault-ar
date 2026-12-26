@@ -15214,3 +15214,5 @@ venusaur-snivy-gx-japanese-remix-bout-65 | ONEREAD-DONE | 2026-12-26 | replaced 
 articuno-moltres-zapdos-gx-japanese-sky-legend-35 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 27 grades
 xurkitree-gx-hidden-fates-sv58 | ONEREAD-DONE | 2026-12-26 | replaced 9 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 24 grades
 deoxys-espeon-gx-japanese-tag-team-starter-set-1 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 196 from Alt; pop 31 grades
+poke-maniac-japanese-sky-legend-61 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 13 grades
+lapras-japanese-miracle-twin-12 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 9 grades
