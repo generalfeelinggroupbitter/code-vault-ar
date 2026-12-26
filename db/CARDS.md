@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 657525 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 657702 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129767,9 +129767,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-09-06 at $38
 
 ## 2019 Hidden Fates English Holo Gabite #SV39
-`gabite-hidden-fates-holo-sv39` · checked 2026-12-26 · https://alt.xyz/itm/da0f5fed-928b-4e40-968d-6337750b8be9/sold
+`gabite-hidden-fates-holo-sv39` · checked 2026-12-26 · https://alt.xyz/itm/da0f5fed-928b-4e40-968d-6337750b8be9/sold, https://alt.xyz/itm/71a488ce-2322-47f5-ac09-397873528cc5/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-21 at $70
+- **PSA 10**: 16 sales, newest 2026-12-21 at $70
+- **PSA 9**: 15 sales, newest 2026-11-26 at $15
+- **PSA 8**: 15 sales, newest 2024-04-25 at $12
+- **PSA 7**: 2 sales, newest 2022-10-30 at $8
+- **PSA 6**: 1 sale, newest 2021-12-21 at $6
+- **CGC 10**: 16 sales, newest 2026-12-22 at $20
+- **CGC 9.5**: 2 sales, newest 2026-12-13 at $8
+- **CGC 9**: 9 sales, newest 2026-10-25 at $8
+- **CGC 8.5**: 1 sale, newest 2026-02-10 at $6
+- **BGS 10**: 1 sale, newest 2026-05-24 at $103
+- **BGS 9.5**: 6 sales, newest 2025-09-18 at $10
+- **BGS 9**: 1 sale, newest 2022-07-11 at $3
+- **CGC Pristine 10**: 8 sales, newest 2026-12-13 at $32
 
 ## 2019 Hidden Fates English Holo Magneton #SV28
 `magneton-hidden-fates-holo-sv28` · checked 2026-12-26 · https://alt.xyz/itm/d2629c74-6243-49a7-a9e0-3aba7aaae2cf/sold
@@ -135205,9 +135217,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-12-13 at $205
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Holo Pheromosa/Buzzwole Gx #1
-`pheromosa-buzzwole-gx-japanese-full-metal-wall-holo-1` · checked 2026-12-26 · https://alt.xyz/itm/a7cb180b-f9c9-4660-afc7-ac3c79f9b5d1/sold
+`pheromosa-buzzwole-gx-japanese-full-metal-wall-holo-1` · checked 2026-12-26 · https://alt.xyz/itm/a7cb180b-f9c9-4660-afc7-ac3c79f9b5d1/sold, https://alt.xyz/itm/e8896665-8717-4f13-addd-a1161f49d490/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $70
+- **PSA 10**: 16 sales, newest 2026-12-12 at $31
+- **PSA 9**: 15 sales, newest 2026-11-29 at $26
+- **PSA 8**: 2 sales, newest 2026-07-08 at $11
+- **PSA 7**: 1 sale, newest 2026-04-05 at $16
+- **CGC 10**: 14 sales, newest 2026-12-02 at $10
+- **CGC 9.5**: 2 sales, newest 2025-12-25 at $16
+- **CGC 9**: 13 sales, newest 2026-10-18 at $8
+- **CGC 8.5**: 5 sales, newest 2026-10-28 at $14
+- **CGC 8**: 3 sales, newest 2026-06-06 at $9
+- **BGS 10**: 1 sale, newest 2026-01-31 at $36
+- **BGS 9.5**: 1 sale, newest 2026-05-27 at $9
+- **CGC 7.5**: 1 sale, newest 2025-04-07 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-12-25 at $30
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Lucario/Melmetal Gx #029
 `lucario-melmetal-gx-japanese-full-metal-wall-29` · checked 2026-12-26 · https://alt.xyz/itm/11844006-f08e-467e-a570-d0330342ccf6/sold
