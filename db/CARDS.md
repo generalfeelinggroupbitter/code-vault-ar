@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 648581 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 648836 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -137582,10 +137582,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-05-07 at $611
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Rayquaza Gx #100
-`rayquaza-gx-japanese-tag-team-all-stars-100` · checked 2026-12-26 · https://alt.xyz/itm/8719a3b4-4998-407e-a0d8-08630fd25f6d/sold
+`rayquaza-gx-japanese-tag-team-all-stars-100` · checked 2026-12-26 · https://alt.xyz/itm/8719a3b4-4998-407e-a0d8-08630fd25f6d/sold, https://alt.xyz/itm/6b9b9842-90da-45f7-99d5-963d7423813d/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-21 at $111
-- **CGC 10**: 1 sale, newest 2026-10-14 at $79
+- **PSA 10**: 15 sales, newest 2026-12-21 at $111
+- **PSA 9**: 16 sales, newest 2026-12-20 at $14
+- **PSA 8**: 3 sales, newest 2026-08-31 at $38
+- **PSA 6**: 1 sale, newest 2023-06-24 at $6
+- **PSA 4**: 1 sale, newest 2026-08-05 at $17
+- **CGC 10**: 16 sales, newest 2026-12-20 at $23
+- **CGC 9.5**: 16 sales, newest 2026-09-06 at $23
+- **CGC 9**: 16 sales, newest 2026-12-04 at $10
+- **CGC 8.5**: 6 sales, newest 2026-10-11 at $20
+- **CGC 8**: 6 sales, newest 2026-11-03 at $12
+- **BGS 10**: 1 sale, newest 2025-12-11 at $60
+- **BGS 9.5**: 16 sales, newest 2026-12-23 at $37
+- **BGS 9**: 1 sale, newest 2026-11-05 at $34
+- **BGS Black Label 10**: 2 sales, newest 2023-06-23 at $500
+- **CGC 5.5**: 2 sales, newest 2026-04-13 at $10
+- **CGC 6**: 1 sale, newest 2025-12-14 at $10
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $7
+- **CGC Pristine 10**: 15 sales, newest 2026-12-14 at $40
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Reverse Holo Raikou #44
 `raikou-japanese-tag-team-gx-all-stars-reverse-holo-44` · checked 2026-12-26 · https://alt.xyz/itm/a51daa16-3c35-407b-b7ed-ce3ee086a469/sold
@@ -140484,10 +140500,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-14 at $89
 
 ## 2019 Pokémon Sword and Shield Japanese Snorlax Vmax #046
-`snorlax-vmax-japanese-sword-shield-46` · checked 2026-12-26 · https://alt.xyz/itm/7cb051c8-40cf-41ec-94b8-7b791442036d/sold
+`snorlax-vmax-japanese-sword-shield-46` · checked 2026-12-26 · https://alt.xyz/itm/7cb051c8-40cf-41ec-94b8-7b791442036d/sold, https://alt.xyz/itm/c6b0fddc-f790-45df-a5f7-51fb19c18e53/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-23 at $108
-- **PSA 8**: 1 sale, newest 2026-10-14 at $85
+- **PSA 9**: 16 sales, newest 2026-12-23 at $46
+- **PSA 8**: 12 sales, newest 2026-11-21 at $30
+- **PSA 7**: 1 sale, newest 2025-10-19 at $19
+- **PSA 6**: 3 sales, newest 2023-12-26 at $10
+- **PSA 3**: 1 sale, newest 2026-08-02 at $21
+- **CGC 10**: 14 sales, newest 2026-12-22 at $50
+- **CGC 9.5**: 16 sales, newest 2026-10-04 at $21
+- **CGC 9**: 16 sales, newest 2026-12-14 at $33
+- **CGC 8.5**: 13 sales, newest 2026-10-02 at $28
+- **CGC 8**: 4 sales, newest 2025-08-17 at $11
+- **CGC 7**: 3 sales, newest 2026-08-30 at $24
+- **BGS 9.5**: 9 sales, newest 2026-06-28 at $90
+- **BGS 9**: 1 sale, newest 2026-03-15 at $17
+- **CGC 5**: 1 sale, newest 2025-03-22 at $10
+- **CGC 7.5**: 4 sales, newest 2026-06-29 at $7
+- **CGC Authentic**: 6 sales, newest 2026-10-11 at $18
+- **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $55
 
 ## 2019 Pokémon Sword and Shield Promo Japanese Card Gym Eevee #239SP
 `eevee-japanese-sword-shield-promo-239` · checked 2026-12-26 · https://alt.xyz/itm/2e71ec6a-2c94-407d-a91b-4570a0a6a36c/sold
