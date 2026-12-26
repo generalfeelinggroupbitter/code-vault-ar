@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 648836 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 649004 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130067,9 +130067,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-15 at $11
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Snorlax #038
-`snorlax-japanese-card-game-family-card-game-38` · checked 2026-12-26 · https://alt.xyz/itm/d5038b8c-0859-4b4d-8422-832a65baf729/sold
+`snorlax-japanese-card-game-family-card-game-38` · checked 2026-12-26 · https://alt.xyz/itm/d5038b8c-0859-4b4d-8422-832a65baf729/sold, https://alt.xyz/itm/32ce01cf-53b2-479e-97da-ff62d8dae040/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-28 at $106
+- **PSA 10**: 15 sales, newest 2026-12-13 at $47
+- **PSA 9**: 4 sales, newest 2026-11-05 at $25
+- **CGC 10**: 16 sales, newest 2026-11-01 at $12
+- **CGC 9.5**: 5 sales, newest 2026-05-10 at $7
+- **CGC 9**: 10 sales, newest 2026-12-13 at $6
+- **CGC 8.5**: 4 sales, newest 2026-09-26 at $15
+- **BGS 9.5**: 1 sale, newest 2026-09-02 at $18
+- **CGC 6.5**: 1 sale, newest 2026-05-10 at $7
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-11-19 at $18
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Articuno #006
 `articuno-japanese-card-game-extra-regulation-box-6` · checked 2026-12-26 · https://alt.xyz/itm/a7b95af5-8469-4bec-a4c0-94855f2779f5/sold
@@ -135631,9 +135640,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $70
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Naganadel Gx #SV63
-`naganadel-gx-hidden-fates-sv63` · checked 2026-12-26 · https://alt.xyz/itm/c90ca3d9-8bd4-4648-9309-476a443d9147/sold
+`naganadel-gx-hidden-fates-sv63` · checked 2026-12-26 · https://alt.xyz/itm/c90ca3d9-8bd4-4648-9309-476a443d9147/sold, https://alt.xyz/itm/fd727b3a-c8d6-4eaf-b086-0e6d73e42d15/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-20 at $105
+- **PSA 10**: 16 sales, newest 2026-12-20 at $105
+- **PSA 9**: 16 sales, newest 2026-11-10 at $40
+- **PSA 8**: 16 sales, newest 2026-04-17 at $16
+- **PSA 6**: 2 sales, newest 2022-09-10 at $10
+- **CGC 10**: 16 sales, newest 2026-11-29 at $19
+- **CGC 9.5**: 1 sale, newest 2025-05-04 at $11
+- **CGC 9**: 9 sales, newest 2026-12-12 at $13
+- **CGC 8.5**: 2 sales, newest 2026-06-06 at $20
+- **CGC 8**: 1 sale, newest 2025-05-24 at $13
+- **BGS 10**: 3 sales, newest 2022-04-24 at $150
+- **BGS 9.5**: 11 sales, newest 2025-12-26 at $45
+- **BGS 9**: 2 sales, newest 2024-06-02 at $16
+- **CGC 6**: 1 sale, newest 2026-04-12 at $14
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $65
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Nihilego Gx #SV62
 `nihilego-gx-hidden-fates-sv62` · checked 2026-12-26 · https://alt.xyz/itm/dc4dc2b2-1755-4182-9cdf-dbc1b5522a79/sold

@@ -15208,3 +15208,5 @@ greninja-zoroark-gx-japanese-tag-team-all-stars-72 | ONEREAD-DONE | 2026-12-26 |
 raichu-gx-hidden-fates-20 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 29 grades
 snorlax-vmax-japanese-sword-shield-46 | ONEREAD-DONE | 2026-12-26 | replaced 17 sales (last 12 months + Alt's span per grade) with 151 from Alt; pop 27 grades
 rayquaza-gx-japanese-tag-team-all-stars-100 | ONEREAD-DONE | 2026-12-26 | replaced 14 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 25 grades
+snorlax-japanese-card-game-family-card-game-38 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 14 grades
+naganadel-gx-hidden-fates-sv63 | ONEREAD-DONE | 2026-12-26 | replaced 14 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 23 grades
