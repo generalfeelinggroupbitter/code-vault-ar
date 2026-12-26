@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 663726 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 663869 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -139376,9 +139376,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-14 at $40
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Reverse Holo Raikou #44
-`raikou-japanese-tag-team-gx-all-stars-reverse-holo-44` · checked 2026-12-26 · https://alt.xyz/itm/a51daa16-3c35-407b-b7ed-ce3ee086a469/sold
+`raikou-japanese-tag-team-gx-all-stars-reverse-holo-44` · checked 2026-12-26 · https://alt.xyz/itm/a51daa16-3c35-407b-b7ed-ce3ee086a469/sold, https://alt.xyz/itm/6e8d752a-1931-4109-bc04-3c00a0e55845/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $51
+- **PSA 10**: 11 sales, newest 2026-11-02 at $150
+- **PSA 9**: 1 sale, newest 2024-02-24 at $7
+- **CGC 10**: 4 sales, newest 2026-03-31 at $12
+- **CGC Pristine 10**: 7 sales, newest 2026-10-08 at $20
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Roxie #197
 `roxie-japanese-tag-team-gx-all-stars-197` · checked 2026-12-26 · https://alt.xyz/itm/aaa9488f-6369-41cb-a5b0-5c25fffe036a/sold, https://alt.xyz/itm/cd60ec08-4784-408f-b7e0-4ba4f82e95b9/sold
@@ -142861,9 +142864,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2023-05-01 at $7
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Piplup #232SP
-`piplup-japanese-sword-shield-promo-232` · checked 2026-12-26 · https://alt.xyz/itm/06fb78f0-8323-4a45-af9c-d6a01694f691/sold
+`piplup-japanese-sword-shield-promo-232` · checked 2026-12-26 · https://alt.xyz/itm/06fb78f0-8323-4a45-af9c-d6a01694f691/sold, https://alt.xyz/itm/e24e2f0c-78ea-4af8-800e-29d5361f3aba/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $50
+- **PSA 10**: 16 sales, newest 2026-12-25 at $88
+- **PSA 9**: 14 sales, newest 2026-12-12 at $30
+- **PSA 8**: 9 sales, newest 2026-12-10 at $18
+- **PSA 7**: 3 sales, newest 2026-12-15 at $24
+- **PSA 6**: 2 sales, newest 2025-01-12 at $11
+- **CGC 10**: 16 sales, newest 2026-12-23 at $23
+- **CGC 9.5**: 5 sales, newest 2025-10-12 at $12
+- **CGC 9**: 16 sales, newest 2026-11-21 at $15
+- **CGC 8.5**: 7 sales, newest 2026-07-17 at $12
+- **CGC 8**: 2 sales, newest 2026-11-08 at $7
+- **BGS 10**: 2 sales, newest 2026-08-07 at $83
+- **BGS 9.5**: 5 sales, newest 2026-09-14 at $25
+- **BGS 9**: 1 sale, newest 2025-01-26 at $10
+- **CGC 6**: 1 sale, newest 2026-08-16 at $8
+- **CGC 6.5**: 1 sale, newest 2025-08-05 at $9
+- **CGC 7.5**: 3 sales, newest 2026-11-24 at $20
+- **CGC Authentic**: 5 sales, newest 2026-06-21 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-12-24 at $31
+- **Factory Sealed**: 2 sales, newest 2026-12-04 at $9
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Pokémon Center Lady #069SP
 `pokemon-center-lady-japanese-sword-shield-promo-69` · checked 2026-12-25 · https://alt.xyz/itm/300c77e5-45e4-4b94-a340-ed7767f1fc4b/sold, https://alt.xyz/itm/79a6bb74-4a52-49de-9918-a7552236b967/sold
