@@ -15254,3 +15254,5 @@ magnemite-hidden-fates-holo-sv27 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales 
 wigglytuff-gx-hidden-fates-42 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 25 grades
 guzzlord-gx-hidden-fates-sv71 | ONEREAD-DONE | 2026-12-26 | replaced 6 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 22 grades
 garchomp-giratina-gx-japanese-tag-team-all-stars-99 | ONEREAD-DONE | 2026-12-26 | replaced 10 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 26 grades
+tapu-lele-gx-hidden-fates-sv94 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 24 grades
+froakie-hidden-fates-holo-sv11 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 24 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 652838 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 653050 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135834,9 +135834,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-21 at $59
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Froakie #SV11
-`froakie-hidden-fates-holo-sv11` · checked 2026-12-26 · https://alt.xyz/itm/c56d8f54-a876-4d16-b2ad-41b48eae1741/sold
+`froakie-hidden-fates-holo-sv11` · checked 2026-12-26 · https://alt.xyz/itm/c56d8f54-a876-4d16-b2ad-41b48eae1741/sold, https://alt.xyz/itm/be5f98b7-3e8e-4f9d-aee6-31b25502c9e2/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-27 at $90
+- **PSA 10**: 16 sales, newest 2026-12-21 at $73
+- **PSA 9**: 16 sales, newest 2026-11-21 at $24
+- **PSA 8**: 15 sales, newest 2025-04-30 at $11
+- **PSA 7**: 2 sales, newest 2024-02-25 at $6
+- **CGC 10**: 16 sales, newest 2026-12-12 at $23
+- **CGC 9.5**: 6 sales, newest 2026-11-21 at $14
+- **CGC 9**: 16 sales, newest 2026-11-03 at $10
+- **CGC 8.5**: 4 sales, newest 2026-11-17 at $16
+- **CGC 8**: 3 sales, newest 2026-11-24 at $23
+- **BGS 9.5**: 6 sales, newest 2025-10-06 at $21
+- **BGS 9**: 8 sales, newest 2026-07-11 at $15
+- **CGC Authentic**: 1 sale, newest 2026-09-04 at $5
+- **CGC Pristine 10**: 15 sales, newest 2026-11-04 at $80
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Guzzlord #SV26
 `guzzlord-hidden-fates-holo-sv26` · checked 2026-12-26 · https://alt.xyz/itm/a7c91efb-01de-4817-9cfa-fa966a75636f/sold
@@ -136018,9 +136030,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-15 at $95
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Tapu Lele Gx #SV94
-`tapu-lele-gx-hidden-fates-sv94` · checked 2026-12-26 · https://alt.xyz/itm/8eab9601-f03c-4730-8389-7b7fe4b7b2bf/sold
+`tapu-lele-gx-hidden-fates-sv94` · checked 2026-12-26 · https://alt.xyz/itm/8eab9601-f03c-4730-8389-7b7fe4b7b2bf/sold, https://alt.xyz/itm/259483e6-67ba-4418-a14e-15683abc3c1f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $93
+- **PSA 10**: 15 sales, newest 2026-12-06 at $70
+- **PSA 9**: 16 sales, newest 2026-12-24 at $11
+- **PSA 8**: 15 sales, newest 2026-07-13 at $18
+- **PSA 7**: 1 sale, newest 2023-01-02 at $11
+- **CGC 10**: 8 sales, newest 2026-12-06 at $16
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $20
+- **CGC 9**: 15 sales, newest 2026-11-03 at $17
+- **CGC 8.5**: 2 sales, newest 2026-05-20 at $20
+- **BGS 9.5**: 7 sales, newest 2026-04-12 at $40
+- **BGS 9**: 6 sales, newest 2026-11-05 at $30
+- **BGS 8.5**: 3 sales, newest 2025-03-23 at $13
+- **BGS 8**: 1 sale, newest 2021-12-19 at $27
+- **CGC 5.5**: 1 sale, newest 2026-09-27 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-03-29 at $49
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Type: Null #SV45
 `type-null-hidden-fates-sv45` · checked 2026-12-26 · https://alt.xyz/itm/a0a42bd4-26b8-4f18-9048-9fa06a47fb35/sold
