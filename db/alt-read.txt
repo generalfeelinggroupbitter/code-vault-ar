@@ -15384,3 +15384,5 @@ inkay-hidden-fates-holo-sv17 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (las
 torkoal-japanese-dream-league-50 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 23 grades
 triple-acceleration-energy-unbroken-bonds-234 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades
 xurkitree-hidden-fates-holo-sv14 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 17 grades
+oranguru-hidden-fates-holo-sv44 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 17 grades
+noctowl-japanese-sword-shield-promo-26 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades

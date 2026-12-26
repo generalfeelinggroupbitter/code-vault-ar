@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 662942 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 663055 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135929,9 +135929,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-14 at $105
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Shiny Vault Oranguru #SV44
-`oranguru-hidden-fates-holo-sv44` · checked 2026-12-26 · https://alt.xyz/itm/64c1caa4-9088-4cd5-943f-a278647d8ad8/sold
+`oranguru-hidden-fates-holo-sv44` · checked 2026-12-26 · https://alt.xyz/itm/64c1caa4-9088-4cd5-943f-a278647d8ad8/sold, https://alt.xyz/itm/82ee45ff-22a1-4b29-8d58-674b9ef50f86/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $54
+- **PSA 10**: 16 sales, newest 2026-12-15 at $90
+- **PSA 9**: 16 sales, newest 2026-11-15 at $10
+- **PSA 8**: 15 sales, newest 2025-10-29 at $8
+- **PSA 7**: 1 sale, newest 2022-02-04 at $18
+- **CGC 10**: 11 sales, newest 2026-09-13 at $13
+- **CGC 9.5**: 2 sales, newest 2025-08-17 at $10
+- **CGC 9**: 15 sales, newest 2026-10-19 at $10
+- **CGC 8.5**: 1 sale, newest 2024-06-24 at $2
+- **BGS 9.5**: 5 sales, newest 2023-03-12 at $11
+- **BGS 9**: 2 sales, newest 2025-02-26 at $15
+- **CGC Pristine 10**: 8 sales, newest 2026-10-27 at $20
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Sudowoodo #SV20
 `sudowoodo-hidden-fates-holo-sv20` · checked 2026-12-26 · https://alt.xyz/itm/838ae3b1-dc6c-456d-818b-2ea803289a2f/sold, https://alt.xyz/itm/dc7c3af2-3e9e-4004-9dcc-40372c24252a/sold
@@ -142744,9 +142754,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-18 at $499
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Noctowl #026SP
-`noctowl-japanese-sword-shield-promo-26` · checked 2026-12-26 · https://alt.xyz/itm/a272ca84-94ea-431f-afa9-ac0ee2be1f1d/sold
+`noctowl-japanese-sword-shield-promo-26` · checked 2026-12-26 · https://alt.xyz/itm/a272ca84-94ea-431f-afa9-ac0ee2be1f1d/sold, https://alt.xyz/itm/ac97d2c7-22a9-48a5-abe1-e45014034d72/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $76
+- **PSA 10**: 16 sales, newest 2026-12-19 at $76
+- **PSA 9**: 3 sales, newest 2026-09-01 at $13
+- **PSA 8**: 1 sale, newest 2026-09-01 at $11
+- **CGC 10**: 3 sales, newest 2026-10-07 at $28
+- **CGC 9**: 1 sale, newest 2026-04-12 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-06-28 at $35
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Pikachu V #121SP
 `pikachu-v-japanese-sword-shield-promo-121` · checked 2026-12-26 · https://alt.xyz/itm/efdbc340-20d1-4442-bea0-3425358ad565/sold, https://alt.xyz/itm/a7e6379e-c571-449c-95c9-ecb4189020b0/sold
