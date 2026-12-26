@@ -15224,3 +15224,5 @@ eevee-japanese-card-game-family-card-game-37 | ONEREAD-DONE | 2026-12-26 | repla
 garchomp-giratina-gx-japanese-enhanced-expansion-pack-gg-end-holo-32 | ONEREAD-DONE | 2026-12-26 | replaced 7 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 28 grades
 mimikyu-japanese-dream-league-28 | ONEREAD-DONE | 2026-12-26 | replaced 11 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 8 grades
 charizard-gx-japanese-family-card-game-9 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 22 grades
+nihilego-gx-hidden-fates-sv62 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 20 grades
+alolan-ninetales-japanese-promo-holo-389 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 12 grades

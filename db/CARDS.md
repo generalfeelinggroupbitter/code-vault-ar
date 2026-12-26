@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 650101 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 650276 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135746,9 +135746,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $65
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Nihilego Gx #SV62
-`nihilego-gx-hidden-fates-sv62` · checked 2026-12-26 · https://alt.xyz/itm/dc4dc2b2-1755-4182-9cdf-dbc1b5522a79/sold
+`nihilego-gx-hidden-fates-sv62` · checked 2026-12-26 · https://alt.xyz/itm/dc4dc2b2-1755-4182-9cdf-dbc1b5522a79/sold, https://alt.xyz/itm/efe18c61-3e50-4a01-8d9f-24fd94653f63/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $105
+- **PSA 10**: 15 sales, newest 2026-12-20 at $110
+- **PSA 9**: 16 sales, newest 2026-12-21 at $29
+- **PSA 8**: 16 sales, newest 2026-07-06 at $14
+- **PSA 7**: 2 sales, newest 2023-10-21 at $10
+- **PSA 6**: 3 sales, newest 2025-03-02 at $13
+- **CGC 10**: 16 sales, newest 2026-12-20 at $16
+- **CGC 9**: 13 sales, newest 2026-07-07 at $30
+- **CGC 8.5**: 6 sales, newest 2026-09-20 at $10
+- **CGC 7**: 1 sale, newest 2026-11-08 at $10
+- **BGS 9.5**: 9 sales, newest 2026-12-22 at $75
+- **BGS 8**: 1 sale, newest 2022-03-17 at $19
+- **CGC Pristine 10**: 15 sales, newest 2026-11-23 at $40
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Shuppet #SV16
 `shuppet-hidden-fates-sv16` · checked 2026-12-26 · https://alt.xyz/itm/fc318264-391b-46ca-952e-b13b2fc18506/sold
@@ -136480,11 +136491,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-02-22 at $180
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Alter Genesis Booster Box Holo Alolan Ninetales #389
-`alolan-ninetales-japanese-promo-holo-389` · checked 2026-12-26 · https://alt.xyz/itm/53a404fb-e6aa-4be3-8e12-908abc36bf18/sold
+`alolan-ninetales-japanese-promo-holo-389` · checked 2026-12-26 · https://alt.xyz/itm/53a404fb-e6aa-4be3-8e12-908abc36bf18/sold, https://alt.xyz/itm/2871f806-ac91-4386-8180-ebd130d42316/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-22 at $85
-- **PSA 9**: 1 sale, newest 2026-11-24 at $115
-- **CGC 10**: 1 sale, newest 2026-11-18 at $80
+- **PSA 10**: 16 sales, newest 2026-12-22 at $85
+- **PSA 9**: 14 sales, newest 2026-11-24 at $115
+- **CGC 10**: 13 sales, newest 2026-11-18 at $80
+- **CGC 9.5**: 2 sales, newest 2026-12-07 at $48
+- **CGC 9**: 5 sales, newest 2026-04-12 at $8
+- **CGC 8.5**: 3 sales, newest 2026-11-06 at $30
+- **CGC 8**: 1 sale, newest 2026-04-17 at $16
+- **BGS 9.5**: 2 sales, newest 2026-12-13 at $46
+- **CGC Pristine 10**: 14 sales, newest 2026-11-28 at $112
 
 ## 2019 Pokémon Sun and Moon Promo Japanese Beams Exclusive Pikachu Gx #393SMP
 `pikachu-gx-japanese-promo-393` · checked 2026-12-25 · https://alt.xyz/itm/45f36570-e203-456c-8fa4-5cf347662012/sold, https://alt.xyz/itm/e8570217-b3f6-4a08-b74b-f83780514a2b/sold
