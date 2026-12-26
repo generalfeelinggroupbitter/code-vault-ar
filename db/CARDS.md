@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 662637 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 662835 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135156,9 +135156,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $65
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Torkoal #050
-`torkoal-japanese-dream-league-50` · checked 2026-12-26 · https://alt.xyz/itm/30fbad45-1687-49ec-b223-c50cc6fc37e6/sold
+`torkoal-japanese-dream-league-50` · checked 2026-12-26 · https://alt.xyz/itm/30fbad45-1687-49ec-b223-c50cc6fc37e6/sold, https://alt.xyz/itm/c73a2a65-b551-435c-9c4c-324d02ce878d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $56
+- **PSA 10**: 16 sales, newest 2026-12-13 at $42
+- **PSA 9**: 16 sales, newest 2026-11-25 at $11
+- **PSA 8**: 3 sales, newest 2026-10-12 at $45
+- **PSA 7**: 1 sale, newest 2022-05-16 at $20
+- **CGC 10**: 16 sales, newest 2026-12-17 at $19
+- **CGC 9.5**: 3 sales, newest 2026-06-28 at $19
+- **CGC 9**: 8 sales, newest 2026-09-22 at $25
+- **CGC 8**: 2 sales, newest 2026-11-14 at $21
+- **BGS 10**: 8 sales, newest 2026-08-12 at $40
+- **BGS 9.5**: 3 sales, newest 2026-02-08 at $14
+- **BGS 9**: 1 sale, newest 2024-01-14 at $12
+- **BGS Black Label 10**: 2 sales, newest 2025-06-05 at $455
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-11-25 at $49
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Wishiwashi #053
 `wishiwashi-japanese-dream-league-53` · checked 2026-12-26 · https://alt.xyz/itm/c2bcb2e7-3489-47c6-843b-0d34b4866de2/sold, https://alt.xyz/itm/bc48587d-bb67-4f13-b475-43fbb925ec0e/sold
@@ -136523,9 +136536,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-13 at $37
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Inkay #SV17
-`inkay-hidden-fates-holo-sv17` · checked 2026-12-26 · https://alt.xyz/itm/cd188642-33cd-4a99-84fd-4c595f082c80/sold
+`inkay-hidden-fates-holo-sv17` · checked 2026-12-26 · https://alt.xyz/itm/cd188642-33cd-4a99-84fd-4c595f082c80/sold, https://alt.xyz/itm/bd1aab1c-a88b-41b5-9930-4c3891ee58ce/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $56
+- **PSA 10**: 16 sales, newest 2026-12-25 at $37
+- **PSA 9**: 16 sales, newest 2026-11-29 at $12
+- **PSA 8**: 13 sales, newest 2025-11-07 at $14
+- **PSA 7**: 3 sales, newest 2026-08-03 at $29
+- **PSA 6**: 2 sales, newest 2023-07-15 at $6
+- **CGC 10**: 14 sales, newest 2026-12-12 at $34
+- **CGC 9**: 13 sales, newest 2026-08-11 at $25
+- **CGC 8.5**: 3 sales, newest 2026-12-20 at $7
+- **CGC 8**: 2 sales, newest 2025-08-17 at $10
+- **BGS 9.5**: 12 sales, newest 2025-03-30 at $10
+- **BGS 9**: 1 sale, newest 2021-11-01 at $10
+- **CGC Pristine 10**: 11 sales, newest 2026-12-13 at $25
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Kartana #SV33
 `kartana-hidden-fates-holo-sv33` · checked 2026-12-26 · https://alt.xyz/itm/a0de010b-8fbf-442c-9664-dd3882c4c21e/sold, https://alt.xyz/itm/86f3338a-4914-4e3f-b437-c6b45747eae7/sold
