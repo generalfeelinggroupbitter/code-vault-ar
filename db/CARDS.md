@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 654253 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 654421 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129777,9 +129777,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-23 at $61
 
 ## 2019 Hidden Fates English Holo Ralts #SV34
-`ralts-hidden-fates-holo-sv34` · checked 2026-12-26 · https://alt.xyz/itm/430906ed-564d-4659-b484-2d248663463a/sold
+`ralts-hidden-fates-holo-sv34` · checked 2026-12-26 · https://alt.xyz/itm/430906ed-564d-4659-b484-2d248663463a/sold, https://alt.xyz/itm/1f98f4ee-a97b-476a-b063-a57001e94d12/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $81
+- **PSA 10**: 11 sales, newest 2026-11-26 at $53
+- **PSA 9**: 16 sales, newest 2026-12-22 at $60
+- **PSA 8**: 16 sales, newest 2026-03-21 at $13
+- **PSA 7**: 1 sale, newest 2022-07-05 at $14
+- **PSA 6**: 1 sale, newest 2021-03-22 at $25
+- **PSA 5**: 1 sale, newest 2023-04-14 at $2
+- **CGC 10**: 16 sales, newest 2026-11-21 at $21
+- **CGC 9.5**: 6 sales, newest 2026-05-31 at $11
+- **CGC 9**: 11 sales, newest 2026-05-31 at $10
+- **CGC 8.5**: 3 sales, newest 2026-11-09 at $9
+- **CGC 8**: 1 sale, newest 2025-02-07 at $6
+- **BGS 9.5**: 5 sales, newest 2026-10-04 at $2
+- **BGS 9**: 6 sales, newest 2026-10-22 at $21
+- **BGS 8.5**: 2 sales, newest 2022-09-18 at $12
+- **CGC 7.5**: 2 sales, newest 2026-10-16 at $2
+- **CGC Pristine 10**: 5 sales, newest 2026-02-16 at $25
+- **SGC 9.5**: 2 sales, newest 2026-11-08 at $150
 
 ## 2019 Hidden Fates English Holo Wooper #SV9
 `wooper-hidden-fates-holo-sv9` · checked 2026-12-25 · https://alt.xyz/itm/d75252db-732d-4f0a-9781-77ec8d28740c/sold, https://alt.xyz/itm/21b7dcee-b155-4715-99c5-5372108c0b92/sold
@@ -134381,9 +134397,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-04 at $178
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Ditto #23
-`ditto-japanese-detective-pikachu-23` · checked 2026-12-26 · https://alt.xyz/itm/0722e662-ef7e-46b2-9681-1c44dc79e575/sold
+`ditto-japanese-detective-pikachu-23` · checked 2026-12-26 · https://alt.xyz/itm/0722e662-ef7e-46b2-9681-1c44dc79e575/sold, https://alt.xyz/itm/846d9125-2de1-4d5b-81f6-f3163cfd71c2/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-02 at $86
+- **PSA 10**: 16 sales, newest 2026-12-08 at $84
+- **PSA 9**: 11 sales, newest 2026-11-15 at $29
+- **PSA 8**: 2 sales, newest 2026-07-24 at $22
+- **PSA 7**: 1 sale, newest 2026-11-28 at $16
+- **CGC 10**: 14 sales, newest 2026-11-15 at $13
+- **CGC 9.5**: 2 sales, newest 2025-09-30 at $14
+- **CGC 9**: 6 sales, newest 2026-09-14 at $19
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $8
+- **BGS 9.5**: 1 sale, newest 2022-08-03 at $19
+- **CGC Authentic**: 1 sale, newest 2026-11-14 at $6
+- **CGC Pristine 10**: 11 sales, newest 2026-12-13 at $47
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Greninja Gx #13
 `greninja-gx-japanese-detective-pikachu-13` · checked 2026-12-26 · https://alt.xyz/itm/6ca0c98f-623f-4996-8679-8c1e1b6bfb2f/sold, https://alt.xyz/itm/8123475e-7d63-41d3-9adf-4b47256441b4/sold

@@ -4367,3 +4367,6 @@ magnemite-hidden-fates-holo-sv27 | PSA 8 | $2 | 2025-04-06 | Alt-reported eBay (
 tapu-lele-gx-hidden-fates-sv94 | BGS 9 | $5 | 2022-09-21 | Alt-reported eBay (auction) | grade median $22 | OPEN
 rowlet-hidden-fates-holo-sv2 | CGC 9 | $1 | 2026-03-28 | Alt-reported eBay (auction) | grade median $12 | OPEN
 rowlet-hidden-fates-holo-sv2 | CGC 9 | $2 | 2025-02-14 | Alt-reported eBay (auction) | grade median $12 | OPEN
+ditto-japanese-detective-pikachu-23 | PSA 9 | $6 | 2023-09-14 | Alt-reported eBay (auction) | grade median $29 | OPEN
+ralts-hidden-fates-holo-sv34 | BGS 9.5 | $2 | 2026-10-04 | Alt-reported eBay (auction) | grade median $10 | OPEN
+ralts-hidden-fates-holo-sv34 | CGC 9 | $2 | 2024-09-14 | Alt-reported eBay (auction) | grade median $12 | OPEN

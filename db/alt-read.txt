@@ -15268,3 +15268,5 @@ snorlax-v-japanese-sword-shield-45 | ONEREAD-DONE | 2026-12-26 | replaced 2 sale
 lunala-solgaleo-gx-japanese-dream-league-20 | ONEREAD-DONE | 2026-12-26 | replaced 7 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 27 grades
 mewtwo-v-japanese-sword-shield-promo-273 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 23 grades
 alolan-exeggutor-rowlet-gx-japanese-sky-legend-1 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 23 grades
+ditto-japanese-detective-pikachu-23 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 12 grades
+ralts-hidden-fates-holo-sv34 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 22 grades
