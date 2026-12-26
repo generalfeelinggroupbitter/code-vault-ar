@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 660776 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661003 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134761,9 +134761,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-04 at $360
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Alolan Muk Gx/Muk #029
-`alolan-muk-gx-muk-japanese-double-blaze-29` · checked 2026-12-26 · https://alt.xyz/itm/4c5b021c-39df-4064-9176-70731e873029/sold
+`alolan-muk-gx-muk-japanese-double-blaze-29` · checked 2026-12-26 · https://alt.xyz/itm/4c5b021c-39df-4064-9176-70731e873029/sold, https://alt.xyz/itm/5a972a1d-b7f9-4297-b3b2-689f05b60cdb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $59
+- **PSA 10**: 14 sales, newest 2026-12-06 at $59
+- **PSA 9**: 15 sales, newest 2026-09-28 at $24
+- **PSA 8**: 3 sales, newest 2026-04-05 at $13
+- **PSA 7**: 2 sales, newest 2025-09-23 at $16
+- **PSA 6**: 3 sales, newest 2026-08-30 at $21
+- **CGC 10**: 16 sales, newest 2026-12-11 at $15
+- **CGC 9.5**: 7 sales, newest 2026-12-11 at $12
+- **CGC 9**: 16 sales, newest 2026-12-02 at $19
+- **CGC 8.5**: 6 sales, newest 2026-06-21 at $6
+- **CGC 8**: 4 sales, newest 2026-08-31 at $6
+- **CGC 7**: 1 sale, newest 2026-06-21 at $9
+- **BGS 10**: 1 sale, newest 2023-04-02 at $23
+- **BGS 9.5**: 6 sales, newest 2025-09-21 at $25
+- **CGC Authentic**: 2 sales, newest 2026-04-25 at $53
+- **CGC Pristine 10**: 15 sales, newest 2026-12-21 at $20
+- **TAG 10**: 1 sale, newest 2026-03-12 at $19
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Charizard Gx/Reshiram #96
 `charizard-gx-reshiram-japanese-double-blaze-96` · checked 2026-12-25 · https://alt.xyz/itm/03fccb48-bd75-423e-85ad-4bb9aad8e63a/sold, https://alt.xyz/itm/6029bd3a-2f09-4557-a414-71e27809bf58/sold
@@ -135305,9 +135320,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-08 at $51
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Vileplume Gx #003
-`vileplume-gx-japanese-dream-league-3` · checked 2026-12-26 · https://alt.xyz/itm/471d3421-c9a9-45c2-bab3-9613ff445241/sold
+`vileplume-gx-japanese-dream-league-3` · checked 2026-12-26 · https://alt.xyz/itm/471d3421-c9a9-45c2-bab3-9613ff445241/sold, https://alt.xyz/itm/0c9dce39-e87f-4451-9a22-ca2216d819e5/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $60
+- **PSA 10**: 14 sales, newest 2026-12-22 at $30
+- **PSA 9**: 16 sales, newest 2026-11-22 at $24
+- **PSA 8**: 2 sales, newest 2025-03-01 at $5
+- **CGC 10**: 16 sales, newest 2026-12-12 at $18
+- **CGC 9.5**: 10 sales, newest 2026-09-22 at $12
+- **CGC 9**: 15 sales, newest 2026-12-20 at $8
+- **CGC 8.5**: 5 sales, newest 2026-08-10 at $8
+- **BGS 10**: 9 sales, newest 2026-10-26 at $55
+- **BGS 9.5**: 12 sales, newest 2026-03-01 at $20
+- **BGS Black Label 10**: 1 sale, newest 2026-07-22 at $920
+- **CGC 6**: 2 sales, newest 2026-09-16 at $10
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-12-23 at $18
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Vileplume Gx #062
 `vileplume-gx-japanese-dream-league-62` · checked 2026-12-26 · https://alt.xyz/itm/fa35484a-76cd-4257-b181-9ee64f07e65f/sold, https://alt.xyz/itm/d02aaaf7-ef33-4358-83a0-c66c9fa7bfca/sold

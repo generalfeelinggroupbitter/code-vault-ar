@@ -15356,3 +15356,5 @@ raichu-japanese-dream-league-17 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (
 pikachu-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 24 grades
 gallade-japanese-dream-league-57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 20 grades
 buzzwole-pheromosa-gx-japanese-tag-team-all-stars-1 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 28 grades
+alolan-muk-gx-muk-japanese-double-blaze-29 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 26 grades
+vileplume-gx-japanese-dream-league-3 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 23 grades
