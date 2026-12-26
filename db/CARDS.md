@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 653519 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 653650 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129712,9 +129712,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-10-18 at $312
 
 ## 2019 Extra Regulation Box Japanese M Gardevoir Ex #16
-`m-gardevoir-ex-japanese-extra-regulation-box-16` · checked 2026-12-26 · https://alt.xyz/itm/4ce7e808-b2e5-4d9d-b494-95a05ab3951f/sold
+`m-gardevoir-ex-japanese-extra-regulation-box-16` · checked 2026-12-26 · https://alt.xyz/itm/4ce7e808-b2e5-4d9d-b494-95a05ab3951f/sold, https://alt.xyz/itm/0a6bda28-1d42-40e0-bfa6-2aa87c91df27/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $90
+- **PSA 10**: 16 sales, newest 2026-12-07 at $75
+- **PSA 9**: 13 sales, newest 2026-11-19 at $31
+- **PSA 8**: 1 sale, newest 2026-02-19 at $19
+- **CGC 10**: 4 sales, newest 2026-10-04 at $18
+- **CGC 9.5**: 1 sale, newest 2025-04-20 at $17
+- **CGC 9**: 1 sale, newest 2026-02-15 at $16
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $13
+- **CGC Authentic**: 2 sales, newest 2026-10-31 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-05-31 at $65
 
 ## 2019 Extra Regulation Box Japanese M Rayquaza Ex #20
 `m-rayquaza-ex-japanese-extra-regulation-box-20` · checked 2026-12-25 · https://alt.xyz/itm/16359748-ec19-4666-94b7-8d187db6ae0e/sold, https://alt.xyz/itm/6ebdede9-18cf-4d41-9158-f1e727178955/sold
@@ -136148,9 +136156,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2024-10-20 at $24
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Tapu Koko Gx #SV93
-`tapu-koko-gx-hidden-fates-sv93` · checked 2026-12-26 · https://alt.xyz/itm/863b23f7-f446-4112-934b-356d3588a98c/sold
+`tapu-koko-gx-hidden-fates-sv93` · checked 2026-12-26 · https://alt.xyz/itm/863b23f7-f446-4112-934b-356d3588a98c/sold, https://alt.xyz/itm/c8ef765c-d6cc-4a1f-946c-3913a6c3c5d0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $90
+- **PSA 10**: 16 sales, newest 2026-12-18 at $90
+- **PSA 9**: 14 sales, newest 2026-12-13 at $22
+- **PSA 8**: 13 sales, newest 2026-07-29 at $16
+- **CGC 10**: 15 sales, newest 2026-10-18 at $33
+- **CGC 9.5**: 1 sale, newest 2025-05-18 at $10
+- **CGC 9**: 9 sales, newest 2026-08-23 at $19
+- **CGC 8.5**: 2 sales, newest 2026-02-09 at $4
+- **CGC 8**: 1 sale, newest 2026-03-06 at $11
+- **BGS 10**: 3 sales, newest 2025-06-01 at $190
+- **BGS 9.5**: 6 sales, newest 2025-02-03 at $11
+- **BGS 9**: 4 sales, newest 2026-05-27 at $33
+- **BGS 8.5**: 3 sales, newest 2026-01-21 at $8
+- **BGS 8**: 2 sales, newest 2025-02-11 at $25
+- **BGS 7.5**: 1 sale, newest 2021-11-09 at $17
+- **CGC Authentic**: 1 sale, newest 2026-01-14 at $59
+- **CGC Pristine 10**: 3 sales, newest 2026-06-24 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Turtonator Gx #SV52
 `turtonator-gx-hidden-fates-sv52` · checked 2026-12-26 · https://alt.xyz/itm/5d3a57e8-49d8-4e65-ad24-fee9d0c89a9c/sold, https://alt.xyz/itm/72a10aa4-6a20-4031-993a-a196a34fc3ed/sold
