@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 660278 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 660377 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135435,9 +135435,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $630
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Holo Alolan Raichu #010
-`alolan-raichu-japanese-gg-end-holo-10` · checked 2026-12-26 · https://alt.xyz/itm/103fcd12-33ad-478b-a57b-7971007284b7/sold
+`alolan-raichu-japanese-gg-end-holo-10` · checked 2026-12-26 · https://alt.xyz/itm/103fcd12-33ad-478b-a57b-7971007284b7/sold, https://alt.xyz/itm/665143e6-03b1-4fa1-8ad0-ded7b6e6328e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $62
+- **PSA 10**: 16 sales, newest 2026-11-20 at $30
+- **PSA 9**: 8 sales, newest 2026-12-11 at $34
+- **PSA 8**: 1 sale, newest 2023-10-03 at $9
+- **CGC 10**: 16 sales, newest 2026-12-15 at $8
+- **CGC 9**: 3 sales, newest 2026-09-06 at $8
+- **CGC 8.5**: 3 sales, newest 2026-12-11 at $10
+- **CGC 8**: 1 sale, newest 2026-06-09 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $27
 
 ## 2019 Pokémon Sun and Moon Gg End Japanese Hyper Rare Garchomp/Giratina Gx #66
 `garchomp-giratina-gx-japanese-gg-end-66` · checked 2026-12-25 · https://alt.xyz/itm/ac581139-4841-4782-8a71-8d6a063e6c79/sold, https://alt.xyz/itm/fdb9e69e-a22f-4f18-9199-3edfcbd479de/sold
@@ -138713,9 +138720,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $34
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Mewtwo #54
-`mewtwo-japanese-tag-team-gx-all-stars-holo-54` · checked 2026-12-26 · https://alt.xyz/itm/0139eb0a-bcb3-4826-8c67-2fadec9ba7aa/sold
+`mewtwo-japanese-tag-team-gx-all-stars-holo-54` · checked 2026-12-26 · https://alt.xyz/itm/0139eb0a-bcb3-4826-8c67-2fadec9ba7aa/sold, https://alt.xyz/itm/e7c13b03-51fe-486f-8f30-5daedbdb8bba/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $58
+- **PSA 10**: 16 sales, newest 2026-12-24 at $43
+- **PSA 9**: 15 sales, newest 2026-10-15 at $31
+- **PSA 8**: 1 sale, newest 2026-09-16 at $15
+- **BGS 10**: 1 sale, newest 2025-10-21 at $35
+- **BGS 9.5**: 5 sales, newest 2024-08-25 at $2
+- **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $55
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Raikou #044
 `raikou-japanese-tag-team-gx-all-stars-holo-44` · checked 2026-12-26 · https://alt.xyz/itm/8d8950f4-945f-4be2-b90a-8e327b233e5c/sold, https://alt.xyz/itm/1d56228e-6d17-4e4d-a926-1dba792e0483/sold
