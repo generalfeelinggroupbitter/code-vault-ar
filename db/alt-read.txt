@@ -15354,3 +15354,5 @@ alolan-raichu-japanese-gg-end-holo-10 | ONEREAD-DONE | 2026-12-26 | replaced 2 s
 mewtwo-japanese-tag-team-gx-all-stars-holo-54 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 11 grades
 raichu-japanese-dream-league-17 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
 pikachu-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 24 grades
+gallade-japanese-dream-league-57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 20 grades
+buzzwole-pheromosa-gx-japanese-tag-team-all-stars-1 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 28 grades

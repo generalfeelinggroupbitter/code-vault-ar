@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 660552 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 660776 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134995,9 +134995,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-31 at $560
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Gallade #057
-`gallade-japanese-dream-league-57` · checked 2026-12-26 · https://alt.xyz/itm/23f96dc6-bbd0-4d7a-aa60-8fb56849ffdd/sold
+`gallade-japanese-dream-league-57` · checked 2026-12-26 · https://alt.xyz/itm/23f96dc6-bbd0-4d7a-aa60-8fb56849ffdd/sold, https://alt.xyz/itm/bf38be82-069b-487f-8d6d-c0dfc6569204/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $60
+- **PSA 10**: 14 sales, newest 2026-12-05 at $29
+- **PSA 9**: 14 sales, newest 2026-12-06 at $18
+- **PSA 8**: 1 sale, newest 2023-06-13 at $8
+- **PSA 7**: 1 sale, newest 2023-02-24 at $8
+- **PSA 6**: 1 sale, newest 2024-09-01 at $2
+- **CGC 10**: 16 sales, newest 2026-12-08 at $9
+- **CGC 9.5**: 2 sales, newest 2025-11-30 at $11
+- **CGC 9**: 13 sales, newest 2026-12-23 at $2
+- **CGC 8.5**: 1 sale, newest 2026-09-12 at $11
+- **BGS 10**: 10 sales, newest 2026-08-22 at $55
+- **BGS 9.5**: 4 sales, newest 2026-06-21 at $19
+- **BGS 9**: 1 sale, newest 2026-02-22 at $11
+- **BGS Black Label 10**: 6 sales, newest 2026-07-26 at $445
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $25
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Piplup #052
 `piplup-japanese-dream-league-52` · checked 2026-12-25 · https://alt.xyz/itm/3a8e258d-5b01-4e7f-96eb-f129913bf489/sold, https://alt.xyz/itm/d889e6c2-41ba-4e8f-b3b3-eebf4e11d3a5/sold
@@ -138315,9 +138328,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-03-07 at $150
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Buzzwole/Pheromosa Gx #001
-`buzzwole-pheromosa-gx-japanese-tag-team-all-stars-1` · checked 2026-12-26 · https://alt.xyz/itm/134e3a0b-fa5f-446d-9d69-3a9cd47473ef/sold
+`buzzwole-pheromosa-gx-japanese-tag-team-all-stars-1` · checked 2026-12-26 · https://alt.xyz/itm/134e3a0b-fa5f-446d-9d69-3a9cd47473ef/sold, https://alt.xyz/itm/53a5e1db-5fc4-4ab9-bc9a-23634ef34f24/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-01 at $58
+- **PSA 10**: 16 sales, newest 2026-12-25 at $40
+- **PSA 9**: 16 sales, newest 2026-12-10 at $35
+- **PSA 6**: 1 sale, newest 2023-11-26 at $9
+- **CGC 10**: 16 sales, newest 2026-12-16 at $25
+- **CGC 9.5**: 13 sales, newest 2026-12-02 at $14
+- **CGC 9**: 16 sales, newest 2026-12-06 at $10
+- **CGC 8.5**: 5 sales, newest 2026-11-26 at $12
+- **CGC 8**: 2 sales, newest 2025-11-07 at $10
+- **BGS 10**: 5 sales, newest 2025-11-15 at $25
+- **BGS 9.5**: 16 sales, newest 2026-07-27 at $9
+- **BGS 9**: 1 sale, newest 2026-08-30 at $9
+- **CGC 5**: 1 sale, newest 2026-04-23 at $4
+- **CGC 6**: 1 sale, newest 2026-05-14 at $7
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $8
+- **CGC Authentic**: 2 sales, newest 2026-06-14 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $41
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Charizard/Reshiram Gx #016
 `charizard-reshiram-gx-japanese-tag-team-all-stars-16` · checked 2026-12-25 · https://alt.xyz/itm/084df631-671d-4821-a5d8-2796bb9594da/sold, https://alt.xyz/itm/6c0c35aa-51c5-41b1-9654-caea5eefd91e/sold
