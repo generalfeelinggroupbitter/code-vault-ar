@@ -15324,3 +15324,5 @@ deoxys-star-promo-holo-sm164 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (las
 poke-ball-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 20 grades
 charmander-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 28 grades
 roxie-japanese-tag-team-gx-all-stars-197 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 17 grades
+metang-hidden-fates-holo-sv31 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 18 grades
+noibat-hidden-fates-holo-sv43 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 20 grades
