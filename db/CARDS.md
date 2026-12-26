@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 646749 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 646973 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136602,10 +136602,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-10-25 at $156
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Holo Braixen/Charizard Gx #008
-`braixen-charizard-gx-japanese-remix-bout-holo-8` · checked 2026-12-26 · https://alt.xyz/itm/3b97d01e-b5e7-4460-9dbf-287d4308d787/sold
+`braixen-charizard-gx-japanese-remix-bout-holo-8` · checked 2026-12-26 · https://alt.xyz/itm/3b97d01e-b5e7-4460-9dbf-287d4308d787/sold, https://alt.xyz/itm/c139d003-b2af-4bb7-bfa0-5e3c50b417ee/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-06 at $91
-- **BGS 10**: 1 sale, newest 2026-10-24 at $82
+- **PSA 10**: 15 sales, newest 2026-12-24 at $106
+- **PSA 9**: 16 sales, newest 2026-11-28 at $64
+- **PSA 8**: 14 sales, newest 2026-12-17 at $30
+- **PSA 7**: 3 sales, newest 2025-11-14 at $35
+- **PSA 6**: 1 sale, newest 2026-08-11 at $22
+- **PSA 5**: 1 sale, newest 2026-10-01 at $34
+- **PSA 4**: 1 sale, newest 2026-05-31 at $8
+- **CGC 10**: 16 sales, newest 2026-12-21 at $36
+- **CGC 9.5**: 12 sales, newest 2026-12-20 at $16
+- **CGC 9**: 16 sales, newest 2026-12-20 at $14
+- **CGC 8.5**: 8 sales, newest 2026-10-26 at $19
+- **CGC 8**: 3 sales, newest 2026-12-06 at $13
+- **BGS 10**: 16 sales, newest 2026-12-23 at $90
+- **BGS 9.5**: 14 sales, newest 2026-11-23 at $34
+- **BGS 9**: 2 sales, newest 2026-09-05 at $40
+- **BGS 8**: 2 sales, newest 2025-03-04 at $15
+- **BGS Black Label 10**: 2 sales, newest 2026-08-03 at $2,563
+- **CGC 7.5**: 1 sale, newest 2025-12-02 at $13
+- **CGC Authentic**: 4 sales, newest 2026-05-03 at $16
+- **CGC Pristine 10**: 15 sales, newest 2026-12-19 at $55
+- **PSA Authentic**: 1 sale, newest 2024-09-08 at $528
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Hyper Venusaur/Snivy Gx #74
 `venusaur-snivy-gx-japanese-remix-bout-74` · checked 2026-12-26 · https://alt.xyz/itm/37fb27e4-06d6-4548-8ab8-97fceb41d559/sold
@@ -140726,9 +140745,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-19 at $76
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Pikachu V #121SP
-`pikachu-v-japanese-sword-shield-promo-121` · checked 2026-12-26 · https://alt.xyz/itm/efdbc340-20d1-4442-bea0-3425358ad565/sold
+`pikachu-v-japanese-sword-shield-promo-121` · checked 2026-12-26 · https://alt.xyz/itm/efdbc340-20d1-4442-bea0-3425358ad565/sold, https://alt.xyz/itm/a7e6379e-c571-449c-95c9-ecb4189020b0/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-22 at $88
+- **PSA 10**: 16 sales, newest 2026-12-21 at $71
+- **PSA 9**: 16 sales, newest 2026-12-20 at $18
+- **PSA 8**: 1 sale, newest 2022-12-23 at $8
+- **PSA 7**: 1 sale, newest 2024-12-01 at $5
+- **CGC 10**: 16 sales, newest 2026-11-19 at $20
+- **CGC 9**: 9 sales, newest 2026-05-28 at $20
+- **CGC 8.5**: 5 sales, newest 2026-10-02 at $29
+- **BGS 9.5**: 1 sale, newest 2023-11-30 at $17
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-08-09 at $37
+- **SGC 10**: 1 sale, newest 2026-12-15 at $21
+- **SGC 7**: 1 sale, newest 2023-05-01 at $7
 
 ## 2019 Pokémon XY Sword and Shield Japanese Promos Piplup #232SP
 `piplup-japanese-sword-shield-promo-232` · checked 2026-12-26 · https://alt.xyz/itm/06fb78f0-8323-4a45-af9c-d6a01694f691/sold
