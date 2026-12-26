@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 650276 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 650380 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136920,14 +136920,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-09-08 at $528
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Hyper Venusaur/Snivy Gx #74
-`venusaur-snivy-gx-japanese-remix-bout-74` · checked 2026-12-26 · https://alt.xyz/itm/37fb27e4-06d6-4548-8ab8-97fceb41d559/sold
+`venusaur-snivy-gx-japanese-remix-bout-74` · checked 2026-12-26 · https://alt.xyz/itm/37fb27e4-06d6-4548-8ab8-97fceb41d559/sold, https://alt.xyz/itm/a13c6e7e-8ac8-42e7-b8f0-958ec25cecce/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $89
+- **PSA 10**: 16 sales, newest 2026-12-13 at $89
+- **PSA 9**: 12 sales, newest 2026-11-18 at $41
+- **CGC 10**: 7 sales, newest 2026-08-06 at $50
+- **CGC 9.5**: 2 sales, newest 2026-12-05 at $65
+- **CGC 9**: 4 sales, newest 2026-04-28 at $35
+- **CGC 8.5**: 2 sales, newest 2025-02-22 at $27
+- **CGC 8**: 1 sale, newest 2026-07-05 at $36
+- **BGS 9.5**: 5 sales, newest 2026-05-21 at $83
+- **BGS 9**: 1 sale, newest 2026-11-29 at $30
+- **BGS 8**: 1 sale, newest 2024-02-17 at $14
+- **CGC Pristine 10**: 8 sales, newest 2026-10-25 at $98
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Psyduck #17
-`psyduck-japanese-remix-bout-17` · checked 2026-12-26 · https://alt.xyz/itm/e680e84a-6722-4778-9545-0a549f722de1/sold
+`psyduck-japanese-remix-bout-17` · checked 2026-12-26 · https://alt.xyz/itm/e680e84a-6722-4778-9545-0a549f722de1/sold, https://alt.xyz/itm/c5b3a8af-3889-4dce-8cba-188649aa5034/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-20 at $112
+- **PSA 10**: 16 sales, newest 2026-12-20 at $112
+- **PSA 9**: 8 sales, newest 2026-11-01 at $23
+- **PSA 8**: 1 sale, newest 2026-08-23 at $27
+- **CGC 10**: 13 sales, newest 2026-12-23 at $21
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
+- **BGS 10**: 2 sales, newest 2026-04-04 at $41
+- **CGC Pristine 10**: 9 sales, newest 2026-09-27 at $37
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Roller Skater #73
 `roller-skater-japanese-remix-bout-73` · checked 2026-12-26 · https://alt.xyz/itm/106c9c37-d3d5-42a3-8926-8550738869f2/sold
