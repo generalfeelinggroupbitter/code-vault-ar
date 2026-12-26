@@ -15342,3 +15342,5 @@ dragonite-japanese-miracle-twin-68 | ONEREAD-DONE | 2026-12-26 | replaced 2 sale
 eevee-japanese-sword-shield-promo-239 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 6 grades
 mega-sableye-tyranitar-gx-japanese-miracle-twins-101 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 15 grades
 beldum-hidden-fates-holo-sv30 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 18 grades
+milotic-japanese-card-game-extra-regulation-box-8 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 7 grades
+eevee-japanese-promo-holo-399 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 9 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 659991 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 660032 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130203,9 +130203,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-27 at $225
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Milotic #008
-`milotic-japanese-card-game-extra-regulation-box-8` · checked 2026-12-26 · https://alt.xyz/itm/d6fbf17d-efe0-4b33-b1b7-8490fe73076a/sold
+`milotic-japanese-card-game-extra-regulation-box-8` · checked 2026-12-26 · https://alt.xyz/itm/d6fbf17d-efe0-4b33-b1b7-8490fe73076a/sold, https://alt.xyz/itm/e2c68ed9-18f5-4346-b1ce-07cb0255e4bf/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $57
+- **PSA 10**: 7 sales, newest 2026-10-24 at $80
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-10-04 at $14
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Rayquaza Spirit Link #034
 `rayquaza-spirit-link-japanese-card-game-extra-regulation-box-34` · checked 2026-12-26 · https://alt.xyz/itm/021524dd-a2b2-4363-94f6-f77d4df647f3/sold, https://alt.xyz/itm/387199b1-a00a-4e6d-9607-85a02dccb67a/sold
@@ -142632,10 +142634,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-06-14 at $98
 
 ## 2019 Sun & Moon Promos Japanese Holo Pokémon Card Friendly Shop Purchase Campaign Eevee #399
-`eevee-japanese-promo-holo-399` · checked 2026-12-26 · https://alt.xyz/itm/88331ea3-ec49-4f7f-808f-eb12126dd270/sold
+`eevee-japanese-promo-holo-399` · checked 2026-12-26 · https://alt.xyz/itm/88331ea3-ec49-4f7f-808f-eb12126dd270/sold, https://alt.xyz/itm/ba96a1c1-9cfd-4c4a-8075-d3e05ad0e743/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-05 at $68
-- **CGC 9**: 2 sales, newest 2026-12-05 at $60
+- **PSA 10**: 15 sales, newest 2026-12-23 at $275
+- **PSA 9**: 15 sales, newest 2026-11-21 at $81
+- **PSA 8**: 2 sales, newest 2026-10-09 at $65
+- **PSA 6**: 2 sales, newest 2024-07-18 at $17
+- **PSA 4**: 1 sale, newest 2025-05-01 at $28
+- **BGS 9.5**: 1 sale, newest 2023-12-10 at $41
 
 ## 2019 Sword & Shield Promos - Japanese Pokémon Gym Promo Pack 12 Quagsire V #311
 `quagsire-v-japanese-sword-shield-promo-311` · checked 2026-12-25 · https://alt.xyz/itm/0f485356-2794-4524-9e8b-2adafebb4548/sold, https://alt.xyz/itm/6351c832-5dea-4641-ac16-5493f4cefc85/sold
