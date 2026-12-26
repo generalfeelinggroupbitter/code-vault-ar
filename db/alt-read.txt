@@ -15250,3 +15250,5 @@ mewtwo-japanese-double-blaze-holo-36 | ONEREAD-DONE | 2026-12-26 | replaced 2 sa
 zapdos-chinese-dreams-come-true-collection-holo-63 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 8 grades
 drampa-gx-hidden-fates-sv80 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 23 grades
 blastoise-gx-japanese-full-metal-wall-10 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 21 grades
+magnemite-hidden-fates-holo-sv27 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 27 grades
+wigglytuff-gx-hidden-fates-42 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 25 grades

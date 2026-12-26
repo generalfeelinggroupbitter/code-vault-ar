@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 652375 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 652603 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135841,9 +135841,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-14 at $60
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Magnemite #SV27
-`magnemite-hidden-fates-holo-sv27` · checked 2026-12-26 · https://alt.xyz/itm/4a038392-4c64-4df9-8915-3ccc5dcecdb0/sold
+`magnemite-hidden-fates-holo-sv27` · checked 2026-12-26 · https://alt.xyz/itm/4a038392-4c64-4df9-8915-3ccc5dcecdb0/sold, https://alt.xyz/itm/a859462b-a4a0-4448-91ee-853d17fd0c01/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $100
+- **PSA 10**: 16 sales, newest 2026-12-19 at $50
+- **PSA 9**: 16 sales, newest 2026-11-24 at $8
+- **PSA 8**: 16 sales, newest 2025-11-04 at $10
+- **PSA 7**: 5 sales, newest 2022-10-17 at $8
+- **PSA 6**: 1 sale, newest 2026-09-27 at $18
+- **PSA 4**: 1 sale, newest 2026-08-08 at $18
+- **CGC 10**: 13 sales, newest 2026-10-25 at $13
+- **CGC 9.5**: 1 sale, newest 2026-01-25 at $10
+- **CGC 9**: 10 sales, newest 2026-10-21 at $12
+- **CGC 8.5**: 1 sale, newest 2025-05-11 at $3
+- **BGS 9.5**: 11 sales, newest 2026-02-10 at $17
+- **BGS 9**: 1 sale, newest 2021-11-01 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $18
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Malamar #SV18
 `malamar-hidden-fates-holo-sv18` · checked 2026-12-26 · https://alt.xyz/itm/5f86420d-2f99-457d-a296-f47f2df9eb6f/sold
@@ -136123,9 +136135,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 12 sales, newest 2026-05-16 at $1,750
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Wigglytuff Gx #42
-`wigglytuff-gx-hidden-fates-42` · checked 2026-12-26 · https://alt.xyz/itm/7cfb280f-4ce6-4497-9b1e-a081afe4c94d/sold
+`wigglytuff-gx-hidden-fates-42` · checked 2026-12-26 · https://alt.xyz/itm/7cfb280f-4ce6-4497-9b1e-a081afe4c94d/sold, https://alt.xyz/itm/99d9492a-47df-4bf2-a13f-449a1f318237/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $90
+- **PSA 10**: 14 sales, newest 2026-11-28 at $71
+- **PSA 9**: 16 sales, newest 2026-11-26 at $22
+- **PSA 8**: 16 sales, newest 2026-12-21 at $25
+- **PSA 7**: 1 sale, newest 2023-05-18 at $8
+- **PSA 6**: 4 sales, newest 2025-11-07 at $8
+- **PSA 5**: 1 sale, newest 2021-12-20 at $12
+- **CGC 10**: 16 sales, newest 2026-11-16 at $15
+- **CGC 9.5**: 4 sales, newest 2026-08-06 at $14
+- **CGC 9**: 13 sales, newest 2026-10-28 at $15
+- **CGC 8.5**: 7 sales, newest 2026-12-13 at $11
+- **BGS 10**: 1 sale, newest 2023-03-05 at $25
+- **BGS 9.5**: 12 sales, newest 2026-10-21 at $30
+- **BGS 9**: 4 sales, newest 2025-09-14 at $16
+- **BGS 8.5**: 2 sales, newest 2023-07-02 at $13
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $7
+- **CGC Pristine 10**: 15 sales, newest 2026-11-06 at $65
 
 ## 2019 Pokémon Sun and Moon High Class Pack Tag Team Gx All Stars Japanese Darkrai/Umbreon Gx #182
 `darkrai-umbreon-gx-japanese-high-class-pack-tag-team-all-stars-182` · checked 2026-12-25 · https://alt.xyz/itm/36e5341e-59fd-4829-b073-6401982ef8d0/sold, https://alt.xyz/itm/3fa56401-0dfc-498c-a8d4-534fd2ffe1dc/sold
