@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661650 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661837 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130707,9 +130707,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $155
 
 ## 2019 Pokémon Hidden Fates Holo Seviper #SV15
-`seviper-hidden-fates-holo-sv15` · checked 2026-12-26 · https://alt.xyz/itm/3d89269b-fb6b-451d-be1a-5c9db359517c/sold
+`seviper-hidden-fates-holo-sv15` · checked 2026-12-26 · https://alt.xyz/itm/3d89269b-fb6b-451d-be1a-5c9db359517c/sold, https://alt.xyz/itm/9180cc74-18e5-4510-ae0f-6539d0822064/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $60
+- **PSA 10**: 16 sales, newest 2026-12-21 at $31
+- **PSA 9**: 16 sales, newest 2026-12-18 at $15
+- **PSA 8**: 16 sales, newest 2025-11-20 at $7
+- **CGC 10**: 16 sales, newest 2026-11-01 at $17
+- **CGC 9.5**: 2 sales, newest 2025-11-09 at $13
+- **CGC 9**: 6 sales, newest 2026-09-13 at $8
+- **CGC 8.5**: 2 sales, newest 2026-05-24 at $8
+- **BGS 9.5**: 7 sales, newest 2026-11-20 at $15
+- **BGS 9**: 2 sales, newest 2025-03-07 at $15
+- **BGS 8.5**: 1 sale, newest 2021-11-01 at $4
+- **CGC Pristine 10**: 7 sales, newest 2026-12-13 at $26
+- **SGC 9**: 1 sale, newest 2024-06-30 at $7
 
 ## 2019 Pokémon Hidden Fates Holo Voltorb #SV13
 `voltorb-hidden-fates-holo-sv13` · checked 2026-12-26 · https://alt.xyz/itm/c915164d-884e-442d-ace9-62f053ae185a/sold, https://alt.xyz/itm/5d742a5a-2195-4af3-8d86-fdfa1a0c1c61/sold
@@ -135106,9 +135117,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-07 at $56
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Character Rare Wishiwashi #053
-`wishiwashi-japanese-dream-league-53` · checked 2026-12-26 · https://alt.xyz/itm/c2bcb2e7-3489-47c6-843b-0d34b4866de2/sold
+`wishiwashi-japanese-dream-league-53` · checked 2026-12-26 · https://alt.xyz/itm/c2bcb2e7-3489-47c6-843b-0d34b4866de2/sold, https://alt.xyz/itm/bc48587d-bb67-4f13-b475-43fbb925ec0e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $60
+- **PSA 10**: 14 sales, newest 2026-12-12 at $49
+- **PSA 9**: 16 sales, newest 2026-05-19 at $15
+- **PSA 8**: 1 sale, newest 2023-06-07 at $59
+- **CGC 10**: 16 sales, newest 2026-10-07 at $15
+- **CGC 9.5**: 5 sales, newest 2026-09-06 at $8
+- **CGC 9**: 14 sales, newest 2026-12-08 at $8
+- **BGS 10**: 8 sales, newest 2026-07-23 at $40
+- **BGS 9.5**: 4 sales, newest 2026-05-10 at $21
+- **BGS 9**: 1 sale, newest 2024-01-14 at $13
+- **BGS Black Label 10**: 5 sales, newest 2025-12-21 at $437
+- **CGC Pristine 10**: 15 sales, newest 2026-11-20 at $44
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Hyper Rare Lunala/Solgaleo Gx #070
 `lunala-solgaleo-gx-japanese-dream-league-70` · checked 2026-12-25 · https://alt.xyz/itm/dfbba77c-7885-4799-be3a-70f782c76409/sold, https://alt.xyz/itm/552a8a50-76c1-4b63-ad6d-0701317b8927/sold

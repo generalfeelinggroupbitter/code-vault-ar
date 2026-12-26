@@ -15370,3 +15370,5 @@ jynx-japanese-card-game-family-card-game-24 | ONEREAD-DONE | 2026-12-26 | replac
 lapras-japanese-card-game-family-card-game-16 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 8 grades
 volcarona-gx-alter-genesis-109 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
 kartana-hidden-fates-holo-sv33 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 16 grades
+seviper-hidden-fates-holo-sv15 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 21 grades
+wishiwashi-japanese-dream-league-53 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 22 grades
