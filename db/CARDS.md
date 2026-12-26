@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661003 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 661082 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129876,9 +129876,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-21 at $45
 
 ## 2019 Metal Pokémon Sun and Moon Full Wall Japanese Slowpoke #11
-`slowpoke-japanese-metal-11` · checked 2026-12-26 · https://alt.xyz/itm/906beb62-51d8-43a0-8df5-bf30f52c9e4f/sold
+`slowpoke-japanese-metal-11` · checked 2026-12-26 · https://alt.xyz/itm/906beb62-51d8-43a0-8df5-bf30f52c9e4f/sold, https://alt.xyz/itm/c64afade-31e5-48c9-80d3-196861e5cb4e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $56
+- **PSA 10**: 16 sales, newest 2026-11-08 at $34
+- **PSA 9**: 4 sales, newest 2026-11-20 at $20
+- **CGC 10**: 2 sales, newest 2026-11-01 at $14
+- **CGC 8**: 1 sale, newest 2026-03-15 at $7
+- **CGC Pristine 10**: 2 sales, newest 2025-12-15 at $30
 
 ## 2019 Miracle Twin - Sm11 Japanese Aerodactyl Gx #110
 `aerodactyl-gx-japanese-miracle-twin-sm11-110` · checked 2026-12-26 · https://alt.xyz/itm/052476dc-fad9-4b14-9f7c-2bcfe7d79b8b/sold, https://alt.xyz/itm/e2e0ee49-6118-4a5b-ad51-3e2c0dac59c5/sold
@@ -129923,9 +129927,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $74
 
 ## 2019 Night Unison - Sm9a Japanese Gardevoir/Sylveon Gx #60
-`gardevoir-sylveon-gx-japanese-night-unison-sm9a-60` · checked 2026-12-26 · https://alt.xyz/itm/1d1594b1-51bf-4c2e-b4ec-137e153d9b43/sold
+`gardevoir-sylveon-gx-japanese-night-unison-sm9a-60` · checked 2026-12-26 · https://alt.xyz/itm/1d1594b1-51bf-4c2e-b4ec-137e153d9b43/sold, https://alt.xyz/itm/26fb458d-7ebb-418f-9be8-05600046e1ef/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $74
+- **PSA 10**: 16 sales, newest 2026-12-03 at $118
+- **PSA 9**: 16 sales, newest 2026-11-15 at $74
+- **PSA 8**: 4 sales, newest 2024-11-17 at $17
+- **PSA 7**: 2 sales, newest 2025-05-13 at $27
+- **PSA 6**: 1 sale, newest 2026-04-24 at $34
+- **CGC 10**: 4 sales, newest 2025-12-24 at $45
+- **CGC 9.5**: 1 sale, newest 2025-10-19 at $35
+- **CGC 9**: 2 sales, newest 2025-07-09 at $40
+- **BGS 9.5**: 1 sale, newest 2025-09-21 at $110
+- **CGC Authentic**: 1 sale, newest 2025-07-27 at $36
+- **CGC Pristine 10**: 9 sales, newest 2026-11-29 at $120
+- **PSA 8.5**: 1 sale, newest 2021-09-11 at $21
 
 ## 2019 Panini Certified Pokémon Sun and Moon Champion's League 2019 Tournament 8 Play Point Prize Sylveon Gx #323SMP
 `sylveon-gx-panini-certified-323` · checked 2026-12-25 · https://alt.xyz/itm/11c11a84-d1da-49c2-97dd-00592afe49d7/sold, https://alt.xyz/itm/e14d1c85-b972-40e9-bbfa-1cbc358192a5/sold
