@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 655678 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 655848 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135056,9 +135056,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-23 at $350
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Silvally Gx #065
-`silvally-gx-japanese-dream-league-65` · checked 2026-12-26 · https://alt.xyz/itm/0c6494b2-5ccf-4bae-a240-57f7d27092fd/sold
+`silvally-gx-japanese-dream-league-65` · checked 2026-12-26 · https://alt.xyz/itm/0c6494b2-5ccf-4bae-a240-57f7d27092fd/sold, https://alt.xyz/itm/a7d09e0d-30e3-4aa3-adbd-513590fdff88/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $71
+- **PSA 10**: 16 sales, newest 2026-12-25 at $64
+- **PSA 9**: 16 sales, newest 2026-12-19 at $21
+- **PSA 8**: 3 sales, newest 2023-09-10 at $32
+- **PSA 7**: 1 sale, newest 2025-04-18 at $27
+- **CGC 10**: 14 sales, newest 2026-11-22 at $11
+- **CGC 9.5**: 1 sale, newest 2026-04-11 at $27
+- **CGC 9**: 2 sales, newest 2026-05-03 at $13
+- **CGC 8**: 2 sales, newest 2025-11-09 at $17
+- **BGS 10**: 1 sale, newest 2023-07-23 at $168
+- **BGS 9.5**: 2 sales, newest 2024-07-19 at $25
+- **CGC Pristine 10**: 15 sales, newest 2026-11-08 at $51
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Vileplume Gx #003
 `vileplume-gx-japanese-dream-league-3` · checked 2026-12-26 · https://alt.xyz/itm/471d3421-c9a9-45c2-bab3-9613ff445241/sold
@@ -135953,9 +135963,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $65
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Altaria #SV37
-`altaria-hidden-fates-holo-sv37` · checked 2026-12-26 · https://alt.xyz/itm/daa32814-bc89-41cf-945f-f316402f0448/sold
+`altaria-hidden-fates-holo-sv37` · checked 2026-12-26 · https://alt.xyz/itm/daa32814-bc89-41cf-945f-f316402f0448/sold, https://alt.xyz/itm/88b24cf4-d7bc-4fe8-bf9b-77b6e84cca43/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-29 at $70
+- **PSA 10**: 16 sales, newest 2026-12-13 at $80
+- **PSA 9**: 16 sales, newest 2026-11-22 at $19
+- **PSA 8**: 15 sales, newest 2026-04-14 at $15
+- **PSA 7**: 1 sale, newest 2026-11-25 at $8
+- **PSA 5**: 1 sale, newest 2022-01-23 at $14
+- **PSA 3**: 1 sale, newest 2025-10-04 at $4
+- **CGC 10**: 16 sales, newest 2026-12-20 at $21
+- **CGC 9.5**: 6 sales, newest 2026-02-27 at $14
+- **CGC 9**: 15 sales, newest 2026-10-25 at $12
+- **CGC 8.5**: 1 sale, newest 2025-03-16 at $9
+- **BGS 9.5**: 7 sales, newest 2025-05-04 at $21
+- **CGC Pristine 10**: 10 sales, newest 2026-10-11 at $84
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Buzzwole #SV24
 `buzzwole-hidden-fates-holo-sv24` · checked 2026-12-26 · https://alt.xyz/itm/c879835b-e262-468c-a7b6-fc28866894fc/sold
