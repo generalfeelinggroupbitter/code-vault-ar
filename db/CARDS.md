@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 647437 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 647546 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133640,9 +133640,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 2 sales, newest 2026-12-03 at $62
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Power Plant #269
-`power-plant-cosmic-eclipse-269` · checked 2026-12-26 · https://alt.xyz/itm/b7461f97-b1a7-4937-9807-266338c3ff32/sold
+`power-plant-cosmic-eclipse-269` · checked 2026-12-26 · https://alt.xyz/itm/b7461f97-b1a7-4937-9807-266338c3ff32/sold, https://alt.xyz/itm/2f688683-266d-463f-a030-eef53e7e47ae/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $130
+- **PSA 10**: 14 sales, newest 2026-11-20 at $130
+- **PSA 9**: 15 sales, newest 2026-06-06 at $33
+- **PSA 8**: 3 sales, newest 2026-10-23 at $25
+- **PSA 7**: 2 sales, newest 2026-12-17 at $24
+- **CGC 10**: 2 sales, newest 2026-12-22 at $20
+- **CGC 9**: 2 sales, newest 2026-05-09 at $20
+- **BGS 9.5**: 1 sale, newest 2022-07-26 at $30
+- **BGS 9**: 1 sale, newest 2022-04-05 at $29
+- **CGC Pristine 10**: 1 sale, newest 2024-03-27 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Reshiram/Zekrom Gx #259
 `reshiram-zekrom-gx-cosmic-eclipse-259` · checked 2026-12-25 · https://alt.xyz/itm/7be8399b-3f2b-4cda-a08f-2facdaeac52a/sold, https://alt.xyz/itm/ccd6f484-cc74-452c-80a1-26d1741fbedf/sold
@@ -135934,9 +135942,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $62
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Super Rare Latios Gx #099
-`latios-gx-japanese-miracle-twin-99` · checked 2026-12-26 · https://alt.xyz/itm/9ac45edc-c3f0-416c-b4ce-23444e75f622/sold
+`latios-gx-japanese-miracle-twin-99` · checked 2026-12-26 · https://alt.xyz/itm/9ac45edc-c3f0-416c-b4ce-23444e75f622/sold, https://alt.xyz/itm/35ef7fec-4292-4058-bd98-e811f0c18b46/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-23 at $130
+- **PSA 10**: 15 sales, newest 2026-10-23 at $130
+- **PSA 9**: 16 sales, newest 2026-09-20 at $33
+- **PSA 8**: 6 sales, newest 2026-12-04 at $27
+- **PSA 7**: 1 sale, newest 2026-08-12 at $17
+- **CGC 10**: 14 sales, newest 2026-11-08 at $31
+- **CGC 9**: 4 sales, newest 2026-08-16 at $11
+- **CGC 8.5**: 4 sales, newest 2026-08-18 at $22
+- **BGS 9.5**: 2 sales, newest 2026-04-26 at $49
+- **BGS 9**: 1 sale, newest 2025-04-01 at $10
+- **CGC Pristine 10**: 11 sales, newest 2026-11-22 at $72
 
 ## 2019 Pokémon Sun and Moon Miracle Twins Japanese Hyper Rare Latios Gx #109
 `latios-gx-japanese-miracle-twins-109` · checked 2026-12-25 · https://alt.xyz/itm/dd68ae7a-2953-4063-be1f-455f7ea213d0/sold, https://alt.xyz/itm/337a29ae-7c12-4ce6-a4fa-42205af7dda0/sold
