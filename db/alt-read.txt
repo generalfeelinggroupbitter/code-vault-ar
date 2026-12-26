@@ -15264,3 +15264,5 @@ m-gardevoir-ex-japanese-extra-regulation-box-16 | ONEREAD-DONE | 2026-12-26 | re
 tapu-koko-gx-hidden-fates-sv93 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 28 grades
 sudowoodo-hidden-fates-holo-sv20 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 19 grades
 voltorb-hidden-fates-holo-sv13 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 20 grades
+snorlax-v-japanese-sword-shield-45 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 22 grades
+lunala-solgaleo-gx-japanese-dream-league-20 | ONEREAD-DONE | 2026-12-26 | replaced 7 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 27 grades

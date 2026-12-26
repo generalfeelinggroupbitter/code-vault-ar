@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 653845 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 654083 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134834,9 +134834,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-05 at $482
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Lunala/Solgaleo Gx #020
-`lunala-solgaleo-gx-japanese-dream-league-20` · checked 2026-12-26 · https://alt.xyz/itm/582bce69-3c56-4c91-9c38-c11aa3e1f554/sold
+`lunala-solgaleo-gx-japanese-dream-league-20` · checked 2026-12-26 · https://alt.xyz/itm/582bce69-3c56-4c91-9c38-c11aa3e1f554/sold, https://alt.xyz/itm/7199c2f6-8b1f-42a4-8acb-a3af09887b1a/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-22 at $83
+- **PSA 10**: 16 sales, newest 2026-12-20 at $61
+- **PSA 9**: 16 sales, newest 2026-12-24 at $30
+- **PSA 8**: 3 sales, newest 2026-08-12 at $27
+- **PSA 7**: 4 sales, newest 2026-10-14 at $30
+- **PSA 6**: 3 sales, newest 2026-11-13 at $36
+- **CGC 10**: 15 sales, newest 2026-12-14 at $30
+- **CGC 9.5**: 9 sales, newest 2026-11-15 at $16
+- **CGC 9**: 16 sales, newest 2026-12-20 at $20
+- **CGC 8.5**: 7 sales, newest 2026-10-25 at $8
+- **CGC 8**: 5 sales, newest 2026-10-04 at $8
+- **CGC 7**: 1 sale, newest 2025-02-25 at $10
+- **BGS 10**: 9 sales, newest 2026-08-17 at $123
+- **BGS 9.5**: 16 sales, newest 2026-08-25 at $21
+- **BGS 9**: 2 sales, newest 2024-01-14 at $16
+- **CGC 7.5**: 2 sales, newest 2026-10-04 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $30
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Lunala/Solgaleo Gx #063
 `lunala-solgaleo-gx-japanese-dream-league-63` · checked 2026-12-25 · https://alt.xyz/itm/6d1a1ad9-84f2-4905-8f0f-1867b959c9b4/sold, https://alt.xyz/itm/c6535f36-0e29-4aad-9a84-ca1664623832/sold
@@ -141140,9 +141155,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-21 at $60
 
 ## 2019 Pokémon Sword and Shield Japanese Snorlax V #45
-`snorlax-v-japanese-sword-shield-45` · checked 2026-12-26 · https://alt.xyz/itm/9cc42a55-4775-4412-8461-bd821339661e/sold
+`snorlax-v-japanese-sword-shield-45` · checked 2026-12-26 · https://alt.xyz/itm/9cc42a55-4775-4412-8461-bd821339661e/sold, https://alt.xyz/itm/f32345d3-8268-401f-bf5f-07019f7f5823/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $89
+- **PSA 10**: 16 sales, newest 2026-12-20 at $55
+- **PSA 9**: 15 sales, newest 2026-12-04 at $19
+- **PSA 8**: 9 sales, newest 2023-07-05 at $17
+- **CGC 10**: 15 sales, newest 2026-11-26 at $20
+- **CGC 9.5**: 6 sales, newest 2026-09-13 at $12
+- **CGC 9**: 16 sales, newest 2026-10-30 at $5
+- **CGC 8.5**: 6 sales, newest 2026-09-20 at $10
+- **CGC 8**: 1 sale, newest 2026-03-28 at $6
+- **BGS 9.5**: 2 sales, newest 2025-11-30 at $8
+- **BGS 9**: 2 sales, newest 2026-11-14 at $31
+- **CGC Authentic**: 2 sales, newest 2026-11-22 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $30
+- **SGC 10**: 2 sales, newest 2024-09-08 at $8
 
 ## 2019 Pokémon Sword and Shield Japanese Snorlax Vmax #046
 `snorlax-vmax-japanese-sword-shield-46` · checked 2026-12-26 · https://alt.xyz/itm/7cb051c8-40cf-41ec-94b8-7b791442036d/sold, https://alt.xyz/itm/c6b0fddc-f790-45df-a5f7-51fb19c18e53/sold
