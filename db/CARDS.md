@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 659704 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 659815 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136942,9 +136942,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-08-31 at $100
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite #68
-`dragonite-japanese-miracle-twin-68` · checked 2026-12-26 · https://alt.xyz/itm/9785514b-b33a-4e74-b5ab-4a6d719c17c3/sold
+`dragonite-japanese-miracle-twin-68` · checked 2026-12-26 · https://alt.xyz/itm/9785514b-b33a-4e74-b5ab-4a6d719c17c3/sold, https://alt.xyz/itm/e370de8a-2dbb-48f1-b0a3-f210b9c7ac37/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $57
+- **PSA 10**: 15 sales, newest 2026-12-17 at $53
+- **PSA 9**: 11 sales, newest 2026-09-22 at $41
+- **PSA 8**: 3 sales, newest 2026-05-13 at $30
+- **CGC 10**: 16 sales, newest 2026-12-22 at $19
+- **CGC 9.5**: 4 sales, newest 2026-11-05 at $16
+- **CGC 9**: 15 sales, newest 2026-12-13 at $6
+- **CGC 8.5**: 5 sales, newest 2026-09-16 at $12
+- **CGC 8**: 6 sales, newest 2026-12-13 at $6
+- **CGC Pristine 10**: 14 sales, newest 2026-12-13 at $18
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite Gx #103
 `dragonite-gx-japanese-miracle-twin-103` · checked 2026-12-26 · https://alt.xyz/itm/0cb8696b-ec69-4840-a591-639d94d5da07/sold, https://alt.xyz/itm/297920a5-f3d2-43e5-965a-d1063ea1e440/sold
@@ -141893,9 +141901,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $55
 
 ## 2019 Pokémon Sword and Shield Promo Japanese Card Gym Eevee #239SP
-`eevee-japanese-sword-shield-promo-239` · checked 2026-12-26 · https://alt.xyz/itm/2e71ec6a-2c94-407d-a91b-4570a0a6a36c/sold
+`eevee-japanese-sword-shield-promo-239` · checked 2026-12-26 · https://alt.xyz/itm/2e71ec6a-2c94-407d-a91b-4570a0a6a36c/sold, https://alt.xyz/itm/80fee479-eb07-44be-aaea-36199b347c2f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-01 at $58
+- **CGC 10**: 9 sales, newest 2026-08-09 at $20
+- **CGC 9**: 4 sales, newest 2026-09-15 at $15
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $7
+- **CGC 8**: 1 sale, newest 2026-04-26 at $8
+- **CGC Authentic**: 5 sales, newest 2026-10-11 at $7
+- **CGC Pristine 10**: 4 sales, newest 2026-11-01 at $24
 
 ## 2019 Pokémon Sword and Shield Promo Japanese Dragon V Campaign Rayquaza V #210SP
 `rayquaza-v-japanese-sword-shield-promo-210` · checked 2026-12-26 · https://alt.xyz/itm/ed84d369-6474-4de5-adeb-67f027fdb2ad/sold, https://alt.xyz/itm/a8ecb165-5634-4f91-9d4c-c1fad4eb495e/sold

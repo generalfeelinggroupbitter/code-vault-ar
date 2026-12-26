@@ -15338,3 +15338,5 @@ sceptile-gx-japanese-tag-team-all-stars-10 | ONEREAD-DONE | 2026-12-26 | replace
 pikachu-mcdonalds-collection-holo-6 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 28 grades
 snubbull-japanese-detective-pikachu-21 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 11 grades
 dusknoir-trevenant-gx-japanese-tag-team-all-stars-53 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 28 grades
+dragonite-japanese-miracle-twin-68 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 14 grades
+eevee-japanese-sword-shield-promo-239 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 6 grades
