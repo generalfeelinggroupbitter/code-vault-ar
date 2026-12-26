@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 663869 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 663955 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132082,9 +132082,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-16 at $70
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Volcarona Gx #13
-`volcarona-gx-japanese-alter-genesis-13` · checked 2026-12-26 · https://alt.xyz/itm/2c52cbff-a5a7-4ac0-b699-ae53f7761b4d/sold
+`volcarona-gx-japanese-alter-genesis-13` · checked 2026-12-26 · https://alt.xyz/itm/2c52cbff-a5a7-4ac0-b699-ae53f7761b4d/sold, https://alt.xyz/itm/10e121f3-9843-405e-b25f-db81c3de7437/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-07 at $60
+- **PSA 10**: 16 sales, newest 2026-11-07 at $60
+- **PSA 9**: 1 sale, newest 2023-12-17 at $8
+- **CGC 10**: 8 sales, newest 2026-09-03 at $60
+- **CGC 9**: 3 sales, newest 2026-11-07 at $25
+- **CGC 8.5**: 1 sale, newest 2026-08-17 at $24
+- **CGC 8**: 2 sales, newest 2026-06-07 at $10
+- **BGS 10**: 2 sales, newest 2026-10-12 at $20
+- **BGS 9.5**: 8 sales, newest 2024-06-30 at $6
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $6
+- **CGC Pristine 10**: 10 sales, newest 2026-10-31 at $25
+- **SGC 10**: 1 sale, newest 2024-11-28 at $6
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Jigglypuff Gx/Mega Lopunny #114
 `jigglypuff-gx-mega-lopunny-alter-genesis-114` · checked 2026-12-25 · https://alt.xyz/itm/0609296e-6d86-4182-8437-8168868ee6bd/sold, https://alt.xyz/itm/f985f38a-8518-4363-bf74-55b1dfd46152/sold
@@ -133958,9 +133968,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-01 at $60
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Giant Hearth #263
-`giant-hearth-cosmic-eclipse-263` · checked 2026-12-26 · https://alt.xyz/itm/e689c8a2-e453-458e-8033-f2f2b3d7889d/sold
+`giant-hearth-cosmic-eclipse-263` · checked 2026-12-26 · https://alt.xyz/itm/e689c8a2-e453-458e-8033-f2f2b3d7889d/sold, https://alt.xyz/itm/1951913d-b3d0-453f-b2f8-bb3fa3cc928f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $50
+- **PSA 10**: 16 sales, newest 2026-11-20 at $50
+- **PSA 9**: 14 sales, newest 2026-06-21 at $22
+- **PSA 7**: 1 sale, newest 2025-03-12 at $15
+- **CGC 10**: 2 sales, newest 2026-11-08 at $11
+- **CGC 8.5**: 1 sale, newest 2025-10-05 at $10
+- **BGS 9.5**: 2 sales, newest 2021-12-19 at $23
+- **BGS 9**: 1 sale, newest 2022-08-27 at $21
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Secret Rare Jigglypuff Gx/Mega Lopunny #261
 `jigglypuff-gx-mega-lopunny-cosmic-eclipse-261` · checked 2026-12-25 · https://alt.xyz/itm/5e81b74e-a37b-4a53-89af-473d0eb67139/sold, https://alt.xyz/itm/fed481e5-576b-47bf-9094-cde4994305fb/sold

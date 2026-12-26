@@ -15396,3 +15396,5 @@ bulbasaur-star-detective-pikachu-promo-holo-sm198 | ONEREAD-DONE | 2026-12-26 | 
 hiker-hidden-fates-sv85 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 19 grades
 raikou-japanese-tag-team-gx-all-stars-reverse-holo-44 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 6 grades
 piplup-japanese-sword-shield-promo-232 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 24 grades
+giant-hearth-cosmic-eclipse-263 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 15 grades
+volcarona-gx-japanese-alter-genesis-13 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
