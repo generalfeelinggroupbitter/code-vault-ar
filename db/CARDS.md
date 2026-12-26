@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 656651 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 656734 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134991,9 +134991,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2025-01-24 at $30
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese N's Resolve #66
-`ns-resolve-japanese-dream-league-66` · checked 2026-12-26 · https://alt.xyz/itm/e9daf8e4-80e5-43a2-84d6-7094a22d9090/sold
+`ns-resolve-japanese-dream-league-66` · checked 2026-12-26 · https://alt.xyz/itm/e9daf8e4-80e5-43a2-84d6-7094a22d9090/sold, https://alt.xyz/itm/28d3b10d-fb0d-4fdd-a0e7-d6bd547d33bc/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $75
+- **PSA 10**: 15 sales, newest 2026-11-21 at $44
+- **PSA 9**: 15 sales, newest 2026-12-19 at $31
+- **PSA 8**: 5 sales, newest 2026-06-13 at $42
+- **CGC 10**: 13 sales, newest 2026-10-23 at $67
+- **CGC 9.5**: 3 sales, newest 2026-04-12 at $41
+- **CGC 8.5**: 1 sale, newest 2025-04-20 at $41
+- **BGS 10**: 4 sales, newest 2025-08-21 at $65
+- **BGS 9.5**: 7 sales, newest 2026-09-06 at $60
+- **CGC Pristine 10**: 15 sales, newest 2026-10-29 at $100
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Pikachu #16
 `pikachu-japanese-dream-league-16` · checked 2026-12-26 · https://alt.xyz/itm/97c0cc68-6c31-4e72-92d4-032386fb55aa/sold, https://alt.xyz/itm/a81fb10c-deb6-4dfe-80b4-c7e43d5e4df0/sold
@@ -138451,9 +138459,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2024-09-22 at $138
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mirror Holo Red's Challenge #159
-`reds-challenge-japanese-tag-team-gx-all-stars-holo-159` · checked 2026-12-26 · https://alt.xyz/itm/3a2c6df2-63b4-4332-b7fd-3eeaa929d1a0/sold
+`reds-challenge-japanese-tag-team-gx-all-stars-holo-159` · checked 2026-12-26 · https://alt.xyz/itm/3a2c6df2-63b4-4332-b7fd-3eeaa929d1a0/sold, https://alt.xyz/itm/9752c593-4107-4364-a629-2f9bada84c1f/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $70
+- **PSA 10**: 8 sales, newest 2026-12-16 at $70
+- **PSA 8**: 1 sale, newest 2025-05-30 at $10
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mirror Holo Treecko #8
 `treecko-japanese-tag-team-gx-all-stars-holo-8` · checked 2026-12-25 · https://alt.xyz/itm/69f33214-2ae6-45f8-91a6-0ced73c38478/sold, https://alt.xyz/itm/8b088594-b2ca-4353-b713-75ca9d1316f5/sold

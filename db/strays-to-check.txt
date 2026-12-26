@@ -4379,3 +4379,5 @@ frogadier-hidden-fates-holo-sv12 | PSA 9 | $1 | 2026-12-06 | Alt-reported eBay (
 kartana-gx-hidden-fates-sv73 | PSA 7 | $2 | 2026-02-08 | Alt-reported eBay (auction) | grade median $11 | OPEN
 kartana-gx-hidden-fates-sv73 | PSA 8 | $3 | 2025-05-15 | Alt-reported eBay (auction) | grade median $13 | OPEN
 kartana-gx-hidden-fates-sv73 | PSA 6 | $2 | 2021-07-09 | Alt-reported eBay (auction) | grade median $12 | OPEN
+ns-resolve-japanese-dream-league-66 | PSA 9 | $11 | 2026-02-24 | Alt-reported eBay (auction) | grade median $55 | OPEN
+reds-challenge-japanese-tag-team-gx-all-stars-holo-159 | PSA 10 | $11 | 2023-12-17 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $44 | OPEN
