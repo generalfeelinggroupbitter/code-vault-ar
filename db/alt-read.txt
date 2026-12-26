@@ -15316,3 +15316,5 @@ arceus-dialga-palkia-gx-japanese-alter-genesis-65 | ONEREAD-DONE | 2026-12-26 | 
 munchlax-unified-minds-reverse-holo-173 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 11 grades
 persian-gx-japanese-double-blaze-104 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades
 type-null-hidden-fates-sv45 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 19 grades
+starmie-gx-hidden-fates-14 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 25 grades
+giratina-japanese-tag-team-gx-all-stars-57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 9 grades
