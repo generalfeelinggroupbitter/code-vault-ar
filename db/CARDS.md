@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 646973 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 647269 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131475,9 +131475,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-08-21 at $5
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds Cosmic Eclipse Stage 1 Blisters Arcanine-Holo #22
-`arcanine-holo-unbroken-bonds-holo-22` · checked 2026-12-26 · https://alt.xyz/itm/9c1c72dd-d140-4855-9d8b-78efe7f85c11/sold
+`arcanine-holo-unbroken-bonds-holo-22` · checked 2026-12-26 · https://alt.xyz/itm/9c1c72dd-d140-4855-9d8b-78efe7f85c11/sold, https://alt.xyz/itm/bd1f71aa-b316-43a7-9887-c397498362e6/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-12 at $130
+- **PSA 10**: 15 sales, newest 2026-09-27 at $600
+- **PSA 9**: 16 sales, newest 2026-12-18 at $80
+- **PSA 8**: 4 sales, newest 2026-05-20 at $14
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds League Battle Deck Volcanion Holo #25
 `volcanion-holo-unbroken-bonds-holo-25` · checked 2026-12-25 · https://alt.xyz/itm/ec36a433-4028-49a6-ac9c-c05593462ed4/sold, https://alt.xyz/itm/fb652863-6b34-4e78-8b88-2d8c221a4749/sold
@@ -140812,16 +140814,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-03-15 at $55
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Center Shibuya Opening Shibuya's Pikachu #002SP
-`shibuyas-pikachu-japanese-sword-shield-promo-2` · checked 2026-12-26 · https://alt.xyz/itm/1ccba86b-252c-4b87-94f4-c21c83b0c53b/sold
+`shibuyas-pikachu-japanese-sword-shield-promo-2` · checked 2026-12-26 · https://alt.xyz/itm/1ccba86b-252c-4b87-94f4-c21c83b0c53b/sold, https://alt.xyz/itm/8c99a254-9fef-4cf1-9e91-356e046f1fa9/sold
 
-- **PSA 8**: 6 sales, newest 2026-12-10 at $111
-- **PSA 7**: 1 sale, newest 2026-11-08 at $89
-- **PSA 6**: 1 sale, newest 2026-11-15 at $98
-- **PSA 5**: 1 sale, newest 2026-10-28 at $113
-- **PSA 2**: 2 sales, newest 2026-12-18 at $80
-- **PSA 1**: 9 sales, newest 2026-12-05 at $86
-- **CGC 9**: 2 sales, newest 2026-12-14 at $126
-- **BGS 6**: 1 sale, newest 2026-10-27 at $130
+- **PSA 10**: 15 sales, newest 2026-12-22 at $730
+- **PSA 9**: 16 sales, newest 2026-12-24 at $200
+- **PSA 8**: 16 sales, newest 2026-12-25 at $125
+- **PSA 7**: 15 sales, newest 2026-11-08 at $89
+- **PSA 6**: 16 sales, newest 2026-12-13 at $72
+- **PSA 5**: 15 sales, newest 2026-11-18 at $53
+- **PSA 4**: 15 sales, newest 2026-10-04 at $120
+- **PSA 3**: 4 sales, newest 2026-12-20 at $46
+- **PSA 2**: 8 sales, newest 2026-12-18 at $80
+- **PSA 1**: 16 sales, newest 2026-12-15 at $100
+- **CGC 10**: 14 sales, newest 2026-12-10 at $210
+- **CGC 9.5**: 10 sales, newest 2026-11-15 at $138
+- **CGC 9**: 16 sales, newest 2026-12-14 at $126
+- **CGC 8.5**: 15 sales, newest 2026-08-03 at $154
+- **CGC 8**: 16 sales, newest 2026-11-15 at $87
+- **CGC 7**: 6 sales, newest 2026-11-26 at $100
+- **BGS 10**: 5 sales, newest 2025-07-29 at $630
+- **BGS 9.5**: 15 sales, newest 2026-11-07 at $450
+- **BGS 9**: 10 sales, newest 2026-10-09 at $296
+- **BGS 8.5**: 1 sale, newest 2026-03-28 at $110
+- **BGS 8**: 1 sale, newest 2025-06-08 at $49
+- **BGS 6**: 3 sales, newest 2026-10-27 at $130
+- **BGS Black Label 10**: 1 sale, newest 2025-05-18 at $2,250
+- **CGC 4.5**: 1 sale, newest 2026-06-21 at $80
+- **CGC 5.5**: 3 sales, newest 2026-10-15 at $60
+- **CGC 6.5**: 1 sale, newest 2025-01-05 at $25
+- **CGC 7.5**: 5 sales, newest 2026-11-15 at $65
+- **CGC Authentic**: 9 sales, newest 2026-04-19 at $138
+- **CGC Pristine 10**: 13 sales, newest 2026-09-19 at $677
+- **SGC 10**: 1 sale, newest 2024-03-30 at $80
+- **SGC 8**: 1 sale, newest 2026-01-24 at $80
+- **SGC 8.5**: 1 sale, newest 2024-09-03 at $27
+- **SGC 9.5**: 1 sale, newest 2022-05-04 at $51
+- **TAG 10**: 1 sale, newest 2026-12-10 at $492
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Go Gift Campaign Charmander #289SP
 `charmander-japanese-sword-shield-promo-289` · checked 2026-12-26 · https://alt.xyz/itm/46bc451c-b9c1-4a4b-bcc8-c4759469b1ee/sold

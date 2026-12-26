@@ -15190,3 +15190,5 @@ darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-215 | ONEREAD-DONE | 2026-12-
 rayquaza-spirit-link-japanese-card-game-extra-regulation-box-34 | ONEREAD-DONE | 2026-12-26 | replaced 6 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 12 grades
 pikachu-v-japanese-sword-shield-promo-121 | ONEREAD-DONE | 2026-12-26 | replaced 10 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 20 grades
 braixen-charizard-gx-japanese-remix-bout-holo-8 | ONEREAD-DONE | 2026-12-26 | replaced 13 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 33 grades
+shibuyas-pikachu-japanese-sword-shield-promo-2 | ONEREAD-DONE | 2026-12-26 | replaced 23 sales (last 12 months + Alt's span per grade) with 286 from Alt; pop 43 grades
+arcanine-holo-unbroken-bonds-holo-22 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 8 grades
