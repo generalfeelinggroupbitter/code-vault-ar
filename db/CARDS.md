@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 661837 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 662046 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131947,9 +131947,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-03 at $175
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Guzzlord/Naganadel Gx #66
-`guzzlord-naganadel-gx-japanese-alter-genesis-66` · checked 2026-12-26 · https://alt.xyz/itm/fa537f60-0879-45e9-9cac-43e10a76db2a/sold
+`guzzlord-naganadel-gx-japanese-alter-genesis-66` · checked 2026-12-26 · https://alt.xyz/itm/fa537f60-0879-45e9-9cac-43e10a76db2a/sold, https://alt.xyz/itm/4df55f16-1b13-4eed-9b25-c7100a4bfe32/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $59
+- **PSA 10**: 15 sales, newest 2026-11-17 at $59
+- **PSA 9**: 13 sales, newest 2026-11-19 at $20
+- **PSA 8**: 1 sale, newest 2026-03-12 at $12
+- **CGC 10**: 16 sales, newest 2026-12-14 at $11
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $10
+- **CGC 9**: 15 sales, newest 2026-11-26 at $8
+- **CGC 8.5**: 5 sales, newest 2026-06-21 at $7
+- **CGC 8**: 3 sales, newest 2026-08-26 at $7
+- **BGS 10**: 5 sales, newest 2026-08-21 at $48
+- **BGS 9.5**: 15 sales, newest 2026-12-23 at $23
+- **CGC 5.5**: 1 sale, newest 2026-08-22 at $6
+- **CGC 7.5**: 3 sales, newest 2026-10-04 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-11 at $25
+- **TAG**: 1 sale, newest 2026-07-09 at $19
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Jigglypuff/Mega Lopunny Gx #073
 `jigglypuff-mega-lopunny-gx-japanese-alter-genesis-73` · checked 2026-12-26 · https://alt.xyz/itm/9b8c79a3-1205-48e1-82a1-e856b588467d/sold, https://alt.xyz/itm/82304d2e-15d3-4b0f-92d0-7d2cdb6aeedc/sold
@@ -136566,9 +136579,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-23 at $40
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Rockruff #SV23
-`rockruff-hidden-fates-holo-sv23` · checked 2026-12-26 · https://alt.xyz/itm/263d45c7-44a9-4b85-a4a7-ce0f62abd578/sold
+`rockruff-hidden-fates-holo-sv23` · checked 2026-12-26 · https://alt.xyz/itm/263d45c7-44a9-4b85-a4a7-ce0f62abd578/sold, https://alt.xyz/itm/0985cf59-36b6-4f36-a94d-a7922dab97a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $60
+- **PSA 10**: 16 sales, newest 2026-12-25 at $50
+- **PSA 9**: 15 sales, newest 2026-12-16 at $24
+- **PSA 8**: 16 sales, newest 2026-05-12 at $12
+- **PSA 7**: 3 sales, newest 2022-02-23 at $10
+- **CGC 10**: 15 sales, newest 2026-12-17 at $38
+- **CGC 9.5**: 5 sales, newest 2026-11-28 at $11
+- **CGC 9**: 10 sales, newest 2026-11-20 at $13
+- **CGC 8**: 1 sale, newest 2026-09-13 at $8
+- **BGS 10**: 1 sale, newest 2021-10-05 at $40
+- **BGS 9.5**: 7 sales, newest 2026-12-02 at $18
+- **BGS 9**: 1 sale, newest 2022-03-24 at $17
+- **BGS 8.5**: 1 sale, newest 2022-07-25 at $13
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $5
+- **CGC Pristine 10**: 10 sales, newest 2026-09-20 at $26
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Swablu #SV42
 `swablu-hidden-fates-holo-sv42` · checked 2026-12-26 · https://alt.xyz/itm/9762db8a-c1aa-4ee4-a1b7-41e1433cfda1/sold, https://alt.xyz/itm/d736902a-1e36-4fc6-ac84-fca58d15c738/sold
