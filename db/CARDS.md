@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 663216 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 663352 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131274,9 +131274,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-26 at $25
 
 ## 2019 Pokémon Old Maid Japanese Ditto
-`ditto-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/b6be517b-dfe4-40c0-85ff-434de93ce074/sold
+`ditto-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/b6be517b-dfe4-40c0-85ff-434de93ce074/sold, https://alt.xyz/itm/b1026dfa-8963-4d3b-98b1-704cd60f69fd/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $50
+- **PSA 10**: 15 sales, newest 2026-12-25 at $35
+- **PSA 9**: 16 sales, newest 2026-10-12 at $15
+- **CGC 10**: 14 sales, newest 2026-12-20 at $10
+- **CGC 9.5**: 16 sales, newest 2026-09-13 at $7
+- **CGC 9**: 15 sales, newest 2026-12-24 at $9
+- **CGC 8.5**: 6 sales, newest 2026-12-13 at $6
+- **CGC 8**: 6 sales, newest 2026-11-29 at $7
+- **CGC 7**: 3 sales, newest 2026-08-16 at $5
+- **BGS 10**: 3 sales, newest 2026-05-20 at $55
+- **BGS 9.5**: 11 sales, newest 2026-11-12 at $10
+- **BGS 9**: 2 sales, newest 2023-10-22 at $10
+- **CGC 7.5**: 2 sales, newest 2026-08-16 at $6
+- **CGC Authentic**: 4 sales, newest 2025-02-09 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-24 at $22
 
 ## 2019 Pokémon Old Maid Japanese Gengar
 `gengar-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/5a8daf1c-10c4-4aa2-bf42-124cbbb52ff1/sold, https://alt.xyz/itm/0bdc299f-13f0-481b-a4de-5efef0910fa3/sold
@@ -138474,9 +138487,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2025-08-02 at $500
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Weezing #028
-`weezing-japanese-sky-legend-28` · checked 2026-12-26 · https://alt.xyz/itm/04801f77-dc18-4ce4-8d4c-9a782252da92/sold
+`weezing-japanese-sky-legend-28` · checked 2026-12-26 · https://alt.xyz/itm/04801f77-dc18-4ce4-8d4c-9a782252da92/sold, https://alt.xyz/itm/83182ba8-063a-4d79-9ee1-d04b5ed6c128/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $50
+- **PSA 10**: 8 sales, newest 2026-12-25 at $43
+- **PSA 7**: 1 sale, newest 2026-02-03 at $8
+- **PSA 6**: 1 sale, newest 2025-06-13 at $7
+- **CGC 8.5**: 1 sale, newest 2026-08-26 at $9
 
 ## 2019 Pokémon Sun and Moon Sky Legend Tag Team Gx Japanese Moltres/Zapdos/Articuno Gx #60
 `moltres-zapdos-articuno-gx-japanese-sky-legend-tag-team-60` · checked 2026-12-25 · https://alt.xyz/itm/adb318b1-ead1-4c6a-917b-aee3f03dc8a9/sold, https://alt.xyz/itm/0b8fcf27-493b-4a7d-a986-f3d82fa37eb7/sold

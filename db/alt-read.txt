@@ -15388,3 +15388,5 @@ oranguru-hidden-fates-holo-sv44 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (
 noctowl-japanese-sword-shield-promo-26 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
 kangaskhan-family-gx-start-battle-get-368 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 10 grades
 lucario-melmetal-gx-japanese-full-metal-wall-29 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 24 grades
+weezing-japanese-sky-legend-28 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
+ditto-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 24 grades
