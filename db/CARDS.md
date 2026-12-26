@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 660243 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 660278 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130973,9 +130973,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-01 at $3,000
 
 ## 2019 Pokémon Japanese Family Pokémon Card Game Raichu Deck #1 Clefairy #29
-`clefairy-japanese-family-card-game-29` · checked 2026-12-26 · https://alt.xyz/itm/e2ed7003-f70a-42fd-bc08-4eeaff3637a4/sold
+`clefairy-japanese-family-card-game-29` · checked 2026-12-26 · https://alt.xyz/itm/e2ed7003-f70a-42fd-bc08-4eeaff3637a4/sold, https://alt.xyz/itm/bd8aed1c-e072-48bd-bccf-aaca4de0ce38/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $60
+- **PSA 10**: 7 sales, newest 2026-12-20 at $49
 
 ## 2019 Pokémon Japanese Miracle Twins Misty's Favor #104
 `mistys-favor-japanese-104` · checked 2026-12-25 · https://alt.xyz/itm/011d4da9-2760-440a-b2c1-c021679212e5/sold, https://alt.xyz/itm/ee36465b-6c03-4715-86d1-65e94bb279e0/sold
@@ -142347,9 +142347,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-20 at $300
 
 ## 2019 Pokémon World Championships Promo Perfection Jirachi Gx #79
-`jirachi-gx-world-championships-promo-79` · checked 2026-12-26 · https://alt.xyz/itm/06be4cb9-78ae-476a-b383-166f3673ef7e/sold
+`jirachi-gx-world-championships-promo-79` · checked 2026-12-26 · https://alt.xyz/itm/06be4cb9-78ae-476a-b383-166f3673ef7e/sold, https://alt.xyz/itm/0393d5ea-0c59-4005-8441-4b56f44f505a/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-04 at $60
+- **PSA 10**: 1 sale, newest 2025-04-03 at $25
+- **PSA 9**: 1 sale, newest 2024-08-08 at $30
+- **CGC 10**: 14 sales, newest 2026-12-20 at $26
+- **CGC 9**: 9 sales, newest 2026-12-13 at $8
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $19
+- **CGC Pristine 10**: 5 sales, newest 2026-12-20 at $103
 
 ## 2019 Pokémon World Championships Promo Pikarom Judge Pikachu/Zekrom Gx #33
 `pikachu-zekrom-gx-world-championships-promo-33` · checked 2026-12-25 · https://alt.xyz/itm/44b468ca-ed3d-4541-9b62-80a66cab8f56/sold, https://alt.xyz/itm/3ae127d3-025c-4a61-9957-f4359ccc64b2/sold
