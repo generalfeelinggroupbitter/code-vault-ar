@@ -15204,3 +15204,5 @@ charizard-japanese-detective-pikachu-6 | ONEREAD-DONE | 2026-12-26 | replaced 6 
 scyther-hidden-fates-holo-sv1 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 29 grades
 silvally-gx-hidden-fates-sv79 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 23 grades
 greninja-gx-japanese-detective-pikachu-13 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 19 grades
+greninja-zoroark-gx-japanese-tag-team-all-stars-72 | ONEREAD-DONE | 2026-12-26 | replaced 8 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 27 grades
+raichu-gx-hidden-fates-20 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 29 grades

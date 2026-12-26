@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 648310 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 648581 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135213,9 +135213,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-23 at $64
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Raichu Gx #20
-`raichu-gx-hidden-fates-20` · checked 2026-12-26 · https://alt.xyz/itm/d8a938b1-0378-46e6-b666-ecd5075ed5e9/sold
+`raichu-gx-hidden-fates-20` · checked 2026-12-26 · https://alt.xyz/itm/d8a938b1-0378-46e6-b666-ecd5075ed5e9/sold, https://alt.xyz/itm/704cbac5-3697-4c94-9b22-b52c1b014578/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $103
+- **PSA 10**: 14 sales, newest 2026-12-21 at $120
+- **PSA 9**: 11 sales, newest 2026-12-09 at $20
+- **PSA 8**: 16 sales, newest 2026-09-23 at $17
+- **PSA 7**: 4 sales, newest 2026-01-15 at $11
+- **PSA 6**: 8 sales, newest 2025-11-27 at $11
+- **PSA 5**: 3 sales, newest 2026-03-17 at $8
+- **PSA 4**: 1 sale, newest 2022-11-23 at $4
+- **CGC 10**: 16 sales, newest 2026-12-20 at $16
+- **CGC 9.5**: 4 sales, newest 2026-02-22 at $12
+- **CGC 9**: 16 sales, newest 2026-12-20 at $7
+- **CGC 8.5**: 6 sales, newest 2026-09-06 at $10
+- **CGC 8**: 7 sales, newest 2026-11-15 at $10
+- **CGC 7**: 1 sale, newest 2025-05-21 at $6
+- **BGS 10**: 2 sales, newest 2026-06-02 at $69
+- **BGS 9.5**: 13 sales, newest 2023-11-26 at $13
+- **BGS 9**: 4 sales, newest 2025-09-14 at $17
+- **BGS 8.5**: 2 sales, newest 2025-02-22 at $6
+- **BGS 7.5**: 1 sale, newest 2026-12-01 at $8
+- **CGC 6.5**: 1 sale, newest 2025-07-05 at $9
+- **CGC 7.5**: 1 sale, newest 2026-05-18 at $120
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $41
+- **SGC 10**: 1 sale, newest 2024-07-18 at $12
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Foil Pikachu #19
 `pikachu-hidden-fates-reverse-holo-19` · checked 2026-12-25 · https://alt.xyz/itm/f2f1ef66-8ae6-4084-9e1e-1cf49f7367c5/sold, https://alt.xyz/itm/a32b18d3-b9db-49e1-bc72-f5a11ca90df3/sold
@@ -137285,9 +137306,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-07-22 at $277
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Greninja/Zoroark Gx #072
-`greninja-zoroark-gx-japanese-tag-team-all-stars-72` · checked 2026-12-26 · https://alt.xyz/itm/a91b147f-6fe8-40f0-bad4-286d1c2e32bd/sold
+`greninja-zoroark-gx-japanese-tag-team-all-stars-72` · checked 2026-12-26 · https://alt.xyz/itm/a91b147f-6fe8-40f0-bad4-286d1c2e32bd/sold, https://alt.xyz/itm/0692cbbf-334c-4c53-8eb7-a7f0f686eba7/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $81
+- **PSA 10**: 16 sales, newest 2026-12-22 at $55
+- **PSA 9**: 16 sales, newest 2026-12-25 at $45
+- **PSA 8**: 8 sales, newest 2026-12-09 at $11
+- **PSA 7**: 1 sale, newest 2026-03-22 at $27
+- **PSA 6**: 1 sale, newest 2026-04-02 at $16
+- **CGC 10**: 15 sales, newest 2026-12-24 at $34
+- **CGC 9.5**: 13 sales, newest 2026-10-18 at $24
+- **CGC 9**: 16 sales, newest 2026-12-20 at $12
+- **CGC 8.5**: 6 sales, newest 2026-12-13 at $8
+- **CGC 8**: 3 sales, newest 2026-09-27 at $11
+- **CGC 7**: 1 sale, newest 2026-02-08 at $12
+- **BGS 10**: 5 sales, newest 2026-07-01 at $310
+- **BGS 9.5**: 7 sales, newest 2025-08-31 at $31
+- **BGS 9**: 1 sale, newest 2025-06-27 at $45
+- **BGS 8.5**: 1 sale, newest 2026-08-23 at $26
+- **BGS Black Label 10**: 2 sales, newest 2023-12-15 at $400
+- **CGC 5.5**: 3 sales, newest 2026-12-03 at $18
+- **CGC Authentic**: 2 sales, newest 2026-06-04 at $55
+- **CGC Pristine 10**: 16 sales, newest 2026-12-22 at $55
+- **SGC 10**: 3 sales, newest 2026-07-05 at $22
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Greninja/Zoroark Gx #223
 `greninja-zoroark-gx-japanese-tag-team-all-stars-223` · checked 2026-12-25 · https://alt.xyz/itm/75585ab4-a1b6-40cf-a180-5234258fa2aa/sold, https://alt.xyz/itm/d6692a56-b457-49f2-a84a-19e74020da13/sold
