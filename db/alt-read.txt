@@ -15334,3 +15334,5 @@ kirlia-holo-sv35 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months 
 jigglypuff-japanese-card-game-family-card-game-31 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 8 grades
 magnezone-hidden-fates-holo-sv29 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 19 grades
 pikachu-v-sword-shield-star-promo-swsh285 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 21 grades
+sceptile-gx-japanese-tag-team-all-stars-10 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 22 grades
+pikachu-mcdonalds-collection-holo-6 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 28 grades

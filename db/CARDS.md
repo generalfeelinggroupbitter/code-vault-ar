@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 659380 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 659523 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131190,9 +131190,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $280
 
 ## 2019 Pokémon Mcdonald's Collection Holo Pikachu #6
-`pikachu-mcdonalds-collection-holo-6` · checked 2026-12-26 · https://alt.xyz/itm/e13d36eb-a6f8-4a16-8cc4-5ee8e37f5ddc/sold
+`pikachu-mcdonalds-collection-holo-6` · checked 2026-12-26 · https://alt.xyz/itm/e13d36eb-a6f8-4a16-8cc4-5ee8e37f5ddc/sold, https://alt.xyz/itm/ea9ec222-4126-4bbd-9225-88551a57b25b/sold
 
-- **PSA 5**: 2 sales, newest 2026-10-22 at $64
+- **PSA 10**: 4 sales, newest 2025-05-28 at $500
+- **PSA 9**: 7 sales, newest 2026-09-23 at $499
+- **PSA 8**: 4 sales, newest 2026-10-02 at $165
+- **PSA 5**: 4 sales, newest 2026-10-22 at $64
+- **PSA 4**: 4 sales, newest 2026-09-04 at $14
+- **PSA 3**: 1 sale, newest 2025-12-21 at $10
+- **CGC 9**: 2 sales, newest 2026-03-03 at $25
+- **CGC 7**: 1 sale, newest 2026-10-25 at $38
+- **BGS 6.5**: 1 sale, newest 2024-10-26 at $4
+- **CGC 5**: 1 sale, newest 2025-03-02 at $5
+- **CGC 6.5**: 1 sale, newest 2026-08-30 at $7
+- **Factory Sealed**: 1 sale, newest 2026-12-10 at $60
+- **SGC 9**: 1 sale, newest 2024-01-19 at $15
 
 ## 2019 Pokémon Old Maid Japanese Charmander
 `charmander-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/7aa709f2-f4d5-434f-bc11-3ae63056eee6/sold, https://alt.xyz/itm/8a6dc6d9-fbfd-40bc-b4e5-8ddb711c1b0c/sold
@@ -138900,9 +138912,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-02-18 at $200
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Sceptile Gx #10
-`sceptile-gx-japanese-tag-team-all-stars-10` · checked 2026-12-26 · https://alt.xyz/itm/31ed4b83-2dfa-4ee5-b315-9363c169e215/sold
+`sceptile-gx-japanese-tag-team-all-stars-10` · checked 2026-12-26 · https://alt.xyz/itm/31ed4b83-2dfa-4ee5-b315-9363c169e215/sold, https://alt.xyz/itm/b8d7e844-3221-4a9e-87b8-8705bc47a077/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $65
+- **PSA 10**: 16 sales, newest 2026-12-17 at $65
+- **PSA 9**: 16 sales, newest 2026-03-12 at $17
+- **PSA 8**: 1 sale, newest 2024-02-15 at $9
+- **PSA 6**: 1 sale, newest 2025-05-25 at $8
+- **CGC 10**: 16 sales, newest 2026-12-11 at $24
+- **CGC 9.5**: 6 sales, newest 2026-05-24 at $10
+- **CGC 9**: 15 sales, newest 2026-10-22 at $11
+- **CGC 8.5**: 3 sales, newest 2026-12-10 at $9
+- **CGC 8**: 1 sale, newest 2024-12-06 at $5
+- **BGS 9.5**: 9 sales, newest 2026-08-23 at $11
+- **BGS 9**: 7 sales, newest 2025-04-28 at $15
+- **CGC Authentic**: 8 sales, newest 2026-11-09 at $9
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $23
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Sightseer #192
 `sightseer-japanese-tag-team-gx-all-stars-192` · checked 2026-12-25 · https://alt.xyz/itm/7c371628-99f9-42a8-8eb8-4c37011692e0/sold, https://alt.xyz/itm/4f543694-1067-47f1-be62-391dcf6f56be/sold
