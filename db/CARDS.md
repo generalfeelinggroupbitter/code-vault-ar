@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 654421 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 654562 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131678,9 +131678,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-10-04 at $77
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Guzma/Hala #105
-`guzma-hala-alter-genesis-105` · checked 2026-12-26 · https://alt.xyz/itm/788e751e-f7a4-4bb8-9dce-d93a63ebf2ff/sold
+`guzma-hala-alter-genesis-105` · checked 2026-12-26 · https://alt.xyz/itm/788e751e-f7a4-4bb8-9dce-d93a63ebf2ff/sold, https://alt.xyz/itm/3200fdb8-7c37-4178-99cd-c9bb5eeb5b79/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $81
+- **PSA 10**: 16 sales, newest 2026-11-05 at $81
+- **PSA 9**: 6 sales, newest 2026-06-19 at $46
+- **CGC 10**: 11 sales, newest 2026-07-02 at $35
+- **CGC 9**: 3 sales, newest 2026-01-17 at $10
+- **BGS 9.5**: 4 sales, newest 2024-04-23 at $13
+- **CGC Pristine 10**: 4 sales, newest 2026-07-17 at $80
 
 ## 2019 Pokémon Sun and Moon Alter Genesis Japanese Arceus/Dialga/Palkia Gx #065
 `arceus-dialga-palkia-gx-japanese-alter-genesis-65` · checked 2026-12-26 · https://alt.xyz/itm/0a50d24d-55fc-44cb-983f-fba84915df9b/sold
@@ -135394,9 +135399,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-15 at $62
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Riolu #SV21
-`riolu-hidden-fates-holo-sv21` · checked 2026-12-26 · https://alt.xyz/itm/8a14b2d9-74c5-402a-9c60-af844defed8a/sold
+`riolu-hidden-fates-holo-sv21` · checked 2026-12-26 · https://alt.xyz/itm/8a14b2d9-74c5-402a-9c60-af844defed8a/sold, https://alt.xyz/itm/39938251-6b69-49fa-8463-8f9f97fe349f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-21 at $80
+- **PSA 10**: 16 sales, newest 2026-12-21 at $80
+- **PSA 9**: 16 sales, newest 2026-12-06 at $22
+- **PSA 8**: 16 sales, newest 2026-06-29 at $20
+- **PSA 7**: 2 sales, newest 2022-04-24 at $13
+- **PSA 6**: 1 sale, newest 2025-10-20 at $7
+- **CGC 10**: 16 sales, newest 2026-12-13 at $17
+- **CGC 9.5**: 2 sales, newest 2026-09-24 at $7
+- **CGC 9**: 9 sales, newest 2026-12-20 at $8
+- **CGC 8.5**: 1 sale, newest 2025-10-12 at $11
+- **BGS 9.5**: 7 sales, newest 2026-11-27 at $30
+- **BGS 9**: 2 sales, newest 2022-01-15 at $18
+- **CGC Pristine 10**: 15 sales, newest 2026-12-12 at $40
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Rowlet #SV2
 `rowlet-hidden-fates-holo-sv2` · checked 2026-12-26 · https://alt.xyz/itm/a3566ef0-017f-4967-9b80-dd7798bfc0d9/sold, https://alt.xyz/itm/0d160db9-b1d1-48cd-9944-1493b39e67cb/sold
