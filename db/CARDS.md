@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 652172 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 652375 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135014,9 +135014,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-17 at $76
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Blastoise Gx #10
-`blastoise-gx-japanese-full-metal-wall-10` · checked 2026-12-26 · https://alt.xyz/itm/df81ccdb-ddfe-4ff8-b668-b6d5163b102a/sold
+`blastoise-gx-japanese-full-metal-wall-10` · checked 2026-12-26 · https://alt.xyz/itm/df81ccdb-ddfe-4ff8-b668-b6d5163b102a/sold, https://alt.xyz/itm/d335e197-6c9f-48b8-b64f-07976fb4337f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-04 at $100
+- **PSA 10**: 15 sales, newest 2026-12-17 at $95
+- **PSA 9**: 16 sales, newest 2026-08-18 at $30
+- **PSA 8**: 2 sales, newest 2025-05-14 at $27
+- **PSA 7**: 2 sales, newest 2023-02-12 at $11
+- **CGC 10**: 16 sales, newest 2026-11-24 at $35
+- **CGC 9.5**: 13 sales, newest 2026-05-31 at $14
+- **CGC 9**: 15 sales, newest 2026-11-22 at $7
+- **CGC 8.5**: 13 sales, newest 2026-10-25 at $10
+- **CGC 8**: 3 sales, newest 2025-08-24 at $10
+- **BGS 9.5**: 4 sales, newest 2026-07-03 at $68
+- **BGS 9**: 1 sale, newest 2023-07-13 at $20
+- **CGC Authentic**: 3 sales, newest 2026-08-23 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $38
 
 ## 2019 Pokémon Sun and Moon Full Metal Wall Japanese Green's Exploration #61
 `greens-exploration-japanese-full-metal-wall-61` · checked 2026-12-25 · https://alt.xyz/itm/e4d086b8-34bf-4a70-b7c6-1f094c234956/sold, https://alt.xyz/itm/da696cac-caf7-454f-bb94-7fd62f556e05/sold
@@ -135701,9 +135713,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $62
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Drampa Gx #SV80
-`drampa-gx-hidden-fates-sv80` · checked 2026-12-26 · https://alt.xyz/itm/5be0cc82-6f11-4795-8fdc-a8b603f17fff/sold
+`drampa-gx-hidden-fates-sv80` · checked 2026-12-26 · https://alt.xyz/itm/5be0cc82-6f11-4795-8fdc-a8b603f17fff/sold, https://alt.xyz/itm/ec101a1e-c312-4167-9bed-daf909674696/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-30 at $84
+- **PSA 10**: 14 sales, newest 2026-12-09 at $85
+- **PSA 9**: 16 sales, newest 2026-12-03 at $18
+- **PSA 8**: 16 sales, newest 2025-08-14 at $7
+- **CGC 10**: 16 sales, newest 2026-10-06 at $15
+- **CGC 9.5**: 3 sales, newest 2025-12-31 at $25
+- **CGC 9**: 7 sales, newest 2026-12-20 at $8
+- **CGC 8.5**: 2 sales, newest 2026-03-28 at $12
+- **CGC 8**: 1 sale, newest 2026-11-10 at $10
+- **BGS 10**: 1 sale, newest 2021-04-29 at $100
+- **BGS 9.5**: 3 sales, newest 2022-07-10 at $25
+- **BGS 9**: 2 sales, newest 2023-06-11 at $11
+- **BGS 8.5**: 1 sale, newest 2024-06-02 at $8
+- **CGC Pristine 10**: 9 sales, newest 2026-05-24 at $48
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Electrode Gx #SV57
 `electrode-gx-hidden-fates-sv57` · checked 2026-12-26 · https://alt.xyz/itm/0b4bb4ee-fdad-496b-8ba0-046b0999effd/sold, https://alt.xyz/itm/770b4644-9b07-47b8-b70f-0a65f7f7594f/sold
