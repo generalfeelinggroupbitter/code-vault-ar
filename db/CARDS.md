@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 654083 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 654253 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -137436,9 +137436,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-10-10 at $175
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Alolan Exeggutor/Rowlet Gx #001
-`alolan-exeggutor-rowlet-gx-japanese-sky-legend-1` · checked 2026-12-26 · https://alt.xyz/itm/86ad0309-e07c-4b66-9ac6-1660a8e349d3/sold
+`alolan-exeggutor-rowlet-gx-japanese-sky-legend-1` · checked 2026-12-26 · https://alt.xyz/itm/86ad0309-e07c-4b66-9ac6-1660a8e349d3/sold, https://alt.xyz/itm/0a2d0e06-b928-41d8-a303-9f174ea36fff/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $80
+- **PSA 10**: 16 sales, newest 2026-12-11 at $78
+- **PSA 9**: 15 sales, newest 2026-11-13 at $15
+- **PSA 8**: 1 sale, newest 2023-09-18 at $13
+- **PSA 6**: 2 sales, newest 2026-06-21 at $12
+- **CGC 10**: 15 sales, newest 2026-12-09 at $10
+- **CGC 9.5**: 5 sales, newest 2026-08-30 at $13
+- **CGC 9**: 16 sales, newest 2026-11-22 at $18
+- **CGC 8.5**: 11 sales, newest 2026-12-20 at $8
+- **CGC 8**: 3 sales, newest 2026-08-23 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $39
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Alolan Exeggutor/Rowlet Gx #56
 `alolan-exeggutor-rowlet-gx-japanese-sky-legend-56` · checked 2026-12-25 · https://alt.xyz/itm/28a452b4-7878-410b-a800-e31b38927687/sold, https://alt.xyz/itm/6a14faa9-d097-4e36-ab34-caec924fcdc6/sold
@@ -141764,9 +141773,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-29 at $56
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pokémon Goi Special Mewtwo V #273SP
-`mewtwo-v-japanese-sword-shield-promo-273` · checked 2026-12-26 · https://alt.xyz/itm/8d43eaa1-0a7a-4208-be97-02c428e119d3/sold
+`mewtwo-v-japanese-sword-shield-promo-273` · checked 2026-12-26 · https://alt.xyz/itm/8d43eaa1-0a7a-4208-be97-02c428e119d3/sold, https://alt.xyz/itm/2194b5ff-1df9-48b5-99c9-f54fcd10f0ea/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-31 at $88
+- **PSA 10**: 16 sales, newest 2026-12-25 at $74
+- **PSA 9**: 8 sales, newest 2026-11-01 at $17
+- **CGC 10**: 15 sales, newest 2026-12-04 at $35
+- **CGC 9.5**: 8 sales, newest 2026-12-03 at $7
+- **CGC 9**: 6 sales, newest 2026-04-29 at $11
+- **CGC 8**: 1 sale, newest 2025-06-15 at $10
+- **BGS 10**: 1 sale, newest 2026-02-01 at $65
+- **BGS 9.5**: 5 sales, newest 2026-04-22 at $68
+- **BGS Black Label 10**: 1 sale, newest 2026-11-22 at $1,600
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $17
 
 ## 2019 Pokémon XY Sword and Shield Promo Japanese Pre-Order Pikachu #001
 `pikachu-japanese-sword-shield-promo-1` · checked 2026-12-25 · https://alt.xyz/itm/6b92ab46-055c-49b1-8421-d75339286c2a/sold, https://alt.xyz/itm/340c2071-fb88-4815-84da-f8d38b3259ab/sold
