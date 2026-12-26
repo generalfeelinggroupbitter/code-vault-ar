@@ -15346,3 +15346,5 @@ milotic-japanese-card-game-extra-regulation-box-8 | ONEREAD-DONE | 2026-12-26 | 
 eevee-japanese-promo-holo-399 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 9 grades
 eevee-cosmic-eclipse-reverse-holo-167 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 11 grades
 malamar-hidden-fates-holo-sv18 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 18 grades
+raikou-japanese-tag-team-gx-all-stars-holo-44 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 14 grades
+marnie-japanese-sword-shield-72 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 19 grades

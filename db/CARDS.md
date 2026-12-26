@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 660140 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 660243 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -138718,9 +138718,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-17 at $58
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Raikou #044
-`raikou-japanese-tag-team-gx-all-stars-holo-44` · checked 2026-12-26 · https://alt.xyz/itm/8d8950f4-945f-4be2-b90a-8e327b233e5c/sold
+`raikou-japanese-tag-team-gx-all-stars-holo-44` · checked 2026-12-26 · https://alt.xyz/itm/8d8950f4-945f-4be2-b90a-8e327b233e5c/sold, https://alt.xyz/itm/1d56228e-6d17-4e4d-a926-1dba792e0483/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-23 at $67
+- **PSA 10**: 16 sales, newest 2026-12-23 at $67
+- **PSA 9**: 2 sales, newest 2023-03-22 at $11
+- **PSA 8**: 1 sale, newest 2022-04-23 at $11
+- **CGC 10**: 16 sales, newest 2026-11-12 at $11
+- **CGC 9.5**: 4 sales, newest 2026-11-06 at $10
+- **CGC 9**: 12 sales, newest 2026-11-09 at $10
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $7
+- **CGC 8**: 1 sale, newest 2026-10-18 at $10
+- **BGS 9.5**: 4 sales, newest 2026-05-20 at $11
+- **CGC Authentic**: 1 sale, newest 2026-12-09 at $50
+- **CGC Pristine 10**: 16 sales, newest 2026-12-18 at $16
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Hyper Rare Cleffa/Igglybuff/Togepi Gx #218
 `cleffa-igglybuff-togepi-gx-japanese-tag-team-all-stars-218` · checked 2026-12-25 · https://alt.xyz/itm/09621495-12c1-41b7-bb0f-1a51adef7e86/sold, https://alt.xyz/itm/9163ae08-ec84-48ea-b267-33c103796484/sold
@@ -141897,10 +141907,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-04-24 at $58
 
 ## 2019 Pokémon Sword and Shield Japanese Hyper Shield Marnie #72
-`marnie-japanese-sword-shield-72` · checked 2026-12-26 · https://alt.xyz/itm/29678e0c-4029-49bb-a56d-fa76f68bdeca/sold
+`marnie-japanese-sword-shield-72` · checked 2026-12-26 · https://alt.xyz/itm/29678e0c-4029-49bb-a56d-fa76f68bdeca/sold, https://alt.xyz/itm/c260b1c9-2c32-4f18-8e0c-891d10a17a76/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $66
-- **BGS 9.5**: 1 sale, newest 2026-11-21 at $60
+- **PSA 10**: 15 sales, newest 2026-10-22 at $81
+- **PSA 9**: 3 sales, newest 2026-08-06 at $43
+- **PSA 7**: 1 sale, newest 2026-09-16 at $26
+- **CGC 10**: 2 sales, newest 2026-01-14 at $51
+- **CGC 9**: 1 sale, newest 2024-04-21 at $30
+- **CGC 8**: 1 sale, newest 2026-02-15 at $11
+- **BGS 10**: 1 sale, newest 2021-04-18 at $261
+- **BGS 9.5**: 5 sales, newest 2026-11-23 at $50
+- **CGC 6**: 2 sales, newest 2024-06-09 at $16
+- **CGC Pristine 10**: 2 sales, newest 2025-06-15 at $156
 
 ## 2019 Pokémon Sword and Shield Japanese Snorlax V #45
 `snorlax-v-japanese-sword-shield-45` · checked 2026-12-26 · https://alt.xyz/itm/9cc42a55-4775-4412-8461-bd821339661e/sold, https://alt.xyz/itm/f32345d3-8268-401f-bf5f-07019f7f5823/sold
