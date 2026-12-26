@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 652603 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 652838 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135773,9 +135773,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-14 at $55
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Guzzlord Gx #SV71
-`guzzlord-gx-hidden-fates-sv71` · checked 2026-12-26 · https://alt.xyz/itm/32790597-8e50-4380-8a16-0861a5050a7f/sold
+`guzzlord-gx-hidden-fates-sv71` · checked 2026-12-26 · https://alt.xyz/itm/32790597-8e50-4380-8a16-0861a5050a7f/sold, https://alt.xyz/itm/2873db79-82d8-4ad9-b46b-a33981f50dfc/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-08 at $90
+- **PSA 10**: 16 sales, newest 2026-12-18 at $60
+- **PSA 9**: 16 sales, newest 2026-11-21 at $40
+- **PSA 8**: 14 sales, newest 2026-08-22 at $19
+- **PSA 7**: 1 sale, newest 2023-03-12 at $10
+- **CGC 10**: 16 sales, newest 2026-11-10 at $60
+- **CGC 9.5**: 1 sale, newest 2024-10-20 at $11
+- **CGC 9**: 16 sales, newest 2026-06-14 at $18
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $11
+- **BGS 10**: 3 sales, newest 2026-07-02 at $294
+- **BGS 9.5**: 5 sales, newest 2025-09-22 at $30
+- **BGS 9**: 1 sale, newest 2022-03-06 at $19
+- **BGS 8.5**: 1 sale, newest 2026-09-26 at $11
+- **CGC Pristine 10**: 11 sales, newest 2026-12-06 at $52
+- **SGC 10**: 1 sale, newest 2023-03-14 at $25
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Hiker #SV85
 `hiker-hidden-fates-sv85` · checked 2026-12-26 · https://alt.xyz/itm/60fefb80-b8f1-4ba2-8a97-83fab54df2a7/sold
@@ -137716,9 +137729,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $66
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Garchomp/Giratina Gx #099
-`garchomp-giratina-gx-japanese-tag-team-all-stars-99` · checked 2026-12-26 · https://alt.xyz/itm/31a56c4b-1ccd-4cb3-88b0-1f2570e8c6d3/sold
+`garchomp-giratina-gx-japanese-tag-team-all-stars-99` · checked 2026-12-26 · https://alt.xyz/itm/31a56c4b-1ccd-4cb3-88b0-1f2570e8c6d3/sold, https://alt.xyz/itm/528a1c62-a487-4a79-9309-3eccaaf51d18/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $90
+- **PSA 10**: 15 sales, newest 2026-12-21 at $67
+- **PSA 9**: 16 sales, newest 2026-12-20 at $23
+- **PSA 8**: 3 sales, newest 2026-04-10 at $27
+- **PSA 7**: 1 sale, newest 2026-03-01 at $22
+- **PSA 6**: 2 sales, newest 2026-08-06 at $24
+- **CGC 10**: 15 sales, newest 2026-12-21 at $21
+- **CGC 9.5**: 10 sales, newest 2026-11-03 at $21
+- **CGC 9**: 15 sales, newest 2026-12-20 at $12
+- **CGC 8.5**: 16 sales, newest 2026-11-17 at $7
+- **CGC 8**: 4 sales, newest 2026-10-04 at $10
+- **CGC 7**: 1 sale, newest 2025-12-07 at $14
+- **BGS 10**: 2 sales, newest 2024-02-01 at $23
+- **BGS 9.5**: 16 sales, newest 2026-10-08 at $31
+- **BGS 9**: 2 sales, newest 2026-10-02 at $25
+- **CGC 6.5**: 3 sales, newest 2026-09-03 at $9
+- **CGC 7.5**: 2 sales, newest 2026-09-29 at $11
+- **CGC Authentic**: 5 sales, newest 2026-11-08 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $49
+- **SGC 10**: 1 sale, newest 2026-11-30 at $15
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Garchomp/Giratina Gx #225
 `garchomp-giratina-gx-japanese-tag-team-all-stars-225` · checked 2026-12-25 · https://alt.xyz/itm/fb07bcdd-632b-4b2e-aca7-7007d89709fb/sold, https://alt.xyz/itm/705598a1-2381-4606-97ff-de1d27cf53b0/sold
