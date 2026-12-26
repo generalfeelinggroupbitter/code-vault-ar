@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 656959 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 657102 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134513,9 +134513,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $80
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Psyduck #9
-`psyduck-japanese-detective-pikachu-9` · checked 2026-12-26 · https://alt.xyz/itm/d94ce58d-bdce-4a83-9011-1c3ab55cfd14/sold
+`psyduck-japanese-detective-pikachu-9` · checked 2026-12-26 · https://alt.xyz/itm/d94ce58d-bdce-4a83-9011-1c3ab55cfd14/sold, https://alt.xyz/itm/c0a6c2c9-1794-4d8a-affb-22c6a0fa5cba/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $69
+- **PSA 10**: 15 sales, newest 2026-12-12 at $58
+- **PSA 9**: 16 sales, newest 2026-08-30 at $32
+- **PSA 8**: 1 sale, newest 2025-12-21 at $9
+- **CGC 10**: 16 sales, newest 2026-12-20 at $19
+- **CGC 9.5**: 2 sales, newest 2026-03-01 at $10
+- **CGC 9**: 8 sales, newest 2026-12-19 at $10
+- **CGC 8**: 2 sales, newest 2026-04-20 at $11
+- **CGC 7.5**: 1 sale, newest 2025-11-16 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $32
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Reverse Holo Detective Pikachu #14
 `detective-pikachu-japanese-reverse-holo-14` · checked 2026-12-25 · https://alt.xyz/itm/4a9b9955-7f33-4da0-8f31-6bb4ae39d544/sold, https://alt.xyz/itm/c1d6432f-aa77-4ed0-a7b0-4ed39059f6d1/sold
@@ -136061,9 +136069,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-04 at $80
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Guzzlord #SV26
-`guzzlord-hidden-fates-holo-sv26` · checked 2026-12-26 · https://alt.xyz/itm/a7c91efb-01de-4817-9cfa-fa966a75636f/sold
+`guzzlord-hidden-fates-holo-sv26` · checked 2026-12-26 · https://alt.xyz/itm/a7c91efb-01de-4817-9cfa-fa966a75636f/sold, https://alt.xyz/itm/b224f075-dc12-42b7-9119-498b98095a6c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $69
+- **PSA 10**: 15 sales, newest 2026-12-01 at $41
+- **PSA 9**: 16 sales, newest 2026-11-04 at $12
+- **PSA 8**: 8 sales, newest 2026-05-30 at $14
+- **PSA 5**: 1 sale, newest 2025-10-20 at $4
+- **CGC 10**: 8 sales, newest 2026-12-12 at $26
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $10
+- **CGC 9**: 6 sales, newest 2026-11-03 at $7
+- **CGC 8.5**: 1 sale, newest 2024-08-10 at $7
+- **BGS 9.5**: 7 sales, newest 2025-03-31 at $14
+- **BGS 9**: 2 sales, newest 2022-04-03 at $15
+- **CGC Pristine 10**: 6 sales, newest 2026-12-13 at $37
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Inkay #SV17
 `inkay-hidden-fates-holo-sv17` · checked 2026-12-26 · https://alt.xyz/itm/cd188642-33cd-4a99-84fd-4c595f082c80/sold
