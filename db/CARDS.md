@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 649865 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 649991 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130039,9 +130039,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $72
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Eevee #037
-`eevee-japanese-card-game-family-card-game-37` · checked 2026-12-26 · https://alt.xyz/itm/fa80d1d0-2392-4fed-878a-f35b39b12bb3/sold
+`eevee-japanese-card-game-family-card-game-37` · checked 2026-12-26 · https://alt.xyz/itm/fa80d1d0-2392-4fed-878a-f35b39b12bb3/sold, https://alt.xyz/itm/72384fac-ca1a-4c79-9b95-acbb1c60652b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $118
+- **PSA 10**: 16 sales, newest 2026-11-12 at $78
+- **PSA 9**: 3 sales, newest 2026-07-05 at $21
+- **PSA 8**: 1 sale, newest 2026-09-29 at $19
+- **PSA 7**: 1 sale, newest 2026-06-14 at $8
+- **CGC 10**: 2 sales, newest 2026-09-27 at $12
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Gyarados Gx #015
 `gyarados-gx-japanese-card-game-family-card-game-15` · checked 2026-12-26 · https://alt.xyz/itm/edfb764d-b22e-4e99-a3e2-bd55af4bf402/sold
@@ -130235,9 +130239,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $18
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Holo Garchomp/Giratina Gx #032
-`garchomp-giratina-gx-japanese-enhanced-expansion-pack-gg-end-holo-32` · checked 2026-12-26 · https://alt.xyz/itm/ec4b2eb5-c86f-4238-ae11-2bb67fcf653b/sold
+`garchomp-giratina-gx-japanese-enhanced-expansion-pack-gg-end-holo-32` · checked 2026-12-26 · https://alt.xyz/itm/ec4b2eb5-c86f-4238-ae11-2bb67fcf653b/sold, https://alt.xyz/itm/38353950-6c91-4e7f-9d11-6fc58a503fa7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $112
+- **PSA 10**: 15 sales, newest 2026-12-18 at $71
+- **PSA 9**: 16 sales, newest 2026-11-27 at $40
+- **PSA 8**: 9 sales, newest 2026-10-04 at $30
+- **PSA 7**: 2 sales, newest 2026-04-10 at $33
+- **PSA 6**: 1 sale, newest 2025-07-25 at $15
+- **PSA 5**: 1 sale, newest 2026-05-01 at $6
+- **CGC 10**: 15 sales, newest 2026-12-23 at $13
+- **CGC 9.5**: 5 sales, newest 2026-09-24 at $20
+- **CGC 9**: 15 sales, newest 2026-11-29 at $11
+- **CGC 8.5**: 6 sales, newest 2026-09-12 at $24
+- **CGC 8**: 1 sale, newest 2025-08-20 at $18
+- **BGS 10**: 1 sale, newest 2025-10-19 at $81
+- **BGS 9.5**: 4 sales, newest 2026-06-11 at $150
+- **BGS 9**: 1 sale, newest 2026-08-25 at $19
+- **CGC 7.5**: 2 sales, newest 2026-05-25 at $6
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $34
+- **PSA Authentic**: 1 sale, newest 2026-12-20 at $357
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Lucario #26
 `lucario-japanese-enhanced-expansion-pack-gg-end-26` · checked 2026-12-26 · https://alt.xyz/itm/8df501e2-ac4f-4113-8d62-0692c5494188/sold
