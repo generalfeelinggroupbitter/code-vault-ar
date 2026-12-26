@@ -15298,3 +15298,5 @@ greninja-zoroark-gx-japanese-night-unison-25 | ONEREAD-DONE | 2026-12-26 | repla
 stakataka-gx-hidden-fates-sv74 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
 ns-resolve-japanese-dream-league-66 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 20 grades
 reds-challenge-japanese-tag-team-gx-all-stars-holo-159 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
+machamp-marshadow-gx-japanese-tag-team-all-stars-67 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 28 grades
+slowbro-japanese-metal-12 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 14 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 656734 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 656959 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129832,9 +129832,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-09-13 at $10
 
 ## 2019 Metal Pokémon Sun and Moon Full Wall Japanese Slowbro #12
-`slowbro-japanese-metal-12` · checked 2026-12-26 · https://alt.xyz/itm/9625bb40-7e0d-44ac-a251-f30e3091ad66/sold
+`slowbro-japanese-metal-12` · checked 2026-12-26 · https://alt.xyz/itm/9625bb40-7e0d-44ac-a251-f30e3091ad66/sold, https://alt.xyz/itm/37dab71a-2196-42b0-a2f6-b09409e9a134/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $74
+- **PSA 10**: 16 sales, newest 2026-12-24 at $100
+- **PSA 9**: 9 sales, newest 2026-09-23 at $62
+- **PSA 8**: 3 sales, newest 2023-09-18 at $9
+- **CGC 10**: 16 sales, newest 2026-11-27 at $20
+- **CGC 9.5**: 2 sales, newest 2026-08-25 at $15
+- **CGC 9**: 7 sales, newest 2026-10-13 at $23
+- **CGC 8.5**: 4 sales, newest 2026-08-09 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-11-21 at $45
 
 ## 2019 Metal Pokémon Sun and Moon Full Wall Japanese Slowpoke #11
 `slowpoke-japanese-metal-11` · checked 2026-12-26 · https://alt.xyz/itm/906beb62-51d8-43a0-8df5-bf30f52c9e4f/sold
@@ -138427,9 +138434,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-10-21 at $300
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Machamp/Marshadow Gx #067
-`machamp-marshadow-gx-japanese-tag-team-all-stars-67` · checked 2026-12-26 · https://alt.xyz/itm/3a61acc4-0035-4274-9513-9d5a369db5e2/sold
+`machamp-marshadow-gx-japanese-tag-team-all-stars-67` · checked 2026-12-26 · https://alt.xyz/itm/3a61acc4-0035-4274-9513-9d5a369db5e2/sold, https://alt.xyz/itm/991240bb-b006-41b3-a94e-9f808bc4aafe/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-11 at $75
+- **PSA 10**: 15 sales, newest 2026-12-11 at $75
+- **PSA 9**: 16 sales, newest 2026-09-30 at $24
+- **PSA 8**: 13 sales, newest 2026-12-04 at $41
+- **PSA 7**: 1 sale, newest 2026-05-10 at $14
+- **PSA 6**: 1 sale, newest 2025-09-19 at $11
+- **PSA 4**: 1 sale, newest 2026-05-10 at $20
+- **CGC 10**: 16 sales, newest 2026-12-22 at $30
+- **CGC 9.5**: 16 sales, newest 2026-11-14 at $25
+- **CGC 9**: 15 sales, newest 2026-12-13 at $10
+- **CGC 8.5**: 12 sales, newest 2026-08-23 at $11
+- **CGC 8**: 9 sales, newest 2026-09-30 at $11
+- **CGC 7**: 1 sale, newest 2026-01-18 at $10
+- **BGS 10**: 2 sales, newest 2025-04-16 at $45
+- **BGS 9.5**: 15 sales, newest 2026-12-23 at $18
+- **BGS 9**: 3 sales, newest 2026-03-14 at $14
+- **BGS Black Label 10**: 1 sale, newest 2023-03-02 at $150
+- **CGC 6**: 1 sale, newest 2026-03-26 at $6
+- **CGC 6.5**: 1 sale, newest 2026-06-07 at $10
+- **CGC 7.5**: 2 sales, newest 2026-09-27 at $11
+- **CGC Authentic**: 2 sales, newest 2026-08-15 at $14
+- **CGC Pristine 10**: 16 sales, newest 2026-12-18 at $40
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Mew/Mewtwo Gx #052
 `mew-mewtwo-gx-japanese-tag-team-all-stars-52` · checked 2026-12-25 · https://alt.xyz/itm/f5327e69-3608-43e9-bd2b-179bec21c811/sold, https://alt.xyz/itm/04e6ced0-bb60-4d22-aca5-da9296084e55/sold
