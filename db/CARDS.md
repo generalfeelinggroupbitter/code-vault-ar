@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 650962 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 651080 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129627,9 +129627,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $239
 
 ## 2019 Cosmic Eclipse English Silvally Gx #184
-`silvally-gx-cosmic-eclipse-184` · checked 2026-12-26 · https://alt.xyz/itm/5a692974-cc9e-48aa-8c2c-55950e10a509/sold
+`silvally-gx-cosmic-eclipse-184` · checked 2026-12-26 · https://alt.xyz/itm/5a692974-cc9e-48aa-8c2c-55950e10a509/sold, https://alt.xyz/itm/64245ff6-a91f-4780-8ddb-023733c0d108/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $80
+- **PSA 10**: 16 sales, newest 2026-11-22 at $80
+- **PSA 9**: 16 sales, newest 2026-12-15 at $29
+- **PSA 8**: 15 sales, newest 2026-07-14 at $24
+- **PSA 7**: 3 sales, newest 2026-09-01 at $10
+- **PSA 5**: 1 sale, newest 2021-03-23 at $13
+- **CGC 10**: 12 sales, newest 2026-11-27 at $47
+- **CGC 9.5**: 2 sales, newest 2024-09-04 at $20
+- **CGC 9**: 16 sales, newest 2026-11-29 at $10
+- **CGC 8.5**: 5 sales, newest 2026-09-27 at $7
+- **CGC 8**: 1 sale, newest 2026-04-05 at $10
+- **CGC 6.5**: 1 sale, newest 2026-12-01 at $6
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-07-01 at $100
 
 ## 2019 Cosmic Eclipse English Venusaur/Snivy Gx #249
 `venusaur-snivy-gx-cosmic-eclipse-249` · checked 2026-12-25 · https://alt.xyz/itm/1b9c5ad5-31f9-4fa5-8ec3-74196ebb46df/sold, https://alt.xyz/itm/abb33e28-b23a-4f01-95d1-c58fbff970db/sold
@@ -130091,9 +130103,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-19 at $18
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Articuno #006
-`articuno-japanese-card-game-extra-regulation-box-6` · checked 2026-12-26 · https://alt.xyz/itm/a7b95af5-8469-4bec-a4c0-94855f2779f5/sold
+`articuno-japanese-card-game-extra-regulation-box-6` · checked 2026-12-26 · https://alt.xyz/itm/a7b95af5-8469-4bec-a4c0-94855f2779f5/sold, https://alt.xyz/itm/bf4bd0dc-2b01-44b0-83e4-8762fa34a323/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $108
+- **PSA 10**: 15 sales, newest 2026-10-24 at $110
+- **PSA 9**: 3 sales, newest 2026-07-09 at $20
+- **CGC 10**: 5 sales, newest 2026-10-24 at $38
+- **CGC 9.5**: 4 sales, newest 2026-12-20 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-12-20 at $37
 
 ## 2019 Pokémon Card Game XY Extra Regulation Box Japanese Darkrai #012
 `darkrai-japanese-card-game-extra-regulation-box-12` · checked 2026-12-26 · https://alt.xyz/itm/fdbac7db-70d6-4805-861a-b39f170fd137/sold, https://alt.xyz/itm/d2e94143-836b-452d-84c5-15de86d8e7b5/sold

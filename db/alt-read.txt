@@ -15232,3 +15232,5 @@ dragonite-gx-japanese-miracle-twin-69 | ONEREAD-DONE | 2026-12-26 | replaced 3 s
 cleffa-igglybuff-togepi-gx-japanese-tag-team-all-stars-94 | ONEREAD-DONE | 2026-12-26 | replaced 15 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 28 grades
 raichu-gx-star-hidden-fates-tins-promo-sm213 | ONEREAD-DONE | 2026-12-26 | replaced 9 sales (last 12 months + Alt's span per grade) with 227 from Alt; pop 33 grades
 solgaleo-gx-star-promo-sm104a | ONEREAD-DONE | 2026-12-26 | replaced 9 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 29 grades
+silvally-gx-cosmic-eclipse-184 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 21 grades
+articuno-japanese-card-game-extra-regulation-box-6 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
