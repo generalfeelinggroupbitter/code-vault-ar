@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 656087 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 656218 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135403,9 +135403,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-13 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Frogadier #SV12
-`frogadier-hidden-fates-holo-sv12` · checked 2026-12-26 · https://alt.xyz/itm/7d84b7e2-78c1-4167-abe9-26b907c6ea4c/sold
+`frogadier-hidden-fates-holo-sv12` · checked 2026-12-26 · https://alt.xyz/itm/7d84b7e2-78c1-4167-abe9-26b907c6ea4c/sold, https://alt.xyz/itm/96c0adbb-034f-4905-b399-e4a3a545e0e4/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-12 at $69
+- **PSA 10**: 15 sales, newest 2026-12-13 at $90
+- **PSA 9**: 16 sales, newest 2026-12-06 at $1
+- **PSA 8**: 15 sales, newest 2026-07-16 at $15
+- **PSA 7**: 3 sales, newest 2026-09-02 at $20
+- **CGC 10**: 16 sales, newest 2026-12-18 at $20
+- **CGC 9.5**: 1 sale, newest 2025-08-24 at $7
+- **CGC 9**: 12 sales, newest 2026-11-11 at $11
+- **BGS 9.5**: 3 sales, newest 2024-10-27 at $11
+- **BGS 9**: 1 sale, newest 2023-03-12 at $10
+- **CGC Pristine 10**: 11 sales, newest 2026-12-11 at $52
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Gible #SV38
 `gible-hidden-fates-holo-sv38` · checked 2026-12-25 · https://alt.xyz/itm/38fad978-95b3-4d2b-a1a5-aa5b815f1e66/sold, https://alt.xyz/itm/2017a218-2332-479d-9197-e66cb1c141a0/sold
@@ -136535,9 +136544,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-08-04 at $150
 
 ## 2019 Pokémon Sun and Moon Japanese Tag Team Gx All Stars Reverse Holo Eevee #109
-`eevee-japanese-reverse-holo-109` · checked 2026-12-26 · https://alt.xyz/itm/c0249b19-0f43-4568-841b-ef5a40984ce5/sold
+`eevee-japanese-reverse-holo-109` · checked 2026-12-26 · https://alt.xyz/itm/c0249b19-0f43-4568-841b-ef5a40984ce5/sold, https://alt.xyz/itm/4f8972de-78b9-4df3-9f1f-8f26e6e9176a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $76
+- **PSA 10**: 16 sales, newest 2026-12-09 at $55
+- **PSA 9**: 6 sales, newest 2026-11-24 at $10
+- **CGC 10**: 11 sales, newest 2026-10-11 at $11
+- **CGC 9**: 4 sales, newest 2026-09-27 at $10
+- **CGC 8.5**: 2 sales, newest 2026-05-03 at $6
+- **CGC 8**: 2 sales, newest 2026-10-11 at $8
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-04-12 at $14
 
 ## 2019 Pokémon Sun and Moon Limited Collection Master Battle Set Japanese Pikachu #400
 `pikachu-japanese-limited-collection-master-battle-set-400` · checked 2026-12-25 · https://alt.xyz/itm/8eeb01b0-3a4f-4235-95ba-b5b1b42e4d70/sold, https://alt.xyz/itm/b10d919b-7085-466d-b81e-c535e828b8b9/sold
