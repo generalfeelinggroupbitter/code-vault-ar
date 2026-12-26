@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 662046 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 662275 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131299,9 +131299,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-24 at $52
 
 ## 2019 Pokémon Old Maid Japanese Jigglypuff
-`jigglypuff-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/1163448a-4a74-4c57-abab-c4870cfdcbaa/sold
+`jigglypuff-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/1163448a-4a74-4c57-abab-c4870cfdcbaa/sold, https://alt.xyz/itm/ba96b76a-4bd8-44f8-965c-21fb9bc035c6/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $59
+- **PSA 10**: 16 sales, newest 2026-12-19 at $149
+- **PSA 9**: 16 sales, newest 2026-12-22 at $3
+- **PSA 8**: 1 sale, newest 2026-08-01 at $10
+- **CGC 10**: 16 sales, newest 2026-12-17 at $8
+- **CGC 9.5**: 11 sales, newest 2026-07-23 at $8
+- **CGC 9**: 15 sales, newest 2026-10-01 at $9
+- **CGC 8.5**: 10 sales, newest 2026-11-08 at $6
+- **CGC 8**: 3 sales, newest 2026-08-19 at $6
+- **BGS 10**: 9 sales, newest 2026-12-19 at $50
+- **BGS 9.5**: 8 sales, newest 2026-12-21 at $11
+- **BGS Black Label 10**: 2 sales, newest 2024-03-21 at $53
+- **CGC Authentic**: 16 sales, newest 2026-08-29 at $5
+- **CGC Pristine 10**: 15 sales, newest 2026-12-24 at $24
 
 ## 2019 Pokémon Old Maid Japanese Psyduck
 `psyduck-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/fa292e05-8a17-4131-b9ad-0c78653a40f0/sold, https://alt.xyz/itm/0e6007fe-f456-4f03-b33d-e936b7d9a6ac/sold
@@ -136432,9 +136444,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2025-01-31 at $11
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Diancie #SV36
-`diancie-hidden-fates-holo-sv36` · checked 2026-12-26 · https://alt.xyz/itm/97dbccd6-914f-43dd-8eff-8907f275f715/sold
+`diancie-hidden-fates-holo-sv36` · checked 2026-12-26 · https://alt.xyz/itm/97dbccd6-914f-43dd-8eff-8907f275f715/sold, https://alt.xyz/itm/6d5e4d4b-6704-4830-a89f-c2808170e9a1/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-21 at $59
+- **PSA 10**: 16 sales, newest 2026-12-21 at $59
+- **PSA 9**: 15 sales, newest 2026-11-29 at $13
+- **PSA 8**: 15 sales, newest 2026-10-01 at $30
+- **PSA 7**: 2 sales, newest 2023-04-19 at $7
+- **PSA 6**: 2 sales, newest 2022-01-24 at $13
+- **CGC 10**: 16 sales, newest 2026-12-18 at $27
+- **CGC 9.5**: 2 sales, newest 2026-11-09 at $9
+- **CGC 9**: 6 sales, newest 2026-11-20 at $30
+- **CGC 8.5**: 2 sales, newest 2026-05-24 at $10
+- **BGS 10**: 2 sales, newest 2024-05-23 at $55
+- **BGS 9.5**: 8 sales, newest 2026-01-22 at $11
+- **BGS 9**: 3 sales, newest 2025-09-14 at $17
+- **CGC Pristine 10**: 6 sales, newest 2026-11-10 at $26
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Froakie #SV11
 `froakie-hidden-fates-holo-sv11` · checked 2026-12-26 · https://alt.xyz/itm/c56d8f54-a876-4d16-b2ad-41b48eae1741/sold, https://alt.xyz/itm/be5f98b7-3e8e-4f9d-aee6-31b25502c9e2/sold

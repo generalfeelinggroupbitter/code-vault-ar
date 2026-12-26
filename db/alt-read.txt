@@ -15374,3 +15374,5 @@ seviper-hidden-fates-holo-sv15 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (l
 wishiwashi-japanese-dream-league-53 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 22 grades
 rockruff-hidden-fates-holo-sv23 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 22 grades
 guzzlord-naganadel-gx-japanese-alter-genesis-66 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 23 grades
+jigglypuff-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 21 grades
+diancie-hidden-fates-holo-sv36 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 19 grades
