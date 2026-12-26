@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 659074 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 659180 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130143,9 +130143,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-27 at $31
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Jigglypuff #031
-`jigglypuff-japanese-card-game-family-card-game-31` · checked 2026-12-26 · https://alt.xyz/itm/aa73f3c6-12b4-4d49-a790-ad706b8e83d6/sold
+`jigglypuff-japanese-card-game-family-card-game-31` · checked 2026-12-26 · https://alt.xyz/itm/aa73f3c6-12b4-4d49-a790-ad706b8e83d6/sold, https://alt.xyz/itm/419bcbae-5e81-4106-b7e0-01ca17d0c0e2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $65
+- **PSA 10**: 14 sales, newest 2026-12-19 at $65
+- **PSA 9**: 2 sales, newest 2026-11-05 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-11-04 at $36
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Jynx #024
 `jynx-japanese-card-game-family-card-game-24` · checked 2026-12-26 · https://alt.xyz/itm/278675f3-da55-469c-9695-e70aad9b622e/sold
@@ -137933,9 +137935,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-03-05 at $30
 
 ## 2019 Pokémon Sun and Moon Shiny Vault Holo Kirlia #SV35
-`kirlia-holo-sv35` · checked 2026-12-26 · https://alt.xyz/itm/528a5442-06ac-40ea-92bc-23c8cbdbcdae/sold
+`kirlia-holo-sv35` · checked 2026-12-26 · https://alt.xyz/itm/528a5442-06ac-40ea-92bc-23c8cbdbcdae/sold, https://alt.xyz/itm/adf67868-5c79-494f-9ee7-186760452ca5/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $65
+- **PSA 10**: 16 sales, newest 2026-12-13 at $65
+- **PSA 9**: 16 sales, newest 2026-12-12 at $17
+- **PSA 8**: 14 sales, newest 2026-11-01 at $12
+- **PSA 7**: 3 sales, newest 2024-06-12 at $16
+- **PSA 6**: 1 sale, newest 2021-11-14 at $15
+- **CGC 10**: 13 sales, newest 2026-11-29 at $17
+- **CGC 9.5**: 3 sales, newest 2025-11-23 at $13
+- **CGC 9**: 10 sales, newest 2026-08-09 at $8
+- **BGS 9.5**: 10 sales, newest 2026-11-21 at $21
+- **BGS 8.5**: 1 sale, newest 2022-07-25 at $11
+- **CGC Pristine 10**: 8 sales, newest 2026-10-27 at $65
 
 ## 2019 Pokémon Sun and Moon Sky Legend Booster Box Purchase Campaign Victini #340SMP
 `victini-sky-legend-booster-box-purchase-campaign-340` · checked 2026-12-25 · https://alt.xyz/itm/8392cd7d-8ef6-42aa-b2ed-868968c61755/sold, https://alt.xyz/itm/570e02ca-8ffb-4987-91b0-f28aea8c1b44/sold

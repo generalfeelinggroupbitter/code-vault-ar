@@ -15330,3 +15330,5 @@ lucario-japanese-enhanced-expansion-pack-gg-end-26 | ONEREAD-DONE | 2026-12-26 |
 magneton-hidden-fates-holo-sv28 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 21 grades
 pikachu-star-unified-minds-promo-holo-sm206 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 31 grades
 flareon-japanese-tag-team-gx-all-stars-19 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 9 grades
+kirlia-holo-sv35 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 20 grades
+jigglypuff-japanese-card-game-family-card-game-31 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 8 grades
