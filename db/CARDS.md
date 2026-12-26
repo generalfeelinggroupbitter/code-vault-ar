@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 657818 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 657950 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134828,9 +134828,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-10-19 at $33
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Persian Gx #104
-`persian-gx-japanese-double-blaze-104` · checked 2026-12-26 · https://alt.xyz/itm/36f3789a-14d5-47ff-8f4c-cd5ff3854885/sold
+`persian-gx-japanese-double-blaze-104` · checked 2026-12-26 · https://alt.xyz/itm/36f3789a-14d5-47ff-8f4c-cd5ff3854885/sold, https://alt.xyz/itm/b9213e32-2371-48b8-85e2-c49540d5ba75/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $76
+- **PSA 10**: 15 sales, newest 2026-12-20 at $225
+- **PSA 9**: 12 sales, newest 2026-09-22 at $18
+- **PSA 8**: 1 sale, newest 2025-12-18 at $12
+- **CGC 10**: 16 sales, newest 2026-11-15 at $16
+- **CGC 9.5**: 1 sale, newest 2026-05-26 at $20
+- **CGC 9**: 1 sale, newest 2025-06-08 at $5
+- **CGC 8.5**: 1 sale, newest 2025-01-05 at $8
+- **CGC 4.5**: 1 sale, newest 2026-06-24 at $5
+- **CGC Pristine 10**: 5 sales, newest 2026-07-25 at $33
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Red's Challenge #107
 `reds-challenge-japanese-double-blaze-107` · checked 2026-12-25 · https://alt.xyz/itm/1988c8ba-461c-4817-b3de-0bfade3ebdbf/sold, https://alt.xyz/itm/9b663367-e3a4-4cc5-b80f-9d1759785e3b/sold
@@ -136424,9 +136432,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-03-29 at $49
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Type: Null #SV45
-`type-null-hidden-fates-sv45` · checked 2026-12-26 · https://alt.xyz/itm/a0a42bd4-26b8-4f18-9048-9fa06a47fb35/sold
+`type-null-hidden-fates-sv45` · checked 2026-12-26 · https://alt.xyz/itm/a0a42bd4-26b8-4f18-9048-9fa06a47fb35/sold, https://alt.xyz/itm/24ba3078-0f34-4209-9f91-a529b4ffbb72/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-20 at $65
+- **PSA 10**: 16 sales, newest 2026-12-20 at $65
+- **PSA 9**: 15 sales, newest 2026-12-14 at $20
+- **PSA 8**: 16 sales, newest 2026-09-25 at $15
+- **PSA 7**: 2 sales, newest 2022-02-07 at $8
+- **PSA 6**: 1 sale, newest 2022-06-19 at $6
+- **CGC 10**: 13 sales, newest 2026-08-13 at $22
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $10
+- **CGC 9**: 8 sales, newest 2026-12-08 at $16
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $7
+- **BGS 9.5**: 5 sales, newest 2022-08-06 at $17
+- **BGS 9**: 3 sales, newest 2023-03-12 at $10
+- **CGC 6**: 2 sales, newest 2025-12-07 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-07-22 at $25
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Xurkitree Gx #SV58
 `xurkitree-gx-hidden-fates-sv58` · checked 2026-12-26 · https://alt.xyz/itm/0a7433e6-d061-4606-a652-c65d10e8736f/sold, https://alt.xyz/itm/9bed9e3b-e459-420c-b603-12c1061dfb30/sold
