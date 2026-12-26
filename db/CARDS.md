@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 656327 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 656463 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134464,9 +134464,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-03-19 at $76
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Magikarp #011
-`magikarp-japanese-detective-pikachu-11` · checked 2026-12-26 · https://alt.xyz/itm/d59d4fb9-a88f-4f73-a30c-608194b4a809/sold
+`magikarp-japanese-detective-pikachu-11` · checked 2026-12-26 · https://alt.xyz/itm/d59d4fb9-a88f-4f73-a30c-608194b4a809/sold, https://alt.xyz/itm/479a73e6-9848-4b30-a158-55fd00812440/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $70
+- **PSA 10**: 16 sales, newest 2026-12-12 at $40
+- **PSA 9**: 16 sales, newest 2026-11-28 at $14
+- **PSA 8**: 1 sale, newest 2026-06-08 at $26
+- **CGC 10**: 15 sales, newest 2026-12-20 at $12
+- **CGC 9**: 5 sales, newest 2026-09-15 at $14
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $10
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $8
+- **CGC Pristine 10**: 13 sales, newest 2026-11-01 at $29
 
 ## 2019 Pokémon Sun and Moon Detective Pikachu Japanese Mewtwo #16
 `mewtwo-japanese-detective-pikachu-16` · checked 2026-12-26 · https://alt.xyz/itm/a1e85907-8b5a-4b79-a06d-acd3e170e43a/sold, https://alt.xyz/itm/2e6e3f07-171d-498f-82ba-43765590e907/sold
@@ -142315,9 +142322,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $58
 
 ## 2019 World Championship Decks English Fire Box Kaya Lichtleitner Reshiram Charizard Gx #20
-`reshiram-charizard-gx-world-championship-decks-20` · checked 2026-12-26 · https://alt.xyz/itm/1b944f6c-1008-4fb8-a91a-497555e04c45/sold
+`reshiram-charizard-gx-world-championship-decks-20` · checked 2026-12-26 · https://alt.xyz/itm/1b944f6c-1008-4fb8-a91a-497555e04c45/sold, https://alt.xyz/itm/bbeb7a01-3233-4b3d-b169-5a3ce054ffaf/sold
 
-- **CGC 10**: 2 sales, newest 2026-10-26 at $75
+- **PSA 10**: 16 sales, newest 2026-09-11 at $265
+- **PSA 9**: 8 sales, newest 2025-04-27 at $30
+- **CGC 10**: 12 sales, newest 2026-12-01 at $86
+- **CGC 9.5**: 1 sale, newest 2025-09-19 at $60
+- **CGC 9**: 12 sales, newest 2026-11-08 at $18
+- **CGC 8.5**: 12 sales, newest 2026-12-20 at $16
+- **CGC 8**: 5 sales, newest 2026-12-20 at $16
+- **CGC 7**: 1 sale, newest 2026-10-18 at $18
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-12-20 at $288
 
 ## 2019 World Championship Decks English Pikarom Judge Haruki Miyamoto Alolan Raichu Gx #54
 `alolan-raichu-gx-world-championship-decks-54` · checked 2026-12-25 · https://alt.xyz/itm/63b8953c-5b52-4cfd-84e3-89861284fb2d/sold, https://alt.xyz/itm/9f39f696-7891-469d-b460-c6a9678ef0e0/sold

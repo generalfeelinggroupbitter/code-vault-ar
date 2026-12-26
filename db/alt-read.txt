@@ -15292,3 +15292,5 @@ frogadier-hidden-fates-holo-sv12 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales 
 eevee-japanese-reverse-holo-109 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 13 grades
 dedenne-gx-2019-world-championships-deck-fire-box-57 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 6 grades
 kartana-gx-hidden-fates-sv73 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 25 grades
+magikarp-japanese-detective-pikachu-11 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 15 grades
+reshiram-charizard-gx-world-championship-decks-20 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 21 grades
