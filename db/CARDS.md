@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 656218 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 656327 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129897,9 +129897,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2023-01-29 at $35
 
 ## 2019 Pokémon 2019 World Championships Deck: Fire Box Dedenne Gx #57
-`dedenne-gx-2019-world-championships-deck-fire-box-57` · checked 2026-12-26 · https://alt.xyz/itm/c01b0aa8-83de-4de7-8a12-913a671f00fd/sold
+`dedenne-gx-2019-world-championships-deck-fire-box-57` · checked 2026-12-26 · https://alt.xyz/itm/c01b0aa8-83de-4de7-8a12-913a671f00fd/sold, https://alt.xyz/itm/8464edeb-262b-4fef-8bcd-1771ab8fbe7c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $73
+- **PSA 10**: 3 sales, newest 2026-11-03 at $255
+- **PSA 4**: 2 sales, newest 2026-11-22 at $10
 
 ## 2019 Pokémon 2019 World Championships Deck: Fire Box Jirachi #99
 `jirachi-2019-world-championships-deck-fire-box-99` · checked 2026-12-25 · https://alt.xyz/itm/652d2552-a415-448b-bbd3-6e7f5c2775c6/sold, https://alt.xyz/itm/e59e7402-9730-48c0-a9b4-ec718933540c/sold
@@ -136136,9 +136137,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-07-19 at $43
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Kartana Gx #SV73
-`kartana-gx-hidden-fates-sv73` · checked 2026-12-26 · https://alt.xyz/itm/39f9ffb4-e8f0-466d-b38a-78358bcbef74/sold
+`kartana-gx-hidden-fates-sv73` · checked 2026-12-26 · https://alt.xyz/itm/39f9ffb4-e8f0-466d-b38a-78358bcbef74/sold, https://alt.xyz/itm/9ad0197f-7e08-4d7e-bafb-849c6def6de2/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-28 at $70
+- **PSA 10**: 15 sales, newest 2026-12-20 at $82
+- **PSA 9**: 16 sales, newest 2026-12-21 at $29
+- **PSA 8**: 16 sales, newest 2026-05-30 at $14
+- **PSA 7**: 5 sales, newest 2026-05-20 at $16
+- **PSA 6**: 3 sales, newest 2022-11-06 at $13
+- **PSA 5**: 1 sale, newest 2025-02-12 at $6
+- **CGC 10**: 16 sales, newest 2026-11-15 at $19
+- **CGC 9.5**: 7 sales, newest 2026-08-20 at $17
+- **CGC 9**: 8 sales, newest 2025-11-26 at $10
+- **CGC 8.5**: 4 sales, newest 2026-12-17 at $15
+- **CGC 8**: 1 sale, newest 2026-09-13 at $6
+- **BGS 10**: 2 sales, newest 2026-05-10 at $255
+- **BGS 9.5**: 2 sales, newest 2026-06-08 at $45
+- **BGS 9**: 1 sale, newest 2022-08-14 at $12
+- **BGS 8.5**: 2 sales, newest 2023-04-23 at $6
+- **CGC Pristine 10**: 11 sales, newest 2026-11-19 at $79
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Lady #SV86
 `lady-hidden-fates-sv86` · checked 2026-12-26 · https://alt.xyz/itm/7fcefb21-97fb-4937-a0cb-88d16f112171/sold, https://alt.xyz/itm/08b800db-2a9f-437f-bf24-9acd5cb5399f/sold
