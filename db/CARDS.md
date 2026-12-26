@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 649675 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 649865 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130222,9 +130222,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-10-21 at $750
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Giratina #16
-`giratina-japanese-enhanced-expansion-pack-gg-end-16` · checked 2026-12-26 · https://alt.xyz/itm/21ffa563-fbaa-4fb2-a97e-09b06d619493/sold
+`giratina-japanese-enhanced-expansion-pack-gg-end-16` · checked 2026-12-26 · https://alt.xyz/itm/21ffa563-fbaa-4fb2-a97e-09b06d619493/sold, https://alt.xyz/itm/3b94ef35-55cc-4864-98c8-94d4af66ed4d/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $101
+- **PSA 10**: 16 sales, newest 2026-12-24 at $69
+- **PSA 9**: 15 sales, newest 2026-12-24 at $33
+- **PSA 8**: 2 sales, newest 2026-07-12 at $20
+- **PSA 6**: 1 sale, newest 2023-12-26 at $12
+- **CGC 10**: 16 sales, newest 2026-12-17 at $18
+- **CGC 9.5**: 6 sales, newest 2026-10-16 at $14
+- **CGC 9**: 5 sales, newest 2026-08-26 at $15
+- **CGC 8**: 2 sales, newest 2026-10-08 at $20
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $18
 
 ## 2019 Pokémon Enhanced Expansion Pack Gg End Japanese Holo Garchomp/Giratina Gx #032
 `garchomp-giratina-gx-japanese-enhanced-expansion-pack-gg-end-holo-32` · checked 2026-12-26 · https://alt.xyz/itm/ec4b2eb5-c86f-4238-ae11-2bb67fcf653b/sold
@@ -134964,9 +134972,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $108
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Buzzwole Gx #SV68
-`buzzwole-gx-hidden-fates-sv68` · checked 2026-12-26 · https://alt.xyz/itm/77d3a9b7-2972-4bec-a822-19e759d9b98e/sold
+`buzzwole-gx-hidden-fates-sv68` · checked 2026-12-26 · https://alt.xyz/itm/77d3a9b7-2972-4bec-a822-19e759d9b98e/sold, https://alt.xyz/itm/374edd54-ce84-4626-a3ff-2cd427fdcb21/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-19 at $91
+- **PSA 10**: 15 sales, newest 2026-12-25 at $70
+- **PSA 9**: 16 sales, newest 2026-12-08 at $70
+- **PSA 8**: 15 sales, newest 2026-12-05 at $30
+- **PSA 7**: 2 sales, newest 2022-10-10 at $21
+- **PSA 6**: 1 sale, newest 2022-04-23 at $9
+- **CGC 10**: 16 sales, newest 2026-12-04 at $50
+- **CGC 9.5**: 6 sales, newest 2026-12-25 at $27
+- **CGC 9**: 10 sales, newest 2026-05-17 at $21
+- **CGC 8.5**: 5 sales, newest 2025-11-25 at $20
+- **CGC 7**: 2 sales, newest 2026-10-06 at $19
+- **BGS 10**: 9 sales, newest 2026-05-22 at $200
+- **BGS 9.5**: 5 sales, newest 2025-05-18 at $45
+- **BGS 9**: 4 sales, newest 2026-02-08 at $10
+- **BGS 8.5**: 2 sales, newest 2023-06-11 at $11
+- **CGC 7.5**: 1 sale, newest 2025-04-21 at $17
+- **CGC Pristine 10**: 16 sales, newest 2026-11-23 at $55
+- **SGC 10**: 1 sale, newest 2023-06-20 at $11
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Charizard Gx #9
 `charizard-gx-hidden-fates-9` · checked 2026-12-25 · https://alt.xyz/itm/3018476e-cd2e-4e92-af03-98f063c94db7/sold, https://alt.xyz/itm/4e77e630-5d54-4bca-97d5-dd79a088d04c/sold
