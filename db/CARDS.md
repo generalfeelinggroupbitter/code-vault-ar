@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 651697 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 651892 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135833,9 +135833,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $60
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Swablu #SV42
-`swablu-hidden-fates-holo-sv42` · checked 2026-12-26 · https://alt.xyz/itm/9762db8a-c1aa-4ee4-a1b7-41e1433cfda1/sold
+`swablu-hidden-fates-holo-sv42` · checked 2026-12-26 · https://alt.xyz/itm/9762db8a-c1aa-4ee4-a1b7-41e1433cfda1/sold, https://alt.xyz/itm/d736902a-1e36-4fc6-ac84-fca58d15c738/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $103
+- **PSA 10**: 15 sales, newest 2026-11-29 at $52
+- **PSA 9**: 16 sales, newest 2026-12-14 at $15
+- **PSA 8**: 15 sales, newest 2025-10-11 at $4
+- **PSA 7**: 1 sale, newest 2022-08-23 at $9
+- **PSA 6**: 3 sales, newest 2023-05-05 at $3
+- **CGC 10**: 13 sales, newest 2026-11-04 at $14
+- **CGC 9.5**: 1 sale, newest 2025-08-04 at $11
+- **CGC 9**: 6 sales, newest 2026-10-30 at $12
+- **CGC 8.5**: 1 sale, newest 2024-07-17 at $7
+- **BGS 9.5**: 6 sales, newest 2026-07-05 at $14
+- **BGS 9**: 2 sales, newest 2024-12-26 at $15
+- **BGS 8.5**: 1 sale, newest 2021-11-01 at $7
+- **BGS 6.5**: 1 sale, newest 2022-10-02 at $8
+- **CGC Authentic**: 3 sales, newest 2026-11-09 at $10
+- **CGC Pristine 10**: 9 sales, newest 2026-11-13 at $28
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Xurkitree #SV14
 `xurkitree-hidden-fates-holo-sv14` · checked 2026-12-26 · https://alt.xyz/itm/8f6ef1a3-8b92-4983-ac0c-aa707fe5e185/sold
@@ -137721,9 +137735,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-21 at $76
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Jirachi #90
-`jirachi-japanese-tag-team-gx-all-stars-holo-90` · checked 2026-12-26 · https://alt.xyz/itm/5b3ef296-d345-4e00-8440-45d85134a5da/sold
+`jirachi-japanese-tag-team-gx-all-stars-holo-90` · checked 2026-12-26 · https://alt.xyz/itm/5b3ef296-d345-4e00-8440-45d85134a5da/sold, https://alt.xyz/itm/78003dde-999e-4ebe-8a85-db450c72b013/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $103
+- **PSA 10**: 15 sales, newest 2026-11-27 at $75
+- **PSA 9**: 16 sales, newest 2026-11-15 at $33
+- **PSA 8**: 1 sale, newest 2026-02-10 at $11
+- **CGC 10**: 15 sales, newest 2026-12-21 at $10
+- **CGC 9.5**: 15 sales, newest 2026-11-01 at $8
+- **CGC 9**: 16 sales, newest 2026-11-14 at $20
+- **CGC 8.5**: 4 sales, newest 2026-10-18 at $10
+- **CGC 8**: 1 sale, newest 2026-09-27 at $7
+- **BGS 10**: 2 sales, newest 2023-11-26 at $31
+- **CGC 6.5**: 1 sale, newest 2026-10-18 at $7
+- **CGC 7.5**: 3 sales, newest 2026-08-26 at $12
+- **CGC Authentic**: 1 sale, newest 2026-07-08 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $26
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Jirachi #91
 `jirachi-japanese-tag-team-gx-all-stars-holo-91` · checked 2026-12-25 · https://alt.xyz/itm/760b04b2-5a68-4bab-a8f9-48d66c88906d/sold, https://alt.xyz/itm/1a51e950-7fc1-4499-98f7-66ea9e30723e/sold

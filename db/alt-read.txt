@@ -15242,3 +15242,5 @@ lunala-gx-star-promo-sm103a | ONEREAD-DONE | 2026-12-26 | replaced 11 sales (las
 gyarados-gx-japanese-card-game-family-card-game-15 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 14 grades
 mewtwo-japanese-detective-pikachu-16 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 22 grades
 wailmer-japanese-remix-bout-19 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 8 grades
+swablu-hidden-fates-holo-sv42 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 22 grades
+jirachi-japanese-tag-team-gx-all-stars-holo-90 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 17 grades
