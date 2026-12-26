@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 658906 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 659074 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133027,11 +133027,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 4 sales, newest 2026-09-02 at $61
 
 ## 2019 Pokémon Sun and Moon Black Star Unified Minds Promo Holo Pikachu #SM206
-`pikachu-star-unified-minds-promo-holo-sm206` · checked 2026-12-26 · https://alt.xyz/itm/34691fc6-c37d-45b5-bbc6-3c420c6a3d71/sold
+`pikachu-star-unified-minds-promo-holo-sm206` · checked 2026-12-26 · https://alt.xyz/itm/34691fc6-c37d-45b5-bbc6-3c420c6a3d71/sold, https://alt.xyz/itm/ea6759ea-aaa0-4528-a45b-e65612c40c4b/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $62
-- **PSA 7**: 1 sale, newest 2026-11-15 at $61
+- **PSA 10**: 15 sales, newest 2026-12-03 at $2,171
+- **PSA 9**: 16 sales, newest 2026-12-06 at $238
+- **PSA 8**: 16 sales, newest 2026-11-30 at $62
+- **PSA 7**: 9 sales, newest 2026-11-15 at $61
+- **PSA 6**: 6 sales, newest 2026-11-05 at $40
+- **PSA 5**: 6 sales, newest 2026-12-02 at $13
+- **PSA 2**: 2 sales, newest 2026-08-02 at $24
+- **PSA 1**: 1 sale, newest 2026-08-16 at $106
+- **CGC 10**: 1 sale, newest 2023-09-17 at $29
+- **CGC 9.5**: 2 sales, newest 2025-12-06 at $17
+- **CGC 9**: 4 sales, newest 2026-08-16 at $38
+- **CGC 8.5**: 13 sales, newest 2026-08-23 at $19
+- **CGC 8**: 8 sales, newest 2026-11-01 at $19
+- **CGC 7**: 10 sales, newest 2026-09-28 at $20
+- **BGS 9.5**: 1 sale, newest 2021-12-05 at $90
 - **BGS 9**: 1 sale, newest 2026-12-23 at $67
+- **BGS 8.5**: 1 sale, newest 2026-12-14 at $53
+- **CGC 6**: 3 sales, newest 2026-09-22 at $30
+- **CGC 6.5**: 7 sales, newest 2026-11-29 at $12
+- **CGC 7.5**: 15 sales, newest 2026-12-13 at $19
+- **CGC Authentic**: 6 sales, newest 2026-11-24 at $18
+- **SGC 8.5**: 3 sales, newest 2024-06-17 at $15
 
 ## 2019 Pokémon Sun and Moon Black Star Unified Minds Single Pack Blisters Holo Pikachu #SM206
 `pikachu-star-unified-minds-single-pack-blisters-holo-sm206` · checked 2026-12-25 · https://alt.xyz/itm/34691fc6-c37d-45b5-bbc6-3c420c6a3d71/sold, https://alt.xyz/itm/99b2b737-51fe-467e-b7a7-339a40aae9d9/sold
@@ -138384,9 +138403,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2022-06-30 at $359
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Flareon #19
-`flareon-japanese-tag-team-gx-all-stars-19` · checked 2026-12-26 · https://alt.xyz/itm/d8100813-ace5-4615-ac3e-2049939f9074/sold, https://alt.xyz/itm/3619a7e6-718e-4bb6-8861-2db7507c49d8/sold
+`flareon-japanese-tag-team-gx-all-stars-19` · checked 2026-12-26 · https://alt.xyz/itm/d8100813-ace5-4615-ac3e-2049939f9074/sold, https://alt.xyz/itm/3619a7e6-718e-4bb6-8861-2db7507c49d8/sold, https://alt.xyz/itm/7fe915d2-140f-4ae5-8e81-03365493f831/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $66
+- **CGC 10**: 8 sales, newest 2026-12-15 at $12
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $8
+- **CGC 9**: 4 sales, newest 2026-11-08 at $7
+- **CGC 8.5**: 1 sale, newest 2026-06-29 at $9
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $9
+- **CGC Pristine 10**: 12 sales, newest 2026-11-20 at $19
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Garchomp/Giratina Gx #099
 `garchomp-giratina-gx-japanese-tag-team-all-stars-99` · checked 2026-12-26 · https://alt.xyz/itm/31a56c4b-1ccd-4cb3-88b0-1f2570e8c6d3/sold, https://alt.xyz/itm/528a1c62-a487-4a79-9309-3eccaaf51d18/sold
