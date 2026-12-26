@@ -15246,3 +15246,5 @@ swablu-hidden-fates-holo-sv42 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (la
 jirachi-japanese-tag-team-gx-all-stars-holo-90 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 17 grades
 turtonator-gx-hidden-fates-sv52 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 23 grades
 zorua-hidden-fates-holo-sv25 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 19 grades
+mewtwo-japanese-double-blaze-holo-36 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 17 grades
+zapdos-chinese-dreams-come-true-collection-holo-63 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 8 grades

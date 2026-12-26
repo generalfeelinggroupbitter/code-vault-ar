@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 652075 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 652172 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130171,10 +130171,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-01 at $210
 
 ## 2019 Pokémon Chinese Sun & Moon Dreams Come True Collection Ac2b-Set B-Incorrect Holo Zapdos #63
-`zapdos-chinese-dreams-come-true-collection-holo-63` · checked 2026-12-26 · https://alt.xyz/itm/e4002b67-9409-453c-bedb-9d97e1cff4d5/sold
+`zapdos-chinese-dreams-come-true-collection-holo-63` · checked 2026-12-26 · https://alt.xyz/itm/e4002b67-9409-453c-bedb-9d97e1cff4d5/sold, https://alt.xyz/itm/4d7cd102-bdb1-4f14-9328-c49ff0c2917c/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-30 at $100
+- **PSA 10**: 1 sale, newest 2025-01-26 at $32
+- **CGC 10**: 3 sales, newest 2026-10-30 at $100
 - **CGC 9**: 1 sale, newest 2026-10-30 at $85
+- **CGC 8**: 1 sale, newest 2024-09-01 at $36
 
 ## 2019 Pokémon Cosmic Eclipse Secret Rare Braixen Gx/Charizard #251
 `braixen-gx-charizard-cosmic-eclipse-251` · checked 2026-12-25 · https://alt.xyz/itm/45c94a75-9988-4c17-a754-c9e567e88f8a/sold, https://alt.xyz/itm/669e8a63-dad6-491b-bf72-48228bd418c2/sold
@@ -134588,9 +134590,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $100
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Mewtwo #36
-`mewtwo-japanese-double-blaze-holo-36` · checked 2026-12-26 · https://alt.xyz/itm/21beebe2-0d25-4ca7-a11f-e2143de2efc1/sold
+`mewtwo-japanese-double-blaze-holo-36` · checked 2026-12-26 · https://alt.xyz/itm/21beebe2-0d25-4ca7-a11f-e2143de2efc1/sold, https://alt.xyz/itm/62b3a440-7f79-4dc8-af00-b760aad91b57/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $100
+- **PSA 10**: 16 sales, newest 2026-12-23 at $57
+- **PSA 9**: 15 sales, newest 2026-11-26 at $18
+- **PSA 8**: 1 sale, newest 2026-11-05 at $14
+- **PSA 7**: 1 sale, newest 2026-01-24 at $6
+- **PSA 5**: 1 sale, newest 2023-11-19 at $7
+- **CGC 10**: 16 sales, newest 2026-12-13 at $11
+- **CGC 9.5**: 3 sales, newest 2026-10-19 at $25
+- **CGC 9**: 15 sales, newest 2026-11-09 at $14
+- **CGC 8.5**: 3 sales, newest 2026-06-28 at $10
+- **CGC 8**: 2 sales, newest 2026-11-08 at $11
+- **BGS 9.5**: 3 sales, newest 2024-06-21 at $6
+- **CGC Authentic**: 3 sales, newest 2026-03-30 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-15 at $13
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Holo Snorlax #076
 `snorlax-japanese-double-blaze-holo-76` · checked 2026-12-25 · https://alt.xyz/itm/3ca50c32-356b-4692-b56c-91bb9bb400ec/sold, https://alt.xyz/itm/5e76a684-9de1-41f0-b457-86b998162284/sold
