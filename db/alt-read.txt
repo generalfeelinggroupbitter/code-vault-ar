@@ -15212,3 +15212,5 @@ snorlax-japanese-card-game-family-card-game-38 | ONEREAD-DONE | 2026-12-26 | rep
 naganadel-gx-hidden-fates-sv63 | ONEREAD-DONE | 2026-12-26 | replaced 14 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 23 grades
 venusaur-snivy-gx-japanese-remix-bout-65 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 16 grades
 articuno-moltres-zapdos-gx-japanese-sky-legend-35 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 27 grades
+xurkitree-gx-hidden-fates-sv58 | ONEREAD-DONE | 2026-12-26 | replaced 9 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 24 grades
+deoxys-espeon-gx-japanese-tag-team-starter-set-1 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 196 from Alt; pop 31 grades

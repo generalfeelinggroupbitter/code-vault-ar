@@ -4347,3 +4347,5 @@ charmeleon-hidden-fates-holo-sv7 | BGS 9 | $1 | 2025-08-24 | Alt-reported eBay (
 rayquaza-v-japanese-sword-shield-promo-210 | PSA 9 | $5 | 2024-09-11 | Alt-reported eBay (auction) | grade median $21 | OPEN
 raichu-gx-hidden-fates-20 | BGS 9 | $3 | 2025-03-02 | Alt-reported eBay (auction) | grade median $16 | OPEN
 raichu-gx-hidden-fates-20 | CGC 8.5 | $1 | 2025-02-24 | Alt-reported eBay (auction) | grade median $12 | OPEN
+xurkitree-gx-hidden-fates-sv58 | CGC 9 | $1 | 2025-10-30 | Alt-reported eBay (auction) | grade median $12 | OPEN
+xurkitree-gx-hidden-fates-sv58 | PSA 8 | $1 | 2024-01-21 | Alt-reported eBay (auction) | grade median $14 | OPEN

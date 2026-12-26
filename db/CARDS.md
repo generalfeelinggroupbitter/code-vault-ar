@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 649191 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 649453 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135705,9 +135705,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-20 at $65
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Xurkitree Gx #SV58
-`xurkitree-gx-hidden-fates-sv58` · checked 2026-12-26 · https://alt.xyz/itm/0a7433e6-d061-4606-a652-c65d10e8736f/sold
+`xurkitree-gx-hidden-fates-sv58` · checked 2026-12-26 · https://alt.xyz/itm/0a7433e6-d061-4606-a652-c65d10e8736f/sold, https://alt.xyz/itm/9bed9e3b-e459-420c-b603-12c1061dfb30/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-29 at $81
+- **PSA 10**: 15 sales, newest 2026-12-20 at $124
+- **PSA 9**: 16 sales, newest 2026-12-03 at $15
+- **PSA 8**: 16 sales, newest 2026-05-13 at $17
+- **PSA 7**: 1 sale, newest 2023-09-08 at $12
+- **PSA 5**: 1 sale, newest 2022-07-07 at $9
+- **CGC 10**: 15 sales, newest 2026-11-15 at $20
+- **CGC 9.5**: 1 sale, newest 2024-10-31 at $8
+- **CGC 9**: 10 sales, newest 2026-09-13 at $12
+- **CGC 7**: 1 sale, newest 2025-10-12 at $11
+- **BGS 10**: 1 sale, newest 2022-08-26 at $77
+- **BGS 9.5**: 4 sales, newest 2026-02-08 at $27
+- **BGS 9**: 1 sale, newest 2023-08-20 at $18
+- **BGS 8.5**: 1 sale, newest 2025-07-16 at $14
+- **BGS 8**: 2 sales, newest 2023-08-31 at $10
+- **CGC Pristine 10**: 6 sales, newest 2026-10-22 at $100
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Starmie Gx #14
 `starmie-gx-hidden-fates-14` · checked 2026-12-26 · https://alt.xyz/itm/e2bc7757-005a-487f-8621-28075297eaf9/sold
@@ -140655,9 +140669,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-10-11 at $169
 
 ## 2019 Pokémon Tag Team Gx Starter Set Japanese Deoxys/Espeon Gx #001
-`deoxys-espeon-gx-japanese-tag-team-starter-set-1` · checked 2026-12-26 · https://alt.xyz/itm/8c4bd5ba-8bd7-4c7e-98bf-c93efa46de2c/sold
+`deoxys-espeon-gx-japanese-tag-team-starter-set-1` · checked 2026-12-26 · https://alt.xyz/itm/8c4bd5ba-8bd7-4c7e-98bf-c93efa46de2c/sold, https://alt.xyz/itm/893609f9-1238-47a9-b200-eb870268bafd/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $85
+- **PSA 10**: 15 sales, newest 2026-12-23 at $85
+- **PSA 9**: 16 sales, newest 2026-12-17 at $38
+- **PSA 8**: 14 sales, newest 2026-12-06 at $27
+- **PSA 7**: 9 sales, newest 2026-12-19 at $14
+- **PSA 6**: 3 sales, newest 2026-03-28 at $16
+- **PSA 5**: 4 sales, newest 2025-10-14 at $20
+- **PSA 1**: 1 sale, newest 2025-02-28 at $42
+- **CGC 10**: 16 sales, newest 2026-12-20 at $17
+- **CGC 9.5**: 16 sales, newest 2026-11-24 at $15
+- **CGC 9**: 15 sales, newest 2026-12-15 at $17
+- **CGC 8.5**: 15 sales, newest 2026-12-21 at $8
+- **CGC 8**: 16 sales, newest 2026-11-04 at $19
+- **CGC 7**: 9 sales, newest 2026-09-12 at $22
+- **BGS 10**: 4 sales, newest 2026-03-29 at $58
+- **BGS 9.5**: 2 sales, newest 2026-12-22 at $85
+- **BGS 9**: 2 sales, newest 2026-09-06 at $70
+- **CGC 5**: 1 sale, newest 2026-05-02 at $8
+- **CGC 5.5**: 1 sale, newest 2026-08-17 at $6
+- **CGC 6**: 6 sales, newest 2026-10-08 at $6
+- **CGC 6.5**: 1 sale, newest 2026-01-03 at $45
+- **CGC 7.5**: 10 sales, newest 2026-09-14 at $20
+- **CGC Authentic**: 5 sales, newest 2026-10-17 at $13
+- **CGC Pristine 10**: 15 sales, newest 2026-12-17 at $40
 
 ## 2019 Pokémon Tag Team Gx Tag All Stars Japanese Darkrai/Umbreon Gx #215
 `darkrai-umbreon-gx-japanese-tag-team-tag-all-stars-215` · checked 2026-12-26 · https://alt.xyz/itm/e8ecad90-c77f-48ab-84d0-4bbfc05599eb/sold, https://alt.xyz/itm/b99305ee-a9dd-4d78-a040-536e53378687/sold
