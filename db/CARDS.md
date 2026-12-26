@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 649004 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 649191 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136838,9 +136838,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-08 at $249
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Venusaur/Snivy Gx #65
-`venusaur-snivy-gx-japanese-remix-bout-65` · checked 2026-12-26 · https://alt.xyz/itm/76f27ac5-b574-479e-b849-afa0bf40e496/sold
+`venusaur-snivy-gx-japanese-remix-bout-65` · checked 2026-12-26 · https://alt.xyz/itm/76f27ac5-b574-479e-b849-afa0bf40e496/sold, https://alt.xyz/itm/70979706-4ee2-42d0-a8de-871e0f7acefa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $125
+- **PSA 10**: 13 sales, newest 2026-11-30 at $125
+- **PSA 9**: 16 sales, newest 2026-05-09 at $32
+- **PSA 8**: 2 sales, newest 2026-04-24 at $28
+- **CGC 10**: 15 sales, newest 2026-11-10 at $24
+- **CGC 9.5**: 1 sale, newest 2026-05-20 at $25
+- **CGC 9**: 2 sales, newest 2026-05-01 at $22
+- **CGC 8.5**: 1 sale, newest 2026-02-28 at $27
+- **BGS 9.5**: 1 sale, newest 2023-12-16 at $28
+- **BGS 9**: 2 sales, newest 2024-02-21 at $11
+- **CGC Pristine 10**: 14 sales, newest 2026-12-13 at $48
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Victini #12
 `victini-japanese-remix-bout-12` · checked 2026-12-25 · https://alt.xyz/itm/0fb22bb3-76f7-4dc4-bc61-a0b2970b76de/sold, https://alt.xyz/itm/19062227-2c82-4281-8e38-ec8a82cfbb6f/sold
@@ -136899,9 +136908,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-17 at $455
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Articuno/Moltres/Zapdos Gx #035
-`articuno-moltres-zapdos-gx-japanese-sky-legend-35` · checked 2026-12-26 · https://alt.xyz/itm/4e3d2833-45b3-434e-9f7c-c3322be55164/sold
+`articuno-moltres-zapdos-gx-japanese-sky-legend-35` · checked 2026-12-26 · https://alt.xyz/itm/4e3d2833-45b3-434e-9f7c-c3322be55164/sold, https://alt.xyz/itm/2f14be57-92ca-478e-ace8-dab5d577c9ca/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-23 at $89
+- **PSA 10**: 14 sales, newest 2026-12-23 at $89
+- **PSA 9**: 16 sales, newest 2026-12-12 at $45
+- **PSA 8**: 5 sales, newest 2026-09-30 at $30
+- **PSA 7**: 4 sales, newest 2026-12-14 at $8
+- **PSA 6**: 2 sales, newest 2026-09-22 at $17
+- **CGC 10**: 16 sales, newest 2026-12-21 at $50
+- **CGC 9.5**: 12 sales, newest 2026-09-13 at $48
+- **CGC 9**: 16 sales, newest 2026-12-13 at $8
+- **CGC 8.5**: 12 sales, newest 2026-12-21 at $19
+- **CGC 8**: 4 sales, newest 2026-10-06 at $28
+- **CGC 7**: 1 sale, newest 2026-05-31 at $23
+- **BGS 10**: 3 sales, newest 2026-04-17 at $99
+- **BGS 9.5**: 6 sales, newest 2026-07-05 at $68
+- **CGC 5.5**: 2 sales, newest 2026-10-04 at $11
+- **CGC 7.5**: 3 sales, newest 2026-12-19 at $12
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $23
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $53
+- **PSA Authentic**: 3 sales, newest 2023-08-14 at $305
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Articuno/Moltres/Zapdos Gx #59
 `articuno-moltres-zapdos-gx-japanese-sky-legend-59` · checked 2026-12-25 · https://alt.xyz/itm/2114df3a-df3f-4f21-ba17-3843b66e1856/sold, https://alt.xyz/itm/92624f80-3c07-4b3e-81a0-f2c7f5819bdf/sold

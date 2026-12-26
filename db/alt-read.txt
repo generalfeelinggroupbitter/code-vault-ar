@@ -15210,3 +15210,5 @@ snorlax-vmax-japanese-sword-shield-46 | ONEREAD-DONE | 2026-12-26 | replaced 17 
 rayquaza-gx-japanese-tag-team-all-stars-100 | ONEREAD-DONE | 2026-12-26 | replaced 14 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 25 grades
 snorlax-japanese-card-game-family-card-game-38 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 14 grades
 naganadel-gx-hidden-fates-sv63 | ONEREAD-DONE | 2026-12-26 | replaced 14 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 23 grades
+venusaur-snivy-gx-japanese-remix-bout-65 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 16 grades
+articuno-moltres-zapdos-gx-japanese-sky-legend-35 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 27 grades
