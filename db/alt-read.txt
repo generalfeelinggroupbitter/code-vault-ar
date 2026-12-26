@@ -15238,3 +15238,5 @@ koffing-japanese-dream-league-56 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales 
 bellelba-brycen-man-japanese-tag-team-gx-all-stars-194 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 18 grades
 decidueye-gx-hidden-fates-sv47 | ONEREAD-DONE | 2026-12-26 | replaced 8 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 24 grades
 pikachu-japanese-dream-league-16 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 23 grades
+lunala-gx-star-promo-sm103a | ONEREAD-DONE | 2026-12-26 | replaced 11 sales (last 12 months + Alt's span per grade) with 125 from Alt; pop 27 grades
+gyarados-gx-japanese-card-game-family-card-game-15 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 14 grades

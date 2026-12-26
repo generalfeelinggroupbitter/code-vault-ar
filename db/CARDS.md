@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 651427 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 651581 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130060,9 +130060,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-09-27 at $12
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Gyarados Gx #015
-`gyarados-gx-japanese-card-game-family-card-game-15` · checked 2026-12-26 · https://alt.xyz/itm/edfb764d-b22e-4e99-a3e2-bd55af4bf402/sold
+`gyarados-gx-japanese-card-game-family-card-game-15` · checked 2026-12-26 · https://alt.xyz/itm/edfb764d-b22e-4e99-a3e2-bd55af4bf402/sold, https://alt.xyz/itm/3547f5f1-409a-45ad-b5c8-a7b414d55b20/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-24 at $86
+- **PSA 10**: 16 sales, newest 2026-12-25 at $89
+- **PSA 9**: 5 sales, newest 2026-05-30 at $58
+- **PSA 8**: 1 sale, newest 2024-12-15 at $6
+- **CGC 10**: 8 sales, newest 2026-09-13 at $18
+- **CGC 9.5**: 1 sale, newest 2024-09-26 at $14
+- **CGC 9**: 6 sales, newest 2026-06-07 at $12
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-09-27 at $31
 
 ## 2019 Pokémon Card Game Sun and Moon Family Pokémon Card Game Japanese Jigglypuff #031
 `jigglypuff-japanese-card-game-family-card-game-31` · checked 2026-12-26 · https://alt.xyz/itm/aa73f3c6-12b4-4d49-a790-ad706b8e83d6/sold
@@ -132717,9 +132724,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-31 at $76
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Hidden Fates Ultra Premium Collection Lunala Gx #SM103a
-`lunala-gx-star-promo-sm103a` · checked 2026-12-26 · https://alt.xyz/itm/9e3bcc4f-bca7-44bf-84b7-b1d3449a81da/sold
+`lunala-gx-star-promo-sm103a` · checked 2026-12-26 · https://alt.xyz/itm/9e3bcc4f-bca7-44bf-84b7-b1d3449a81da/sold, https://alt.xyz/itm/7dca601c-e9dd-453a-97b3-1a4d38fdbc32/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-24 at $89
+- **PSA 10**: 16 sales, newest 2026-12-24 at $89
+- **PSA 9**: 15 sales, newest 2026-11-23 at $27
+- **PSA 8**: 15 sales, newest 2026-11-08 at $24
+- **PSA 7**: 2 sales, newest 2021-09-21 at $23
+- **PSA 6**: 3 sales, newest 2026-07-30 at $15
+- **CGC 10**: 15 sales, newest 2026-12-20 at $23
+- **CGC 9.5**: 9 sales, newest 2026-12-07 at $15
+- **CGC 9**: 10 sales, newest 2026-10-11 at $11
+- **CGC 8.5**: 5 sales, newest 2026-07-23 at $10
+- **CGC 8**: 3 sales, newest 2026-11-16 at $17
+- **CGC 7**: 1 sale, newest 2026-04-20 at $11
+- **BGS 10**: 3 sales, newest 2021-11-15 at $100
+- **BGS 9.5**: 4 sales, newest 2023-12-15 at $18
+- **BGS 9**: 2 sales, newest 2024-03-10 at $16
+- **BGS 8.5**: 1 sale, newest 2022-02-28 at $4
+- **BGS Black Label 10**: 1 sale, newest 2022-04-23 at $900
+- **CGC 5.5**: 2 sales, newest 2026-10-04 at $17
+- **CGC 7.5**: 5 sales, newest 2026-11-08 at $11
+- **CGC Pristine 10**: 13 sales, newest 2026-09-06 at $54
 
 ## 2019 Pokémon Sun and Moon Black Star Promos Holo Detective Pikachu #SM194
 `detective-pikachu-star-promo-holo-sm194` · checked 2026-12-25 · https://alt.xyz/itm/a9769fb4-1292-4632-8dfb-77b3c33729eb/sold, https://alt.xyz/itm/3494cb38-4e8e-4018-8afa-cd6c46df8108/sold
