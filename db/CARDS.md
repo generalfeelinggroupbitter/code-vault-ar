@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 653650 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 653845 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -130620,9 +130620,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $60
 
 ## 2019 Pokémon Hidden Fates Holo Voltorb #SV13
-`voltorb-hidden-fates-holo-sv13` · checked 2026-12-26 · https://alt.xyz/itm/c915164d-884e-442d-ace9-62f053ae185a/sold
+`voltorb-hidden-fates-holo-sv13` · checked 2026-12-26 · https://alt.xyz/itm/c915164d-884e-442d-ace9-62f053ae185a/sold, https://alt.xyz/itm/5d742a5a-2195-4af3-8d86-fdfa1a0c1c61/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $90
+- **PSA 10**: 16 sales, newest 2026-12-24 at $46
+- **PSA 9**: 16 sales, newest 2026-12-04 at $74
+- **PSA 8**: 16 sales, newest 2026-08-25 at $25
+- **PSA 5**: 1 sale, newest 2022-03-21 at $5
+- **CGC 10**: 15 sales, newest 2026-11-24 at $24
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $12
+- **CGC 9**: 11 sales, newest 2026-10-04 at $16
+- **CGC 8.5**: 1 sale, newest 2026-03-18 at $16
+- **BGS 9.5**: 9 sales, newest 2025-09-27 at $17
+- **BGS 9**: 3 sales, newest 2024-10-27 at $10
+- **CGC Pristine 10**: 8 sales, newest 2026-11-24 at $39
 
 ## 2019 Pokémon Hidden Fates Leafeon GX #SV46/SV94 Shiny Vault Holo
 `leafeon-gx-hidden-fates-shiny-vault-sv46` · checked 2026-12-16 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/41470d61-bdc9-4582-b0be-01812a40086b/sold
@@ -135393,9 +135403,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-27 at $54
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Sudowoodo #SV20
-`sudowoodo-hidden-fates-holo-sv20` · checked 2026-12-26 · https://alt.xyz/itm/838ae3b1-dc6c-456d-818b-2ea803289a2f/sold
+`sudowoodo-hidden-fates-holo-sv20` · checked 2026-12-26 · https://alt.xyz/itm/838ae3b1-dc6c-456d-818b-2ea803289a2f/sold, https://alt.xyz/itm/dc7c3af2-3e9e-4004-9dcc-40372c24252a/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $80
+- **PSA 10**: 16 sales, newest 2026-12-21 at $63
+- **PSA 9**: 15 sales, newest 2026-11-24 at $16
+- **PSA 8**: 15 sales, newest 2026-08-09 at $12
+- **CGC 10**: 16 sales, newest 2026-10-13 at $38
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $11
+- **CGC 9**: 11 sales, newest 2026-10-04 at $13
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $10
+- **BGS 10**: 1 sale, newest 2022-07-31 at $31
+- **BGS 9.5**: 3 sales, newest 2026-05-07 at $25
+- **BGS 9**: 6 sales, newest 2025-03-16 at $11
+- **BGS 8.5**: 1 sale, newest 2022-07-25 at $11
+- **BGS Authentic**: 1 sale, newest 2024-09-08 at $11
+- **CGC 7.5**: 1 sale, newest 2025-03-24 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-11-20 at $76
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Holo Vaporeon #18
 `vaporeon-hidden-fates-holo-18` · checked 2026-12-25 · https://alt.xyz/itm/8997e54b-f304-4670-80b3-85eb49d1407f/sold, https://alt.xyz/itm/b34d0ffa-e86a-4a32-b78a-78d95d561105/sold
