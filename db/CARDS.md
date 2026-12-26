@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 655135 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 655284 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136914,9 +136914,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $37
 
 ## 2019 Pokémon Sun and Moon Night Unison Japanese Pikachu #14
-`pikachu-japanese-night-unison-14` · checked 2026-12-26 · https://alt.xyz/itm/1cf2e823-d9bc-4685-9da7-203084754944/sold
+`pikachu-japanese-night-unison-14` · checked 2026-12-26 · https://alt.xyz/itm/1cf2e823-d9bc-4685-9da7-203084754944/sold, https://alt.xyz/itm/b7c3aabf-f3b2-4bfe-8ecd-07d310acd114/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-26 at $79
+- **PSA 10**: 16 sales, newest 2026-12-10 at $68
+- **PSA 9**: 15 sales, newest 2026-12-10 at $25
+- **PSA 8**: 10 sales, newest 2026-11-28 at $15
+- **PSA 7**: 1 sale, newest 2024-07-27 at $6
+- **PSA 6**: 3 sales, newest 2023-06-26 at $15
+- **CGC 10**: 16 sales, newest 2026-12-13 at $12
+- **CGC 9.5**: 4 sales, newest 2026-09-26 at $24
+- **CGC 9**: 13 sales, newest 2026-11-22 at $6
+- **CGC 8.5**: 6 sales, newest 2026-12-15 at $6
+- **BGS 9.5**: 1 sale, newest 2026-05-02 at $24
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $31
 
 ## 2019 Pokémon Sun and Moon Pokémon Japan Championships 2019 8 Play Point Prize Glaceon Gx #269SMP
 `glaceon-gx-japan-championships-2019-8-play-point-prize-269` · checked 2026-12-25 · https://alt.xyz/itm/69a01e31-47ba-4ec5-b852-02f73872290e/sold, https://alt.xyz/itm/a754ecda-4dd0-45e6-a4e9-df9af77622da/sold
@@ -141962,9 +141972,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-01-08 at $225
 
 ## 2019 Pokémon XY Sword and Shield Start Battle Prize Promo Japanese Eevee Vmax #101SP
-`eevee-vmax-japanese-sword-shield-start-battle-prize-promo-101` · checked 2026-12-26 · https://alt.xyz/itm/06c65bcc-31fe-46d0-a552-446e60e3f3eb/sold
+`eevee-vmax-japanese-sword-shield-start-battle-prize-promo-101` · checked 2026-12-26 · https://alt.xyz/itm/06c65bcc-31fe-46d0-a552-446e60e3f3eb/sold, https://alt.xyz/itm/020fbd11-b08d-42be-a58b-937ce32bc21d/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $79
+- **PSA 10**: 15 sales, newest 2026-12-06 at $79
+- **PSA 9**: 16 sales, newest 2026-10-31 at $33
+- **PSA 8**: 3 sales, newest 2023-02-18 at $19
+- **PSA 7**: 2 sales, newest 2024-09-21 at $6
+- **CGC 10**: 8 sales, newest 2026-11-10 at $35
+- **CGC 9**: 1 sale, newest 2025-02-07 at $19
+- **CGC 8.5**: 1 sale, newest 2025-07-07 at $8
+- **BGS 10**: 1 sale, newest 2023-09-18 at $28
+- **CGC Pristine 10**: 10 sales, newest 2026-10-04 at $40
+- **PSA Authentic**: 1 sale, newest 2026-10-22 at $100
 
 ## 2019 Star Pokémon Sword and Shield Black Champion's Path Special Pin Collection Promos Coalossal #SWSH054
 `coalossal-star-promo-swsh054` · checked 2026-12-25 · https://alt.xyz/itm/f71914f1-c593-4925-b3e3-64d3f654d70a/sold, https://alt.xyz/itm/520ff549-1cd3-44fe-8c19-a6717d642de9/sold

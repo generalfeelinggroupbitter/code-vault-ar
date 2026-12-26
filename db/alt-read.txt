@@ -15278,3 +15278,5 @@ meowth-v-sword-shield-promo-swsh004 | ONEREAD-DONE | 2026-12-26 | replaced 2 sal
 blues-tactics-japanese-miracle-twin-106 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 22 grades
 gengar-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 18 sales (last 12 months + Alt's span per grade) with 161 from Alt; pop 23 grades
 espeon-japanese-sword-shield-promo-179 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 18 grades
+pikachu-japanese-night-unison-14 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 15 grades
+eevee-vmax-japanese-sword-shield-start-battle-prize-promo-101 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
