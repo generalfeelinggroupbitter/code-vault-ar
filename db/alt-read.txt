@@ -15196,3 +15196,5 @@ brooklet-hill-hidden-fates-sv88 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (
 mewtwo-gx-japanese-detective-pikachu-17 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 17 grades
 power-plant-cosmic-eclipse-269 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 17 grades
 latios-gx-japanese-miracle-twin-99 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 18 grades
+charmeleon-hidden-fates-holo-sv7 | ONEREAD-DONE | 2026-12-26 | replaced 16 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 26 grades
+vileplume-gx-japanese-dream-league-62 | ONEREAD-DONE | 2026-12-26 | replaced 11 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 24 grades

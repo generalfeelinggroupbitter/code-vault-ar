@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 647546 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 647773 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134737,10 +134737,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $60
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Vileplume Gx #062
-`vileplume-gx-japanese-dream-league-62` · checked 2026-12-26 · https://alt.xyz/itm/fa35484a-76cd-4257-b181-9ee64f07e65f/sold
+`vileplume-gx-japanese-dream-league-62` · checked 2026-12-26 · https://alt.xyz/itm/fa35484a-76cd-4257-b181-9ee64f07e65f/sold, https://alt.xyz/itm/d02aaaf7-ef33-4358-83a0-c66c9fa7bfca/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-03 at $130
-- **BGS 10**: 1 sale, newest 2026-11-29 at $120
+- **PSA 10**: 15 sales, newest 2026-12-21 at $64
+- **PSA 9**: 16 sales, newest 2026-12-12 at $52
+- **PSA 8**: 9 sales, newest 2026-07-08 at $46
+- **PSA 7**: 1 sale, newest 2023-02-21 at $29
+- **PSA 6**: 1 sale, newest 2025-06-25 at $16
+- **PSA 5**: 1 sale, newest 2025-08-09 at $27
+- **CGC 10**: 15 sales, newest 2026-11-09 at $64
+- **CGC 9.5**: 1 sale, newest 2025-11-25 at $50
+- **CGC 9**: 3 sales, newest 2026-12-08 at $39
+- **BGS 10**: 10 sales, newest 2026-11-29 at $120
+- **BGS 9.5**: 4 sales, newest 2025-06-26 at $60
+- **BGS 9**: 1 sale, newest 2025-11-30 at $51
+- **BGS Black Label 10**: 1 sale, newest 2024-03-15 at $683
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $85
 
 ## 2019 Pokémon Sun and Moon Enhanced Expansion Pack Gg End Japanese Tag Team Alolan Raichu Gx/Raichu #57
 `alolan-raichu-gx-raichu-japanese-enhanced-expansion-pack-gg-end-57` · checked 2026-12-25 · https://alt.xyz/itm/1efc9b3f-d0fa-4d4f-91b0-a43eb7806cd8/sold, https://alt.xyz/itm/c511fcb4-8900-4008-819f-a43742050c07/sold
@@ -135442,9 +135454,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-26 at $66
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Charmeleon #SV7
-`charmeleon-hidden-fates-holo-sv7` · checked 2026-12-26 · https://alt.xyz/itm/3961a988-a1f2-41d3-8b61-ca98710ee265/sold
+`charmeleon-hidden-fates-holo-sv7` · checked 2026-12-26 · https://alt.xyz/itm/3961a988-a1f2-41d3-8b61-ca98710ee265/sold, https://alt.xyz/itm/8397f810-1c56-4e6f-a562-f7e5d2a93dc5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $80
+- **PSA 10**: 16 sales, newest 2026-12-25 at $128
+- **PSA 9**: 15 sales, newest 2026-12-24 at $36
+- **PSA 8**: 15 sales, newest 2026-10-31 at $17
+- **PSA 7**: 9 sales, newest 2026-11-11 at $12
+- **PSA 6**: 2 sales, newest 2023-08-06 at $15
+- **PSA 5**: 2 sales, newest 2025-07-08 at $8
+- **CGC 10**: 16 sales, newest 2026-10-18 at $36
+- **CGC 9.5**: 4 sales, newest 2026-07-30 at $17
+- **CGC 9**: 15 sales, newest 2026-12-20 at $11
+- **CGC 8.5**: 2 sales, newest 2026-06-11 at $40
+- **BGS 10**: 4 sales, newest 2026-06-18 at $150
+- **BGS 9.5**: 14 sales, newest 2026-06-01 at $44
+- **BGS 9**: 16 sales, newest 2025-10-30 at $21
+- **BGS 8.5**: 5 sales, newest 2024-01-21 at $18
+- **BGS 7.5**: 1 sale, newest 2023-10-21 at $8
+- **CGC Authentic**: 1 sale, newest 2025-05-24 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-11-21 at $40
+- **SGC 10**: 4 sales, newest 2025-01-27 at $24
+- **SGC 9.5**: 3 sales, newest 2025-01-31 at $11
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Diancie #SV36
 `diancie-hidden-fates-holo-sv36` · checked 2026-12-26 · https://alt.xyz/itm/97dbccd6-914f-43dd-8eff-8907f275f715/sold
