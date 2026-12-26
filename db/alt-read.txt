@@ -15286,3 +15286,5 @@ machamp-marshadow-gx-japanese-double-blaze-42 | ONEREAD-DONE | 2026-12-26 | repl
 james-jessie-japanese-sky-legend-holo-48 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 17 grades
 silvally-gx-japanese-dream-league-65 | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 19 grades
 altaria-hidden-fates-holo-sv37 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 22 grades
+mega-sableye-tyranitar-gx-japanese-miracle-twin-54 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 27 grades
+blastoise-japanese-tag-team-gx-all-stars-holo-31 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
