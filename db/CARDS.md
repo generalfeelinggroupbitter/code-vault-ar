@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 660032 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 660140 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -133614,10 +133614,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-05-02 at $24
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Eevee #167
-`eevee-cosmic-eclipse-reverse-holo-167` · checked 2026-12-26 · https://alt.xyz/itm/352c931a-b9fd-4093-8dc1-fabd6b9671b5/sold
+`eevee-cosmic-eclipse-reverse-holo-167` · checked 2026-12-26 · https://alt.xyz/itm/352c931a-b9fd-4093-8dc1-fabd6b9671b5/sold, https://alt.xyz/itm/29b0b045-38d3-406b-b526-d42200be5c1b/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-27 at $60
-- **PSA 8**: 1 sale, newest 2026-12-13 at $68
+- **PSA 10**: 5 sales, newest 2024-01-04 at $31
+- **PSA 9**: 14 sales, newest 2026-12-02 at $20
+- **PSA 8**: 3 sales, newest 2026-12-13 at $68
+- **CGC 10**: 2 sales, newest 2026-05-17 at $40
+- **CGC 9.5**: 2 sales, newest 2026-09-06 at $8
+- **CGC 9**: 4 sales, newest 2026-11-24 at $10
+- **CGC Authentic**: 2 sales, newest 2026-07-19 at $7
 
 ## 2019 Pokémon Sun and Moon Cosmic Eclipse Reverse Holo Jolteon #70
 `jolteon-cosmic-eclipse-reverse-holo-70` · checked 2026-12-25 · https://alt.xyz/itm/60fbf572-e5bc-4337-b3c3-a5ec9a40f600/sold, https://alt.xyz/itm/a128f379-407b-41cd-8fa6-b729d75e139a/sold
@@ -136334,9 +136339,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $18
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Malamar #SV18
-`malamar-hidden-fates-holo-sv18` · checked 2026-12-26 · https://alt.xyz/itm/5f86420d-2f99-457d-a296-f47f2df9eb6f/sold
+`malamar-hidden-fates-holo-sv18` · checked 2026-12-26 · https://alt.xyz/itm/5f86420d-2f99-457d-a296-f47f2df9eb6f/sold, https://alt.xyz/itm/d1b0f2eb-7fe8-4c0a-b292-18dfbcfaabdf/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-25 at $67
+- **PSA 10**: 16 sales, newest 2026-12-25 at $67
+- **PSA 9**: 16 sales, newest 2026-12-20 at $23
+- **PSA 8**: 13 sales, newest 2025-09-04 at $10
+- **PSA 7**: 2 sales, newest 2022-08-14 at $5
+- **PSA 6**: 3 sales, newest 2023-02-23 at $10
+- **CGC 10**: 15 sales, newest 2026-01-18 at $11
+- **CGC 9.5**: 1 sale, newest 2025-11-09 at $8
+- **CGC 9**: 3 sales, newest 2025-12-09 at $20
+- **CGC 8.5**: 1 sale, newest 2025-10-10 at $7
+- **BGS 10**: 1 sale, newest 2022-07-10 at $66
+- **BGS 9.5**: 5 sales, newest 2026-05-04 at $12
+- **BGS 9**: 3 sales, newest 2025-06-06 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-09-13 at $20
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Metang #SV31
 `metang-hidden-fates-holo-sv31` · checked 2026-12-26 · https://alt.xyz/itm/f6c5c4e6-8e99-449e-a5b5-fe9a43f2816f/sold, https://alt.xyz/itm/1652d8b7-5712-49f1-86e8-139d184fab5a/sold
