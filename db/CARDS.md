@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 662536 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 662637 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131610,9 +131610,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-22 at $565
 
 ## 2019 Pokémon Shield Japanese Morpeko Vmax #69
-`morpeko-vmax-japanese-shield-69` · checked 2026-12-26 · https://alt.xyz/itm/9f252c1b-b60b-4e88-9480-7ba58ec5c5ee/sold
+`morpeko-vmax-japanese-shield-69` · checked 2026-12-26 · https://alt.xyz/itm/9f252c1b-b60b-4e88-9480-7ba58ec5c5ee/sold, https://alt.xyz/itm/5d659932-01f6-4ae3-957d-92550a35c7dd/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-07 at $53
+- **PSA 10**: 16 sales, newest 2026-11-07 at $53
+- **PSA 8**: 1 sale, newest 2026-09-17 at $16
+- **CGC 10**: 2 sales, newest 2026-05-07 at $32
+- **CGC 9**: 1 sale, newest 2026-09-04 at $30
+- **CGC Pristine 10**: 5 sales, newest 2026-09-13 at $45
 
 ## 2019 Pokémon Shield Japanese Snorlax Vmax #70
 `snorlax-vmax-japanese-shield-70` · checked 2026-12-26 · https://alt.xyz/itm/954ef8d3-c6c7-4d5d-9032-182b55145c7d/sold, https://alt.xyz/itm/66211a43-1c7b-4c02-99e8-9f29d26e4e1a/sold
@@ -136777,9 +136781,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-23 at $40
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Shuppet #SV16
-`shuppet-hidden-fates-sv16` · checked 2026-12-26 · https://alt.xyz/itm/fc318264-391b-46ca-952e-b13b2fc18506/sold
+`shuppet-hidden-fates-sv16` · checked 2026-12-26 · https://alt.xyz/itm/fc318264-391b-46ca-952e-b13b2fc18506/sold, https://alt.xyz/itm/ff71d9e1-34fb-47f4-a9e9-a5c73a89e333/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-22 at $55
+- **PSA 10**: 16 sales, newest 2026-12-22 at $55
+- **PSA 9**: 16 sales, newest 2026-12-18 at $23
+- **PSA 8**: 8 sales, newest 2025-07-24 at $6
+- **PSA 7**: 2 sales, newest 2023-02-23 at $10
+- **CGC 10**: 14 sales, newest 2026-11-29 at $13
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $8
+- **CGC 9**: 5 sales, newest 2025-09-23 at $3
+- **CGC 8.5**: 3 sales, newest 2025-03-30 at $8
+- **BGS 9.5**: 6 sales, newest 2026-09-04 at $31
+- **BGS 9**: 2 sales, newest 2026-04-05 at $15
+- **BGS Authentic**: 1 sale, newest 2026-11-20 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-05-10 at $25
+- **SGC 9.5**: 1 sale, newest 2023-10-03 at $7
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Silvally Gx #SV79
 `silvally-gx-hidden-fates-sv79` · checked 2026-12-26 · https://alt.xyz/itm/01300c7a-a2c1-4087-a8cc-2defdac3460d/sold, https://alt.xyz/itm/56cfdc0b-f20b-479d-922d-eeb98203cfc8/sold

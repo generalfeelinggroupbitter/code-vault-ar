@@ -15378,3 +15378,5 @@ jigglypuff-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (las
 diancie-hidden-fates-holo-sv36 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 19 grades
 bulbasaur-japanese-playing-cards-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 26 grades
 guzma-hidden-fates-sv84 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 20 grades
+shuppet-hidden-fates-sv16 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 20 grades
+morpeko-vmax-japanese-shield-69 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
