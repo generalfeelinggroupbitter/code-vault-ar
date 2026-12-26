@@ -15406,3 +15406,5 @@ tapu-koko-japanese-tag-team-gx-all-stars-49 | ONEREAD-DONE | 2026-12-26 | replac
 zeraora-gx-japanese-tag-team-all-stars-51 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 20 grades
 top-player-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 17 grades
 raichu-gx-star-promo-sm213 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 227 from Alt; pop 33 grades
+murkrow-japanese-tag-team-gx-starter-set-12 | MACHINE-FAIL | 2026-12-26 | no exact match in Alt search; Alt showed: nothing
+magikarp-japanese-mistys-trainer-battle-deck-k-5 | MACHINE-FAIL | 2026-12-26 | no sales on https://alt.xyz/itm/bd2f080e-06b9-407d-a597-d766de888912/sold
