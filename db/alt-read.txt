@@ -15308,3 +15308,5 @@ gyarados-team-up-holo-30 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12
 ultra-necrozma-japanese-alter-genesis-72 | MACHINE-FAIL | 2026-12-26 | no exact match in Alt search; Alt showed: nothing
 aether-foundation-employee-hidden-fates-sv81 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 20 grades
 poipole-hidden-fates-holo-sv19 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 22 grades
+psyduck-hidden-fates-reverse-holo-11 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 14 grades
+mt-coronet-hidden-fates-sv89 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades

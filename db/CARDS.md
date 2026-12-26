@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 657411 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 657525 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135834,9 +135834,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-07 at $120
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Psyduck #11
-`psyduck-hidden-fates-reverse-holo-11` · checked 2026-12-26 · https://alt.xyz/itm/33903de6-48e9-4714-a7b5-023a50545959/sold
+`psyduck-hidden-fates-reverse-holo-11` · checked 2026-12-26 · https://alt.xyz/itm/33903de6-48e9-4714-a7b5-023a50545959/sold, https://alt.xyz/itm/e03f3df5-1bc8-46d3-80aa-fb62cd361939/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-01 at $70
+- **PSA 10**: 11 sales, newest 2026-08-30 at $345
+- **PSA 9**: 14 sales, newest 2026-12-04 at $67
+- **PSA 8**: 4 sales, newest 2026-12-12 at $50
+- **PSA 7**: 3 sales, newest 2026-10-11 at $40
+- **CGC 10**: 6 sales, newest 2026-12-13 at $98
+- **CGC 9.5**: 5 sales, newest 2026-11-17 at $40
+- **CGC 9**: 2 sales, newest 2026-08-23 at $14
+- **CGC 8.5**: 2 sales, newest 2026-09-26 at $9
+- **CGC 8**: 1 sale, newest 2026-06-18 at $75
+- **BGS 9**: 1 sale, newest 2026-12-14 at $21
+- **CGC Pristine 10**: 1 sale, newest 2024-03-29 at $60
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Reverse Holo Slowpoke #12
 `slowpoke-hidden-fates-reverse-holo-12` · checked 2026-12-26 · https://alt.xyz/itm/67b677ec-6f64-414d-aca1-c30f9630e745/sold
@@ -136250,9 +136260,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-30 at $15
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Mt. Coronet #SV89
-`mt-coronet-hidden-fates-sv89` · checked 2026-12-26 · https://alt.xyz/itm/fb2aac10-56ce-4d88-a5f9-6fbec7efd6c5/sold
+`mt-coronet-hidden-fates-sv89` · checked 2026-12-26 · https://alt.xyz/itm/fb2aac10-56ce-4d88-a5f9-6fbec7efd6c5/sold, https://alt.xyz/itm/4a313710-60f9-4762-a7e1-c46c86c50a16/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $70
+- **PSA 10**: 16 sales, newest 2026-11-27 at $60
+- **PSA 9**: 16 sales, newest 2026-10-30 at $13
+- **PSA 8**: 11 sales, newest 2025-12-26 at $9
+- **PSA 7**: 5 sales, newest 2026-09-04 at $7
+- **CGC 10**: 4 sales, newest 2026-11-29 at $16
+- **CGC 9**: 5 sales, newest 2026-06-21 at $13
+- **CGC 8.5**: 1 sale, newest 2025-10-25 at $5
+- **BGS 10**: 2 sales, newest 2021-04-18 at $450
+- **BGS 9.5**: 3 sales, newest 2026-07-31 at $30
+- **BGS 9**: 1 sale, newest 2023-06-11 at $10
+- **BGS 8.5**: 3 sales, newest 2025-06-08 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-02-03 at $42
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Naganadel Gx #SV63
 `naganadel-gx-hidden-fates-sv63` · checked 2026-12-26 · https://alt.xyz/itm/c90ca3d9-8bd4-4648-9309-476a443d9147/sold, https://alt.xyz/itm/fd727b3a-c8d6-4eaf-b086-0e6d73e42d15/sold
