@@ -15222,3 +15222,5 @@ buzzwole-gx-hidden-fates-sv68 | ONEREAD-DONE | 2026-12-26 | replaced 6 sales (la
 giratina-japanese-enhanced-expansion-pack-gg-end-16 | ONEREAD-DONE | 2026-12-26 | replaced 7 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 19 grades
 eevee-japanese-card-game-family-card-game-37 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
 garchomp-giratina-gx-japanese-enhanced-expansion-pack-gg-end-holo-32 | ONEREAD-DONE | 2026-12-26 | replaced 7 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 28 grades
+mimikyu-japanese-dream-league-28 | ONEREAD-DONE | 2026-12-26 | replaced 11 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 8 grades
+charizard-gx-japanese-family-card-game-9 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 22 grades

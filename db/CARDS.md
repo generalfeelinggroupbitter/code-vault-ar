@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 649991 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 650101 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134746,9 +134746,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-20 at $154
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese Mimikyu #28
-`mimikyu-japanese-dream-league-28` · checked 2026-12-26 · https://alt.xyz/itm/f9c5c8d6-1726-4202-9835-5596a52d5ed1/sold
+`mimikyu-japanese-dream-league-28` · checked 2026-12-26 · https://alt.xyz/itm/f9c5c8d6-1726-4202-9835-5596a52d5ed1/sold, https://alt.xyz/itm/5171e95c-d39d-47da-bca5-02e8e8201caa/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-20 at $82
+- **PSA 10**: 16 sales, newest 2026-12-20 at $91
+- **PSA 9**: 16 sales, newest 2026-12-04 at $40
+- **PSA 8**: 7 sales, newest 2026-11-15 at $10
+- **PSA 7**: 2 sales, newest 2026-07-24 at $13
+- **PSA 6**: 1 sale, newest 2026-11-15 at $11
+- **BGS 10**: 1 sale, newest 2024-05-05 at $50
+- **BGS 9.5**: 2 sales, newest 2025-01-24 at $30
 
 ## 2019 Pokémon Sun and Moon Dream League Japanese N's Resolve #66
 `ns-resolve-japanese-dream-league-66` · checked 2026-12-26 · https://alt.xyz/itm/e9daf8e4-80e5-43a2-84d6-7094a22d9090/sold
@@ -134853,9 +134859,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-22 at $792
 
 ## 2019 Pokémon Sun and Moon Family Card Game Japanese Charizard Gx #009
-`charizard-gx-japanese-family-card-game-9` · checked 2026-12-26 · https://alt.xyz/itm/c8055c52-5efe-40ee-b5c1-e9a331493707/sold
+`charizard-gx-japanese-family-card-game-9` · checked 2026-12-26 · https://alt.xyz/itm/c8055c52-5efe-40ee-b5c1-e9a331493707/sold, https://alt.xyz/itm/96f46c45-5ddd-4a16-b1ce-b7c0d25bb11f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $79
+- **PSA 10**: 16 sales, newest 2026-12-05 at $79
+- **PSA 9**: 14 sales, newest 2026-10-29 at $53
+- **PSA 8**: 6 sales, newest 2022-12-18 at $32
+- **PSA 7**: 1 sale, newest 2024-01-28 at $13
+- **CGC 10**: 16 sales, newest 2026-11-01 at $11
+- **CGC 9.5**: 3 sales, newest 2025-09-24 at $40
+- **CGC 9**: 3 sales, newest 2026-10-18 at $17
+- **CGC 8.5**: 2 sales, newest 2025-12-19 at $13
+- **CGC 3.5**: 1 sale, newest 2024-10-06 at $6
+- **CGC Authentic**: 2 sales, newest 2026-10-24 at $27
+- **CGC Pristine 10**: 16 sales, newest 2026-08-15 at $65
 
 ## 2019 Pokémon Sun and Moon Family Gx Start Battle Get Kangaskhan Participation Prize Kangaskhan #368SMP
 `kangaskhan-family-gx-start-battle-get-368` · checked 2026-12-26 · https://alt.xyz/itm/43ad9daf-6d2f-44a0-b8ff-bd49c94cba1a/sold
