@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 653050 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 653316 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -135433,9 +135433,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $12
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Onix Gx #36
-`onix-gx-hidden-fates-36` · checked 2026-12-26 · https://alt.xyz/itm/da21b7e4-e104-4583-a503-cc4a40005842/sold
+`onix-gx-hidden-fates-36` · checked 2026-12-26 · https://alt.xyz/itm/da21b7e4-e104-4583-a503-cc4a40005842/sold, https://alt.xyz/itm/46a848db-5e3c-4aee-b312-68deec7a7e79/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $90
+- **PSA 10**: 15 sales, newest 2026-12-04 at $90
+- **PSA 9**: 16 sales, newest 2026-12-21 at $30
+- **PSA 8**: 16 sales, newest 2026-11-14 at $21
+- **PSA 7**: 3 sales, newest 2024-11-16 at $4
+- **PSA 6**: 3 sales, newest 2023-05-13 at $13
+- **CGC 10**: 16 sales, newest 2026-12-20 at $23
+- **CGC 9.5**: 2 sales, newest 2026-09-06 at $10
+- **CGC 9**: 14 sales, newest 2026-11-01 at $10
+- **CGC 8.5**: 3 sales, newest 2026-07-13 at $8
+- **CGC 8**: 1 sale, newest 2025-04-13 at $15
+- **BGS 9.5**: 2 sales, newest 2026-10-26 at $22
+- **BGS 9**: 2 sales, newest 2023-03-02 at $8
+- **BGS 8.5**: 3 sales, newest 2023-12-27 at $12
+- **CGC Pristine 10**: 9 sales, newest 2026-10-04 at $34
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Pinsir Gx #6
 `pinsir-gx-hidden-fates-6` · checked 2026-12-26 · https://alt.xyz/itm/049c76f5-9463-4ae1-8848-80b7070f3d24/sold
@@ -137240,9 +137253,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $50
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Snivy/Venusaur Gx #001
-`snivy-venusaur-gx-japanese-remix-bout-1` · checked 2026-12-26 · https://alt.xyz/itm/2859478b-b508-4ec7-ae40-e7d938c2f096/sold
+`snivy-venusaur-gx-japanese-remix-bout-1` · checked 2026-12-26 · https://alt.xyz/itm/2859478b-b508-4ec7-ae40-e7d938c2f096/sold, https://alt.xyz/itm/8512af4d-9238-4a81-b2ec-1aa676f515f9/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $94
+- **PSA 10**: 14 sales, newest 2026-12-23 at $57
+- **PSA 9**: 15 sales, newest 2026-12-23 at $15
+- **PSA 8**: 6 sales, newest 2026-09-09 at $31
+- **PSA 7**: 2 sales, newest 2026-11-08 at $17
+- **PSA 6**: 1 sale, newest 2022-10-16 at $13
+- **PSA 5**: 1 sale, newest 2024-04-15 at $4
+- **PSA 4**: 1 sale, newest 2026-08-13 at $40
+- **CGC 10**: 16 sales, newest 2026-12-20 at $25
+- **CGC 9.5**: 16 sales, newest 2026-07-27 at $25
+- **CGC 9**: 16 sales, newest 2026-12-20 at $11
+- **CGC 8.5**: 15 sales, newest 2026-10-25 at $13
+- **CGC 8**: 15 sales, newest 2026-11-09 at $10
+- **CGC 7**: 3 sales, newest 2026-06-14 at $14
+- **BGS 10**: 3 sales, newest 2026-03-14 at $72
+- **BGS 9.5**: 15 sales, newest 2026-11-06 at $36
+- **BGS 9**: 2 sales, newest 2026-02-01 at $20
+- **CGC 6**: 1 sale, newest 2026-08-01 at $9
+- **CGC 6.5**: 3 sales, newest 2026-06-05 at $14
+- **CGC 7.5**: 7 sales, newest 2026-05-31 at $12
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $23
+- **CGC Pristine 10**: 15 sales, newest 2026-12-22 at $34
 
 ## 2019 Pokémon Sun and Moon Remix Bout Japanese Super Rare Professor Oak's Setup #072
 `professor-oaks-setup-japanese-remix-bout-72` · checked 2026-12-26 · https://alt.xyz/itm/39e14e1e-3869-4935-a732-5c940a27c177/sold
