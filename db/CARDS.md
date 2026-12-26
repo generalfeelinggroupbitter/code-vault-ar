@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 658265 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 658387 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -129577,10 +129577,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $203
 
 ## 2019 Black Star Promos - Sun & Moon English Holo Team Up Three Pack Blisters Deoxys #SM164
-`deoxys-star-promo-holo-sm164` · checked 2026-12-26 · https://alt.xyz/itm/0a6c7e34-f735-45d4-9bca-2a2de50a1f94/sold
+`deoxys-star-promo-holo-sm164` · checked 2026-12-26 · https://alt.xyz/itm/0a6c7e34-f735-45d4-9bca-2a2de50a1f94/sold, https://alt.xyz/itm/0e6348f0-bd44-445a-904b-fde74db3fa37/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-30 at $61
-- **PSA 6**: 1 sale, newest 2026-12-18 at $71
+- **PSA 10**: 1 sale, newest 2025-11-07 at $449
+- **PSA 9**: 2 sales, newest 2024-05-19 at $13
+- **PSA 8**: 2 sales, newest 2026-09-30 at $61
+- **PSA 7**: 1 sale, newest 2022-11-12 at $7
+- **PSA 6**: 3 sales, newest 2026-12-18 at $71
+- **PSA 5**: 1 sale, newest 2023-11-15 at $14
+- **CGC 8**: 1 sale, newest 2026-02-23 at $14
+- **CGC 6.5**: 2 sales, newest 2026-11-09 at $30
 
 ## 2019 Card Game Sun and Moon Family Pokémon Card Game Japanese Mew #026
 `mew-japanese-card-game-family-card-game-26` · checked 2026-12-25 · https://alt.xyz/itm/fdf9a5da-94a9-4975-bebc-2db419f2adf0/sold, https://alt.xyz/itm/1a3032af-6565-4538-adc2-c3fe3e68534b/sold
@@ -131338,9 +131344,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 3 sales, newest 2026-12-08 at $60
 
 ## 2019 Pokémon Playing Cards Old Maid Japanese Poke Ball
-`poke-ball-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/71099615-26f2-4e70-b754-5f5d75bf80fe/sold
+`poke-ball-japanese-playing-cards-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/71099615-26f2-4e70-b754-5f5d75bf80fe/sold, https://alt.xyz/itm/6c9ad25f-81ed-493a-922a-2254f83cbe6f/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $70
+- **PSA 10**: 15 sales, newest 2026-12-22 at $16
+- **PSA 9**: 14 sales, newest 2026-12-17 at $19
+- **CGC 10**: 15 sales, newest 2026-12-18 at $12
+- **CGC 9.5**: 16 sales, newest 2026-09-26 at $18
+- **CGC 9**: 16 sales, newest 2026-11-07 at $10
+- **CGC 8.5**: 6 sales, newest 2026-11-02 at $7
+- **CGC 8**: 1 sale, newest 2026-07-10 at $9
+- **BGS 10**: 1 sale, newest 2023-08-06 at $12
+- **BGS 9.5**: 7 sales, newest 2025-05-25 at $13
+- **BGS 9**: 3 sales, newest 2023-10-29 at $10
+- **BGS Black Label 10**: 1 sale, newest 2025-01-05 at $126
+- **CGC Authentic**: 2 sales, newest 2025-02-02 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-12-24 at $18
 
 ## 2019 Pokémon Promo Corocoro Ichiban Japanese Holo Snorlax #156SP
 `snorlax-japanese-corocoro-ichiban-promo-holo-156` · checked 2026-12-26 · https://alt.xyz/itm/4ede3b7c-969f-4376-ba25-faab98699671/sold, https://alt.xyz/itm/04f6f598-7ead-4f4e-bcd1-cf7892cad4eb/sold
