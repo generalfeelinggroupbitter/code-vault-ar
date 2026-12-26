@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 654818 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 654923 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136491,9 +136491,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-04 at $2,325
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Blue's Tactics #106
-`blues-tactics-japanese-miracle-twin-106` · checked 2026-12-26 · https://alt.xyz/itm/2fa98c0a-b80f-46b1-8b5e-10aa9e48478d/sold
+`blues-tactics-japanese-miracle-twin-106` · checked 2026-12-26 · https://alt.xyz/itm/2fa98c0a-b80f-46b1-8b5e-10aa9e48478d/sold, https://alt.xyz/itm/10432045-98bf-4cc7-912c-cb2bc30893c0/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $69
+- **PSA 10**: 16 sales, newest 2026-12-16 at $60
+- **PSA 9**: 16 sales, newest 2026-12-24 at $35
+- **PSA 8**: 6 sales, newest 2024-03-30 at $26
+- **PSA 7**: 1 sale, newest 2022-12-25 at $13
+- **PSA 6**: 1 sale, newest 2022-11-21 at $5
+- **CGC 10**: 16 sales, newest 2026-12-13 at $25
+- **CGC 9.5**: 4 sales, newest 2026-01-05 at $39
+- **CGC 9**: 3 sales, newest 2026-04-12 at $26
+- **CGC 8**: 2 sales, newest 2026-01-30 at $25
+- **BGS 10**: 1 sale, newest 2025-02-12 at $89
+- **CGC 5**: 1 sale, newest 2026-08-30 at $17
+- **CGC 7.5**: 1 sale, newest 2025-05-18 at $16
+- **CGC Pristine 10**: 10 sales, newest 2026-08-31 at $100
 
 ## 2019 Pokémon Sun and Moon Miracle Twin Japanese Dragonite #68
 `dragonite-japanese-miracle-twin-68` · checked 2026-12-26 · https://alt.xyz/itm/9785514b-b33a-4e74-b5ab-4a6d719c17c3/sold
@@ -141294,9 +141306,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-10-25 at $50
 
 ## 2019 Pokémon Sword and Shield Promo Meowth Special Collection Meowth V #SWSH004
-`meowth-v-sword-shield-promo-swsh004` · checked 2026-12-26 · https://alt.xyz/itm/970ca221-656a-468a-a27e-2c034ec62b6d/sold
+`meowth-v-sword-shield-promo-swsh004` · checked 2026-12-26 · https://alt.xyz/itm/970ca221-656a-468a-a27e-2c034ec62b6d/sold, https://alt.xyz/itm/8d8cd9bb-7733-49d4-acd3-3842e60c6e0a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $81
+- **CGC 10**: 13 sales, newest 2026-09-17 at $23
+- **CGC 9**: 14 sales, newest 2026-12-14 at $14
+- **CGC 8.5**: 3 sales, newest 2026-09-19 at $6
+- **BGS 8.5**: 1 sale, newest 2023-04-02 at $8
+- **CGC Authentic**: 1 sale, newest 2025-03-23 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $43
+- **SGC 4.5**: 1 sale, newest 2024-06-20 at $3
 
 ## 2019 Pokémon Sword and Shield Vivid Voltage Black Star Promo Prerelease Snorlax #SWSH068
 `snorlax-sword-shield-vivid-voltage-star-promo-prerelease-swsh068` · checked 2026-12-25 · https://alt.xyz/itm/c886c409-e766-45b3-b85f-11aa0f6b5658/sold, https://alt.xyz/itm/7f7a6f1c-d1d1-423e-996a-68259aee19e3/sold

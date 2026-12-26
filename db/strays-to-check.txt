@@ -4370,3 +4370,4 @@ rowlet-hidden-fates-holo-sv2 | CGC 9 | $2 | 2025-02-14 | Alt-reported eBay (auct
 ditto-japanese-detective-pikachu-23 | PSA 9 | $6 | 2023-09-14 | Alt-reported eBay (auction) | grade median $29 | OPEN
 ralts-hidden-fates-holo-sv34 | BGS 9.5 | $2 | 2026-10-04 | Alt-reported eBay (auction) | grade median $10 | OPEN
 ralts-hidden-fates-holo-sv34 | CGC 9 | $2 | 2024-09-14 | Alt-reported eBay (auction) | grade median $12 | OPEN
+meowth-v-sword-shield-promo-swsh004 | CGC 9 | $2 | 2026-02-26 | Alt-reported eBay (auction) | grade median $16 | OPEN

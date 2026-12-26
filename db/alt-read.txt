@@ -15274,3 +15274,5 @@ riolu-hidden-fates-holo-sv21 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (las
 guzma-hala-alter-genesis-105 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
 lady-hidden-fates-sv86 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 24 grades
 lucario-melmetal-gx-japanese-tag-team-all-stars-83 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 25 grades
+meowth-v-sword-shield-promo-swsh004 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 16 grades
+blues-tactics-japanese-miracle-twin-106 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 22 grades
