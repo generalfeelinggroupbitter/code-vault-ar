@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 664200 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 664322 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -139468,10 +139468,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-07-24 at $550
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Tapu Koko #49
-`tapu-koko-japanese-tag-team-gx-all-stars-49` · checked 2026-12-26 · https://alt.xyz/itm/1677b058-2887-4380-9b08-fd403db7feb2/sold
+`tapu-koko-japanese-tag-team-gx-all-stars-49` · checked 2026-12-26 · https://alt.xyz/itm/1677b058-2887-4380-9b08-fd403db7feb2/sold, https://alt.xyz/itm/ba3d5e1b-794b-48fc-9552-c083e8cc8fb3/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $51
-- **PSA 9**: 1 sale, newest 2026-10-11 at $52
+- **PSA 10**: 16 sales, newest 2026-10-04 at $51
+- **PSA 9**: 5 sales, newest 2026-10-11 at $52
+- **CGC 10**: 4 sales, newest 2026-07-23 at $22
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $7
+- **CGC 9**: 1 sale, newest 2024-10-28 at $6
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Victini #20
 `victini-japanese-tag-team-gx-all-stars-20` · checked 2026-12-26 · https://alt.xyz/itm/3381a7b3-fa78-4d68-94fe-a7b56744c10d/sold, https://alt.xyz/itm/2c1dd17d-7cdc-4f66-b6ba-b6e92b7cb878/sold
@@ -139497,9 +139500,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-20 at $138
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Zeraora Gx #051
-`zeraora-gx-japanese-tag-team-all-stars-51` · checked 2026-12-26 · https://alt.xyz/itm/524b6c0b-f1c7-4a9f-9041-0b03353df3c6/sold
+`zeraora-gx-japanese-tag-team-all-stars-51` · checked 2026-12-26 · https://alt.xyz/itm/524b6c0b-f1c7-4a9f-9041-0b03353df3c6/sold, https://alt.xyz/itm/297dc8c1-f725-40f7-a4fd-cfb9ea3be2f4/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $51
+- **PSA 10**: 15 sales, newest 2026-11-17 at $40
+- **PSA 9**: 9 sales, newest 2026-11-19 at $6
+- **PSA 8**: 1 sale, newest 2026-07-30 at $14
+- **CGC 10**: 16 sales, newest 2026-12-13 at $23
+- **CGC 9.5**: 2 sales, newest 2026-10-28 at $12
+- **CGC 9**: 11 sales, newest 2026-10-15 at $14
+- **CGC 8.5**: 1 sale, newest 2025-06-04 at $10
+- **CGC 8**: 6 sales, newest 2026-11-15 at $7
+- **BGS 9.5**: 13 sales, newest 2025-12-20 at $10
+- **BGS 9**: 4 sales, newest 2026-01-12 at $12
+- **CGC 7.5**: 3 sales, newest 2026-12-02 at $5
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-18 at $28
+- **TAG 10**: 1 sale, newest 2026-03-12 at $18
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx Deluxe Starter Set Mew #342SMP
 `mew-tag-team-gx-deluxe-starter-set-342` · checked 2026-12-25 · https://alt.xyz/itm/83a978c4-9129-4195-92e4-c7b1b57b543b/sold, https://alt.xyz/itm/021fa970-8112-4c65-80c9-1c3f4f87a3d5/sold
