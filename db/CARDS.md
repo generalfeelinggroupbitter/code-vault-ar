@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 655491 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 655678 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -134718,9 +134718,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-22 at $67
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Machamp/Marshadow Gx #042
-`machamp-marshadow-gx-japanese-double-blaze-42` · checked 2026-12-26 · https://alt.xyz/itm/d04c220f-7e87-48a9-b1ec-4dfaee4f58ec/sold
+`machamp-marshadow-gx-japanese-double-blaze-42` · checked 2026-12-26 · https://alt.xyz/itm/d04c220f-7e87-48a9-b1ec-4dfaee4f58ec/sold, https://alt.xyz/itm/25f1497d-8411-4140-b5d3-66e979e26529/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $76
+- **PSA 10**: 15 sales, newest 2026-12-19 at $76
+- **PSA 9**: 16 sales, newest 2026-12-07 at $25
+- **PSA 8**: 4 sales, newest 2025-09-11 at $16
+- **CGC 10**: 14 sales, newest 2026-12-24 at $19
+- **CGC 9.5**: 6 sales, newest 2026-08-22 at $18
+- **CGC 9**: 14 sales, newest 2026-12-20 at $8
+- **CGC 8.5**: 3 sales, newest 2026-12-17 at $20
+- **CGC 8**: 3 sales, newest 2026-07-23 at $21
+- **BGS 10**: 5 sales, newest 2025-01-21 at $30
+- **BGS 9.5**: 4 sales, newest 2024-11-02 at $36
+- **BGS 9**: 1 sale, newest 2026-08-23 at $26
+- **BGS Black Label 10**: 5 sales, newest 2026-11-19 at $1,766
+- **CGC 6**: 1 sale, newest 2026-06-05 at $8
+- **CGC 6.5**: 1 sale, newest 2026-08-18 at $28
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $49
 
 ## 2019 Pokémon Sun and Moon Double Blaze Japanese Machamp/Marshadow Gx #101
 `machamp-marshadow-gx-japanese-double-blaze-101` · checked 2026-12-25 · https://alt.xyz/itm/0d3dc3da-9f9e-454d-83c9-ed2642845da6/sold, https://alt.xyz/itm/4cc11544-2fe7-4f46-b47a-5b19d3fe3531/sold
@@ -137613,9 +137627,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-07 at $290
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Holo James/Jessie #48
-`james-jessie-japanese-sky-legend-holo-48` · checked 2026-12-26 · https://alt.xyz/itm/8062becd-6750-4205-a36b-6d1cbcde39ec/sold
+`james-jessie-japanese-sky-legend-holo-48` · checked 2026-12-26 · https://alt.xyz/itm/8062becd-6750-4205-a36b-6d1cbcde39ec/sold, https://alt.xyz/itm/420f1f47-9515-4902-84ae-4bb8e3533e37/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $77
+- **PSA 10**: 15 sales, newest 2026-11-30 at $77
+- **PSA 9**: 16 sales, newest 2026-12-21 at $25
+- **PSA 8**: 7 sales, newest 2026-10-14 at $30
+- **PSA 7**: 1 sale, newest 2026-11-02 at $20
+- **PSA 5**: 1 sale, newest 2026-06-11 at $27
+- **CGC 10**: 16 sales, newest 2026-11-01 at $20
+- **CGC 9.5**: 1 sale, newest 2025-01-09 at $12
+- **CGC 9**: 7 sales, newest 2026-12-20 at $10
+- **CGC 8.5**: 3 sales, newest 2026-12-20 at $7
+- **CGC 8**: 1 sale, newest 2026-09-20 at $7
+- **BGS 10**: 2 sales, newest 2026-03-26 at $100
+- **BGS 9.5**: 2 sales, newest 2026-10-20 at $25
+- **CGC Pristine 10**: 11 sales, newest 2026-10-26 at $99
 
 ## 2019 Pokémon Sun and Moon Sky Legend Japanese Hyper Rare Articuno/Moltres/Zapdos Gx #66
 `articuno-moltres-zapdos-gx-japanese-sky-legend-66` · checked 2026-12-25 · https://alt.xyz/itm/bf569973-a2bf-49e7-966b-3f32a3a6c613/sold, https://alt.xyz/itm/3a491933-56ab-470a-b77d-0739d493fb37/sold
