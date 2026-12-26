@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 663600 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 663726 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132194,9 +132194,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2023-07-16 at $10
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Detective Pikachu Promos Holo Bulbasaur #SM198
-`bulbasaur-star-detective-pikachu-promo-holo-sm198` · checked 2026-12-26 · https://alt.xyz/itm/607f858a-60db-454f-a5fd-2f33c7604c43/sold
+`bulbasaur-star-detective-pikachu-promo-holo-sm198` · checked 2026-12-26 · https://alt.xyz/itm/607f858a-60db-454f-a5fd-2f33c7604c43/sold, https://alt.xyz/itm/7b352def-35a0-4f78-a8c6-ad9025377af7/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $65
+- **PSA 10**: 16 sales, newest 2026-06-28 at $175
+- **PSA 9**: 15 sales, newest 2026-11-22 at $35
+- **PSA 8**: 16 sales, newest 2026-11-22 at $15
+- **PSA 7**: 2 sales, newest 2026-10-01 at $23
+- **PSA 6**: 3 sales, newest 2025-02-05 at $8
+- **PSA 5**: 2 sales, newest 2026-12-06 at $38
+- **CGC 10**: 1 sale, newest 2026-05-07 at $250
+- **CGC 9**: 1 sale, newest 2024-05-24 at $20
+- **CGC 8.5**: 1 sale, newest 2026-09-07 at $15
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $14
 
 ## 2019 Pokémon Sun and Moon Black Star Promo Eevee Gx Special Collection Pikachu Gx #SM232
 `pikachu-gx-star-promo-sm232` · checked 2026-12-25 · https://alt.xyz/itm/ff49c69f-4091-4158-919b-28ee638bf129/sold, https://alt.xyz/itm/d1795fb8-461d-41a0-893e-e3ba5280c239/sold
@@ -136485,9 +136494,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-03-14 at $25
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Hiker #SV85
-`hiker-hidden-fates-sv85` · checked 2026-12-26 · https://alt.xyz/itm/60fefb80-b8f1-4ba2-8a97-83fab54df2a7/sold
+`hiker-hidden-fates-sv85` · checked 2026-12-26 · https://alt.xyz/itm/60fefb80-b8f1-4ba2-8a97-83fab54df2a7/sold, https://alt.xyz/itm/a8fb2510-c4e1-4e10-9fee-83a9177c7f8d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $65
+- **PSA 10**: 16 sales, newest 2026-12-06 at $65
+- **PSA 9**: 15 sales, newest 2026-11-28 at $15
+- **PSA 8**: 4 sales, newest 2024-12-01 at $15
+- **CGC 10**: 15 sales, newest 2026-07-09 at $18
+- **CGC 9.5**: 1 sale, newest 2024-01-05 at $4
+- **CGC 9**: 4 sales, newest 2026-12-09 at $6
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $7
+- **CGC 8**: 1 sale, newest 2026-02-05 at $10
+- **BGS 10**: 2 sales, newest 2026-09-11 at $245
+- **BGS 9.5**: 3 sales, newest 2024-10-27 at $11
+- **BGS 9**: 1 sale, newest 2023-09-10 at $8
+- **CGC Pristine 10**: 9 sales, newest 2026-09-06 at $40
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Altaria #SV37
 `altaria-hidden-fates-holo-sv37` · checked 2026-12-26 · https://alt.xyz/itm/daa32814-bc89-41cf-945f-f316402f0448/sold, https://alt.xyz/itm/88b24cf4-d7bc-4fe8-bf9b-77b6e84cca43/sold
