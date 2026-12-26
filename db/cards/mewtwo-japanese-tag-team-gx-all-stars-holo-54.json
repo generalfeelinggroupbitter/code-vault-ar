@@ -1,0 +1,39 @@
+{
+ "id": "mewtwo-japanese-tag-team-gx-all-stars-holo-54",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Mewtwo #54",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO",
+  "TAG TEAM GX ALL STARS",
+  "54"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0139eb0a-bcb3-4826-8c67-2fadec9ba7aa/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

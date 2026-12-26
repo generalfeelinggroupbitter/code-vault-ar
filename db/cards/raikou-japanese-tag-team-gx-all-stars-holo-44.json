@@ -1,0 +1,39 @@
+{
+ "id": "raikou-japanese-tag-team-gx-all-stars-holo-44",
+ "name": "2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Holo Raikou #044",
+ "game": "pokemon",
+ "match": [
+  "RAIKOU",
+  "TAG TEAM GX ALL STARS",
+  "44"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-23",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8d8950f4-945f-4be2-b90a-8e327b233e5c/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "marnie-japanese-sword-shield-72",
+ "name": "2019 Pokémon Sword and Shield Japanese Hyper Shield Marnie #72",
+ "game": "pokemon",
+ "match": [
+  "MARNIE",
+  "SWORD SHIELD",
+  "72"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "BGS 9.5",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/29678e0c-4029-49bb-a56d-fa76f68bdeca/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

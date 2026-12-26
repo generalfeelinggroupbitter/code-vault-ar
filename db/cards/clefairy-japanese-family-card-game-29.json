@@ -1,0 +1,37 @@
+{
+ "id": "clefairy-japanese-family-card-game-29",
+ "name": "2019 Pokémon Japanese Family Pokémon Card Game Raichu Deck #1 Clefairy #29",
+ "game": "pokemon",
+ "match": [
+  "CLEFAIRY",
+  "FAMILY CARD GAME",
+  "29"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e2ed7003-f70a-42fd-bc08-4eeaff3637a4/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

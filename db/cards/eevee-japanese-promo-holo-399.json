@@ -1,0 +1,44 @@
+{
+ "id": "eevee-japanese-promo-holo-399",
+ "name": "2019 Sun & Moon Promos Japanese Holo Pokémon Card Friendly Shop Purchase Campaign Eevee #399",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "399"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 58,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC 10",
+   "usd": 68,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/88331ea3-ec49-4f7f-808f-eb12126dd270/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

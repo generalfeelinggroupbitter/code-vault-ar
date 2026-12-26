@@ -1,0 +1,39 @@
+{
+ "id": "alolan-raichu-japanese-gg-end-holo-10",
+ "name": "2019 Pokémon Sun and Moon Gg End Japanese Holo Alolan Raichu #010",
+ "game": "pokemon",
+ "match": [
+  "ALOLAN RAICHU",
+  "GG END",
+  "10"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/103fcd12-33ad-478b-a57b-7971007284b7/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

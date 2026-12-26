@@ -1,0 +1,37 @@
+{
+ "id": "vileplume-gx-japanese-dream-league-3",
+ "name": "2019 Pokémon Sun and Moon Dream League Japanese Vileplume Gx #003",
+ "game": "pokemon",
+ "match": [
+  "VILEPLUME GX",
+  "DREAM LEAGUE",
+  "3"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/471d3421-c9a9-45c2-bab3-9613ff445241/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

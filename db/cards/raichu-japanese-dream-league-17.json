@@ -1,0 +1,37 @@
+{
+ "id": "raichu-japanese-dream-league-17",
+ "name": "2019 Pokémon Sun and Moon Dream League Japanese Raichu #17",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "DREAM LEAGUE",
+  "17"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/405caba2-15a1-4264-8954-8207b8023097/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}

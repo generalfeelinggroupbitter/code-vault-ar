@@ -1,0 +1,37 @@
+{
+ "id": "eevee-japanese-sword-shield-promo-239",
+ "name": "2019 Pokémon Sword and Shield Promo Japanese Card Gym Eevee #239SP",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "SWORD SHIELD",
+  "239SP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 74,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2e71ec6a-2c94-407d-a91b-4570a0a6a36c/sold"
+ ],
+ "note": "Era sweep 2019 part 3 ($50-79), progress save to $56",
+ "asOf": "2026-12-26"
+}
