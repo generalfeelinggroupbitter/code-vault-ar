@@ -15280,3 +15280,5 @@ gengar-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 18 sales (last 1
 espeon-japanese-sword-shield-promo-179 | ONEREAD-DONE | 2026-12-26 | replaced 4 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 18 grades
 pikachu-japanese-night-unison-14 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 15 grades
 eevee-vmax-japanese-sword-shield-start-battle-prize-promo-101 | ONEREAD-DONE | 2026-12-26 | replaced 5 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
+psyduck-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 3 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 21 grades
+victini-japanese-tag-team-gx-all-stars-20 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 13 grades

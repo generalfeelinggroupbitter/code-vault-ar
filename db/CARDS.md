@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 655284 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 655491 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -131176,9 +131176,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-24 at $59
 
 ## 2019 Pokémon Old Maid Japanese Psyduck
-`psyduck-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/fa292e05-8a17-4131-b9ad-0c78653a40f0/sold
+`psyduck-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/fa292e05-8a17-4131-b9ad-0c78653a40f0/sold, https://alt.xyz/itm/0e6007fe-f456-4f03-b33d-e936b7d9a6ac/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $75
+- **PSA 10**: 16 sales, newest 2026-12-25 at $45
+- **PSA 9**: 16 sales, newest 2026-12-22 at $8
+- **PSA 8**: 2 sales, newest 2026-09-08 at $16
+- **CGC 10**: 16 sales, newest 2026-12-23 at $25
+- **CGC 9.5**: 15 sales, newest 2026-12-12 at $12
+- **CGC 9**: 15 sales, newest 2026-12-17 at $8
+- **CGC 8.5**: 11 sales, newest 2026-11-07 at $7
+- **CGC 8**: 2 sales, newest 2026-08-19 at $6
+- **CGC 7**: 2 sales, newest 2026-08-16 at $9
+- **BGS 10**: 16 sales, newest 2026-12-18 at $60
+- **BGS 9.5**: 16 sales, newest 2026-12-17 at $29
+- **BGS 9**: 1 sale, newest 2023-06-17 at $20
+- **BGS Black Label 10**: 4 sales, newest 2026-08-12 at $370
+- **CGC 7.5**: 3 sales, newest 2026-08-26 at $11
+- **CGC Authentic**: 3 sales, newest 2026-08-16 at $5
+- **CGC Pristine 10**: 15 sales, newest 2026-12-24 at $25
 
 ## 2019 Pokémon Old Maid Japanese Slowpoke
 `slowpoke-japanese-old-maid` · checked 2026-12-26 · https://alt.xyz/itm/18789b07-757d-4d05-a7dd-8870f5389417/sold
@@ -138425,9 +138440,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $52
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Victini #20
-`victini-japanese-tag-team-gx-all-stars-20` · checked 2026-12-26 · https://alt.xyz/itm/3381a7b3-fa78-4d68-94fe-a7b56744c10d/sold
+`victini-japanese-tag-team-gx-all-stars-20` · checked 2026-12-26 · https://alt.xyz/itm/3381a7b3-fa78-4d68-94fe-a7b56744c10d/sold, https://alt.xyz/itm/2c1dd17d-7cdc-4f66-b6ba-b6e92b7cb878/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $70
+- **PSA 10**: 16 sales, newest 2026-11-19 at $77
+- **PSA 9**: 3 sales, newest 2026-07-19 at $16
+- **CGC 10**: 16 sales, newest 2026-09-20 at $14
+- **CGC 9.5**: 1 sale, newest 2026-08-31 at $12
+- **CGC 9**: 5 sales, newest 2026-09-13 at $8
+- **CGC 8.5**: 1 sale, newest 2025-09-21 at $10
+- **CGC 8**: 1 sale, newest 2026-04-12 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-10-16 at $32
 
 ## 2019 Pokémon Sun and Moon Tag Team Gx All Stars Japanese Victini #21
 `victini-japanese-tag-team-gx-all-stars-21` · checked 2026-12-25 · https://alt.xyz/itm/5006de99-c653-4e00-b71e-5333e6fb4bb2/sold, https://alt.xyz/itm/85e5f6bc-2cc4-4964-8d1f-b87e6db03992/sold
