@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 662835 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9025 cards, 662942 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -136694,9 +136694,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-13 at $28
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Xurkitree #SV14
-`xurkitree-hidden-fates-holo-sv14` · checked 2026-12-26 · https://alt.xyz/itm/8f6ef1a3-8b92-4983-ac0c-aa707fe5e185/sold
+`xurkitree-hidden-fates-holo-sv14` · checked 2026-12-26 · https://alt.xyz/itm/8f6ef1a3-8b92-4983-ac0c-aa707fe5e185/sold, https://alt.xyz/itm/5aeabd93-36a2-40be-9dba-e0486fbea95f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $55
+- **PSA 10**: 15 sales, newest 2026-12-10 at $50
+- **PSA 9**: 16 sales, newest 2026-11-29 at $15
+- **PSA 8**: 9 sales, newest 2025-11-20 at $7
+- **PSA 6**: 3 sales, newest 2023-11-19 at $4
+- **CGC 10**: 12 sales, newest 2026-12-14 at $15
+- **CGC 9**: 5 sales, newest 2026-06-28 at $1
+- **BGS 9.5**: 3 sales, newest 2026-10-23 at $20
+- **BGS 9**: 4 sales, newest 2025-04-06 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $24
 
 ## 2019 Pokémon Sun and Moon Hidden Fates Shiny Vault Holo Zorua #SV25
 `zorua-hidden-fates-holo-sv25` · checked 2026-12-26 · https://alt.xyz/itm/528e40f1-7840-4056-88d4-78d14c21e1fe/sold, https://alt.xyz/itm/be10b63e-63fe-405a-b4f9-83ae3097e46c/sold
@@ -141252,9 +141260,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2025-07-19 at $17
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Triple Acceleration Energy #234
-`triple-acceleration-energy-unbroken-bonds-234` · checked 2026-12-26 · https://alt.xyz/itm/e8dcfb40-1733-4fbb-b5cd-c883b51ebf08/sold
+`triple-acceleration-energy-unbroken-bonds-234` · checked 2026-12-26 · https://alt.xyz/itm/e8dcfb40-1733-4fbb-b5cd-c883b51ebf08/sold, https://alt.xyz/itm/0afa417c-4905-4682-a6bc-a48c13aa2973/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $55
+- **PSA 10**: 16 sales, newest 2026-12-14 at $55
+- **PSA 9**: 16 sales, newest 2026-09-01 at $16
+- **PSA 8**: 7 sales, newest 2026-02-13 at $11
+- **CGC 10**: 1 sale, newest 2026-08-30 at $21
+- **CGC 9**: 1 sale, newest 2025-01-12 at $16
+- **CGC 7.5**: 1 sale, newest 2025-05-11 at $10
 
 ## 2019 Pokémon Sun and Moon Unbroken Bonds Secret Rare Whimsicott Gx #226
 `whimsicott-gx-unbroken-bonds-226` · checked 2026-12-25 · https://alt.xyz/itm/5dc30a9f-1a94-460a-9362-22805b858d8c/sold, https://alt.xyz/itm/a1bbffdc-b131-411e-a5d3-95f2ed71c64e/sold
