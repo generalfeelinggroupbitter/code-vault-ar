@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10225 cards, 670796 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10234 cards, 670865 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148760,6 +148760,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-19 at $70
 - **CGC 9**: 1 sale, newest 2026-10-09 at $60
 
+## 2021 Pokémon Sword and Shield Black Star Promo Evolving Skies Three Pack Blisters Holo Umbreon #129
+`umbreon-sword-shield-star-evolving-skies-promo-holo-129` · checked 2026-12-28 · https://alt.xyz/itm/c4a01b34-f0e4-4328-8af0-07cfe86ebad0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $710
+
 ## 2021 Pokémon Sword and Shield Black Star Promo Fusion Strike Prerelease Holo Pyukumuku #SWSH169
 `pyukumuku-sword-shield-star-promo-prerelease-holo-swsh169` · checked 2026-12-27 · https://alt.xyz/itm/155d6872-e199-47d2-8de9-c357009550a6/sold
 
@@ -148815,6 +148820,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-22 at $66
 
+## 2021 Pokémon Sword and Shield Enhanced Expansion Pack Eevee Heroes Korean Hyper Rare Holo Umbreon Vmax #095
+`umbreon-vmax-sword-shield-enhanced-expansion-pack-eevee-heroes-korean-holo-95` · checked 2026-12-28 · https://alt.xyz/itm/90ecb2ff-1f2d-4d7a-a29b-94987ba42c36/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-12 at $850
+- **PSA 9**: 3 sales, newest 2026-12-12 at $569
+- **CGC 10**: 2 sales, newest 2026-10-19 at $760
+- **BGS 10**: 3 sales, newest 2026-12-17 at $664
+
 ## 2021 Pokémon Sword and Shield Evolving Skies Italian Umbreon Vmax #215
 `umbreon-vmax-sword-shield-evolving-skies-italian-215` · checked 2026-12-28 · https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold
 
@@ -148831,6 +148844,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `umbreon-vmax-sword-shield-evolving-skies-spanish-215` · checked 2026-12-28 · https://alt.xyz/itm/2780cceb-ebc1-4dd8-8d1e-f701c95db9fa/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-16 at $3,379
+
+## 2021 Pokémon Sword and Shield Evolving Skies Umbreon V #188
+`umbreon-v-sword-shield-evolving-skies-188` · checked 2026-12-28 · https://alt.xyz/itm/67c9aacd-f1b8-4f58-91fc-958208289809/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-07 at $749
 
 ## 2021 Pokémon Sword and Shield Family Game Japanese Pikachu V Deck Greninja V #014
 `greninja-v-japanese-sword-shield-family-game-14` · checked 2026-12-28 · https://alt.xyz/itm/8c0758d4-175f-480f-bc76-b860dead576a/sold
@@ -150428,6 +150446,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-mcdonalds-collection-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/300f7e16-fab7-4437-b08a-c3628396507c/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-05 at $2,500
+
+## 2022 Pokémon Play! Pokémon Prize Pack 1 Umbreon Vmax #095
+`umbreon-vmax-play-95` · checked 2026-12-28 · https://alt.xyz/itm/293602c7-021e-4f38-a37f-f7bb55d8c3dd/sold
+
+- **PSA 9**: 5 sales, newest 2026-11-06 at $608
 
 ## 2022 Pokémon Scarlet and Violet Black Star Promo Japanese Video Game Early Purchase Bonus Pikachu #001SVP
 `pikachu-japanese-scarlet-violet-star-promo-1` · checked 2026-12-27 · https://alt.xyz/itm/cb61994f-55ed-46ba-8eef-8e1d8467c774/sold
@@ -157542,6 +157565,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-11-26 at $405
 
+## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Master Ball Reverse Holo Umbreon #59
+`umbreon-scarlet-violet-prismatic-evolutions-reverse-holo-59` · checked 2026-12-28 · https://alt.xyz/itm/37c077a6-8adb-44b1-8b42-c80c4d26ca7a/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-01 at $541
+
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Vaporeon Ex #23
 `vaporeon-ex-scarlet-violet-prismatic-evolutions-23` · checked 2026-12-27 · https://alt.xyz/itm/b677598b-7152-44cd-8d09-c8cd38bd08a5/sold
 
@@ -157673,6 +157701,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mega-charizard-x-ex-thai-ma2-t-blue-blaze-137` · checked 2026-12-27 · https://alt.xyz/itm/731c2aee-1ebf-4043-b502-d68be518e8da/sold
 
 - **PSA 10**: 4 sales, newest 2026-12-13 at $1,000
+
+## 2025 Prismatic Evolutions - Pre De - German Special Illustration Rare (Holo) Umbreon Ex #161
+`umbreon-ex-prismatic-evolutions-pre-de-german-holo-161` · checked 2026-12-28 · https://alt.xyz/itm/bf5f2152-b790-4dc4-af36-4741c86a0681/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-11 at $879
+- **CGC 9**: 1 sale, newest 2026-10-11 at $801
+
+## 2025 Prismatic Evolutions - Pre Es - Spanish Special Illustration Rare (Holo) Umbreon Ex #161
+`umbreon-ex-prismatic-evolutions-pre-es-spanish-holo-161` · checked 2026-12-28 · https://alt.xyz/itm/18c5f3db-f8ce-4242-a9b2-d8e9d43d652b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $1,725
+- **PSA 9**: 2 sales, newest 2026-12-14 at $840
+- **PSA 8.5**: 1 sale, newest 2026-10-25 at $710
 
 ## 2025 Star Pokémon TCG Scarlet & Violet Black Promos Hop's Snorlax #184
 `hops-snorlax-star-promo-184` · checked 2026-12-27 · https://alt.xyz/itm/37765cf1-b1be-46b0-9918-9a0601cc9764/sold
@@ -158005,6 +158046,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-11-22 at $306
 
+## 2026 Pokémon Japanese Mf-30th Celebration Premium Deck Set Espeon & Umbreon Umbreon Ex #44
+`umbreon-ex-japanese-mf-30th-celebration-premium-deck-set-espeon-44` · checked 2026-12-28 · https://alt.xyz/itm/8d9d2e64-49e1-4c3d-a149-8f2afc26fb9f/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-08 at $542
+
 ## 2026 Pokémon Mega 30th Celebration Enhanced Expansion Japanese Art Rare Pikachu Ex #126
 `pikachu-ex-japanese-mega-30th-celebration-enhanced-expansion-126` · checked 2026-12-27 · https://alt.xyz/itm/b1e37fd6-0e93-408c-8cc5-70c00326305c/sold
 
@@ -158065,6 +158111,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-at-the-museum-mega-evolution-star-promo` · checked 2026-12-27 · https://alt.xyz/itm/922761fc-3941-4c79-a701-5d9ca6dd7001/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-24 at $1,125
+
+## 2026 Pokémon Mega Evolution Black Star Promo Ultra Premium Collection Night 30th Celebration Umbreon Ex #110
+`umbreon-ex-mega-evolution-star-ultra-premium-collection-night-promo-110` · checked 2026-12-28 · https://alt.xyz/itm/2e6df3be-e886-4a91-ba58-ab607a3850d9/sold
+
+- **BGS 10**: 3 sales, newest 2026-12-21 at $600
 
 ## 2026 Pokémon Mega Evolution Black Star Promos 30th Celebration Ultra Premium Collection Night Pikachu Ex #109
 `pikachu-ex-mega-evolution-star-promo-109` · checked 2026-12-27 · https://alt.xyz/itm/9cbcf88e-1c4a-401c-a97a-95f3dd1e9d5d/sold

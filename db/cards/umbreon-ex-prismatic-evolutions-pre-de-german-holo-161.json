@@ -1,0 +1,46 @@
+{
+ "id": "umbreon-ex-prismatic-evolutions-pre-de-german-holo-161",
+ "name": "2025 Prismatic Evolutions - Pre De - German Special Illustration Rare (Holo) Umbreon Ex #161",
+ "game": "pokemon",
+ "match": [
+  "UMBREON EX",
+  "PRISMATIC EVOLUTIONS PRE DE GERMAN",
+  "161"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 9",
+   "usd": 879,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 906,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 801,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bf5f2152-b790-4dc4-af36-4741c86a0681/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}
