@@ -1,0 +1,39 @@
+{
+ "id": "charizard-go-reverse-holo-10",
+ "name": "2022 Pokémon Go Reverse Holo Charizard #010",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "GO",
+  "10"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 1101,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1331,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/535f12b3-f95e-4f63-88c0-64c28d1cbb17/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

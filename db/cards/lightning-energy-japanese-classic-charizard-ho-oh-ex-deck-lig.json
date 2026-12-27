@@ -1,0 +1,42 @@
+{
+ "id": "lightning-energy-japanese-classic-charizard-ho-oh-ex-deck-lig",
+ "name": "2023 Pokémon Classic Charizard and Ho-Oh Ex Deck Japanese Lightning Energy #LIG",
+ "game": "pokemon",
+ "match": [
+  "LIGHTNING ENERGY",
+  "CLASSIC CHARIZARD HO OH EX DECK"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 975,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 9",
+   "usd": 1499,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 999,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b5f30494-b230-480c-889e-fbe9973f4023/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

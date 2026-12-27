@@ -1,0 +1,45 @@
+{
+ "id": "mega-charizard-y-ex-play-prize-pack-series-9-22",
+ "name": "2026 Pokémon Play! Pokémon Prize Pack: Series 9 Mega Charizard Y Ex #22",
+ "game": "pokemon",
+ "match": [
+  "MEGA CHARIZARD Y EX",
+  "PLAY PRIZE PACK SERIES 9",
+  "22"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 1299,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 1999,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ef1c28de-dadb-435e-b425-983574443bc0/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

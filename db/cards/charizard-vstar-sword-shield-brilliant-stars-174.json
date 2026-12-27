@@ -1,0 +1,39 @@
+{
+ "id": "charizard-vstar-sword-shield-brilliant-stars-174",
+ "name": "2022 Pokémon Sword and Shield Brilliant Stars Secret Rare Charizard Vstar #174",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD VSTAR",
+  "SWORD SHIELD BRILLIANT STARS",
+  "174"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "BBlack Label 10",
+   "usd": 1920,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "BBlack Label 10",
+   "usd": 2760,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c1bbef3f-e7a1-43d8-a279-63b1e651e715/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
