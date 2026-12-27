@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10241 cards, 670895 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10244 cards, 670905 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148845,6 +148845,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-16 at $3,379
 
+## 2021 Pokémon Sword and Shield Evolving Skies Umbreon V #094
+`umbreon-v-sword-shield-evolving-skies-94` · checked 2026-12-28 · https://alt.xyz/itm/212c98fc-981e-4943-ba87-d08698a94061/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-04 at $350
+
 ## 2021 Pokémon Sword and Shield Evolving Skies Umbreon V #188
 `umbreon-v-sword-shield-evolving-skies-188` · checked 2026-12-28 · https://alt.xyz/itm/67c9aacd-f1b8-4f58-91fc-958208289809/sold
 
@@ -148928,6 +148933,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-vmax-japanese-sword-shield-climax-279` · checked 2026-12-27 · https://alt.xyz/itm/6dbc9f02-d9aa-4c09-881d-9383ea5c60ee/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-10 at $325
+
+## 2021 Pokémon Sword Shield Eevee Heroes Korean Umbreon V #85
+`umbreon-v-sword-shield-eevee-heroes-korean-85` · checked 2026-12-28 · https://alt.xyz/itm/b75f01b3-21ac-40f7-80a1-6e4b95afa416/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $305
 
 ## 2021 Pokémon Swsh Black Star Promo Prerelease Houndoom #90
 `houndoom-swsh-star-promo-prerelease-90` · checked 2026-12-27 · https://alt.xyz/itm/81b4dba6-c1a6-4acc-937f-4057f7ffed21/sold
@@ -157589,6 +157599,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `umbreon-scarlet-violet-prismatic-evolutions-reverse-holo-59` · checked 2026-12-28 · https://alt.xyz/itm/37c077a6-8adb-44b1-8b42-c80c4d26ca7a/sold
 
 - **PSA 10**: 7 sales, newest 2026-12-01 at $541
+
+## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Umbreon Ex #176
+`umbreon-ex-scarlet-violet-prismatic-evolutions-176` · checked 2026-12-28 · https://alt.xyz/itm/5c882886-712a-4edf-bf4d-434fb13e5177/sold
+
+- **BGS 10**: 2 sales, newest 2026-12-13 at $471
 
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Vaporeon Ex #23
 `vaporeon-ex-scarlet-violet-prismatic-evolutions-23` · checked 2026-12-27 · https://alt.xyz/itm/b677598b-7152-44cd-8d09-c8cd38bd08a5/sold

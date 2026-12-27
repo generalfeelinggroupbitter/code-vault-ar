@@ -1,0 +1,39 @@
+{
+ "id": "umbreon-ex-scarlet-violet-prismatic-evolutions-176",
+ "name": "2025 Pokémon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Umbreon Ex #176",
+ "game": "pokemon",
+ "match": [
+  "UMBREON EX",
+  "SCARLET VIOLET PRISMATIC EVOLUTIONS",
+  "176"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "BGS 10",
+   "usd": 471,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "BGS 10",
+   "usd": 308,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5c882886-712a-4edf-bf4d-434fb13e5177/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}
