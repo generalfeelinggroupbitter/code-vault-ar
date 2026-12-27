@@ -199,6 +199,12 @@
    "v": "Alt-reported Heritage (auction)"
   },
   {
+   "d": "2026-12-15",
+   "g": "SGC 9.5",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-14",
    "g": "PSA 8",
    "usd": 83,
@@ -821,7 +827,8 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/097a9132-f834-428a-ab5e-939fc6cd8bbb/sold"
+  "https://alt.xyz/itm/097a9132-f834-428a-ab5e-939fc6cd8bbb/sold",
+  "https://alt.xyz/itm/90a05550-9716-4bef-9145-7718f6d97b39/sold"
  ],
  "note": "Specials sweep: prerelease ($50+)",
  "asOf": "2026-12-27"

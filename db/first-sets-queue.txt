@@ -6005,7 +6005,6 @@ mega-charizard-x-ex-phantasmal-flames-pfl-de-german-holo-130 | SPECIALS SWEEP
 mega-charizard-x-ex-thai-ma2-t-blue-blaze-137 | SPECIALS SWEEP
 no-1-trainer-world-championships-promo-2006 | SPECIALS SWEEP
 no-4-trainer-world-championships-promo-2023 | SPECIALS SWEEP
-tropical-beach-star-promo-world-championships-bw50 | SPECIALS SWEEP
 no-3-trainer-promo-world-championships-2013 | SPECIALS SWEEP
 charizard-ex-dragon-national-championship-promo-holo-100-2003 | SPECIALS SWEEP
 tropical-wind-quarter-finalist-2004-world-championships-p-nintendo-star-promo-26 | SPECIALS SWEEP
@@ -6017,7 +6016,6 @@ deoxys-ex-regional-championships-16 | SPECIALS SWEEP
 jolteon-world-championships-deck-gold-101-2007 | SPECIALS SWEEP
 umbreon-ex-world-championship-promo-112-2006 | SPECIALS SWEEP
 espeon-dark-explorers-national-championships-holo-48 | SPECIALS SWEEP
-champions-festival-swsh-star-promo-296 | SPECIALS SWEEP
 championship-arena-nintendo-star-promo-28-2005 | SPECIALS SWEEP
 lugia-ex-world-championship-decks-105-2006 | SPECIALS SWEEP
 latias-gold-star-world-championship-decks-105-2006 | SPECIALS SWEEP
@@ -6079,7 +6077,6 @@ tropical-wind-2004-world-championships-p-nintendo-star-portuguese-promo-26 | SPE
 combusken-world-championships-promo-28-2004 | SPECIALS SWEEP
 jolteon-ex-promo-world-championships-109 | SPECIALS SWEEP
 gardevoir-ex-world-championships-promo-96-2004 | SPECIALS SWEEP
-paradise-resort-svp-en-sv-star-promo-world-championships-224 | SPECIALS SWEEP
 champions-festival-world-championship-staff-xy27-2014 | SPECIALS SWEEP
 pokemon-collector-world-championships-promo-97-2010 | SPECIALS SWEEP
 gengar-world-championships-decks-queengar-2009 | SPECIALS SWEEP
@@ -6121,7 +6118,6 @@ deoxys-ex-world-championship-decks-93-2006 | SPECIALS SWEEP
 cleffa-world-championships-decks-twinboar-17-2011 | SPECIALS SWEEP
 trubbish-world-championships-promo-56-2016 | SPECIALS SWEEP
 paradise-resort-mep-en-mega-evolution-star-promo-world-championships-92 | SPECIALS SWEEP
-tropical-wind-star-promo-world-championships-26 | SPECIALS SWEEP
 sableye-world-championships-promo-48-2009 | SPECIALS SWEEP
 wailord-ex-world-championships-promo-38-2015 | SPECIALS SWEEP
 oleada-tropical-world-championships-promo-spanish-hgss18-2010 | SPECIALS SWEEP
@@ -6276,7 +6272,6 @@ professor-elms-training-method-world-championship-decks-148-2004 | SPECIALS SWEE
 jirachi-gx-world-championships-promo-79-2019 | SPECIALS SWEEP
 regidrago-vstar-world-championship-decks-2004 | SPECIALS SWEEP
 tapu-lele-gx-world-championships-promo-60-2017 | SPECIALS SWEEP
-swampert-ex-wcd-world-championships-deck-rocky-beach-95-2004 | SPECIALS SWEEP
 mew-ex-world-championship-decks-46-2014 | SPECIALS SWEEP
 doublade-winter-regional-championships-84 | SPECIALS SWEEP
 manectric-ex-world-championship-decks-101-2006 | SPECIALS SWEEP
@@ -6335,7 +6330,6 @@ houndoom-neo-revelation-error-double-holo-8 | SPECIALS SWEEP
 blastoise-base-set-error-holo-2 | SPECIALS SWEEP
 dragonite-game-movie-promo-error-inverted-5 | SPECIALS SWEEP
 charizard-game-error-black-dot-holo-4 | SPECIALS SWEEP
-ho-oh-neo-revelation-1st-edition-error-double-holo-7 | SPECIALS SWEEP
 pikachu-organized-play-series-inverted-5-holo-12 | SPECIALS SWEEP
 venomoth-jungle-error-no-symbol-holo-13 | SPECIALS SWEEP
 computer-error-japanese-corocoro-comics-promo | SPECIALS SWEEP
@@ -6421,7 +6415,6 @@ dragonair-ex-dragon-frontiers-prerelease-holo-28 | SPECIALS SWEEP
 ivysaur-ex-crystal-guardians-prerelease-35 | SPECIALS SWEEP
 gengar-sword-shield-star-promo-prerelease-holo-241 | SPECIALS SWEEP
 galarian-moltres-swsh-bsp-prerelease-swsh125 | SPECIALS SWEEP
-snorlax-call-of-legends-prerelease-promo-33 | SPECIALS SWEEP
 latias-swsh-star-promo-prerelease-171 | SPECIALS SWEEP
 bruxish-holo-star-promo-prerelease-holo-sm11 | SPECIALS SWEEP
 blacephalon-star-promo-sm221 | SPECIALS SWEEP
@@ -6464,7 +6457,6 @@ koraidon-star-promo-91 | SPECIALS SWEEP
 bayleef-ex-unseen-forces-prerelease-35 | SPECIALS SWEEP
 hydreigon-star-promo-swsh037 | SPECIALS SWEEP
 charizard-p-team-up-pre-release-sm158 | SPECIALS SWEEP
-dragonair-delta-ex-dragon-frontiers-prerelease-28 | SPECIALS SWEEP
 kirlia-secret-wonders-prerelease-53 | SPECIALS SWEEP
 tatsugiri-star-promo-prerelease-118 | SPECIALS SWEEP
 bronzong-star-promo-swsh091 | SPECIALS SWEEP
@@ -6485,7 +6477,6 @@ zacian-star-mega-evolution-mep-en-promo-prerelease-holo-15 | SPECIALS SWEEP
 registeel-star-promo-sm75 | SPECIALS SWEEP
 aegislash-promo-prerelease-86 | SPECIALS SWEEP
 gabite-mysterious-treasures-prerelease-48 | SPECIALS SWEEP
-dark-gyarados-team-rocket-prerelease-8 | SPECIALS SWEEP
 doublade-mep-en-me-star-promo-prerelease-67 | SPECIALS SWEEP
 lucario-platinum-prerelease-53 | SPECIALS SWEEP
 flygon-mega-evolution-star-promo-prerelease-holo-16 | SPECIALS SWEEP
@@ -6497,12 +6488,10 @@ bucks-training-legends-awakened-prerelease-130 | SPECIALS SWEEP
 vaporeon-ex-scarlet-violet-prismatic-evolutions-23 | SPECIALS SWEEP
 tyrantrum-star-promo-prerelease-66 | SPECIALS SWEEP
 cleffa-scarlet-violet-star-obsidian-flames-promo-prerelease-37 | SPECIALS SWEEP
-slowbro-mep-en-me-star-promo-prerelease-83 | SPECIALS SWEEP
 buzzwole-star-promo-prerelease-sm218 | SPECIALS SWEEP
 cherrim-star-promo-swsh088 | SPECIALS SWEEP
 luxio-prerelease-52 | SPECIALS SWEEP
 tropius-platinum-rising-rivals-prerelease-52 | SPECIALS SWEEP
-mistys-seadra-gym-challenge-prerelease-error-9 | SPECIALS SWEEP
 seviper-star-promo-prerelease-sm46 | SPECIALS SWEEP
 lycanroc-star-promo-prerelease-sm118 | SPECIALS SWEEP
 charizard-sword-shield-star-promo-swsh066 | SPECIALS SWEEP
@@ -6511,7 +6500,6 @@ delcatty-star-promo-prerelease-sm132 | SPECIALS SWEEP
 gengar-sword-shield-star-promo-staff-prerelease-holo-swsh241 | SPECIALS SWEEP
 tropical-tidal-wave-nintendo-star-promo-staff-27 | SPECIALS SWEEP
 dragonite-legends-awakened-staff-2 | SPECIALS SWEEP
-leafeon-plasma-freeze-staff-11 | SPECIALS SWEEP
 kirlia-secret-wonders-promo-staff-prerelease-53 | SPECIALS SWEEP
 blastoise-ex-crystal-guardians-staff-14 | SPECIALS SWEEP
 shinx-city-championships-staff-98 | SPECIALS SWEEP
@@ -6532,7 +6520,6 @@ paradise-resort-scarlet-violet-star-promo-staff-45 | SPECIALS SWEEP
 champions-festival-sword-shield-star-promo-staff-296 | SPECIALS SWEEP
 shellos-secret-wonders-staff-107 | SPECIALS SWEEP
 espeon-dark-explorers-promo-staff-48 | SPECIALS SWEEP
-archeops-swsh-star-promo-staff-prerelease-272 | SPECIALS SWEEP
 electropower-lost-thunder-staff-172 | SPECIALS SWEEP
 machamp-star-promo-staff-prerelease-xy13 | SPECIALS SWEEP
 electivire-staff-3 | SPECIALS SWEEP
@@ -6567,7 +6554,6 @@ magneton-scarlet-violet-star-promo-staff-prerelease-153 | SPECIALS SWEEP
 surfer-surging-sparks-staff-187 | SPECIALS SWEEP
 galarian-zapdos-holo-sword-shield-star-promo-staff-prerelease-holo-swsh124 | SPECIALS SWEEP
 decidueye-swsh-star-promo-staff-prerelease-35 | SPECIALS SWEEP
-salamence-dragon-vault-staff-8 | SPECIALS SWEEP
 team-rockets-tyranitar-destined-rivals-staff-prerelease-96 | SPECIALS SWEEP
 team-rockets-mimikyu-scarlet-violet-destined-rivals-staff-prerelease-87 | SPECIALS SWEEP
 ethans-typhlosion-scarlet-violet-destined-rivals-staff-prerelease-34 | SPECIALS SWEEP
@@ -6624,7 +6610,6 @@ drifblim-star-promo-staff-prerelease-135 | SPECIALS SWEEP
 hoopa-star-promo-staff-xy147 | SPECIALS SWEEP
 gumshoos-star-promo-staff-prerelease-sm97 | SPECIALS SWEEP
 volcanion-star-promo-staff-prerelease-xy145 | SPECIALS SWEEP
-electivire-triumphant-promo-staff-prerelease-20 | SPECIALS SWEEP
 thwackey-twilight-masquerade-star-promo-staff-prerelease-115 | SPECIALS SWEEP
 luxio-staff-prerelease-52 | SPECIALS SWEEP
 dragalge-star-promo-staff-xy10 | SPECIALS SWEEP
@@ -6654,7 +6639,6 @@ pokegear-3-0-unbroken-bonds-staff-holo-182 | SPECIALS SWEEP
 diantha-forbidden-light-staff-reverse-holo-105 | SPECIALS SWEEP
 galarian-perrserker-swsh-star-promo-staff-prerelease-8 | SPECIALS SWEEP
 malamar-star-promo-sm117 | SPECIALS SWEEP
-kirlia-star-sword-shield-promo-staff-prerelease-swsh271 | SPECIALS SWEEP
 mawile-scarlet-violet-star-obisdian-flame-promo-staff-prerelease-39 | SPECIALS SWEEP
 accelgor-noble-victories-staff-holo-12 | SPECIALS SWEEP
 luxio-staff-52 | SPECIALS SWEEP
@@ -6669,7 +6653,6 @@ xatu-star-scarlet-violet-svp-en-promo-staff-prerelease-59 | SPECIALS SWEEP
 miraidon-star-promo-prerelease-82 | SPECIALS SWEEP
 bibarel-sword-shield-star-brilliant-promo-staff-prerelease-holo-swsh188 | SPECIALS SWEEP
 liepard-sword-shield-star-brilliant-promo-staff-prerelease-holo-187 | SPECIALS SWEEP
-lycanroc-holo-star-promo-staff-prerelease-holo-sm118 | SPECIALS SWEEP
 gabite-platinum-supreme-victors-promo-holo-59147 | SPECIALS SWEEP
 ultra-ball-shining-legends-staff-68 | SPECIALS SWEEP
 white-kyurem-star-promo-staff-xy128 | SPECIALS SWEEP
@@ -9413,3 +9396,20 @@ dark-gengar-neo-destiny-unlimited-holo-6 | Neo Destiny
 dark-porygon2-neo-destiny-1st-edition-holo-8 | Neo Destiny
 dark-feraligatr-neo-destiny-1st-edition-holo-5 | Neo Destiny
 shining-noctowl-neo-destiny-1st-edition-holo-110 | Neo Destiny
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

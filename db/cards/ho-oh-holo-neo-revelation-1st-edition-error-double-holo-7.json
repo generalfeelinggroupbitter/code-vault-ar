@@ -36,6 +36,18 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-19",
+   "g": "CGC 7.5",
+   "usd": 1500,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 8",
+   "usd": 3000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-09-30",
    "g": "PSA 8",
    "usd": 10500,
@@ -46,7 +58,8 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/9315acd4-48f4-4a82-a940-e4fee5139a67/sold"
+  "https://alt.xyz/itm/9315acd4-48f4-4a82-a940-e4fee5139a67/sold",
+  "https://alt.xyz/itm/8b97bfc7-cef7-401a-b93e-bf6f2561faa8/sold"
  ],
  "note": "Specials sweep: errors and misprints ($50+)",
  "asOf": "2026-12-27"

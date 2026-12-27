@@ -67,6 +67,12 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-27",
+   "g": "PSA 9",
+   "usd": 567,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-11-22",
    "g": "CGC 9",
    "usd": 52,
@@ -121,6 +127,12 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 2100,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-01",
    "g": "CGC 8.5",
    "usd": 138,
@@ -161,13 +173,22 @@
    "g": "PSA 10",
    "usd": 710,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 10000,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/604a7b6a-2e22-46ca-be43-d263787a260e/sold"
+  "https://alt.xyz/itm/604a7b6a-2e22-46ca-be43-d263787a260e/sold",
+  "https://alt.xyz/itm/36727fb5-3696-46d0-8d83-35132ca7bafe/sold",
+  "https://alt.xyz/itm/394782bd-7375-43fb-a0e3-e1008b7c9d04/sold",
+  "https://alt.xyz/itm/dd749446-6cda-4413-8891-a6786544d3b5/sold"
  ],
  "note": "Specials sweep: championship promos ($50+)",
  "asOf": "2026-12-27"

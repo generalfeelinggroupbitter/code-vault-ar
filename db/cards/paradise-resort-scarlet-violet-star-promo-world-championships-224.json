@@ -25,6 +25,12 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-20",
+   "g": "PSA 9",
+   "usd": 898,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-13",
    "g": "PSA 9",
    "usd": 144,
@@ -137,7 +143,8 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/575ca72b-f5b6-4392-bc9b-221c75bc93d1/sold"
+  "https://alt.xyz/itm/575ca72b-f5b6-4392-bc9b-221c75bc93d1/sold",
+  "https://alt.xyz/itm/21bd90fd-3423-4812-8040-06fd74c1901e/sold"
  ],
  "note": "Specials sweep: championship promos ($50+)",
  "asOf": "2026-12-27"

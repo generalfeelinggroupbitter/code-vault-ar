@@ -34,13 +34,20 @@
    "g": "PSA 9",
    "usd": 65,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "CGC 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/4312c341-cd35-4e36-afd5-f4f6ad8cb45a/sold"
+  "https://alt.xyz/itm/4312c341-cd35-4e36-afd5-f4f6ad8cb45a/sold",
+  "https://alt.xyz/itm/3c95a027-c0ff-4165-b9a0-b7906b6c0ee4/sold"
  ],
  "note": "Specials sweep: staff and prerelease ($50+)",
  "asOf": "2026-12-27"

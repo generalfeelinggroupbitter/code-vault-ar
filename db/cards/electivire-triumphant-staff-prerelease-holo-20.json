@@ -29,6 +29,12 @@
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
+   "d": "2026-10-04",
+   "g": "CGC 9",
+   "usd": 222,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-10-03",
    "g": "PSA 7",
    "usd": 205,
@@ -364,7 +370,8 @@
  ],
  "sources": [
   "https://alt.xyz/itm/83675de4-1ae7-4a2f-bd34-83aa4e627319/sold",
-  "https://alt.xyz/itm/d9c03cab-b3d2-47c8-913d-931b273bc07f/sold"
+  "https://alt.xyz/itm/d9c03cab-b3d2-47c8-913d-931b273bc07f/sold",
+  "https://alt.xyz/itm/72a74476-268c-4140-82e6-cb41a246dba5/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
  "asOf": "2026-12-18",

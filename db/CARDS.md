@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9804 cards, 668925 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9787 cards, 668913 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15207,11 +15207,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-29 at $81
 
 ## 2000 Gym Challenge - Unlimited - English Prerelease Black Dot Error Misty's Seadra #9
-`mistys-seadra-gym-challenge-prerelease-error-9` · checked 2026-12-27 · https://alt.xyz/itm/643a8317-97c8-474c-a773-f2693055aaa0/sold
-
-- **CGC 8.5**: 1 sale, newest 2026-11-15 at $63
-
-## 2000 Gym Challenge - Unlimited - English Prerelease Black Dot Error Misty's Seadra #9
 `mistys-seadra-gym-challenge-prerelease-error-black-dot-9` · checked 2026-12-27 · https://alt.xyz/itm/643a8317-97c8-474c-a773-f2693055aaa0/sold
 
 - **CGC 8.5**: 1 sale, newest 2026-11-15 at $63
@@ -20119,13 +20114,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-01-11 at $24
 - **PSA 8.5**: 4 sales, newest 2026-11-15 at $56
 
-## 2000 Pokémon Team Rocket Holographic Prerelease Dark Gyarados #8
-`dark-gyarados-team-rocket-prerelease-8` · checked 2026-12-27 · https://alt.xyz/itm/90a05550-9716-4bef-9145-7718f6d97b39/sold
-
-- **SGC 9.5**: 1 sale, newest 2026-12-15 at $100
-
 ## 2000 Pokémon Team Rocket League Prerelease Holo Dark Gyarados #8
-`dark-gyarados-team-rocket-league-prerelease-holo-8` · checked 2026-12-27 · https://alt.xyz/itm/097a9132-f834-428a-ab5e-939fc6cd8bbb/sold
+`dark-gyarados-team-rocket-league-prerelease-holo-8` · checked 2026-12-27 · https://alt.xyz/itm/097a9132-f834-428a-ab5e-939fc6cd8bbb/sold, https://alt.xyz/itm/90a05550-9716-4bef-9145-7718f6d97b39/sold
 
 - **PSA 10**: 13 sales, newest 2026-12-20 at $1,650
 - **PSA 9**: 16 sales, newest 2026-12-20 at $150
@@ -20142,6 +20132,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 11 sales, newest 2026-12-13 at $62
 - **CGC 7**: 2 sales, newest 2026-10-31 at $53
 - **CGC 7.5**: 3 sales, newest 2026-10-27 at $55
+- **SGC 9.5**: 1 sale, newest 2026-12-15 at $100
 
 ## 2000 Pokémon Team Rocket Missing Holo Error Dark Dragonite #5
 `dark-dragonite-team-rocket-error-missing-holo-5` · checked 2026-12-27 · https://alt.xyz/itm/26b611b2-db6a-42c6-9b8e-5bd9a78bb939/sold
@@ -24327,12 +24318,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-04 at $90
 - **CGC Pristine 10**: 1 sale, newest 2025-12-10 at $1,500
 
-## 2001 Pokémon Neo Revelation 1st Edition Double Holo Error Ho-Oh #7
-`ho-oh-neo-revelation-1st-edition-error-double-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/8b97bfc7-cef7-401a-b93e-bf6f2561faa8/sold
-
-- **CGC 8**: 1 sale, newest 2026-11-01 at $3,000
-- **CGC 7.5**: 1 sale, newest 2026-11-19 at $1,500
-
 ## 2001 Pokémon Neo Revelation 1st Edition Double Holo Error Misdreavus #11
 `misdreavus-neo-revelation-1st-edition-error-double-holo-11` · checked 2026-12-27 · https://alt.xyz/itm/c69e13fb-ee77-4fee-bea3-6f4f9c35562e/sold
 
@@ -24633,11 +24618,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-08 at $810
 
 ## 2001 Pokémon Neo Revelation 1st Edition-Double Holo Error Ho Oh Holo #7
-`ho-oh-holo-neo-revelation-1st-edition-error-double-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/9315acd4-48f4-4a82-a940-e4fee5139a67/sold
+`ho-oh-holo-neo-revelation-1st-edition-error-double-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/9315acd4-48f4-4a82-a940-e4fee5139a67/sold, https://alt.xyz/itm/8b97bfc7-cef7-401a-b93e-bf6f2561faa8/sold
 
 - **PSA 8**: 2 sales, newest 2026-11-22 at $6,300
 - **PSA 6**: 1 sale, newest 2026-12-21 at $3,700
 - **PSA 5**: 1 sale, newest 2026-12-20 at $2,520
+- **CGC 8**: 1 sale, newest 2026-11-01 at $3,000
+- **CGC 7.5**: 1 sale, newest 2026-11-19 at $1,500
 
 ## 2001 Pokémon Neo Revelation Double Holo Ampharos #1
 `ampharos-neo-revelation-double-holo-1` · checked 2026-12-27 · https://alt.xyz/itm/e03d23f8-f728-4f7d-87b3-4f64da82bd24/sold
@@ -33519,11 +33506,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-12-17 at $1,125
 
 ## 2002 Pokémon USA Promo Cards World Championship No Stamp Tropical Wind #26B
-`tropical-wind-usa-cards-promo-world-championships-26` · checked 2026-12-27 · https://alt.xyz/itm/3228a6cc-c8b7-477b-8cf8-0fd0fccfd895/sold
+`tropical-wind-usa-cards-promo-world-championships-26` · checked 2026-12-27 · https://alt.xyz/itm/3228a6cc-c8b7-477b-8cf8-0fd0fccfd895/sold, https://alt.xyz/itm/fae9ff64-b257-4457-9654-ce0091e6c00f/sold
 
 - **PSA 10**: 5 sales, newest 2026-12-10 at $2,125
 - **PSA 9**: 9 sales, newest 2026-12-13 at $400
-- **PSA 7**: 1 sale, newest 2026-10-04 at $152
+- **PSA 8**: 1 sale, newest 2026-12-17 at $179
+- **PSA 7**: 3 sales, newest 2026-12-07 at $220
+- **CGC 9**: 3 sales, newest 2026-12-16 at $250
+- **CGC 8**: 1 sale, newest 2026-12-13 at $300
 
 ## 2003 Ex Sandstorm (2003 Copyright, W/ "E" Symbol) English Missing Retreat Cost Error Marill #68
 `marill-ex-sandstorm-2003-copyright-w-e-symbol-error-missing-68` · checked 2026-12-27 · https://alt.xyz/itm/7dcf776e-d2e0-45b0-885c-7fa60ffe7365/sold
@@ -34990,14 +34980,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-10-12 at $170
 - **CGC 9**: 1 sale, newest 2026-10-02 at $115
-
-## 2004 Pokémon Black Star Promo World Championships Unstamped Tropical Wind #26
-`tropical-wind-star-promo-world-championships-26` · checked 2026-12-27 · https://alt.xyz/itm/fae9ff64-b257-4457-9654-ce0091e6c00f/sold
-
-- **PSA 8**: 1 sale, newest 2026-12-17 at $179
-- **PSA 7**: 2 sales, newest 2026-12-07 at $220
-- **CGC 9**: 3 sales, newest 2026-12-16 at $250
-- **CGC 8**: 1 sale, newest 2026-12-13 at $300
 
 ## 2004 Pokémon E-League Winner Promo Flygon #15
 `flygon-e-league-winner-promo-15` · checked 2026-12-27 · https://alt.xyz/itm/7500f18a-41a9-4cb7-8c86-30e601f79923/sold
@@ -38406,11 +38388,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 1**: 1 sale, newest 2026-12-23 at $85
 
-## 2004 Pokémon Wcd-World Championships Deck Rocky Beach Swampert Ex #95
-`swampert-ex-wcd-world-championships-deck-rocky-beach-95-2004` · checked 2026-12-27 · https://alt.xyz/itm/c202f28e-e699-4a1d-a4ce-787f20cbbc65/sold
-
-- **PSA 6**: 1 sale, newest 2026-12-18 at $61
-
 ## 2004 Pokémon World Championships Promo Blaziken Tech Blaziken Ex #89
 `blaziken-ex-world-championships-tech-promo-89-2004` · checked 2026-12-27 · https://alt.xyz/itm/dc4fdf12-9910-4254-857e-a9b8ac8c8a52/sold
 
@@ -38452,10 +38429,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $634
 
 ## 2004 Pokémon World Championships Promo Rocky Beach Swampert Ex #95
-`swampert-ex-world-championships-promo-95-2004` · checked 2026-12-27 · https://alt.xyz/itm/c766efb1-fdac-4795-8ee3-3649a46097bc/sold
+`swampert-ex-world-championships-promo-95-2004` · checked 2026-12-27 · https://alt.xyz/itm/c766efb1-fdac-4795-8ee3-3649a46097bc/sold, https://alt.xyz/itm/c202f28e-e699-4a1d-a4ce-787f20cbbc65/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-29 at $795
 - **PSA 8**: 1 sale, newest 2026-11-01 at $72
+- **PSA 6**: 1 sale, newest 2026-12-18 at $61
 - **PSA 5**: 1 sale, newest 2026-11-02 at $110
 - **CGC 9**: 1 sale, newest 2026-10-04 at $100
 
@@ -43574,11 +43552,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 9.5**: 1 sale, newest 2026-11-22 at $300
 
-## 2006 Ex Dragon Frontiers English Prerelease Dragonair Delta #28
-`dragonair-delta-ex-dragon-frontiers-prerelease-28` · checked 2026-12-27 · https://alt.xyz/itm/37b328d9-0387-47bc-bfd8-ed30b1529c85/sold
-
-- **CGC 8**: 1 sale, newest 2026-10-19 at $204
-
 ## 2006 Ex Holon Phantoms English Prerelease Exeggutor #41
 `exeggutor-ex-holon-phantoms-prerelease-41` · checked 2026-12-27 · https://alt.xyz/itm/a5d16821-0137-494a-b96c-212032eda3e2/sold
 
@@ -45334,12 +45307,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-19 at $4,920
 
 ## 2006 Pokémon Ex Dragon Frontiers Prerelease Holo Dragonair #28
-`dragonair-ex-dragon-frontiers-prerelease-holo-28` · checked 2026-12-27 · https://alt.xyz/itm/a789725a-912d-474f-a7e7-740e5104fe3d/sold
+`dragonair-ex-dragon-frontiers-prerelease-holo-28` · checked 2026-12-27 · https://alt.xyz/itm/a789725a-912d-474f-a7e7-740e5104fe3d/sold, https://alt.xyz/itm/37b328d9-0387-47bc-bfd8-ed30b1529c85/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-21 at $475
 - **PSA 9**: 1 sale, newest 2026-12-06 at $219
 - **PSA 8**: 1 sale, newest 2026-10-04 at $200
 - **PSA 7**: 1 sale, newest 2026-10-25 at $128
+- **CGC 8**: 1 sale, newest 2026-10-19 at $204
 
 ## 2006 Pokémon Ex Firered and Leafgreen Promo World Championship Blastoise Ex #104
 `blastoise-ex-firered-leafgreen-promo-world-championships-104` · checked 2026-12-27 · https://alt.xyz/itm/f8ae664f-ff58-432d-bbe6-722e692e9f95/sold
@@ -72400,13 +72374,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-25 at $1,500
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Prerelease Staff Electivire #20
-`electivire-triumphant-staff-prerelease-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/83675de4-1ae7-4a2f-bd34-83aa4e627319/sold, https://alt.xyz/itm/d9c03cab-b3d2-47c8-913d-931b273bc07f/sold
+`electivire-triumphant-staff-prerelease-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/83675de4-1ae7-4a2f-bd34-83aa4e627319/sold, https://alt.xyz/itm/d9c03cab-b3d2-47c8-913d-931b273bc07f/sold, https://alt.xyz/itm/72a74476-268c-4140-82e6-cb41a246dba5/sold
 
 - **PSA 10**: 16 sales, newest 2026-05-31 at $1,980
 - **PSA 9**: 16 sales, newest 2026-09-10 at $600
 - **PSA 8**: 16 sales, newest 2026-11-14 at $140
 - **PSA 7**: 8 sales, newest 2026-10-03 at $205
 - **PSA 6**: 1 sale, newest 2024-10-03 at $35
+- **CGC 9**: 1 sale, newest 2026-10-04 at $222
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Solrock #9
 `solrock-triumphant-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/2be4da43-cef4-4111-8357-e10ff4d6c1c7/sold, https://alt.xyz/itm/a605f81e-e436-41a7-ba44-3add67d8f328/sold
@@ -76579,11 +76554,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-08-05 at $22
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $1,470
 
-## 2010 Triumphant English Triumphant Prerelease Promo Staff Electivire #20
-`electivire-triumphant-promo-staff-prerelease-20` · checked 2026-12-27 · https://alt.xyz/itm/72a74476-268c-4140-82e6-cb41a246dba5/sold
-
-- **CGC 9**: 1 sale, newest 2026-10-04 at $222
-
 ## 2010 Tyranitar Constructed Starter Deck Japanese 1st Edition Holo Tyranitar #9
 `tyranitar-japanese-constructed-starter-deck-1st-edition-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/9d231051-cac5-4c21-a1f2-559f0a779aad/sold, https://alt.xyz/itm/107c7755-44c0-4bf7-8043-163cf13ee39a/sold
 
@@ -77858,14 +77828,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-12-04 at $150
 
 ## 2011 Pokémon Black and White Black Star World Championships Promo Semi-Finalist Tropical Beach #BW50
-`tropical-beach-star-world-championships-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/fb1681e1-1646-4fdf-988f-08e46e2c46f3/sold, https://alt.xyz/itm/4b3eae04-19b5-4882-ae2e-611af9c262aa/sold
+`tropical-beach-star-world-championships-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/fb1681e1-1646-4fdf-988f-08e46e2c46f3/sold, https://alt.xyz/itm/4b3eae04-19b5-4882-ae2e-611af9c262aa/sold, https://alt.xyz/itm/ec61805f-be74-4a6f-a20d-84725e8595c6/sold, https://alt.xyz/itm/101f376d-7e18-42b9-9809-eb09896ca27c/sold, https://alt.xyz/itm/4208cabb-15df-42b4-ab97-5c593453fc14/sold
 
 - **PSA 9**: 2 sales, newest 2025-03-01 at $888
 - **PSA 8**: 2 sales, newest 2025-05-03 at $526
 - **PSA 7**: 1 sale, newest 2024-12-15 at $408
 - **CGC 9.5**: 1 sale, newest 2026-02-12 at $810
-- **CGC 9**: 7 sales, newest 2026-12-11 at $1,275
-- **CGC 8.5**: 9 sales, newest 2026-12-11 at $967
+- **CGC 9**: 8 sales, newest 2026-12-11 at $1,275
+- **CGC 8.5**: 13 sales, newest 2026-12-20 at $12,200
+- **CGC 8**: 5 sales, newest 2026-12-19 at $3,083
+- **CGC 4.5**: 1 sale, newest 2026-11-01 at $660
 
 ## 2011 Pokémon Black and White Cracked Ice Holo Zoroark #71
 `zoroark-cracked-ice-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/3f5b6510-0b6e-4e2a-9ae4-145aec9de7b9/sold, https://alt.xyz/itm/214ff828-d7c2-4779-a78c-1713084274c6/sold
@@ -79635,7 +79607,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2025-09-26 at $12
 
 ## 2011 Pokémon Call of Legends Prerelease Holo Snorlax #33
-`snorlax-call-of-legends-prerelease-holo-33` · checked 2026-12-23 · https://alt.xyz/itm/91850805-f32d-4a29-93f3-1d5e4d0bebf1/sold, https://alt.xyz/itm/f0d7142d-e2d8-4d81-a81f-541bbae825f1/sold
+`snorlax-call-of-legends-prerelease-holo-33` · checked 2026-12-23 · https://alt.xyz/itm/91850805-f32d-4a29-93f3-1d5e4d0bebf1/sold, https://alt.xyz/itm/f0d7142d-e2d8-4d81-a81f-541bbae825f1/sold, https://alt.xyz/itm/03f6bd43-7458-42cd-ad18-4ffb3851e220/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-08 at $20,400
 - **PSA 9**: 14 sales, newest 2026-12-16 at $2,050
@@ -79649,16 +79621,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 10 sales, newest 2026-12-09 at $1,059
 - **CGC 8**: 5 sales, newest 2026-09-22 at $700
 - **CGC 7**: 1 sale, newest 2026-12-10 at $700
-- **BGS 8.5**: 1 sale, newest 2026-02-25 at $299
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $1,158
 - **CGC 6**: 2 sales, newest 2026-10-18 at $288
 - **CGC 6.5**: 2 sales, newest 2026-12-06 at $468
 - **CGC 7.5**: 3 sales, newest 2026-10-29 at $999
 - **PSA Authentic**: 4 sales, newest 2026-12-21 at $285
-
-## 2011 Pokémon Call of Legends Prerelease Promo Snorlax #33
-`snorlax-call-of-legends-prerelease-promo-33` · checked 2026-12-27 · https://alt.xyz/itm/03f6bd43-7458-42cd-ad18-4ffb3851e220/sold
-
-- **BGS 8.5**: 1 sale, newest 2026-11-19 at $1,158
 
 ## 2011 Pokémon Call of Legends Promo Crosshatch Play! Holo Grass Energy #8895
 `grass-energy-call-of-legends-promo-holo-8895` · checked 2026-12-20 · https://alt.xyz/itm/9529c6be-4b65-442e-89e9-8888897ee82c/sold, https://alt.xyz/itm/97a362fc-d002-4dae-88f8-13311513e7af/sold
@@ -82455,14 +82422,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 2 sales, newest 2026-11-08 at $117
 
-## 2012 Pokémon Black and White Black Star Promos World Championship Finalist Tropical Beach #BW50
-`tropical-beach-star-promo-world-championships-bw50` · checked 2026-12-27 · https://alt.xyz/itm/ec61805f-be74-4a6f-a20d-84725e8595c6/sold, https://alt.xyz/itm/101f376d-7e18-42b9-9809-eb09896ca27c/sold, https://alt.xyz/itm/4208cabb-15df-42b4-ab97-5c593453fc14/sold
-
-- **CGC 9**: 1 sale, newest 2026-11-08 at $55,200
-- **CGC 8.5**: 4 sales, newest 2026-12-20 at $12,200
-- **CGC 8**: 5 sales, newest 2026-12-19 at $3,083
-- **CGC 4.5**: 1 sale, newest 2026-11-01 at $660
-
 ## 2012 Pokémon Black and White Boundaries Crossed Celebi Ex #9
 `celebi-ex-boundaries-crossed-9` · checked 2026-12-21 · https://alt.xyz/itm/4273ccba-2110-47b4-906d-4276af707191/sold, https://alt.xyz/itm/c14e606c-0b55-4511-b2b0-a185c9c56d5b/sold
 
@@ -83634,11 +83593,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2026-08-13 at $14
 - **CGC 7.5**: 1 sale, newest 2026-09-06 at $13
 - **CGC Pristine 10**: 3 sales, newest 2025-11-07 at $90
-
-## 2012 Pokémon Black and White Dragon Vault Crosshatch '13 Spring Regional Championships Staff Salamence #8
-`salamence-dragon-vault-staff-8` · checked 2026-12-27 · https://alt.xyz/itm/ebfd183c-5d19-43b2-9a26-00aec4d500fe/sold
-
-- **PSA 8**: 4 sales, newest 2026-12-02 at $347
 
 ## 2012 Pokémon Black and White Dragon Vault Crosshatch '13 Spring Regional Championships Staff Salamence #8
 `salamence-dragon-vault-staff-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/f5027cae-945d-431e-bc7a-80eabbc282a1/sold, https://alt.xyz/itm/ebfd183c-5d19-43b2-9a26-00aec4d500fe/sold
@@ -89758,15 +89712,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-12-03 at $42
 - **CGC Authentic**: 1 sale, newest 2026-06-09 at $43
 
-## 2013 Pokémon Black and White Plasma Freeze North American State/Province/Territory Championships Staff Leafeon #11
-`leafeon-plasma-freeze-staff-11` · checked 2026-12-27 · https://alt.xyz/itm/da413a7f-67be-472c-a0c2-957feee07b6a/sold
-
-- **PSA 10**: 1 sale, newest 2026-09-30 at $10,000
-- **PSA 9**: 1 sale, newest 2026-11-22 at $900
-- **PSA 8**: 3 sales, newest 2026-12-16 at $600
-- **CGC 9**: 2 sales, newest 2026-12-14 at $510
-- **CGC 8.5**: 1 sale, newest 2026-12-23 at $305
-
 ## 2013 Pokémon Black and White Plasma Freeze Promo Cosmos Holo XY Single Pack Blisters Exclusive Dragonite #83
 `dragonite-plasma-freeze-promo-cosmos-holo-83` · checked 2026-12-21 · https://alt.xyz/itm/464b6d0f-4405-46bf-a855-23d2e2e66756/sold, https://alt.xyz/itm/a43ab214-691a-4af4-87c1-67d7d660b98e/sold
 
@@ -92103,7 +92048,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-19 at $60
 
 ## 2013 Pokémon Plasma Freeze Crosshatch Holo Staff State/Providence/Territorychampionships Leafeon #11
-`leafeon-plasma-freeze-staff-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/a354f279-40ab-472c-ade2-4dbb07ef087c/sold, https://alt.xyz/itm/beb32078-b456-4bee-a23a-9ec809fc661d/sold
+`leafeon-plasma-freeze-staff-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/a354f279-40ab-472c-ade2-4dbb07ef087c/sold, https://alt.xyz/itm/beb32078-b456-4bee-a23a-9ec809fc661d/sold, https://alt.xyz/itm/da413a7f-67be-472c-a0c2-957feee07b6a/sold
 
 - **PSA 10**: 8 sales, newest 2026-09-30 at $10,000
 - **PSA 9**: 14 sales, newest 2026-11-22 at $900
@@ -92111,7 +92056,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 4 sales, newest 2023-09-03 at $23
 - **PSA 6**: 1 sale, newest 2026-03-16 at $160
 - **CGC 9**: 5 sales, newest 2026-12-14 at $510
-- **CGC 8.5**: 4 sales, newest 2026-07-12 at $186
+- **CGC 8.5**: 5 sales, newest 2026-12-23 at $305
 - **SGC 10**: 1 sale, newest 2023-03-03 at $225
 
 ## 2013 Pokémon Plasma Freeze Holo Absol #67
@@ -119248,11 +119193,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-10-18 at $204
 - **BGS 9**: 1 sale, newest 2023-05-07 at $41
 
-## 2017 Pokémon Sm Black Star Promo Forbidden Light Prerelease Staff Lycanroc-Holo #SM118
-`lycanroc-holo-star-promo-staff-prerelease-holo-sm118` · checked 2026-12-27 · https://alt.xyz/itm/7cebefa3-458f-47cc-9661-4bd690503b44/sold
-
-- **PSA 8**: 1 sale, newest 2026-11-15 at $90
-
 ## 2017 Pokémon Sm Black Star Promo Guardians Rising Prerelease Staff Alolan Sandslash #SM18
 `alolan-sandslash-star-promo-staff-prerelease-sm18` · checked 2026-12-25 · https://alt.xyz/itm/22637f38-6867-4eed-adfd-fc7655e067c3/sold, https://alt.xyz/itm/58837bc0-1411-4ca9-848c-e0f46dce7ee1/sold
 
@@ -125073,11 +125013,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-14 at $86
 
 ## 2018 Black Star Promos - Sun & Moon English Forbidden Light Prerelease Staff Lycanroc #SM118
-`lycanroc-star-promo-staff-prerelease-sm118` · checked 2026-12-25 · https://alt.xyz/itm/78b9fc34-0646-4fb9-ac8e-cce16662fda3/sold, https://alt.xyz/itm/5e0b6813-f5c3-4263-906c-a283691ffec5/sold
+`lycanroc-star-promo-staff-prerelease-sm118` · checked 2026-12-25 · https://alt.xyz/itm/78b9fc34-0646-4fb9-ac8e-cce16662fda3/sold, https://alt.xyz/itm/5e0b6813-f5c3-4263-906c-a283691ffec5/sold, https://alt.xyz/itm/7cebefa3-458f-47cc-9661-4bd690503b44/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-15 at $1,410
 - **PSA 9**: 7 sales, newest 2026-08-23 at $118
-- **PSA 8**: 4 sales, newest 2026-11-27 at $100
+- **PSA 8**: 5 sales, newest 2026-11-27 at $100
 - **CGC 9**: 1 sale, newest 2026-06-23 at $200
 - **CGC 8.5**: 3 sales, newest 2026-08-07 at $170
 - **CGC 8**: 3 sales, newest 2026-11-11 at $150
@@ -148360,12 +148300,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-05 at $100
 - **CGC 8.5**: 1 sale, newest 2026-10-29 at $313
 
-## 2022 Black Star Promos - Sword & Shield English Prerelease Staff Kirlia #SWSH271
-`kirlia-star-sword-shield-promo-staff-prerelease-swsh271` · checked 2026-12-27 · https://alt.xyz/itm/83c89a79-0d42-4193-ac84-a231ee21516e/sold
-
-- **PSA 9**: 1 sale, newest 2026-10-17 at $119
-- **CGC 9**: 1 sale, newest 2026-10-16 at $101
-
 ## 2022 Black Star Promos - Sword & Shield English Prerelease Staff Rapidash #SWSH270
 `rapidash-star-sword-shield-promo-staff-prerelease-swsh270` · checked 2026-12-27 · https://alt.xyz/itm/bf950ff7-ee32-4ffe-a014-c377c6c8dae1/sold
 
@@ -149812,10 +149746,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-05 at $71
 
 ## 2022 Pokémon Sword and Shield Black Star Promo Silver Tempest Judge Gift Prerelease Staff Archeops #SWSH272
-`archeops-silver-tempest-judge-gift-staff-prerelease-promo-swsh272` · checked 2026-12-27 · https://alt.xyz/itm/65f4d986-4848-4dcc-bfec-e81178194044/sold
+`archeops-silver-tempest-judge-gift-staff-prerelease-promo-swsh272` · checked 2026-12-27 · https://alt.xyz/itm/65f4d986-4848-4dcc-bfec-e81178194044/sold, https://alt.xyz/itm/aa975965-26e6-4880-a687-9b9c3616890f/sold
 
+- **PSA 10**: 1 sale, newest 2026-12-21 at $1,525
 - **PSA 9**: 2 sales, newest 2026-12-24 at $168
-- **PSA 8**: 2 sales, newest 2026-12-07 at $100
+- **PSA 8**: 3 sales, newest 2026-12-07 at $100
 
 ## 2022 Pokémon Sword and Shield Black Star Promo Ultra Premium Collection Charizard Vstar #262
 `charizard-vstar-sword-shield-star-promo-262` · checked 2026-12-27 · https://alt.xyz/itm/b9d0ea90-2ed0-4426-907c-425bde6d1abf/sold
@@ -149829,10 +149764,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-18 at $400
 
 ## 2022 Pokémon Sword and Shield Black Star Promos World Championship 2022 Champions Festival #SWSH296
-`champions-festival-sword-shield-star-promo-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/604a7b6a-2e22-46ca-be43-d263787a260e/sold
+`champions-festival-sword-shield-star-promo-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/604a7b6a-2e22-46ca-be43-d263787a260e/sold, https://alt.xyz/itm/36727fb5-3696-46d0-8d83-35132ca7bafe/sold, https://alt.xyz/itm/394782bd-7375-43fb-a0e3-e1008b7c9d04/sold, https://alt.xyz/itm/dd749446-6cda-4413-8891-a6786544d3b5/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $435
-- **PSA 9**: 1 sale, newest 2026-11-17 at $330
+- **PSA 10**: 4 sales, newest 2026-12-01 at $435
+- **PSA 9**: 3 sales, newest 2026-11-27 at $567
 - **PSA 8**: 4 sales, newest 2026-11-20 at $149
 - **PSA 7**: 1 sale, newest 2026-10-13 at $125
 - **CGC 10**: 4 sales, newest 2026-12-21 at $213
@@ -149865,12 +149800,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `lugia-v-sword-shield-silver-tempest-error-inverted-138` · checked 2026-12-27 · https://alt.xyz/itm/86cd7447-5a4f-4a80-b85d-8c4dd06c18be/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-22 at $264
-
-## 2022 Pokémon Swsh Black Star Promo World Championships 2022-Champion Champions Festival #296
-`champions-festival-swsh-star-promo-296` · checked 2026-12-27 · https://alt.xyz/itm/36727fb5-3696-46d0-8d83-35132ca7bafe/sold, https://alt.xyz/itm/394782bd-7375-43fb-a0e3-e1008b7c9d04/sold, https://alt.xyz/itm/dd749446-6cda-4413-8891-a6786544d3b5/sold
-
-- **PSA 10**: 1 sale, newest 2026-11-08 at $2,100
-- **PSA 9**: 2 sales, newest 2026-11-27 at $567
 
 ## 2022 Pokémon World Championships Deck Adp Adp Flying Pikachu V #6
 `flying-pikachu-v-world-championships-deck-adp-6-2022` · checked 2026-12-27 · https://alt.xyz/itm/f3c6923a-9ffc-4609-a3e6-7e79a06ec93e/sold
@@ -152114,21 +152043,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-18 at $183
 - **PSA 8**: 1 sale, newest 2026-10-18 at $89
 
-## 2023 Pokémon Swsh Black Star Promo Prerelease-Staff Archeops #272
-`archeops-swsh-star-promo-staff-prerelease-272` · checked 2026-12-27 · https://alt.xyz/itm/aa975965-26e6-4880-a687-9b9c3616890f/sold
-
-- **PSA 10**: 1 sale, newest 2026-12-21 at $1,525
-- **PSA 8**: 1 sale, newest 2026-09-30 at $60
-
 ## 2023 Pokémon Swsh Black Star Promo Prerelease-Staff Comfey #242
 `comfey-swsh-star-promo-staff-prerelease-242` · checked 2026-12-27 · https://alt.xyz/itm/d0eab542-46d5-439b-9292-328d9dbc1e41/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-01 at $837
 
 ## 2023 Pokémon Swsh Black Star Promo Prerelease-Staff Kirlia Holo #271
-`kirlia-holo-swsh-star-promo-staff-prerelease-holo-271` · checked 2026-12-27 · https://alt.xyz/itm/0d668ab8-ce7e-4642-ac52-beb26f54cec4/sold
+`kirlia-holo-swsh-star-promo-staff-prerelease-holo-271` · checked 2026-12-27 · https://alt.xyz/itm/0d668ab8-ce7e-4642-ac52-beb26f54cec4/sold, https://alt.xyz/itm/83c89a79-0d42-4193-ac84-a231ee21516e/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-25 at $200
+- **PSA 9**: 3 sales, newest 2026-12-25 at $200
+- **CGC 9**: 1 sale, newest 2026-10-16 at $101
 
 ## 2023 Pokémon World Championship Decks Colorless Lugia Gabriel Fernandez Lugia V #138
 `lugia-v-world-championship-decks-138-2023` · checked 2026-12-27 · https://alt.xyz/itm/0f4f5f55-7f8a-4083-ade0-d3985911bbaa/sold
@@ -155721,10 +155645,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-14 at $600
 
 ## 2025 Pokémon Scarlet and Violet Black Star Promo World Championships Participation Pack Paradise Resort #224
-`paradise-resort-scarlet-violet-star-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/575ca72b-f5b6-4392-bc9b-221c75bc93d1/sold
+`paradise-resort-scarlet-violet-star-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/575ca72b-f5b6-4392-bc9b-221c75bc93d1/sold, https://alt.xyz/itm/21bd90fd-3423-4812-8040-06fd74c1901e/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-26 at $610
-- **PSA 9**: 10 sales, newest 2026-12-13 at $144
+- **PSA 9**: 11 sales, newest 2026-12-20 at $898
 - **PSA 8**: 5 sales, newest 2026-12-20 at $166
 - **BGS 9.5**: 1 sale, newest 2026-10-18 at $276
 
@@ -155817,11 +155741,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 3 sales, newest 2026-12-11 at $51
 - **PSA 8**: 1 sale, newest 2026-11-01 at $118
-
-## 2025 Pokémon Svp En-Sv Black Star Promo World Championships 2025-Top Thirty-Two Paradise Resort #224
-`paradise-resort-svp-en-sv-star-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/21bd90fd-3423-4812-8040-06fd74c1901e/sold
-
-- **PSA 9**: 1 sale, newest 2026-12-20 at $898
 
 ## 2025 Pokémon Thai Ma2 T-Blue Blaze Special Art Rare Mega Charizard X Ex #137
 `mega-charizard-x-ex-thai-ma2-t-blue-blaze-137` · checked 2026-12-27 · https://alt.xyz/itm/731c2aee-1ebf-4043-b502-d68be518e8da/sold
@@ -155930,20 +155849,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-12-04 at $1,200
 
 ## 2026 Pokémon Mega Evolution Black Star Promos Pitch Black Prerelease Professor Gift Slowbro #083
-`slowbro-mega-evolution-star-promo-prerelease-83` · checked 2026-12-27 · https://alt.xyz/itm/4312c341-cd35-4e36-afd5-f4f6ad8cb45a/sold
+`slowbro-mega-evolution-star-promo-prerelease-83` · checked 2026-12-27 · https://alt.xyz/itm/4312c341-cd35-4e36-afd5-f4f6ad8cb45a/sold, https://alt.xyz/itm/3c95a027-c0ff-4165-b9a0-b7906b6c0ee4/sold
 
 - **PSA 9**: 1 sale, newest 2026-12-16 at $65
 - **PSA 8**: 2 sales, newest 2026-12-20 at $51
+- **CGC 9**: 1 sale, newest 2026-12-07 at $70
 
 ## 2026 Pokémon Mep En-Me Black Star Promo Cri Prerelease Delphox #74
 `delphox-mep-en-me-star-promo-prerelease-74` · checked 2026-12-27 · https://alt.xyz/itm/0cccdcce-4f76-43e9-b79c-40adf920eb33/sold
 
 - **CGC 10**: 1 sale, newest 2026-11-27 at $250
-
-## 2026 Pokémon Mep En-Me Black Star Promo Pitch Black Prerelease Slowbro #83
-`slowbro-mep-en-me-star-promo-prerelease-83` · checked 2026-12-27 · https://alt.xyz/itm/3c95a027-c0ff-4165-b9a0-b7906b6c0ee4/sold
-
-- **CGC 9**: 1 sale, newest 2026-12-07 at $70
 
 ## 2026 Pokémon Mep En-Me Black Star Promo Por Prerelease Doublade #67
 `doublade-mep-en-me-star-promo-prerelease-67` · checked 2026-12-27 · https://alt.xyz/itm/19fc7a11-9f0e-4e41-9c67-de64416561f2/sold
