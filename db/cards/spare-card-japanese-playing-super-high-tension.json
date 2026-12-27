@@ -1,0 +1,42 @@
+{
+ "id": "spare-card-japanese-playing-super-high-tension",
+ "name": "2023 Pokémon Playing Cards Super High Tension Japanese Blank Spare Card",
+ "game": "pokemon",
+ "match": [
+  "SPARE CARD",
+  "PLAYING CARDS SUPER HIGH TENSION"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "CGC 8",
+   "usd": 178,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-08",
+   "g": "CGC 8",
+   "usd": 327,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "CGC 9",
+   "usd": 169,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f796ef55-059b-4ff9-ab5a-76a68a894425/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

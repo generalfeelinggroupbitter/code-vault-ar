@@ -1,0 +1,39 @@
+{
+ "id": "magikarp-sword-shield-rebel-clash-reverse-holo-39",
+ "name": "2020 Pokémon Sword and Shield Rebel Clash Reverse Foil Magikarp #39",
+ "game": "pokemon",
+ "match": [
+  "MAGIKARP",
+  "SWORD SHIELD REBEL CLASH",
+  "39"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 9",
+   "usd": 560,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 8",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0492731f-d66f-46e6-8510-cd12303c1e54/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

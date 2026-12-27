@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-101",
+ "name": "2024 Pokémon Scarlet and Violet Promo Indonesian Pikachu's Indonesian Journey Campaign Pikachu In A Batik Shirt #101SVP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU IN A BATIK SHIRT",
+  "SCARLET VIOLET INDONESIAN",
+  "101SVP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 166,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0681e9c3-183f-493d-bd08-b4711b816ccb/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

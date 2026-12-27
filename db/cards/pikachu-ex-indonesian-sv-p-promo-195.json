@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-indonesian-sv-p-promo-195",
+ "name": "2024 Pokémon Indonesian Sv-P Promo Indomilk Promo Pikachu Ex #195",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "INDONESIAN SV P",
+  "195"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/355520d5-a47f-407d-9730-3cc9240ae04d/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

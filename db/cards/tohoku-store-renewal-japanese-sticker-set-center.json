@@ -1,0 +1,36 @@
+{
+ "id": "tohoku-store-renewal-japanese-sticker-set-center",
+ "name": "2025 Pokémon Sticker Set (Pokémon Center) - Japanese Tohoku Store Renewal #",
+ "game": "pokemon",
+ "match": [
+  "TOHOKU STORE RENEWAL",
+  "STICKER SET CENTER"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "CGC 10",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2cd71b07-0cdd-4f4b-8250-eaf813ffd11f/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-sword-shield-chinese-promo-210",
+ "name": "2023 Pokémon Sword and Shield Promo Chinese Precious Collector Box Pikachu #210",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD CHINESE",
+  "210"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/033603bb-4622-4882-a6ae-ff3d23419ba9/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}
