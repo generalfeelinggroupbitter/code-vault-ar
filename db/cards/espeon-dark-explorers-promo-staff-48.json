@@ -1,0 +1,35 @@
+{
+ "id": "espeon-dark-explorers-promo-staff-48",
+ "name": "2012 Pokémon Black and White Dark Explorers Promos National Championships Staff Espeon #48",
+ "game": "pokemon",
+ "match": [
+  "ESPEON",
+  "DARK EXPLORERS",
+  "48",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "BGS 8",
+   "usd": 1600,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0de47600-d3bd-49cb-a34f-0b38ef03f884/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

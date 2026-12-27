@@ -1,0 +1,47 @@
+{
+ "id": "decidueye-swsh-star-promo-staff-prerelease-35",
+ "name": "2020 Pokémon Swsh Black Star Promo Prerelease-Staff Decidueye #35",
+ "game": "pokemon",
+ "match": [
+  "DECIDUEYE",
+  "SWSH STAR",
+  "35",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 405,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/64b3890e-c294-41b7-a038-ed6fbb01ecb3/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

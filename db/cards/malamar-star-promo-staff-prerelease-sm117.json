@@ -1,0 +1,35 @@
+{
+ "id": "malamar-star-promo-staff-prerelease-sm117",
+ "name": "2018 Black Star Promos - Sun & Moon English Forbidden Light Prerelease Staff Malamar #SM117",
+ "game": "pokemon",
+ "match": [
+  "MALAMAR",
+  "STAR",
+  "SM117",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "CGC 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8479fdca-d285-49b5-820c-2779a6eeb2b6/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "galarian-perrserker-swsh-star-promo-staff-prerelease-8",
+ "name": "2020 Pokémon Swsh Black Star Promo Prerelease-Staff Galarian Perrserker #8",
+ "game": "pokemon",
+ "match": [
+  "GALARIAN PERRSERKER",
+  "SWSH STAR",
+  "8",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "BGS 9.5",
+   "usd": 123,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/424465f4-840f-4555-9140-284cabd2241a/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

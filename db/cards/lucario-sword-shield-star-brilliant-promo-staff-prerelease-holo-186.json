@@ -1,0 +1,42 @@
+{
+ "id": "lucario-sword-shield-star-brilliant-promo-staff-prerelease-holo-186",
+ "name": "2023 Pokémon Sword and Shield Black Star Promo Brilliant Stars Prerelease Staff Holo Lucario #186",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO",
+  "SWORD SHIELD STAR BRILLIANT STARS",
+  "186",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 8",
+   "usd": 975,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 803,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a4554572-f4d1-46bc-8e72-0afd6361a8ee/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "archeops-silver-tempest-judge-gift-staff-prerelease-promo-swsh272",
+ "name": "2022 Pokémon Sword and Shield Black Star Promo Silver Tempest Judge Gift Prerelease Staff Archeops #SWSH272",
+ "game": "pokemon",
+ "match": [
+  "ARCHEOPS",
+  "SWORD SHIELD STAR SILVER TEMPEST JUDGE GIFT",
+  "SWSH272",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 9",
+   "usd": 168,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-12-22",
+   "g": "PSA 9",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 101,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/65f4d986-4848-4dcc-bfec-e81178194044/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

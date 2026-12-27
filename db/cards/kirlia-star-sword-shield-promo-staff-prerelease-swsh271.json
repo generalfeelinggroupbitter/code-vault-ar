@@ -1,0 +1,41 @@
+{
+ "id": "kirlia-star-sword-shield-promo-staff-prerelease-swsh271",
+ "name": "2022 Black Star Promos - Sword & Shield English Prerelease Staff Kirlia #SWSH271",
+ "game": "pokemon",
+ "match": [
+  "KIRLIA",
+  "STAR SWORD SHIELD",
+  "SWSH271",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 9",
+   "usd": 101,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/83c89a79-0d42-4193-ac84-a231ee21516e/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

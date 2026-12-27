@@ -1,0 +1,41 @@
+{
+ "id": "electivire-staff-3",
+ "name": "2007 Pokémon Diamond & Pearl Regional Championships-Staff Electivire #3",
+ "game": "pokemon",
+ "match": [
+  "ELECTIVIRE",
+  "3",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "CGC 8.5",
+   "usd": 850,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 9",
+   "usd": 1226,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fbb3d0c5-9d00-44ff-87da-45b7fe5337b4/sold",
+  "https://alt.xyz/itm/74c943fe-e138-4c81-985a-5a4d32a2cdc4/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

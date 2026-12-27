@@ -1,0 +1,35 @@
+{
+ "id": "volcanion-star-promo-staff-prerelease-xy145",
+ "name": "2016 Black Star Promos - XY English Steam Siege Prerelease Staff Volcanion #XY145",
+ "game": "pokemon",
+ "match": [
+  "VOLCANION",
+  "STAR",
+  "XY145",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e502bef0-7833-475b-8d8d-3ec912852732/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

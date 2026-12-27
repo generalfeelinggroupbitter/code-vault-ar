@@ -1,0 +1,42 @@
+{
+ "id": "hydreigon-sword-shield-star-promo-staff-prerelease-holo-37",
+ "name": "2020 Pokémon Sword and Shield Black Star Promo Prerelease Staff Holo Hydreigon #37",
+ "game": "pokemon",
+ "match": [
+  "HYDREIGON",
+  "SWORD SHIELD STAR",
+  "37",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "BGS 9.5",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4d3f5772-49c0-4e3b-ae49-2735ecc1fd65/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

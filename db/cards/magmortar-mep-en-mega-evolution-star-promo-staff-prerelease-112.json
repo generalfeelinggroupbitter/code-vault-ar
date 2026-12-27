@@ -1,0 +1,35 @@
+{
+ "id": "magmortar-mep-en-mega-evolution-star-promo-staff-prerelease-112",
+ "name": "2026 Pokémon Mep En-Mega Evolution Black Star Promos Dlr Prerelease-Staff Magmortar #112",
+ "game": "pokemon",
+ "match": [
+  "MAGMORTAR",
+  "MEP EN MEGA EVOLUTION STAR",
+  "112",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/26b4dc8b-f4d0-4aee-bb00-7ed31264084a/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

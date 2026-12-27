@@ -1,0 +1,35 @@
+{
+ "id": "drifblim-star-promo-staff-prerelease-135",
+ "name": "2024 Pokémon Black Star Promos Prerelease Staff Drifblim #135",
+ "game": "pokemon",
+ "match": [
+  "DRIFBLIM",
+  "STAR",
+  "135",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 238,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e2b745d5-fa8f-4f20-85eb-281818109e7a/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

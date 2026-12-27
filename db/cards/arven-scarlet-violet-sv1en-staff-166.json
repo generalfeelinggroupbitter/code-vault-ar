@@ -1,0 +1,35 @@
+{
+ "id": "arven-scarlet-violet-sv1en-staff-166",
+ "name": "2023 Scarlet & Violet - Sv1en English Regional Championships Staff Arven #166",
+ "game": "pokemon",
+ "match": [
+  "ARVEN",
+  "SCARLET VIOLET SV1EN",
+  "166",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 405,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c6c6042d-25fb-429e-b357-32cbada8d8e8/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

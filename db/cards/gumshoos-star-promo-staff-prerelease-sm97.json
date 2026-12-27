@@ -1,0 +1,35 @@
+{
+ "id": "gumshoos-star-promo-staff-prerelease-sm97",
+ "name": "2018 Pokémon Sm Black Star Promo Ultra Prism Prerelease-Staff Gumshoos #SM97",
+ "game": "pokemon",
+ "match": [
+  "GUMSHOOS",
+  "STAR",
+  "SM97",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 9",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/02356de3-b545-48c7-8bb1-36075910522f/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

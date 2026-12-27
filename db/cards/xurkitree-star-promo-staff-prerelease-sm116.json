@@ -1,0 +1,35 @@
+{
+ "id": "xurkitree-star-promo-staff-prerelease-sm116",
+ "name": "2018 Pokémon Sm Black Star Promo Forbidden Light Prerelease-Staff Xurkitree #SM116",
+ "game": "pokemon",
+ "match": [
+  "XURKITREE",
+  "STAR",
+  "SM116",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 1175,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2fc06b94-9139-49dd-9dda-de2ab331e4c7/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "tyrantrum-german-mep-de-mega-evolution-star-promo-staff-prerelease-66",
+ "name": "2026 Pokémon German Mep De-Mega Evolution Black Star Promos Por Prerelease-Staff Tyrantrum #66",
+ "game": "pokemon",
+ "match": [
+  "TYRANTRUM",
+  "GERMAN MEP DE MEGA EVOLUTION STAR",
+  "66",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/90ced6c0-1be3-4baf-aec4-2cbaa4783476/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

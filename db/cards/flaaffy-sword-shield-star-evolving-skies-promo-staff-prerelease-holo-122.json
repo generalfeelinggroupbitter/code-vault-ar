@@ -1,0 +1,42 @@
+{
+ "id": "flaaffy-sword-shield-star-evolving-skies-promo-staff-prerelease-holo-122",
+ "name": "2023 Pokémon Sword and Shield Black Star Promo Evolving Skies Prerelease Staff Holo Flaaffy #122",
+ "game": "pokemon",
+ "match": [
+  "FLAAFFY",
+  "SWORD SHIELD STAR EVOLVING SKIES",
+  "122",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 9",
+   "usd": 364,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 401,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cb988930-2248-45cc-944b-44328ff8717f/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "phione-star-cosmic-eclipse-promo-staff-prerelease-holo-sm220",
+ "name": "2019 Pokémon Sun and Moon Black Star Promo Cosmic Eclipse Prerelease Staff Holo Phione #SM220",
+ "game": "pokemon",
+ "match": [
+  "PHIONE",
+  "STAR COSMIC ECLIPSE",
+  "SM220",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "CGC 8.5",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 8",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 149,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b5fa86ea-e8f6-4bc0-9ca8-9d84454eb265/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

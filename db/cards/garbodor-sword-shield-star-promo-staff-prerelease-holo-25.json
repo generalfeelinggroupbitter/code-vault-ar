@@ -1,0 +1,54 @@
+{
+ "id": "garbodor-sword-shield-star-promo-staff-prerelease-holo-25",
+ "name": "2020 Pokémon Sword and Shield Black Star Promo Prerelease Staff Holo Garbodor #25",
+ "game": "pokemon",
+ "match": [
+  "GARBODOR",
+  "SWORD SHIELD STAR",
+  "25",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 405,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 88,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/28dee59b-093d-4233-8813-dbab7ffa50ff/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

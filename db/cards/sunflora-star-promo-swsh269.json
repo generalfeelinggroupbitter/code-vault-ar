@@ -1,0 +1,40 @@
+{
+ "id": "sunflora-star-promo-swsh269",
+ "name": "2022 Star Pokémon TCG Sword & Shield Black Promos Sunflora #SWSH269",
+ "game": "pokemon",
+ "match": [
+  "SUNFLORA",
+  "STAR",
+  "SWSH269"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/373c963a-741c-4a9c-acaf-1ffbb00e1e91/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

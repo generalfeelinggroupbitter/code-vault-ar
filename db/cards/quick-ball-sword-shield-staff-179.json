@@ -1,0 +1,40 @@
+{
+ "id": "quick-ball-sword-shield-staff-179",
+ "name": "2020 Pokémon Sword & Shield League Cup Staff Quick Ball #179",
+ "game": "pokemon",
+ "match": [
+  "QUICK BALL",
+  "SWORD SHIELD",
+  "179",
+  "STAFF"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6de458b0-3d7d-4219-a4d8-deb6c34f5d06/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "charizard-star-promo-staff-prerelease-spanish-sm158",
+ "name": "2019 Black Star Promos - Sun & Moon Spanish Team Up Prerelease Staff Charizard #SM158",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "STAR",
+  "SM158",
+  "STAFF",
+  "PRERELEASE",
+  "SPANISH"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 218,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 460,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e72dff6c-30ff-49b9-839f-6259a3981599/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

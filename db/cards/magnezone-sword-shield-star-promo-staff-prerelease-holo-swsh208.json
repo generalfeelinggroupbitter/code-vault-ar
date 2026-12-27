@@ -1,0 +1,42 @@
+{
+ "id": "magnezone-sword-shield-star-promo-staff-prerelease-holo-swsh208",
+ "name": "2023 Pokémon Sword and Shield Black Star Promo Prerelease Staff Holo Magnezone #SWSH208",
+ "game": "pokemon",
+ "match": [
+  "MAGNEZONE",
+  "SWORD SHIELD STAR",
+  "SWSH208",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 89,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9bf01eb9-6c16-4967-97bc-c6d2f365ac76/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

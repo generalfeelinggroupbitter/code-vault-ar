@@ -1,0 +1,35 @@
+{
+ "id": "buzzwole-star-promo-staff-prerelease-sm218",
+ "name": "2019 Black Star Promos - Sun & Moon English Cosmic Eclipse Prerelease Staff Buzzwole #SM218",
+ "game": "pokemon",
+ "match": [
+  "BUZZWOLE",
+  "STAR",
+  "SM218",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "CGC 8.5",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3b478af3-f1bc-4049-8d1d-5dc774acbe3c/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

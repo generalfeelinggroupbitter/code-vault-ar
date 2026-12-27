@@ -1,0 +1,35 @@
+{
+ "id": "tropius-rising-rivals-staff-prerelease-52",
+ "name": "2009 Rising Rivals English Prerelease Staff Tropius #52",
+ "game": "pokemon",
+ "match": [
+  "TROPIUS",
+  "RISING RIVALS",
+  "52",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 8",
+   "usd": 199,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1b78155a-73c5-4f39-ac04-576253335497/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

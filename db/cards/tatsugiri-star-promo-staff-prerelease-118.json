@@ -1,0 +1,35 @@
+{
+ "id": "tatsugiri-star-promo-staff-prerelease-118",
+ "name": "2024 Black Star Promos English Twilight Masquerade Prerelease Staff Tatsugiri #118",
+ "game": "pokemon",
+ "match": [
+  "TATSUGIRI",
+  "STAR",
+  "118",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/773df858-b0d4-4306-a60e-80d1d16127bf/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

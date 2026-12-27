@@ -1,0 +1,46 @@
+{
+ "id": "riolu-platinum-staff-91",
+ "name": "2009 Pokémon Platinum Comic Con-Staff Riolu #91",
+ "game": "pokemon",
+ "match": [
+  "RIOLU",
+  "PLATINUM",
+  "91",
+  "STAFF"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 7",
+   "usd": 2405,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-19",
+   "g": "PSA 7",
+   "usd": 3000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 4320,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/57a47ed2-38e6-460e-b827-8ad4f9db1487/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "pokegear-3-0-unbroken-bonds-staff-holo-182",
+ "name": "2019 Unbroken Bonds English Rev. Holo - Alt. Art League Cup - Staff Pokégear 3.0 #182a",
+ "game": "pokemon",
+ "match": [
+  "POKEGEAR 3 0",
+  "UNBROKEN BONDS",
+  "182a",
+  "STAFF"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "CGC 8",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b6274a18-84c5-49ca-83b3-8b9336de26ec/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

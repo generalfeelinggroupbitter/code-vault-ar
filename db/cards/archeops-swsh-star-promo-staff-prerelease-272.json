@@ -1,0 +1,41 @@
+{
+ "id": "archeops-swsh-star-promo-staff-prerelease-272",
+ "name": "2023 Pokémon Swsh Black Star Promo Prerelease-Staff Archeops #272",
+ "game": "pokemon",
+ "match": [
+  "ARCHEOPS",
+  "SWSH STAR",
+  "272",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 1525,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/aa975965-26e6-4880-a687-9b9c3616890f/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

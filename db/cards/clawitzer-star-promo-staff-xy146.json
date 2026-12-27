@@ -1,0 +1,46 @@
+{
+ "id": "clawitzer-star-promo-staff-xy146",
+ "name": "2016 Pokémon XY Black Star Promo Steam Siege-Staff Clawitzer #XY146",
+ "game": "pokemon",
+ "match": [
+  "CLAWITZER",
+  "STAR",
+  "XY146",
+  "STAFF"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 7",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 5",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 7",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/55124336-4aac-47bc-b8bb-ac928a195c08/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

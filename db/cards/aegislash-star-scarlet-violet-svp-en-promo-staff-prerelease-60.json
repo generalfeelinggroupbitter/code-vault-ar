@@ -1,0 +1,35 @@
+{
+ "id": "aegislash-star-scarlet-violet-svp-en-promo-staff-prerelease-60",
+ "name": "2023 Black Star Promos - Scarlet & Violet Svp En - English Paradox Rift Prerelease Staff Aegislash #060",
+ "game": "pokemon",
+ "match": [
+  "AEGISLASH",
+  "STAR SCARLET VIOLET SVP EN",
+  "60",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 158,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0abb0298-8a13-4580-bb37-9be4534cf5f3/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

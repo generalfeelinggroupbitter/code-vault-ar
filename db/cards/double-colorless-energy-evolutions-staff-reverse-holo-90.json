@@ -1,0 +1,35 @@
+{
+ "id": "double-colorless-energy-evolutions-staff-reverse-holo-90",
+ "name": "2016 Evolutions English Reverse Holo International Championships North America Staff Double Colorless Energy #90",
+ "game": "pokemon",
+ "match": [
+  "DOUBLE COLORLESS ENERGY",
+  "EVOLUTIONS",
+  "90",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3a5744f2-e583-47ad-a7d2-e5b0ed7705eb/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

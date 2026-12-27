@@ -1,0 +1,48 @@
+{
+ "id": "flapple-sword-shield-star-promo-staff-prerelease-holo-22",
+ "name": "2020 Pokémon Sword and Shield Black Star Promo Prerelease Staff Holo Flapple #22",
+ "game": "pokemon",
+ "match": [
+  "FLAPPLE",
+  "SWORD SHIELD STAR",
+  "22",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 836,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 286,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 8",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/742446de-f4f2-4111-99b1-18beb587c682/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

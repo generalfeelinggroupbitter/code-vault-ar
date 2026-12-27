@@ -1,0 +1,41 @@
+{
+ "id": "iono-paldea-evolved-pal-en-staff-185",
+ "name": "2023 Paldea Evolved - Pal En - English Regional Championships Staff Iono #185",
+ "game": "pokemon",
+ "match": [
+  "IONO",
+  "PALDEA EVOLVED PAL EN",
+  "185",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 203,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 8",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cd97157d-cadc-4dd1-829c-2f5f8b838f79/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

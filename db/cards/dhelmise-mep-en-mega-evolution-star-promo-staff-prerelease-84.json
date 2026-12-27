@@ -1,0 +1,35 @@
+{
+ "id": "dhelmise-mep-en-mega-evolution-star-promo-staff-prerelease-84",
+ "name": "2026 Pokémon Mep En-Mega Evolution Black Star Promos Pbl Prerelease-Staff Dhelmise #84",
+ "game": "pokemon",
+ "match": [
+  "DHELMISE",
+  "MEP EN MEGA EVOLUTION STAR",
+  "84",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 320,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9221d084-e5cb-49f9-aeb7-91029c0ffdb3/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

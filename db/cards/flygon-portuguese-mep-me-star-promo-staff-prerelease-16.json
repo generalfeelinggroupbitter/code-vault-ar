@@ -1,0 +1,41 @@
+{
+ "id": "flygon-portuguese-mep-me-star-promo-staff-prerelease-16",
+ "name": "2025 Pokémon Portuguese Mep Pt-Me Black Star Promo Pfl Prerelease-Staff Flygon #16",
+ "game": "pokemon",
+ "match": [
+  "FLYGON",
+  "PORTUGUESE MEP ME STAR",
+  "16",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 56,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/df21cbd9-7656-4a02-8bca-ac987b69ad5c/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

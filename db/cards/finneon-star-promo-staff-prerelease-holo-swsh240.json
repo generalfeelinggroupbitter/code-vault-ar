@@ -1,0 +1,36 @@
+{
+ "id": "finneon-star-promo-staff-prerelease-holo-swsh240",
+ "name": "2022 Black Star Promos English Prerelease Staff Holo Finneon #SWSH240",
+ "game": "pokemon",
+ "match": [
+  "FINNEON",
+  "STAR",
+  "SWSH240",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 137,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/60fb258c-23a8-4784-ac20-7a2f3e7a43d0/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

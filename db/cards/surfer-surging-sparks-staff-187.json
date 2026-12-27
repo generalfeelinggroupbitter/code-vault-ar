@@ -1,0 +1,35 @@
+{
+ "id": "surfer-surging-sparks-staff-187",
+ "name": "2024 Pokémon Surging Sparks Regional Championships Staff Surfer #187",
+ "game": "pokemon",
+ "match": [
+  "SURFER",
+  "SURGING SPARKS",
+  "187",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 564,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c80de6b1-cef6-42d5-99ba-1908b9690778/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

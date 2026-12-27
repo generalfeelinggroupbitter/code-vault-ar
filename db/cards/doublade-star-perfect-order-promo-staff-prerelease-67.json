@@ -1,0 +1,35 @@
+{
+ "id": "doublade-star-perfect-order-promo-staff-prerelease-67",
+ "name": "2026 Pokémon Black Star Promo Perfect Order Prerelease Staff Doublade #067",
+ "game": "pokemon",
+ "match": [
+  "DOUBLADE",
+  "STAR PERFECT ORDER",
+  "67",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "CGC 10",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/31f6b3d8-6a21-4571-becd-2f1e5a692ef2/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "revavroom-scarlet-violet-star-promo-staff-prerelease-8",
+ "name": "2023 Pokémon Scarlet and Violet Black Star Promo Prerelease Staff Revavroom #008",
+ "game": "pokemon",
+ "match": [
+  "REVAVROOM",
+  "SCARLET VIOLET STAR",
+  "8",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 197,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/18a0e6ca-81c8-4d9a-bc68-537b18050314/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

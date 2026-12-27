@@ -1,0 +1,35 @@
+{
+ "id": "mudsdale-star-promo-staff-prerelease-sm20",
+ "name": "2017 Pokémon Sm Black Star Promo Guardians Rising Prerelease Staff Mudsdale #SM20",
+ "game": "pokemon",
+ "match": [
+  "MUDSDALE",
+  "STAR",
+  "SM20",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 162,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/47cbcd10-655f-4286-b59f-878e0d183258/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

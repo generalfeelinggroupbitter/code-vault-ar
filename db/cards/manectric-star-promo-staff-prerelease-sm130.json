@@ -1,0 +1,35 @@
+{
+ "id": "manectric-star-promo-staff-prerelease-sm130",
+ "name": "2016 Pokémon Sun and Moon Black Star Promo Celestial Storm Prerelease Staff Manectric #SM130",
+ "game": "pokemon",
+ "match": [
+  "MANECTRIC",
+  "STAR",
+  "SM130",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 136,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/97e01a88-a887-42e5-a2b3-2b53f95dc525/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

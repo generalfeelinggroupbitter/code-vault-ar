@@ -1,0 +1,47 @@
+{
+ "id": "froslass-scarlet-violet-star-twilight-masquerade-promo-staff-prerelease-117",
+ "name": "2024 Pokémon Scarlet and Violet Black Star Promos Twilight Masquerade Prerelease Staff Froslass #117",
+ "game": "pokemon",
+ "match": [
+  "FROSLASS",
+  "SCARLET VIOLET STAR TWILIGHT MASQUERADE",
+  "117",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 330,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/186c63d0-5743-47dd-b00d-84c10400d0bf/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

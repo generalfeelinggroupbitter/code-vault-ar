@@ -1,0 +1,33 @@
+{
+ "id": "blastoise-p-unleashed-pre-release-staff-promo-13",
+ "name": "2010 Pokémon Heartgold Soulsilver Unleashed Pre-Release Staff Promo Blastoise P #13",
+ "game": "pokemon",
+ "match": [
+  "BLASTOISE P",
+  "UNLEASHED PRE RELEASE STAFF",
+  "13"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-30",
+   "g": "BGS 9",
+   "usd": 987,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a1afddd4-b7b0-4390-a750-785636c590fd/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

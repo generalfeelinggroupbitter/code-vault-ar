@@ -1,0 +1,35 @@
+{
+ "id": "doublade-staff-holo-84",
+ "name": "2014 XY English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Doublade #84",
+ "game": "pokemon",
+ "match": [
+  "DOUBLADE",
+  "84",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "CGC 9",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4359b746-c3aa-4c5a-97b8-dd5422981e29/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

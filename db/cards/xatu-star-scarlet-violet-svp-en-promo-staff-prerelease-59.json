@@ -1,0 +1,35 @@
+{
+ "id": "xatu-star-scarlet-violet-svp-en-promo-staff-prerelease-59",
+ "name": "2023 Black Star Promos - Scarlet & Violet Svp En English Paradox Rift Prerelease Staff Xatu #59",
+ "game": "pokemon",
+ "match": [
+  "XATU",
+  "STAR SCARLET VIOLET SVP EN",
+  "59",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/66e70013-92f9-4b55-854e-233d47630e3c/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

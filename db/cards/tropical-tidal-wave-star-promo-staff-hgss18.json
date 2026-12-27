@@ -1,0 +1,35 @@
+{
+ "id": "tropical-tidal-wave-star-promo-staff-hgss18",
+ "name": "2010 Black Star Promos - Heartgold & Soulsilver English World Championships Staff Tropical Tidal Wave #HGSS18",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL TIDAL WAVE",
+  "STAR",
+  "HGSS18",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 8",
+   "usd": 2837,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/900cbe67-1aaa-4483-9cb3-913db2c09780/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

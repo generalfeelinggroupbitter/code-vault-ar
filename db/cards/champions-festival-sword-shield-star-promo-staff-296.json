@@ -1,0 +1,41 @@
+{
+ "id": "champions-festival-sword-shield-star-promo-staff-296",
+ "name": "2022 Pokémon Sword and Shield Black Star Promo World Championships '22 Staff Champions Festival #296",
+ "game": "pokemon",
+ "match": [
+  "CHAMPIONS FESTIVAL",
+  "SWORD SHIELD STAR",
+  "296",
+  "STAFF",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 400,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1700,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/aaa8aaa0-f515-4f8a-9cc7-f6e27de46ca9/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

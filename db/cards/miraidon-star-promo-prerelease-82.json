@@ -1,0 +1,41 @@
+{
+ "id": "miraidon-star-promo-prerelease-82",
+ "name": "2026 Black Star Promos English Pitch Black Prerelease Miraidon #82",
+ "game": "pokemon",
+ "match": [
+  "MIRAIDON",
+  "STAR",
+  "82",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 9",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "CGC 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ec01dad2-377a-421e-967c-09d4484bd4f5/sold"
+ ],
+ "note": "Specials sweep: staff and prerelease ($50+)",
+ "asOf": "2026-12-27"
+}
