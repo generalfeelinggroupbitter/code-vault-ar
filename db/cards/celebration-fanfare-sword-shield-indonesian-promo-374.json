@@ -1,0 +1,39 @@
+{
+ "id": "celebration-fanfare-sword-shield-indonesian-promo-374",
+ "name": "2022 Pokémon Sword and Shield Promo Indonesian Celebration Fanfare #374",
+ "game": "pokemon",
+ "match": [
+  "CELEBRATION FANFARE",
+  "SWORD SHIELD INDONESIAN",
+  "374"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 63,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2fc20ed7-7337-450d-99e5-caca4aba9062/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

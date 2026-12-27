@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-scarlet-violet-strength-expansion-pack-151-25",
+ "name": "2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Pikachu #25",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET STRENGTH EXPANSION PACK 151",
+  "25"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 74,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1cb04f68-5816-4426-a1d0-7167151e79a0/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

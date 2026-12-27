@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-japanese-30th-celebration-holo-27",
+ "name": "2026 Pokémon 30th Celebration Japanese Pikachu Rare #11 Holo Pikachu #27",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "30TH CELEBRATION",
+  "27"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5c5fe9b8-d003-47fb-9c66-2613db6a6099/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

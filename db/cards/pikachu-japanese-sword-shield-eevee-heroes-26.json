@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-sword-shield-eevee-heroes-26",
+ "name": "2021 Pokémon Sword and Shield Eevee Heroes Japanese Pikachu #026",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD EEVEE HEROES",
+  "26"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5722f7fb-378f-44f4-8dda-23a1128cdfaa/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

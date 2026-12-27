@@ -1,0 +1,39 @@
+{
+ "id": "captain-pikachu-scarlet-violet-gem-pack-1-simplified-chinese-reverse-holo-701",
+ "name": "2025 Pokémon Scarlet and Violet Gem Pack 1 Simplified Chinese Energy Symbol Reverse Holo Captain Pikachu #0701",
+ "game": "pokemon",
+ "match": [
+  "CAPTAIN PIKACHU",
+  "SCARLET VIOLET GEM PACK 1 SIMPLIFIED CHINESE",
+  "701"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1d43b813-6ce3-477c-9880-89fdb7344030/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
