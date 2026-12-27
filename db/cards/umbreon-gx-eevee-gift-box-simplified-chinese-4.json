@@ -1,0 +1,39 @@
+{
+ "id": "umbreon-gx-eevee-gift-box-simplified-chinese-4",
+ "name": "2023 TCG Sun & Moon Eevee Gx Gift Box Simplified Chinese Umbreon Gx #004",
+ "game": "pokemon",
+ "match": [
+  "UMBREON GX",
+  "EEVEE GIFT BOX SIMPLIFIED CHINESE",
+  "4"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 218,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 134,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/732efae2-3521-4576-9d23-9cb6e764e3be/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}
