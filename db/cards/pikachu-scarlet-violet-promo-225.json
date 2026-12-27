@@ -1,0 +1,41 @@
+{
+ "id": "pikachu-scarlet-violet-promo-225",
+ "name": "2025 Pokémon Scarlet and Violet Promo Worlds Championships Pikachu #225",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET",
+  "225",
+  "CHAMPIONSHIP",
+  "WORLDS"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 301,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/326994a5-92cd-401e-8d8b-ab2d6c8ce10f/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

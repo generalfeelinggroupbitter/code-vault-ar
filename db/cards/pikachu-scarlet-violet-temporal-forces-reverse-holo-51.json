@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-scarlet-violet-temporal-forces-reverse-holo-51",
+ "name": "2024 Pokémon Scarlet and Violet Temporal Forces Reverse Holo Pikachu #051",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET TEMPORAL FORCES",
+  "51"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/45b8d312-b2c7-4a20-a41e-ad84dd9351d3/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

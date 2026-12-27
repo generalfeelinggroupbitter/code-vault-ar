@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-s-25th-anniversary-pack-thai-promo-7",
+ "name": "2021 Pokémon 25th Anniversary Edition Promo Pack Thai Pikachu S #7",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU S",
+  "25TH ANNIVERSARY PACK THAI",
+  "7"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "BGS 10",
+   "usd": 360,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e9760bde-1a7e-40f7-885e-76fab9e68c1c/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

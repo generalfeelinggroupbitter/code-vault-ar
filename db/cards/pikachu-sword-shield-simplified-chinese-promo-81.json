@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-sword-shield-simplified-chinese-promo-81",
+ "name": "2021 Pokémon Sword and Shield Promo Simplified Chinese New Year Red Envelope Pikachu #81",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD SIMPLIFIED CHINESE",
+  "81"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 320,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 320,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ababd3db-ee1f-4d23-82ed-0e78cc8b481f/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

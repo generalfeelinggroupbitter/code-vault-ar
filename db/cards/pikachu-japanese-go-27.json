@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-go-27",
+ "name": "2022 Pokémon Go Japanese Pikachu #27",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "GO",
+  "27"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "BBlack Label 10",
+   "usd": 312,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "BBlack Label 10",
+   "usd": 420,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b3566067-82a9-41d0-9562-0d3fe923d085/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

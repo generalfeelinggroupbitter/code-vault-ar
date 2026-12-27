@@ -1,0 +1,46 @@
+{
+ "id": "pikachu-zekrom-gx-star-promo-sm248",
+ "name": "2021 Pokémon Sun and Moon Black Star Promo Premium Collection Pikachu/Zekrom Gx #SM248",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU ZEKROM GX",
+  "STAR",
+  "SM248"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 1475,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 288,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6ec562a9-6197-433b-aaef-b5c308999082/sold",
+  "https://alt.xyz/itm/5b9c6708-781e-485b-ac17-466717a4ec3f/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

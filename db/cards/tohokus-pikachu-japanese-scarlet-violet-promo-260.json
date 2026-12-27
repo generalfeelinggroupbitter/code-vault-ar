@@ -1,0 +1,49 @@
+{
+ "id": "tohokus-pikachu-japanese-scarlet-violet-promo-260",
+ "name": "2025 Pokémon Scarlet and Violet Promo Japanese Special Box Pokémon Center Tohoku Tohoku's Pikachu #260SVP",
+ "game": "pokemon",
+ "match": [
+  "TOHOKUS PIKACHU",
+  "SCARLET VIOLET",
+  "260SVP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "BGS 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "BGS 10",
+   "usd": 290,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 301,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 315,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/391d386d-0757-467d-a6ba-41afb2592208/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

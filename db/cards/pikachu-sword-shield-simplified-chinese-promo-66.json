@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-sword-shield-simplified-chinese-promo-66",
+ "name": "2023 Pokémon Sword and Shield Promos Simplified Chinese Volkswagen Id Electric X Pokémon Pikachu #066",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD SIMPLIFIED CHINESE",
+  "66"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 335,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/43ef240b-d29e-4ec8-8d5c-83ebae4102eb/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

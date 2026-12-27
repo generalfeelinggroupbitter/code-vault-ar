@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-energy-reverse-mega-evolution-ascended-heroes-reverse-holo-55",
+ "name": "2026 Pokémon TCG Mega Evolution Ascended Heroes Pikachu Energy Reverse #055",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU ENERGY REVERSE",
+  "MEGA EVOLUTION ASCENDED HEROES",
+  "55"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 289,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 320,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/18840168-f351-4f62-b544-7ab96d3537ca/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}
