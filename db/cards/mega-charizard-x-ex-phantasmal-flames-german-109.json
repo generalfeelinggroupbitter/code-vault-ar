@@ -1,0 +1,45 @@
+{
+ "id": "mega-charizard-x-ex-phantasmal-flames-german-109",
+ "name": "2025 Pokémon Phantasmal Flames German Ultra Rare Mega Charizard X Ex #109",
+ "game": "pokemon",
+ "match": [
+  "MEGA CHARIZARD X EX",
+  "PHANTASMAL FLAMES GERMAN",
+  "109"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 114,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 116,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 131,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4b0b32cb-2ac2-4a44-b714-e2318ba0cee3/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

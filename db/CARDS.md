@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9890 cards, 669359 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9895 cards, 669371 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148911,6 +148911,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-12-05 at $415
 
+## 2022 Pokémon Go Japanese Radiant Charizard #011
+`radiant-charizard-japanese-go-11` · checked 2026-12-27 · https://alt.xyz/itm/c37b090e-4c32-436d-8c04-e527609b7d94/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $138
+
 ## 2022 Pokémon Go Radiant Charizard #011
 `radiant-charizard-go-11` · checked 2026-12-27 · https://alt.xyz/itm/89d011b0-9620-48c6-ad63-18a19b4afa30/sold
 
@@ -150145,6 +150150,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-classic-charizard-ho-oh-ex-deck-8` · checked 2026-12-27 · https://alt.xyz/itm/3a9ac3df-1cf6-4c5e-b1a1-2d27b4e7ca9c/sold
 
 - **PSA 10**: 8 sales, newest 2026-12-24 at $190
+
+## 2023 Pokémon Classic Charizard and Ho-Oh Ex Deck Holo Rapidash #5
+`rapidash-classic-charizard-ho-oh-ex-deck-holo-5` · checked 2026-12-27 · https://alt.xyz/itm/6a9703cc-f40c-456e-ba0a-367f984174cb/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $177
 
 ## 2023 Pokémon Classic Charizard and Ho-Oh Ex Deck Japanese Charizard #003
 `charizard-japanese-classic-ho-oh-ex-deck-3` · checked 2026-12-27 · https://alt.xyz/itm/2eded21d-5198-4d6a-a723-25e4fe0d4c2c/sold
@@ -152524,6 +152534,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 7**: 1 sale, newest 2026-12-10 at $134
 
+## 2023 Vivid Portrayals: Li - Cs2ac Simplified Chinese Charizard V #133
+`charizard-v-vivid-portrayals-li-chinese-cs2ac-133` · checked 2026-12-27 · https://alt.xyz/itm/d13ef2e8-36ed-4fff-ab13-5d38e59f9ee0/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $109
+- **PSA 9**: 1 sale, newest 2026-10-09 at $129
+
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
 `ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-07 · eBay (3-year), Fanatics
 
@@ -154421,6 +154437,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-27 at $248
 
+## 2025 Black Star Promos - Mega Evolution Mep De - German Mega Charizard X Ex Ultra Premium Collection (Holo) Oricorio Ex #024
+`oricorio-ex-star-mega-evolution-mep-de-german-promo-holo-24` · checked 2026-12-27 · https://alt.xyz/itm/cd3cfd82-0fa0-466d-852d-9635c02b0885/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $141
+
 ## 2025 Black Star Promos - Mega Evolution Mep En - English Phantasmal Flames Prerelease (Holo) Zacian #015
 `zacian-star-mega-evolution-mep-en-promo-prerelease-holo-15` · checked 2026-12-27 · https://alt.xyz/itm/29ad292d-21ea-4412-9fdf-94ada4399147/sold
 
@@ -155882,6 +155903,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charmander-paldean-fates-7` · checked 2026-12-27 · https://alt.xyz/itm/60ec211a-3b9a-4daf-a7a3-1c902fb5f494/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-29 at $290
+
+## 2025 Pokémon Phantasmal Flames German Ultra Rare Mega Charizard X Ex #109
+`mega-charizard-x-ex-phantasmal-flames-german-109` · checked 2026-12-27 · https://alt.xyz/itm/4b0b32cb-2ac2-4a44-b714-e2318ba0cee3/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $114
 
 ## 2025 Pokémon Portuguese Mep Pt-Me Black Star Promo Pfl Prerelease-Staff Ceruledge #14
 `ceruledge-portuguese-mep-me-star-promo-staff-prerelease-14` · checked 2026-12-27 · https://alt.xyz/itm/cc1b0b02-9191-45d4-a78e-ff93fd0e4fb8/sold
