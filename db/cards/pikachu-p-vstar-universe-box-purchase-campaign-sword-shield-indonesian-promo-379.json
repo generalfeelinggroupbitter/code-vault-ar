@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-p-vstar-universe-box-purchase-campaign-sword-shield-indonesian-promo-379",
+ "name": "2020 Pokémon Sword and Shield Indonesian Promos Pikachu P/(Vstar Universe?Box Purchase Campaign) #379SP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU P VSTAR UNIVERSE BOX PURCHASE CAMPAIGN",
+  "SWORD SHIELD INDONESIAN",
+  "379SP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 218,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "BBlack Label 10",
+   "usd": 1176,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c0121432-3bef-4b3d-a14f-a03e36094f00/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

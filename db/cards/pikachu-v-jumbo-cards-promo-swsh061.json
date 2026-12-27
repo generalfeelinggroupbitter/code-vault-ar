@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-v-jumbo-cards-promo-swsh061",
+ "name": "2021 Jumbo Promo Cards English Shining Fates Collection - Pikachu V Pikachu V #SWSH061",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU V",
+  "JUMBO CARDS",
+  "SWSH061"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/75227a76-fb50-4f91-affd-302d82fa4231/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

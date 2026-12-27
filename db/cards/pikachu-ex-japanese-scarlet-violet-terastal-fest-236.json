@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-ex-japanese-scarlet-violet-terastal-fest-236",
+ "name": "2024 Pokémon Scarlet and Violet Terastal Fest Ex Japanese Ultra Rare Pikachu Ex #236",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "SCARLET VIOLET TERASTAL FEST",
+  "236"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 187,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/53ea3ed0-0a08-494f-b4b2-3633c39230dc/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-zekrom-gx-tag-team-collection-set-a-ac3a-holo-32",
+ "name": "2020 Tag Team Collection - Set A - Ac3a Indonesian Holo Pikachu/Zekrom Gx #32",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU ZEKROM GX",
+  "TAG TEAM COLLECTION SET A AC3A",
+  "32"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 190,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 213,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/78729b1c-35a5-4643-a62d-066f41f573db/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

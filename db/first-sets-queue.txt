@@ -5971,6 +5971,34 @@ tapu-koko-japanese-tag-team-gx-all-stars-49 | ERA SWEEP 2019
 zeraora-gx-japanese-tag-team-all-stars-51 | ERA SWEEP 2019
 top-player-japanese-old-maid | ERA SWEEP 2019
 raichu-gx-star-promo-sm213 | ERA SWEEP 2019
+pikachu-lost-origin-reverse-holo-52 | SPECIALS SWEEP
+pikachu-p-vstar-universe-box-purchase-campaign-sword-shield-indonesian-promo-379 | SPECIALS SWEEP
+pikachu-zekrom-gx-double-burst-set-a-cantonese-194 | SPECIALS SWEEP
+pikachu-v-battle-academy-deck-60 | SPECIALS SWEEP
+pikachu-ex-super-electric-breaker-sv8-korean-holo-132 | SPECIALS SWEEP
+pikachu-ex-portuguese-asc-ascended-heroes-277 | SPECIALS SWEEP
+pikachu-japanese-25th-anniversary-collection-reverse-holo-1 | SPECIALS SWEEP
+pikachu-vmax-sword-shield-lost-origin-tg29 | SPECIALS SWEEP
+pikachu-ex-mega-evolution-ascended-heroes-spanish-277 | SPECIALS SWEEP
+pikachu-v-jumbo-cards-promo-swsh061 | SPECIALS SWEEP
+pikachu-ex-mega-dream-traditional-chinese-234 | SPECIALS SWEEP
+pikachu-v-union-sword-shield-star-promo-swsh141 | SPECIALS SWEEP
+pikachu-ex-sar-card-game-mega-dream-high-class-expansion-korean-234 | SPECIALS SWEEP
+pikachu-japanese-m6a-30th-celebration-34 | SPECIALS SWEEP
+pikachu-vmax-ur-sword-shield-lost-origin-german-trainer-gallery-tg17 | SPECIALS SWEEP
+pikachu-v-japanese-start-deck-100-415 | SPECIALS SWEEP
+pikachu-zekrom-gx-tag-team-collection-set-a-ac3a-holo-32 | SPECIALS SWEEP
+pikachu-ex-japanese-mega-30th-celebration-enhanced-expansion-126 | SPECIALS SWEEP
+pikachu-japanese-sword-shield-pikapika-campaign-promo-holo-124 | SPECIALS SWEEP
+surfing-pikachu-v-sword-shield-celebrations-8 | SPECIALS SWEEP
+pikachu-v-union-sword-shield-star-promo-142 | SPECIALS SWEEP
+pikachu-ex-mega-dream-holo-234 | SPECIALS SWEEP
+pikachu-japanese-scarlet-violet-high-class-pack-shiny-treasure-ex-236 | SPECIALS SWEEP
+pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-190 | SPECIALS SWEEP
+pikachu-ex-japanese-scarlet-violet-terastal-fest-236 | SPECIALS SWEEP
+pikachu-vmax-japanese-sword-shield-promo-265 | SPECIALS SWEEP
+pikachu-v-sword-shield-star-promo-61 | SPECIALS SWEEP
+pikachu-vmax-sword-shield-star-promo-swsh062 | SPECIALS SWEEP
 pikachu-zekrom-gx-30th-celebration-classic-collection-33 | SPECIALS SWEEP
 mew-sword-shield-pikachu-legendary-celebration-gift-box-simplified-chinese-2 | SPECIALS SWEEP
 birthday-pikachu-holo-korean-card-pack-25th-anniversary-promo-holo-7 | SPECIALS SWEEP

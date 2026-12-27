@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-lost-origin-reverse-holo-52",
+ "name": "2022 Pokémon Lost Origin Reverse Holo Pikachu #52",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "LOST ORIGIN",
+  "52"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6402dbee-0c72-435a-9e72-73c8df362f5d/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

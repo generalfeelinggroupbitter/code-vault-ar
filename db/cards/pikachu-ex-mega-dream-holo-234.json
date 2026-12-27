@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-ex-mega-dream-holo-234",
+ "name": "2026 Mega Dream Ex Indonesian Special Art Rare Holo Pikachu Ex #234",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "MEGA DREAM",
+  "234"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 191,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f3e3aa3a-c817-4a25-9091-44c260fc0189/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}
