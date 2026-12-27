@@ -1,0 +1,39 @@
+{
+ "id": "pokemon-run-pikachu-traditional-chinese-m-p-promo-216",
+ "name": "2026 Pokémon Traditional Chinese M-P Promo Pokémon Run 30 Pokémon Run Pikachu #216",
+ "game": "pokemon",
+ "match": [
+  "POKEMON RUN PIKACHU",
+  "TRADITIONAL CHINESE M P",
+  "216"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "CGC 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "CGC 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7cce8c85-f148-40db-884c-f535ba1a408f/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

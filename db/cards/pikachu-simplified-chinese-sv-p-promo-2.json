@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-simplified-chinese-sv-p-promo-2",
+ "name": "2025 Pokémon Simplified Chinese Sv-P Promo World Championships Pikachu #002",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SIMPLIFIED CHINESE SV P",
+  "2",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a9c375bd-a0f1-454e-b1c6-427e08969b56/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

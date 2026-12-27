@@ -1,0 +1,36 @@
+{
+ "id": "pikachu-japanese-uno",
+ "name": "2020 Uno Pokémon Japanese Back-Green-#0 Pikachu",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "UNO"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/06e57c4c-223d-4dfb-a8a3-7470452c3462/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

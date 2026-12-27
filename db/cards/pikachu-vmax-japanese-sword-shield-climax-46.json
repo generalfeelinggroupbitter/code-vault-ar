@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-vmax-japanese-sword-shield-climax-46",
+ "name": "2021 Pokémon Sword and Shield Vmax Climax Japanese Pikachu Vmax #046",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU VMAX",
+  "SWORD SHIELD CLIMAX",
+  "46"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 88,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/48deb0eb-3504-4a8c-b091-c691a855ddbf/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

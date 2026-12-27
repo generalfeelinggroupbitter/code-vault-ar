@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-sword-shield-paradigm-trigger-24",
+ "name": "2022 Pokémon Sword and Shield Paradigm Trigger Japanese Pikachu #24",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD PARADIGM TRIGGER",
+  "24"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f4eb5e0a-852e-4181-8302-fc63f5ce9df5/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

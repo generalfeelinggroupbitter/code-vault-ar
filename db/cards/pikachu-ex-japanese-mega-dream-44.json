@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-ex-japanese-mega-dream-44",
+ "name": "2025 Pokémon Mega Dream Ex Japanese Pikachu Ex #044",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "MEGA DREAM",
+  "44"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1453ee1a-1b3a-445d-b436-f09617a0a0fe/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

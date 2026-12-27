@@ -1,0 +1,36 @@
+{
+ "id": "2nd-place-pikachu-japanese-nintendo-taruka",
+ "name": "2025 Pokémon Nintendo Taruka Japanese 2nd Place Pikachu",
+ "game": "pokemon",
+ "match": [
+  "2ND PLACE PIKACHU",
+  "NINTENDO TARUKA"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "BBlack Label 10",
+   "usd": 345,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b96fad47-9bcf-4fb2-82b0-c4cab6a22f26/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

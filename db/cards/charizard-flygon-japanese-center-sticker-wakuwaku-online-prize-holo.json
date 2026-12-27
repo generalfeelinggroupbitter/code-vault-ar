@@ -1,0 +1,44 @@
+{
+ "id": "charizard-flygon-japanese-center-sticker-wakuwaku-online-prize-holo",
+ "name": "2023 Pokémon Center Sticker Wakuwaku Online Prize Japanese Holo Charizard/Flygon",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD FLYGON",
+  "CENTER STICKER WAKUWAKU ONLINE PRIZE"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 82,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5d4c1269-e760-4e82-82fa-d12e74a3a9a7/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

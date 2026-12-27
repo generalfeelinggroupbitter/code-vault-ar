@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-high-class-pack-terastal-fest-ex-sv8a-korean-holo-236",
+ "name": "2025 High Class Pack: Terastal Fest Ex - Sv8a - Korean Ultra Rare Holo Pikachu #236",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "HIGH CLASS PACK TERASTAL FEST EX SV8A KOREAN",
+  "236"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "CGC 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/34af97fe-3c9d-4e9a-8ba5-d71740da1f17/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
