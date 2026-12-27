@@ -1,0 +1,41 @@
+{
+ "id": "charmeleon-paldean-fates-paf-en-cosmos-holo-8",
+ "name": "2024 Paldean Fates - Paf En - English Charizard Ex Special Collection (Cosmos Holo) Charmeleon #008",
+ "game": "pokemon",
+ "match": [
+  "CHARMELEON",
+  "PALDEAN FATES PAF EN",
+  "8",
+  "COSMOS"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7d088917-acaf-4f98-b0ff-4d40f81e4423/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

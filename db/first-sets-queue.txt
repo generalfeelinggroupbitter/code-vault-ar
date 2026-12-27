@@ -5971,6 +5971,20 @@ tapu-koko-japanese-tag-team-gx-all-stars-49 | ERA SWEEP 2019
 zeraora-gx-japanese-tag-team-all-stars-51 | ERA SWEEP 2019
 top-player-japanese-old-maid | ERA SWEEP 2019
 raichu-gx-star-promo-sm213 | ERA SWEEP 2019
+charizard-indonesian-promo-prerelease-135 | SPECIALS SWEEP
+radiant-charizard-go-11 | SPECIALS SWEEP
+charizard-vstar-indonesian-sword-shield-universe-212 | SPECIALS SWEEP
+charmeleon-paldean-fates-paf-en-cosmos-holo-8 | SPECIALS SWEEP
+charmander-japanese-classic-charizard-ho-oh-ex-deck-holo-1 | SPECIALS SWEEP
+charizard-ex-mew-183 | SPECIALS SWEEP
+charizard-v-sword-shield-brilliant-stars-17 | SPECIALS SWEEP
+charizard-gx-golden-energy-simplified-chinese-47 | SPECIALS SWEEP
+charizard-promo-14 | SPECIALS SWEEP
+charmander-scarlet-violet-151-charizard-ex-super-premium-collection-promo-4 | SPECIALS SWEEP
+charmander-japanese-venusaur-charizard-blastoise-special-deck-set-ex-51 | SPECIALS SWEEP
+charmander-mega-evolution-ascended-heroes-promo-cosmos-20 | SPECIALS SWEEP
+mega-charizard-x-ex-star-evolution-mep-de-german-promo-holo-23 | SPECIALS SWEEP
+radiant-charizard-sword-shield-crown-zenith-20 | SPECIALS SWEEP
 charizard-25th-anniversary-pack-thai-promo-holo-1 | SPECIALS SWEEP
 mega-charizard-y-ex-ascended-heroes-asc-de-german-holo-294 | SPECIALS SWEEP
 charizard-vstar-sword-shield-brilliant-stars-18 | SPECIALS SWEEP

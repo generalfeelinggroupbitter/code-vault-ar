@@ -1,0 +1,39 @@
+{
+ "id": "charizard-vstar-indonesian-sword-shield-universe-212",
+ "name": "2022 Pokémon Indonesian Sword & Shield Vstar Universe Charizard Vstar #212",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD VSTAR",
+  "INDONESIAN SWORD SHIELD UNIVERSE",
+  "212"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 234,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 510,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/13ddcdcb-8c2a-47a7-8dfa-1b06df58b484/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
