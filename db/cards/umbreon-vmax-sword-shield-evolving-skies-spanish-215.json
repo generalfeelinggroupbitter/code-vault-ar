@@ -1,0 +1,39 @@
+{
+ "id": "umbreon-vmax-sword-shield-evolving-skies-spanish-215",
+ "name": "2021 Pokémon Sword and Shield Evolving Skies Spanish Secret Rare Umbreon Vmax #215",
+ "game": "pokemon",
+ "match": [
+  "UMBREON VMAX",
+  "SWORD SHIELD EVOLVING SKIES SPANISH",
+  "215"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 3379,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 3400,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2780cceb-ebc1-4dd8-8d1e-f701c95db9fa/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}

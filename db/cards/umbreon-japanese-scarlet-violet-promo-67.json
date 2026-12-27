@@ -1,0 +1,37 @@
+{
+ "id": "umbreon-japanese-scarlet-violet-promo-67",
+ "name": "2023 Pokémon Scarlet and Violet Promo Japanese Yu Nagaba X Pokémon Center Campaign Umbreon #067",
+ "game": "pokemon",
+ "match": [
+  "UMBREON",
+  "SCARLET VIOLET",
+  "67"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "BBlack Label 10",
+   "usd": 1710,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "BBlack Label 10",
+   "usd": 2520,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9edfa325-2cff-4edc-95c8-528c7600a4f2/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}

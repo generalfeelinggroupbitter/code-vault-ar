@@ -1,0 +1,55 @@
+{
+ "id": "umbreon-japanese-25th-anniversary-promo-gold-12",
+ "name": "2021 Pokémon 25th Anniversary Promo Japanese Gold Star Umbreon #012",
+ "game": "pokemon",
+ "match": [
+  "UMBREON",
+  "25TH ANNIVERSARY",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "BBlack Label 10",
+   "usd": 5000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "BBlack Label 10",
+   "usd": 2558,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "BBlack Label 10",
+   "usd": 3250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "BBlack Label 10",
+   "usd": 4320,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "BBlack Label 10",
+   "usd": 4300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/77f62e2f-c133-4dd4-a87f-e48751952119/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}

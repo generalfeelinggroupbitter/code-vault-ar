@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10216 cards, 670734 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10225 cards, 670796 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146723,6 +146723,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-08 at $250
 - **PSA 6**: 1 sale, newest 2026-12-08 at $255
 
+## 2020 Pokémon Sun and Moon Black Star Promo Tag Team Powers Collection Darkrai/Umbreon Gx #SM241
+`darkrai-umbreon-gx-star-promo-sm241` · checked 2026-12-28 · https://alt.xyz/itm/abaeb00b-aec7-47df-be4b-23f44fdf246e/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-24 at $4,250
+- **CGC 10**: 1 sale, newest 2026-11-27 at $2,499
+- **BGS 9.5**: 3 sales, newest 2026-11-16 at $1,725
+
 ## 2020 Pokémon Sun and Moon Double Burst Set A Cantonese Pikachu/Zekrom Gx #194
 `pikachu-zekrom-gx-double-burst-set-a-cantonese-194` · checked 2026-12-27 · https://alt.xyz/itm/4bbbb1a0-3ece-4fbf-9995-66d4d05029c2/sold
 
@@ -147252,6 +147259,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-12-06 at $385
 - **BBlack Label 10**: 1 sale, newest 2026-11-19 at $1,621
+
+## 2021 Pokémon 25th Anniversary Promo Japanese Gold Star Umbreon #012
+`umbreon-japanese-25th-anniversary-promo-gold-12` · checked 2026-12-28 · https://alt.xyz/itm/77f62e2f-c133-4dd4-a87f-e48751952119/sold
+
+- **BBlack Label 10**: 5 sales, newest 2026-12-16 at $5,000
 
 ## 2021 Pokémon 25th Anniversary Promo Pack Japanese Holo Birthday Pikachu #007
 `birthday-pikachu-japanese-25th-anniversary-pack-promo-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/20cba0a1-6aef-4327-8f26-4d7becdd2d34/sold
@@ -148803,11 +148815,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-22 at $66
 
+## 2021 Pokémon Sword and Shield Evolving Skies Italian Umbreon Vmax #215
+`umbreon-vmax-sword-shield-evolving-skies-italian-215` · checked 2026-12-28 · https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold
+
+- **CGC 8**: 1 sale, newest 2026-11-30 at $1,325
+- **BGS 8.5**: 1 sale, newest 2026-12-21 at $1,771
+
 ## 2021 Pokémon Sword and Shield Evolving Skies Reverse Holo Pikachu #49
 `pikachu-sword-shield-evolving-skies-reverse-holo-49` · checked 2026-12-28 · https://alt.xyz/itm/beabaefa-60f8-4b30-9c50-961ec5e51ebd/sold
 
 - **PSA 9**: 1 sale, newest 2026-12-15 at $75
 - **PSA 8**: 1 sale, newest 2026-10-10 at $70
+
+## 2021 Pokémon Sword and Shield Evolving Skies Spanish Secret Rare Umbreon Vmax #215
+`umbreon-vmax-sword-shield-evolving-skies-spanish-215` · checked 2026-12-28 · https://alt.xyz/itm/2780cceb-ebc1-4dd8-8d1e-f701c95db9fa/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-16 at $3,379
 
 ## 2021 Pokémon Sword and Shield Family Game Japanese Pikachu V Deck Greninja V #014
 `greninja-v-japanese-sword-shield-family-game-14` · checked 2026-12-28 · https://alt.xyz/itm/8c0758d4-175f-480f-bc76-b860dead576a/sold
@@ -153163,6 +153186,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 11 sales, newest 2026-12-25 at $110
 - **PSA 8**: 3 sales, newest 2026-11-11 at $86
 
+## 2023 Pokémon Scarlet and Violet Promo Japanese Yu Nagaba X Pokémon Center Campaign Umbreon #067
+`umbreon-japanese-scarlet-violet-promo-67` · checked 2026-12-28 · https://alt.xyz/itm/9edfa325-2cff-4edc-95c8-528c7600a4f2/sold
+
+- **BBlack Label 10**: 2 sales, newest 2026-11-22 at $1,710
+
 ## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Master Ball Reverse Holo Pikachu #025
 `pikachu-japanese-scarlet-violet-strength-expansion-pack-151-reverse-holo-25` · checked 2026-12-27 · https://alt.xyz/itm/46a6a6ac-16b3-41fb-88d1-6157cfb45bd0/sold
 
@@ -154701,6 +154729,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-11 at $6,300
 
+## 2024 Pokémon Polychromatic Gathering Simplified Chinese Hyper Rare 5 Card Pack Umbreon Vmax #173
+`umbreon-vmax-polychromatic-gathering-simplified-chinese-173` · checked 2026-12-28 · https://alt.xyz/itm/55187805-80a4-4125-955a-81365c67ac6f/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-09 at $1,300
+
 ## 2024 Pokémon Scarlet and Violet 151 Promo Charizard Ex Super Premium Collection Charmander #4
 `charmander-scarlet-violet-151-charizard-ex-super-premium-collection-promo-4` · checked 2026-12-27 · https://alt.xyz/itm/f1ea8cd8-f112-4fb9-b608-7fbd115b784c/sold
 
@@ -154932,6 +154965,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-ex-japanese-scarlet-violet-terastal-fest-236` · checked 2026-12-27 · https://alt.xyz/itm/53ea3ed0-0a08-494f-b4b2-3633c39230dc/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-11 at $187
+
+## 2024 Pokémon Scarlet and Violet Terastal Festival Ex High Class Expansion Indonesian Special Art Rare Umbreon Ex #217
+`umbreon-ex-scarlet-violet-terastal-festival-high-class-expansion-indonesian-217` · checked 2026-12-28 · https://alt.xyz/itm/4b6dbbc6-4a66-4e6f-af6c-6b8bc0db5f79/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-26 at $1,301
+- **BBlack Label 10**: 1 sale, newest 2026-11-16 at $7,000
 
 ## 2024 Pokémon Shrouded Fable Cassiopeia #94 Special Illustration Rare
 `cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-16 · https://alt.xyz/itm/499e4aee-5c77-4088-91dc-c8ab9679ddd7/sold
@@ -157625,6 +157664,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-12-11 at $139
 
+## 2025 Pokémon TCG Scarlet & Violet Prismatic Evolutions Portuguese Umbreon Ex Sir #161
+`umbreon-ex-sir-scarlet-violet-prismatic-evolutions-portuguese-161` · checked 2026-12-28 · https://alt.xyz/itm/20dadb5b-b4cf-40ed-af52-71e18b9a75a1/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $3,752
+
 ## 2025 Pokémon Thai Ma2 T-Blue Blaze Special Art Rare Mega Charizard X Ex #137
 `mega-charizard-x-ex-thai-ma2-t-blue-blaze-137` · checked 2026-12-27 · https://alt.xyz/itm/731c2aee-1ebf-4043-b502-d68be518e8da/sold
 
@@ -157673,6 +157717,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-ex-sar-scarlet-violet-ardent-obsidian-simplified-chinese-155` · checked 2026-12-27 · https://alt.xyz/itm/d1dc00cb-f426-474b-a35e-dfac13b67be7/sold
 
 - **PSA 10**: 8 sales, newest 2026-11-05 at $179
+
+## 2025 TCG Scarlet & Violet Prismatic Evolutions Promos Umbreon #059
+`umbreon-scarlet-violet-prismatic-evolutions-promo-59` · checked 2026-12-28 · https://alt.xyz/itm/c036f333-bede-45d6-be1c-7e120ba8f4d5/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-15 at $1,700
 
 ## 2025 Weekly Shonen Jump X Pokémon Mega Evolution Present Postcards Present Postcard Luffy/Pikachu
 `luffy-pikachu-weekly-shonen-jump-mega-evolution-present-postcards` · checked 2026-12-28 · https://alt.xyz/itm/a3350367-93e0-48ea-adce-731aeb373345/sold
