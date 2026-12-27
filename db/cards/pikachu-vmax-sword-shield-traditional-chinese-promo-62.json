@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-vmax-sword-shield-traditional-chinese-promo-62",
+ "name": "2020 Pokémon Sword and Shield Promos Traditional Chinese Expansion Pass Bundle Pack Bonus Pikachu Vmax #62",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU VMAX",
+  "SWORD SHIELD TRADITIONAL CHINESE",
+  "62"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 96,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 96,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4939b8ca-a8d6-441d-b130-6e32cac7dd62/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

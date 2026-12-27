@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-scarlet-violet-sv-p-indonesian-promo-25",
+ "name": "2023 Scarlet & Violet Promos - Sv-P - Indonesian Pikachu #025",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET SV P INDONESIAN",
+  "25"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 256,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5219bef2-1098-49ea-94ba-ad2d23d5e9bf/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

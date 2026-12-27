@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-m6a-30th-celebration-22",
+ "name": "2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #22",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "M6A 30TH CELEBRATION",
+  "22"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 89,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b8695639-85bd-4399-80f5-c2e211f7bdf1/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

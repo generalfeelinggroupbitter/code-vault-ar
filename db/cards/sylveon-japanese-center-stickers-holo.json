@@ -1,0 +1,39 @@
+{
+ "id": "sylveon-japanese-center-stickers-holo",
+ "name": "2023 Pokémon Center Stickers Japanese Wakuwaku Online Prize (Open Doorway) Holo Sylveon",
+ "game": "pokemon",
+ "match": [
+  "SYLVEON",
+  "CENTER STICKERS",
+  "PRIZE"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "CGC 8",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ee296a9b-5589-4e57-bf14-afb52c1de0e5/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

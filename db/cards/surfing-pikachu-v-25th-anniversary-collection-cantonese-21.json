@@ -1,0 +1,39 @@
+{
+ "id": "surfing-pikachu-v-25th-anniversary-collection-cantonese-21",
+ "name": "2021 Pokémon 25th Anniversary Collection Cantonese Surfing Pikachu V #21",
+ "game": "pokemon",
+ "match": [
+  "SURFING PIKACHU V",
+  "25TH ANNIVERSARY COLLECTION CANTONESE",
+  "21"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 87,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4d9aa0b9-c043-4b29-81f0-076662a02c4f/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-sword-shield-dark-phantasma-14",
+ "name": "2022 Pokémon Sword and Shield Dark Phantasma Japanese Pikachu #14",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD DARK PHANTASMA",
+  "14"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d9dce8e4-a33a-4eb5-952e-ffe132def04d/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

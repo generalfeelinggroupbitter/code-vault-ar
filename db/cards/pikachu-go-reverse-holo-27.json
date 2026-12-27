@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-go-reverse-holo-27",
+ "name": "2022 Pokémon Go Reverse Foil Pikachu #27",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "GO",
+  "27"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/dbd20ee2-6a11-4a9d-af15-f686bccfba92/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

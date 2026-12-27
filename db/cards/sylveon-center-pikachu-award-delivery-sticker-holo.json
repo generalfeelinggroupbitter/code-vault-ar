@@ -1,0 +1,39 @@
+{
+ "id": "sylveon-center-pikachu-award-delivery-sticker-holo",
+ "name": "2023 Pokémon Center Pikachu Award Delivery! Sticker Holo Sylveon",
+ "game": "pokemon",
+ "match": [
+  "SYLVEON",
+  "CENTER PIKACHU AWARD DELIVERY STICKER"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 88,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cd82f42e-787c-4d7f-bbfb-2645f74b0495/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
