@@ -5971,6 +5971,18 @@ tapu-koko-japanese-tag-team-gx-all-stars-49 | ERA SWEEP 2019
 zeraora-gx-japanese-tag-team-all-stars-51 | ERA SWEEP 2019
 top-player-japanese-old-maid | ERA SWEEP 2019
 raichu-gx-star-promo-sm213 | ERA SWEEP 2019
+trophy-pikachu-japanese-promo-gold-1 | SPECIALS SWEEP
+no-1-trainer-world-championships-punch-cancelled-2014 | SPECIALS SWEEP
+kangaskhan-japanese-promo-trophy-115 | SPECIALS SWEEP
+no-1-trainer-world-championships-promo-holo-2016 | SPECIALS SWEEP
+no-2-trainer-world-championships-promo-2008 | SPECIALS SWEEP
+victory-ring-japanese-spring-battle-road-promo-2005 | SPECIALS SWEEP
+pikachu-world-championships-trainer-no-1-promo-2015 | SPECIALS SWEEP
+no-1-trainer-world-championships-holo-2010 | SPECIALS SWEEP
+no-2-trainer-world-championships-promo-holo-2013 | SPECIALS SWEEP
+tropical-wind-japanese-tropical-mega-battle-promo-1999 | SPECIALS SWEEP
+copycat-legend-promo-winner-24 | SPECIALS SWEEP
+gengar-vmax-chinese-competition-winner-prize-promo-181 | SPECIALS SWEEP
 zapdos-base-test-print-disco-partial-shadowless-holo-16 | SPECIALS SWEEP
 charizard-nidoking-japanese-test-print-no-opaque-layer | SPECIALS SWEEP
 blastoise-magneton-japanese-base-set-test-print-no-opaque-layer | SPECIALS SWEEP

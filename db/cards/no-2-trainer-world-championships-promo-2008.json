@@ -1,0 +1,32 @@
+{
+ "id": "no-2-trainer-world-championships-promo-2008",
+ "name": "2008 Pokémon World Championships Promo No. 2 Trainer",
+ "game": "pokemon",
+ "match": [
+  "NO 2 TRAINER",
+  "WORLD CHAMPIONSHIPS"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "CGC 9.5",
+   "usd": 103700,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3da13ea0-a69f-4b01-a467-38fb85b8c61a/sold"
+ ],
+ "note": "Specials sweep: trophies and prizes ($50+)",
+ "asOf": "2026-12-27"
+}

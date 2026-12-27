@@ -1,0 +1,37 @@
+{
+ "id": "kangaskhan-japanese-promo-trophy-115",
+ "name": "1998 Pokémon Promo Japanese Parent and Family Tournament Trophy Kangaskhan #115",
+ "game": "pokemon",
+ "match": [
+  "KANGASKHAN",
+  "115",
+  "TROPHY"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 288872,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 166928,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/109e84a0-c048-4e23-bedb-e2883d1c1917/sold"
+ ],
+ "note": "Specials sweep: trophies and prizes ($50+)",
+ "asOf": "2026-12-27"
+}

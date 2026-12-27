@@ -1,0 +1,33 @@
+{
+ "id": "no-1-trainer-world-championships-promo-holo-2016",
+ "name": "2016 Pokémon Promo World Championships No. 1 Trainer-Holo",
+ "game": "pokemon",
+ "match": [
+  "NO 1 TRAINER HOLO",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 170800,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4d8fd166-35b3-4de8-a78d-6464912fcf20/sold"
+ ],
+ "note": "Specials sweep: trophies and prizes ($50+)",
+ "asOf": "2026-12-27"
+}

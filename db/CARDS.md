@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9071 cards, 664720 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9083 cards, 664733 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6508,6 +6508,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-19 at $8
 - **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $265
 
+## 1997 Pokémon Promo Japanese 1st Gold 1st Tournament Trophy Pikachu #1
+`trophy-pikachu-japanese-promo-gold-1` · checked 2026-12-27 · https://alt.xyz/itm/44f663ae-c7dd-4d2d-be9c-1da662998206/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-25 at $3,080,500
+
 ## 1998 Jungle - Unlimited - Test Print English White Border Jolteon #20
 `jolteon-jungle-test-print-20` · checked 2026-12-27 · https://alt.xyz/itm/1732a7ec-3ad1-4b40-890b-192fbabd98ad/sold
 
@@ -9025,6 +9030,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-11-16 at $564
 - **CGC Authentic**: 1 sale, newest 2026-10-31 at $19
+
+## 1998 Pokémon Promo Japanese Parent and Family Tournament Trophy Kangaskhan #115
+`kangaskhan-japanese-promo-trophy-115` · checked 2026-12-27 · https://alt.xyz/itm/109e84a0-c048-4e23-bedb-e2883d1c1917/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-22 at $288,872
+- **PSA 7**: 1 sale, newest 2026-10-08 at $166,928
 
 ## 1999 "Disco" Holo Test Print English Shadowless Base Set Magneton #9
 `magneton-disco-test-print-shadowless-holo-9` · checked 2026-12-27 · https://alt.xyz/itm/55440050-9595-4add-8b9d-539fe29a3515/sold
@@ -13141,6 +13152,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-02-07 at $47
 - **CGC 9**: 1 sale, newest 2026-09-04 at $256
 - **CGC 7.5**: 1 sale, newest 2026-06-25 at $46
+
+## 1999 Pokémon Japanese Promo Tropical Mega Battle Tropical Wind
+`tropical-wind-japanese-tropical-mega-battle-promo-1999` · checked 2026-12-27 · https://alt.xyz/itm/ac68c368-6d5f-408d-91b6-48567ddf500a/sold
+
+- **PSA 6**: 1 sale, newest 2026-10-05 at $25,000
 
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
 `no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-16 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics, https://alt.xyz/itm/7f1b98f3-0042-4ffe-a33c-9a655d2ea4f4/sold
@@ -42331,6 +42347,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-06-18 at $15
 - **SGC 9.5**: 1 sale, newest 2026-09-23 at $126
 
+## 2005 Pokémon Promo Japanese Spring Battle Road Victory Ring
+`victory-ring-japanese-spring-battle-road-promo-2005` · checked 2026-12-27 · https://alt.xyz/itm/ac7d00fc-2912-46b3-9a3d-7b98dda99219/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $100,040
+
 ## 2006 Pokémon Diamond & Pearl Japanese Promo Official Visual Book Lucario Lv.X #004DPP Holo
 `lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo` · checked 2026-12-11 · https://alt.xyz/itm/92477165-b0ef-445f-9944-07dc1ca6a055/sold
 
@@ -59428,6 +59449,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-11 at $750
 - **TAG 10**: 1 sale, newest 2026-11-12 at $11,508
 
+## 2008 Pokémon World Championships Promo No. 2 Trainer
+`no-2-trainer-world-championships-promo-2008` · checked 2026-12-27 · https://alt.xyz/itm/3da13ea0-a69f-4b01-a467-38fb85b8c61a/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $103,700
+
 ## 2008 SP Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Flareon #002
 `flareon-japanese-sp-1st-edition-2` · checked 2026-12-17 · https://alt.xyz/itm/6cb4d82a-4d87-4f3b-a5f3-f43fb474759a/sold
 
@@ -62733,6 +62759,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-08-24 at $18
 - **CGC 8**: 1 sale, newest 2025-12-20 at $20
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $263
+
+## 2009 Pokémon Legend Promos Pokémon Card Game Legend Battle Winner Prize Copycat #024LP
+`copycat-legend-promo-winner-24` · checked 2026-12-27 · https://alt.xyz/itm/f7fed568-54cf-4af6-9410-12cc53012a6d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-02 at $3,450
 
 ## 2009 Pokémon Legend Promos Victory Medal #027LP
 `victory-medal-legend-promo-27` · checked 2026-12-17 · https://alt.xyz/itm/0c634d44-001f-446f-86eb-090fd975e0fb/sold
@@ -74058,6 +74089,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-09-27 at $80
 - **CGC 9**: 2 sales, newest 2026-09-19 at $300
 - **CGC Pristine 10**: 1 sale, newest 2026-01-18 at $120
+
+## 2010 Pokémon World Championships Holo No. 1 Trainer
+`no-1-trainer-world-championships-holo-2010` · checked 2026-12-27 · https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold
+
+- **CGC 8**: 1 sale, newest 2026-12-12 at $45,000
 
 ## 2010 Pokémon World Championships Holo No. 1 Trainer
 `no-1-trainer-world-championships-holo` · checked 2026-12-18 · https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold, https://alt.xyz/itm/85e994f6-4a26-4e5d-a800-18ef7d20dda4/sold
@@ -89799,6 +89835,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 7 sales, newest 2026-12-01 at $30,000
 - **CGC 8**: 2 sales, newest 2026-07-19 at $22,875
 
+## 2013 Pokémon Promo Holo-World Championships No. 2 Trainer
+`no-2-trainer-world-championships-promo-holo-2013` · checked 2026-12-27 · https://alt.xyz/itm/a7d54b39-6c2c-4841-ae1c-74c2907475f8/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-12-01 at $30,000
+
 ## 2013 Pokémon XY Collection Y Japanese 1st Edition Blastoise Ex #14
 `blastoise-ex-japanese-collection-1st-edition-14` · checked 2026-12-21 · https://alt.xyz/itm/0bb6ebb1-af43-4504-93f8-a296bd5bc6d6/sold, https://alt.xyz/itm/fa110e8f-d89a-4434-8702-720e15f694fc/sold
 
@@ -91616,6 +91657,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2024-02-02 at $14
 - **CGC 3.5**: 1 sale, newest 2026-08-24 at $8
 - **CGC Authentic**: 1 sale, newest 2026-08-30 at $19
+
+## 2014 Pokémon World Championships Punch Cancelled No. 1 Trainer
+`no-1-trainer-world-championships-punch-cancelled-2014` · checked 2026-12-27 · https://alt.xyz/itm/77bf6fa6-c3bc-4d58-a6fa-24e20ea04c47/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-04 at $292,800
 
 ## 2014 Pokémon World Championships Punch Cancelled No. 1 Trainer
 `no-1-trainer-world-championships` · checked 2026-12-21 · https://alt.xyz/itm/77bf6fa6-c3bc-4d58-a6fa-24e20ea04c47/sold, https://alt.xyz/itm/33f7ccd0-c465-4d1a-94c9-0e787b21ce98/sold
@@ -97158,6 +97204,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-01-27 at $178
 - **PSA 9**: 5 sales, newest 2026-10-18 at $171
 - **PSA 8**: 1 sale, newest 2024-09-08 at $17
+
+## 2015 Pokémon Promo World Championship Trainer No.1 Pikachu
+`pikachu-world-championships-trainer-no-1-promo-2015` · checked 2026-12-27 · https://alt.xyz/itm/1789aec9-736b-4016-bb20-9974ac4973b3/sold
+
+- **CGC 8**: 1 sale, newest 2026-12-12 at $100,000
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Aegislash #43
 `aegislash-japanese-rage-of-broken-heavens-1st-edition-43` · checked 2026-12-22 · https://alt.xyz/itm/6d2eb7d1-ed79-4a3a-a807-ce2064c24eab/sold, https://alt.xyz/itm/8fdae8e0-190b-44e9-a4c6-cf3af6b9dc27/sold
@@ -105618,6 +105669,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-02-22 at $312
 - **PSA 9**: 1 sale, newest 2024-09-08 at $34
 - **PSA 8**: 1 sale, newest 2026-12-15 at $227
+
+## 2016 Pokémon Promo World Championships No. 1 Trainer-Holo
+`no-1-trainer-world-championships-promo-holo-2016` · checked 2026-12-27 · https://alt.xyz/itm/4d8fd166-35b3-4de8-a78d-6464912fcf20/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-29 at $170,800
 
 ## 2016 Pokémon Starter Pack Japanese Blastoise Ex #73
 `blastoise-ex-japanese-starter-pack-73` · checked 2026-12-23 · https://alt.xyz/itm/11115c2c-d239-4a77-8626-1fd68ec8184d/sold, https://alt.xyz/itm/f8cc09a1-98cb-4e1f-b7fc-47ef4ece5d03/sold
@@ -143777,6 +143833,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-29 at $203
 - **PSA 8.5**: 1 sale, newest 2026-05-11 at $138
 - **SGC 10**: 1 sale, newest 2026-05-03 at $295
+
+## 2020 Pokémon Sword and Shield Chinese Promos Gengar Vmax/(Team Inteleon Vmax Vs Team Gengar Vmax Competition Winner Prize June 13-August 14, 2022) #181SP
+`gengar-vmax-chinese-competition-winner-prize-promo-181` · checked 2026-12-27 · https://alt.xyz/itm/693b3f75-e6bc-45b2-8548-cdacedbbca6a/sold
+
+- **BGS 10**: 1 sale, newest 2026-10-25 at $1,155
 
 ## 2020 Unnumbered Energy Cards English "Make-Ready" Test Print Psychic Energy
 `psychic-energy-unnumbered-cards-test-print-make-ready` · checked 2026-12-27 · https://alt.xyz/itm/a427aa80-1670-4c8f-8ed5-ab360db10d1f/sold
