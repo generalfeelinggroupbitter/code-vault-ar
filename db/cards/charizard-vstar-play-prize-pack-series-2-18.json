@@ -1,0 +1,39 @@
+{
+ "id": "charizard-vstar-play-prize-pack-series-2-18",
+ "name": "2023 Pokémon Play! Pokémon Prize Pack: Series 2 Charizard Vstar #18",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD VSTAR",
+  "PLAY PRIZE PACK SERIES 2",
+  "18"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 2500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 7",
+   "usd": 635,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f0b869f3-ab33-476c-9960-2a4dd5ac3331/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
