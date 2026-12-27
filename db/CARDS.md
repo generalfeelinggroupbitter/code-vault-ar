@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9932 cards, 669741 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9959 cards, 669893 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146743,6 +146743,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2026-11-05 at $520
 
+## 2020 Pokémon Sword and Shield Black Star Promo Figure Collection Pikachu #020
+`pikachu-sword-shield-star-promo-20` · checked 2026-12-27 · https://alt.xyz/itm/c6dfb119-7623-4eb8-85a3-75c98305f0ef/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-19 at $650
+
 ## 2020 Pokémon Sword and Shield Black Star Promo Pokémon Center Canada Holo Special Delivery Pikachu #SWSH074
 `special-delivery-pikachu-sword-shield-star-promo-holo-swsh074` · checked 2026-12-27 · https://alt.xyz/itm/8413f2a9-0f88-48a3-975b-e58ff1763e26/sold, https://alt.xyz/itm/e9478cb2-b029-4285-b8f2-6376812f4dca/sold
 
@@ -146898,6 +146903,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-25 at $200
 
+## 2020 Pokémon Sword and Shield Reverse Holo Pikachu #065
+`pikachu-sword-shield-reverse-holo-65` · checked 2026-12-27 · https://alt.xyz/itm/36f8875e-9d55-4812-9834-53d0ad82b531/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-26 at $942
+
 ## 2020 Pokémon Sword and Shield Starter Set Japanese Charizard Vmax #002
 `charizard-vmax-japanese-sword-shield-starter-set-2` · checked 2026-12-27 · https://alt.xyz/itm/04b9a372-2539-4cce-b750-c403263dd5ef/sold
 
@@ -146943,6 +146953,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-v-japanese-sword-shield-promo-103` · checked 2026-12-27 · https://alt.xyz/itm/1d453864-091e-45d2-aa9b-041a7a82fd9b/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-01 at $1,500
+
+## 2020 Pokémon XY Sword and Shield Promo Japanese Broadcast Commemoration Campaign Detective Pikachu #099
+`detective-pikachu-japanese-sword-shield-promo-99` · checked 2026-12-27 · https://alt.xyz/itm/cb267355-a750-4c9a-a175-8e62b516a9e4/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-30 at $720
 
 ## 2020 Pokémon XY Sword and Shield Promo Japanese M23 Special Advance Ticket Swallowed Up Pikachu #105
 `swallowed-up-pikachu-japanese-sword-shield-promo-105` · checked 2026-12-27 · https://alt.xyz/itm/9e2d4e05-0d5e-49af-a272-92ffe8305554/sold
@@ -146997,6 +147012,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-12-19 at $1,002
 
+## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu #001
+`pikachu-japanese-25th-anniversary-collection-1` · checked 2026-12-27 · https://alt.xyz/itm/a4fc19d7-e5ee-4756-8bae-c3e8f340fff8/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-12 at $718
+- **BBlack Label 10**: 1 sale, newest 2026-11-05 at $986
+
 ## 2021 Pokémon 25th Anniversary Edition Promo Pack Korean Charizard #1
 `charizard-25th-anniversary-pack-korean-promo-1` · checked 2026-12-27 · https://alt.xyz/itm/a0556069-8cc6-477e-a478-bee037772dac/sold
 
@@ -147028,6 +147049,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-10 at $300
 - **PSA 9**: 2 sales, newest 2026-11-22 at $336
 - **BBlack Label 10**: 1 sale, newest 2026-12-17 at $1,126
+
+## 2021 Pokémon Celebrations Black Star Promo Classic Collection Holo Birthday Pikachu #24
+`birthday-pikachu-celebrations-star-classic-collection-promo-holo-24` · checked 2026-12-27 · https://alt.xyz/itm/e089fb7e-7535-4e1f-8fc4-73c847e48c75/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $800
+- **PSA 9**: 1 sale, newest 2026-11-16 at $3,440
 
 ## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
 `charizard-celebrations-classic-collection-holo-4` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/c9479f7e-ab38-47e8-9e72-446bdbba1cbf/sold
@@ -147095,6 +147122,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 14 sales, newest 2026-09-16 at $140
 - **SGC 9**: 4 sales, newest 2026-05-02 at $80
 - **SGC 9.5**: 5 sales, newest 2026-08-15 at $105
+
+## 2021 Pokémon Celebrations Portuguese Full Art/Pikachu #5
+`full-art-pikachu-celebrations-portuguese-5` · checked 2026-12-27 · https://alt.xyz/itm/73b966d5-28e5-4446-a941-c80c7e137366/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-07 at $699
 
 ## 2021 Pokémon Center X Bear Walker - Bilingual Skateboard Coa World Championships Pikachu
 `pikachu-center-bear-walker-bilingual-world-championships` · checked 2026-12-27 · https://alt.xyz/itm/64232746-0734-452f-a4fe-1bfc5e567eca/sold
@@ -147953,6 +147985,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-10-11 at $791
 - **BGS Authentic**: 1 sale, newest 2026-10-09 at $125
 
+## 2021 Pokémon Japanese S Promo Pokémon Center Campaign Poke-Lun Tv's Pikachu and Friends #S-P
+`poke-lun-tvs-pikachu-and-friends-japanese-s-promo-sp` · checked 2026-12-27 · https://alt.xyz/itm/713402d4-4335-45f3-8e76-c3e557420b9f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-14 at $851
+
 ## 2021 Pokémon Japanese Skyscraping Perfection Copycat #079/067 Full Art
 `copycat-japanese-skyscraping-perfection-full-art-079` · checked 2026-12-11 · https://alt.xyz/itm/84e2a8e4-76cd-43e0-990e-00e748dd0471/sold
 
@@ -148403,6 +148440,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 16 sales, newest 2026-12-03 at $200
 
+## 2021 Pokémon Sword and Shield Black Star Promo Celebrations Ultra Premium Collection Pikachu V #SWSH145
+`pikachu-v-sword-shield-star-promo-swsh145` · checked 2026-12-27 · https://alt.xyz/itm/4f521efb-81e3-420f-a4a8-8c01eb176c61/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-23 at $780
+
 ## 2021 Pokémon Sword and Shield Black Star Promo Evolving Skies Pre-Release Participation Holo Galarian Articuno #123
 `galarian-articuno-sword-shield-star-evolving-skies-promo-holo-123` · checked 2026-12-27 · https://alt.xyz/itm/f8902c9d-8093-4e29-948f-19216c6ac95b/sold
 
@@ -148429,6 +148471,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `galarian-zapdos-sword-shield-promo-prerelease-holo-swsh124` · checked 2026-12-27 · https://alt.xyz/itm/82c19159-bc18-42d8-86d5-04e46713f28b/sold
 
 - **PSA 10**: 4 sales, newest 2026-12-22 at $549
+
+## 2021 Pokémon Sword and Shield Promo Indonesian Kfc Chaki Kids Meal Pikachu #016SP
+`pikachu-sword-shield-indonesian-promo-16` · checked 2026-12-27 · https://alt.xyz/itm/2acd8518-bddf-4e1c-98fb-018a0d7e2dfe/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-18 at $550
+
+## 2021 Pokémon Sword and Shield Promo Japanese Stamp Box Cramorant #226
+`cramorant-japanese-sword-shield-promo-226` · checked 2026-12-27 · https://alt.xyz/itm/9ede5a51-a731-41aa-b7ef-393452f5280f/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-21 at $702
 
 ## 2021 Pokémon Sword and Shield Promo Japanese Stamp Box Pikachu #227
 `pikachu-japanese-sword-shield-promo-227` · checked 2026-12-27 · https://alt.xyz/itm/b0472cc5-081d-4748-a6e1-871443416d5d/sold
@@ -150108,6 +150160,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 16 sales, newest 2026-12-24 at $398
 
+## 2022 Pokémon Sword and Shield Lost Origin Trainer Gallery Pikachu #TG05
+`pikachu-sword-shield-lost-origin-tg05` · checked 2026-12-27 · https://alt.xyz/itm/ab922abc-ba75-445b-ae5e-acb546afdc62/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-22 at $600
+
+## 2022 Pokémon Sword and Shield Lost Origin Trainer Gallery Pikachu V #TG16
+`pikachu-v-sword-shield-lost-origin-tg16` · checked 2026-12-27 · https://alt.xyz/itm/09b9daff-d0a3-4865-a86f-efe3e3c0cb3a/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $775
+
 ## 2022 Pokémon Sword and Shield Silver Tempest Inverted Back Error Lugia V #138
 `lugia-v-sword-shield-silver-tempest-error-inverted-138` · checked 2026-12-27 · https://alt.xyz/itm/86cd7447-5a4f-4a80-b85d-8c4dd06c18be/sold
 
@@ -150134,6 +150196,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-01 at $468
 - **PSA 9**: 1 sale, newest 2026-10-11 at $282
 - **CGC 10**: 1 sale, newest 2026-12-21 at $189
+
+## 2022 Pokémon XY Sword and Shield Promo Precious Collector Box Japanese Pikachu #323
+`pikachu-japanese-sword-shield-precious-collector-box-promo-323` · checked 2026-12-27 · https://alt.xyz/itm/775e0c80-ec15-4cc9-a2c4-7710484a3c44/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $557
+- **BGS 10**: 1 sale, newest 2026-10-27 at $550
 
 ## 2022 Scarlet & Violet Promos - Japanese Champions League Winner Scizor Ex #210
 `scizor-ex-japanese-scarlet-violet-promo-winner-210` · checked 2026-12-27 · https://alt.xyz/itm/e6c95450-aaed-4e43-815c-f98fbab302a3/sold
@@ -150226,6 +150294,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 2 sales, newest 2026-10-22 at $100
 - **PSA 8**: 1 sale, newest 2026-10-20 at $200
+
+## 2023 Pokémon Black Star Promo Asia Championship '23-'24 Pikachu #101
+`pikachu-star-promo-101` · checked 2026-12-27 · https://alt.xyz/itm/471f2bc1-cf63-48a8-a913-fcb79871622b/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-21 at $1,200
 
 ## 2023 Pokémon Black Star Promo Asia Championship '23-'24 Pikachu #101
 `pikachu-star-promo-asia-championships-101` · checked 2026-12-27 · https://alt.xyz/itm/471f2bc1-cf63-48a8-a913-fcb79871622b/sold
@@ -151647,6 +151720,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-12-18 at $160
 
+## 2023 Pokémon Mew Illustration Rare Pikachu #173
+`pikachu-mew-173` · checked 2026-12-27 · https://alt.xyz/itm/0fd6a184-761b-40f5-a302-5253dfaef529/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $550
+
 ## 2023 Pokémon Mew Ultra Rare Charizard Ex #183
 `charizard-ex-mew-183` · checked 2026-12-27 · https://alt.xyz/itm/72a87501-df80-465c-8ccf-335c337de960/sold
 
@@ -152315,6 +152393,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-17 at $199
 - **SGC 10**: 1 sale, newest 2026-10-08 at $210
 
+## 2023 Pokémon Scarlet and Violet 151 Promo Pokémon Together Pikachu #025
+`pikachu-scarlet-violet-151-promo-25` · checked 2026-12-27 · https://alt.xyz/itm/49bc3a56-e798-479e-b04e-42543b8862a1/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $631
+
+## 2023 Pokémon Scarlet and Violet Black Promos Traditional Chinese Pokémon Center Taipei Stamp Taipei's Pikachu #057SVP
+`taipeis-pikachu-scarlet-violet-traditional-chinese-promo-57` · checked 2026-12-27 · https://alt.xyz/itm/b0378c9e-b798-47db-bc55-f14b9aecdf7d/sold
+
+- **BGS 10**: 2 sales, newest 2026-10-21 at $550
+
 ## 2023 Pokémon Scarlet and Violet Black Star Promo Italian '23 World Championships Paradise Resort #45
 `paradise-resort-scarlet-violet-star-italian-promo-world-championships-45` · checked 2026-12-27 · https://alt.xyz/itm/cc266e64-37f7-488a-bbbc-dc5c5e8e38ce/sold
 
@@ -152343,6 +152431,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `tinkaton-scarlet-violet-star-paldea-evolved-promo-staff-prerelease-20` · checked 2026-12-27 · https://alt.xyz/itm/3937f35a-8c22-431f-b5ed-ee7b47726c12/sold
 
 - **PSA 6**: 2 sales, newest 2026-12-25 at $65
+
+## 2023 Pokémon Scarlet and Violet Black Star Promo Play Event Participation Pikachu #101
+`pikachu-scarlet-violet-star-promo-101` · checked 2026-12-27 · https://alt.xyz/itm/95f86bb2-99b7-4d44-b7ab-6192bf6f113a/sold
+
+- **PSA 10**: 8 sales, newest 2026-11-22 at $671
 
 ## 2023 Pokémon Scarlet and Violet Black Star Promo Prerelease Staff Revavroom #008
 `revavroom-scarlet-violet-star-promo-staff-prerelease-8` · checked 2026-12-27 · https://alt.xyz/itm/18a0e6ca-81c8-4d9a-bc68-537b18050314/sold
@@ -152380,6 +152473,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 15 sales, newest 2026-12-20 at $580
 - **PSA 9**: 11 sales, newest 2026-12-25 at $110
 - **PSA 8**: 3 sales, newest 2026-11-11 at $86
+
+## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Master Ball Reverse Holo Pikachu #025
+`pikachu-japanese-scarlet-violet-strength-expansion-pack-151-reverse-holo-25` · checked 2026-12-27 · https://alt.xyz/itm/46a6a6ac-16b3-41fb-88d1-6157cfb45bd0/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-26 at $614
 
 ## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Super Rare Charizard Ex #185
 `charizard-ex-japanese-scarlet-violet-strength-expansion-pack-151-185` · checked 2026-12-27 · https://alt.xyz/itm/ddba782b-5a43-47a5-8455-38b5d6238b2d/sold
@@ -153899,6 +153997,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-ex-scarlet-violet-paldean-fates-54` · checked 2026-12-27 · https://alt.xyz/itm/842151d1-6427-4329-922f-8d1cfaa74bbb/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-20 at $120
+
+## 2024 Pokémon Scarlet and Violet Paldean Fates Shiny Rare Pikachu #131
+`pikachu-scarlet-violet-paldean-fates-131` · checked 2026-12-27 · https://alt.xyz/itm/3918ae2c-2cca-4ef5-be3e-c988f286ad29/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $591
+
+## 2024 Pokémon Scarlet and Violet Promo Indonesian Pikachu's Indonesia Journey Campaign Pikachu In A Batik Shirt #191
+`pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-191` · checked 2026-12-27 · https://alt.xyz/itm/bb9bc392-babe-4bc3-ac47-e40980d117f1/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-14 at $750
 
 ## 2024 Pokémon Scarlet and Violet Promo Traditional Chinese 5th Anniversary Premium Card Set Pikachu #153
 `pikachu-scarlet-violet-traditional-chinese-promo-153` · checked 2026-12-27 · https://alt.xyz/itm/64892a35-b487-45b7-986a-a0772a4143a0/sold
@@ -156062,6 +156170,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-12-13 at $114
 
+## 2025 Pokémon Play! Prize Pack Series 7 Pikachu Ex #057
+`pikachu-ex-play-prize-pack-series-7-57` · checked 2026-12-27 · https://alt.xyz/itm/3eba6b24-6dd2-469e-a769-3f4d37ed013d/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-07 at $575
+
 ## 2025 Pokémon Portuguese Mep Pt-Me Black Star Promo Pfl Prerelease-Staff Ceruledge #14
 `ceruledge-portuguese-mep-me-star-promo-staff-prerelease-14` · checked 2026-12-27 · https://alt.xyz/itm/cc1b0b02-9191-45d4-a78e-ff93fd0e4fb8/sold
 
@@ -156293,6 +156406,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-12-17 at $397
 - **PSA 8**: 5 sales, newest 2026-11-25 at $243
 
+## 2025 Pokémon Scarlet and Violet 151 Promo Snowflake Cosmos Stamp Holiday Calendar Pikachu #025
+`pikachu-scarlet-violet-151-promo-cosmos-25` · checked 2026-12-27 · https://alt.xyz/itm/72fde66a-e7b5-468e-bddb-bde90ba00a6d/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $600
+
 ## 2025 Pokémon Scarlet and Violet Black Star Promo Journey Together Stamp Staff Prerelease Professor Gift Lillie's Ribombee #183
 `lillies-ribombee-scarlet-violet-star-journey-together-promo-staff-prerelease-183` · checked 2026-12-27 · https://alt.xyz/itm/52e859e5-a2bb-4ee7-beca-fc3dd3e6a099/sold
 
@@ -156462,6 +156580,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-01 at $1,915
 - **BGS 9.5**: 2 sales, newest 2026-11-08 at $2,790
 
+## 2025 Start Deck 100 Battle Collection - Mc - Korean Holo Pikachu Ex #764
+`pikachu-ex-start-deck-100-battle-collection-mc-korean-holo-764` · checked 2026-12-27 · https://alt.xyz/itm/5cfc2a81-ec05-45b8-b564-0ab9f7f5c7bc/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-20 at $575
+
 ## 2025 TCG Mega Evolution Phantasmal Flames Latin American Spanish Mega Charizard Ex Sir #125
 `mega-charizard-ex-sir-evolution-phantasmal-flames-latin-american-spanish-125` · checked 2026-12-27 · https://alt.xyz/itm/202cd269-a53c-4aa9-877f-53199e6e4724/sold
 
@@ -156543,6 +156666,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-12 at $99
 
+## 2026 Pokémon 30th Celebration Classic Collection Confetti Holo Stamp Pikachu #58
+`pikachu-30th-celebration-classic-collection-holo-58` · checked 2026-12-27 · https://alt.xyz/itm/f03313a0-e612-4d2e-a07e-fea00280b9e6/sold
+
+- **BGS 10**: 1 sale, newest 2026-12-02 at $800
+- **BBlack Label 10**: 1 sale, newest 2026-12-22 at $4,300
+
 ## 2026 Pokémon 30th Celebration Special Illustration Rare Pikachu Ex #149
 `pikachu-ex-30th-celebration-149` · checked 2026-12-27 · https://alt.xyz/itm/a239ad63-14fa-4b83-b23d-f266be013e9b/sold
 
@@ -156563,6 +156692,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `paradise-resort-german-mep-de-mega-evolution-star-promo-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/b814ed48-b1d0-46e3-927b-b8a523b04699/sold
 
 - **CGC 10**: 9 sales, newest 2026-12-13 at $62
+
+## 2026 Pokémon Indonesian Ma4 I-Void Blast Special Art Rare Pikachu Ex #173
+`pikachu-ex-indonesian-ma4-i-void-blast-173` · checked 2026-12-27 · https://alt.xyz/itm/3e98432e-b4cd-49b7-a674-aca018f25d20/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-15 at $600
 
 ## 2026 Pokémon Italian Mep It-Mega Evolution Black Star Promos World Championships 2026 Paradise Resort #92
 `paradise-resort-italian-mep-it-mega-evolution-star-promo-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/eb2279d2-8e19-4eec-982a-1197517ffb43/sold
@@ -156743,6 +156877,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-28 at $600
 - **PSA 9**: 4 sales, newest 2026-11-19 at $175
 - **CGC 10**: 3 sales, newest 2026-12-20 at $56
+
+## 2026 Start Deck 100 Battle Collection - Mc F - Traditional Chinese Pikachu Ex #764
+`pikachu-ex-start-deck-100-battle-collection-mc-f-traditional-chinese-764` · checked 2026-12-27 · https://alt.xyz/itm/bb138fb0-7911-4111-9b36-ada3be8bb01b/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-20 at $710
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-08 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year), https://alt.xyz/itm/b0c4fa69-8e18-4cb3-875f-cc1184acbc99/external

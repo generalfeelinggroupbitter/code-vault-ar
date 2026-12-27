@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-ex-start-deck-100-battle-collection-mc-f-traditional-chinese-764",
+ "name": "2026 Start Deck 100 Battle Collection - Mc F - Traditional Chinese Pikachu Ex #764",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "START DECK 100 BATTLE COLLECTION MC F TRADITIONAL CHINESE",
+  "764"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 710,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 693,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 630,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bb138fb0-7911-4111-9b36-ada3be8bb01b/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

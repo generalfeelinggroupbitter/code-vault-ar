@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-30th-celebration-classic-collection-holo-58",
+ "name": "2026 Pokémon 30th Celebration Classic Collection Confetti Holo Stamp Pikachu #58",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "30TH CELEBRATION CLASSIC COLLECTION",
+  "58"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-22",
+   "g": "BBlack Label 10",
+   "usd": 4300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "BGS 10",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f03313a0-e612-4d2e-a07e-fea00280b9e6/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

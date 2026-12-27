@@ -1,0 +1,46 @@
+{
+ "id": "birthday-pikachu-celebrations-star-classic-collection-promo-holo-24",
+ "name": "2021 Pokémon Celebrations Black Star Promo Classic Collection Holo Birthday Pikachu #24",
+ "game": "pokemon",
+ "match": [
+  "BIRTHDAY PIKACHU",
+  "CELEBRATIONS STAR CLASSIC COLLECTION",
+  "24"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 3440,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e089fb7e-7535-4e1f-8fc4-73c847e48c75/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

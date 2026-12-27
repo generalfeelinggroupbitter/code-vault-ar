@@ -1,0 +1,46 @@
+{
+ "id": "full-art-pikachu-celebrations-portuguese-5",
+ "name": "2021 Pokémon Celebrations Portuguese Full Art/Pikachu #5",
+ "game": "pokemon",
+ "match": [
+  "FULL ART PIKACHU",
+  "CELEBRATIONS",
+  "5",
+  "PORTUGUESE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 699,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 950,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/73b966d5-28e5-4446-a941-c80c7e137366/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

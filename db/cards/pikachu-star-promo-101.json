@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-star-promo-101",
+ "name": "2023 Pokémon Black Star Promo Asia Championship '23-'24 Pikachu #101",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "STAR",
+  "101",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 579,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/471f2bc1-cf63-48a8-a913-fcb79871622b/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}
