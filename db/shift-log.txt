@@ -208,3 +208,4 @@
 2026-12-27 11:20 SGT | 2026-12-27 11:21 SGT | 2 | 0 | STOPPED BECAUSE: queue empty (shift_start.py queued 0 cards; all cards already saved; Alt not opened) | Alt rests: 0
 2026-12-27 13:20 SGT | 2026-12-27 13:21 SGT | 2 | 0 | STOPPED BECAUSE: queue empty (shift_start.py queued 0 cards; all cards already saved; Alt not opened) | Alt rests: 0
 2026-12-27 15:20 SGT | 2026-12-27 15:22 SGT | 2 | 0 | STOPPED BECAUSE: owner pause (shift_start.py: MINERS PAUSED BY THE OWNER until 28 Dec 13:20 Singapore time for the specials sweep, db/PAUSE_UNTIL). Alt not opened, machine not started. 0 MACHINE-FAIL. | Alt rests: 0
+2026-12-27 17:20 SGT | 2026-12-27 17:22 SGT | 2 | 0 | STOPPED BECAUSE: owner pause (shift_start.py: MINERS PAUSED BY THE OWNER until 28 Dec 13:20 Singapore time for the specials sweep, db/PAUSE_UNTIL). Alt not opened, machine not started. 0 MACHINE-FAIL. | Alt rests: 0
