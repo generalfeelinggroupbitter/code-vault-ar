@@ -1,0 +1,155 @@
+{
+ "id": "electrode-jungle-error-no-symbol-holo-2",
+ "name": "1999 Pokémon Jungle Holo No Symbol Error Electrode #2B",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE",
+  "JUNGLE",
+  "2B",
+  "NO SYMBOL"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 9",
+   "usd": 136,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 1494,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-12",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-09",
+   "g": "PSA 9",
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 156,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1965,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "CGC 8.5",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "CGC 10",
+   "usd": 421,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 55,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 2520,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "BGS 8",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 8.5",
+   "usd": 124,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 8",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 5520,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 8",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 4500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 158,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 7",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 204,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fc70587f-bc76-49ae-bf06-dd026f9cf5d9/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

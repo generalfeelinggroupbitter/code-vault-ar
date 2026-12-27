@@ -1,0 +1,35 @@
+{
+ "id": "misdreavus-neo-revelation-1st-edition-error-double-holo-11",
+ "name": "2001 Pokémon Neo Revelation 1st Edition Double Holo Error Misdreavus #11",
+ "game": "pokemon",
+ "match": [
+  "MISDREAVUS",
+  "NEO REVELATION",
+  "11",
+  "DOUBLE HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 10200,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c69e13fb-ee77-4fee-bea3-6f4f9c35562e/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

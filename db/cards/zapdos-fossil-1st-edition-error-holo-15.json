@@ -1,0 +1,41 @@
+{
+ "id": "zapdos-fossil-1st-edition-error-holo-15",
+ "name": "1999 Pokémon Fossil 1st Edition Incomplete Holo Error Zapdos #15",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "FOSSIL",
+  "15",
+  "INCOMPLETE HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 9",
+   "usd": 408,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 303,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/141379a0-5898-4b3e-a844-ef17ff8d6144/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

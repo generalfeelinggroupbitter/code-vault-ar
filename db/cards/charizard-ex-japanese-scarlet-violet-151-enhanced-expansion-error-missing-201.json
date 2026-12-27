@@ -1,0 +1,33 @@
+{
+ "id": "charizard-ex-japanese-scarlet-violet-151-enhanced-expansion-error-missing-201",
+ "name": "2023 Pokémon Scarlet and Violet 151 Enhanced Expansion Japanese Special Art Rare Missing Texture Error Charizard Ex #201",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "SCARLET VIOLET 151 ENHANCED EXPANSION",
+  "201",
+  "MISSING",
+  "TEXTURE"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e0b8f4c7-883f-44f8-81e1-dfd1b9de7d51/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

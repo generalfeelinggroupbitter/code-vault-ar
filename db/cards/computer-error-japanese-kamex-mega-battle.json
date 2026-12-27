@@ -1,0 +1,35 @@
+{
+ "id": "computer-error-japanese-kamex-mega-battle",
+ "name": "1998 Pokémon Japanese Kamex Mega Battle Computer Error",
+ "game": "pokemon",
+ "match": [
+  "COMPUTER ERROR"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 5",
+   "usd": 5000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 96000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/086efcaa-2b06-4629-a995-ddc65728c3b3/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "moltres-holo-next-destinies-error-holo-14",
+ "name": "2012 Pokémon Black & White Next Destinies Incomplete Holo Error Moltres-Holo #14",
+ "game": "pokemon",
+ "match": [
+  "MOLTRES HOLO",
+  "NEXT DESTINIES",
+  "14",
+  "INCOMPLETE HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 8",
+   "usd": 99,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a8fce2d9-ecfd-4275-aaef-d97bad237ba7/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

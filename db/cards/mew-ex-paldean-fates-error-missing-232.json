@@ -1,0 +1,35 @@
+{
+ "id": "mew-ex-paldean-fates-error-missing-232",
+ "name": "2024 Pokémon Paldean Fates Special Illustration Rare Missing Texture Error Mew Ex #232",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "PALDEAN FATES",
+  "232",
+  "MISSING",
+  "TEXTURE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 6300,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4522ace6-7d19-4d40-b183-5aa339c1fdd6/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

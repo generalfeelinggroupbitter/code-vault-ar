@@ -1,0 +1,41 @@
+{
+ "id": "ho-oh-neo-revelation-1st-edition-error-double-holo-7",
+ "name": "2001 Pokémon Neo Revelation 1st Edition Double Holo Error Ho-Oh #7",
+ "game": "pokemon",
+ "match": [
+  "HO OH",
+  "NEO REVELATION",
+  "7",
+  "DOUBLE HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "CGC 7.5",
+   "usd": 1500,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 8",
+   "usd": 3000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8b97bfc7-cef7-401a-b93e-bf6f2561faa8/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

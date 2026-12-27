@@ -1,0 +1,46 @@
+{
+ "id": "dugtrio-chrome-series-1-error-51",
+ "name": "2000 Chrome Series 1 - English Spectra-Chrome (Rainbow Foil) (Topps Chrome Stamp) No \"Spectra-Chrome\" Error Dugtrio #51",
+ "game": "pokemon",
+ "match": [
+  "DUGTRIO",
+  "CHROME SERIES 1",
+  "51",
+  "ERROR"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 8",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 185,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 8",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c4de5e1a-9a6a-4ec7-ba64-7fc6483c75c1/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

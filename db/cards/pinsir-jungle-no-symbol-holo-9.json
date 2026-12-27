@@ -1,0 +1,41 @@
+{
+ "id": "pinsir-jungle-no-symbol-holo-9",
+ "name": "1999 Pokémon Jungle No Symbol Holo Pinsir #9B",
+ "game": "pokemon",
+ "match": [
+  "PINSIR",
+  "JUNGLE",
+  "9B",
+  "NO SYMBOL"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "PSA 9",
+   "usd": 310,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 9",
+   "usd": 275,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c628f4eb-c3b0-423d-b890-2835f01377b4/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

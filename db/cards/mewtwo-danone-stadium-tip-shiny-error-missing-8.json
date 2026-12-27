@@ -1,0 +1,46 @@
+{
+ "id": "mewtwo-danone-stadium-tip-shiny-error-missing-8",
+ "name": "2000 Danone Pokémon Stadium Tip Shiny Missing Foil Error Mewtwo #8",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO",
+  "DANONE STADIUM TIP SHINY",
+  "8",
+  "MISSING"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 2",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 6",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/42c792c1-d915-482b-8314-6220f542be35/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

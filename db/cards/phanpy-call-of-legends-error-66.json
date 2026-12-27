@@ -1,0 +1,35 @@
+{
+ "id": "phanpy-call-of-legends-error-66",
+ "name": "2011 Pokémon Call of Legends Incorrect Spelling Error Phanpy #66",
+ "game": "pokemon",
+ "match": [
+  "PHANPY",
+  "CALL OF LEGENDS",
+  "66",
+  "INCORRECT",
+  "SPELLING"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-10",
+   "g": "PSA 9",
+   "usd": 135,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7f5c6413-bb5b-4445-82a2-04820ea50d1c/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "celebi-neo-revelation-1st-edition-error-double-holo-3",
+ "name": "2001 Pokémon Neo Revelation Double Holo Error 1st Edition Celebi #3",
+ "game": "pokemon",
+ "match": [
+  "CELEBI",
+  "NEO REVELATION",
+  "3",
+  "DOUBLE HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "CGC 8",
+   "usd": 2040,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/698f995f-a785-4727-9965-79842357ca28/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

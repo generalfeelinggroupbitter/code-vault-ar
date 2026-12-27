@@ -1,0 +1,31 @@
+{
+ "id": "victini-v-japanese-promo-error-243",
+ "name": "2021 Pokémon Promo Japanese Champion's League '22 Error Victini V #243",
+ "game": "pokemon",
+ "match": [
+  "VICTINI V",
+  "243",
+  "ERROR"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 1269,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/10dece3b-bd68-4d1d-a79e-ce78fe5848ff/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

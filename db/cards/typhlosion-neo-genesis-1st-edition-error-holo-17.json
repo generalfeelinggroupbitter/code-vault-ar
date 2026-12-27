@@ -1,0 +1,41 @@
+{
+ "id": "typhlosion-neo-genesis-1st-edition-error-holo-17",
+ "name": "2000 Pokémon Neo Genesis Holo 1st Edition Red Dot Error Typhlosion #17",
+ "game": "pokemon",
+ "match": [
+  "TYPHLOSION",
+  "NEO GENESIS",
+  "17",
+  "RED DOT"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 63000,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 24400,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2fb4b490-bc6d-414c-830d-ea6cb4df6c2a/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

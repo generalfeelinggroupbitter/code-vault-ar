@@ -1,0 +1,35 @@
+{
+ "id": "charizard-jpn-swsh-error-holo-17",
+ "name": "2021 Pokémon Jpn Swsh Incorrect Holo Error Charizard #17",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "JPN SWSH",
+  "17",
+  "INCORRECT"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 467,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/85c6f69e-4ccb-43ce-8012-b74698f61f04/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

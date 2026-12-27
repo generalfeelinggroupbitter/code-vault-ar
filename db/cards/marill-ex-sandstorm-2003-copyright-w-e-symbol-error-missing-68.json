@@ -1,0 +1,40 @@
+{
+ "id": "marill-ex-sandstorm-2003-copyright-w-e-symbol-error-missing-68",
+ "name": "2003 Ex Sandstorm (2003 Copyright, W/ \"E\" Symbol) English Missing Retreat Cost Error Marill #68",
+ "game": "pokemon",
+ "match": [
+  "MARILL",
+  "EX SANDSTORM 2003 COPYRIGHT W E SYMBOL",
+  "68",
+  "MISSING"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "CGC 9.5",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "CGC 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7dcf776e-d2e0-45b0-885c-7fa60ffe7365/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

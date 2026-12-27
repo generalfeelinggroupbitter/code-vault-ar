@@ -4,7 +4,7 @@ Queue, in order (mark [x] when imported):
 [x] pokemon trophy                -> note "Specials sweep: trophies and prizes ($50+)"
 [x] pokemon staff                 -> note "Specials sweep: staff and prerelease ($50+)"
 [x] pokemon prerelease            -> note "Specials sweep: prerelease ($50+)"
-[ ] pokemon error                 -> note "Specials sweep: errors and misprints ($50+)"
+[x] pokemon error                 -> note "Specials sweep: errors and misprints ($50+)"
 [ ] pokemon misprint              -> same note
 [ ] pokemon championship          -> note "Specials sweep: championship promos ($50+)"
 [ ] top modern, 2020+ only (keep d => +d.year >= 2020), query "<name> pokemon": charizard, pikachu, umbreon, rayquaza, mew, mewtwo, lugia, gengar, eevee, sylveon, espeon, gyarados, greninja, lucario, giratina -> note "Specials sweep: top modern <name> ($50+)"

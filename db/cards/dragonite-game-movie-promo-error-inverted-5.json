@@ -1,0 +1,40 @@
+{
+ "id": "dragonite-game-movie-promo-error-inverted-5",
+ "name": "1999 Pokémon Game Movie Movie Promo-Inverted Stamp Error Dragonite #5",
+ "game": "pokemon",
+ "match": [
+  "DRAGONITE",
+  "GAME MOVIE",
+  "5",
+  "INVERTED"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 2",
+   "usd": 1500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 6",
+   "usd": 3400,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/29b02c96-c6c4-4fe1-b6c3-0c47a56e702a/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

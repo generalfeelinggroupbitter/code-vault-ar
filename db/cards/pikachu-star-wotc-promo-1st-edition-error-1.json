@@ -1,0 +1,52 @@
+{
+ "id": "pikachu-star-wotc-promo-1st-edition-error-1",
+ "name": "1999 Black Star Promos - Wotc English Poké League 1st Edition Error Pikachu #1",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "STAR WOTC",
+  "1",
+  "ERROR"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "CGC 6.5",
+   "usd": 1349,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "CGC 7",
+   "usd": 1999,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "CGC 7",
+   "usd": 1999,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "CGC 7",
+   "usd": 1899,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/52ea06b8-b9f8-4ade-a885-22b8fc92add7/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

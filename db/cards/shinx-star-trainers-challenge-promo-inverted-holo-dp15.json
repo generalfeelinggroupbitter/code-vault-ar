@@ -1,0 +1,47 @@
+{
+ "id": "shinx-star-trainers-challenge-promo-inverted-holo-dp15",
+ "name": "2007 Pokémon Diamond and Pearl Black Star Promo Trainer's Challenge Inverted Back Holo Shinx #DP15",
+ "game": "pokemon",
+ "match": [
+  "SHINX",
+  "STAR TRAINERS CHALLENGE",
+  "DP15",
+  "INVERTED"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 6.5",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 7",
+   "usd": 106,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 8",
+   "usd": 650,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2ff53c56-8c87-4b0e-a332-6560c3096e53/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

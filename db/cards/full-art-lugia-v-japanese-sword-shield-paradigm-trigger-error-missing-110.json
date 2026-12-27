@@ -1,0 +1,33 @@
+{
+ "id": "full-art-lugia-v-japanese-sword-shield-paradigm-trigger-error-missing-110",
+ "name": "2022 Pokémon Japanese Sword & Shield Paradigm Trigger Missing Texture Error Full Art/Lugia V #110",
+ "game": "pokemon",
+ "match": [
+  "FULL ART LUGIA V",
+  "SWORD SHIELD PARADIGM TRIGGER",
+  "110",
+  "MISSING",
+  "TEXTURE"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 2220,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7e2ba86b-74b6-44ea-9910-e20b313ad109/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

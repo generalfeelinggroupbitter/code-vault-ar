@@ -1,0 +1,41 @@
+{
+ "id": "typhlosion-holo-mysterious-treasures-error-holo-16",
+ "name": "2007 Pokémon Diamond & Pearl Mysterious Treasures Incomplete Holo Error Typhlosion-Holo #16",
+ "game": "pokemon",
+ "match": [
+  "TYPHLOSION HOLO",
+  "MYSTERIOUS TREASURES",
+  "16",
+  "INCOMPLETE HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 416,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 850,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/70c13c23-98bf-454f-a010-b01ebd00c7ad/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}

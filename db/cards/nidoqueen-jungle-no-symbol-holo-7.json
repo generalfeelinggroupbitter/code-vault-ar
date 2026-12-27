@@ -1,0 +1,41 @@
+{
+ "id": "nidoqueen-jungle-no-symbol-holo-7",
+ "name": "1999 Pokémon Jungle Holo No Symbol Nidoqueen #7B",
+ "game": "pokemon",
+ "match": [
+  "NIDOQUEEN",
+  "JUNGLE",
+  "7B",
+  "NO SYMBOL"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 8",
+   "usd": 122,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 340,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8e6a0790-554c-485b-abeb-f39e39e7fb2c/sold"
+ ],
+ "note": "Specials sweep: errors and misprints ($50+)",
+ "asOf": "2026-12-27"
+}
