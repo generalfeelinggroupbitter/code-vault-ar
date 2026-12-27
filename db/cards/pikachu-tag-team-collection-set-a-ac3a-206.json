@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-tag-team-collection-set-a-ac3a-206",
+ "name": "2020 Tag Team Collection - Set A - Ac3a Indonesian Pikachu #206",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "TAG TEAM COLLECTION SET A AC3A",
+  "206"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 325,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/272bd8cc-0887-4184-84a3-a1acd20dcbdf/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

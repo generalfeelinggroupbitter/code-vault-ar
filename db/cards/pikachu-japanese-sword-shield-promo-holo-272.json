@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-japanese-sword-shield-promo-holo-272",
+ "name": "2022 Pokémon XY Sword and Shield Promo Japanese Pokémon Go Card File Set Holo Pikachu #272SP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD",
+  "272SP"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "BBlack Label 10",
+   "usd": 1325,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e40ea919-ebc8-42e5-84e5-f02347ecc3d8/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10081 cards, 670382 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10102 cards, 670443 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146930,6 +146930,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-11-01 at $596
 
+## 2020 Pokémon Sword and Shield Promo Vstar Universe Booster Box Purchase Campaign Thai Pikachu #144SP
+`pikachu-sword-shield-vstar-universe-booster-box-purchase-campaign-thai-promo-144` · checked 2026-12-28 · https://alt.xyz/itm/9777f804-66e3-42c5-bf1a-e8ffa141cde3/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $136
+
 ## 2020 Pokémon Sword and Shield Promos Simplified Chinese Collection Gift Box Charizard Vmax #080SP
 `charizard-vmax-sword-shield-simplified-chinese-promo-80` · checked 2026-12-27 · https://alt.xyz/itm/c57095d5-d8ad-4852-9bac-8e70464b0a7f/sold
 
@@ -146950,6 +146955,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-vmax-japanese-sword-shield-starter-set-2` · checked 2026-12-27 · https://alt.xyz/itm/04b9a372-2539-4cce-b750-c403263dd5ef/sold
 
 - **BBlack Label 10**: 2 sales, newest 2026-12-20 at $1,250
+
+## 2020 Pokémon Sword and Shield Vivid Voltage Pikachu Vmax #44
+`pikachu-vmax-sword-shield-vivid-voltage-44` · checked 2026-12-28 · https://alt.xyz/itm/ebb67f2d-950a-4d7a-a84b-73ff8bb25e9a/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $150
+- **PSA 9**: 1 sale, newest 2026-12-05 at $225
 
 ## 2020 Pokémon Sword and Shield Vivid Voltage Reverse Holo Charizard #025
 `charizard-sword-shield-vivid-voltage-reverse-holo-25` · checked 2026-12-27 · https://alt.xyz/itm/fb27c5ab-bcf5-4d92-bc4c-c58eaeb7bda8/sold
@@ -147013,6 +147024,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-11-09 at $1,068
 
+## 2020 Pokémon XY Sword and Shield Promo Japanese Pikapika Pikachu Campaign Pikachu #126SP
+`pikachu-japanese-sword-shield-promo-126` · checked 2026-12-28 · https://alt.xyz/itm/a7c9f86a-43a6-4791-92ac-f4793f2f0680/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-17 at $143
+
 ## 2020 Pokémon XY Sword and Shield Promo Japanese Pikapika! Campaign Pikachu Vmax #123
 `pikachu-vmax-japanese-sword-shield-promo-123` · checked 2026-12-27 · https://alt.xyz/itm/0b053249-7198-4ee2-bb88-74d4a2132172/sold
 
@@ -147043,6 +147059,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-zekrom-gx-tag-team-collection-set-a-ac3a-holo-32` · checked 2026-12-27 · https://alt.xyz/itm/78729b1c-35a5-4643-a62d-066f41f573db/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-21 at $190
+
+## 2020 Tag Team Collection - Set A - Ac3a Indonesian Pikachu #206
+`pikachu-tag-team-collection-set-a-ac3a-206` · checked 2026-12-28 · https://alt.xyz/itm/272bd8cc-0887-4184-84a3-a1acd20dcbdf/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $325
+- **PSA 9**: 2 sales, newest 2026-10-08 at $140
 
 ## 2020 Unnumbered Energy Cards English "Make-Ready" Test Print Psychic Energy
 `psychic-energy-unnumbered-cards-test-print-make-ready` · checked 2026-12-27 · https://alt.xyz/itm/a427aa80-1670-4c8f-8ed5-ab360db10d1f/sold
@@ -148555,6 +148577,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 16 sales, newest 2026-12-03 at $200
 
+## 2021 Pokémon Sword and Shield Black Star Promo Celebrations Collection Pikachu V-Union #140
+`pikachu-v-union-sword-shield-star-celebrations-collection-promo-140` · checked 2026-12-28 · https://alt.xyz/itm/926e86b3-753d-4c0a-9513-489ad6b900cd/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-14 at $130
+
+## 2021 Pokémon Sword and Shield Black Star Promo Celebrations Collection Pikachu V-Union #SWSH139
+`pikachu-v-union-sword-shield-star-promo-swsh139` · checked 2026-12-28 · https://alt.xyz/itm/ad9ff285-d15d-4f0d-883b-1f2456df3be4/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-30 at $162
+
 ## 2021 Pokémon Sword and Shield Black Star Promo Celebrations Collection Pikachu V-Union #SWSH141
 `pikachu-v-union-sword-shield-star-promo-swsh141` · checked 2026-12-27 · https://alt.xyz/itm/cc19781c-abba-464f-8ff1-ea11b9832091/sold
 
@@ -149246,6 +149278,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-go-holo-10` · checked 2026-12-27 · https://alt.xyz/itm/810967c1-fee8-4d64-8149-e556f8bd5268/sold
 
 - **PSA 10**: 6 sales, newest 2026-12-05 at $415
+
+## 2022 Pokémon Go Japanese Holo Pikachu #28
+`pikachu-japanese-go-holo-28` · checked 2026-12-28 · https://alt.xyz/itm/744976a1-e956-4f9e-9e5a-7bd83fb96e68/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $142
 
 ## 2022 Pokémon Go Japanese Pikachu #27
 `pikachu-japanese-go-27` · checked 2026-12-27 · https://alt.xyz/itm/b3566067-82a9-41d0-9562-0d3fe923d085/sold
@@ -150177,6 +150214,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **BBlack Label 10**: 5 sales, newest 2026-12-23 at $1,225
 
+## 2022 Pokémon Scarlet and Violet Black Star Promo Traditional Chinese Pre Order Pikachu #001SVP
+`pikachu-scarlet-violet-star-traditional-chinese-promo-1` · checked 2026-12-28 · https://alt.xyz/itm/954952ed-d4e9-49d7-9da0-51de45ea4684/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-30 at $135
+- **BGS 10**: 1 sale, newest 2026-10-18 at $199
+
 ## 2022 Pokémon Scarlet and Violet Promo Japanese Pre Order Pikachu #001
 `pikachu-japanese-scarlet-violet-promo-1` · checked 2026-12-27 · https://alt.xyz/itm/2b2538cf-9d47-4e32-b047-1dc15e7541b4/sold
 
@@ -150465,6 +150508,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 10**: 1 sale, newest 2026-10-05 at $50
 
+## 2022 Pokémon XY Sword and Shield Promo Japanese Pokémon Go Card File Set Holo Pikachu #272SP
+`pikachu-japanese-sword-shield-promo-holo-272` · checked 2026-12-28 · https://alt.xyz/itm/e40ea919-ebc8-42e5-84e5-f02347ecc3d8/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $135
+- **BBlack Label 10**: 1 sale, newest 2026-11-10 at $1,325
+
 ## 2022 Pokémon XY Sword and Shield Promo Japanese World Championship '22 Champions Festival #S-P
 `champions-festival-japanese-sword-shield-promo-sp` · checked 2026-12-27 · https://alt.xyz/itm/31b3e606-2ffc-4868-9ed1-0719aa33bfa0/sold, https://alt.xyz/itm/74567225-fc40-480a-a79c-82f4572f2b0a/sold
 
@@ -150604,6 +150653,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-28 at $96
 - **PSA 9**: 1 sale, newest 2026-10-05 at $55
 - **CGC 9.5**: 1 sale, newest 2026-11-19 at $53
+
+## 2023 Pokémon Center Sticker Wakuwaku Online Prize Holo Gengar
+`gengar-center-sticker-holo` · checked 2026-12-28 · https://alt.xyz/itm/7e0a094e-fc2a-4141-b730-5c791afe2c89/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-28 at $128
 
 ## 2023 Pokémon Classic Charizard and Ho Oh Ex Deck Charmeleon #002
 `charmeleon-classic-charizard-ho-oh-ex-deck-2` · checked 2026-12-27 · https://alt.xyz/itm/3644073a-c268-4257-b04d-7292f07bb7d0/sold
@@ -152831,6 +152885,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-10 at $255
 
+## 2023 Pokémon Sun and Moon Shining Shower Simplified Chinese Pikachu/Zekrom Gx #186
+`pikachu-zekrom-gx-shining-shower-simplified-chinese-186` · checked 2026-12-28 · https://alt.xyz/itm/c8db253f-81f0-4d39-9639-a7afcbff81c8/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $177
+- **CGC 10**: 1 sale, newest 2026-12-13 at $150
+
 ## 2023 Pokémon Sun and Moon Shining Summon Synergy Simplified Chinese Super Rare Reshiram/Zekrom Gx #154
 `reshiram-zekrom-gx-shining-summon-synergy-simplified-chinese-154` · checked 2026-12-27 · https://alt.xyz/itm/3d105eaa-ce79-4510-9456-c368e326c92a/sold
 
@@ -153109,6 +153169,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `galarian-zapdos-stamp-staff-store-league-gift-promo-swsh124` · checked 2026-12-27 · https://alt.xyz/itm/46d21d32-f9b5-433a-878f-6dbb2c367e4e/sold
 
 - **BGS 8.5**: 1 sale, newest 2026-10-11 at $270
+
+## 2023 Sword & Shield Promos - Simplified Chinese Volkswagen Id. Electric X Pokémon Pikachu #028
+`pikachu-sword-shield-simplified-chinese-promo-28` · checked 2026-12-28 · https://alt.xyz/itm/3c87db5a-bfdb-45e8-a64a-235e625bc28c/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-28 at $143
 
 ## 2023 Sword & Shield Promos Simplified Chinese Charizard Vmax Battle Gift Box Charizard Vmax #79
 `charizard-vmax-sword-shield-promo-chinese-79` · checked 2026-12-27 · https://alt.xyz/itm/75e63482-078a-4634-8b9e-70cd6c9b78ed/sold
@@ -154414,6 +154479,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-101` · checked 2026-12-27 · https://alt.xyz/itm/0681e9c3-183f-493d-bd08-b4711b816ccb/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-01 at $166
+
+## 2024 Pokémon Scarlet and Violet Promo Indonesian Pikachu's Indonesian Journey Campaign Pikachu In A Batik Shirt #155
+`pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-155` · checked 2026-12-28 · https://alt.xyz/itm/af96dcf5-4085-4ed1-a92d-0c89f4e3f121/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $145
+
+## 2024 Pokémon Scarlet and Violet Promo Japanese Gym Event Campaign Pikachu #197SVP
+`pikachu-japanese-scarlet-violet-promo-197` · checked 2026-12-28 · https://alt.xyz/itm/2a00d448-8d0d-4b47-8295-8600625e4be8/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $140
+- **CGC 8**: 1 sale, newest 2026-10-19 at $155
 
 ## 2024 Pokémon Scarlet and Violet Promo Japanese Summer Is Here Campaign Pikachu #218SVP
 `pikachu-japanese-scarlet-violet-promo-218` · checked 2026-12-27 · https://alt.xyz/itm/8c5301f3-fec0-4a8e-a4e6-63b51c3fef49/sold
@@ -156805,6 +156881,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-23 at $514
 - **PSA 8.5**: 3 sales, newest 2026-11-25 at $185
 
+## 2025 Pokémon Prismatic Evolutions Pikachu Ex #028
+`pikachu-ex-prismatic-evolutions-28` · checked 2026-12-28 · https://alt.xyz/itm/9e4516bc-d0da-45bf-8b7c-6b7c04463891/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-12 at $390
+
 ## 2025 Pokémon Prismatic Evolutions Sylveon ex #156 Special Illustration Rare
 `sylveon-ex-prismatic-evolutions-special-illustration-rare-156` · checked 2026-12-16 · https://alt.xyz/itm/f64ad43b-d43b-45b5-aee5-868c5c4695c2/sold
 
@@ -156994,6 +157075,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-21 at $75
 
+## 2025 Pokémon Scarlet and Violet Promo Gem Pack Volume 1 Simplified Chinese Pikachu #004
+`pikachu-scarlet-violet-gem-pack-volume-1-simplified-chinese-promo-4` · checked 2026-12-28 · https://alt.xyz/itm/33033fc3-45f1-4600-a19d-5ab7eef3cdcc/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-14 at $153
+- **BBlack Label 10**: 1 sale, newest 2026-12-12 at $1,400
+
+## 2025 Pokémon Scarlet and Violet Promo Japanese Illustration Contest '24 Pikachu #242
+`pikachu-japanese-scarlet-violet-promo-242` · checked 2026-12-28 · https://alt.xyz/itm/872e8879-605d-4468-a44b-8909d71e7b9c/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-17 at $132
+
 ## 2025 Pokémon Scarlet and Violet Promo Japanese Special Box Pokémon Center Fukuoka Fukuoka's Pikachu #289SVP
 `fukuokas-pikachu-japanese-scarlet-violet-promo-289` · checked 2026-12-27 · https://alt.xyz/itm/03c812d9-5dd3-4a6e-9962-012f3d9af935/sold
 
@@ -157041,6 +157133,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 3 sales, newest 2026-12-11 at $51
 - **PSA 8**: 1 sale, newest 2026-11-01 at $118
+
+## 2025 Pokémon Scarlet and Violet Promos Simplified Chinese Nuzzle Plush Card Display Gift Box Pikachu #090
+`pikachu-scarlet-violet-simplified-chinese-promo-90` · checked 2026-12-28 · https://alt.xyz/itm/32689243-e276-488d-9962-4c9c628932f2/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-11 at $200
 
 ## 2025 Pokémon Scarlet and Violet Sv-P Promo Simplified Chinese Beijing Masters Shopping Station Special Gift Charizard Ex #089SVP
 `charizard-ex-scarlet-violet-sv-p-simplified-chinese-promo-89` · checked 2026-12-27 · https://alt.xyz/itm/f708319e-fa04-40bd-8c5e-ea7364394651/sold
@@ -157242,6 +157339,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 10**: 1 sale, newest 2026-10-11 at $62
 
+## 2026 Pokémon Feat. Hatsune Miku Voltage Live! Goods Sticker Set S/V Miku/Pikachu/Meloetta
+`miku-pikachu-meloetta-feat-hatsune-voltage-live-goods-sticker-set` · checked 2026-12-28 · https://alt.xyz/itm/7338ffc9-f74d-4206-ae39-9c2b0205b0c8/sold, https://alt.xyz/itm/44095d2a-45e1-4d10-99a2-2b83f2a71d76/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-20 at $150
+
 ## 2026 Pokémon German 30c De-30th Celebration Special Illustration Rare Pikachu Ex #150
 `pikachu-ex-german-30c-de-30th-celebration-150` · checked 2026-12-27 · https://alt.xyz/itm/8161a210-2635-4ad4-a723-202ed6b2c41e/sold
 
@@ -157277,6 +157379,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-11-05 at $727
 
+## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #30
+`pikachu-japanese-m6a-30th-celebration-30` · checked 2026-12-28 · https://alt.xyz/itm/8e96b25f-5510-4772-8505-5eccffc75aae/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-08 at $130
+
 ## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #34
 `pikachu-japanese-m6a-30th-celebration-34` · checked 2026-12-27 · https://alt.xyz/itm/b81a35b5-eae0-467c-881f-7464a9942e53/sold
 
@@ -157304,6 +157411,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-26 at $1,950
 - **PSA 9**: 1 sale, newest 2026-11-27 at $975
 - **CGC 10**: 5 sales, newest 2026-12-04 at $1,200
+
+## 2026 Pokémon Mega Evolution Ascended Heroes Pikachu Ex #057
+`pikachu-ex-mega-evolution-ascended-heroes-57` · checked 2026-12-28 · https://alt.xyz/itm/cb628f2a-a60e-4a74-8a88-9667ca1a095d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-28 at $130
 
 ## 2026 Pokémon Mega Evolution Ascended Heroes Promo Cosmos Mega Charizard Tech Sticker Collection Charmander #020
 `charmander-mega-evolution-ascended-heroes-promo-cosmos-20` · checked 2026-12-27 · https://alt.xyz/itm/bd7bfb2d-9c22-459b-9fa2-93c4a45b9a15/sold

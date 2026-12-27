@@ -1,0 +1,39 @@
+{
+ "id": "miku-pikachu-meloetta-feat-hatsune-voltage-live-goods-sticker-set",
+ "name": "2026 Pokémon Feat. Hatsune Miku Voltage Live! Goods Sticker Set S/V Miku/Pikachu/Meloetta",
+ "game": "pokemon",
+ "match": [
+  "MIKU PIKACHU MELOETTA",
+  "FEAT HATSUNE VOLTAGE LIVE GOODS STICKER SET"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7338ffc9-f74d-4206-ae39-9c2b0205b0c8/sold",
+  "https://alt.xyz/itm/44095d2a-45e1-4d10-99a2-2b83f2a71d76/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

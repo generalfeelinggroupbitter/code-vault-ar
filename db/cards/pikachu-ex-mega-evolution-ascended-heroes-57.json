@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-mega-evolution-ascended-heroes-57",
+ "name": "2026 Pokémon Mega Evolution Ascended Heroes Pikachu Ex #057",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "MEGA EVOLUTION ASCENDED HEROES",
+  "57"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cb628f2a-a60e-4a74-8a88-9667ca1a095d/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

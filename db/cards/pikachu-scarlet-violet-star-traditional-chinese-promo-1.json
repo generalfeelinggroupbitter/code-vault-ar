@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-scarlet-violet-star-traditional-chinese-promo-1",
+ "name": "2022 Pokémon Scarlet and Violet Black Star Promo Traditional Chinese Pre Order Pikachu #001SVP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET STAR TRADITIONAL CHINESE",
+  "1SVP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "BGS 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/954952ed-d4e9-49d7-9da0-51de45ea4684/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

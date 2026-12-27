@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-scarlet-violet-gem-pack-volume-1-simplified-chinese-promo-4",
+ "name": "2025 Pokémon Scarlet and Violet Promo Gem Pack Volume 1 Simplified Chinese Pikachu #004",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET GEM PACK VOLUME 1 SIMPLIFIED CHINESE",
+  "4"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "BBlack Label 10",
+   "usd": 1400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/33033fc3-45f1-4600-a19d-5ab7eef3cdcc/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
