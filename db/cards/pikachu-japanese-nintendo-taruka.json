@@ -1,0 +1,43 @@
+{
+ "id": "pikachu-japanese-nintendo-taruka",
+ "name": "2025 Pokémon Nintendo Taruka Japanese Pikachu",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "NINTENDO TARUKA"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-23",
+   "g": "BBlack Label 10",
+   "usd": 325,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3256ede9-06c7-4e5c-a433-961be016b270/sold",
+  "https://alt.xyz/itm/9f783e2f-0afe-41c9-9fb7-4e3d9100ab27/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

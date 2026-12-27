@@ -1,0 +1,43 @@
+{
+ "id": "pikachu-japanese-sword-shield-golden-box-promo-3",
+ "name": "2021 Pokémon Sword and Shield Golden Box Japanese 25th Anniversary Collection Promo Pikachu #003",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD GOLDEN BOX",
+  "3"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 102,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9c0e3d4c-b224-4b3b-8fa5-efab163e4efc/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

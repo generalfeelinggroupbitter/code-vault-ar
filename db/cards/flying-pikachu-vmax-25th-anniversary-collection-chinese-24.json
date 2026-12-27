@@ -1,0 +1,39 @@
+{
+ "id": "flying-pikachu-vmax-25th-anniversary-collection-chinese-24",
+ "name": "2021 Pokémon 25th Anniversary Collection Chinese Flying Pikachu Vmax #024",
+ "game": "pokemon",
+ "match": [
+  "FLYING PIKACHU VMAX",
+  "25TH ANNIVERSARY COLLECTION CHINESE",
+  "24"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d553f5d7-6d64-48be-8fcb-547417dc72c4/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

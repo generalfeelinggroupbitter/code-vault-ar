@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-simplified-chinese-csv9-c-starry-crystal-260",
+ "name": "2026 Pokémon Simplified Chinese Csv9 C-Starry Crystal Ultra Rare Pikachu Ex #260",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "SIMPLIFIED CHINESE CSV9 C STARRY CRYSTAL",
+  "260"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "CGC 10",
+   "usd": 71,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c1dc6290-d27e-4dd6-b96a-5340bbcfe555/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

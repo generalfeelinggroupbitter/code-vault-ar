@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-scarlet-violet-traditional-chinese-promo-holo-119",
+ "name": "2022 Scarlet & Violet Promos - Traditional Chinese Mcdonald's Collection (Holo) Pikachu #119",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET TRADITIONAL CHINESE",
+  "119"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 97,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3236dd81-e0f5-43f7-b05f-01176bc11583/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

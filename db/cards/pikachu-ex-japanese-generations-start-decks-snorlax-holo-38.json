@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-japanese-generations-start-decks-snorlax-holo-38",
+ "name": "2024 Pokémon Generations Start Decks Pikachu and Snorlax Ex Deck Japanese Holo Pikachu Ex #038",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "GENERATIONS START DECKS SNORLAX DECK",
+  "38"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 78,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ae5ec026-e2b7-4ebe-9228-05215e65f8da/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
