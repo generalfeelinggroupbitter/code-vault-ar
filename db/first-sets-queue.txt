@@ -5971,6 +5971,30 @@ tapu-koko-japanese-tag-team-gx-all-stars-49 | ERA SWEEP 2019
 zeraora-gx-japanese-tag-team-all-stars-51 | ERA SWEEP 2019
 top-player-japanese-old-maid | ERA SWEEP 2019
 raichu-gx-star-promo-sm213 | ERA SWEEP 2019
+pikachu-ex-scarlet-violet-surging-sparks-219 | SPECIALS SWEEP
+pikachu-scarlet-violet-temporal-forces-promo-cosmos-holo-51 | SPECIALS SWEEP
+pikachu-pokemo-go-holo-28 | SPECIALS SWEEP
+pikachu-vmax-sword-shield-vivid-voltage-188 | SPECIALS SWEEP
+pikachu-ex-30th-celebration-150 | SPECIALS SWEEP
+pikachu-ex-sir-mega-evolution-ascended-heroes-german-277 | SPECIALS SWEEP
+pikachu-v-sword-shield-star-promo-swsh143 | SPECIALS SWEEP
+pikachu-ex-sir-mega-evolution-ascended-heroes-french-277 | SPECIALS SWEEP
+pikachu-ex-sir-scarlet-violet-surging-sparks-german-238 | SPECIALS SWEEP
+detective-pikachu-japanese-scarlet-violet-promo-98 | SPECIALS SWEEP
+pikachu-mcdonalds-collection-holo-25 | SPECIALS SWEEP
+pikachu-vmax-sword-shield-star-promo-swsh286 | SPECIALS SWEEP
+swallowed-up-pikachu-korean-s-promo-120 | SPECIALS SWEEP
+pikachu-sword-shield-star-promo-holo-swsh039 | SPECIALS SWEEP
+pikachu-ex-scarlet-violet-surging-sparks-247 | SPECIALS SWEEP
+pikachu-japanese-sword-shield-high-class-pack-vstar-universe-205 | SPECIALS SWEEP
+detective-pikachu-japanese-scarlet-violet-returns-98 | SPECIALS SWEEP
+pikachu-vmax-japanese-sword-shield-promo-123 | SPECIALS SWEEP
+pikachu-japanese-sword-shield-promo-208 | SPECIALS SWEEP
+pikachu-v-25th-anniversary-collection-golden-box-traditional-chinese-1 | SPECIALS SWEEP
+pikachu-scarlet-violet-paldean-fates-trick-or-trade-promo-18 | SPECIALS SWEEP
+pikachu-mcdonalds-collection-24-holo-2 | SPECIALS SWEEP
+pikachu-zekrom-gx-simplified-chinese-166 | SPECIALS SWEEP
+pikachu-ex-scarlet-violet-prismatic-evolutions-179 | SPECIALS SWEEP
 pikachu-30th-celebration-classic-collection-holo-58 | SPECIALS SWEEP
 birthday-pikachu-celebrations-star-classic-collection-promo-holo-24 | SPECIALS SWEEP
 poke-lun-tvs-pikachu-and-friends-japanese-s-promo-sp | SPECIALS SWEEP

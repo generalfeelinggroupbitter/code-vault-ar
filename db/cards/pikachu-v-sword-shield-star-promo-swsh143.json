@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-v-sword-shield-star-promo-swsh143",
+ "name": "2021 Pokémon Sword and Shield Black Star Promo Pikachu Vmax Box Pikachu V #SWSH143",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU V",
+  "SWORD SHIELD STAR",
+  "SWSH143"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 650,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/87df4d81-b640-441e-ad4c-83c580117a22/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

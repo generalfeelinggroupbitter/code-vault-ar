@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-scarlet-violet-surging-sparks-219",
+ "name": "2024 Pokémon Scarlet and Violet Surging Sparks Ultra Rare Pikachu Ex #219",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "SCARLET VIOLET SURGING SPARKS",
+  "219"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 5200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "BGS 10",
+   "usd": 430,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1f500d3c-c1bd-4a32-9d79-d71d70892c64/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

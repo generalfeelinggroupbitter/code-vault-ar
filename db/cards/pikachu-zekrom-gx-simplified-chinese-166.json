@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-zekrom-gx-simplified-chinese-166",
+ "name": "2023 Pokémon Sun and Moon Simplified Chinese Super Rare Pikachu/Zekrom Gx #166",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU ZEKROM GX",
+  "SIMPLIFIED CHINESE",
+  "166"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-23",
+   "g": "PSA 10",
+   "usd": 418,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "CGC 10",
+   "usd": 390,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e1c77069-448f-47b9-b8a7-45ecd1bbb46f/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

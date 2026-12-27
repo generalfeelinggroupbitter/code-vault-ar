@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-sir-mega-evolution-ascended-heroes-french-277",
+ "name": "2026 Pokémon TCG Mega Evolution Ascended Heroes French Pikachu Ex Sir #277",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX SIR",
+  "MEGA EVOLUTION ASCENDED HEROES FRENCH",
+  "277"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 411,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 560,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9eab5964-e9e2-45db-8d73-0776777ee3be/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}
