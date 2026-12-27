@@ -1,0 +1,36 @@
+{
+ "id": "tropical-tidal-wave-nintendo-star-italian-promo-world-championships-27",
+ "name": "2003 Pokémon Nintendo Black Star Promo Italian World Championships Tropical Tidal Wave #27",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL TIDAL WAVE",
+  "NINTENDO STAR ITALIAN",
+  "27",
+  "CHAMPIONSHIP",
+  "WORLD"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 3",
+   "usd": 197,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d7a8f424-4aae-476a-bdbf-277db367631b/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "champions-festival-star-italian-promo-swsh296",
+ "name": "2022 Pokémon Black Star Promos Italian World Championships 2022 Champions Festival #SWSH296",
+ "game": "pokemon",
+ "match": [
+  "CHAMPIONS FESTIVAL",
+  "STAR ITALIAN",
+  "SWSH296",
+  "CHAMPIONSHIP",
+  "WORLD"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 9",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/171eb1ec-21b0-4381-bc31-060290c141a3/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -6,7 +6,7 @@ Queue, in order (mark [x] when imported):
 [x] pokemon prerelease            -> note "Specials sweep: prerelease ($50+)"
 [x] pokemon error                 -> note "Specials sweep: errors and misprints ($50+)"
 [x] pokemon misprint              -> same note
-[ ] pokemon championship          -> note "Specials sweep: championship promos ($50+)"
+[x] pokemon championship          -> note "Specials sweep: championship promos ($50+)"
 [ ] top modern, 2020+ only (keep d => +d.year >= 2020), query "<name> pokemon": charizard, pikachu, umbreon, rayquaza, mew, mewtwo, lugia, gengar, eevee, sylveon, espeon, gyarados, greninja, lucario, giratina -> note "Specials sweep: top modern <name> ($50+)"
 [ ] re-run 2016, 2017, 2018 with the fixed sweep: query "YEAR pokemon", cvSw.run(50, YEAR), plain alt_sweep (no alt_specials) -> note "Era sweep YEAR re-run (fixed sweep)"
 Per query: navigate tab seed to https://alt.xyz/browse?query=<q>&soldListings=true&sortBy=highest_price_first, check location.search has the query,

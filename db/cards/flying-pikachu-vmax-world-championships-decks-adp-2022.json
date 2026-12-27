@@ -1,0 +1,33 @@
+{
+ "id": "flying-pikachu-vmax-world-championships-decks-adp-2022",
+ "name": "2022 Pokémon World Championships Decks Adp Flying Pikachu Vmax #NNO",
+ "game": "pokemon",
+ "match": [
+  "FLYING PIKACHU VMAX",
+  "WORLD CHAMPIONSHIPS DECKS ADP"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-05",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/35f6b527-8da4-4137-9973-37a5563ecfd0/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

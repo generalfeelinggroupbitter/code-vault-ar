@@ -1,0 +1,40 @@
+{
+ "id": "suicune-ex-world-championships-promo-94-2004",
+ "name": "2004 Pokémon World Championships Promo Rocky Beach Suicune Ex #94",
+ "game": "pokemon",
+ "match": [
+  "SUICUNE EX",
+  "WORLD CHAMPIONSHIPS",
+  "94"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 634,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 1470,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0b94b287-8a04-4187-8310-8e9fa8e9085c/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "espeon-dark-explorers-national-championships-holo-48",
+ "name": "2012 Pokémon Black and White Dark Explorers Crosshatch National Championships Holo Espeon #48",
+ "game": "pokemon",
+ "match": [
+  "ESPEON",
+  "DARK EXPLORERS",
+  "48",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 10008,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/68f0413a-bf08-40c3-8ffc-b9d04723a866/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

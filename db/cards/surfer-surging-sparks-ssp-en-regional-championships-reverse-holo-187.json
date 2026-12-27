@@ -1,0 +1,35 @@
+{
+ "id": "surfer-surging-sparks-ssp-en-regional-championships-reverse-holo-187",
+ "name": "2024 Surging Sparks - Ssp En - English Regional Championships (Reverse Holo) Surfer #187",
+ "game": "pokemon",
+ "match": [
+  "SURFER",
+  "SURGING SPARKS SSP EN",
+  "187",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "CGC 10",
+   "usd": 52,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/aaf34d94-f2f6-4cac-9f8a-d9ae8bd6dc41/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

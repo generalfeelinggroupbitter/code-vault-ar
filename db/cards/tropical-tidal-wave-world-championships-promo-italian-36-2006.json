@@ -1,0 +1,41 @@
+{
+ "id": "tropical-tidal-wave-world-championships-promo-italian-36-2006",
+ "name": "2006 Pokémon World Championships Promo Italian Tropical Tidal Wave #36",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL TIDAL WAVE",
+  "WORLD CHAMPIONSHIPS",
+  "36",
+  "ITALIAN"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-20",
+   "g": "PSA 8",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 1320,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0672113f-4c6d-4067-8136-45299d5bf263/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

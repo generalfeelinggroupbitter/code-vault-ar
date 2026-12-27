@@ -1,0 +1,35 @@
+{
+ "id": "scizor-ex-japanese-scarlet-violet-promo-winner-210",
+ "name": "2022 Scarlet & Violet Promos - Japanese Champions League Winner Scizor Ex #210",
+ "game": "pokemon",
+ "match": [
+  "SCIZOR EX",
+  "SCARLET VIOLET",
+  "210",
+  "WINNER",
+  "CHAMP"
+ ],
+ "not": [
+  "STAFF"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e6c95450-aaed-4e43-815c-f98fbab302a3/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

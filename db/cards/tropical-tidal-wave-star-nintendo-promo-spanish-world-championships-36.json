@@ -1,0 +1,37 @@
+{
+ "id": "tropical-tidal-wave-star-nintendo-promo-spanish-world-championships-36",
+ "name": "2006 Black Star Promos - Nintendo Spanish World Championships Tropical Tidal Wave #36",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL TIDAL WAVE",
+  "STAR NINTENDO",
+  "36",
+  "CHAMPIONSHIP",
+  "SPANISH",
+  "WORLD"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "CGC 9.5",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2773eb84-0484-4a3f-9ba0-245a1912c5a3/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

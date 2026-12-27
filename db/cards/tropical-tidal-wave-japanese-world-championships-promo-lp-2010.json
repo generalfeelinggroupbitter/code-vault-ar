@@ -1,0 +1,44 @@
+{
+ "id": "tropical-tidal-wave-japanese-world-championships-promo-lp-2010",
+ "name": "2010 Pokémon World Championships Promos Japanese Tropical Tidal Wave #LP",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL TIDAL WAVE",
+  "WORLD CHAMPIONSHIPS"
+ ],
+ "not": [
+  "STAFF"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "CGC 8.5",
+   "usd": 3203,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 1770,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 6600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0221937f-0e38-4e53-82b4-e8e991d40a9c/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

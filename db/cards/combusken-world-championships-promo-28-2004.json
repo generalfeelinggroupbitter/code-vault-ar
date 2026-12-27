@@ -1,0 +1,40 @@
+{
+ "id": "combusken-world-championships-promo-28-2004",
+ "name": "2004 Pokémon World Championships Promo Blaziken Tech Combusken #28",
+ "game": "pokemon",
+ "match": [
+  "COMBUSKEN",
+  "WORLD CHAMPIONSHIPS",
+  "28"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 408,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d8dde8a2-bff1-4f24-bce9-d50c1b086eb0/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

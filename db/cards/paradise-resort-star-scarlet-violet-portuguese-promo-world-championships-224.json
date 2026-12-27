@@ -1,0 +1,42 @@
+{
+ "id": "paradise-resort-star-scarlet-violet-portuguese-promo-world-championships-224",
+ "name": "2025 Pokémon Black Star Promos Scarlet and Violet Portuguese World Championships 2025 Paradise Resort #224",
+ "game": "pokemon",
+ "match": [
+  "PARADISE RESORT",
+  "STAR SCARLET VIOLET PORTUGUESE",
+  "224",
+  "CHAMPIONSHIP",
+  "WORLD"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "CGC 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f0a3d1d6-fd6b-4e44-85ab-e0d459de1470/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

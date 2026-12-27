@@ -1,0 +1,52 @@
+{
+ "id": "mew-ex-world-championships-decks-legendary-ascent-88-2007",
+ "name": "2007 Pokémon World Championships Decks Legendary Ascent Mew Ex #88",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "WORLD CHAMPIONSHIPS DECKS LEGENDARY ASCENT",
+  "88"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 1040,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 226,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 1",
+   "usd": 82,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/33e19a6d-92e3-457c-b634-5ddd877c4bcc/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

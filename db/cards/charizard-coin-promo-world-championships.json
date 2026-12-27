@@ -1,0 +1,41 @@
+{
+ "id": "charizard-coin-promo-world-championships",
+ "name": "2005 Pokémon Coin Promo World Championships Charizard",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "COIN",
+  "CHAMPIONSHIP",
+  "WORLD"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 900,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 1290,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4d2bc8d5-7b9e-44dd-8e27-ccca7c26c35e/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

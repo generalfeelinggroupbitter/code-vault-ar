@@ -1,0 +1,33 @@
+{
+ "id": "luxray-gl-lv-x-world-championship-decks-2009",
+ "name": "2009 World Championship Decks English Crowned Tiger Tsubasa Nakamura Luxray Gl Lv.X",
+ "game": "pokemon",
+ "match": [
+  "LUXRAY GL LV X",
+  "WORLD CHAMPIONSHIP DECKS"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "CGC 8",
+   "usd": 94,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/25c03fac-c12a-4684-8aa8-10dd09dcd719/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

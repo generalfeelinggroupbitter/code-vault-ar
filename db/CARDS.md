@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9471 cards, 667446 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9772 cards, 668649 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -9134,6 +9134,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 7**: 3 sales, newest 2026-10-09 at $1,999
 - **CGC 6.5**: 1 sale, newest 2026-11-09 at $1,349
+
+## 1999 Insert Card - English Championship Series Point Reward Ace Trainer #
+`ace-trainer-insert-card-1999` · checked 2026-12-27 · https://alt.xyz/itm/4e342629-520e-4170-9a0e-e356c08d2544/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-06 at $80
 
 ## 1999 Jungle - 1st Edition English Holo Scratch Error Pinsir #9
 `pinsir-jungle-1st-edition-error-holo-9` · checked 2026-12-27 · https://alt.xyz/itm/6c6aa286-0ffe-4f0c-b2e2-3dadc4f70b41/sold
@@ -33503,6 +33508,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-11 at $86
 - **CGC Pristine 10**: 1 sale, newest 2026-11-12 at $850
 
+## 2002 Pokémon USA Promo Cards Championship Arena T (Worlds 2005) #28
+`championship-arena-t-worlds-2005-usa-cards-promo-28` · checked 2026-12-27 · https://alt.xyz/itm/3a19f785-cd9c-4d30-8d30-b258bcdf5190/sold
+
+- **BGS 9.5**: 1 sale, newest 2026-10-02 at $8,000
+
+## 2002 Pokémon USA Promo Cards Tropical Tidal Wave T (Worlds 2005) #27
+`tropical-tidal-wave-t-worlds-2005-usa-cards-promo-27` · checked 2026-12-27 · https://alt.xyz/itm/fb83b761-8cea-4c9c-8788-effc0a38b8e2/sold
+
+- **BGS 8.5**: 1 sale, newest 2026-12-17 at $1,125
+
+## 2002 Pokémon USA Promo Cards World Championship No Stamp Tropical Wind #26B
+`tropical-wind-usa-cards-promo-world-championships-26` · checked 2026-12-27 · https://alt.xyz/itm/3228a6cc-c8b7-477b-8cf8-0fd0fccfd895/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-10 at $2,125
+- **PSA 9**: 9 sales, newest 2026-12-13 at $400
+- **PSA 7**: 1 sale, newest 2026-10-04 at $152
+
 ## 2003 Ex Sandstorm (2003 Copyright, W/ "E" Symbol) English Missing Retreat Cost Error Marill #68
 `marill-ex-sandstorm-2003-copyright-w-e-symbol-error-missing-68` · checked 2026-12-27 · https://alt.xyz/itm/7dcf776e-d2e0-45b0-885c-7fa60ffe7365/sold
 
@@ -33807,6 +33829,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-14 at $2,500
 - **SGC 8**: 1 sale, newest 2026-08-01 at $57
 
+## 2003 Pokémon Ex Dragon Holo City Championship Charmander #98
+`charmander-ex-dragon-city-championships-holo-98` · checked 2026-12-27 · https://alt.xyz/itm/3f282c00-848e-40a9-bb0c-45327200aaa3/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $2,440
+- **PSA 9**: 14 sales, newest 2026-12-13 at $581
+- **PSA 8**: 16 sales, newest 2026-12-21 at $275
+- **PSA 7**: 4 sales, newest 2026-12-01 at $265
+- **CGC 10**: 7 sales, newest 2026-11-20 at $685
+- **CGC 9.5**: 1 sale, newest 2026-11-20 at $365
+- **CGC 9**: 6 sales, newest 2026-12-07 at $290
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $350
+- **CGC 8**: 2 sales, newest 2026-12-23 at $229
+
 ## 2003 Pokémon EX Dragon Kingdra ex #92 Holo
 `kingdra-ex-ex-dragon-holo-92` · checked 2026-12-16 · https://alt.xyz/itm/0ff0ce10-cb4e-4581-9283-942f57d52b24/sold
 
@@ -33979,6 +34014,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-09-10 at $52
 - **CGC 7.5**: 3 sales, newest 2026-08-31 at $71
 - **CGC Pristine 10**: 2 sales, newest 2026-03-15 at $900
+
+## 2003 Pokémon Ex Dragon National Championship Promo Holo Charizard #100
+`charizard-ex-dragon-national-championship-promo-holo-100-2003` · checked 2026-12-27 · https://alt.xyz/itm/6257421b-28f8-4ab7-a2da-1ed4b92943dd/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-01 at $27,600
+- **PSA 9**: 12 sales, newest 2026-12-10 at $2,446
+- **PSA 8**: 6 sales, newest 2026-12-20 at $2,820
+- **PSA 7**: 4 sales, newest 2026-12-18 at $2,112
+- **PSA 1**: 1 sale, newest 2026-11-18 at $580
+- **PSA 8.5**: 1 sale, newest 2026-12-18 at $4,520
 
 ## 2003 Pokémon EX Dragon Plusle #8 Holo
 `plusle-ex-dragon-holo-8` · checked 2026-12-16 · https://alt.xyz/itm/1d98ac96-cc1f-4fa0-920c-ddf526357cdc/sold
@@ -34180,6 +34225,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4.5**: 2 sales, newest 2026-06-02 at $240
 - **PSA 8.5**: 2 sales, newest 2026-10-31 at $1,000
 - **PSA Authentic**: 1 sale, newest 2026-05-20 at $160
+
+## 2003 Pokémon Ex Ruby & Sapphire Cosmos-Winner Darkness Energy #93
+`darkness-energy-ex-ruby-sapphire-cosmos-winner-93` · checked 2026-12-27 · https://alt.xyz/itm/05e96036-ac82-4fb3-8ed2-a2532838b5f4/sold
+
+- **PSA 7**: 1 sale, newest 2026-10-06 at $52
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo
 `delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-10 · https://alt.xyz/itm/be63c87b-a65c-4461-bc33-61e88b27d993/sold
@@ -34779,6 +34829,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-10-15 at $112
 - **CGC 8.5**: 3 sales, newest 2026-08-09 at $22
 
+## 2003 Pokémon Ex Ruby and Sapphire Winner Oran Berry #85
+`oran-berry-ex-ruby-sapphire-winner-85` · checked 2026-12-27 · https://alt.xyz/itm/05e1312c-f973-4a95-b126-a07ab2c6ec6b/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-22 at $106
+
 ## 2003 Pokémon Ex Sandstorm Holo Armaldo #1
 `armaldo-ex-sandstorm-holo-1` · checked 2026-12-27 · https://alt.xyz/itm/4a065b56-c47d-4820-9530-8325200f3a66/sold
 
@@ -34793,6 +34848,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-04 at $174
 - **CGC 8.5**: 2 sales, newest 2026-12-22 at $200
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $86
+
+## 2003 Pokémon Nintendo Black Star Promo Italian World Championships Tropical Tidal Wave #27
+`tropical-tidal-wave-nintendo-star-italian-promo-world-championships-27` · checked 2026-12-27 · https://alt.xyz/itm/d7a8f424-4aae-476a-bdbf-277db367631b/sold
+
+- **PSA 3**: 1 sale, newest 2026-12-10 at $197
+
+## 2003 Pokémon Nintendo Black Star Promos Portuguese Tropical Wind/(2004 World Championships) P #26
+`tropical-wind-2004-world-championships-p-nintendo-star-portuguese-promo-26` · checked 2026-12-27 · https://alt.xyz/itm/1e7ac0a2-626f-4e34-8cec-60f1d9d516e9/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-06 at $1,016
+- **PSA 6**: 1 sale, newest 2026-12-26 at $106
+
+## 2003 Pokémon Nintendo Black Star Promos Tropical Wind #26
+`tropical-wind-nintendo-star-promo-championships-26` · checked 2026-12-27 · https://alt.xyz/itm/55ab161d-01f5-4d7c-91ce-bf65b7faf6ed/sold, https://alt.xyz/itm/75abd590-971b-4289-9a82-aa2e7a0408ee/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $4,250
+- **PSA 9**: 1 sale, newest 2026-11-19 at $341
+
+## 2003 Pokémon Nintendo Black Star Promos Tropical Wind?(Quarter-Finalist)/(2004 World Championships) P #26
+`tropical-wind-quarter-finalist-2004-world-championships-p-nintendo-star-promo-26` · checked 2026-12-27 · https://alt.xyz/itm/19434259-80eb-43d7-86f3-5cb31dc657a2/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-12 at $32,500
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Holo
 `charizard-skyridge-crystal-holo-146` · checked 2026-12-26 · eBay (3-year), Fanatics, Goldin, https://alt.xyz/itm/5f68e42f-2067-45a4-bef6-ad5edb64f550/sold
@@ -34894,6 +34971,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 3 sales, newest 2025-11-22 at $1,000
 - **PSA 8.5**: 2 sales, newest 2026-07-19 at $4,300
 
+## 2004 Black Star Promos - Nintendo Italian World Championships Tropical Wind #26
+`tropical-wind-star-nintendo-promo-italian-world-championships-26` · checked 2026-12-27 · https://alt.xyz/itm/98723fee-ff8d-438a-ab0f-505e783081bd/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-26 at $213
+
 ## 2004 Ex Fire Red & Leaf Green English Rev. Holo Error Rarity (Uncommon) Magikarp #67
 `magikarp-ex-fire-red-leaf-green-error-holo-67` · checked 2026-12-27 · https://alt.xyz/itm/728f30ab-fa5d-47ae-801d-dd6ff34b694e/sold
 
@@ -34908,6 +34990,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-10-12 at $170
 - **CGC 9**: 1 sale, newest 2026-10-02 at $115
+
+## 2004 Pokémon Black Star Promo World Championships Unstamped Tropical Wind #26
+`tropical-wind-star-promo-world-championships-26` · checked 2026-12-27 · https://alt.xyz/itm/fae9ff64-b257-4457-9654-ce0091e6c00f/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-17 at $179
+- **PSA 7**: 2 sales, newest 2026-12-07 at $220
+- **CGC 9**: 3 sales, newest 2026-12-16 at $250
+- **CGC 8**: 1 sale, newest 2026-12-13 at $300
+
+## 2004 Pokémon E-League Winner Promo Flygon #15
+`flygon-e-league-winner-promo-15` · checked 2026-12-27 · https://alt.xyz/itm/7500f18a-41a9-4cb7-8c86-30e601f79923/sold
+
+- **PSA 4**: 1 sale, newest 2026-12-09 at $108
+
+## 2004 Pokémon Ex Dragon Holo State Championships Charmeleon #99
+`charmeleon-ex-dragon-state-championships-holo-99` · checked 2026-12-27 · https://alt.xyz/itm/148a83e2-65c4-41db-979b-6c1cf84c6c57/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-12 at $1,875
+- **PSA 9**: 11 sales, newest 2026-12-17 at $350
+- **PSA 8**: 1 sale, newest 2026-10-07 at $450
+- **PSA 7**: 2 sales, newest 2026-12-01 at $202
+- **PSA 6**: 1 sale, newest 2026-11-13 at $221
+- **CGC 10**: 3 sales, newest 2026-11-04 at $820
+- **CGC 9**: 2 sales, newest 2026-11-29 at $200
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $400
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $165
 
 ## 2004 Pokémon Ex Dragon Prerelease Gyarados #32
 `gyarados-ex-dragon-prerelease-32` · checked 2026-12-27 · https://alt.xyz/itm/1d3104c3-ef1c-4112-8f91-c94b6c870be1/sold
@@ -38293,6 +38401,134 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 5 sales, newest 2026-06-19 at $1,200
 - **CGC 6.5**: 1 sale, newest 2026-09-13 at $18
 
+## 2004 Pokémon Wcd-World Championships Deck Blaziken Tech Rayquaza Ex #97
+`rayquaza-ex-wcd-world-championships-deck-blaziken-tech-97-2004` · checked 2026-12-27 · https://alt.xyz/itm/2dd4b85c-a72b-478a-bfbe-85412d57da09/sold
+
+- **PSA 1**: 1 sale, newest 2026-12-23 at $85
+
+## 2004 Pokémon Wcd-World Championships Deck Rocky Beach Swampert Ex #95
+`swampert-ex-wcd-world-championships-deck-rocky-beach-95-2004` · checked 2026-12-27 · https://alt.xyz/itm/c202f28e-e699-4a1d-a4ce-787f20cbbc65/sold
+
+- **PSA 6**: 1 sale, newest 2026-12-18 at $61
+
+## 2004 Pokémon World Championships Promo Blaziken Tech Blaziken Ex #89
+`blaziken-ex-world-championships-tech-promo-89-2004` · checked 2026-12-27 · https://alt.xyz/itm/dc4fdf12-9910-4254-857e-a9b8ac8c8a52/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $1,444
+- **PSA 9**: 1 sale, newest 2026-10-06 at $250
+- **CGC 9**: 1 sale, newest 2026-12-26 at $103
+- **CGC 8**: 1 sale, newest 2026-11-07 at $161
+
+## 2004 Pokémon World Championships Promo Blaziken Tech Combusken #28
+`combusken-world-championships-promo-28-2004` · checked 2026-12-27 · https://alt.xyz/itm/d8dde8a2-bff1-4f24-bce9-d50c1b086eb0/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-26 at $408
+
+## 2004 Pokémon World Championships Promo Blaziken Tech Oddish #68
+`oddish-world-championships-promo-68-2004` · checked 2026-12-27 · https://alt.xyz/itm/de8d70a4-7456-456d-8e93-8a2b6b469847/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-26 at $700
+
+## 2004 Pokémon World Championships Promo Blaziken Tech Torchic #74
+`torchic-world-championships-promo-74-2004` · checked 2026-12-27 · https://alt.xyz/itm/babc4152-96a3-498d-9917-c2742235f85f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $4,920
+- **PSA 9**: 1 sale, newest 2026-09-30 at $90
+
+## 2004 Pokémon World Championships Promo German Tropical Wind #26
+`tropical-wind-world-championships-promo-german-26-2004` · checked 2026-12-27 · https://alt.xyz/itm/cfc03256-3e99-4719-8492-3905ead49b73/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-06 at $278
+- **PSA 4**: 1 sale, newest 2026-10-04 at $162
+
+## 2004 Pokémon World Championships Promo Rocky Beach Delcatty #5
+`delcatty-world-championships-promo-5-2004` · checked 2026-12-27 · https://alt.xyz/itm/cde7d8c2-1397-4103-b14c-620f00613f83/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-25 at $55
+
+## 2004 Pokémon World Championships Promo Rocky Beach Suicune Ex #94
+`suicune-ex-world-championships-promo-94-2004` · checked 2026-12-27 · https://alt.xyz/itm/0b94b287-8a04-4187-8310-8e9fa8e9085c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $634
+
+## 2004 Pokémon World Championships Promo Rocky Beach Swampert Ex #95
+`swampert-ex-world-championships-promo-95-2004` · checked 2026-12-27 · https://alt.xyz/itm/c766efb1-fdac-4795-8ee3-3649a46097bc/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $795
+- **PSA 8**: 1 sale, newest 2026-11-01 at $72
+- **PSA 5**: 1 sale, newest 2026-11-02 at $110
+- **CGC 9**: 1 sale, newest 2026-10-04 at $100
+
+## 2004 Pokémon World Championships Promo Team Magma's Camerupt #19
+`team-magmas-camerupt-world-championships-promo-19-2004` · checked 2026-12-27 · https://alt.xyz/itm/3ad687fb-df4d-4489-97c2-da0ee7dd3bd2/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $53
+
+## 2004 Pokémon World Championships Promo Team Magma's Claydol #8
+`team-magmas-claydol-world-championships-promo-8-2004` · checked 2026-12-27 · https://alt.xyz/itm/32762269-28d0-483c-a237-8327c409cd8c/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-10 at $53
+
+## 2004 Pokémon World Championships Promo Team Magma's Numel #64
+`team-magmas-numel-world-championships-promo-64-2004` · checked 2026-12-27 · https://alt.xyz/itm/cafb22c4-f29d-47aa-ab5f-dbae7a6f9436/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $120
+
+## 2004 Pokémon World Championships Promo Team Rushdown Gardevoir #7
+`gardevoir-world-championships-promo-7-2004` · checked 2026-12-27 · https://alt.xyz/itm/030fefed-2f9d-4092-84c7-b77467902b7c/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-23 at $127
+
+## 2004 Pokémon World Championships Promo Team Rushdown Gardevoir Ex #96
+`gardevoir-ex-world-championships-promo-96-2004` · checked 2026-12-27 · https://alt.xyz/itm/97b77a66-75ab-41da-acb1-771686eac1f2/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-05 at $900
+- **PSA 8**: 1 sale, newest 2026-10-08 at $110
+- **CGC 9**: 2 sales, newest 2026-10-10 at $65
+
+## 2004 World Championship Decks - English Blaziken Tech Chris Fulop Oddish
+`oddish-world-championship-decks-2004` · checked 2026-12-27 · https://alt.xyz/itm/20bcfde0-7730-4479-8eba-7d9db573d2e3/sold
+
+- **CGC 8**: 1 sale, newest 2026-10-05 at $250
+
+## 2004 World Championship Decks - English Crowned Tiger Tsubasa Nakamura Azelf #19
+`azelf-world-championship-decks-19-2004` · checked 2026-12-27 · https://alt.xyz/itm/9e15fe2b-779e-466b-9817-01d212a5d9df/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-11 at $140
+
+## 2004 World Championship Decks - English Evan Pavelski Regidrago Vstar #
+`regidrago-vstar-world-championship-decks-2004` · checked 2026-12-27 · https://alt.xyz/itm/8d7dbf48-5f3f-44c1-9477-fd4c6bfcef83/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-25 at $62
+
+## 2004 World Championship Decks - English Team Rushdown Kevin Nguyen Kirlia #34
+`kirlia-world-championship-decks-34-2004` · checked 2026-12-27 · https://alt.xyz/itm/d7ad9602-63f4-4364-9614-6248be99f147/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-09 at $159
+
+## 2004 World Championship Decks English Blaziken Tech Chris Fulop Rayquaza Ex #97
+`rayquaza-ex-world-championship-decks-97-2004` · checked 2026-12-27 · https://alt.xyz/itm/83619e8a-9f4c-4704-a34c-2810a50a0bd5/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-04 at $300
+- **PSA 2**: 1 sale, newest 2026-10-07 at $200
+- **PSA 1**: 1 sale, newest 2026-11-22 at $88
+
+## 2004 World Championship Decks English Magma Spirit Tsuguyoshi Yamato Team Magma's Groudon
+`team-magmas-groudon-world-championship-decks-2004` · checked 2026-12-27 · https://alt.xyz/itm/f0f22358-596a-4b8d-9dc7-25d1a203c6fd/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-18 at $141
+- **CGC 9**: 1 sale, newest 2026-10-14 at $222
+
+## 2004 World Championship Decks English Team Rushdown Kevin Nguyen Professor Elm's Training Method #148
+`professor-elms-training-method-world-championship-decks-148-2004` · checked 2026-12-27 · https://alt.xyz/itm/194b93f0-d735-4490-9e49-ded8184bac5c/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-30 at $63
+
+## 2005 Black Star Promos French World Championships Tropical Tidal Wave #27
+`tropical-tidal-wave-star-promo-french-world-championships-27` · checked 2026-12-27 · https://alt.xyz/itm/65b63dcd-5987-4e7c-800f-28e2ea119df4/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-14 at $3,500
+
 ## 2005 Ex Delta Species English Prerelease Metang #49
 `metang-ex-delta-species-prerelease-49` · checked 2026-12-27 · https://alt.xyz/itm/d26c2e3b-16f4-4af6-96b8-0fc28de1d30a/sold
 
@@ -38301,10 +38537,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-01 at $60
 - **CGC 8.5**: 1 sale, newest 2026-12-13 at $63
 
+## 2005 Ex Hidden Legends English City Championships Machop #64
+`machop-ex-hidden-legends-city-championships-64` · checked 2026-12-27 · https://alt.xyz/itm/bbb0ad49-cf26-48cf-8b6b-ebcc55111aa1/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-12 at $68
+- **CGC 10**: 2 sales, newest 2026-10-17 at $55
+
 ## 2005 Ex Hidden Legends English Natl. Champs. Staff Machamp #9
 `machamp-ex-hidden-legends-staff-9` · checked 2026-12-27 · https://alt.xyz/itm/d13f50d0-2ef2-4c34-b4d3-58eac4274136/sold
 
 - **CGC 10**: 1 sale, newest 2026-10-11 at $3,259
+
+## 2005 Ex Hidden Legends English State Championships Machoke #41
+`machoke-ex-hidden-legends-state-championships-41` · checked 2026-12-27 · https://alt.xyz/itm/be13c657-2b9f-4a74-9372-e6754c24a2e9/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-21 at $77
 
 ## 2005 Ex Unseen Forces English Prerelease Bayleef #35
 `bayleef-ex-unseen-forces-prerelease-35` · checked 2026-12-27 · https://alt.xyz/itm/7a475c9b-66d6-43ba-bbe3-d2bc64b7bdf2/sold
@@ -38332,6 +38579,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `sitrus-berry-ex-unseen-forces-inverted-reverse-holo-91` · checked 2026-12-27 · https://alt.xyz/itm/bebe56c4-65ec-4200-afa6-6772886eb1de/sold
 
 - **CGC 10**: 1 sale, newest 2026-10-17 at $200
+
+## 2005 Pokémon Coin Promo World Championships Charizard
+`charizard-coin-promo-world-championships` · checked 2026-12-27 · https://alt.xyz/itm/4d2bc8d5-7b9e-44dd-8e27-ccca7c26c35e/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-12 at $1,290
+- **PSA 9**: 1 sale, newest 2026-11-16 at $900
 
 ## 2005 Pokémon EX Delta Species Azumarill #19 Reverse Holo
 `azumarill-ex-delta-species-reverse-holo-19` · checked 2026-12-16 · eBay, https://alt.xyz/itm/f4acbb36-7160-4556-acc6-b515a788f27c/sold
@@ -40615,6 +40868,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-11 at $103
 - **SGC 8**: 1 sale, newest 2026-09-02 at $125
 
+## 2005 Pokémon Ex Emerald City Championships Whismur #73
+`whismur-ex-emerald-city-championships-73` · checked 2026-12-27 · https://alt.xyz/itm/f7f29337-61d7-4525-b3bb-c69f0b018154/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-24 at $52
+
 ## 2005 Pokémon EX Emerald Claydol #24 Reverse Holo
 `claydol-ex-emerald-reverse-holo-24` · checked 2026-12-16 · eBay, https://alt.xyz/itm/14c86663-e4c8-4b75-91c5-eed2c76d72e0/sold
 
@@ -41256,6 +41514,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-06-29 at $17
 - **CGC Pristine 10**: 1 sale, newest 2026-03-03 at $425
 
+## 2005 Pokémon Ex Emerald State Championships Loudred #35
+`loudred-ex-emerald-state-championships-35` · checked 2026-12-27 · https://alt.xyz/itm/28c0b8de-235b-43d5-a021-c8b8eff3d0bc/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-27 at $80
+
 ## 2005 Pokémon EX Emerald Swalot #40 Reverse Holo
 `swalot-ex-emerald-reverse-holo-40` · checked 2026-12-11 · eBay, https://alt.xyz/itm/782bc817-0624-43be-a7cd-effbc7fe4b17/sold
 
@@ -41312,6 +41575,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-15 at $74
 - **CGC 7**: 1 sale, newest 2026-11-29 at $59
 - **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $810
+
+## 2005 Pokémon Ex Regional Championships Deoxys #16
+`deoxys-ex-regional-championships-16` · checked 2026-12-27 · https://alt.xyz/itm/d8b3fdbb-10bc-4ef2-a4ed-3c394201ef6f/sold, https://alt.xyz/itm/aff53bcf-37cd-4147-9fc1-a6d907fb9921/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $1,889
+- **PSA 9**: 2 sales, newest 2026-11-27 at $890
+- **PSA 8**: 5 sales, newest 2026-12-13 at $286
+- **PSA 7**: 4 sales, newest 2026-11-09 at $325
+- **PSA 6**: 1 sale, newest 2026-10-23 at $210
+- **PSA 2**: 1 sale, newest 2026-10-13 at $104
+- **PSA 1**: 3 sales, newest 2026-12-10 at $100
+- **CGC 9**: 1 sale, newest 2026-12-24 at $242
+- **CGC 8**: 2 sales, newest 2026-12-23 at $128
+- **CGC 6.5**: 1 sale, newest 2026-12-20 at $86
+- **CGC 7.5**: 2 sales, newest 2026-12-05 at $175
 
 ## 2005 Pokémon EX Unseen Forces Ampharos #1 Holo
 `ampharos-ex-unseen-forces-holo-1` · checked 2026-12-09 · eBay, Goldin, Heritage, https://alt.xyz/itm/8ef00f5a-03fe-4364-8732-c7dc2f8de6ce/sold
@@ -43059,6 +43337,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-25 at $2,030
 - **TAG 2**: 1 sale, newest 2026-10-15 at $750
 
+## 2005 Pokémon Nintendo Black Star Promos 2005 World Championship Championship Arena #028
+`championship-arena-nintendo-star-promo-28-2005` · checked 2026-12-27 · https://alt.xyz/itm/de174e0d-5049-494c-926b-9b8d31d84fc5/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-04 at $10,000
+- **PSA 7**: 1 sale, newest 2026-12-07 at $2,717
+- **PSA 5**: 1 sale, newest 2026-12-17 at $1,750
+- **CGC 9**: 1 sale, newest 2026-10-01 at $2,800
+- **CGC 7.5**: 1 sale, newest 2026-12-21 at $2,051
+
+## 2005 Pokémon Nintendo Black Star Promos Spanish World Championship Tropical Tidal Wave #27
+`tropical-tidal-wave-nintendo-star-spanish-promo-world-championships-27` · checked 2026-12-27 · https://alt.xyz/itm/ae89de05-4e36-473b-9d59-84a0aeb0a2f9/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-17 at $179
+- **PSA 8**: 1 sale, newest 2026-11-22 at $140
+- **PSA 4**: 1 sale, newest 2026-10-25 at $174
+- **CGC 10**: 1 sale, newest 2026-11-08 at $600
+
 ## 2005 Pokémon Nintendo Black Star Promos World Championship Staff Tropical Tidal Wave #027
 `tropical-tidal-wave-nintendo-star-promo-staff-27` · checked 2026-12-27 · https://alt.xyz/itm/7382d15e-de6b-47ea-bd86-c22f5c4e0501/sold
 
@@ -43206,10 +43501,78 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-06-18 at $15
 - **SGC 9.5**: 1 sale, newest 2026-09-23 at $126
 
+## 2005 Pokémon Promo Autumn Battle Road Japanese Championship Arena #117PCGP
+`championship-arena-japanese-autumn-battle-road-promo-117-2005` · checked 2026-12-27 · https://alt.xyz/itm/69aae0af-e6c9-4ab7-935b-859e77ff3a23/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $16,200
+- **PSA 9**: 2 sales, newest 2026-12-16 at $3,400
+- **PSA 8**: 1 sale, newest 2026-10-25 at $3,376
+- **PSA 7**: 2 sales, newest 2026-12-12 at $1,913
+
 ## 2005 Pokémon Promo Japanese Spring Battle Road Victory Ring
 `victory-ring-japanese-spring-battle-road-promo-2005` · checked 2026-12-27 · https://alt.xyz/itm/ac7d00fc-2912-46b3-9a3d-7b98dda99219/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-29 at $100,040
+
+## 2005 Pokémon Wcd-World Championships Deck Bright Aura Jirachi #9
+`jirachi-wcd-world-championships-deck-bright-aura-9-2005` · checked 2026-12-27 · https://alt.xyz/itm/37d50c74-e03e-4db2-8d04-09cf507d3240/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-22 at $100
+
+## 2005 Pokémon World Championship Promo Bright Aura Jirachi #9
+`jirachi-world-championship-promo-9-2005` · checked 2026-12-27 · https://alt.xyz/itm/ca389f87-fa79-4296-8013-5b65662bc5e6/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-15 at $1,140
+
+## 2005 Pokémon World Championships Decks King of the West Lotad #063
+`lotad-world-championships-decks-king-of-west-63-2005` · checked 2026-12-27 · https://alt.xyz/itm/b06f41f8-3903-4318-b46e-76c3277c4962/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-04 at $120
+
+## 2005 Pokémon World Championships Decks King of the West Magcargo #020
+`magcargo-world-championships-decks-king-of-west-20-2005` · checked 2026-12-27 · https://alt.xyz/itm/0bb86324-14b6-4243-8972-414190856eca/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-04 at $120
+
+## 2005 Pokémon World Championships Decks King of the West Rhyhorn #070
+`rhyhorn-world-championships-decks-king-of-west-70-2005` · checked 2026-12-27 · https://alt.xyz/itm/8d0acefe-674d-4ce8-9f90-2fec21aa3f85/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $500
+
+## 2005 Pokémon World Championships Promo Bright Aura Medicham Ex #95
+`medicham-ex-world-championships-promo-95-2005` · checked 2026-12-27 · https://alt.xyz/itm/f052f555-be14-4146-a8a0-3df9ebedcd7b/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-05 at $90
+
+## 2005 Pokémon World Championships Promo Dark Tyranitar Dark Pupitar #41
+`dark-pupitar-world-championships-promo-41-2005` · checked 2026-12-27 · https://alt.xyz/itm/5815f70e-a9f9-4b2c-b215-73f9626222a3/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-01 at $200
+
+## 2005 Pokémon World Championships Promo Dark Tyranitar Dark Tyranitar #20
+`dark-tyranitar-world-championships-promo-20-2005` · checked 2026-12-27 · https://alt.xyz/itm/e8b9a01d-7fa7-4d9b-bf95-fa1b2894283e/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $1,605
+
+## 2005 Pokémon World Championships Promo Nidoran #70
+`nidoran-world-championships-promo-70-2005` · checked 2026-12-27 · https://alt.xyz/itm/dc731d0c-7b28-4244-bd9e-b52d188e72eb/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-09 at $50
+
+## 2005 World Championship Decks English Dark Tyranitar Deck Takashi Yoneda Jirachi #8
+`jirachi-world-championship-decks-8-2005` · checked 2026-12-27 · https://alt.xyz/itm/86834013-5615-4e8c-b1b4-e99ffc6bc7ac/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-04 at $550
+
+## 2005 World Championships Decks King of the West Rhydon #046
+`rhydon-world-championships-decks-king-of-west-46-2005` · checked 2026-12-27 · https://alt.xyz/itm/bcc4e38b-45d9-4943-8211-d52841498711/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-19 at $500
+
+## 2006 Black Star Promos - Nintendo Spanish World Championships Tropical Tidal Wave #36
+`tropical-tidal-wave-star-nintendo-promo-spanish-world-championships-36` · checked 2026-12-27 · https://alt.xyz/itm/2773eb84-0484-4a3f-9ba0-245a1912c5a3/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $300
 
 ## 2006 Ex Dragon Frontiers English Prerelease Dragonair Delta #28
 `dragonair-delta-ex-dragon-frontiers-prerelease-28` · checked 2026-12-27 · https://alt.xyz/itm/37b328d9-0387-47bc-bfd8-ed30b1529c85/sold
@@ -43223,6 +43586,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-14 at $153
 - **PSA 8**: 1 sale, newest 2026-10-04 at $144
 - **CGC 8**: 1 sale, newest 2026-11-25 at $53
+
+## 2006 Insert Card English 2007 World's Date/Location Ad
+`2007-worlds-date-location-ad-insert-card` · checked 2026-12-27 · https://alt.xyz/itm/22169311-4f18-4bf9-9f1d-d957a1c1e1a2/sold
+
+- **CGC 8**: 1 sale, newest 2026-11-29 at $50
 
 ## 2006 Pokémon Diamond & Pearl Japanese Promo Official Visual Book Lucario Lv.X #004DPP Holo
 `lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo` · checked 2026-12-11 · https://alt.xyz/itm/92477165-b0ef-445f-9944-07dc1ca6a055/sold
@@ -43746,6 +44114,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-10-07 at $720
 - **CGC Authentic**: 1 sale, newest 2026-03-12 at $100
 - **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $10,500
+
+## 2006 Pokémon Ex Crystal Guardians City Championships Squirtle #63
+`squirtle-ex-crystal-guardians-city-championships-63` · checked 2026-12-27 · https://alt.xyz/itm/7689312c-2ce1-400b-9bcd-4efcb6972fb6/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $2,025
+- **PSA 9**: 1 sale, newest 2026-10-13 at $435
+- **PSA 8**: 1 sale, newest 2026-11-13 at $280
+- **CGC 10**: 3 sales, newest 2026-10-18 at $66
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $64
 
 ## 2006 Pokémon EX Crystal Guardians Delcatty ex #91 Holo
 `delcatty-ex-ex-crystal-guardians-holo-91` · checked 2026-12-16 · eBay, Alt, Heritage, Fanatics, https://alt.xyz/itm/edc75148-f1bb-425e-93ce-542b57bdbcd0/sold
@@ -44342,6 +44719,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-07-12 at $8
 - **CGC 6.5**: 1 sale, newest 2026-11-29 at $11
 
+## 2006 Pokémon Ex Crystal Guardians National Championship Blastoise #14
+`blastoise-ex-crystal-guardians-national-championships-14` · checked 2026-12-27 · https://alt.xyz/itm/d39eaad1-7cd8-4283-b274-8898b1250afe/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-19 at $1,050
+- **PSA 9**: 4 sales, newest 2026-12-17 at $350
+- **PSA 7**: 3 sales, newest 2026-12-23 at $300
+- **CGC 10**: 1 sale, newest 2026-10-13 at $725
+- **CGC 6**: 2 sales, newest 2026-11-29 at $106
+
 ## 2006 Pokémon Ex Crystal Guardians National Championships Staff Blastoise #14
 `blastoise-ex-crystal-guardians-staff-14` · checked 2026-12-27 · https://alt.xyz/itm/99d3349e-dbb5-4430-bdc5-5012ba58325b/sold, https://alt.xyz/itm/31a853d6-b5fa-4173-b8ca-741f13cf326d/sold
 
@@ -44386,6 +44772,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-07 at $380
 - **CGC 9**: 2 sales, newest 2026-12-05 at $130
 - **CGC 8.5**: 1 sale, newest 2026-11-25 at $71
+
+## 2006 Pokémon Ex Crystal Guardians Regional Championships Venusaur #28
+`venusaur-ex-crystal-guardians-regional-championships-28` · checked 2026-12-27 · https://alt.xyz/itm/3f08040a-6552-4e10-89e8-e79497957c38/sold, https://alt.xyz/itm/4caa6083-00b2-4c14-8a80-6da3bb205a4b/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-10 at $1,820
+- **PSA 9**: 9 sales, newest 2026-12-19 at $128
+- **PSA 8**: 9 sales, newest 2026-12-25 at $150
+- **PSA 7**: 1 sale, newest 2026-10-07 at $100
+- **PSA 6**: 1 sale, newest 2026-10-31 at $71
+- **PSA 5**: 2 sales, newest 2026-12-11 at $120
+- **PSA 1**: 1 sale, newest 2026-10-29 at $100
+- **CGC 10**: 1 sale, newest 2026-12-14 at $203
+- **CGC 8.5**: 2 sales, newest 2026-12-21 at $183
+- **CGC 8**: 3 sales, newest 2026-12-21 at $70
 
 ## 2006 Pokémon EX Crystal Guardians Sableye #10 Holo
 `sableye-ex-crystal-guardians-holo-10` · checked 2026-12-11 · eBay, https://alt.xyz/itm/43fa3244-4b64-45c3-85d9-96b8a989421a/sold
@@ -44579,6 +44979,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-10 at $103
 - **CGC Pristine 10**: 1 sale, newest 2026-07-07 at $5,751
 - **PSA 8.5**: 2 sales, newest 2026-10-05 at $1,900
+
+## 2006 Pokémon Ex Crystal Guardians State Championships Wartortle #42
+`wartortle-ex-crystal-guardians-state-championships-42` · checked 2026-12-27 · https://alt.xyz/itm/2bd8aaaa-c646-4848-b862-9b5a4edde5c9/sold
+
+- **CGC 10**: 2 sales, newest 2026-12-19 at $280
+- **CGC 9.5**: 1 sale, newest 2026-12-22 at $105
 
 ## 2006 Pokémon EX Crystal Guardians Swalot #11 Holo
 `swalot-ex-crystal-guardians-holo-11` · checked 2026-12-19 · eBay, https://alt.xyz/itm/cf72b231-1fba-4893-980a-3a762d906074/sold
@@ -44835,6 +45241,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-27 at $22
 - **CGC Pristine 10**: 3 sales, newest 2026-12-06 at $1,500
 
+## 2006 Pokémon Ex Delta Species Promo World Champion Eeveelution Flareon Ex #108
+`flareon-ex-delta-species-promo-world-championships-108` · checked 2026-12-27 · https://alt.xyz/itm/9fbeb369-4e7b-4423-8d86-84c2451cf01d/sold
+
+- **PSA 9**: 5 sales, newest 2026-12-12 at $71
+
 ## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
 `charizard-dragon-frontiers-gold-star-100` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/6be60900-e70d-478c-a271-d3d78f7b2028/sold
 
@@ -44929,6 +45340,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $219
 - **PSA 8**: 1 sale, newest 2026-10-04 at $200
 - **PSA 7**: 1 sale, newest 2026-10-25 at $128
+
+## 2006 Pokémon Ex Firered and Leafgreen Promo World Championship Blastoise Ex #104
+`blastoise-ex-firered-leafgreen-promo-world-championships-104` · checked 2026-12-27 · https://alt.xyz/itm/f8ae664f-ff58-432d-bbe6-722e692e9f95/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-22 at $825
+- **PSA 9**: 6 sales, newest 2026-12-03 at $130
+- **PSA 8**: 2 sales, newest 2026-12-16 at $110
+- **PSA 6**: 1 sale, newest 2026-10-05 at $70
+- **PSA 5**: 1 sale, newest 2026-12-22 at $50
+- **CGC 8**: 1 sale, newest 2026-12-02 at $85
+- **BGS 9**: 1 sale, newest 2026-11-02 at $147
 
 ## 2006 Pokémon EX Holon Phantoms Armaldo #1 Reverse Holo
 `armaldo-ex-holon-phantoms-reverse-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/0c92aced-2699-4b3d-8388-fd9a8ff021e1/sold
@@ -48451,10 +48873,66 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-26 at $1,890
 - **PSA 8**: 1 sale, newest 2026-08-03 at $148
 
+## 2006 Pokémon Promo Japanese Autumn Battle Road Championship Arena
+`championship-arena-japanese-promo-2006` · checked 2026-12-27 · https://alt.xyz/itm/fc742976-7841-4bd9-a21d-05a0a1dc465e/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $20,000
+- **PSA 9**: 4 sales, newest 2026-11-11 at $4,300
+
+## 2006 Pokémon World Championship Decks Bls Hiroki Yano Latias Gold Star #105
+`latias-gold-star-world-championship-decks-105-2006` · checked 2026-12-27 · https://alt.xyz/itm/9a9f09ed-ee6a-491d-ac49-158f83b3a601/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-06 at $7,467
+- **PSA 9**: 6 sales, newest 2026-12-17 at $2,076
+- **PSA 8**: 5 sales, newest 2026-11-16 at $725
+- **PSA 7**: 2 sales, newest 2026-10-20 at $972
+- **PSA 6**: 2 sales, newest 2026-10-02 at $600
+- **PSA 5**: 3 sales, newest 2026-11-17 at $500
+- **PSA 4**: 4 sales, newest 2026-12-06 at $405
+- **PSA 2**: 1 sale, newest 2026-10-18 at $455
+- **PSA 1**: 5 sales, newest 2026-12-18 at $475
+- **CGC 10**: 1 sale, newest 2026-11-09 at $1,705
+- **CGC 8.5**: 1 sale, newest 2026-09-29 at $713
+- **CGC 7**: 1 sale, newest 2026-10-04 at $252
+- **BGS 9.5**: 1 sale, newest 2026-10-12 at $2,605
+- **CGC 4**: 1 sale, newest 2026-11-26 at $334
+- **CGC 4.5**: 1 sale, newest 2026-10-06 at $370
+- **CGC 6**: 1 sale, newest 2026-10-04 at $198
+- **CGC 6.5**: 1 sale, newest 2026-10-19 at $550
+
+## 2006 Pokémon World Championship Promo Eeveelutions Jimmy Ballard Umbreon Ex #112
+`umbreon-ex-world-championship-promo-112-2006` · checked 2026-12-27 · https://alt.xyz/itm/3dcc9842-b087-4c90-a99e-266efa60d324/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-29 at $2,025
+- **PSA 9**: 5 sales, newest 2026-12-23 at $366
+- **PSA 6**: 2 sales, newest 2026-11-27 at $110
+- **PSA 5**: 2 sales, newest 2026-12-07 at $75
+- **PSA 1**: 1 sale, newest 2026-12-12 at $99
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $188
+- **CGC 4**: 1 sale, newest 2026-10-11 at $52
+- **CGC 6**: 1 sale, newest 2026-12-06 at $80
+
+## 2006 Pokémon World Championship Promo Japanese Tropical Tidal Wave
+`tropical-tidal-wave-japanese-world-championship-promo-2006` · checked 2026-12-27 · https://alt.xyz/itm/232917f6-6f3a-49c8-bcf4-609272ef1d9c/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $6,300
+- **PSA 9**: 3 sales, newest 2026-11-22 at $2,190
+- **PSA 6**: 1 sale, newest 2026-11-08 at $1,050
+
 ## 2006 Pokémon World Championship Promo Japanese Tropical Tidal Wave
 `tropical-tidal-wave-japanese-world-championship-promo` · checked 2026-12-27 · https://alt.xyz/itm/232917f6-6f3a-49c8-bcf4-609272ef1d9c/sold
 
 - **PSA 6**: 1 sale, newest 2026-11-08 at $1,050
+
+## 2006 Pokémon World Championship Promo Tropical Tidal Wave #036
+`tropical-tidal-wave-world-championship-promo-36-2006` · checked 2026-12-27 · https://alt.xyz/itm/fb54bf75-2bfd-4e45-9ef7-9f1a78e89f03/sold
+
+- **PSA 9**: 3 sales, newest 2026-10-29 at $3,100
+- **PSA 8**: 1 sale, newest 2026-12-17 at $938
+- **PSA 7**: 1 sale, newest 2026-10-11 at $1,140
+- **CGC 10**: 1 sale, newest 2026-12-20 at $2,220
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $1,320
+- **PSA 8.5**: 1 sale, newest 2026-11-27 at $1,225
 
 ## 2006 Pokémon World Championship Promo Tropical Tidal Wave #036
 `tropical-tidal-wave-world-championship-promo-36` · checked 2026-12-27 · https://alt.xyz/itm/fb54bf75-2bfd-4e45-9ef7-9f1a78e89f03/sold
@@ -48465,6 +48943,138 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-20 at $2,220
 - **CGC 8.5**: 1 sale, newest 2026-10-11 at $1,320
 - **PSA 8.5**: 1 sale, newest 2026-11-27 at $1,225
+
+## 2006 Pokémon World Championships Black Star Promo Portugese Tropical Tidal Wave #36
+`tropical-tidal-wave-world-championships-star-portugese-promo-36-2006` · checked 2026-12-27 · https://alt.xyz/itm/06a0c6ae-fb6c-4e68-933d-a0e317ac4bca/sold
+
+- **PSA 7**: 2 sales, newest 2026-10-30 at $270
+
+## 2006 Pokémon World Championships Promo B-L-S Onix #69
+`onix-world-championships-promo-69-2006` · checked 2026-12-27 · https://alt.xyz/itm/cc8695b8-8211-4e70-beb1-888f0b55fa7f/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $65
+
+## 2006 Pokémon World Championships Promo B-L-S Wartortle #50
+`wartortle-world-championships-promo-50-2006` · checked 2026-12-27 · https://alt.xyz/itm/fcd66949-264d-4a44-944d-bc87f962ff7d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-31 at $300
+
+## 2006 Pokémon World Championships Promo Eeveelutions Eevee #69
+`eevee-world-championships-promo-69-2006` · checked 2026-12-27 · https://alt.xyz/itm/67a5f042-04b4-415a-8fd2-994b0dbe612b/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-12 at $2,126
+
+## 2006 Pokémon World Championships Promo French Tropical Tidal Wave #36
+`tropical-tidal-wave-world-championships-promo-french-36-2006` · checked 2026-12-27 · https://alt.xyz/itm/a4924368-8eb1-4fec-8cd4-4f2e78b62041/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-08 at $348
+
+## 2006 Pokémon World Championships Promo German Tropical Tidal Wave #36
+`tropical-tidal-wave-world-championships-german-promo-36-2006` · checked 2026-12-27 · https://alt.xyz/itm/8942bfc0-a390-4c73-9899-4100b3b38e80/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-08 at $198
+
+## 2006 Pokémon World Championships Promo Holon's Electrode #21
+`holons-electrode-world-championships-promo-21-2006` · checked 2026-12-27 · https://alt.xyz/itm/ea9c6d4e-781d-4031-a16e-02cb25122f5a/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $192
+
+## 2006 Pokémon World Championships Promo Italian Tropical Tidal Wave #36
+`tropical-tidal-wave-world-championships-promo-italian-36-2006` · checked 2026-12-27 · https://alt.xyz/itm/0672113f-4c6d-4067-8136-45299d5bf263/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $1,320
+- **PSA 8**: 1 sale, newest 2026-10-20 at $400
+
+## 2006 Pokémon World Championships Promo Mewtrick Regirock Ex #98
+`regirock-ex-world-championships-promo-98-2006` · checked 2026-12-27 · https://alt.xyz/itm/95357252-cc5f-4bd5-b554-43fd95745b71/sold
+
+- **PSA 5**: 1 sale, newest 2026-11-12 at $50
+
+## 2006 Pokémon World Championships Promo No. 1 Trainer
+`no-1-trainer-world-championships-promo-2006` · checked 2026-12-27 · https://alt.xyz/itm/aab48fb6-fe6b-4909-84ed-a0f0f0d1992f/sold, https://alt.xyz/itm/f8b7de24-3884-42fa-be24-649489358fb4/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-10-29 at $20,423
+- **CGC 7.5**: 1 sale, newest 2026-10-15 at $163,500
+
+## 2006 Pokémon World Championships Promo Pidgeotto #45
+`pidgeotto-world-championships-promo-45-2006` · checked 2026-12-27 · https://alt.xyz/itm/66d44c52-f904-4ec2-b632-d05db2cb3c98/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $305
+
+## 2006 Pokémon World Championships Promo Plusle #44
+`plusle-world-championships-promo-44-2006` · checked 2026-12-27 · https://alt.xyz/itm/4b93fbe0-75e5-4f05-b4b2-2365833dc37c/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-04 at $103
+
+## 2006 Pokémon World Championships Promo Top Thirty-Two Tropical Tidal Wave #36
+`tropical-tidal-wave-world-championships-promo-36-2006` · checked 2026-12-27 · https://alt.xyz/itm/ab8e863f-16bf-4da3-9664-b89429682d50/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-13 at $4,520
+
+## 2006 Pokémon World Championships Promo Wld.Chmpnshp-Mewtrick Mew Ex #88
+`mew-ex-world-championships-promo-88-2006` · checked 2026-12-27 · https://alt.xyz/itm/3dad70c7-af76-4c3d-aa42-c20016d32289/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $1,080
+- **PSA 9**: 11 sales, newest 2026-11-05 at $185
+- **PSA 8**: 4 sales, newest 2026-12-22 at $150
+- **PSA 1**: 1 sale, newest 2026-10-28 at $81
+- **CGC 9**: 2 sales, newest 2026-11-15 at $52
+
+## 2006 Pokémon World Championships Umbreon Ex #112
+`umbreon-ex-world-championships-112-2006` · checked 2026-12-27 · https://alt.xyz/itm/23a07acc-ab36-40ef-af6b-c4f87affdb1f/sold
+
+- **BGS 9.5**: 1 sale, newest 2026-10-26 at $620
+
+## 2006 Unnumbered Promo Japanese World Championships Tropical Tidal Wave
+`tropical-tidal-wave-japanese-unnumbered-promo-world-championships` · checked 2026-12-27 · https://alt.xyz/itm/0d06930f-b9d0-412b-90f7-b94e0fe47e2f/sold
+
+- **CGC 9**: 1 sale, newest 2026-11-10 at $1,999
+
+## 2006 World Championship Decks English B-L-S Hiroki Yano Lugia Ex #105
+`lugia-ex-world-championship-decks-105-2006` · checked 2026-12-27 · https://alt.xyz/itm/00624b75-6f94-477c-a1c2-e22429d83d9e/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-26 at $6,046
+- **PSA 9**: 3 sales, newest 2026-11-29 at $903
+- **PSA 8**: 2 sales, newest 2026-12-26 at $250
+- **PSA 7**: 1 sale, newest 2026-12-02 at $203
+- **PSA 6**: 1 sale, newest 2026-12-22 at $135
+- **PSA 5**: 1 sale, newest 2026-12-23 at $96
+- **PSA 4**: 1 sale, newest 2026-12-25 at $130
+- **PSA 2**: 1 sale, newest 2026-11-07 at $222
+- **PSA 1**: 2 sales, newest 2026-12-10 at $96
+- **CGC 7**: 1 sale, newest 2026-11-16 at $170
+- **CGC 4.5**: 1 sale, newest 2026-10-10 at $90
+- **CGC 5**: 2 sales, newest 2026-10-19 at $100
+- **CGC 7.5**: 1 sale, newest 2026-12-17 at $100
+
+## 2006 World Championship Decks English Eeveelutions Jimmy Ballard Espeon Ex #102
+`espeon-ex-world-championship-decks-102-2006` · checked 2026-12-27 · https://alt.xyz/itm/ac874e8f-05e0-438d-a796-667fdc22ed8c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-03 at $2,025
+- **PSA 9**: 2 sales, newest 2026-10-10 at $350
+- **PSA 5**: 1 sale, newest 2026-12-21 at $75
+
+## 2006 World Championship Decks English Mewtrick Jason Klaczynski Deoxys Ex #93
+`deoxys-ex-world-championship-decks-93-2006` · checked 2026-12-27 · https://alt.xyz/itm/f5aec3e2-1179-4dfb-b344-694b38fab5ab/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-18 at $300
+- **PSA 8**: 1 sale, newest 2026-11-01 at $410
+
+## 2006 World Championship Decks English Mewtrick Jason Klaczynski Manectric Ex #101
+`manectric-ex-world-championship-decks-101-2006` · checked 2026-12-27 · https://alt.xyz/itm/7dbf9699-77b6-4d23-ba8c-3e04b6cbc91c/sold
+
+- **PSA 1**: 1 sale, newest 2026-11-13 at $54
+- **CGC 9.5**: 1 sale, newest 2026-10-05 at $59
+
+## 2007 Diamond & Pearl English Natl. Champs. Luxray #7
+`luxray-national-championships-7` · checked 2026-12-27 · https://alt.xyz/itm/3dcf7e00-028d-471c-b05f-f3089334b37b/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-09 at $347
+
+## 2007 Diamond & Pearl English Regional Championships Electivire #3
+`electivire-regional-championships-3` · checked 2026-12-27 · https://alt.xyz/itm/aeecf3ce-912e-4292-a7cc-d5858a99af6f/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-26 at $500
 
 ## 2007 Mysterious Treasures English Prerelease Gabite #48
 `gabite-mysterious-treasures-prerelease-48` · checked 2026-12-27 · https://alt.xyz/itm/8ddadf48-ed58-408a-825a-64e1295986c9/sold
@@ -49114,12 +49724,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-30 at $8,400
 - **PSA 8.5**: 1 sale, newest 2026-08-03 at $338
 
+## 2007 Pokémon Diamond and Pearl Black Star Promo '09 World Championships Tropical Wind #DP48
+`tropical-wind-star-promo-world-championships-dp48` · checked 2026-12-27 · https://alt.xyz/itm/da22d77a-d4fb-48b4-afb4-7e8a63c64524/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-09 at $798
+- **PSA 7**: 1 sale, newest 2026-09-29 at $550
+- **CGC 8.5**: 4 sales, newest 2026-12-11 at $394
+- **CGC 8**: 2 sales, newest 2026-10-25 at $504
+
 ## 2007 Pokémon Diamond and Pearl Black Star Promo Trainer's Challenge Inverted Back Holo Shinx #DP15
 `shinx-star-trainers-challenge-promo-inverted-holo-dp15` · checked 2026-12-27 · https://alt.xyz/itm/2ff53c56-8c87-4b0e-a332-6560c3096e53/sold
 
 - **PSA 8**: 1 sale, newest 2026-11-21 at $650
 - **CGC 7**: 1 sale, newest 2026-11-22 at $106
 - **CGC 6.5**: 1 sale, newest 2026-12-01 at $165
+
+## 2007 Pokémon Diamond and Pearl Black Star Promos Tropical Wind #DP25
+`tropical-wind-star-promo-championships-dp25` · checked 2026-12-27 · https://alt.xyz/itm/a4f9d860-6f77-411e-a90b-c640f09a1fd9/sold, https://alt.xyz/itm/c73b4cb9-da24-4ae0-a90d-7d3671026875/sold
+
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $1,447
+- **CGC 8**: 2 sales, newest 2026-12-11 at $321
+
+## 2007 Pokémon Diamond and Pearl City Championships Staff Shinx #98
+`shinx-city-championships-staff-98-2007` · checked 2026-12-27 · https://alt.xyz/itm/84f0dbcc-ece8-43db-8d63-710566dda424/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $5,040
+- **PSA 9**: 2 sales, newest 2026-12-01 at $511
+- **PSA 8**: 1 sale, newest 2026-11-27 at $234
+- **PSA 6**: 1 sale, newest 2026-11-07 at $142
+- **PSA 1**: 1 sale, newest 2026-12-03 at $120
 
 ## 2007 Pokémon Diamond and Pearl City Championships Staff Shinx #98
 `shinx-city-championships-staff-98` · checked 2026-12-27 · https://alt.xyz/itm/84f0dbcc-ece8-43db-8d63-710566dda424/sold
@@ -51339,6 +51972,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-06-30 at $51
 - **PSA 5**: 1 sale, newest 2026-07-08 at $69
 
+## 2007 Pokémon Japanese World Champions Pack 1st Edition Charizard #008
+`charizard-japanese-world-champions-pack-1st-edition-8` · checked 2026-12-27 · https://alt.xyz/itm/76b59231-e6e4-49c7-98d1-b1f51e16c3bf/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-01 at $700
+
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Flareon #011 Holo 1st Edition
 `flareon-japanese-world-champions-pack-gold-star-1st-edition-011` · checked 2026-12-12 · https://alt.xyz/itm/13fbde44-1f5b-4ef8-a639-6c341c4a1d75/sold
 
@@ -51569,11 +52207,138 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-27 at $299
 - **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $3,960
 
+## 2007 Pokémon Promo World Championship Deck Jun Hasebe Jolteon Ex #109
+`jolteon-ex-promo-world-championships-109` · checked 2026-12-27 · https://alt.xyz/itm/13068090-6555-474f-a45e-bd55971e2ab1/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $979
+- **PSA 7**: 1 sale, newest 2026-12-22 at $50
+
+## 2007 Pokémon World Champions Pack 1st Edition Japanese Charmeleon #7
+`charmeleon-japanese-world-champions-pack-1st-edition-7` · checked 2026-12-27 · https://alt.xyz/itm/d6825cda-6bcf-4f9c-8ad5-a261eb0d41f5/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-24 at $702
+
+## 2007 Pokémon World Champions Pack 1st Edition Japanese Gardevoir #34
+`gardevoir-japanese-world-champions-pack-1st-edition-34` · checked 2026-12-27 · https://alt.xyz/itm/b33b5df2-b543-435c-b6a1-3e4114c0c13b/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $3,450
+
+## 2007 Pokémon World Champions Pack Unlimited Japanese Claydol Ex #37
+`claydol-ex-japanese-world-champions-pack-37` · checked 2026-12-27 · https://alt.xyz/itm/1dab27e9-2ad2-4018-8310-6e7489d32d68/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-02 at $3,000
+
+## 2007 Pokémon World Champions Pack Unlimited Japanese Salamence Ex #81
+`salamence-ex-japanese-world-champions-pack-81` · checked 2026-12-27 · https://alt.xyz/itm/bbff6444-aead-4794-b573-57903bc704e7/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $3,950
+
+## 2007 Pokémon World Championship Decks Legendary Ascent Tom Roos Jolteon Ex #109
+`jolteon-ex-world-championship-decks-109-2007` · checked 2026-12-27 · https://alt.xyz/itm/b8e66839-cacd-40e4-bd3f-bd0cfa653a99/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-13 at $1,250
+- **PSA 9**: 1 sale, newest 2026-09-30 at $134
+- **PSA 8**: 1 sale, newest 2026-10-05 at $100
+- **CGC 9**: 1 sale, newest 2026-10-04 at $125
+
+## 2007 Pokémon World Championships Deck Legendary Ascent Gold Star Jolteon #101
+`jolteon-world-championships-deck-gold-101-2007` · checked 2026-12-27 · https://alt.xyz/itm/7ca150a2-6220-4925-a05f-b67f0e69f3c9/sold
+
+- **PSA 10**: 11 sales, newest 2026-11-30 at $7,421
+- **PSA 9**: 9 sales, newest 2026-12-24 at $526
+- **PSA 8**: 3 sales, newest 2026-10-09 at $700
+- **PSA 7**: 1 sale, newest 2026-12-16 at $319
+- **PSA 6**: 2 sales, newest 2026-12-22 at $306
+- **PSA 5**: 1 sale, newest 2026-11-17 at $250
+- **PSA 4**: 1 sale, newest 2026-10-11 at $274
+- **PSA 1**: 3 sales, newest 2026-12-18 at $265
+- **CGC 10**: 1 sale, newest 2026-10-18 at $802
+- **CGC 8**: 2 sales, newest 2026-10-19 at $450
+- **CGC 7**: 1 sale, newest 2026-11-09 at $350
+- **CGC 5.5**: 2 sales, newest 2026-12-13 at $225
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $340
+
+## 2007 Pokémon World Championships Decks Flyvees Absol Ex #92
+`absol-ex-world-championships-decks-flyvees-92-2007` · checked 2026-12-27 · https://alt.xyz/itm/9b0d42c1-99be-480b-afa6-c7adc2e96b77/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-21 at $2,500
+
+## 2007 Pokémon World Championships Decks Legendary Ascent Eevee #69
+`eevee-world-championships-decks-legendary-ascent-69-2007` · checked 2026-12-27 · https://alt.xyz/itm/fc065135-1129-4b5e-b9f2-7f0a6f6d129f/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $588
+
+## 2007 Pokémon World Championships Decks Legendary Ascent Espeon Ex #102
+`espeon-ex-world-championships-decks-legendary-ascent-102-2007` · checked 2026-12-27 · https://alt.xyz/itm/24c82761-106e-463a-ad83-4e95a3909101/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $2,423
+- **PSA 9**: 3 sales, newest 2026-12-02 at $750
+- **PSA 8**: 1 sale, newest 2026-10-10 at $155
+- **PSA 5**: 1 sale, newest 2026-11-19 at $67
+- **PSA 4**: 1 sale, newest 2026-10-07 at $65
+
+## 2007 Pokémon World Championships Decks Legendary Ascent Mew Ex #88
+`mew-ex-world-championships-decks-legendary-ascent-88-2007` · checked 2026-12-27 · https://alt.xyz/itm/33e19a6d-92e3-457c-b634-5ddd877c4bcc/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $1,040
+- **PSA 9**: 1 sale, newest 2026-10-29 at $226
+- **PSA 8**: 1 sale, newest 2026-11-08 at $225
+- **PSA 1**: 1 sale, newest 2026-10-05 at $82
+
+## 2007 Pokémon World Championships Decks Legendary Ascent Vaporeon Ex #110
+`vaporeon-ex-world-championships-decks-legendary-ascent-110-2007` · checked 2026-12-27 · https://alt.xyz/itm/1f0e5edc-3038-465b-b2f6-34910ce04e37/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-09 at $300
+
+## 2007 Pokémon World Championships Legendary Ascent Promo Rayquaza Ex #97
+`rayquaza-ex-world-championships-legendary-ascent-promo-97-2007` · checked 2026-12-27 · https://alt.xyz/itm/3c2b0d8a-cc7b-4d2b-ab02-1dcba0cdc774/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $2,551
+- **PSA 9**: 2 sales, newest 2026-12-15 at $290
+- **PSA 8**: 3 sales, newest 2026-10-27 at $400
+- **PSA 7**: 2 sales, newest 2026-12-08 at $250
+
+## 2007 Pokémon World Championships Promo Flyvees Flygon #7
+`flygon-world-championships-promo-7-2007` · checked 2026-12-27 · https://alt.xyz/itm/e3f52ed9-67b6-4a5e-a210-6d823b2d89d7/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-26 at $58
+
+## 2007 Pokémon World Championships Promo Legendary Ascent Absol Ex #92
+`absol-ex-world-championships-legendary-ascent-promo-92-2007` · checked 2026-12-27 · https://alt.xyz/itm/52d64118-a3dc-4604-9c07-1302e5152591/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $432
+- **PSA 9**: 3 sales, newest 2026-10-05 at $125
+
+## 2007 Pokémon World Championships Promo Legendary Ascent Jirachi Ex #94
+`jirachi-ex-world-championships-legendary-ascent-promo-94-2007` · checked 2026-12-27 · https://alt.xyz/itm/c72d600f-6fcf-4ceb-a53e-6a6de4791375/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $780
+
+## 2007 Pokémon World Championships Promo Rambolt Deck Banette Ex #85
+`banette-ex-world-championships-promo-85-2007` · checked 2026-12-27 · https://alt.xyz/itm/22220d86-9cd7-4406-a226-9da23a6c224b/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $660
+
 ## 2007 Secret Wonders English Origins Game Fair 2008 Staff Shellos East Sea #106
 `shellos-east-sea-secret-wonders-staff-106` · checked 2026-12-27 · https://alt.xyz/itm/4f68c36c-bf34-46b6-b536-984400dc0412/sold
 
 - **PSA 7**: 1 sale, newest 2026-12-23 at $250
 - **CGC 8.5**: 1 sale, newest 2026-10-21 at $250
+
+## 2007 World Championship Decks English Flyvees Jun Hasebe Copycat
+`copycat-world-championship-decks-2007` · checked 2026-12-27 · https://alt.xyz/itm/82345afc-93e5-40d6-bd1f-2120e7cd53a3/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-12 at $100
+
+## 2007 World Championship Decks English Flyvees Jun Hasebe Flygon Ex #92
+`flygon-ex-world-championship-decks-92-2007` · checked 2026-12-27 · https://alt.xyz/itm/a99c56ee-a348-42fe-87f2-e5cebb4fb295/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-20 at $420
+
+## 2007 World Championships Decks Flyvees Jolteon Ex #NNO
+`jolteon-ex-world-championships-decks-flyvees-2007` · checked 2026-12-27 · https://alt.xyz/itm/304a43d5-a4c7-42db-b7ca-19d54382bd64/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-11 at $1,000
 
 ## 2008 Attack Pokémon Kids 8 (2008) - Japanese Pikachu Volt Tackle #006
 `pikachu-volt-tackle-japanese-attack-kids-8-2008-6` · checked 2026-12-16 · https://alt.xyz/itm/ed7102b3-3ba9-46c4-815f-9a6ce346d431/sold
@@ -51606,6 +52371,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-01-17 at $92
 - **CGC 6**: 1 sale, newest 2026-03-03 at $85
 - **CGC 7.5**: 1 sale, newest 2026-05-05 at $135
+
+## 2008 Black Star Promos - Diamond & Pearl French World Championships Tropical Wind #DP25
+`tropical-wind-star-promo-french-world-championships-dp25` · checked 2026-12-27 · https://alt.xyz/itm/07de1c7d-3f30-4834-b64e-21af8c42ba13/sold
+
+- **CGC 6**: 1 sale, newest 2026-12-11 at $203
 
 ## 2008 Bonds To the End of Time - Pt2 Japanese 1st Edition Alakazam 4 Lv X #42
 `alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42` · checked 2026-12-19 · https://alt.xyz/itm/459bdee3-0db3-4aa0-97cb-f2268d733106/sold
@@ -54294,6 +55064,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2026-12-11 at $310
 - **CGC 8**: 3 sales, newest 2025-12-29 at $400
 - **CGC 7**: 1 sale, newest 2026-12-11 at $345
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo World Championships German World 08 Tropical Wind #DP25
+`tropical-wind-star-world-championships-german-promo-dp25-2008` · checked 2026-12-27 · https://alt.xyz/itm/c7ac0fe5-2932-4af4-93ca-dc8df6822e40/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-05 at $226
+- **CGC 8.5**: 1 sale, newest 2026-12-21 at $138
+- **CGC 8**: 1 sale, newest 2026-12-11 at $153
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promos Countdown Calendar Holo Pikachu #DP16
 `pikachu-star-promo-holo-dp16` · checked 2026-12-19 · https://alt.xyz/itm/045c0e20-ddbc-405c-b150-c7424371d1c1/sold
@@ -60515,6 +61292,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 15 sales, newest 2026-12-06 at $120
 - **PSA 8**: 4 sales, newest 2026-06-21 at $34
 
+## 2008 Pokémon World Championships Decks Psychic Lock Gardevoir #007
+`gardevoir-world-championships-decks-psychic-lock-7-2008` · checked 2026-12-27 · https://alt.xyz/itm/7a2fed22-4083-480b-b285-d82e2001248c/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-18 at $65
+
 ## 2008 Pokémon World Championships Decks Psychic Lock Gardevoir Lv X #131
 `gardevoir-lv-x-world-championships-decks-psychic-lock-131` · checked 2026-12-16 · https://alt.xyz/itm/3baeca2a-decc-4340-97e4-9f43c901f9de/sold
 
@@ -60523,6 +61305,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2025-07-28 at $75
 - **PSA 7**: 1 sale, newest 2025-11-15 at $30
 - **PSA 4**: 1 sale, newest 2026-02-22 at $14
+
+## 2008 Pokémon World Championships Decks Psychic Lock Jirachi Ex #094
+`jirachi-ex-world-championships-decks-psychic-lock-94-2008` · checked 2026-12-27 · https://alt.xyz/itm/e9bea7fe-ec01-4e60-95d8-541ec7d163d1/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-04 at $200
 
 ## 2008 Pokémon World Championships Promo Gold Star Empotech Mew #101
 `mew-gold-star-world-championships-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/3fcb180e-e786-43b4-8deb-c7d1337c9443/sold
@@ -60662,6 +61449,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2025-02-09 at $29
 - **CGC 9**: 2 sales, newest 2026-08-11 at $26
 
+## 2008 World Championship Decks English Empotech Dylan Lefavour Empoleon V
+`empoleon-v-world-championship-decks-2008` · checked 2026-12-27 · https://alt.xyz/itm/89d4020a-909e-44e2-9843-7a4320a5bb32/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-10 at $225
+
 ## 2009 Advent of Arceus - Pt4 Japanese Holo Zapdos G #33
 `zapdos-g-japanese-advent-of-arceus-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/8832c95b-8bd6-4c49-b15d-815187b03a42/sold
 
@@ -60766,6 +61558,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2024-11-01 at $11
 - **CGC 10**: 2 sales, newest 2026-02-15 at $125
 - **CGC 9**: 1 sale, newest 2025-08-10 at $32
+
+## 2009 Black Star Promos - Diamond & Pearl German World Championships Tropical Wind #DP48
+`tropical-wind-star-promo-german-world-championships-dp48` · checked 2026-12-27 · https://alt.xyz/itm/a7de643b-bab9-43b3-a031-9aeccb7c6e2c/sold
+
+- **CGC 8.5**: 2 sales, newest 2026-12-11 at $760
 
 ## 2009 Heartgold Collection - L1 (Red) Japanese Holo 1st Edition Smoochum #37
 `smoochum-japanese-collection-l1-red-1st-edition-holo-37` · checked 2026-12-19 · https://alt.xyz/itm/877960f8-d46b-4ad2-b7a9-2d517afedbe3/sold
@@ -62543,6 +63340,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 16 sales, newest 2026-12-11 at $315
 - **CGC 7**: 3 sales, newest 2025-01-05 at $198
 - **CGC 7.5**: 7 sales, newest 2026-04-27 at $245
+
+## 2009 Pokémon Diamond and Pearl World Championships Promo Portuguese World 9 Tropical Wind #DP48
+`tropical-wind-world-championships-portuguese-promo-dp48-2009` · checked 2026-12-27 · https://alt.xyz/itm/c9659875-62b3-4ce9-a596-1d5d12bd1636/sold
+
+- **PSA 7**: 1 sale, newest 2026-10-25 at $173
 
 ## 2009 Pokémon Dpt Series Promos Holo Battle Tour Participation Prize Mewtwo #049DPtP
 `mewtwo-dpt-series-promo-holo-49` · checked 2026-12-17 · https://alt.xyz/itm/3bfcbc84-1121-4f85-a2af-9f8bcfc7d6fe/sold
@@ -66529,6 +67331,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-26 at $362
 - **SGC 8**: 1 sale, newest 2026-09-20 at $399
 
+## 2009 Pokémon Platinum Supreme Victors Crosshatch '09 National Championships Garchomp #5
+`garchomp-platinum-supreme-victors-national-championships-5` · checked 2026-12-27 · https://alt.xyz/itm/29454333-7a48-4d16-95f0-e1121ea7804c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $5,280
+- **CGC 10**: 3 sales, newest 2026-12-07 at $103
+
 ## 2009 Pokémon Platinum Supreme Victors Crosshatch Holo Pokemon League Butterfree Fb #17
 `butterfree-fb-platinum-supreme-victors-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/902d2215-f7c0-48f6-9b43-9ab503f337ad/sold
 
@@ -67086,6 +67894,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2026-11-07 at $86
 
+## 2009 Pokémon Platinum Supreme Victors Promos Crosshatch Holo State/Province/Territory Championships 2009-2010 Gabite #59147
+`gabite-platinum-supreme-victors-promo-state-championships-holo-59147` · checked 2026-12-27 · https://alt.xyz/itm/4a9f22f7-fa32-47ed-b474-a93d1802c4fe/sold
+
+- **PSA 8**: 3 sales, newest 2026-11-07 at $86
+- **CGC 9**: 1 sale, newest 2026-10-19 at $63
+
 ## 2009 Pokémon Platinum Supreme Victors Promos Staff Crosshatch Holo State/Province/Territory Championships '09-10 Gabite #59b147
 `gabite-platinum-supreme-victors-promo-staff-holo-59b147` · checked 2026-12-19 · https://alt.xyz/itm/3abcdf3b-58dc-4653-b679-c94576fc3b1d/sold
 
@@ -67540,6 +68354,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2022-12-25 at $28
 - **PSA 1**: 1 sale, newest 2026-10-18 at $82
 - **BGS 9.5**: 1 sale, newest 2025-01-16 at $280
+
+## 2009 Pokémon Promo World Championship Stallgon Mewtwo #9
+`mewtwo-promo-world-championships-9` · checked 2026-12-27 · https://alt.xyz/itm/242ad616-f4e7-4c97-b3c5-40882efd3a2c/sold
+
+- **PSA 7**: 3 sales, newest 2026-10-22 at $310
+- **PSA 6**: 1 sale, newest 2026-10-21 at $124
 
 ## 2009 Pokémon Promo10th Anniversary Japanese Bulbasaur #30
 `bulbasaur-japanese-promo10th-anniversary-30` · checked 2026-12-17 · https://alt.xyz/itm/c096cf02-29a7-4af4-baf1-0beca070e0b0/sold
@@ -68229,6 +69049,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-15 at $6
 - **SGC 8**: 2 sales, newest 2026-01-24 at $8
 
+## 2009 Pokémon World Championships Promo Crowned Tiger Azelf #19
+`azelf-world-championships-promo-19-2009` · checked 2026-12-27 · https://alt.xyz/itm/7135c034-0f9e-45e9-a115-4ab12ecb195d/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-24 at $51
+
+## 2009 Pokémon World Championships Promo Crowned Tiger Luxray Gl #9
+`luxray-gl-world-championships-promo-9-2009` · checked 2026-12-27 · https://alt.xyz/itm/d386b32e-0531-4daf-a314-4275580cd08c/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $69
+
+## 2009 Pokémon World Championships Promo Crowned Tiger Luxray Gl Lv.X #109
+`luxray-gl-lv-x-world-championships-promo-109-2009` · checked 2026-12-27 · https://alt.xyz/itm/0e3cc796-ff64-4996-9b07-552ee29fbda0/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-24 at $51
+
+## 2009 Pokémon World Championships Promo Crowned Tiger Sableye #48
+`sableye-world-championships-promo-48-2009` · checked 2026-12-27 · https://alt.xyz/itm/c43597bb-d823-4383-aabf-46bc048183fe/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-06 at $370
+
+## 2009 Pokémon World Championships Promo Stallgon Flygon #5
+`flygon-world-championships-promo-5-2009` · checked 2026-12-27 · https://alt.xyz/itm/d0e61915-7cf8-40da-8417-6ce76a639246/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-28 at $70
+
+## 2009 Pokémon World Championships Promo Stallgon Palkia Lv X #DP18
+`palkia-lv-x-world-championships-promo-dp18-2009` · checked 2026-12-27 · https://alt.xyz/itm/51489587-1a39-4745-b7a6-8a3a81ce8830/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-30 at $465
+
+## 2009 Pokémon World Championships Promo Stallgon Uxie #43
+`uxie-world-championships-promo-43-2009` · checked 2026-12-27 · https://alt.xyz/itm/ad1ef0d7-e88c-4b90-96b4-c7ea3cc36275/sold, https://alt.xyz/itm/7734df6f-d38e-4407-82fc-1261560bcf80/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $288
+- **PSA 8**: 1 sale, newest 2026-11-17 at $51
+
 ## 2009 Rising Rivals English Holo Darkrai G #3
 `darkrai-g-rising-rivals-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/9052bfa6-427e-47bf-833d-5ff13e247236/sold
 
@@ -68425,6 +69281,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2025-07-20 at $24
 - **CGC Authentic**: 2 sales, newest 2026-06-28 at $82
 - **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $528
+
+## 2009 Unnumbered Promo Japanese World Championships Tropical Wind
+`tropical-wind-japanese-unnumbered-promo-world-championships` · checked 2026-12-27 · https://alt.xyz/itm/3e84d12c-4e0a-4331-ae77-cf6b262d141d/sold
+
+- **CGC 5**: 1 sale, newest 2026-12-11 at $620
+
+## 2009 World Championship Decks English Crowned Tiger Tsubasa Nakamura Ditto
+`ditto-world-championship-decks-2009` · checked 2026-12-27 · https://alt.xyz/itm/d6002781-d075-428b-bfff-4915101908c9/sold
+
+- **PSA 3**: 1 sale, newest 2026-11-14 at $55
+
+## 2009 World Championship Decks English Crowned Tiger Tsubasa Nakamura Lucario Gl
+`lucario-gl-world-championship-decks-2009` · checked 2026-12-27 · https://alt.xyz/itm/64089aa0-7f85-4500-a261-406813f32a04/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-17 at $103
+
+## 2009 World Championship Decks English Crowned Tiger Tsubasa Nakamura Luxray Gl Lv.X
+`luxray-gl-lv-x-world-championship-decks-2009` · checked 2026-12-27 · https://alt.xyz/itm/25c03fac-c12a-4684-8aa8-10dd09dcd719/sold
+
+- **CGC 8**: 1 sale, newest 2026-11-13 at $94
+
+## 2009 World Championship Decks English Stallgon David Cohen Flygon Lv X #105
+`flygon-lv-x-world-championship-decks-105-2009` · checked 2026-12-27 · https://alt.xyz/itm/ae01c298-0a03-4349-ba45-ba2b797af36c/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-07 at $420
+
+## 2009 World Championships Decks Queengar Gengar #NNO
+`gengar-world-championships-decks-queengar-2009` · checked 2026-12-27 · https://alt.xyz/itm/5f33b6fe-3442-4677-8db2-7bd18ec14ab0/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-23 at $499
+- **PSA 8**: 1 sale, newest 2026-10-03 at $150
+- **PSA 7**: 2 sales, newest 2026-12-20 at $67
+- **PSA 6**: 3 sales, newest 2026-11-26 at $70
+- **CGC 8.5**: 1 sale, newest 2026-10-14 at $66
 
 ## 2009 World Championships Decks Queengar Gengar #NNO
 `gengar-world-championships-decks-queengar` · checked 2026-12-22 · https://alt.xyz/itm/02747649-22b5-4fb7-bcb7-f601c0141a3f/sold
@@ -70544,6 +71434,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2025-06-22 at $6
 - **CGC 7.5**: 2 sales, newest 2026-08-21 at $17
 - **CGC Authentic**: 3 sales, newest 2026-02-20 at $13
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed National Championships Politoed #7
+`politoed-unleashed-national-championships-7` · checked 2026-12-27 · https://alt.xyz/itm/874e00e2-abfb-4350-9cb3-440cbcaa91b9/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-07 at $6,366
+- **PSA 8**: 1 sale, newest 2026-10-04 at $160
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Octillery #6
 `octillery-unleashed-6` · checked 2026-12-18 · https://alt.xyz/itm/be61f1a1-0fe1-4dc7-b6dc-a5cf07d6001c/sold, https://alt.xyz/itm/516db514-3f66-4c3a-b3c7-3c7bab73592c/sold
@@ -75248,6 +76144,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-06 at $102,500
 - **CGC 7.5**: 1 sale, newest 2026-09-19 at $78,125
 
+## 2010 Pokémon World Championships Luxchomp of the Spirit Luxray Gl Lv.X #109
+`luxray-gl-lv-x-world-championships-luxchomp-of-spirit-109-2010` · checked 2026-12-27 · https://alt.xyz/itm/944a8285-55ca-43a7-afb1-5176e998fded/sold
+
+- **BGS 7**: 1 sale, newest 2026-10-06 at $65
+
+## 2010 Pokémon World Championships Promo Boltevoir Azelf Lv X #140
+`azelf-lv-x-world-championships-promo-140-2010` · checked 2026-12-27 · https://alt.xyz/itm/024a13ff-4a3c-4c7a-949f-a4e8ed454015/sold
+
+- **PSA 7**: 1 sale, newest 2026-10-03 at $151
+
+## 2010 Pokémon World Championships Promo Boltevoir Gardevoir Lv X #131
+`gardevoir-lv-x-world-championships-promo-131-2010` · checked 2026-12-27 · https://alt.xyz/itm/516ebbf9-dfec-4174-ae82-3c23d2dbd4fc/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-02 at $110
+
+## 2010 Pokémon World Championships Promo French Raz-De-Maree Tropical #HGSS18
+`raz-de-maree-tropical-world-championships-promo-french-hgss18-2010` · checked 2026-12-27 · https://alt.xyz/itm/07ca98ac-69fc-425b-895b-22688a04e0bf/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $1,700
+
 ## 2010 Pokémon World Championships Promo Happy Luck Luxray Gl Lv.X #109
 `luxray-gl-lv-x-world-championships-promo-109` · checked 2026-12-18 · https://alt.xyz/itm/648da907-916d-4575-89ef-0d44be102f7d/sold, https://alt.xyz/itm/0f1b6451-cc8b-4567-ae1a-dc4e1e298465/sold
 
@@ -75257,6 +76173,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-04 at $34
 - **PSA 5**: 1 sale, newest 2023-11-18 at $20
 
+## 2010 Pokémon World Championships Promo Happy Luck Magikarp #65
+`magikarp-world-championships-promo-65-2010` · checked 2026-12-27 · https://alt.xyz/itm/cbf99b26-1185-46fb-b35b-d68d3d45bbb9/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-30 at $240
+
 ## 2010 Pokémon World Championships Promo Japanese Tropical Tidal Wave #LP
 `tropical-tidal-wave-japanese-world-championships-promo-lp` · checked 2026-12-18 · https://alt.xyz/itm/0830b790-2ef1-4087-9daf-e8c0809c9bc1/sold, https://alt.xyz/itm/da4e9802-9990-4e69-9eec-6af99ae09399/sold
 
@@ -75264,6 +76185,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 11 sales, newest 2026-11-15 at $1,770
 - **PSA 8**: 2 sales, newest 2022-12-23 at $886
 - **PSA 7**: 2 sales, newest 2026-09-28 at $1,500
+
+## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Dialga G Lv X #122
+`dialga-g-lv-x-world-championships-promo-122-2010` · checked 2026-12-27 · https://alt.xyz/itm/da309b50-bbb2-4cae-b75f-81af58750319/sold, https://alt.xyz/itm/d2658973-b94b-44eb-9faa-43953aea9b59/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-14 at $105
+- **PSA 7**: 1 sale, newest 2026-10-07 at $126
 
 ## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Garchomp C Lv X #145
 `garchomp-c-lv-x-world-championships-promo-145` · checked 2026-12-18 · https://alt.xyz/itm/15d864fc-fe86-4d6d-bcbe-8d3dfd66a11c/sold, https://alt.xyz/itm/0bb1c665-9d1b-48b3-928f-22373218bced/sold
@@ -75299,6 +76226,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-06-25 at $12
 - **CGC Pristine 10**: 1 sale, newest 2025-11-28 at $250
 
+## 2010 Pokémon World Championships Promo Power Cottonweed Pokémon Collector #97
+`pokemon-collector-world-championships-promo-97-2010` · checked 2026-12-27 · https://alt.xyz/itm/56b2b1d6-6053-4d54-a20d-9de446a4a77f/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $810
+
+## 2010 Pokémon World Championships Promo Power Cottonweed Pokémon Communication #98
+`pokemon-communication-world-championships-promo-98-2010` · checked 2026-12-27 · https://alt.xyz/itm/f98925dd-d275-422c-acca-c163d6153b36/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-05 at $76
+
+## 2010 Pokémon World Championships Promo Spanish Oleada Tropical #HGSS18
+`oleada-tropical-world-championships-promo-spanish-hgss18-2010` · checked 2026-12-27 · https://alt.xyz/itm/5866e38f-a8d5-45b2-a99c-a1b9c6ebf58f/sold
+
+- **PSA 5**: 1 sale, newest 2026-09-30 at $350
+
 ## 2010 Pokémon World Championships Promo Tropical Tidal Wave #HGSS18
 `tropical-tidal-wave-world-championships-promo-hgss18` · checked 2026-12-18 · https://alt.xyz/itm/365fcfb7-40f7-4604-af5c-744f2ce6f0d6/sold, https://alt.xyz/itm/2cef837b-3186-40d3-9c72-a79dbfb74570/sold
 
@@ -75309,6 +76251,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-09-27 at $500
 - **PSA 4**: 1 sale, newest 2023-01-29 at $121
 - **PSA 7.5**: 1 sale, newest 2021-10-28 at $300
+
+## 2010 Pokémon World Championships Promos Japanese Tropical Tidal Wave #LP
+`tropical-tidal-wave-japanese-world-championships-promo-lp-2010` · checked 2026-12-27 · https://alt.xyz/itm/0221937f-0e38-4e53-82b4-e8e991d40a9c/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $6,600
+- **PSA 9**: 1 sale, newest 2026-11-15 at $1,770
+- **CGC 8.5**: 1 sale, newest 2026-12-20 at $3,203
 
 ## 2010 Pokémon World Collection Japanese Holo Pikachu
 `pikachu-japanese-world-collection-holo` · checked 2026-12-18 · https://alt.xyz/itm/f5806f33-751c-4792-afe2-164964bc1e36/sold, https://alt.xyz/itm/bdbce6a8-dbc2-435e-acc3-9977559952c3/sold, https://alt.xyz/itm/7a5d9c4a-55df-4a06-9226-092e3fd85dfc/sold
@@ -75344,6 +76293,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-12-16 at $61
 - **PSA 2**: 1 sale, newest 2026-06-09 at $95
 - **PSA 1**: 1 sale, newest 2026-11-25 at $153
+
+## 2010 Pokémon Worlds Promo Tropical Tidal Wave P #HGSS18
+`tropical-tidal-wave-p-worlds-promo-hgss18-2010` · checked 2026-12-27 · https://alt.xyz/itm/6652889a-6e78-4e6c-b167-76e9f3d734bc/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $30,600
 
 ## 2010 Reviving Legends - L2 Japanese Bottom Half Entei/Raikou Legend #64
 `entei-raikou-legend-japanese-reviving-legends-l2-64` · checked 2026-12-19 · https://alt.xyz/itm/66409e5a-62a9-4701-8216-9005a9b4fcea/sold, https://alt.xyz/itm/a405bb92-86e8-4203-a0dc-fd4f606dce07/sold
@@ -80390,6 +81344,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-11-08 at $2,326
 - **SGC 9**: 3 sales, newest 2025-11-07 at $510
 
+## 2011 Pokémon World Championships Decks Megazone Pokémon Collector #97
+`pokemon-collector-world-championships-decks-megazone-97-2011` · checked 2026-12-27 · https://alt.xyz/itm/b2b5ab53-57a4-45c7-8621-3059bf475ee5/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $336
+
+## 2011 Pokémon World Championships Decks the Truth Pichu #28
+`pichu-world-championships-decks-truth-28-2011` · checked 2026-12-27 · https://alt.xyz/itm/4c80dfae-43da-44e2-ae92-338ac2c3a8b0/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-29 at $178
+
+## 2011 Pokémon World Championships Decks the Truth Seeker #88
+`seeker-world-championships-decks-truth-88-2011` · checked 2026-12-27 · https://alt.xyz/itm/4bf47d57-c3be-43ab-8227-a1b6c87f6d08/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-25 at $90
+
+## 2011 Pokémon World Championships Decks Twinboar Cleffa #17
+`cleffa-world-championships-decks-twinboar-17-2011` · checked 2026-12-27 · https://alt.xyz/itm/17fa1b36-2fd4-4c13-84e5-e243abf2c946/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-20 at $399
+
+## 2011 Pokémon World Championships Promo French Tropical Beach #BW28
+`tropical-beach-world-championships-french-promo-bw28-2011` · checked 2026-12-27 · https://alt.xyz/itm/8dcec6fd-23eb-401a-84e6-7878726645cf/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-24 at $2,278
+- **PSA 9**: 1 sale, newest 2026-10-05 at $1,125
+
+## 2011 Pokémon World Championships Promo German Tropical Beach #BW28
+`tropical-beach-world-championships-german-promo-bw28-2011` · checked 2026-12-27 · https://alt.xyz/itm/6ffd9059-62fe-4acb-9d08-457da5502c47/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-24 at $211
+
+## 2011 Pokémon World Championships Promo Spanish Tropical Beach #BW28
+`tropical-beach-world-championships-spanish-promo-bw28-2011` · checked 2026-12-27 · https://alt.xyz/itm/78b0e44d-61fb-4876-ad92-99c52dd02d37/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-24 at $326
+- **PSA 8**: 1 sale, newest 2026-12-17 at $84
+
+## 2011 Pokémon World Championships Promo the Truth Zekrom #47
+`zekrom-world-championships-promo-47-2011` · checked 2026-12-27 · https://alt.xyz/itm/9a4c6ee5-e424-4a35-a3df-e49de552a379/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $594
+
 ## 2011 Pokémon World Championships Promo Twinboar Magnezone #96
 `magnezone-world-championships-promo-96` · checked 2026-12-20 · https://alt.xyz/itm/7b75981e-3b51-4603-8ae0-b60af6d3a543/sold, https://alt.xyz/itm/a2e338d4-f312-4af4-bb9c-7623bc0546a1/sold
 
@@ -80406,6 +81402,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-13 at $7
 - **CGC 5.5**: 2 sales, newest 2025-10-12 at $6
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $118
+
+## 2011 World Championship Decks English Twinboar Top Half - David Cohen Rayquaza Deoxys Legend
+`rayquaza-deoxys-legend-world-championship-decks-2011` · checked 2026-12-27 · https://alt.xyz/itm/b1f8370b-a5cb-4ccc-b93f-529c9a6a6c52/sold
+
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $55
+
+## 2011 World Championships Decks the Truth Suicune Entei Legend #94
+`suicune-entei-legend-world-championships-decks-truth-94-2011` · checked 2026-12-27 · https://alt.xyz/itm/30c5f515-8ef3-4de2-9ebd-686ad37a0cb5/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-11 at $118
+
+## 2011 World Championships Decks the Truth Suicune Entei Legend #95
+`suicune-entei-legend-world-championships-decks-truth-95-2011` · checked 2026-12-27 · https://alt.xyz/itm/8e3d8629-5574-4158-9c49-06b3e76997bc/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-04 at $1,295
+
+## 2011 World Championships Decks Twinboar Rayquaza Deoxys Legend #89
+`rayquaza-deoxys-legend-world-championships-decks-twinboar-89-2011` · checked 2026-12-27 · https://alt.xyz/itm/3d1b4085-3654-46d3-b729-f8453ab9c54e/sold
+
+- **PSA 5**: 1 sale, newest 2026-10-10 at $51
 
 ## 2011 Zekrom-Ex Battle Strength Deck Japanese Eevee #10
 `eevee-japanese-zekrom-ex-battle-strength-deck-10` · checked 2026-12-21 · https://alt.xyz/itm/90196d2c-b716-46e3-af38-170a26422ba7/sold, https://alt.xyz/itm/558dbb53-e9b8-4758-a8ff-5ac868e17fd7/sold
@@ -81434,6 +82450,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2026-10-25 at $399
 
+## 2012 Pokémon Black and White Black Star Promo Spanish World Championship Tropical Beach #BW50
+`tropical-beach-star-spanish-promo-world-championships-bw50` · checked 2026-12-27 · https://alt.xyz/itm/ee90e3ef-63eb-4766-95ae-4ae6795c759d/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-08 at $117
+
+## 2012 Pokémon Black and White Black Star Promos World Championship Finalist Tropical Beach #BW50
+`tropical-beach-star-promo-world-championships-bw50` · checked 2026-12-27 · https://alt.xyz/itm/ec61805f-be74-4a6f-a20d-84725e8595c6/sold, https://alt.xyz/itm/101f376d-7e18-42b9-9809-eb09896ca27c/sold, https://alt.xyz/itm/4208cabb-15df-42b4-ab97-5c593453fc14/sold
+
+- **CGC 9**: 1 sale, newest 2026-11-08 at $55,200
+- **CGC 8.5**: 4 sales, newest 2026-12-20 at $12,200
+- **CGC 8**: 5 sales, newest 2026-12-19 at $3,083
+- **CGC 4.5**: 1 sale, newest 2026-11-01 at $660
+
 ## 2012 Pokémon Black and White Boundaries Crossed Celebi Ex #9
 `celebi-ex-boundaries-crossed-9` · checked 2026-12-21 · https://alt.xyz/itm/4273ccba-2110-47b4-906d-4276af707191/sold, https://alt.xyz/itm/c14e606c-0b55-4511-b2b0-a185c9c56d5b/sold
 
@@ -81984,6 +83013,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 4 sales, newest 2026-05-23 at $25
 - **CGC 7.5**: 4 sales, newest 2025-11-21 at $19
 - **CGC Authentic**: 6 sales, newest 2026-12-06 at $49
+
+## 2012 Pokémon Black and White Dark Explorers Crosshatch National Championships Holo Espeon #48
+`espeon-dark-explorers-national-championships-holo-48` · checked 2026-12-27 · https://alt.xyz/itm/68f0413a-bf08-40c3-8ffc-b9d04723a866/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $10,008
 
 ## 2012 Pokémon Black and White Dark Explorers Crosshatch Spring Regional Championships Holo Umbreon #60
 `umbreon-dark-explorers-crosshatch-spring-regional-championships-holo-60` · checked 2026-12-21 · https://alt.xyz/itm/70193a7f-abc4-4ce6-88ca-ac821bb9b261/sold, https://alt.xyz/itm/bf2d70a7-4b95-47c7-bcda-7fc4d4cdaab7/sold
@@ -82612,6 +83646,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 5 sales, newest 2026-12-02 at $347
 - **CGC 9.5**: 1 sale, newest 2026-10-25 at $930
 - **CGC 9**: 1 sale, newest 2026-12-06 at $372
+
+## 2012 Pokémon Black and White Dragon Vault Crosshatch 2013 Spring Regional Championships Salamence #8
+`salamence-dragon-vault-regional-championships-8` · checked 2026-12-27 · https://alt.xyz/itm/974e4b60-1d1c-424a-bca3-6f1e7db8b678/sold, https://alt.xyz/itm/d8de273a-7419-484d-b5bf-36a3760b752b/sold
+
+- **PSA 8**: 1 sale, newest 2026-09-30 at $125
+- **CGC 9**: 1 sale, newest 2026-10-27 at $195
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Dragonair #4
 `dragonair-dragon-vault-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/bd7b10f4-cb81-4ac3-ba4d-6cad04e671e4/sold, https://alt.xyz/itm/8ee753e8-0069-458e-b353-a6169b549927/sold
@@ -84309,6 +85349,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-13 at $76
 
 ## 2012 Pokémon City Championships Staff Salamence P #8
+`salamence-p-city-championships-staff-8-2012` · checked 2026-12-27 · https://alt.xyz/itm/8af81ea6-c4a0-45e6-9e2d-4112f3fe8cfb/sold
+
+- **BGS 9**: 1 sale, newest 2026-10-05 at $525
+
+## 2012 Pokémon City Championships Staff Salamence P #8
 `salamence-p-city-championships-staff-8` · checked 2026-12-27 · https://alt.xyz/itm/8af81ea6-c4a0-45e6-9e2d-4112f3fe8cfb/sold
 
 - **BGS 9**: 1 sale, newest 2026-10-05 at $525
@@ -85903,6 +86948,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2025-10-04 at $19
 - **CGC 10**: 2 sales, newest 2026-05-31 at $37
 
+## 2012 Pokémon World Championships Promo C.M.T. Celebi #92
+`celebi-world-championships-promo-92-2012` · checked 2026-12-27 · https://alt.xyz/itm/1d8ebdb1-78a1-4595-bb2a-084230c21180/sold
+
+- **PSA 1**: 1 sale, newest 2026-10-25 at $218
+
 ## 2012 Pokémon World Championships Promo Pesadelo Prism Darkrai Ex #63
 `darkrai-ex-world-championships-promo-63` · checked 2026-12-21 · https://alt.xyz/itm/2238b176-6532-417b-8436-35d6e9f4fe05/sold, https://alt.xyz/itm/09a00d47-5bf2-47c6-b9a2-84f068bd9a1a/sold
 
@@ -85911,6 +86961,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-01 at $70
 - **PSA 6**: 4 sales, newest 2026-10-07 at $31
 - **PSA 5**: 2 sales, newest 2026-05-11 at $16
+
+## 2012 Pokémon World Championships Promo Punch Cancelled No. 3 Trainer
+`no-3-trainer-world-championships-promo-2012` · checked 2026-12-27 · https://alt.xyz/itm/f8fa5c1b-b9b1-4902-ba83-348077d5d73b/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-10-29 at $17,537
+
+## 2012 Pokémon World Championships Promo Terraki-Mewtwo Mewtwo Ex #54
+`mewtwo-ex-world-championships-promo-54-2012` · checked 2026-12-27 · https://alt.xyz/itm/9ff2e9ba-11f9-4aa5-9f68-34372ba3465c/sold, https://alt.xyz/itm/7bd200fb-7874-4ed7-8b70-b090281c7ed5/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-01 at $63
 
 ## 2012 Pokémon World Championships Promo World Championships Staff Tropical Beach #BW50
 `tropical-beach-world-championships-promo-staff-bw50` · checked 2026-12-21 · https://alt.xyz/itm/cd5c9145-f2f8-4f4d-92de-13958399d883/sold, https://alt.xyz/itm/dc988c22-7b2d-4ba2-b9e7-00d14e4d5cd2/sold
@@ -85941,6 +87001,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 2 sales, newest 2026-11-29 at $25
 - **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $492
 - **PSA 8.5**: 1 sale, newest 2026-07-23 at $44
+
+## 2012 World Champ. Decks English Cmt Deck Mewtwo Ex #54
+`mewtwo-ex-world-champ-decks-54` · checked 2026-12-27 · https://alt.xyz/itm/0d48207e-a99f-4b19-8c9c-56884c3c6962/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $120
 
 ## 2013 Black & White Promos Japanese April 2013 Genesect Original Card Campaign Genesect #219
 `genesect-japanese-promo-219` · checked 2026-12-21 · https://alt.xyz/itm/af0ae09f-44a5-49ca-8401-2289e685eb5e/sold, https://alt.xyz/itm/5b905c3d-147d-4974-bb2b-59d9ee483c9b/sold
@@ -86140,6 +87205,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-09-02 at $11
 - **CGC Authentic**: 1 sale, newest 2026-09-20 at $14
 - **PSA 8.5**: 3 sales, newest 2025-04-13 at $21
+
+## 2013 Black Star Promos - Black & White Italian World Championships Champions Festival #BW95
+`champions-festival-star-promo-italian-bw95` · checked 2026-12-27 · https://alt.xyz/itm/09b55100-2a61-473d-a021-79a7cac19ba6/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $462
 
 ## 2013 Blastoise + Kyurem-Ex Deck Japanese Wartortle #2
 `wartortle-japanese-blastoise-kyurem-ex-deck-2` · checked 2026-12-21 · https://alt.xyz/itm/d7f9c509-56ad-41f9-8d32-758a23bbfeae/sold, https://alt.xyz/itm/6049c54c-72c2-4d09-8903-be2cdd81101e/sold
@@ -86363,6 +87433,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $134
 - **CGC Pristine 10**: 1 sale, newest 2026-04-28 at $1,300
 
+## 2013 Plasma Blast English Crosshatch Holo (Cross. Holo) Natl. Champs. Tropius #5
+`tropius-plasma-blast-national-championships-holo-5` · checked 2026-12-27 · https://alt.xyz/itm/8253c5a2-1671-4e04-b9f9-c68673a928ba/sold
+
+- **CGC 8**: 1 sale, newest 2026-12-06 at $52
+
 ## 2013 Plasma Blast English Holo Salamence #64
 `salamence-plasma-blast-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/489c669b-9f3e-4766-a479-eafec8c0784c/sold, https://alt.xyz/itm/8225a247-b671-49ae-a524-9cc6ed8d5d0a/sold
 
@@ -86546,6 +87621,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-05-12 at $150
 - **CGC 8.5**: 3 sales, newest 2026-04-26 at $31
 - **Factory Sealed**: 16 sales, newest 2026-12-19 at $47
+
+## 2013 Pokémon Black & White Plasma Freeze Euro Spring Regional Championships Leafeon #11
+`leafeon-plasma-freeze-spring-regional-championships-11` · checked 2026-12-27 · https://alt.xyz/itm/578b357e-3683-409e-a29f-56d28a665f98/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-11 at $800
+- **PSA 5**: 1 sale, newest 2026-12-01 at $150
 
 ## 2013 Pokémon Black & White Plasma Freeze Jolteon #34
 `jolteon-plasma-freeze-34` · checked 2026-12-21 · https://alt.xyz/itm/0bc38d71-44cd-4710-9a75-1497a757b5fb/sold, https://alt.xyz/itm/3d7c910b-4cdb-4cb5-a271-3bfafd6551e2/sold, https://alt.xyz/itm/fc6ed8d5-01e3-40cf-8c9f-7d18ad3d562f/sold
@@ -86743,6 +87824,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-06-28 at $17
 - **CGC 8**: 1 sale, newest 2026-06-15 at $14
 - **CGC Authentic**: 1 sale, newest 2026-09-20 at $210
+
+## 2013 Pokémon Black & White Promo Worlds 13-Finalist Champions Festival #BW95
+`champions-festival-promo-bw95` · checked 2026-12-27 · https://alt.xyz/itm/63be57b8-3d5b-4fde-89b6-e79544e84ecd/sold
+
+- **CGC 8**: 1 sale, newest 2026-12-11 at $3,050
 
 ## 2013 Pokémon Black and White Black Star Promo Deoxys Ex #BW82
 `deoxys-ex-star-promo-bw82` · checked 2026-12-21 · https://alt.xyz/itm/06c237d3-cc39-46ba-b140-b0c4faa4c682/sold, https://alt.xyz/itm/a6f89661-179a-4646-b499-11652765c7dd/sold
@@ -91065,6 +92151,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 8.5**: 1 sale, newest 2026-12-01 at $30,000
 
+## 2013 Pokémon Promo World Championships No. 3 Trainer
+`no-3-trainer-promo-world-championships-2013` · checked 2026-12-27 · https://alt.xyz/itm/87871d1a-1335-49ea-bdde-550478769465/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-11-12 at $41,447
+
+## 2013 Pokémon World Championships Promo Anguille Sous Roche Rayquaza Ex #85
+`rayquaza-ex-world-championships-promo-85-2013` · checked 2026-12-27 · https://alt.xyz/itm/359858d5-9b39-41bb-b5e1-e4f85eaa4233/sold
+
+- **PSA 7**: 1 sale, newest 2026-12-23 at $110
+
+## 2013 Pokémon World Championships Promo Anguille Sous Roche Tropical Beach #BW50
+`tropical-beach-world-championships-promo-bw50-2013` · checked 2026-12-27 · https://alt.xyz/itm/b6fc8265-acbe-4493-92f7-8acdf0459899/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-01 at $200
+
 ## 2013 Pokémon XY Collection Y Japanese 1st Edition Blastoise Ex #14
 `blastoise-ex-japanese-collection-1st-edition-14` · checked 2026-12-21 · https://alt.xyz/itm/0bb6ebb1-af43-4504-93f8-a296bd5bc6d6/sold, https://alt.xyz/itm/fa110e8f-d89a-4434-8702-720e15f694fc/sold
 
@@ -91459,12 +92560,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-07-20 at $1,100
 - **CGC 9**: 2 sales, newest 2026-12-06 at $250
 
+## 2014 Black Star Promos - XY French World Championships Champions Festival #XY27
+`champions-festival-star-promo-french-xy27` · checked 2026-12-27 · https://alt.xyz/itm/34e02640-3607-420c-8e2d-d7cd9579d048/sold
+
+- **CGC 8**: 1 sale, newest 2026-12-11 at $335
+
+## 2014 Black Star Promos - XY German World Championships Champions Festival #XY27
+`champions-festival-star-promo-german-xy27` · checked 2026-12-27 · https://alt.xyz/itm/93077bc3-44ab-4489-9abe-3c0d800d8e34/sold
+
+- **CGC 7.5**: 1 sale, newest 2026-12-11 at $76
+
 ## 2014 Black Star Promos - XY Russian Charizard Ex #XY28
 `charizard-ex-star-promo-xy28` · checked 2026-12-22 · https://alt.xyz/itm/b0d97fa8-1a6b-4968-9d88-e2580e8ea28f/sold, https://alt.xyz/itm/348c00ae-0832-4968-b2fe-482d652b7e36/sold
 
 - **CGC 8**: 1 sale, newest 2026-10-13 at $151
 - **CGC 5**: 1 sale, newest 2026-12-13 at $62
 - **CGC 7.5**: 1 sale, newest 2026-05-14 at $50
+
+## 2014 Furious Fists English Crosshatch Holo (Cross. Holo) State/Province/Territory Championships Combusken #13
+`combusken-furious-fists-state-championships-holo-13` · checked 2026-12-27 · https://alt.xyz/itm/b82703c1-14f2-42be-91d4-6b7ff0bb5890/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-25 at $85
 
 ## 2014 Furious Fists English Holo Lucario #54
 `lucario-furious-fists-holo-54` · checked 2026-12-22 · https://alt.xyz/itm/7675bea8-8206-402d-9bc1-bf31b92a8256/sold, https://alt.xyz/itm/662f6431-6b2b-4330-a0b7-5ab91763f3ad/sold
@@ -92859,9 +93975,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-16 at $18
 
 ## 2014 Pokémon World Championship Staff Champions Festival #XY27
+`champions-festival-world-championship-staff-xy27-2014` · checked 2026-12-27 · https://alt.xyz/itm/6697a671-0273-42fb-9f5b-82106f703f50/sold
+
+- **BGS 9**: 1 sale, newest 2026-12-13 at $810
+
+## 2014 Pokémon World Championship Staff Champions Festival #XY27
 `champions-festival-world-championship-staff-xy27` · checked 2026-12-27 · https://alt.xyz/itm/6697a671-0273-42fb-9f5b-82106f703f50/sold
 
 - **BGS 9**: 1 sale, newest 2026-12-13 at $810
+
+## 2014 Pokémon World Championships Deck Trevgor Mew Ex #NNO
+`mew-ex-world-championships-deck-trevgor-2014` · checked 2026-12-27 · https://alt.xyz/itm/1961b8bd-b25a-4041-b12c-78ee0476700a/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-25 at $261
+- **PSA 8**: 1 sale, newest 2026-12-08 at $200
+
+## 2014 Pokémon World Championships Promo Crazy Punch Keldeo Ex #45
+`keldeo-ex-world-championships-promo-45-2014` · checked 2026-12-27 · https://alt.xyz/itm/fb4ed433-519e-439b-b411-be71682d22c4/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-01 at $101
 
 ## 2014 Pokémon World Championships Promo Plasma Power Deoxys Ex #53
 `deoxys-ex-world-championships-promo-53` · checked 2026-12-22 · https://alt.xyz/itm/8c458890-b9eb-4f57-bf80-beddfbcd270e/sold, https://alt.xyz/itm/ee746d3f-1f0e-431d-886e-be13f9978834/sold
@@ -92887,6 +94019,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2024-02-02 at $14
 - **CGC 3.5**: 1 sale, newest 2026-08-24 at $8
 - **CGC Authentic**: 1 sale, newest 2026-08-30 at $19
+
+## 2014 Pokémon World Championships Promo Plasma Power Thundurus Ex #38
+`thundurus-ex-world-championships-promo-38-2014` · checked 2026-12-27 · https://alt.xyz/itm/0db2d55e-e4f0-4dd7-8344-092b2ae2459e/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-01 at $103
+
+## 2014 Pokémon World Championships Promo Wrld.Chmp-Crazy Punch Suicune #20
+`suicune-world-championships-promo-20-2014` · checked 2026-12-27 · https://alt.xyz/itm/8927cfdd-76de-4c8c-a269-a43fc9d3e69f/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-01 at $104
 
 ## 2014 Pokémon World Championships Punch Cancelled No. 1 Trainer
 `no-1-trainer-world-championships-punch-cancelled-2014` · checked 2026-12-27 · https://alt.xyz/itm/77bf6fa6-c3bc-4d58-a6fa-24e20ea04c47/sold
@@ -93345,6 +94487,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-22 at $13
 - **PSA 8.5**: 4 sales, newest 2026-10-08 at $95
 
+## 2014 Pokémon XY Black Star Promo Italian Worlds 14 Champions Festival #XY27
+`champions-festival-star-italian-promo-xy27` · checked 2026-12-27 · https://alt.xyz/itm/39a6dbd2-fd57-499d-bb72-8e16ea2108a5/sold
+
+- **CGC 4.5**: 1 sale, newest 2026-12-11 at $71
+
 ## 2014 Pokémon XY Black Star Promo Palkia #XY75
 `palkia-star-promo-xy75` · checked 2026-12-21 · https://alt.xyz/itm/714e1711-1d5f-4c17-9af3-4d7031add1fc/sold, https://alt.xyz/itm/249f4109-fe36-4754-8e9d-bd7c4569b86a/sold
 
@@ -93586,6 +94733,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-19 at $180
 - **PSA 7**: 1 sale, newest 2025-03-01 at $24
 - **PSA 6**: 1 sale, newest 2026-02-22 at $13
+
+## 2014 Pokémon XY Crosshatch-2014 Winter Regional Championships Doublade #84
+`doublade-winter-regional-championships-84` · checked 2026-12-27 · https://alt.xyz/itm/1a3c6efb-b229-4f84-b0bb-c78df783f910/sold
+
+- **CGC 10**: 1 sale, newest 2026-12-23 at $59
 
 ## 2014 Pokémon XY Flashfire Charizard Ex #11
 `charizard-ex-flashfire-11` · checked 2026-12-22 · https://alt.xyz/itm/e5218c4c-efd7-4340-bef9-93fdbbd9b1da/sold, https://alt.xyz/itm/03dd0386-aa17-46fa-ab1b-5770422b8875/sold
@@ -96266,6 +97418,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-04-12 at $22
 - **CGC 9**: 1 sale, newest 2025-06-08 at $19
 
+## 2014 World Championship Decks English Trevgor Trent Orndorff Mew Ex #46
+`mew-ex-world-championship-decks-46-2014` · checked 2026-12-27 · https://alt.xyz/itm/3f299f0e-eab7-40af-927f-3d2d802cf48e/sold
+
+- **CGC 7**: 1 sale, newest 2026-12-08 at $60
+
 ## 2014 XY & XY Break Promo Japanese Battle Festa 2014 Gengar Spirit Link #55
 `gengar-spirit-link-japanese-break-promo-55` · checked 2026-12-22 · https://alt.xyz/itm/e6bb6b00-3815-4008-8bc4-4268e02a71c7/sold, https://alt.xyz/itm/c8ae4161-9203-44a6-80f0-825ed41b0402/sold
 
@@ -97197,6 +98354,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-01 at $100
 - **PSA 2**: 1 sale, newest 2026-11-19 at $16
 - **PSA 1**: 2 sales, newest 2026-11-08 at $26
+
+## 2015 Pokémon Black Star Promo French '15 World Championships Champions Festival #XY91
+`champions-festival-star-french-promo-xy91` · checked 2026-12-27 · https://alt.xyz/itm/6022a99c-1c69-442a-962b-c11ac7e4d31a/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-06 at $280
 
 ## 2015 Pokémon Black Star Promo Hoenn Power Tin Blaziken Ex #XY54
 `blaziken-ex-star-promo-xy54` · checked 2026-12-22 · https://alt.xyz/itm/c53f2b03-c60e-4225-9676-e1530716eaf5/sold, https://alt.xyz/itm/0228e23f-5e68-4b05-bd68-b30464c66a17/sold
@@ -98913,6 +100075,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 3 sales, newest 2026-12-11 at $255
 - **BGS 9**: 3 sales, newest 2025-03-02 at $103
 - **CGC 7.5**: 2 sales, newest 2024-04-04 at $103
+
+## 2015 Pokémon World Championships Promo Honorstoise Wailord Ex #38
+`wailord-ex-world-championships-promo-38-2015` · checked 2026-12-27 · https://alt.xyz/itm/fb0531cf-777a-4e4b-9cf9-193f5ed8273f/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-06 at $350
 
 ## 2015 Pokémon XY 6 Emerald Break Japanese 1st Edition Latios Ex #82
 `latios-ex-japanese-6-emerald-break-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/d82caf02-13d4-4425-89ac-c13ebdacd4e9/sold, https://alt.xyz/itm/a9f19f5c-3f15-47c3-b5ca-e9ede6552b45/sold
@@ -106325,6 +107492,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-21 at $355
 - **PSA 6**: 2 sales, newest 2026-03-16 at $175
 
+## 2016 Pokémon Insert Cards Welcome Kit Congratulations! Welcome To the Pokémon World Championships 2016
+`congratulations-welcome-to-the-pokemon-world-championships-2016-insert-cards` · checked 2026-12-27 · https://alt.xyz/itm/0603412b-63dc-4dfe-a0fa-23da10d01863/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-09 at $108
+
 ## 2016 Pokémon Japanese Premium Champion Pack Cubone #68
 `cubone-japanese-68` · checked 2026-12-23 · https://alt.xyz/itm/9b240a3b-cacd-4b83-afe8-606f1b347bf6/sold, https://alt.xyz/itm/78384bc1-c393-49e2-873c-a1b3779c4423/sold
 
@@ -107693,6 +108865,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-07-06 at $13
 - **CGC 7.5**: 1 sale, newest 2025-07-06 at $10
 
+## 2016 Pokémon World Championships Promo Black Dragon Trubbish #56
+`trubbish-world-championships-promo-56-2016` · checked 2026-12-27 · https://alt.xyz/itm/70fe6b21-bd51-423a-a6a9-3e457a72b683/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $384
+
+## 2016 Pokémon World Championships Promo Magical Symphony Shaymin Ex #77
+`shaymin-ex-world-championships-promo-77-2016` · checked 2026-12-27 · https://alt.xyz/itm/a18b3040-b22b-4963-b73c-a062b5c5f0fd/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-07 at $247
+
+## 2016 Pokémon World Championships Promo Ninja Blitz Greninja #40
+`greninja-world-championships-promo-40-2016` · checked 2026-12-27 · https://alt.xyz/itm/04f03aa1-214c-4fca-8ad9-0748708832ad/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $200
+
 ## 2016 Pokémon World Championships Promo Ninja Blitz Greninja Break #41
 `greninja-break-world-championships-promo-41` · checked 2026-12-23 · https://alt.xyz/itm/95d032ce-d1ae-41c3-b4e6-f5cada15d9a8/sold, https://alt.xyz/itm/d1613e01-217d-4182-a479-82d871c62ba2/sold
 
@@ -107700,6 +108887,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-25 at $130
 - **PSA 8**: 1 sale, newest 2024-10-02 at $4
 - **CGC 10**: 1 sale, newest 2026-11-05 at $250
+
+## 2016 Pokémon World Championships Quarter-Finalist Champions Festival #XY176
+`champions-festival-world-championships-quarter-finalist-xy176-2016` · checked 2026-12-27 · https://alt.xyz/itm/30bb23e5-c46d-4b04-8456-9c706d08c4d1/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $1,650
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Blastoise Spirit Link #080
 `blastoise-spirit-link-japanese-20th-anniversary-collection-1st-edition-80` · checked 2026-12-24 · https://alt.xyz/itm/43c55b37-ed48-440d-a746-3bd6703b0e7f/sold, https://alt.xyz/itm/c6f4159a-190f-4c8d-bfc2-e646b396c992/sold
@@ -116044,6 +117236,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2025-05-06 at $15
 - **CGC 9**: 1 sale, newest 2026-06-21 at $22
 
+## 2016 World Championship Decks English Black Dragon Shuntu Sadahiro Shaymin Ex #77
+`shaymin-ex-world-championship-decks-77-2016` · checked 2026-12-27 · https://alt.xyz/itm/904bced5-8602-45a9-bf2f-53ecc671c8fa/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-03 at $149
+
 ## 2016 XY & XY Break Promo Japanese Corocoro Ichiban! February 2016 Suicune #205
 `suicune-japanese-break-promo-205` · checked 2026-12-23 · https://alt.xyz/itm/f918aa0e-c619-4a91-880c-76313f065ed7/sold, https://alt.xyz/itm/ce5dad47-a485-4cb6-ac07-e4a49bcff4a6/sold
 
@@ -117509,6 +118706,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $14
 - **PSA 8**: 1 sale, newest 2026-06-22 at $19
 
+## 2017 Pokémon Insert Cards Welcome Kit Congratulations! Welcome To the Pokémon World Championships 2017
+`congratulations-welcome-to-the-pokemon-world-championships-2017-insert-cards` · checked 2026-12-27 · https://alt.xyz/itm/cab8a274-465a-4a45-b74b-e83c109730f1/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $130
+
 ## 2017 Pokémon Japanese Best of XY Rayquaza Ex #104
 `rayquaza-ex-japanese-104` · checked 2026-12-25 · https://alt.xyz/itm/e9c729dc-b9bb-4b53-b9bf-3904f72db34c/sold, https://alt.xyz/itm/215188f4-4503-47da-bdf9-df6695b85d9b/sold
 
@@ -118143,6 +119345,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-10-04 at $66
 - **PSA 9**: 8 sales, newest 2026-11-18 at $140
+
+## 2017 Pokémon Sun & Moon Pm Champs-N.A.-Top 8 Ultra Ball #135
+`ultra-ball-championships-135` · checked 2026-12-27 · https://alt.xyz/itm/f0466c7b-f0c1-4ac4-b11e-58f7c50c145c/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-25 at $108
 
 ## 2017 Pokémon Sun & Moon Sequin-General Mills Mini Packs Eevee #101
 `eevee-101` · checked 2026-12-24 · https://alt.xyz/itm/a9439e36-3ab9-49b8-bb07-77639b2c6517/sold, https://alt.xyz/itm/f361c960-775b-4b1c-bd64-5c2bb5262248/sold, https://alt.xyz/itm/a27abeff-466d-4fa1-b499-f7bbbbd2a395/sold, https://alt.xyz/itm/1c35f8a4-2f8e-4ebb-bf5e-eda948d3fb51/sold
@@ -123191,6 +124398,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-10-18 at $15
 - **CGC Pristine 10**: 15 sales, newest 2026-10-28 at $75
 
+## 2017 Pokémon World Championships Promo Ice Path Ftw Alolan Vulpix #21
+`alolan-vulpix-world-championships-promo-21-2017` · checked 2026-12-27 · https://alt.xyz/itm/b513e570-d8cb-43a5-a7de-d4f99e8c8d1f/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $132
+
+## 2017 Pokémon World Championships Promo Ice Path Ftw Giratina #XY184
+`giratina-world-championships-promo-xy184-2017` · checked 2026-12-27 · https://alt.xyz/itm/fb31a15b-1b6a-4358-8f1b-e796983b65dc/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-06 at $587
+
+## 2017 Pokémon World Championships Promo Ice Path Ftw Tapu Lele Gx #60
+`tapu-lele-gx-world-championships-promo-60-2017` · checked 2026-12-27 · https://alt.xyz/itm/1e5bfc4d-8db4-470a-b34b-c3f873eac318/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-20 at $61
+
+## 2017 Pokémon World Championships Promo Infinite Force Gardevoir Gx #93
+`gardevoir-gx-world-championships-promo-93-2017` · checked 2026-12-27 · https://alt.xyz/itm/9b5df0c8-76fa-4b20-8a61-39b36486d959/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-04 at $56
+
+## 2017 Pokémon World Championships Promo Samurai Sniper N #105
+`n-world-championships-promo-105-2017` · checked 2026-12-27 · https://alt.xyz/itm/d7666449-de3a-4198-80b4-7ab7d2f173d3/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $211
+
 ## 2017 Pokémon XY Ancient Origins Promo Premium Trainer's XY Collection Alternate Art Hex Maniac #75a
 `hex-maniac-ancient-origins-premium-trainers-collection-promo-75` · checked 2026-12-24 · https://alt.xyz/itm/3043a0be-6a5c-4a31-b333-042cd878613f/sold, https://alt.xyz/itm/4cb04845-c9e0-4ac6-9539-84be7b839094/sold
 
@@ -125622,6 +126854,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-15 at $14
 - **PSA 6**: 1 sale, newest 2024-01-29 at $16
 
+## 2018 Pokémon Sun & Moon Ultra Prism 2019 Yellow A Alternate Art Regional Championships Cynthia #119a
+`cynthia-ultra-prism-regional-championships-119` · checked 2026-12-27 · https://alt.xyz/itm/074cff30-9fb9-4a73-bc4f-86e304d555b5/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-12-08 at $100
+
 ## 2018 Pokémon Sun & Moon Ultra Prism 2019 Yellow A Alternate Art Regional Championships Staff Lillie-Reverse Foil #125a
 `lillie-reverse-foil-ultra-prism-staff-reverse-holo-125` · checked 2026-12-27 · https://alt.xyz/itm/8b834479-bc77-485f-8908-675fcd967446/sold
 
@@ -125770,6 +127007,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-04 at $17
 - **Factory Sealed**: 1 sale, newest 2026-12-14 at $60
 - **TAG 7.5**: 1 sale, newest 2026-08-20 at $16
+
+## 2018 Pokémon Sun and Moon Black Star Promos Spanish World Championship Champions Festival #SM148
+`champions-festival-star-spanish-promo-sm148` · checked 2026-12-27 · https://alt.xyz/itm/73be0d3d-2366-42dc-a0c2-d6118b849027/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-09 at $115
 
 ## 2018 Pokémon Sun and Moon Celestial Storm Articuno Gx #31
 `articuno-gx-celestial-storm-31` · checked 2026-12-25 · https://alt.xyz/itm/c9a52ac4-4481-4602-adc7-0e5ab23780a2/sold, https://alt.xyz/itm/1197505c-ce3d-44f2-bc22-f84b788576bb/sold
@@ -130605,6 +131847,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-05-31 at $8
 - **CGC Pristine 10**: 15 sales, newest 2026-10-05 at $95
 
+## 2018 Pokémon World Championship Promo Buzzroc Lycanroc Gx #74
+`lycanroc-gx-world-championship-promo-74-2018` · checked 2026-12-27 · https://alt.xyz/itm/248e66e1-5a56-49cd-8b8b-a328df5f9325/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $199
+
 ## 2018 Pokémon World Championship Promo Dragones Y Sombras Rayquaza Gx #109
 `rayquaza-gx-world-championship-promo-109` · checked 2026-12-25 · https://alt.xyz/itm/1551d6f8-79e4-4ffa-8219-a4720a1c69db/sold, https://alt.xyz/itm/2d6b3e83-2f10-4789-a012-fb8c081cf1ea/sold
 
@@ -130616,6 +131863,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2025-11-08 at $55
 - **CGC 6.5**: 1 sale, newest 2026-01-16 at $7
 - **CGC 7.5**: 2 sales, newest 2026-10-05 at $41
+
+## 2018 Pokémon World Championship Promo Garbanette Banette Gx #66
+`banette-gx-world-championship-promo-66-2018` · checked 2026-12-27 · https://alt.xyz/itm/29332393-c1c6-44f5-975b-84e9dc09ceb9/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $302
 
 ## 2018 Pokémon World Championships Champions Festival #SM148
 `champions-festival-world-championships-sm148` · checked 2026-12-25 · https://alt.xyz/itm/749a0a60-a87b-497b-bbd6-5badf5091775/sold, https://alt.xyz/itm/eb368a74-ae42-4b84-9ee5-18d7b7bf23c1/sold
@@ -131341,6 +132593,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-02-23 at $14
 - **CGC 6.5**: 2 sales, newest 2026-11-09 at $30
 
+## 2019 Black Star Promos - Sun & Moon French World Championships Champions Festival #SM231
+`champions-festival-star-promo-french-sm231` · checked 2026-12-27 · https://alt.xyz/itm/67473297-d24b-4156-815e-14940b8d680a/sold
+
+- **CGC 10**: 2 sales, newest 2026-10-18 at $150
+
+## 2019 Black Star Promos - Sun & Moon German World Championships Champions Festival #SM231
+`champions-festival-star-promo-german-sm231` · checked 2026-12-27 · https://alt.xyz/itm/6192f5aa-2926-4084-b231-cb4fd5dc3326/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-18 at $110
+- **CGC 9**: 1 sale, newest 2026-10-11 at $65
+
+## 2019 Black Star Promos - Sun & Moon Italian World Championships Champions Festival #SM231
+`champions-festival-star-promo-italian-sm231` · checked 2026-12-27 · https://alt.xyz/itm/3e739307-67f8-46df-89a0-40ee9e78687a/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-26 at $126
+- **PSA 8**: 1 sale, newest 2026-10-16 at $71
+
 ## 2019 Black Star Promos - Sun & Moon Spanish Team Up Prerelease Staff Charizard #SM158
 `charizard-star-promo-staff-prerelease-spanish-sm158` · checked 2026-12-27 · https://alt.xyz/itm/e72dff6c-30ff-49b9-839f-6259a3981599/sold
 
@@ -131734,6 +133003,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-12-06 at $5,525
 
+## 2019 Pokémon 2019 World Championships Deck: Fire Box Vulpix #15
+`vulpix-2019-world-championships-deck-fire-box-15` · checked 2026-12-27 · https://alt.xyz/itm/1a63c457-4762-4fef-b5bb-a2a20a720915/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-07 at $315
+
+## 2019 Pokémon 2019 World Championships Deck: Mind Blown Dedenne Gx #57
+`dedenne-gx-2019-world-championships-deck-mind-blown-57` · checked 2026-12-27 · https://alt.xyz/itm/d43f28f4-822d-43a2-b194-617f2a627cf5/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-07 at $120
+
 ## 2019 Pokémon 2019 World Championships Deck: Mind Blown Heatran Gx #25
 `heatran-gx-2019-world-championships-deck-mind-blown-25` · checked 2026-12-25 · https://alt.xyz/itm/2055973b-d750-4fe7-9782-97341e8a43f5/sold, https://alt.xyz/itm/5042b2d9-8ab8-417a-a72b-a21a8407dac6/sold
 
@@ -131745,11 +133024,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $179
 - **PSA 9**: 1 sale, newest 2026-10-13 at $75
 
+## 2019 Pokémon 2019 World Championships Deck: Mind Blown Naganadel #108
+`naganadel-2019-world-championships-deck-mind-blown-108` · checked 2026-12-27 · https://alt.xyz/itm/ff05b7fa-70da-4061-9b43-49a4527d4f99/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-14 at $190
+
 ## 2019 Pokémon 2019 World Championships Deck: Mind Blown Naganadel Gx #160
 `naganadel-gx-2019-world-championships-deck-mind-blown-160` · checked 2026-12-26 · https://alt.xyz/itm/8cf7ddf0-efbb-4365-b1f9-1d22e13d661e/sold, https://alt.xyz/itm/61a00370-208e-4dff-9751-f3e3e7ec20e8/sold
 
 - **PSA 10**: 6 sales, newest 2026-12-05 at $175
 - **PSA 8**: 1 sale, newest 2026-11-01 at $18
+
+## 2019 Pokémon 2019 World Championships Deck: Mind Blown Poipole #55
+`poipole-2019-world-championships-deck-mind-blown-55` · checked 2026-12-27 · https://alt.xyz/itm/adad87cc-019b-4ff5-be1c-deb8040704a9/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-11 at $50
+
+## 2019 Pokémon 2019 World Championships Deck: Perfection Dedenne Gx #57
+`dedenne-gx-2019-world-championships-deck-perfection-57` · checked 2026-12-27 · https://alt.xyz/itm/ee5bffc7-5815-452a-81fb-6af384d71781/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-23 at $125
 
 ## 2019 Pokémon 2019 World Championships Deck: Perfection Reshiram Charizard Gx #20
 `reshiram-charizard-gx-2019-world-championships-deck-perfection-20` · checked 2026-12-25 · https://alt.xyz/itm/05ca3136-3536-4def-93a7-f133d42cd4dc/sold, https://alt.xyz/itm/da23f786-e1c7-450c-bd49-a024f3653bf1/sold
@@ -133691,6 +134985,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `fa-dedenne-gx-unbroken-bonds-195` · checked 2026-12-25 · https://alt.xyz/itm/1f5b1a70-6810-42bb-85b7-559cd065ced3/sold, https://alt.xyz/itm/5f4793b1-d396-4eb6-b63d-45f66692ccdf/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-29 at $162
+
+## 2019 Pokémon Sun & Moon Unbroken Bonds Yellow A Alternate Art Regional Championships Welder #189a
+`welder-unbroken-bonds-regional-championships-189` · checked 2026-12-27 · https://alt.xyz/itm/6e3667eb-69b1-4b40-8efb-77dffc191df4/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-08 at $50
 
 ## 2019 Pokémon Sun & Moon Unbroken Bonds Yellow A Alternate Art Regional Championships-Staff Welder-Reverse Foil #189a
 `welder-reverse-foil-unbroken-bonds-staff-reverse-holo-189` · checked 2026-12-27 · https://alt.xyz/itm/309982a6-9222-4e2a-9886-7844be5d1908/sold
@@ -144065,6 +145364,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 7 sales, newest 2024-09-25 at $165
 - **SGC 9.5**: 1 sale, newest 2023-10-16 at $150
 
+## 2019 Pokémon Sun and Moon World Championships Black Star Promo Portuguese Champions Festival #SM231
+`champions-festival-world-championships-star-portuguese-promo-sm231-2019` · checked 2026-12-27 · https://alt.xyz/itm/9a1a87c5-f138-4df9-b31f-571e284e000d/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-27 at $115
+- **CGC 10**: 1 sale, newest 2026-10-18 at $77
+
+## 2019 Pokémon Sun and Moon World Championships Black Star Promos Spanish Champions Festival #SM231
+`champions-festival-world-championships-star-spanish-promo-sm231-2019` · checked 2026-12-27 · https://alt.xyz/itm/ad3697ac-d812-4057-9aec-f63967a44c30/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-27 at $135
+- **CGC 10**: 1 sale, newest 2026-10-18 at $89
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $115
+- **BGS 8.5**: 1 sale, newest 2026-10-07 at $85
+
+## 2019 Pokémon Sun and Moon World Championships Participation Card World Championship #019
+`world-championship-participation-card-19-2019` · checked 2026-12-27 · https://alt.xyz/itm/1672704e-ea64-4f84-9e0c-d346107b95b2/sold
+
+- **BGS 10**: 1 sale, newest 2026-10-20 at $1,150
+
 ## 2019 Pokémon Sword & Shield Sword Japanese Sword Gengar #25
 `gengar-japanese-sword-shield-sword-25` · checked 2026-12-26 · https://alt.xyz/itm/a240c124-2d92-4e9d-867d-6be7d99b436d/sold, https://alt.xyz/itm/398e2672-45b1-4170-95ae-b225bcadfa90/sold
 
@@ -144635,10 +145953,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-05 at $801
 - **SGC 9**: 1 sale, newest 2026-04-12 at $115
 
+## 2019 Pokémon World Championships Decks Perfection Espeon & Deoxys Gx #SM240
+`espeon-deoxys-gx-world-championships-decks-perfection-sm240-2019` · checked 2026-12-27 · https://alt.xyz/itm/6c0fc690-14d8-447d-b3e0-5f81f48d32b6/sold
+
+- **BGS 9**: 1 sale, newest 2026-10-20 at $130
+
 ## 2019 Pokémon World Championships Decks Perfection Jirachi Gx #79
 `jirachi-gx-world-championships-decks-perfection-79` · checked 2026-12-24 · https://alt.xyz/itm/7eafdfc4-53dc-4364-a1e8-28c6ca1bd2da/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-04 at $1,125
+
+## 2019 Pokémon World Championships Decks Perfection Latios Gx #78
+`latios-gx-world-championships-decks-perfection-78-2019` · checked 2026-12-27 · https://alt.xyz/itm/74564b31-14ce-49c0-a593-55f561a162fe/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $450
 
 ## 2019 Pokémon World Championships Decks Perfection Mew Gx/Mewtwo
 `mew-gx-mewtwo-world-championships-decks-perfection` · checked 2026-12-25 · https://alt.xyz/itm/794fa406-2b37-4e03-9ec2-a6a649043c13/sold, https://alt.xyz/itm/9d26d646-37c4-4c65-b902-64902a00455d/sold
@@ -144662,6 +145990,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-20 at $300
 
 ## 2019 Pokémon World Championships Promo Perfection Jirachi Gx #79
+`jirachi-gx-world-championships-promo-79-2019` · checked 2026-12-27 · https://alt.xyz/itm/06be4cb9-78ae-476a-b383-166f3673ef7e/sold
+
+- **CGC 10**: 2 sales, newest 2026-11-04 at $60
+
+## 2019 Pokémon World Championships Promo Perfection Jirachi Gx #79
 `jirachi-gx-world-championships-promo-79` · checked 2026-12-26 · https://alt.xyz/itm/06be4cb9-78ae-476a-b383-166f3673ef7e/sold, https://alt.xyz/itm/0393d5ea-0c59-4005-8441-4b56f44f505a/sold
 
 - **PSA 10**: 1 sale, newest 2025-04-03 at $25
@@ -144670,6 +146003,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 9 sales, newest 2026-12-13 at $8
 - **CGC 8.5**: 2 sales, newest 2026-11-01 at $19
 - **CGC Pristine 10**: 5 sales, newest 2026-12-20 at $103
+
+## 2019 Pokémon World Championships Promo Perfection Mew Gx/Mewtwo #71
+`mew-gx-mewtwo-world-championships-promo-71-2019` · checked 2026-12-27 · https://alt.xyz/itm/835a907c-f225-4715-ab86-c6ce248936b4/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $492
 
 ## 2019 Pokémon World Championships Promo Pikarom Judge Pikachu/Zekrom Gx #33
 `pikachu-zekrom-gx-world-championships-promo-33` · checked 2026-12-25 · https://alt.xyz/itm/44b468ca-ed3d-4541-9b62-80a66cab8f56/sold, https://alt.xyz/itm/3ae127d3-025c-4a61-9957-f4359ccc64b2/sold
@@ -145504,6 +146842,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 9 sales, newest 2026-12-06 at $450
 - **CGC 8.5**: 1 sale, newest 2026-10-16 at $350
 
+## 2020 Pokémon Sword and Shield Champion's Path Secret Rare Holo Charizard V #079
+`charizard-v-sword-shield-champions-path-holo-79` · checked 2026-12-27 · https://alt.xyz/itm/c6e4002c-5d83-4248-8223-c88bc2c5cf23/sold
+
+- **BGS 9**: 1 sale, newest 2026-10-11 at $159
+
 ## 2020 Pokémon Sword and Shield Chinese Promos Gengar Vmax/(Team Inteleon Vmax Vs Team Gengar Vmax Competition Winner Prize June 13-August 14, 2022) #181SP
 `gengar-vmax-chinese-competition-winner-prize-promo-181` · checked 2026-12-27 · https://alt.xyz/itm/693b3f75-e6bc-45b2-8548-cdacedbbca6a/sold
 
@@ -145534,6 +146877,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `kangaskhan-swsh-star-promo-staff-prerelease-38` · checked 2026-12-27 · https://alt.xyz/itm/9c29a867-fb63-436d-afb6-81ccfad00d65/sold
 
 - **PSA 9**: 3 sales, newest 2026-12-15 at $160
+
+## 2020 Sword & Shield Promos Japanese 2019-20 Season Championship Point Reward Player's Ceremony #127
+`players-ceremony-japanese-sword-shield-promo-championships-127` · checked 2026-12-27 · https://alt.xyz/itm/5c47bb5e-567b-424a-b0c3-106686f10831/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-13 at $454
 
 ## 2020 Unnumbered Energy Cards English "Make-Ready" Test Print Psychic Energy
 `psychic-energy-unnumbered-cards-test-print-make-ready` · checked 2026-12-27 · https://alt.xyz/itm/a427aa80-1670-4c8f-8ed5-ab360db10d1f/sold
@@ -145622,6 +146970,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 14 sales, newest 2026-09-16 at $140
 - **SGC 9**: 4 sales, newest 2026-05-02 at $80
 - **SGC 9.5**: 5 sales, newest 2026-08-15 at $105
+
+## 2021 Pokémon Center X Bear Walker - Bilingual Skateboard Coa World Championships Pikachu
+`pikachu-center-bear-walker-bilingual-world-championships` · checked 2026-12-27 · https://alt.xyz/itm/64232746-0734-452f-a4fe-1bfc5e567eca/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-14 at $1,250
 
 ## 2021 Pokémon Chilling Reign Blaziken VMAX #201/198 Alternate Art
 `blaziken-vmax-chilling-reign-alt-art-201` · checked 2026-12-16 · https://alt.xyz/itm/96282d0e-0bf0-4445-9e5b-fcf56a4daec7/sold
@@ -146939,6 +148292,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-16 at $100
 - **CGC 9.5**: 1 sale, newest 2026-10-13 at $61
 
+## 2021 Pokémon XY Sword and Shield Japanese Promos Season Championship Point Reward Celebration Fanfare #254
+`celebration-fanfare-japanese-sword-shield-promo-championships-254` · checked 2026-12-27 · https://alt.xyz/itm/74341fa5-936e-4f73-8f38-feef93ca61eb/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-20 at $350
+- **PSA 9**: 3 sales, newest 2026-12-04 at $108
+- **PSA 8**: 1 sale, newest 2026-11-28 at $230
+- **CGC 9**: 1 sale, newest 2026-10-18 at $55
+
 ## 2021 Star Pokémon Sword and Shield Black Battle Styles Pre-Release Participation Promos Bronzong #SWSH091
 `bronzong-star-promo-swsh091` · checked 2026-12-27 · https://alt.xyz/itm/80ae4c7f-11a8-4adf-abe6-c4fccaa33e05/sold
 
@@ -146977,6 +148338,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 7**: 1 sale, newest 2026-10-17 at $77
 
+## 2022 Black Star Promos - Sword & Shield German World Championships Champions Festival #SWSH296
+`champions-festival-star-sword-shield-promo-german-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/e16a2038-24f4-4052-8443-28eaa5025a35/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-14 at $200
+- **PSA 9**: 1 sale, newest 2026-10-18 at $80
+- **CGC 9.5**: 1 sale, newest 2026-11-29 at $50
+- **CGC 9**: 1 sale, newest 2026-11-01 at $50
+
 ## 2022 Black Star Promos English Prerelease Holo Kirlia #SWSH271
 `kirlia-star-promo-prerelease-holo-swsh271` · checked 2026-12-27 · https://alt.xyz/itm/244d495e-0fb0-455e-8286-3896c9138be3/sold
 
@@ -146986,6 +148355,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `finneon-star-promo-staff-prerelease-holo-swsh240` · checked 2026-12-27 · https://alt.xyz/itm/60fb258c-23a8-4784-ac20-7a2f3e7a43d0/sold
 
 - **PSA 9**: 1 sale, newest 2026-11-01 at $137
+
+## 2022 Black Star Promos Spanish World Championships Champions Festival #SWSH296
+`champions-festival-star-promo-spanish-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/3c86fc84-2b3b-46a7-9d06-012f07fdc5db/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-25 at $120
+- **PSA 9**: 3 sales, newest 2026-11-12 at $75
+- **CGC 10**: 1 sale, newest 2026-11-01 at $59
 
 ## 2022 Brilliant Stars English Professor Program Staff Friends In Galar #140
 `friends-in-galar-brilliant-stars-staff-140` · checked 2026-12-27 · https://alt.xyz/itm/43d76590-a9ef-40eb-9d3d-f659fc62f15b/sold
@@ -147116,6 +148492,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-11-07 at $130
 - **SGC 8.5**: 3 sales, newest 2026-10-02 at $80
 - **SGC 9.5**: 3 sales, newest 2026-05-09 at $125
+
+## 2022 Pokémon Black Star Promos Italian World Championships 2022 Champions Festival #SWSH296
+`champions-festival-star-italian-promo-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/171eb1ec-21b0-4381-bc31-060290c141a3/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-13 at $60
 
 ## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
 `charizard-v-brilliant-stars-154` · checked 2026-12-16 · Fanatics Collect, Goldin, Heritage, eBay, https://alt.xyz/itm/5c6f32ee-7bc2-46ac-9d4e-ea0208134ef4/sold
@@ -148347,6 +149728,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-16 at $125
 - **CGC 10**: 1 sale, newest 2026-09-30 at $55
 
+## 2022 Pokémon Sword and Shield Black Star Promo French World Championships Champions Festival #SWSH296
+`champions-festival-sword-shield-star-french-promo-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/de9419ea-d048-4e5d-b674-c280994ec914/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-22 at $74
+- **CGC 9.5**: 1 sale, newest 2026-11-29 at $52
+
 ## 2022 Pokémon Sword and Shield Black Star Promo Holo Prerelease Bibarel #SWSH188
 `bibarel-sword-shield-star-promo-prerelease-holo-swsh188` · checked 2026-12-27 · https://alt.xyz/itm/0d914355-41af-45ae-ba60-01052d8aa784/sold
 
@@ -148356,6 +149743,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `comfey-sword-shield-star-lost-origin-promo-prerelease-holo-swsh242` · checked 2026-12-27 · https://alt.xyz/itm/55801177-47aa-431c-afc8-dc68c7fc3e44/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-13 at $399
+
+## 2022 Pokémon Sword and Shield Black Star Promo Portuguese '22 Worlds Champions Festival #SWSH296
+`champions-festival-sword-shield-star-portuguese-promo-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/0c8690f9-abdf-4520-8933-afc8d41ac59b/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-01 at $59
 
 ## 2022 Pokémon Sword and Shield Black Star Promo Prerelease Holo Gengar #241
 `gengar-sword-shield-star-promo-prerelease-holo-241` · checked 2026-12-27 · https://alt.xyz/itm/1f9f8edb-0cb5-4da5-96f5-8ae7a4a749ed/sold
@@ -148381,6 +149773,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-15 at $1,700
 - **PSA 9**: 1 sale, newest 2026-11-18 at $400
 
+## 2022 Pokémon Sword and Shield Black Star Promos World Championship 2022 Champions Festival #SWSH296
+`champions-festival-sword-shield-star-promo-swsh296` · checked 2026-12-27 · https://alt.xyz/itm/604a7b6a-2e22-46ca-be43-d263787a260e/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $435
+- **PSA 9**: 1 sale, newest 2026-11-17 at $330
+- **PSA 8**: 4 sales, newest 2026-11-20 at $149
+- **PSA 7**: 1 sale, newest 2026-10-13 at $125
+- **CGC 10**: 4 sales, newest 2026-12-21 at $213
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $150
+- **CGC 9**: 6 sales, newest 2026-12-20 at $156
+- **CGC 8.5**: 4 sales, newest 2026-11-29 at $180
+
 ## 2022 Pokémon Sword and Shield Brilliant Stars 2022 Spring Regional Championships-Staff Boss's Orders #132
 `bosss-orders-sword-shield-brilliant-stars-staff-132` · checked 2026-12-27 · https://alt.xyz/itm/ae2525b6-3670-461c-a052-77ec5fd132a6/sold
 
@@ -148397,6 +149801,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-22 at $264
 
+## 2022 Pokémon Swsh Black Star Promo World Championships 2022-Champion Champions Festival #296
+`champions-festival-swsh-star-promo-296` · checked 2026-12-27 · https://alt.xyz/itm/36727fb5-3696-46d0-8d83-35132ca7bafe/sold, https://alt.xyz/itm/394782bd-7375-43fb-a0e3-e1008b7c9d04/sold, https://alt.xyz/itm/dd749446-6cda-4413-8891-a6786544d3b5/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $2,100
+- **PSA 9**: 2 sales, newest 2026-11-27 at $567
+
+## 2022 Pokémon World Championships Deck Adp Adp Flying Pikachu V #6
+`flying-pikachu-v-world-championships-deck-adp-6-2022` · checked 2026-12-27 · https://alt.xyz/itm/f3c6923a-9ffc-4609-a3e6-7e79a06ec93e/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $171
+
+## 2022 Pokémon World Championships Decks Adp Flying Pikachu Vmax #NNO
+`flying-pikachu-vmax-world-championships-decks-adp-2022` · checked 2026-12-27 · https://alt.xyz/itm/35f6b527-8da4-4137-9973-37a5563ecfd0/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-05 at $50
+
+## 2022 Pokémon XY Sword and Shield Promo Japanese World Championship '22 Champions Festival #S-P
+`champions-festival-japanese-sword-shield-promo-sp` · checked 2026-12-27 · https://alt.xyz/itm/31b3e606-2ffc-4868-9ed1-0719aa33bfa0/sold, https://alt.xyz/itm/74567225-fc40-480a-a79c-82f4572f2b0a/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-01 at $468
+- **PSA 9**: 1 sale, newest 2026-10-11 at $282
+- **CGC 10**: 1 sale, newest 2026-12-21 at $189
+
+## 2022 Scarlet & Violet Promos - Japanese Champions League Winner Scizor Ex #210
+`scizor-ex-japanese-scarlet-violet-promo-winner-210` · checked 2026-12-27 · https://alt.xyz/itm/e6c95450-aaed-4e43-815c-f98fbab302a3/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-12 at $56
+
+## 2022 Scarlet & Violet Promos - Japanese Championship Series 2025 Tatsugiri #201
+`tatsugiri-japanese-scarlet-violet-promo-championships-201` · checked 2026-12-27 · https://alt.xyz/itm/4352278e-d7fb-4cca-abd1-dc8572f6054d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $90
+
 ## 2022 Star Pokémon TCG Sword & Shield Black Promos Sunflora #SWSH269
 `sunflora-star-promo-swsh269` · checked 2026-12-27 · https://alt.xyz/itm/373c963a-741c-4a9c-acaf-1ffbb00e1e91/sold
 
@@ -148407,6 +149844,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `entei-v-vstar-universe-s12a-korean-error-213` · checked 2026-12-27 · https://alt.xyz/itm/0d7bebcf-a82c-4df5-a3d3-6054f3f11521/sold
 
 - **CGC 10**: 1 sale, newest 2026-12-19 at $275
+
+## 2023 Black Star Promos - Scarlet & Violet Svp De - German World Championships Pikachu #190
+`pikachu-star-scarlet-violet-svp-de-german-promo-world-championships-190` · checked 2026-12-27 · https://alt.xyz/itm/908a6e3e-fb64-44dc-b545-a1e7410d621d/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $55
 
 ## 2023 Black Star Promos - Scarlet & Violet Svp En - English Obsidian Flames Build & Battle Box Mawile #039
 `mawile-star-scarlet-violet-svp-en-promo-39` · checked 2026-12-27 · https://alt.xyz/itm/2785752a-d32d-4cfc-9379-cce4b601f39c/sold
@@ -148452,11 +149894,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-17 at $315
 - **PSA 9**: 1 sale, newest 2026-12-10 at $83
 
+## 2023 Black Star Promos - Scarlet & Violet Svp Es - Spanish World Championships Paradise Resort #224
+`paradise-resort-star-scarlet-violet-svp-es-spanish-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/529ee71a-49e4-48b8-b54e-cf224fb96901/sold
+
+- **CGC 10**: 3 sales, newest 2026-11-09 at $124
+
 ## 2023 Paldea Evolved - Pal En - English Regional Championships Staff Iono #185
 `iono-paldea-evolved-pal-en-staff-185` · checked 2026-12-27 · https://alt.xyz/itm/cd97157d-cadc-4dd1-829c-2f5f8b838f79/sold
 
 - **PSA 9**: 1 sale, newest 2026-12-03 at $203
 - **PSA 8**: 1 sale, newest 2026-10-21 at $250
+
+## 2023 Pokémon 2022 World Championships Deck: the Shape of Mew the Shape of Mew Mew V #113
+`mew-v-2022-world-championships-deck-shape-of-113` · checked 2026-12-27 · https://alt.xyz/itm/c156b249-bda8-4f52-95f2-7006c0d29296/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-22 at $100
+- **PSA 8**: 1 sale, newest 2026-10-20 at $200
+
+## 2023 Pokémon Black Star Promo Asia Championship '23-'24 Pikachu #101
+`pikachu-star-promo-asia-championships-101` · checked 2026-12-27 · https://alt.xyz/itm/471f2bc1-cf63-48a8-a913-fcb79871622b/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-21 at $1,200
+- **PSA 9**: 3 sales, newest 2026-11-30 at $450
+- **CGC 7**: 1 sale, newest 2026-12-20 at $355
+
+## 2023 Pokémon Black Star Promos Portuguese World Championships '23 Paradise Resort #45
+`paradise-resort-star-portuguese-promo-world-championships-45` · checked 2026-12-27 · https://alt.xyz/itm/e93c485d-950b-4eb7-b4d3-de466fbd8538/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-28 at $96
+- **PSA 9**: 1 sale, newest 2026-10-05 at $55
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $53
 
 ## 2023 Pokémon Crown Zenith Arceus VSTAR #GG70 Galarian Gallery
 `arceus-vstar-crown-zenith-gg70` · checked 2026-12-16 · Goldin, Heritage, https://alt.xyz/itm/21db064d-5207-44c9-950b-a033b4d39dd2/sold
@@ -150432,6 +151899,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-12-03 at $85
 
+## 2023 Pokémon Scarlet and Violet Black Star Promo Italian '23 World Championships Paradise Resort #45
+`paradise-resort-scarlet-violet-star-italian-promo-world-championships-45` · checked 2026-12-27 · https://alt.xyz/itm/cc266e64-37f7-488a-bbbc-dc5c5e8e38ce/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $66
+
 ## 2023 Pokémon Scarlet and Violet Black Star Promo Journey Together Prerelease Hop's Snorlax #184
 `hops-snorlax-scarlet-violet-star-promo-prerelease-184` · checked 2026-12-27 · https://alt.xyz/itm/dcaa9e1c-dcb9-489e-bd31-f4ef0600ef8f/sold
 
@@ -150462,6 +151934,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $500
 - **PSA 9**: 1 sale, newest 2026-11-25 at $60
 
+## 2023 Pokémon Scarlet and Violet Black Star Promo Spanish World Championships '23 Paradise Resort #45
+`paradise-resort-scarlet-violet-star-spanish-promo-world-championships-45` · checked 2026-12-27 · https://alt.xyz/itm/cbd53fee-bf8e-4f66-9c9a-41f80fac7380/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-17 at $120
+
 ## 2023 Pokémon Scarlet and Violet Black Star Promo World Championship '23 Staff Paradise Resort #045
 `paradise-resort-scarlet-violet-star-promo-staff-45` · checked 2026-12-27 · https://alt.xyz/itm/458b63e9-12b6-4096-879c-5451b01f6914/sold
 
@@ -150469,6 +151946,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-26 at $800
 - **CGC 10**: 3 sales, newest 2026-12-20 at $220
 - **CGC 9.5**: 1 sale, newest 2026-11-06 at $530
+
+## 2023 Pokémon Scarlet and Violet Promo Japanese Season Championship Point Reward Celebration Fanfare #110SVP
+`celebration-fanfare-japanese-scarlet-violet-promo-championships-110` · checked 2026-12-27 · https://alt.xyz/itm/e8575703-a29f-475a-bcce-244c5f4af042/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-20 at $580
+- **PSA 9**: 11 sales, newest 2026-12-25 at $110
+- **PSA 8**: 3 sales, newest 2026-11-11 at $86
+
+## 2023 Pokémon Svp Black Star Promo French World Championships '23 Paradise Resort #45
+`paradise-resort-svp-star-french-promo-world-championships-45` · checked 2026-12-27 · https://alt.xyz/itm/fcdd06bd-a4cb-4b25-b51b-0baea48ceeb0/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-06 at $81
+- **PSA 8**: 1 sale, newest 2026-11-19 at $70
 
 ## 2023 Pokémon Svp En-Sv Black Star Promo Paradox Rift Prerelease-Staff Iron Bundle #58
 `iron-bundle-svp-en-sv-star-promo-staff-prerelease-58` · checked 2026-12-27 · https://alt.xyz/itm/33417999-97ca-4004-a3c5-cadf2aaeb2ca/sold
@@ -150564,10 +152054,76 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 2 sales, newest 2026-12-25 at $200
 
+## 2023 Pokémon World Championship Decks Colorless Lugia Gabriel Fernandez Lugia V #138
+`lugia-v-world-championship-decks-138-2023` · checked 2026-12-27 · https://alt.xyz/itm/0f4f5f55-7f8a-4083-ade0-d3985911bbaa/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-17 at $269
+- **PSA 9**: 4 sales, newest 2026-12-18 at $99
+- **CGC 10**: 8 sales, newest 2026-11-12 at $59
+
+## 2023 Pokémon World Championship Yokohama Deck Pikachu Japanese Nemona #27
+`nemona-japanese-world-championship-yokohama-deck-pikachu-27-2023` · checked 2026-12-27 · https://alt.xyz/itm/f41fd244-0c25-4f03-8bda-627971b5e87f/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-07 at $135
+
+## 2023 Pokémon World Championship Yokohama Deck Pikachu Japanese Pawmo #4
+`pawmo-japanese-world-championship-yokohama-deck-pikachu-4-2023` · checked 2026-12-27 · https://alt.xyz/itm/014bc422-29a0-449d-9546-23778ed94835/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-28 at $90
+
+## 2023 Pokémon World Championships Decks Psychic Elegance Kirlia #060
+`kirlia-world-championships-decks-psychic-elegance-60-2023` · checked 2026-12-27 · https://alt.xyz/itm/9dd27254-f66f-4eab-ab21-be12fb268c02/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-15 at $80
+
+## 2023 Pokémon World Championships Decks Psychic Elegance Kirlia #068
+`kirlia-world-championships-decks-psychic-elegance-68-2023` · checked 2026-12-27 · https://alt.xyz/itm/d7dee1de-6f8e-44e9-a4a5-7ac946c28936/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-01 at $80
+
+## 2023 Pokémon World Championships Postcards Lapras/Lugia
+`lapras-lugia-world-championships-postcards-2023` · checked 2026-12-27 · https://alt.xyz/itm/75b12608-0bfe-4a1d-938c-979a4bbc29d7/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-29 at $55
+
+## 2023 Pokémon World Championships Postcards Lapras/Pikachu
+`lapras-pikachu-world-championships-postcards-2023` · checked 2026-12-27 · https://alt.xyz/itm/ade5c912-4ba0-429b-9fb8-10e1a34d96ab/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $103
+
+## 2023 Pokémon World Championships Postcards Pikachu and Others
+`pikachu-and-others-world-championships-postcards-2023` · checked 2026-12-27 · https://alt.xyz/itm/3a40008c-e702-495d-a2fa-8259d9c5a796/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $66
+
+## 2023 Pokémon World Championships Promo No. 4 Trainer
+`no-4-trainer-world-championships-promo-2023` · checked 2026-12-27 · https://alt.xyz/itm/f182c0dc-8012-4a30-9fa2-18e53f59b50f/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $84,000
+
+## 2023 Pokémon World Championships Yokohama Deck Japanese Pikachu Ex #001
+`pikachu-ex-japanese-world-championships-yokohama-deck-1-2023` · checked 2026-12-27 · https://alt.xyz/itm/2f1e60c8-88e2-4ce0-91b6-3102c0bc96d9/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-25 at $412
+- **PSA 9**: 16 sales, newest 2026-12-26 at $220
+- **PSA 8**: 11 sales, newest 2026-12-21 at $220
+- **PSA 6**: 1 sale, newest 2026-10-10 at $188
+- **CGC 10**: 10 sales, newest 2026-12-20 at $255
+- **CGC 9.5**: 3 sales, newest 2026-11-08 at $203
+- **CGC 9**: 3 sales, newest 2026-12-21 at $230
+- **BGS 10**: 4 sales, newest 2026-12-11 at $350
+- **BGS 9.5**: 4 sales, newest 2026-12-23 at $243
+- **BBlack Label 10**: 3 sales, newest 2026-12-03 at $3,120
+
 ## 2023 Scarlet & Violet - Sv1en English Regional Championships Staff Arven #166
 `arven-scarlet-violet-sv1en-staff-166` · checked 2026-12-27 · https://alt.xyz/itm/c6c6042d-25fb-429e-b357-32cbada8d8e8/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-18 at $405
+
+## 2023 Scarlet & Violet Promos Japanese Champions League Winner Zapdos Ex #108
+`zapdos-ex-japanese-scarlet-violet-promo-winner-108` · checked 2026-12-27 · https://alt.xyz/itm/1b2918de-a2c8-4f11-86c4-e459720271bf/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-16 at $68
 
 ## 2023 Star Pokémon Scarlet and Violet Black Promos Hawlucha #007
 `hawlucha-star-promo-7` · checked 2026-12-27 · https://alt.xyz/itm/23525710-0008-4ebc-9f6e-7684bf7a73dc/sold
@@ -150641,6 +152197,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-12-19 at $150
 
+## 2024 Pokémon 2023 World Championship Deck: Colorless Lugia Professor Burnet #167
+`professor-burnet-2023-world-championship-deck-colorless-lugia-167` · checked 2026-12-27 · https://alt.xyz/itm/04eff1f4-c128-430a-b4b9-ae7c065dcc62/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $250
+
+## 2024 Pokémon 2023 World Championship Deck: Colorless Lugia Snorlax #143
+`snorlax-2023-world-championship-deck-colorless-lugia-143` · checked 2026-12-27 · https://alt.xyz/itm/fcfcd64f-1fce-44c7-a26c-6030f55ccb62/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $189
+- **CGC 10**: 1 sale, newest 2026-12-20 at $52
+
+## 2024 Pokémon 2023 World Championship Deck: Lost Box Kyogre Dragonite V #154
+`dragonite-v-2023-world-championship-deck-lost-box-kyogre-154` · checked 2026-12-27 · https://alt.xyz/itm/2d1c4a4c-17fe-45ef-bcf8-ff5efe1a8b2a/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-18 at $75
+
+## 2024 Pokémon 2023 World Championship Deck: Psychic Elegance Radiant Greninja #46
+`radiant-greninja-2023-world-championship-deck-psychic-elegance-46` · checked 2026-12-27 · https://alt.xyz/itm/bfa12be5-7038-4648-9a6c-893ca69ed829/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-24 at $200
+
+## 2024 Pokémon 2024 North America International Championships Top 8 Nest Ball #181
+`nest-ball-2024-north-america-international-championships-181` · checked 2026-12-27 · https://alt.xyz/itm/1f1a4efa-77fe-4f62-acbf-6bc1a6e68c35/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-12 at $116
+
 ## 2024 Pokémon Black Star Promo Temporal Forces Prerelease Staff Feraligatr #89
 `feraligatr-star-promo-staff-prerelease-89` · checked 2026-12-27 · https://alt.xyz/itm/0ec50d17-b099-4355-a917-a9b5395f7d0d/sold
 
@@ -150658,6 +152240,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `tatsugiri-star-promo-prerelease-118` · checked 2026-12-27 · https://alt.xyz/itm/554677ab-184a-4f19-9b1e-aa5e62125d68/sold
 
 - **CGC 10**: 1 sale, newest 2026-10-29 at $200
+
+## 2024 Pokémon Center X Bear Walker World Championships Honolulu Exclusive Card Wcs Honolulu Exclusive Wc Pikachu
+`wc-pikachu-center-bear-walker-world-championships-honolulu-exclusive-card-2024` · checked 2026-12-27 · https://alt.xyz/itm/8152b38f-c5ba-4ed1-8eca-b65a30c69fa0/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-20 at $2,000
 
 ## 2024 Pokémon Japanese Crimson Haze Eevee #78 AR
 `eevee-ar-japanese-crimson-haze-78` · checked 2026-12-16 · https://alt.xyz/itm/86d37c54-5d5e-4200-a79c-f7f13b5e6452/sold
@@ -151677,6 +153264,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-11 at $6,300
 
+## 2024 Pokémon Scarlet and Violet Black Star Promo French World Championship Paradise Resort #150
+`paradise-resort-scarlet-violet-star-french-promo-world-championships-150` · checked 2026-12-27 · https://alt.xyz/itm/47a469ae-ef06-4412-902f-86ce3814c7ed/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-29 at $95
+
+## 2024 Pokémon Scarlet and Violet Black Star Promo Italian World Championships Paradise Resort #150
+`paradise-resort-scarlet-violet-star-italian-promo-world-championships-150` · checked 2026-12-27 · https://alt.xyz/itm/f1f1a62b-0170-4ad2-b9da-40622998e2f3/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-28 at $118
+- **PSA 9**: 2 sales, newest 2026-10-20 at $62
+- **PSA 8**: 2 sales, newest 2026-12-02 at $60
+- **PSA 6**: 1 sale, newest 2026-10-20 at $50
+
+## 2024 Pokémon Scarlet and Violet Black Star Promo Spanish Stamp World Championships Pwc Honolulu Participation Pack Paradise Resort #150
+`paradise-resort-scarlet-violet-star-spanish-promo-world-championships-150` · checked 2026-12-27 · https://alt.xyz/itm/6118c778-a882-4447-990b-9dae0edb3300/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-31 at $93
+
 ## 2024 Pokémon Scarlet and Violet Black Star Promo Stamp Surging Sparks Professor Gift Prerelease Staff Chien-Pao Ex #152
 `chien-pao-ex-scarlet-violet-star-promo-staff-prerelease-152` · checked 2026-12-27 · https://alt.xyz/itm/c9c8e87c-37f7-468f-84ae-a218ca60c51f/sold
 
@@ -151712,6 +153317,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-12 at $70
 - **CGC 9.5**: 1 sale, newest 2026-11-08 at $65
 
+## 2024 Pokémon Scarlet and Violet Black Star Promo World Championships Paradise Resort #150
+`paradise-resort-scarlet-violet-star-promo-world-championships-150` · checked 2026-12-27 · https://alt.xyz/itm/d870d2f6-9c93-4474-953d-63a12c77c6e0/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $1,000
+- **PSA 9**: 6 sales, newest 2026-11-29 at $478
+- **CGC 10**: 1 sale, newest 2026-11-29 at $312
+
 ## 2024 Pokémon Scarlet and Violet Black Star Promo World Championships Staff Paradise Resort #150
 `paradise-resort-scarlet-violet-star-promo-staff-150` · checked 2026-12-27 · https://alt.xyz/itm/b36825cc-0c90-432d-9bd8-f2f09088fbb8/sold
 
@@ -151731,6 +153343,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-09 at $330
 - **PSA 9**: 1 sale, newest 2026-12-15 at $100
+
+## 2024 Pokémon Scarlet and Violet Promos Japanese Season Championship Point Reward Celebration Fanfare #174SVP
+`celebration-fanfare-japanese-scarlet-violet-promo-championships-174` · checked 2026-12-27 · https://alt.xyz/itm/beed83b8-8914-4ddf-a002-f808b77bbcf7/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-20 at $135
+- **PSA 9**: 2 sales, newest 2026-10-18 at $79
+- **CGC 9**: 1 sale, newest 2026-12-12 at $125
 
 ## 2024 Pokémon Shrouded Fable Cassiopeia #94 Special Illustration Rare
 `cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-16 · https://alt.xyz/itm/499e4aee-5c77-4088-91dc-c8ab9679ddd7/sold
@@ -152078,6 +153697,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-12 at $564
 
+## 2024 Pokémon Sword and Shield Fusion Strike Promo World Championship Deck Mew's Revenge Vance Kelley Mew V #113
+`mew-v-sword-shield-fusion-strike-promo-world-championships-113` · checked 2026-12-27 · https://alt.xyz/itm/190a926a-c30f-4924-b302-06ae80afa808/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $192
+- **CGC 10**: 1 sale, newest 2026-10-06 at $51
+
 ## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
 `gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-16 · https://alt.xyz/itm/c94390bf-8e10-4f8f-b24f-39d37f0de328/sold
 
@@ -152352,10 +153977,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-10-29 at $425
 - **SGC 9**: 1 sale, newest 2026-04-06 at $150
 
+## 2024 Pokémon World Championship Deck Colorless Lugia Gabriel Fernandez Lugia Vstar #139
+`lugia-vstar-world-championship-deck-colorless-139-2024` · checked 2026-12-27 · https://alt.xyz/itm/cfbe94c9-82e2-4837-8120-c1c56a780356/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $126
+- **PSA 9**: 1 sale, newest 2026-10-07 at $70
+
 ## 2024 Star Pokémon TCG Scarlet & Violet Black Promos Koraidon #091
 `koraidon-star-promo-91` · checked 2026-12-27 · https://alt.xyz/itm/f0b89c5b-f251-465a-bf18-b06cb6dc9e54/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-22 at $250
+
+## 2024 Surging Sparks - Ssp En - English Regional Championships (Reverse Holo) Surfer #187
+`surfer-surging-sparks-ssp-en-regional-championships-reverse-holo-187` · checked 2026-12-27 · https://alt.xyz/itm/aaf34d94-f2f6-4cac-9f8a-d9ae8bd6dc41/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-10 at $52
 
 ## 2025 Black Star Promos - Mega Evolution Mep En - English Phantasmal Flames Prerelease (Holo) Zacian #015
 `zacian-star-mega-evolution-mep-en-promo-prerelease-holo-15` · checked 2026-12-27 · https://alt.xyz/itm/29ad292d-21ea-4412-9fdf-94ada4399147/sold
@@ -152371,6 +154007,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mega-gardevoir-ex-japanese-dream-m2a-error-chinese-holo-226` · checked 2026-12-27 · https://alt.xyz/itm/015c3f26-b1ae-43f8-b1be-50d70e523231/sold
 
 - **PSA 10**: 4 sales, newest 2026-12-17 at $115
+
+## 2025 Pokémon 2024 World Championship Deck: Regidrago Vstar Giratina Vstar
+`giratina-vstar-2024-world-championship-deck-regidrago` · checked 2026-12-27 · https://alt.xyz/itm/faa7d1da-817d-4b81-af5e-bf46ef03f046/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-06 at $114
+
+## 2025 Pokémon 2024 World Championship Deck: Regidrago Vstar Kyurem
+`kyurem-2024-world-championship-deck-regidrago-vstar` · checked 2026-12-27 · https://alt.xyz/itm/b4c5118f-be42-4eb4-8136-1b7e92acc4e4/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $65
+
+## 2025 Pokémon 2024 World Championship Deck: Regidrago Vstar Mew Ex
+`mew-ex-2024-world-championship-deck-regidrago-vstar` · checked 2026-12-27 · https://alt.xyz/itm/2c603c8d-6777-49c0-8009-658497900d36/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $325
+
+## 2025 Pokémon 2024 World Championship Deck: the 'Don Zapdos
+`zapdos-2024-world-championship-deck-don` · checked 2026-12-27 · https://alt.xyz/itm/5c3f9aa4-2a08-4ac6-b838-58a3418751f1/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-16 at $176
 
 ## 2025 Pokémon Black Star Promo Mega Evolution Phantasmal Flames Prerelease Ceruledge #014
 `ceruledge-star-mega-evolution-promo-prerelease-14` · checked 2026-12-27 · https://alt.xyz/itm/7a3b7a24-92e3-48fa-8bee-d62fc35736fc/sold
@@ -152397,6 +154053,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-12-11 at $153
 - **PSA 8**: 1 sale, newest 2026-12-09 at $100
 - **BGS 9**: 1 sale, newest 2026-12-24 at $140
+
+## 2025 Pokémon Black Star Promos Scarlet and Violet Latin America World Championships 2025 Paradise Resort #224
+`paradise-resort-star-scarlet-violet-latin-america-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/b1b8f989-8438-4042-846e-8f3c9cecc7c5/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-05 at $51
+
+## 2025 Pokémon Black Star Promos Scarlet and Violet Portuguese World Championships 2025 Paradise Resort #224
+`paradise-resort-star-scarlet-violet-portuguese-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/f0a3d1d6-fd6b-4e44-85ab-e0d459de1470/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-11 at $55
+- **CGC 10**: 1 sale, newest 2026-11-03 at $76
+
+## 2025 Pokémon Center X Bear Walker World Championships Anaheim Exclusive Card Worlds Pikachu
+`worlds-pikachu-center-bear-walker-championships-anaheim-exclusive-card-2025` · checked 2026-12-27 · https://alt.xyz/itm/aaac9d4b-7e3d-4af3-ad34-25d21dc501fd/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-16 at $4,000
+- **PSA 9**: 2 sales, newest 2026-10-25 at $168
 
 ## 2025 Pokémon Destined Rivals Arven's Mabosstiff ex #235 Special Illustration Rare
 `arvens-mabosstiff-ex-destined-rivals-special-illustration-rare-235` · checked 2026-12-16 · https://alt.xyz/itm/8c30c5f4-fa88-47d2-9611-4d04f623f992/sold
@@ -152613,6 +154286,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-10-11 at $60
 - **CGC Pristine 10**: 15 sales, newest 2026-12-02 at $159
 - **SGC 8.5**: 1 sale, newest 2026-07-07 at $77
+
+## 2025 Pokémon Japan Championships 2025 Clear Sheet Dragapult/Garchomp
+`dragapult-garchomp-japan-championships-2025-clear-sheet` · checked 2026-12-27 · https://alt.xyz/itm/e0d385d2-ced4-4d6d-b6e1-8ab1e3723e97/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-21 at $84
 
 ## 2025 Pokémon Japanese Battle Partners Articuno #102 AR
 `articuno-ar-japanese-battle-partners-102` · checked 2026-12-16 · https://alt.xyz/itm/67d7c701-1e69-4f47-9851-fe136995492f/sold
@@ -153163,6 +154841,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-06-26 at $41
 - **CGC Pristine 10**: 13 sales, newest 2026-11-30 at $70
 
+## 2025 Pokémon Japanese M-P Promo '24-'25 Season Championship Point Reward Celebratory Fanfare #033
+`celebratory-fanfare-japanese-m-p-promo-championships-33` · checked 2026-12-27 · https://alt.xyz/itm/30c44798-0ced-4149-a252-1d75b175e5fc/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-18 at $649
+- **PSA 9**: 16 sales, newest 2026-12-26 at $66
+- **CGC 10**: 3 sales, newest 2026-11-15 at $95
+
 ## 2025 Pokémon Japanese Mega Brave Bulbasaur #064 AR
 `bulbasaur-ar-japanese-mega-brave-64` · checked 2026-12-16 · https://alt.xyz/itm/2aee0165-d7fc-4d53-9559-b4ac04d12ebd/sold
 
@@ -153644,6 +155329,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-12-26 at $89
 - **PSA 8**: 1 sale, newest 2026-11-25 at $115
 
+## 2025 Pokémon Mega Promo Champions League Japanese '26 Winner Prize Rocket's Mewtwo Ex #043
+`rockets-mewtwo-ex-japanese-mega-champions-league-promo-winner-43` · checked 2026-12-27 · https://alt.xyz/itm/fed929d7-ef52-4a6b-ad33-2dfc204bc27f/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-09 at $53
+
 ## 2025 Pokémon Portuguese Mep Pt-Me Black Star Promo Pfl Prerelease-Staff Ceruledge #14
 `ceruledge-portuguese-mep-me-star-promo-staff-prerelease-14` · checked 2026-12-27 · https://alt.xyz/itm/cc1b0b02-9191-45d4-a78e-ff93fd0e4fb8/sold
 
@@ -153880,6 +155570,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-14 at $600
 
+## 2025 Pokémon Scarlet and Violet Black Star Promo World Championships Participation Pack Paradise Resort #224
+`paradise-resort-scarlet-violet-star-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/575ca72b-f5b6-4392-bc9b-221c75bc93d1/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-26 at $610
+- **PSA 9**: 10 sales, newest 2026-12-13 at $144
+- **PSA 8**: 5 sales, newest 2026-12-20 at $166
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $276
+
+## 2025 Pokémon Scarlet and Violet Black Star Promos French World Championships 2025 Paradise Resort #224
+`paradise-resort-scarlet-violet-star-french-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/4ea67d90-b21f-452a-9116-ab9bcd4a4088/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-13 at $325
+- **PSA 9**: 1 sale, newest 2026-12-10 at $78
+
 ## 2025 Pokémon Scarlet and Violet Destined Rivals Prerelease Staff Ethan's Typhlosion #034
 `ethans-typhlosion-scarlet-violet-destined-rivals-staff-prerelease-34` · checked 2026-12-27 · https://alt.xyz/itm/479698b7-74c4-4e04-ac7c-8c0492b88f19/sold
 
@@ -153943,6 +155647,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-21 at $75
 
+## 2025 Pokémon Scarlet and Violet Promo Japanese World Championships Participation Pack Paradise Resort #SVP
+`paradise-resort-japanese-scarlet-violet-promo-svp-world-championships` · checked 2026-12-27 · https://alt.xyz/itm/6765cd81-b2e4-44bc-9ab1-5a3b80bdec48/sold, https://alt.xyz/itm/8499bce7-fa9a-4f80-ae90-0f27012fd51a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-24 at $750
+- **PSA 9**: 4 sales, newest 2026-11-28 at $105
+- **CGC 10**: 1 sale, newest 2026-10-18 at $126
+
+## 2025 Pokémon Scarlet and Violet Promo Worlds Championships Pikachu #225
+`pikachu-scarlet-violet-promo-championships-225` · checked 2026-12-27 · https://alt.xyz/itm/326994a5-92cd-401e-8d8b-ab2d6c8ce10f/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $138
+- **PSA 9**: 2 sales, newest 2026-10-20 at $51
+- **PSA 8**: 1 sale, newest 2026-10-19 at $51
+- **CGC 10**: 1 sale, newest 2026-11-10 at $66
+
+## 2025 Pokémon Scarlet and Violet Promos German '25 World Championships Paradise Resort #224
+`paradise-resort-scarlet-violet-german-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/9a4fd890-8eb4-4675-81f2-ac78e3eec269/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-11 at $51
+- **PSA 8**: 1 sale, newest 2026-11-01 at $118
+
+## 2025 Pokémon Svp En-Sv Black Star Promo World Championships 2025-Top Thirty-Two Paradise Resort #224
+`paradise-resort-svp-en-sv-star-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/21bd90fd-3423-4812-8040-06fd74c1901e/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-20 at $898
+
 ## 2025 Star Pokémon TCG Scarlet & Violet Black Promos Hop's Snorlax #184
 `hops-snorlax-star-promo-184` · checked 2026-12-27 · https://alt.xyz/itm/37765cf1-b1be-46b0-9918-9a0601cc9764/sold
 
@@ -153988,6 +155718,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-24 at $899
 - **PSA 8**: 1 sale, newest 2026-11-19 at $405
 
+## 2026 Black Star Promos French World Championships Paradise Resort #92
+`paradise-resort-star-promo-french-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/7edde299-bbf3-475f-86f9-bb3813db58a4/sold
+
+- **CGC 10**: 8 sales, newest 2026-12-13 at $79
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $52
+- **CGC 9**: 1 sale, newest 2026-11-22 at $52
+
+## 2026 Black Star Promos Portuguese World Championships Paradise Resort #92
+`paradise-resort-star-promo-portuguese-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/6958f7ad-086c-4fc4-8d5a-996fa850fe94/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-25 at $74
+
+## 2026 Black Star Promos Spanish World Championships Paradise Resort #92
+`paradise-resort-star-promo-spanish-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/caa199f5-936e-4780-8b3b-96353f29bae4/sold
+
+- **CGC 10**: 3 sales, newest 2026-11-22 at $65
+
+## 2026 Mega Evolution Promos Japanese Gym Participation Pikachu #133
+`pikachu-japanese-mega-evolution-gym-participation-promo-133` · checked 2026-12-27 · https://alt.xyz/itm/dab45cc0-4fd7-4b21-b493-e042f24368a3/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-12 at $99
+
 ## 2026 Pokémon Black Star Promo Perfect Order Prerelease Staff Doublade #067
 `doublade-star-perfect-order-promo-staff-prerelease-67` · checked 2026-12-27 · https://alt.xyz/itm/31f6b3d8-6a21-4571-becd-2f1e5a692ef2/sold
 
@@ -153997,6 +155749,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `tyrantrum-german-mep-de-mega-evolution-star-promo-staff-prerelease-66` · checked 2026-12-27 · https://alt.xyz/itm/90ced6c0-1be3-4baf-aec4-2cbaa4783476/sold
 
 - **PSA 9**: 1 sale, newest 2026-11-29 at $76
+
+## 2026 Pokémon German Mep De-Mega Evolution Black Star Promos World Championships Paradise Resort #92
+`paradise-resort-german-mep-de-mega-evolution-star-promo-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/b814ed48-b1d0-46e3-927b-b8a523b04699/sold
+
+- **CGC 10**: 9 sales, newest 2026-12-13 at $62
+
+## 2026 Pokémon Italian Mep It-Mega Evolution Black Star Promos World Championships 2026 Paradise Resort #92
+`paradise-resort-italian-mep-it-mega-evolution-star-promo-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/eb2279d2-8e19-4eec-982a-1197517ffb43/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-25 at $84
 
 ## 2026 Pokémon Mega Evolution Black Star Promos Pitch Black Prerelease Professor Gift Slowbro #083
 `slowbro-mega-evolution-star-promo-prerelease-83` · checked 2026-12-27 · https://alt.xyz/itm/4312c341-cd35-4e36-afd5-f4f6ad8cb45a/sold
@@ -154039,6 +155801,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `dhelmise-mep-en-mega-evolution-star-promo-staff-prerelease-84` · checked 2026-12-27 · https://alt.xyz/itm/9221d084-e5cb-49f9-aeb7-91029c0ffdb3/sold
 
 - **PSA 10**: 1 sale, newest 2026-12-10 at $320
+
+## 2026 Pokémon Mep En-Mega Evolution Black Star Promos World Championships Paradise Resort #92
+`paradise-resort-mep-en-mega-evolution-star-promo-world-championships-92` · checked 2026-12-27 · https://alt.xyz/itm/a5f32622-b40f-4e53-8151-55ead48086eb/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-19 at $326
+- **CGC 10**: 6 sales, newest 2026-12-13 at $240
+- **CGC 9.5**: 3 sales, newest 2026-11-01 at $180
+- **CGC 9**: 3 sales, newest 2026-11-01 at $186
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $192
+
+## 2026 Pokémon Pfl En-Phantasmal Flames Regional Championships Dawn #087
+`dawn-pfl-en-phantasmal-flames-regional-championships-87` · checked 2026-12-27 · https://alt.xyz/itm/128a6165-cf11-488c-9648-e8f9db16a550/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-26 at $106
 
 ## 2026 Star Pokémon TCG Mega Evolution Black Promos Ampharos Stamp [Set Logo][Staff]/(Chaos Rising Prerelease Staff Gift) #075
 `ampharos-stamp-set-logo-staff-chaos-rising-prerelease-gift-star-promo-75` · checked 2026-12-27 · https://alt.xyz/itm/f67032ac-ec2a-42fe-a55d-8097bff3cba2/sold

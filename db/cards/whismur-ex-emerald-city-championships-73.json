@@ -1,0 +1,35 @@
+{
+ "id": "whismur-ex-emerald-city-championships-73",
+ "name": "2005 Pokémon Ex Emerald City Championships Whismur #73",
+ "game": "pokemon",
+ "match": [
+  "WHISMUR",
+  "EX EMERALD",
+  "73",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 9",
+   "usd": 52,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f7f29337-61d7-4525-b3bb-c69f0b018154/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

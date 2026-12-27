@@ -1,0 +1,34 @@
+{
+ "id": "tatsugiri-japanese-scarlet-violet-promo-championships-201",
+ "name": "2022 Scarlet & Violet Promos - Japanese Championship Series 2025 Tatsugiri #201",
+ "game": "pokemon",
+ "match": [
+  "TATSUGIRI",
+  "SCARLET VIOLET",
+  "201",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "STAFF"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4352278e-d7fb-4cca-abd1-dc8572f6054d/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

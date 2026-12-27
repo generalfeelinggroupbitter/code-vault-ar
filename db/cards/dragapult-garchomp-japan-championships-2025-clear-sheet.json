@@ -1,0 +1,33 @@
+{
+ "id": "dragapult-garchomp-japan-championships-2025-clear-sheet",
+ "name": "2025 Pokémon Japan Championships 2025 Clear Sheet Dragapult/Garchomp",
+ "game": "pokemon",
+ "match": [
+  "DRAGAPULT GARCHOMP",
+  "JAPAN CHAMPIONSHIPS 2025 CLEAR SHEET"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 7",
+   "usd": 84,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e0d385d2-ced4-4d6d-b6e1-8ab1e3723e97/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "pikachu-japanese-mega-evolution-gym-participation-promo-133",
+ "name": "2026 Mega Evolution Promos Japanese Gym Participation Pikachu #133",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "MEGA EVOLUTION",
+  "133",
+  "GYM PARTICIPATION"
+ ],
+ "not": [
+  "STAFF"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/dab45cc0-4fd7-4b21-b493-e042f24368a3/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

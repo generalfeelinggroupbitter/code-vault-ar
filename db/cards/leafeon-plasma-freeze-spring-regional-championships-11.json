@@ -1,0 +1,41 @@
+{
+ "id": "leafeon-plasma-freeze-spring-regional-championships-11",
+ "name": "2013 Pokémon Black & White Plasma Freeze Euro Spring Regional Championships Leafeon #11",
+ "game": "pokemon",
+ "match": [
+  "LEAFEON",
+  "PLASMA FREEZE",
+  "11",
+  "CHAMPIONSHIP"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 5",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 9",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/578b357e-3683-409e-a29f-56d28a665f98/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

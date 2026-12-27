@@ -1,0 +1,41 @@
+{
+ "id": "dialga-g-lv-x-world-championships-promo-122-2010",
+ "name": "2010 Pokémon World Championships Promo Luxchomp of the Spirit Dialga G Lv X #122",
+ "game": "pokemon",
+ "match": [
+  "DIALGA G LV X",
+  "WORLD CHAMPIONSHIPS",
+  "122"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "PSA 9",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 7",
+   "usd": 126,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/da309b50-bbb2-4cae-b75f-81af58750319/sold",
+  "https://alt.xyz/itm/d2658973-b94b-44eb-9faa-43953aea9b59/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

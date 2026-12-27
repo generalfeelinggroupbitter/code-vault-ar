@@ -1,0 +1,39 @@
+{
+ "id": "team-magmas-groudon-world-championship-decks-2004",
+ "name": "2004 World Championship Decks English Magma Spirit Tsuguyoshi Yamato Team Magma's Groudon",
+ "game": "pokemon",
+ "match": [
+  "TEAM MAGMAS GROUDON",
+  "WORLD CHAMPIONSHIP DECKS"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 7",
+   "usd": 141,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "CGC 9",
+   "usd": 222,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f0f22358-596a-4b8d-9dc7-25d1a203c6fd/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "flygon-world-championships-promo-5-2009",
+ "name": "2009 Pokémon World Championships Promo Stallgon Flygon #5",
+ "game": "pokemon",
+ "match": [
+  "FLYGON",
+  "WORLD CHAMPIONSHIPS",
+  "5"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d0e61915-7cf8-40da-8417-6ce76a639246/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

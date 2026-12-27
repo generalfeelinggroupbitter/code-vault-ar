@@ -1,0 +1,33 @@
+{
+ "id": "regidrago-vstar-world-championship-decks-2004",
+ "name": "2004 World Championship Decks - English Evan Pavelski Regidrago Vstar #",
+ "game": "pokemon",
+ "match": [
+  "REGIDRAGO VSTAR",
+  "WORLD CHAMPIONSHIP DECKS"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "CGC 9",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8d7dbf48-5f3f-44c1-9477-fd4c6bfcef83/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

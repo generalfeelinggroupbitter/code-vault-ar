@@ -1,0 +1,37 @@
+{
+ "id": "tropical-wind-star-nintendo-promo-italian-world-championships-26",
+ "name": "2004 Black Star Promos - Nintendo Italian World Championships Tropical Wind #26",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL WIND",
+  "STAR NINTENDO",
+  "26",
+  "CHAMPIONSHIP",
+  "ITALIAN",
+  "WORLD"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-26",
+   "g": "PSA 9",
+   "usd": 213,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/98723fee-ff8d-438a-ab0f-505e783081bd/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

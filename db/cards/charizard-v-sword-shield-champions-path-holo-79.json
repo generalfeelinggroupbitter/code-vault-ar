@@ -1,0 +1,35 @@
+{
+ "id": "charizard-v-sword-shield-champions-path-holo-79",
+ "name": "2020 Pokémon Sword and Shield Champion's Path Secret Rare Holo Charizard V #079",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD V",
+  "SWORD SHIELD CHAMPIONS PATH",
+  "79"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "BGS 9",
+   "usd": 159,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c6e4002c-5d83-4248-8223-c88bc2c5cf23/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

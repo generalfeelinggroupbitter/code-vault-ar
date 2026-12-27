@@ -1,0 +1,40 @@
+{
+ "id": "eevee-world-championships-promo-69-2006",
+ "name": "2006 Pokémon World Championships Promo Eeveelutions Eevee #69",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "WORLD CHAMPIONSHIPS",
+  "69"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 2126,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/67a5f042-04b4-415a-8fd2-994b0dbe612b/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

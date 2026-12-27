@@ -1,0 +1,45 @@
+{
+ "id": "worlds-pikachu-center-bear-walker-championships-anaheim-exclusive-card-2025",
+ "name": "2025 Pokémon Center X Bear Walker World Championships Anaheim Exclusive Card Worlds Pikachu",
+ "game": "pokemon",
+ "match": [
+  "WORLDS PIKACHU",
+  "CENTER BEAR WALKER WORLD CHAMPIONSHIPS ANAHEIM EXCLUSIVE CARD"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 168,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 301,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 4000,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/aaac9d4b-7e3d-4af3-ad34-25d21dc501fd/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}

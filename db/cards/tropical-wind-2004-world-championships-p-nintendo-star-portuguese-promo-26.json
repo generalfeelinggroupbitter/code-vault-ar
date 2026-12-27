@@ -1,0 +1,40 @@
+{
+ "id": "tropical-wind-2004-world-championships-p-nintendo-star-portuguese-promo-26",
+ "name": "2003 Pokémon Nintendo Black Star Promos Portuguese Tropical Wind/(2004 World Championships) P #26",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL WIND 2004 WORLD CHAMPIONSHIPS P",
+  "NINTENDO STAR PORTUGUESE",
+  "26"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-26",
+   "g": "PSA 6",
+   "usd": 106,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 1016,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1e7ac0a2-626f-4e34-8cec-60f1d9d516e9/sold"
+ ],
+ "note": "Specials sweep: championship promos ($50+)",
+ "asOf": "2026-12-27"
+}
