@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10244 cards, 670905 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10247 cards, 670916 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147155,6 +147155,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-05 at $1,675
 - **PSA 9**: 3 sales, newest 2026-11-22 at $1,690
 
+## 2021 Pokémon 25th Anniversary Classic Collection Traditional Chinese Umbreon Gold Star #12
+`umbreon-gold-star-25th-anniversary-classic-collection-traditional-chinese-12` · checked 2026-12-28 · https://alt.xyz/itm/bf646616-870e-4f9d-9d8d-c4a7f08d8b5d/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-21 at $250
+- **BBlack Label 10**: 1 sale, newest 2026-10-31 at $1,800
+
 ## 2021 Pokémon 25th Anniversary Collection Cantonese Surfing Pikachu V #21
 `surfing-pikachu-v-25th-anniversary-collection-cantonese-21` · checked 2026-12-28 · https://alt.xyz/itm/4d9aa0b9-c043-4b29-81f0-076662a02c4f/sold
 
@@ -148839,6 +148845,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-12-15 at $75
 - **PSA 8**: 1 sale, newest 2026-10-10 at $70
+
+## 2021 Pokémon Sword and Shield Evolving Skies Secret Rare Umbreon Vmax #214
+`umbreon-vmax-sword-shield-evolving-skies-214` · checked 2026-12-28 · https://alt.xyz/itm/23b7e1bb-6faf-4506-9d7b-ce5e03109b1a/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-07 at $254
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Spanish Secret Rare Umbreon Vmax #215
 `umbreon-vmax-sword-shield-evolving-skies-spanish-215` · checked 2026-12-28 · https://alt.xyz/itm/2780cceb-ebc1-4dd8-8d1e-f701c95db9fa/sold
@@ -155386,6 +155397,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-v-sword-shield-gallant-galaxy-charm-simplified-chinese-132` · checked 2026-12-27 · https://alt.xyz/itm/72579fdb-b1e1-4f51-9365-2664a116322c/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-16 at $180
+
+## 2024 Pokémon Sword and Shield Polychromatic Gathering Friends Simplified Chinese Super Rare Umbreon V #152
+`umbreon-v-sword-shield-polychromatic-gathering-friends-simplified-chinese-152` · checked 2026-12-28 · https://alt.xyz/itm/0ded8850-5b4d-43d4-9e4e-6420766670f1/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-18 at $239
 
 ## 2024 Pokémon Sword and Shield Promo Simplified Chinese Collection Gift Box Charizard Vstar #143
 `charizard-vstar-sword-shield-simplified-chinese-promo-143` · checked 2026-12-27 · https://alt.xyz/itm/93234112-090e-4594-b2d6-12d107759804/sold

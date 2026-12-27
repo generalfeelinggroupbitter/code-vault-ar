@@ -1,0 +1,45 @@
+{
+ "id": "umbreon-vmax-sword-shield-evolving-skies-214",
+ "name": "2021 Pokémon Sword and Shield Evolving Skies Secret Rare Umbreon Vmax #214",
+ "game": "pokemon",
+ "match": [
+  "UMBREON VMAX",
+  "SWORD SHIELD EVOLVING SKIES",
+  "214"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 254,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 253,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/23b7e1bb-6faf-4506-9d7b-ce5e03109b1a/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}
