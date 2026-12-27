@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-sword-shield-cosmos-reverse-holo-65",
+ "name": "2020 Pokémon Sword & Shield Mini Tin 5-Pack Collection Cosmos Reverse Holo Pikachu #65",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD",
+  "65",
+  "COSMOS"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 2247,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 1025,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/72827b82-ebe0-4334-b8e2-e2382a4f0fcf/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

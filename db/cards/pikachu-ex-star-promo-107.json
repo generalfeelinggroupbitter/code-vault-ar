@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-star-promo-107",
+ "name": "2026 Black Star Promos English 30th Celebration Upc - Day Pikachu Ex #107",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "STAR",
+  "107"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 1271,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 1275,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1d0fab36-969e-4271-8b78-f932754de3d6/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-scarlet-violet-paldea-evolved-promo-62",
+ "name": "2023 Pokémon TCG Scarlet & Violet Paldea Evolved Promos Pikachu #062",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET PALDEA EVOLVED",
+  "62"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 1063,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 1400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/42236bae-5d0b-4036-afbd-39aa0ff1626e/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

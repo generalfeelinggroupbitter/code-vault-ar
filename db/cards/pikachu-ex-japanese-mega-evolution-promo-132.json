@@ -1,0 +1,49 @@
+{
+ "id": "pikachu-ex-japanese-mega-evolution-promo-132",
+ "name": "2026 Mega Evolution Promos Japanese 30th Celebration Futuristic Box Pikachu Ex #132",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "MEGA EVOLUTION",
+  "132"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 1051,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1208,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7e359902-0bca-449d-b57e-7398d190f5f9/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

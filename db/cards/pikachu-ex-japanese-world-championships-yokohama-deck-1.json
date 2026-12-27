@@ -1,0 +1,43 @@
+{
+ "id": "pikachu-ex-japanese-world-championships-yokohama-deck-1",
+ "name": "2023 Pokémon World Championships Yokohama Deck Japanese Pikachu Ex #001",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "WORLD CHAMPIONSHIPS YOKOHAMA DECK",
+  "1"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "BBlack Label 10",
+   "usd": 3120,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "BBlack Label 10",
+   "usd": 3600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "BBlack Label 10",
+   "usd": 6000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2f1e60c8-88e2-4ce0-91b6-3102c0bc96d9/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

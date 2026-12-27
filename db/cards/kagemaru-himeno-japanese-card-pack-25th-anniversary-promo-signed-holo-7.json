@@ -1,0 +1,46 @@
+{
+ "id": "kagemaru-himeno-japanese-card-pack-25th-anniversary-promo-signed-holo-7",
+ "name": "2021 Pokémon Promo Card Pack 25th Anniversary Edition Japanese Birthday Pikachu Holo Signed Kagemaru Himeno #007",
+ "game": "pokemon",
+ "match": [
+  "KAGEMARU HIMENO",
+  "CARD PACK 25TH ANNIVERSARY",
+  "7",
+  "SIGNED"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 1439,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 8",
+   "usd": 1950,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 2725,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d6d3a2c7-3ad0-498e-bf53-b11bf2e25414/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

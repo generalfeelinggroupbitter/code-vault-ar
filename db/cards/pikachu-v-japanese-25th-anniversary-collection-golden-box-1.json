@@ -1,0 +1,49 @@
+{
+ "id": "pikachu-v-japanese-25th-anniversary-collection-golden-box-1",
+ "name": "2021 Pokémon 25th Anniversary Collection Golden Box Japanese Pikachu V #1",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU V",
+  "25TH ANNIVERSARY COLLECTION GOLDEN BOX",
+  "1"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 1002,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 1048,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 1032,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 1011,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/09bbf150-ad38-4200-93d0-ba2c2bd35d6d/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

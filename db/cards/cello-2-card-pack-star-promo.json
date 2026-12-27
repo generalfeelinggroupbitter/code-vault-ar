@@ -1,0 +1,38 @@
+{
+ "id": "cello-2-card-pack-star-promo",
+ "name": "2023 Pokémon Black Star Promo Pack Pokémon X Van Gogh Pikachu With Grey Felt Hat Cello 2 Card Pack",
+ "game": "pokemon",
+ "match": [
+  "CELLO 2 CARD PACK",
+  "STAR"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1024,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1202,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3c7321f2-a347-4ef8-87b7-f1a5d00aa4ad/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

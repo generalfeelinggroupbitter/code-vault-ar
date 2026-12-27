@@ -1,0 +1,46 @@
+{
+ "id": "pikachu-swsh-star-promo-holo-swsh039",
+ "name": "2020 Pokémon Swsh Black Star Promo Holo Single Pack Blisters Pikachu #SWSH039",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWSH STAR",
+  "SWSH039"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 10",
+   "usd": 1145,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 998,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8b9b5839-8d79-4484-b64e-582328addf0b/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}
