@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9874 cards, 669309 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9890 cards, 669359 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146551,6 +146551,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-14 at $285
 
+## 2020 Pokémon Indonesian Sun & Moon Tag Team Collection Set B Charizard Gx/Reshiram #1
+`charizard-gx-reshiram-indonesian-tag-team-collection-1` · checked 2026-12-27 · https://alt.xyz/itm/0bd9335c-27de-49eb-b435-1d064f2125ef/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-11 at $145
+
 ## 2020 Pokémon Japanese Shiny Star V Charizard V #307/190 SSR
 `charizard-v-japanese-shiny-star-v-ssr-307` · checked 2026-12-16 · https://alt.xyz/itm/30106b50-07cd-4c0c-8cf8-8aef11a8e88e/sold
 
@@ -146843,6 +146848,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gengar-vmax-chinese-competition-winner-prize-promo-181` · checked 2026-12-27 · https://alt.xyz/itm/693b3f75-e6bc-45b2-8548-cdacedbbca6a/sold
 
 - **BGS 10**: 1 sale, newest 2026-10-25 at $1,155
+
+## 2020 Pokémon Sword and Shield Darkness Ablaze Ultra Rare Charizard V #19
+`charizard-v-sword-shield-darkness-ablaze-19` · checked 2026-12-27 · https://alt.xyz/itm/e57406ca-cd46-4c46-837b-ff87bdd26210/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-17 at $131
 
 ## 2020 Pokémon Sword and Shield Indonesian Promos Charizard Vmax #133SP
 `charizard-vmax-sword-shield-indonesian-promo-133` · checked 2026-12-27 · https://alt.xyz/itm/f8d2d62a-a312-4337-8a99-fb59927e0316/sold
@@ -150120,6 +150130,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-05 at $55
 - **CGC 9.5**: 1 sale, newest 2026-11-19 at $53
 
+## 2023 Pokémon Classic Charizard and Ho Oh Ex Deck Charmeleon #002
+`charmeleon-classic-charizard-ho-oh-ex-deck-2` · checked 2026-12-27 · https://alt.xyz/itm/3644073a-c268-4257-b04d-7292f07bb7d0/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-09 at $175
+
 ## 2023 Pokémon Classic Charizard and Ho Oh Ex Deck Japanese Holo Charmander #001
 `charmander-japanese-classic-charizard-ho-oh-ex-deck-holo-1` · checked 2026-12-27 · https://alt.xyz/itm/c9f60343-8bff-42a6-8f63-9336f8b3db28/sold
 
@@ -151639,6 +151654,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 8 sales, newest 2026-12-01 at $43
 - **SGC 9.5**: 5 sales, newest 2026-08-16 at $35
 
+## 2023 Pokémon Obsidian Flames Charizard Ex Premium Collection Charmander #026
+`charmander-obsidian-flames-26` · checked 2026-12-27 · https://alt.xyz/itm/fabfbd1e-a144-458c-acfe-07d198d2557f/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-23 at $140
+
 ## 2023 Pokémon Obsidian Flames Cleffa #202 Illustration Rare
 `cleffa-obsidian-flames-illustration-rare-202` · checked 2026-12-16 · Fanatics, https://alt.xyz/itm/eb3df358-97d1-4e24-82ad-c88fe592abc9/sold
 
@@ -152215,6 +152235,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-26 at $800
 - **CGC 10**: 3 sales, newest 2026-12-20 at $220
 - **CGC 9.5**: 1 sale, newest 2026-11-06 at $530
+
+## 2023 Pokémon Scarlet and Violet Japanese Special Deck Set Squirtle #052
+`squirtle-japanese-scarlet-violet-52` · checked 2026-12-27 · https://alt.xyz/itm/de758d7f-2118-48fe-ae91-c6f7d832d14d/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-16 at $123
+
+## 2023 Pokémon Scarlet and Violet Obsidian Flames German Charizard Ex #223
+`charizard-ex-scarlet-violet-obsidian-flames-german-223` · checked 2026-12-27 · https://alt.xyz/itm/3c39f606-ebe7-48cf-89ea-d91c50e6b6e9/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-01 at $125
+- **BGS 9**: 1 sale, newest 2026-12-26 at $123
 
 ## 2023 Pokémon Scarlet and Violet Promo Japanese Season Championship Point Reward Celebration Fanfare #110SVP
 `celebration-fanfare-japanese-scarlet-violet-promo-championships-110` · checked 2026-12-27 · https://alt.xyz/itm/e8575703-a29f-475a-bcce-244c5f4af042/sold
@@ -153716,6 +153747,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-15 at $300
 
+## 2024 Pokémon Scarlet and Violet Paldean Fates Charizard Ex #054
+`charizard-ex-scarlet-violet-paldean-fates-54` · checked 2026-12-27 · https://alt.xyz/itm/842151d1-6427-4329-922f-8d1cfaa74bbb/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-20 at $120
+
 ## 2024 Pokémon Scarlet and Violet Promos Japanese Season Championship Point Reward Celebration Fanfare #174SVP
 `celebration-fanfare-japanese-scarlet-violet-promo-championships-174` · checked 2026-12-27 · https://alt.xyz/itm/beed83b8-8914-4ddf-a002-f808b77bbcf7/sold
 
@@ -154483,6 +154519,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-16 at $4,000
 - **PSA 9**: 2 sales, newest 2026-10-25 at $168
 
+## 2025 Pokémon Coin Promo Ex Ultra Premum Collection Mega Charizard X
+`mega-charizard-x-coin-promo` · checked 2026-12-27 · https://alt.xyz/itm/79b2dce1-558b-4b7c-92a4-4a0d1c249a62/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $123
+
 ## 2025 Pokémon Destined Rivals Arven's Mabosstiff ex #235 Special Illustration Rare
 `arvens-mabosstiff-ex-destined-rivals-special-illustration-rare-235` · checked 2026-12-16 · https://alt.xyz/itm/8c30c5f4-fa88-47d2-9611-4d04f623f992/sold
 
@@ -154714,6 +154755,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 16 sales, newest 2026-12-25 at $1,800
 - **CGC 10**: 1 sale, newest 2026-12-24 at $979
+
+## 2025 Pokémon Inferno X Japanese Super Rare Mega Charizard X Ex #094
+`mega-charizard-x-ex-japanese-inferno-94` · checked 2026-12-27 · https://alt.xyz/itm/319ca048-53ac-49d6-a649-120fa825be80/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-12 at $127
+- **BBlack Label 10**: 1 sale, newest 2026-11-14 at $2,350
 
 ## 2025 Pokémon Japan Championships 2025 Clear Sheet Dragapult/Garchomp
 `dragapult-garchomp-japan-championships-2025-clear-sheet` · checked 2026-12-27 · https://alt.xyz/itm/e0d385d2-ced4-4d6d-b6e1-8ab1e3723e97/sold
@@ -155809,6 +155856,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **BBlack Label 10**: 2 sales, newest 2026-10-25 at $6,100
 
+## 2025 Pokémon Mega Inferno X Japanese Mega Charizard X Ex #013
+`mega-charizard-x-ex-japanese-inferno-13` · checked 2026-12-27 · https://alt.xyz/itm/0c08a6e2-61c5-4c46-9caf-bdb7840f8b37/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-26 at $150
+
 ## 2025 Pokémon Mega Inferno X Japanese Special Art Rare Mega Charizard X Ex #110
 `mega-charizard-x-ex-japanese-inferno-110` · checked 2026-12-27 · https://alt.xyz/itm/a0b80c93-25d2-4f8d-8055-1af6718abb33/sold
 
@@ -156176,6 +156228,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-29 at $427
 
+## 2025 Pokémon Start Deck Mega 100 Battle Collection Japanese Reverse Holo Mega Charizard Y Ex #085
+`mega-charizard-y-ex-japanese-start-deck-100-battle-collection-reverse-holo-85` · checked 2026-12-27 · https://alt.xyz/itm/093a667f-39a5-4d7b-acfb-2edceb95fdea/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-16 at $125
+
+## 2025 Pokémon TCG Scarlet & Violet Ardent Obsidian Simplified Chinese Charizard Ex Sr #145
+`charizard-ex-sr-scarlet-violet-ardent-obsidian-simplified-chinese-145` · checked 2026-12-27 · https://alt.xyz/itm/374b8c76-faed-4d55-b7ff-ca34b5a75ec6/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-11 at $139
+
 ## 2025 Pokémon Thai Ma2 T-Blue Blaze Special Art Rare Mega Charizard X Ex #137
 `mega-charizard-x-ex-thai-ma2-t-blue-blaze-137` · checked 2026-12-27 · https://alt.xyz/itm/731c2aee-1ebf-4043-b502-d68be518e8da/sold
 
@@ -156219,6 +156281,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-ex-sar-scarlet-violet-ardent-obsidian-simplified-chinese-155` · checked 2026-12-27 · https://alt.xyz/itm/d1dc00cb-f426-474b-a35e-dfac13b67be7/sold
 
 - **PSA 10**: 8 sales, newest 2026-11-05 at $179
+
+## 2026 30th Celebration T. Chinese Holo Charizard #137
+`charizard-30th-celebration-chinese-holo-137` · checked 2026-12-27 · https://alt.xyz/itm/6c9d8b43-f0ab-44f2-80a6-7f23bdf3f51a/sold
+
+- **CGC 10**: 4 sales, newest 2026-12-09 at $131
 
 ## 2026 Ascended Heroes - Asc De - German Mega Hyper Rare Holo Mega Charizard Y Ex #294
 `mega-charizard-y-ex-ascended-heroes-asc-de-german-holo-294` · checked 2026-12-27 · https://alt.xyz/itm/c2f657e8-1413-4e27-a890-4aa2f24c57c9/sold
@@ -156296,6 +156363,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-11-05 at $727
 
+## 2026 Pokémon Mega Evolution Ascended Heroes Mega Charizard Y Ex #022
+`mega-charizard-y-ex-evolution-ascended-heroes-22` · checked 2026-12-27 · https://alt.xyz/itm/2a49550b-3088-4696-88f5-313a5100bc54/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-27 at $132
+- **PSA 9**: 1 sale, newest 2026-12-06 at $120
+
 ## 2026 Pokémon Mega Evolution Ascended Heroes Mega Hyper Rare Mega Charizard Y Ex #294
 `mega-charizard-y-ex-evolution-ascended-heroes-294` · checked 2026-12-27 · https://alt.xyz/itm/daebc9ba-1b54-4315-bfbb-fea6ddc15528/sold
 
@@ -156307,6 +156380,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charmander-mega-evolution-ascended-heroes-promo-cosmos-20` · checked 2026-12-27 · https://alt.xyz/itm/bd7bfb2d-9c22-459b-9fa2-93c4a45b9a15/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-21 at $228
+
+## 2026 Pokémon Mega Evolution Black Star Promo Mega Charizard Tin Mega Charizard X Ex #029
+`mega-charizard-x-ex-evolution-star-promo-29` · checked 2026-12-27 · https://alt.xyz/itm/2379ae03-e467-4f2a-a9ea-036538479630/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-17 at $120
+
+## 2026 Pokémon Mega Evolution Black Star Promo Mega Charizard Tin Mega Charizard Y Ex #030
+`mega-charizard-y-ex-evolution-star-promo-30` · checked 2026-12-27 · https://alt.xyz/itm/fb529cab-f399-4161-8ecb-99e9bede5ed5/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-13 at $139
+- **PSA 9**: 1 sale, newest 2026-12-06 at $120
 
 ## 2026 Pokémon Mega Evolution Black Star Promos Pitch Black Prerelease Professor Gift Slowbro #083
 `slowbro-mega-evolution-star-promo-prerelease-83` · checked 2026-12-27 · https://alt.xyz/itm/4312c341-cd35-4e36-afd5-f4f6ad8cb45a/sold, https://alt.xyz/itm/3c95a027-c0ff-4165-b9a0-b7906b6c0ee4/sold

@@ -1,0 +1,43 @@
+{
+ "id": "squirtle-japanese-scarlet-violet-52",
+ "name": "2023 Pokémon Scarlet and Violet Japanese Special Deck Set Squirtle #052",
+ "game": "pokemon",
+ "match": [
+  "SQUIRTLE",
+  "SCARLET VIOLET",
+  "52"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 123,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 132,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 158,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/de758d7f-2118-48fe-ae91-c6f7d832d14d/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

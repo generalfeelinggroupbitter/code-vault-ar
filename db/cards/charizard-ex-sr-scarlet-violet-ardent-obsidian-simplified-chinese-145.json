@@ -1,0 +1,45 @@
+{
+ "id": "charizard-ex-sr-scarlet-violet-ardent-obsidian-simplified-chinese-145",
+ "name": "2025 Pokémon TCG Scarlet & Violet Ardent Obsidian Simplified Chinese Charizard Ex Sr #145",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX SR",
+  "SCARLET VIOLET ARDENT OBSIDIAN SIMPLIFIED CHINESE",
+  "145"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 10",
+   "usd": 139,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/374b8c76-faed-4d55-b7ff-ca34b5a75ec6/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "charizard-ex-scarlet-violet-paldean-fates-54",
+ "name": "2024 Pokémon Scarlet and Violet Paldean Fates Charizard Ex #054",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "SCARLET VIOLET PALDEAN FATES",
+  "54"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/842151d1-6427-4329-922f-8d1cfaa74bbb/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

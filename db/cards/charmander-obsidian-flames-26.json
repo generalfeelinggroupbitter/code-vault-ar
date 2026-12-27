@@ -1,0 +1,39 @@
+{
+ "id": "charmander-obsidian-flames-26",
+ "name": "2023 Pokémon Obsidian Flames Charizard Ex Premium Collection Charmander #026",
+ "game": "pokemon",
+ "match": [
+  "CHARMANDER",
+  "OBSIDIAN FLAMES",
+  "26"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-23",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fabfbd1e-a144-458c-acfe-07d198d2557f/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
