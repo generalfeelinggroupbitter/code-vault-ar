@@ -9,7 +9,7 @@ Queue, in order (mark [x] when imported):
 [x] pokemon championship          -> note "Specials sweep: championship promos ($50+)"
 [ ] top modern, 2020+ only (keep d => +d.year >= 2020), query "<name> pokemon" with &filters=year%3E%3D2020 in the URL (Alt year filter, far fewer pages): charizard, pikachu, umbreon, rayquaza, mew, mewtwo, lugia, gengar, eevee, sylveon, espeon, gyarados, greninja, lucario, giratina -> note "Specials sweep: top modern <name> ($50+)"
 [ ] re-run 2016, 2017, 2018 with the fixed sweep: query "YEAR pokemon", cvSw.run(50, YEAR), plain alt_sweep (no alt_specials) -> note "Era sweep YEAR re-run (fixed sweep)"
-Top modern per name: cvSw.run(50, null, d=>+d.year>=2020); build(2,50,false); note "Specials sweep: top modern <Name> ($50+)". Done so far: (none)
+Top modern per name: cvSw.run(50, null, d=>+d.year>=2020); build(2,50,false); note "Specials sweep: top modern <Name> ($50+)". Done so far: Charizard (stopped at $105: the page cap hit at page 600 and Alt has no working year+price filter combo; use run(50, null, keep, 3000) from the start for the rest)
 Per query: navigate tab seed to https://alt.xyz/browse?query=<q>&soldListings=true&sortBy=highest_price_first, check location.search has the query,
 eval alt_machine.js alt_sold.js alt_sweep.js alt_specials.js from raw GitHub at the current commit, await cvSold.load(REF), cvSw.data={}; cvSw.pages=0; cvSw.run(50, null).
 When IDLE: cvSw.build(1,50,false); cvSw.review(); read the ids; drop or rename any id that is too generic (no marker word) or over 90 chars; window.__exp=(await cvSw.exp(16)).replace(/#+$/,''); __exp+'#'.repeat(52000).
