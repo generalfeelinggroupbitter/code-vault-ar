@@ -1,0 +1,36 @@
+{
+ "id": "bruxish-holo-star-promo-prerelease-holo-sm11",
+ "name": "2017 Pokémon Sm Black Star Promo Sun & Moon Prerelease Bruxish-Holo #SM11",
+ "game": "pokemon",
+ "match": [
+  "BRUXISH HOLO",
+  "STAR",
+  "SM11",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 1110,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/68bddba0-7d8b-4b30-8ddc-944459dc3211/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

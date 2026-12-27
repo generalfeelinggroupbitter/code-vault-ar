@@ -1,0 +1,46 @@
+{
+ "id": "luxio-prerelease-52",
+ "name": "2007 Pokémon Diamond & Pearl Prerelease Luxio #52",
+ "game": "pokemon",
+ "match": [
+  "LUXIO",
+  "52",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 9",
+   "usd": 58,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7f12f565-9ac3-4259-968f-05ef3b01ade1/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

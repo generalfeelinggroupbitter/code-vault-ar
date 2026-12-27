@@ -1,0 +1,59 @@
+{
+ "id": "liepard-sword-shield-star-brilliant-promo-prerelease-swsh187",
+ "name": "2022 Pokémon Sword and Shield Black Star Promo Brilliant Stars Prerelease Liepard #SWSH187",
+ "game": "pokemon",
+ "match": [
+  "LIEPARD",
+  "SWORD SHIELD STAR BRILLIANT STARS",
+  "SWSH187",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 113,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "CGC 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8adeefd8-ba9f-4458-b012-4d404ed2d6e6/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

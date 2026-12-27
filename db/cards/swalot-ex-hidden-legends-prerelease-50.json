@@ -1,0 +1,95 @@
+{
+ "id": "swalot-ex-hidden-legends-prerelease-50",
+ "name": "2004 Pokémon Ex Hidden Legends Prerelease Swalot #50",
+ "game": "pokemon",
+ "match": [
+  "SWALOT",
+  "EX HIDDEN LEGENDS",
+  "50",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "CGC 9",
+   "usd": 94,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 10",
+   "usd": 128,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 384,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 154,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 10",
+   "usd": 255,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 468,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 820,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 540,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 752,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 660,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/019b15c6-e1fe-4660-aebb-c1dcde5f8bd6/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

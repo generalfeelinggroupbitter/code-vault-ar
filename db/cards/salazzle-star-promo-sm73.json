@@ -1,0 +1,35 @@
+{
+ "id": "salazzle-star-promo-sm73",
+ "name": "2016 Pokémon Sun and Moon Black Star Promos Salazzle #SM73",
+ "game": "pokemon",
+ "match": [
+  "SALAZZLE",
+  "STAR",
+  "SM73"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7dbbaa22-7b8e-416f-bc58-f30fa296d47e/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

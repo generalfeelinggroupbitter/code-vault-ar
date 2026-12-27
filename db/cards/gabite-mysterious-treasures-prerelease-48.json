@@ -1,0 +1,35 @@
+{
+ "id": "gabite-mysterious-treasures-prerelease-48",
+ "name": "2007 Mysterious Treasures English Prerelease Gabite #48",
+ "game": "pokemon",
+ "match": [
+  "GABITE",
+  "MYSTERIOUS TREASURES",
+  "48",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-02",
+   "g": "CGC 9.5",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8ddadf48-ed58-408a-825a-64e1295986c9/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

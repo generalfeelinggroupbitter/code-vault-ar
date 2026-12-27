@@ -1,0 +1,35 @@
+{
+ "id": "delphox-mep-en-me-star-promo-prerelease-74",
+ "name": "2026 Pokémon Mep En-Me Black Star Promo Cri Prerelease Delphox #74",
+ "game": "pokemon",
+ "match": [
+  "DELPHOX",
+  "MEP EN ME STAR",
+  "74",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "CGC 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0cccdcce-4f76-43e9-b79c-40adf920eb33/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

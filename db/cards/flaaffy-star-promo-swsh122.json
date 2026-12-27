@@ -1,0 +1,40 @@
+{
+ "id": "flaaffy-star-promo-swsh122",
+ "name": "2021 Star Pokémon Sword and Shield Black Evolving Skies Pre-Release Participation Promos Flaaffy #SWSH122",
+ "game": "pokemon",
+ "match": [
+  "FLAAFFY",
+  "STAR",
+  "SWSH122"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/729e9140-e1c5-4c1f-872b-7071b3d98e66/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

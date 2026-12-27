@@ -1,0 +1,35 @@
+{
+ "id": "lycanroc-star-promo-prerelease-sm118",
+ "name": "2018 Pokémon Sm Black Star Promo Forbidden Light Prerelease Lycanroc #SM118",
+ "game": "pokemon",
+ "match": [
+  "LYCANROC",
+  "STAR",
+  "SM118",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6559a1b9-c477-4475-a8c5-e688f70e0a4a/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

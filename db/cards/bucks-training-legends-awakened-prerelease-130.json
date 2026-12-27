@@ -1,0 +1,35 @@
+{
+ "id": "bucks-training-legends-awakened-prerelease-130",
+ "name": "2008 Pokémon Diamond and Pearl Legends Awakened Prerelease Buck's Training #130",
+ "game": "pokemon",
+ "match": [
+  "BUCKS TRAINING",
+  "LEGENDS AWAKENED",
+  "130",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "CGC 9",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/44bdb0ca-5d17-4b51-a451-e1ca08fd449f/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

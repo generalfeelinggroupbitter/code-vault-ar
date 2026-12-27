@@ -1,0 +1,35 @@
+{
+ "id": "tatsugiri-star-promo-prerelease-118",
+ "name": "2024 Pokémon Black Star Promos Twilight Masquerade Prerelease Tatsugiri #118",
+ "game": "pokemon",
+ "match": [
+  "TATSUGIRI",
+  "STAR",
+  "118",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "CGC 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/554677ab-184a-4f19-9b1e-aa5e62125d68/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

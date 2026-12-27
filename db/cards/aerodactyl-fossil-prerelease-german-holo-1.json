@@ -1,0 +1,37 @@
+{
+ "id": "aerodactyl-fossil-prerelease-german-holo-1",
+ "name": "2000 Fossil - Unlimited German Prerelease Holo Aerodactyl #1",
+ "game": "pokemon",
+ "match": [
+  "AERODACTYL",
+  "FOSSIL",
+  "1",
+  "PRERELEASE",
+  "GERMAN"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/435085f3-92e5-4782-a3fd-27c4069a3f5b/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

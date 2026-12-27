@@ -1,0 +1,35 @@
+{
+ "id": "vaporeon-ex-scarlet-violet-prismatic-evolutions-23",
+ "name": "2025 Pokémon Scarlet and Violet Prismatic Evolutions Vaporeon Ex #23",
+ "game": "pokemon",
+ "match": [
+  "VAPOREON EX",
+  "SCARLET VIOLET PRISMATIC EVOLUTIONS",
+  "23"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b677598b-7152-44cd-8d09-c8cd38bd08a5/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

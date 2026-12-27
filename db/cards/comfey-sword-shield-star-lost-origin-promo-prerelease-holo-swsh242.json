@@ -1,0 +1,36 @@
+{
+ "id": "comfey-sword-shield-star-lost-origin-promo-prerelease-holo-swsh242",
+ "name": "2022 Pokémon Sword and Shield Black Star Promo Lost Origin Prerelease Holo Comfey #SWSH242",
+ "game": "pokemon",
+ "match": [
+  "COMFEY",
+  "SWORD SHIELD STAR LOST ORIGIN",
+  "SWSH242",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/55801177-47aa-431c-afc8-dc68c7fc3e44/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

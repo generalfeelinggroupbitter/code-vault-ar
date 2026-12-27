@@ -1,0 +1,35 @@
+{
+ "id": "heatran-star-promo-prerelease-sm96",
+ "name": "2018 Pokémon Sm Black Star Promo Prerelease Heatran #SM96",
+ "game": "pokemon",
+ "match": [
+  "HEATRAN",
+  "STAR",
+  "SM96",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "CGC 9.5",
+   "usd": 82,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c0ea7ec5-0c7e-4ab3-978d-7a9a5641b373/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

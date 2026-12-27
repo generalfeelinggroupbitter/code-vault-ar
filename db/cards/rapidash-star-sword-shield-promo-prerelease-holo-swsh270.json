@@ -1,0 +1,42 @@
+{
+ "id": "rapidash-star-sword-shield-promo-prerelease-holo-swsh270",
+ "name": "2022 Black Star Promos - Sword & Shield English Prerelease Holo Rapidash #SWSH270",
+ "game": "pokemon",
+ "match": [
+  "RAPIDASH",
+  "STAR SWORD SHIELD",
+  "SWSH270",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "CGC 8.5",
+   "usd": 313,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d1ba49b4-fc72-40d5-bbc0-15da3850d11a/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

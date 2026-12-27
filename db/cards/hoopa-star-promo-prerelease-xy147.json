@@ -1,0 +1,41 @@
+{
+ "id": "hoopa-star-promo-prerelease-xy147",
+ "name": "2016 Black Star Promos - XY English Steam Siege Prerelease Hoopa #XY147",
+ "game": "pokemon",
+ "match": [
+  "HOOPA",
+  "STAR",
+  "XY147",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/184334c4-3ef2-4613-9d0f-b016a6f69f07/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

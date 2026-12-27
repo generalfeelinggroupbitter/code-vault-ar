@@ -1,0 +1,35 @@
+{
+ "id": "blacephalon-star-promo-sm221",
+ "name": "2016 Pokémon Sun and Moon Black Star Promos Blacephalon #SM221",
+ "game": "pokemon",
+ "match": [
+  "BLACEPHALON",
+  "STAR",
+  "SM221"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 1052,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fef624d3-3b84-40df-9fe8-60237c4638d2/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

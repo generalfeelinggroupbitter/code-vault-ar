@@ -1,0 +1,41 @@
+{
+ "id": "finneon-sword-shield-star-promo-swsh240",
+ "name": "2019 Pokémon Sword and Shield Black Star Promos Finneon #SWSH240",
+ "game": "pokemon",
+ "match": [
+  "FINNEON",
+  "SWORD SHIELD STAR",
+  "SWSH240"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/04266edb-bfc9-4c7b-a029-310d2fed1b72/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "manectric-star-promo-prerelease-sm130",
+ "name": "2018 Pokémon Sm Black Star Promo Celestial Storm Prerelease Manectric #SM130",
+ "game": "pokemon",
+ "match": [
+  "MANECTRIC",
+  "STAR",
+  "SM130",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 8",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/faa5b7b8-9975-43bd-8f22-8d9ce0be234e/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "phione-star-promo-sm220",
+ "name": "2016 Pokémon Sun and Moon Black Star Promos Phione #SM220",
+ "game": "pokemon",
+ "match": [
+  "PHIONE",
+  "STAR",
+  "SM220"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 149,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d99ea56a-f869-431d-abe6-31bcab9f9b37/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

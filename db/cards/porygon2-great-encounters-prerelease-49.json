@@ -1,0 +1,35 @@
+{
+ "id": "porygon2-great-encounters-prerelease-49",
+ "name": "2008 Great Encounters English Prerelease Porygon2 #49",
+ "game": "pokemon",
+ "match": [
+  "PORYGON2",
+  "GREAT ENCOUNTERS",
+  "49",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "CGC 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cd611b74-26ff-4d72-910b-d5bb091a1de0/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

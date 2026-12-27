@@ -1,0 +1,36 @@
+{
+ "id": "arctozolt-sword-shield-star-promo-prerelease-holo-swsh036",
+ "name": "2019 Pokémon Sword and Shield Black Star Promo Prerelease Holo Arctozolt #SWSH036",
+ "game": "pokemon",
+ "match": [
+  "ARCTOZOLT",
+  "SWORD SHIELD STAR",
+  "SWSH036",
+  "PRERELEASE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/200ef03a-d83b-456f-854b-0440d705727a/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

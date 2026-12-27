@@ -1,0 +1,35 @@
+{
+ "id": "celesteela-star-promo-prerelease-sm131",
+ "name": "2018 Pokémon Sm Black Star Promo Celestial Storm Prerelease Celesteela #SM131",
+ "game": "pokemon",
+ "match": [
+  "CELESTEELA",
+  "STAR",
+  "SM131",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 686,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/99698339-fcbe-4d1f-9ba2-7a7d042959de/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

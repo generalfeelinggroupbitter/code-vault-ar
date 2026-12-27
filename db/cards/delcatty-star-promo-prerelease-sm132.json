@@ -1,0 +1,35 @@
+{
+ "id": "delcatty-star-promo-prerelease-sm132",
+ "name": "2018 Black Star Promos - Sun & Moon English Celestial Storm Prerelease Delcatty #SM132",
+ "game": "pokemon",
+ "match": [
+  "DELCATTY",
+  "STAR",
+  "SM132",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-03",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b00b4f18-9b9d-4192-8216-c4c6d409618e/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

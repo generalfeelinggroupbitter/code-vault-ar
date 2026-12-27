@@ -1,0 +1,35 @@
+{
+ "id": "bronzong-star-promo-prerelease-xy21",
+ "name": "2014 Pokémon XY Black Star Promo Prerelease Bronzong #XY21",
+ "game": "pokemon",
+ "match": [
+  "BRONZONG",
+  "STAR",
+  "XY21",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 474,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9c1478af-24ab-46bb-b0eb-8e2c354fae21/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

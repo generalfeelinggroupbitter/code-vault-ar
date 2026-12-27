@@ -1,0 +1,35 @@
+{
+ "id": "dragonair-delta-ex-dragon-frontiers-prerelease-28",
+ "name": "2006 Ex Dragon Frontiers English Prerelease Dragonair Delta #28",
+ "game": "pokemon",
+ "match": [
+  "DRAGONAIR DELTA",
+  "EX DRAGON FRONTIERS",
+  "28",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "CGC 8",
+   "usd": 204,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/37b328d9-0387-47bc-bfd8-ed30b1529c85/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

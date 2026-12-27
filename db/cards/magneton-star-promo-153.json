@@ -1,0 +1,35 @@
+{
+ "id": "magneton-star-promo-153",
+ "name": "2024 Black Star Promos English Surging Sparks Build and Battle Box Magneton #153",
+ "game": "pokemon",
+ "match": [
+  "MAGNETON",
+  "STAR",
+  "153"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bb66ac62-81c0-4c1f-905c-0d2ae9fb9e00/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

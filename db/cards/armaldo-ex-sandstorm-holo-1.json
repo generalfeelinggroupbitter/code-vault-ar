@@ -1,0 +1,36 @@
+{
+ "id": "armaldo-ex-sandstorm-holo-1",
+ "name": "2003 Pokémon Ex Sandstorm Holo Armaldo #1",
+ "game": "pokemon",
+ "match": [
+  "ARMALDO",
+  "EX SANDSTORM",
+  "1"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 8",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4a065b56-c47d-4820-9530-8325200f3a66/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

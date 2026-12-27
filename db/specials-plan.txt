@@ -3,7 +3,7 @@ Queue, in order (mark [x] when imported):
 [x] pokemon test print            -> note "Specials sweep: test prints ($50+)"
 [x] pokemon trophy                -> note "Specials sweep: trophies and prizes ($50+)"
 [x] pokemon staff                 -> note "Specials sweep: staff and prerelease ($50+)"
-[ ] pokemon prerelease            -> note "Specials sweep: prerelease ($50+)"
+[x] pokemon prerelease            -> note "Specials sweep: prerelease ($50+)"
 [ ] pokemon error                 -> note "Specials sweep: errors and misprints ($50+)"
 [ ] pokemon misprint              -> same note
 [ ] pokemon championship          -> note "Specials sweep: championship promos ($50+)"

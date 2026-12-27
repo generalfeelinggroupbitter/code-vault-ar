@@ -1,0 +1,35 @@
+{
+ "id": "hawlucha-star-promo-7",
+ "name": "2023 Star Pokémon Scarlet and Violet Black Promos Hawlucha #007",
+ "game": "pokemon",
+ "match": [
+  "HAWLUCHA",
+  "STAR",
+  "7"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF",
+  "PRERELEASE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 580,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/23525710-0008-4ebc-9f6e-7684bf7a73dc/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

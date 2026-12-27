@@ -1,0 +1,35 @@
+{
+ "id": "seviper-star-promo-prerelease-sm46",
+ "name": "2017 Pokémon Sm Black Star Promo Burning Shadows Prerelease Seviper #SM46",
+ "game": "pokemon",
+ "match": [
+  "SEVIPER",
+  "STAR",
+  "SM46",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3f013225-8ad6-424f-90bf-0562c452de64/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}

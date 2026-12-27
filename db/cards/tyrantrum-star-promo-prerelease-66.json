@@ -1,0 +1,35 @@
+{
+ "id": "tyrantrum-star-promo-prerelease-66",
+ "name": "2026 Black Star Promos English Perfect Order Prerelease Tyrantrum #66",
+ "game": "pokemon",
+ "match": [
+  "TYRANTRUM",
+  "STAR",
+  "66",
+  "PRERELEASE"
+ ],
+ "not": [
+  "JAPANESE",
+  "STAFF"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 9",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d5733057-3488-4f79-ab81-b5f353221a77/sold"
+ ],
+ "note": "Specials sweep: prerelease ($50+)",
+ "asOf": "2026-12-27"
+}
