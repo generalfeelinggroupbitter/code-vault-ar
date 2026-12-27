@@ -1,0 +1,63 @@
+{
+ "id": "umbreon-vmax-sword-shield-evolving-skies-95",
+ "name": "2021 Pokémon Sword and Shield Evolving Skies Umbreon Vmax #095",
+ "game": "pokemon",
+ "match": [
+  "UMBREON VMAX",
+  "SWORD SHIELD EVOLVING SKIES",
+  "95"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 189,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e3571197-4e62-4db5-956f-9d38a0f7e2cb/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}

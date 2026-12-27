@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10247 cards, 670916 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10253 cards, 670938 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147958,6 +147958,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-11-29 at $103
 - **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $405
 
+## 2021 Pokémon Gym Pack Promo Japanese Umbreon #161
+`umbreon-japanese-gym-pack-promo-161` · checked 2026-12-28 · https://alt.xyz/itm/7001201f-c949-4303-8a22-86eee2f42d77/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-30 at $200
+
 ## 2021 Pokémon Japanese Blue Sky Stream Dragonite V #074/067 Alt Art
 `dragonite-v-japanese-blue-sky-stream-alt-art-074` · checked 2026-12-16 · https://alt.xyz/itm/0bcd5d74-3a20-4c97-bff8-89b9b7af5796/sold
 
@@ -148866,6 +148871,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-12-07 at $749
 
+## 2021 Pokémon Sword and Shield Evolving Skies Umbreon Vmax #095
+`umbreon-vmax-sword-shield-evolving-skies-95` · checked 2026-12-28 · https://alt.xyz/itm/e3571197-4e62-4db5-956f-9d38a0f7e2cb/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-18 at $200
+
 ## 2021 Pokémon Sword and Shield Family Game Japanese Pikachu V Deck Greninja V #014
 `greninja-v-japanese-sword-shield-family-game-14` · checked 2026-12-28 · https://alt.xyz/itm/8c0758d4-175f-480f-bc76-b860dead576a/sold
 
@@ -148929,6 +148939,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-v-japanese-sword-shield-start-deck-100-129` · checked 2026-12-28 · https://alt.xyz/itm/4b2c57e1-2cc2-4a30-b5de-c01da866e896/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-11 at $101
+
+## 2021 Pokémon Sword and Shield Vmax Climax High Class Expansion Japanese Umbreon Vmax #245
+`umbreon-vmax-japanese-sword-shield-climax-high-class-expansion-245` · checked 2026-12-28 · https://alt.xyz/itm/51fd7fc4-cf97-41cc-9ed7-34e7c74a2486/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-27 at $186
+
+## 2021 Pokémon Sword and Shield Vmax Climax Japanese Character Super Rare Umbreon V #244
+`umbreon-v-japanese-sword-shield-vmax-climax-244` · checked 2026-12-28 · https://alt.xyz/itm/8dc73bfc-d052-44de-8358-b8d34684b9ae/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-02 at $234
+- **BGS 9**: 1 sale, newest 2026-12-22 at $250
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Pikachu V #045
 `pikachu-v-japanese-sword-shield-vmax-climax-45` · checked 2026-12-27 · https://alt.xyz/itm/ffa34756-ad9b-495d-aeea-1452119e34dc/sold
@@ -155790,6 +155811,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-12-16 at $176
 
+## 2025 Pokémon Astronomical Observatory Hologram Postcards Espeon/Lunatone/Solrock/Umbreon
+`espeon-lunatone-solrock-umbreon-astronomical-observatory-hologram-postcards` · checked 2026-12-28 · https://alt.xyz/itm/fe4d9596-d3cf-4dcb-b365-79dc5bf4bede/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-22 at $200
+
 ## 2025 Pokémon Black Star Promo Mega Evolution Phantasmal Flames Prerelease Ceruledge #014
 `ceruledge-star-mega-evolution-promo-prerelease-14` · checked 2026-12-27 · https://alt.xyz/itm/7a3b7a24-92e3-48fa-8bee-d62fc35736fc/sold
 
@@ -157852,6 +157878,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-ex-star-promo-107` · checked 2026-12-27 · https://alt.xyz/itm/1d0fab36-969e-4271-8b78-f932754de3d6/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-23 at $1,271
+
+## 2026 Black Star Promos English 30th Celebration Upc - Night Umbreon Ex #110
+`umbreon-ex-star-promo-110` · checked 2026-12-28 · https://alt.xyz/itm/9266c25c-159c-48b5-a71a-3534a7bcd429/sold
+
+- **CGC 10**: 4 sales, newest 2026-11-12 at $193
 
 ## 2026 Black Star Promos English Perfect Order Prerelease Tyrantrum #66
 `tyrantrum-star-promo-prerelease-66` · checked 2026-12-27 · https://alt.xyz/itm/d5733057-3488-4f79-ab81-b5f353221a77/sold
