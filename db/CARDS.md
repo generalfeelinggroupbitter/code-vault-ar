@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10234 cards, 670865 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10241 cards, 670895 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -150522,6 +150522,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-02 at $298
 
+## 2022 Pokémon Sword and Shield Black Star Heroes Tins Promo Umbreon V #203
+`umbreon-v-sword-shield-star-heroes-tins-promo-203` · checked 2026-12-28 · https://alt.xyz/itm/ea8697e2-3399-41b0-9506-a45cab70525a/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-24 at $400
+
 ## 2022 Pokémon Sword and Shield Black Star Promo Brilliant Stars Prerelease Holo Lucario #SWSH186
 `lucario-sword-shield-star-brilliant-promo-prerelease-holo-swsh186` · checked 2026-12-27 · https://alt.xyz/itm/5e57218c-d611-4c12-a10f-c9dfa0330f31/sold
 
@@ -152608,6 +152613,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-05-18 at $34
 - **SGC 9.5**: 1 sale, newest 2026-07-11 at $42
 
+## 2023 Pokémon Obsidian Flames Promo Eb Games Exclusive Umbreon #130
+`umbreon-obsidian-flames-promo-130` · checked 2026-12-28 · https://alt.xyz/itm/d7fdbc1b-dde9-4250-9594-c29d8a1f1925/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-13 at $408
+
 ## 2023 Pokémon Obsidian Flames Tyranitar ex #211 Full Art Ultra Rare
 `tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/c4397444-3608-4656-8bf3-179406b96e9f/sold
 
@@ -153260,6 +153270,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `reshiram-zekrom-gx-shining-summon-synergy-simplified-chinese-154` · checked 2026-12-27 · https://alt.xyz/itm/3d105eaa-ce79-4510-9456-c368e326c92a/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-25 at $358
+
+## 2023 Pokémon Sun and Moon Shining Synergy Summon Simplified Chinese Darkrai/Umbreon Gx #158
+`darkrai-umbreon-gx-shining-synergy-summon-simplified-chinese-158` · checked 2026-12-28 · https://alt.xyz/itm/248c24a6-a9cc-4df8-bd69-1b2c59cb656b/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-09 at $400
 
 ## 2023 Pokémon Sun and Moon Simplified Chinese Super Rare Pikachu/Zekrom Gx #166
 `pikachu-zekrom-gx-simplified-chinese-166` · checked 2026-12-27 · https://alt.xyz/itm/e1c77069-448f-47b9-b8a7-45ecd1bbb46f/sold
@@ -157371,6 +157386,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-12 at $390
 
+## 2025 Pokémon Prismatic Evolutions Play! Prize Pack Series 7 Umbreon Ex #060
+`umbreon-ex-prismatic-evolutions-play-prize-pack-series-7-60` · checked 2026-12-28 · https://alt.xyz/itm/80058ed1-02dc-4387-8883-248fb1ab3b3e/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $400
+
 ## 2025 Pokémon Prismatic Evolutions Sylveon ex #156 Special Illustration Rare
 `sylveon-ex-prismatic-evolutions-special-illustration-rare-156` · checked 2026-12-16 · https://alt.xyz/itm/f64ad43b-d43b-45b5-aee5-868c5c4695c2/sold
 
@@ -157649,6 +157669,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-11-21 at $185
 - **BGS 10**: 1 sale, newest 2026-10-18 at $215
+
+## 2025 Pokémon Scarlet and Violet Terastal Fest Ex Korean Special Art Rare Umbreon Ex #217
+`umbreon-ex-scarlet-violet-terastal-fest-korean-217` · checked 2026-12-28 · https://alt.xyz/itm/e0a2c6a0-4f98-4d18-8da1-0aad822e31f7/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $441
+- **BGS 10**: 2 sales, newest 2026-10-21 at $481
 
 ## 2025 Pokémon Simplified Chinese Csvl1 C-Departure Special Pack Charizard Ex #120
 `charizard-ex-simplified-chinese-csvl1-c-departure-special-pack-120` · checked 2026-12-27 · https://alt.xyz/itm/ee4f4ab7-a927-462a-b83b-a2390a9c7e7e/sold
@@ -158056,6 +158082,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-12-02 at $213
 
+## 2026 Pokémon Mega 30th Celebration Premium Deck Set Espeon and Umbreon Japanese Espeon #43
+`espeon-japanese-mega-30th-celebration-premium-deck-set-umbreon-43` · checked 2026-12-28 · https://alt.xyz/itm/c18c0fa5-009f-4f92-8f56-e4c542b6f946/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-09 at $390
+
 ## 2026 Pokémon Mega Evolution Ascended Heroes Mega Charizard Y Ex #022
 `mega-charizard-y-ex-evolution-ascended-heroes-22` · checked 2026-12-27 · https://alt.xyz/itm/2a49550b-3088-4696-88f5-313a5100bc54/sold
 
@@ -158195,6 +158226,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-19 at $410
 - **PSA 9**: 1 sale, newest 2026-10-13 at $206
+
+## 2026 Pokémon Scarlet and Violet Simplified Chinese Terrastal Gathering Enhanced Expansion Umbreon Ex #239
+`umbreon-ex-scarlet-violet-simplified-chinese-239` · checked 2026-12-28 · https://alt.xyz/itm/52b9f13e-6bb2-4076-9163-f8a1c81fdb41/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-11 at $398
 
 ## 2026 Pokémon Scarlet and Violet Stellar Crystal Simplified Chinese Special Art Rare Pikachu Ex #245
 `pikachu-ex-scarlet-violet-stellar-crystal-simplified-chinese-245` · checked 2026-12-27 · https://alt.xyz/itm/be64083d-20a7-4fdd-8910-cd8101496e10/sold
