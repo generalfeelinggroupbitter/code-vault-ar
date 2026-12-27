@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-mega-evolution-promo-53",
+ "name": "2026 Mega Evolution Promos Thai Sushrio Exclusive Pikachu #53",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "MEGA EVOLUTION",
+  "53"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "CGC 7",
+   "usd": 59,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/89f9809f-b0c6-4e9d-a026-33bcccfd88d1/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

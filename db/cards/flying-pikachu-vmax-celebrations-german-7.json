@@ -1,0 +1,40 @@
+{
+ "id": "flying-pikachu-vmax-celebrations-german-7",
+ "name": "2021 Pokémon Celebrations German Flying Pikachu Vmax #7",
+ "game": "pokemon",
+ "match": [
+  "FLYING PIKACHU VMAX",
+  "CELEBRATIONS",
+  "7",
+  "GERMAN"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 92,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7c139317-d684-4713-85ff-65cbc0bf17eb/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

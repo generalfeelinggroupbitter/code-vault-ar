@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-star-scarlet-violet-svp-de-german-promo-holo-27",
+ "name": "2023 Black Star Promos - Scarlet & Violet Svp De - German Paldea Evolved Elite Trainer Box Holo Pikachu #027",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "STAR SCARLET VIOLET SVP DE GERMAN",
+  "27"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 57,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 57,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e85dfce9-d2fd-4603-9226-dca5aafa02de/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

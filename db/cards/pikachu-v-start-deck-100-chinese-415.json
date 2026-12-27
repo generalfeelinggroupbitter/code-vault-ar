@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-v-start-deck-100-chinese-415",
+ "name": "2022 Pokémon Start Deck 100 Chinese Pikachu V #415",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU V",
+  "START DECK 100 CHINESE",
+  "415"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4e80282f-0ca8-48d9-85b9-a6e8a2eb9ddd/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-japanese-30th-celebration-holo-28",
+ "name": "2026 Pokémon 30th Celebration Japanese Rare 12 Holo Pikachu #028",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "30TH CELEBRATION",
+  "28"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 59,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/17338678-4428-46fa-af72-4f7549569669/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

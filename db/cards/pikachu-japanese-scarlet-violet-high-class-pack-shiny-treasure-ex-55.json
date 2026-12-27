@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-scarlet-violet-high-class-pack-shiny-treasure-ex-55",
+ "name": "2023 Pokémon Scarlet and Violet High Class Pack Shiny Treasure Ex Japanese Pikachu #055",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET HIGH CLASS PACK SHINY TREASURE EX",
+  "55"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 57,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 59,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b9be99c7-9571-484f-855f-792ef17d8d7e/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
