@@ -1,0 +1,45 @@
+{
+ "id": "charizard-vstar-sword-shield-crown-zenith-19",
+ "name": "2023 Pokémon Sword and Shield Crown Zenith Charizard Vstar #19",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD VSTAR",
+  "SWORD SHIELD CROWN ZENITH",
+  "19"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "BGS 10",
+   "usd": 184,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b37202ac-a6b1-4da4-98e5-b246179459d8/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

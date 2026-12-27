@@ -1,0 +1,52 @@
+{
+ "id": "charizard-vmax-sword-shield-shining-fates-spanish-sv107",
+ "name": "2021 Pokémon Sword & Shield Shining Fates Spanish Charizard Vmax #SV107",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD VMAX",
+  "SWORD SHIELD SHINING FATES",
+  "SV107",
+  "SPANISH"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "BGS 10",
+   "usd": 221,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "BGS 9.5",
+   "usd": 172,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "BGS 9.5",
+   "usd": 170,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "BGS 9.5",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2838929b-4bd7-46d3-bad3-094a0f5be0b0/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "charizard-ex-shiny-treasure-sv4a-i-indonesian-349",
+ "name": "2023 Shiny Treasure Ex - Sv4a I - Indonesian Charizard Ex #349",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "SHINY TREASURE SV4A I INDONESIAN",
+  "349"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/55b21e28-2426-4ac8-bb4e-1f195947d9b1/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

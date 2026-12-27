@@ -1,0 +1,45 @@
+{
+ "id": "charizard-gx-sword-shield-chinese-promo-74",
+ "name": "2020 Pokémon Sword and Shield Chinese Promos Charizard Gx #074SP",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD GX",
+  "SWORD SHIELD CHINESE",
+  "74SP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 156,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 499,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 166,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b29bea4c-9a23-4cc6-bb3d-585acce22ae5/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
