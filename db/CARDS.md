@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10215 cards, 670732 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10216 cards, 670734 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -157803,6 +157803,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-11-21 at $250
 - **BBlack Label 10**: 1 sale, newest 2026-12-09 at $2,950
+
+## 2026 Pokémon 30th Celebration Japanese Holo Pikachu Ex #47
+`pikachu-ex-japanese-30th-celebration-holo-47` · checked 2026-12-28 · https://alt.xyz/itm/2f643678-3e3d-4295-837c-b1b10c0457c1/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-05 at $50
 
 ## 2026 Pokémon 30th Celebration Japanese Pikachu Rare #11 Holo Pikachu #27
 `pikachu-japanese-30th-celebration-holo-27` · checked 2026-12-28 · https://alt.xyz/itm/5c5fe9b8-d003-47fb-9c66-2613db6a6099/sold

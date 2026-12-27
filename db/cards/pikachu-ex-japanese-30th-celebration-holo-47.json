@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-japanese-30th-celebration-holo-47",
+ "name": "2026 Pokémon 30th Celebration Japanese Holo Pikachu Ex #47",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "30TH CELEBRATION",
+  "47"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2f643678-3e3d-4295-837c-b1b10c0457c1/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
