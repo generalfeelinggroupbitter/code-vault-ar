@@ -1,0 +1,39 @@
+{
+ "id": "flying-pikachu-v-25th-anniversary-collection-chinese-23",
+ "name": "2021 Pokémon 25th Anniversary Collection Chinese Flying Pikachu V #023",
+ "game": "pokemon",
+ "match": [
+  "FLYING PIKACHU V",
+  "25TH ANNIVERSARY COLLECTION CHINESE",
+  "23"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 53,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/00320e4f-302a-474a-b532-aea92c2f7f65/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

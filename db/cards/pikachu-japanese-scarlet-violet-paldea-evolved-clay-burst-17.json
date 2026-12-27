@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-scarlet-violet-paldea-evolved-clay-burst-17",
+ "name": "2023 Pokémon Scarlet and Violet Paldea Evolved Clay Burst Japanese Pikachu #17",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET PALDEA EVOLVED CLAY BURST",
+  "17"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c7b34307-ea33-4204-beb2-61584b4c5e9c/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

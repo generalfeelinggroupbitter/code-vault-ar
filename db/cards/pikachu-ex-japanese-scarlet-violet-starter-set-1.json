@@ -1,0 +1,49 @@
+{
+ "id": "pikachu-ex-japanese-scarlet-violet-starter-set-1",
+ "name": "2023 Pokémon Scarlet and Violet Ex Starter Set Japanese Pikachu Ex #001",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "SCARLET VIOLET STARTER SET",
+  "1"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 64,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d7a677a0-a754-431c-a779-f961b47ba5f7/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
