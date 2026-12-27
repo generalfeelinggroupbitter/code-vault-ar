@@ -1,0 +1,39 @@
+{
+ "id": "charmander-paldean-fates-7",
+ "name": "2025 Pokémon Paldean Fates Charizard Ex Special Collection Charmander #007",
+ "game": "pokemon",
+ "match": [
+  "CHARMANDER",
+  "PALDEAN FATES",
+  "7"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 290,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/60ec211a-3b9a-4daf-a7a3-1c902fb5f494/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

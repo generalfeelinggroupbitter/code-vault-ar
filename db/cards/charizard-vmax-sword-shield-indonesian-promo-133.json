@@ -1,0 +1,39 @@
+{
+ "id": "charizard-vmax-sword-shield-indonesian-promo-133",
+ "name": "2020 Pokémon Sword and Shield Indonesian Promos Charizard Vmax #133SP",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD VMAX",
+  "SWORD SHIELD INDONESIAN",
+  "133SP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 610,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "BGS 10",
+   "usd": 348,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f8d2d62a-a312-4337-8a99-fb59927e0316/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

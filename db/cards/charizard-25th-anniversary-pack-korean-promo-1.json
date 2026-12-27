@@ -1,0 +1,39 @@
+{
+ "id": "charizard-25th-anniversary-pack-korean-promo-1",
+ "name": "2021 Pokémon 25th Anniversary Edition Promo Pack Korean Charizard #1",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "25TH ANNIVERSARY PACK KOREAN",
+  "1"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 365,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 293,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a0556069-8cc6-477e-a478-bee037772dac/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

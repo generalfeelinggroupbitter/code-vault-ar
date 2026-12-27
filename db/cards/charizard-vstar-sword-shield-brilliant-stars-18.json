@@ -1,0 +1,39 @@
+{
+ "id": "charizard-vstar-sword-shield-brilliant-stars-18",
+ "name": "2022 Pokémon Sword and Shield Brilliant Stars Jumbo Charizard Vstar #18",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD VSTAR",
+  "SWORD SHIELD BRILLIANT STARS",
+  "18"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 676,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 289,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1f0fc94f-58c9-4e3b-bfea-9da7e0986ecd/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
