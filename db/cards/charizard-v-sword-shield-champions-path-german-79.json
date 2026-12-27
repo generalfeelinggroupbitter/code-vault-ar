@@ -1,0 +1,40 @@
+{
+ "id": "charizard-v-sword-shield-champions-path-german-79",
+ "name": "2020 Pokémon Sword and Shield Champion's Path German Charizard V #79",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD V",
+  "SWORD SHIELD CHAMPIONS PATH",
+  "79",
+  "GERMAN"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 394,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 392,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d5b2fa39-3e9e-4f2e-8137-5190978715b2/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

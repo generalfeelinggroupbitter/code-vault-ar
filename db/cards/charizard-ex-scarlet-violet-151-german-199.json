@@ -1,0 +1,45 @@
+{
+ "id": "charizard-ex-scarlet-violet-151-german-199",
+ "name": "2023 Pokémon Scarlet and Violet 151 German Charizard Ex #199",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "SCARLET VIOLET 151 GERMAN",
+  "199"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 610,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 402,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 422,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9ef924e2-4e67-457b-8c32-95c5bd7dee19/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}

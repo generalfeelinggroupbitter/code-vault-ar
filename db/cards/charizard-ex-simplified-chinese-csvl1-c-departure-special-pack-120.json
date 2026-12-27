@@ -1,0 +1,39 @@
+{
+ "id": "charizard-ex-simplified-chinese-csvl1-c-departure-special-pack-120",
+ "name": "2025 Pokémon Simplified Chinese Csvl1 C-Departure Special Pack Charizard Ex #120",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "SIMPLIFIED CHINESE CSVL1 C DEPARTURE SPECIAL PACK",
+  "120"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 427,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 445,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ee4f4ab7-a927-462a-b83b-a2390a9c7e7e/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
