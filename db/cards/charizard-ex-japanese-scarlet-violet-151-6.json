@@ -1,0 +1,37 @@
+{
+ "id": "charizard-ex-japanese-scarlet-violet-151-6",
+ "name": "2023 Pokémon Scarlet and Violet 151 Japanese Charizard Ex #006",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "SCARLET VIOLET 151",
+  "6"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "BGS 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "SGC 10",
+   "usd": 210,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1a07240a-9b26-44f0-b4e0-5eb171d75fbb/sold"
+ ],
+ "note": "Specials sweep: top modern Charizard ($50+)",
+ "asOf": "2026-12-27"
+}
