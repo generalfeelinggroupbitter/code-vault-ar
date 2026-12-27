@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-center-award-delivery-sticker-holo",
+ "name": "2023 Pokémon Center Pikachu Award Delivery! Sticker Holo Pikachu",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "CENTER AWARD DELIVERY STICKER"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/91b75876-10d1-4390-9808-76526aee44b9/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

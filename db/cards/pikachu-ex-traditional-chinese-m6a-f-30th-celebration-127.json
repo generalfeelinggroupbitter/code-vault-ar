@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-traditional-chinese-m6a-f-30th-celebration-127",
+ "name": "2026 Pokémon Traditional Chinese M6a F-30th Celebration Special Art Rare Pikachu Ex #127",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "TRADITIONAL CHINESE M6A F 30TH CELEBRATION",
+  "127"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 149,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 104,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3f3689d1-16cf-4bc7-b723-7dff404e8723/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

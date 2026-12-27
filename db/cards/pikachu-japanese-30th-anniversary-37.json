@@ -1,0 +1,37 @@
+{
+ "id": "pikachu-japanese-30th-anniversary-37",
+ "name": "2026 Pokémon 30th Anniversary Japanese Pikachu Rare #21 Pikachu #37",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "30TH ANNIVERSARY",
+  "37"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c429ed77-1caf-41be-8e79-5905cc363731/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}

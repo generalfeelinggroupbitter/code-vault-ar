@@ -1,0 +1,37 @@
+{
+ "id": "flying-pikachu-v-japanese-25th-anniversary-collection-23",
+ "name": "2021 Pokémon 25th Anniversary Collection Japanese Flying Pikachu V #23",
+ "game": "pokemon",
+ "match": [
+  "FLYING PIKACHU V",
+  "25TH ANNIVERSARY COLLECTION",
+  "23"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 126,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "BGS 10",
+   "usd": 325,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/043f6b07-6f75-4a50-9d0a-2509c9df57e2/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-28"
+}
