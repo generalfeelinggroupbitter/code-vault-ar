@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-9025 cards, 664661 verified sales. Updated 2026-12-26. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+9071 cards, 664720 verified sales. Updated 2026-12-27. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1081,6 +1081,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-10-06 at $306
 - **PSA 8**: 1 sale, newest 2026-10-07 at $76
 - **PSA 5**: 1 sale, newest 2026-12-06 at $56
+
+## 1996 Pokémon Base Set Japanese No Opaque Layer Test Print Blastoise/Magneton
+`blastoise-magneton-japanese-base-set-test-print-no-opaque-layer` · checked 2026-12-27 · https://alt.xyz/itm/7b56e721-b9b0-4ea4-9805-c0028fae04b6/sold
+
+- **CGC 9**: 1 sale, newest 2026-11-26 at $21,054
+
+## 1996 Pokémon Base Set Japanese No Opaque Layer Test Print Chansey/Clefairy
+`chansey-clefairy-japanese-base-set-test-print-no-opaque-layer` · checked 2026-12-27 · https://alt.xyz/itm/1646526d-dd6d-424c-a86b-1dc5b7608d80/sold
+
+- **CGC 9**: 1 sale, newest 2026-11-26 at $7,260
+
+## 1996 Pokémon Base Set Japanese No Opaque Layer Test Print Poliwrath/Zapdos
+`poliwrath-zapdos-japanese-base-set-test-print-no-opaque-layer` · checked 2026-12-27 · https://alt.xyz/itm/9468869c-1933-4f18-b1d2-ef0a0f2abff6/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $15,000
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Alakazam #065
 `alakazam-bandai-carddass-vending-1996-green-prism-65` · checked 2026-12-11 · https://alt.xyz/itm/725330e1-dabb-43d3-af0c-98d4d89b9449/sold
@@ -3765,6 +3780,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 2 sales, newest 2026-10-12 at $610
 - **CGC 5.5**: 1 sale, newest 2026-10-05 at $348
 - **CGC 6.5**: 2 sales, newest 2026-11-30 at $300
+
+## 1996 Pokémon Japanese No Opaque Layer Test Print Chancey/Gyarados
+`chancey-gyarados-japanese-test-print-no-opaque-layer` · checked 2026-12-27 · https://alt.xyz/itm/83654e7a-7c78-47ef-a35b-49e2aba7d431/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-15 at $13,800
+
+## 1996 Pokémon Japanese No Opaque Layer Test Print Charizard/Nidoking
+`charizard-nidoking-japanese-test-print-no-opaque-layer` · checked 2026-12-27 · https://alt.xyz/itm/5cc26a12-5a41-4dc3-9b8b-d6a09574e9be/sold
+
+- **CGC 8**: 1 sale, newest 2026-11-01 at $24,600
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Articuno #144
 `articuno-bandai-carddass-vending-1997-prism-144` · checked 2026-12-11 · https://alt.xyz/itm/8c22c413-f577-4ff5-8081-a78bd644e2d6/sold
@@ -6483,6 +6508,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-19 at $8
 - **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $265
 
+## 1998 Jungle - Unlimited - Test Print English White Border Jolteon #20
+`jolteon-jungle-test-print-20` · checked 2026-12-27 · https://alt.xyz/itm/1732a7ec-3ad1-4b40-890b-192fbabd98ad/sold
+
+- **CGC 4.5**: 1 sale, newest 2026-12-17 at $1,647
+
+## 1998 Jungle - Unlimited - Test Print English White Border Snorlax #27
+`snorlax-jungle-test-print-27` · checked 2026-12-27 · https://alt.xyz/itm/308300a2-5048-46af-9baa-3de3094e79dc/sold
+
+- **CGC 7.5**: 1 sale, newest 2026-12-17 at $10,101
+
 ## 1998 Pokémon Japanese Bandai Carddass Vending Prism Double Pikachu #3
 `double-pikachu-bandai-carddass-vending-1998-prism-3` · checked 2026-12-05 · -
 
@@ -8991,6 +9026,62 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-16 at $564
 - **CGC Authentic**: 1 sale, newest 2026-10-31 at $19
 
+## 1999 "Disco" Holo Test Print English Shadowless Base Set Magneton #9
+`magneton-disco-test-print-shadowless-holo-9` · checked 2026-12-27 · https://alt.xyz/itm/55440050-9595-4add-8b9d-539fe29a3515/sold
+
+- **CGC 4.5**: 1 sale, newest 2026-12-05 at $5,100
+
+## 1999 "Disco" Holo Test Print English Shadowless Base Set Ninetales #12
+`ninetales-disco-test-print-shadowless-holo-12` · checked 2026-12-27 · https://alt.xyz/itm/88f362f3-a447-4555-9dfd-a1f6d4502186/sold
+
+- **CGC 7.5**: 1 sale, newest 2026-10-08 at $6,100
+
+## 1999 "Disco" Holo Test Print English Shadowless Base Set Venusaur #15
+`venusaur-disco-test-print-shadowless-holo-15` · checked 2026-12-27 · https://alt.xyz/itm/869ae025-c0f4-463b-8e8b-c11bc65e4812/sold
+
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $3,650
+
+## 1999 Base Set Test Print - English Cosmos Holo Nidoking #11
+`nidoking-base-set-test-print-cosmos-holo-11` · checked 2026-12-27 · https://alt.xyz/itm/98693ded-e4d2-4309-9341-95a1abf2492c/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-11 at $8,200
+
+## 1999 Base Set Test Print English Cosmos Holo Alakazam #1
+`alakazam-base-set-test-print-cosmos-holo-1` · checked 2026-12-27 · https://alt.xyz/itm/add4846b-91b6-458f-a4bd-f8b4dee37817/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-12-12 at $4,750
+
+## 1999 Base Set Test Print English Cosmos Holo Gyarados #6
+`gyarados-base-set-test-print-cosmos-holo-6` · checked 2026-12-27 · https://alt.xyz/itm/ed8b16f7-e851-45ff-8307-2a385739cedc/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $3,840
+
+## 1999 Base Set Test Print English Cosmos Holo Hitmonchan #7
+`hitmonchan-base-set-test-print-cosmos-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/7505a483-6d7c-4954-8ca2-3acc1310bc4e/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $5,521
+
+## 1999 Base Set Test Print English Cosmos Holo Zapdos #16
+`zapdos-base-set-test-print-cosmos-holo-16` · checked 2026-12-27 · https://alt.xyz/itm/916a46ad-2bfb-408b-a99f-1dc796d0e82d/sold
+
+- **CGC 10**: 1 sale, newest 2026-12-12 at $5,000
+- **CGC 9**: 1 sale, newest 2026-10-25 at $4,396
+
+## 1999 Jungle - Unlimited - Test Print English White Border Electrode #18
+`electrode-jungle-test-print-18` · checked 2026-12-27 · https://alt.xyz/itm/36ec567b-49a7-4341-a6f3-eaf9c4c1f980/sold
+
+- **CGC 8**: 1 sale, newest 2026-12-20 at $1,025
+
+## 1999 Jungle - Unlimited - Test Print English White Border Nidoqueen #23
+`nidoqueen-jungle-test-print-23` · checked 2026-12-27 · https://alt.xyz/itm/2884c51e-5181-4610-b738-96c895b8061b/sold
+
+- **CGC 8**: 1 sale, newest 2026-12-17 at $1,234
+
+## 1999 Jungle - Unlimited - Test Print English White Border Wigglytuff #32
+`wigglytuff-jungle-test-print-32` · checked 2026-12-27 · https://alt.xyz/itm/1b84e042-2ee7-4eee-b604-360bac02e3d6/sold
+
+- **CGC 4.5**: 1 sale, newest 2026-12-20 at $966
+
 ## 1999 Pokémon Base Set 1st Edition Alakazam #1/102 Holo
 `alakazam-base-set-1st-edition-holo-1` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Heritage, https://alt.xyz/itm/9cf98842-8a4a-4ac0-ae20-7e2363b13fa8/external
 
@@ -9540,6 +9631,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4.5**: 1 sale, newest 2026-06-27 at $438
 - **PSA 8.5**: 1 sale, newest 2026-08-10 at $1,600
 
+## 1999 Pokémon Base Set Cosmos Holo Test Print Ninetales #12
+`ninetales-base-set-cosmos-test-print-holo-12` · checked 2026-12-27 · https://alt.xyz/itm/5773bec2-ab05-4f43-ba34-d53a49774b9f/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-15 at $15,901
+
 ## 1999 Pokémon Base Set Shadowless Alakazam #1/102 Holo
 `alakazam-base-set-shadowless-holo-1` · checked 2026-12-16 · Alt, Fanatics, eBay (3-year), Heritage, https://alt.xyz/itm/a6131648-9d29-4daf-b9ac-9aebd560e062/external
 
@@ -9778,6 +9874,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 1 sale, newest 2026-02-01 at $72
 - **SGC 4**: 1 sale, newest 2026-06-16 at $35
 
+## 1999 Pokémon Base Set Shadowless Disco Holo Test Print Mewtwo #10
+`mewtwo-base-set-test-print-disco-shadowless-holo-10` · checked 2026-12-27 · https://alt.xyz/itm/ffeedcef-0592-4049-876f-5b74a63cbf45/sold
+
+- **CGC 5.5**: 1 sale, newest 2026-12-08 at $9,875
+
 ## 1999 Pokémon Base Set Shadowless Gyarados #6/102 Holo
 `gyarados-base-set-shadowless-holo-6` · checked 2026-12-16 · Alt, Fanatics, https://alt.xyz/itm/66d828fe-c2c6-4a4d-a553-462721d322b4/external
 
@@ -9861,6 +9962,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 8 sales, newest 2026-11-29 at $48
 - **CGC Authentic**: 2 sales, newest 2026-05-24 at $49
 - **PSA 6.5**: 1 sale, newest 2026-07-09 at $70
+
+## 1999 Pokémon Base Set Shadowless Holo Disco Test Print Alakazam #1
+`alakazam-base-set-test-print-disco-shadowless-holo-1` · checked 2026-12-27 · https://alt.xyz/itm/9f170068-3a10-4d9b-85e5-796064a6b1eb/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-29 at $14,406
+
+## 1999 Pokémon Base Set Shadowless Holo Disco Test Print Clefairy #5
+`clefairy-base-set-test-print-disco-shadowless-holo-5` · checked 2026-12-27 · https://alt.xyz/itm/1999494a-609c-40a0-9074-a9360a7bdd90/sold
+
+- **CGC 5.5**: 1 sale, newest 2026-10-28 at $4,308
 
 ## 1999 Pokémon Base Set Shadowless Magneton #9/102 Holo
 `magneton-base-set-shadowless-holo-9` · checked 2026-12-16 · Alt, https://alt.xyz/itm/6683b1c5-1bf3-4bcf-9bf2-dadf50b4640c/sold
@@ -10981,6 +11092,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-06-30 at $45
 - **SGC 8**: 1 sale, newest 2026-05-22 at $64
 - **SGC 9**: 2 sales, newest 2026-06-03 at $61
+
+## 1999 Pokémon Base Shadowless Partial Print Disco Holo Test Print Zapdos #16
+`zapdos-base-test-print-disco-partial-shadowless-holo-16` · checked 2026-12-27 · https://alt.xyz/itm/c64c385c-3c90-4725-8e26-c21ae8af369f/sold
+
+- **CGC 6**: 1 sale, newest 2026-12-17 at $31,452
 
 ## 1999 Pokémon Fossil 1st Edition Aerodactyl #1/62 Holo
 `aerodactyl-fossil-1st-edition-holo-1` · checked 2026-12-16 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/0ada1d8f-5ca5-4ba2-9d92-dd612ab5b2d9/sold
@@ -14626,6 +14742,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 3**: 2 sales, newest 2026-08-19 at $17
 - **SGC 6**: 1 sale, newest 2026-10-31 at $27
 - **SGC 7**: 1 sale, newest 2026-08-12 at $51
+
+## 1999 Pokémon Shadowless Base Set Disco Holo Test Print Hitmonchan #7
+`hitmonchan-test-print-disco-shadowless-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/38ccddf7-dba1-46d1-8c3d-388d2d4a620d/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-08 at $6,900
+- **CGC 8**: 1 sale, newest 2026-12-08 at $7,975
+
+## 1999 Pokémon Shadowless Holo Disco Test Print Chansey #3
+`chansey-test-print-disco-shadowless-holo-3` · checked 2026-12-27 · https://alt.xyz/itm/fed03dc3-6a38-418f-8683-0e7a4552efac/sold
+
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $6,600
+
+## 2000 Base Set - Test Prints/Oddities English Matchprint Starter Deck A Fighting Energy #97
+`fighting-energy-base-set-test-prints-oddities-matchprint-97` · checked 2026-12-27 · https://alt.xyz/itm/cb95f415-f0e8-44d8-83bf-f21ab331ed8f/sold
+
+- **CGC 10**: 2 sales, newest 2026-12-16 at $185
+- **CGC 9.5**: 1 sale, newest 2026-11-13 at $85
+- **CGC 9**: 4 sales, newest 2026-10-29 at $110
+- **CGC 8.5**: 3 sales, newest 2026-10-17 at $84
+
+## 2000 Base Set - Test Prints/Oddities English Matchprint Starter Deck A Rattata #61
+`rattata-base-set-test-prints-oddities-matchprint-61` · checked 2026-12-27 · https://alt.xyz/itm/b09d82ae-5bb4-4d87-97e7-39715dda8733/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-19 at $260
 
 ## 2000 Pokémon Base Set 2 Alakazam #1/130 Holo
 `alakazam-base-set-2-holo-1` · checked 2026-12-16 · Alt, Fanatics, eBay (3-year), Heritage, https://alt.xyz/itm/0c5b5b00-ac21-4846-ab80-c23739d3dfde/sold
@@ -20170,6 +20310,61 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2026-11-03 at $150
 - **SGC 9**: 1 sale, newest 2026-03-08 at $101
 
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Alakazam #1
+`dark-alakazam-team-rocket-test-prints-spectratech-1` · checked 2026-12-27 · https://alt.xyz/itm/578525a7-78ec-4bb2-8d84-d1397ab9f4ef/sold
+
+- **CGC 6**: 1 sale, newest 2026-11-29 at $5,192
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Blastoise #3
+`dark-blastoise-team-rocket-test-prints-spectratech-3` · checked 2026-12-27 · https://alt.xyz/itm/bf07d1b6-31d7-474e-8782-fc1bb69e021e/sold
+
+- **CGC 7**: 1 sale, newest 2026-11-15 at $10,615
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Blastoise Dark Vileplume #3
+`dark-blastoise-vileplume-team-rocket-test-prints-spectratech-3` · checked 2026-12-27 · https://alt.xyz/itm/f24b1dab-e3a5-43ef-9ac8-530f8778b621/sold
+
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $10,370
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Charizard Rocket's Sneak Attack #4
+`dark-charizard-rockets-sneak-attack-team-test-prints-spectratech-4` · checked 2026-12-27 · https://alt.xyz/itm/d48b9cb4-6a72-40ff-894f-1a0ac46b684a/sold
+
+- **CGC 6**: 1 sale, newest 2026-11-08 at $8,540
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Dragonite #5
+`dark-dragonite-team-rocket-test-prints-spectratech-5` · checked 2026-12-27 · https://alt.xyz/itm/bf4463dd-f4c1-432d-91ac-680eb14f352c/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $13,420
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Dragonite Dark Machamp #5
+`dark-dragonite-machamp-team-rocket-test-prints-spectratech-5` · checked 2026-12-27 · https://alt.xyz/itm/b6f7e490-4616-46b6-ac43-e5714f40a296/sold
+
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $7,930
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Dugtrio Dark Hypno #6
+`dark-dugtrio-hypno-team-rocket-test-prints-spectratech-6` · checked 2026-12-27 · https://alt.xyz/itm/5c5728f3-d83f-4052-8d81-086e17d7c99a/sold
+
+- **CGC 7**: 2 sales, newest 2026-12-25 at $5,270
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Magneton Dark Raichu #11
+`dark-magneton-raichu-team-rocket-test-prints-spectratech-11` · checked 2026-12-27 · https://alt.xyz/itm/21a64080-9286-4241-a968-aeefb547c887/sold
+
+- **CGC 4.5**: 1 sale, newest 2026-12-20 at $7,625
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Magneton Dark Weezing #11
+`dark-magneton-weezing-team-rocket-test-prints-spectratech-11` · checked 2026-12-27 · https://alt.xyz/itm/cd2fcd50-305a-4526-8c08-0d4dfa2641bc/sold
+
+- **CGC 4.5**: 1 sale, newest 2026-10-07 at $1,675
+
+## 2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Rainbow Energy Dark Gyarados #17
+`rainbow-energy-dark-gyarados-team-rocket-test-prints-spectratech-17` · checked 2026-12-27 · https://alt.xyz/itm/4cca8b49-822e-4d36-9c23-df029bf42904/sold
+
+- **CGC 5**: 1 sale, newest 2026-12-20 at $3,416
+
+## 2000 Team Rocket - Unlimited - Test Prints English Uv Coated Spectratech Foil Test Print Dark Raichu Dark Dragonite #83
+`dark-raichu-dragonite-team-rocket-test-prints-spectratech-83` · checked 2026-12-27 · https://alt.xyz/itm/31b98307-14a9-43ac-ab7a-d224728f5b7d/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $7,387
+
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Alakazam #116 Holo 1st Edition
 `alakazam-japanese-base-expansion-pack-1st-edition-holo-116` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/b9b8dcb4-9d9d-40c6-aac1-dab2a05ac868/sold
 
@@ -24255,6 +24450,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 11 sales, newest 2026-12-04 at $84
 - **CGC Authentic**: 6 sales, newest 2026-09-27 at $42
 - **SGC 9.5**: 1 sale, newest 2026-09-10 at $195
+
+## 2002 Expedition - Test Prints/Oddities - English Matchprint Darkness Energy #158
+`darkness-energy-expedition-test-prints-oddities-matchprint-158` · checked 2026-12-27 · https://alt.xyz/itm/5bd03e18-c481-4d56-841e-98e0d25a6f47/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $1,464
 
 ## 2002 Pokémon Aquapolis Holo Ampharos #H1/H32
 `ampharos-aquapolis-holo-h1` · checked 2026-12-16 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/40d8476e-dd93-4b76-9ae3-caab9f005421/sold
@@ -83835,6 +84035,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-12 at $510
 - **SGC 5**: 1 sale, newest 2024-06-01 at $16
 - **SGC 9**: 1 sale, newest 2022-03-29 at $100
+
+## 2012 Pokémon Next Destinies Test Print Without Text Regigigas Ex
+`regigigas-ex-next-destinies-test-print-without-text` · checked 2026-12-27 · https://alt.xyz/itm/f4b957e5-06fa-47aa-a570-d1280a08c422/sold
+
+- **CGC 8**: 1 sale, newest 2026-11-03 at $1,500
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Cobalion Ex #73
 `cobalion-ex-japanese-plasma-gale-1st-edition-73` · checked 2026-12-21 · https://alt.xyz/itm/f651a6f8-7f45-4012-9306-397e7aa9b97f/sold, https://alt.xyz/itm/4f8e1728-5044-4d8b-bb57-da3d7360ba7c/sold
@@ -143573,6 +143778,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-11 at $138
 - **SGC 10**: 1 sale, newest 2026-05-03 at $295
 
+## 2020 Unnumbered Energy Cards English "Make-Ready" Test Print Psychic Energy
+`psychic-energy-unnumbered-cards-test-print-make-ready` · checked 2026-12-27 · https://alt.xyz/itm/a427aa80-1670-4c8f-8ed5-ab360db10d1f/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-21 at $400
+- **CGC 9**: 1 sale, newest 2026-10-28 at $215
+
+## 2021 Evolving Skies Test Print - Spanish "Make-Ready" Test Print Raihan #152
+`raihan-evolving-skies-test-print-spanish-make-ready-152` · checked 2026-12-27 · https://alt.xyz/itm/63bdf8ed-df99-469c-8192-054206610db5/sold
+
+- **CGC 7.5**: 1 sale, newest 2026-12-17 at $225
+
+## 2021 Evolving Skies Test Print Spanish "Make-Ready" Test Print Fletchinder #139
+`fletchinder-evolving-skies-test-print-spanish-make-ready-139` · checked 2026-12-27 · https://alt.xyz/itm/3c55f412-3e28-4e5c-ac8c-04228e3fd5fd/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $62
+
+## 2021 Evolving Skies Test Print Spanish "Make-Ready" Test Print Stormy Mountains #161
+`stormy-mountains-evolving-skies-test-print-spanish-make-ready-161` · checked 2026-12-27 · https://alt.xyz/itm/d3c4de88-14bf-4c98-9717-c8e2d73a8fea/sold
+
+- **CGC 8**: 1 sale, newest 2026-10-25 at $81
+
 ## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
 `charizard-celebrations-classic-collection-holo-4` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/c9479f7e-ab38-47e8-9e72-446bdbba1cbf/sold
 > ⚠️ PSA 10 sale of $2,275 on 2026-10-10 is far from the usual $535 (left out of the price)
@@ -144015,6 +144241,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-27 at $750
 - **SGC 10**: 2 sales, newest 2026-10-04 at $1,525
 - **SGC 9.5**: 2 sales, newest 2026-09-28 at $1,249
+
+## 2021 Pokémon Evolving Skies Spanish Make-Ready Test Print Braviary #137
+`braviary-evolving-skies-spanish-test-print-make-ready-137` · checked 2026-12-27 · https://alt.xyz/itm/b868de99-119f-4720-81c0-c06d421c2e23/sold
+
+- **CGC 7**: 1 sale, newest 2026-11-26 at $68
 
 ## 2021 Pokémon Evolving Skies Sylveon V #184/203 Alternate Art
 `sylveon-v-evolving-skies-alt-art-184` · checked 2026-12-16 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/2777c77a-1e44-4517-b7b1-275342814ee0/sold
@@ -148152,6 +148383,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 10 sales, newest 2026-08-09 at $74
 - **SGC 9.5**: 16 sales, newest 2026-11-01 at $62
 - **TAG 10**: 1 sale, newest 2026-09-10 at $310
+
+## 2023 Trick Or Trade Booster Test Print English Test Print Holo Pikachu #62
+`pikachu-trick-or-trade-booster-test-print-holo-62` · checked 2026-12-27 · https://alt.xyz/itm/2fcf223d-f34a-426f-b933-fc8a3993f6a6/sold
+
+- **CGC 7**: 1 sale, newest 2026-12-10 at $134
 
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
 `ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-07 · eBay (3-year), Fanatics

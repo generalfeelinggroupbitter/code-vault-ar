@@ -1,0 +1,31 @@
+{
+ "id": "chancey-gyarados-japanese-test-print-no-opaque-layer",
+ "name": "1996 Pokémon Japanese No Opaque Layer Test Print Chancey/Gyarados",
+ "game": "pokemon",
+ "match": [
+  "CHANCEY GYARADOS",
+  "TEST PRINT",
+  "NO OPAQUE"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "CGC 10",
+   "usd": 13800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/83654e7a-7c78-47ef-a35b-49e2aba7d431/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

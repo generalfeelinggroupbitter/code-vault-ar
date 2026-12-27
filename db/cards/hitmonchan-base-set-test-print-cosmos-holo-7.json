@@ -1,0 +1,35 @@
+{
+ "id": "hitmonchan-base-set-test-print-cosmos-holo-7",
+ "name": "1999 Base Set Test Print English Cosmos Holo Hitmonchan #7",
+ "game": "pokemon",
+ "match": [
+  "HITMONCHAN",
+  "BASE SET TEST PRINT",
+  "7",
+  "COSMOS"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8.5",
+   "usd": 5521,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7505a483-6d7c-4954-8ca2-3acc1310bc4e/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

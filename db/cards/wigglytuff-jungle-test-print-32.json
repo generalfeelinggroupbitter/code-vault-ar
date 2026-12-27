@@ -1,0 +1,33 @@
+{
+ "id": "wigglytuff-jungle-test-print-32",
+ "name": "1999 Jungle - Unlimited - Test Print English White Border Wigglytuff #32",
+ "game": "pokemon",
+ "match": [
+  "WIGGLYTUFF",
+  "JUNGLE TEST PRINT",
+  "32"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "CGC 4.5",
+   "usd": 966,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1b84e042-2ee7-4eee-b604-360bac02e3d6/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

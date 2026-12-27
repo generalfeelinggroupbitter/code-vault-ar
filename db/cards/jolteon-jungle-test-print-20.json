@@ -1,0 +1,33 @@
+{
+ "id": "jolteon-jungle-test-print-20",
+ "name": "1998 Jungle - Unlimited - Test Print English White Border Jolteon #20",
+ "game": "pokemon",
+ "match": [
+  "JOLTEON",
+  "JUNGLE TEST PRINT",
+  "20"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "CGC 4.5",
+   "usd": 1647,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1732a7ec-3ad1-4b40-890b-192fbabd98ad/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

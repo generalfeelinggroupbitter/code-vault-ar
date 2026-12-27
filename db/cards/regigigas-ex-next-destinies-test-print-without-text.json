@@ -1,0 +1,33 @@
+{
+ "id": "regigigas-ex-next-destinies-test-print-without-text",
+ "name": "2012 Pokémon Next Destinies Test Print Without Text Regigigas Ex",
+ "game": "pokemon",
+ "match": [
+  "REGIGIGAS EX",
+  "NEXT DESTINIES TEST PRINT",
+  "WITHOUT TEXT"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "CGC 8",
+   "usd": 1500,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f4b957e5-06fa-47aa-a570-d1280a08c422/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "dark-blastoise-team-rocket-test-prints-spectratech-3",
+ "name": "2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Blastoise #3",
+ "game": "pokemon",
+ "match": [
+  "DARK BLASTOISE",
+  "TEAM ROCKET TEST PRINTS",
+  "3",
+  "SPECTRATECH"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "CGC 7",
+   "usd": 10615,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bf07d1b6-31d7-474e-8782-fc1bb69e021e/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

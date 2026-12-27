@@ -1,0 +1,35 @@
+{
+ "id": "chansey-test-print-disco-shadowless-holo-3",
+ "name": "1999 Pokémon Shadowless Holo Disco Test Print Chansey #3",
+ "game": "pokemon",
+ "match": [
+  "CHANSEY",
+  "3",
+  "TEST PRINT",
+  "DISCO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "CGC 7.5",
+   "usd": 6600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fed03dc3-6a38-418f-8683-0e7a4552efac/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

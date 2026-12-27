@@ -1,0 +1,35 @@
+{
+ "id": "gyarados-base-set-test-print-cosmos-holo-6",
+ "name": "1999 Base Set Test Print English Cosmos Holo Gyarados #6",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS",
+  "BASE SET TEST PRINT",
+  "6",
+  "COSMOS"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "CGC 9.5",
+   "usd": 3840,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ed8b16f7-e851-45ff-8307-2a385739cedc/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

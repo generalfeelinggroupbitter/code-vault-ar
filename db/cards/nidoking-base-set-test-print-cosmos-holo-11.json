@@ -1,0 +1,35 @@
+{
+ "id": "nidoking-base-set-test-print-cosmos-holo-11",
+ "name": "1999 Base Set Test Print - English Cosmos Holo Nidoking #11",
+ "game": "pokemon",
+ "match": [
+  "NIDOKING",
+  "BASE SET TEST PRINT",
+  "11",
+  "COSMOS"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "CGC 10",
+   "usd": 8200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/98693ded-e4d2-4309-9341-95a1abf2492c/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

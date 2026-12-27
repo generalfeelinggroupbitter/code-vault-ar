@@ -1,0 +1,35 @@
+{
+ "id": "alakazam-base-set-test-print-cosmos-holo-1",
+ "name": "1999 Base Set Test Print English Cosmos Holo Alakazam #1",
+ "game": "pokemon",
+ "match": [
+  "ALAKAZAM",
+  "BASE SET TEST PRINT",
+  "1",
+  "COSMOS"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "CGC 8.5",
+   "usd": 4750,
+   "v": "Alt-reported Heritage (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/add4846b-91b6-458f-a4bd-f8b4dee37817/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

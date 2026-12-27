@@ -1,0 +1,37 @@
+{
+ "id": "zapdos-base-test-print-disco-partial-shadowless-holo-16",
+ "name": "1999 Pokémon Base Shadowless Partial Print Disco Holo Test Print Zapdos #16",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "BASE",
+  "16",
+  "TEST PRINT",
+  "DISCO",
+  "PARTIAL PRINT"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "CGC 6",
+   "usd": 31452,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c64c385c-3c90-4725-8e26-c21ae8af369f/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

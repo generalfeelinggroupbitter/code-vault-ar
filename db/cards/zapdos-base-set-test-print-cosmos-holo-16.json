@@ -1,0 +1,41 @@
+{
+ "id": "zapdos-base-set-test-print-cosmos-holo-16",
+ "name": "1999 Base Set Test Print English Cosmos Holo Zapdos #16",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "BASE SET TEST PRINT",
+  "16",
+  "COSMOS"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "CGC 10",
+   "usd": 5000,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 9",
+   "usd": 4396,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/916a46ad-2bfb-408b-a99f-1dc796d0e82d/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

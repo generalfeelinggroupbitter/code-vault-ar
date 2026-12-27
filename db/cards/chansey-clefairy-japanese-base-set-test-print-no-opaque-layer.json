@@ -1,0 +1,32 @@
+{
+ "id": "chansey-clefairy-japanese-base-set-test-print-no-opaque-layer",
+ "name": "1996 Pokémon Base Set Japanese No Opaque Layer Test Print Chansey/Clefairy",
+ "game": "pokemon",
+ "match": [
+  "CHANSEY CLEFAIRY",
+  "BASE SET",
+  "TEST PRINT",
+  "NO OPAQUE"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "CGC 9",
+   "usd": 7260,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1646526d-dd6d-424c-a86b-1dc5b7608d80/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

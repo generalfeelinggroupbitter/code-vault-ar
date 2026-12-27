@@ -1,0 +1,40 @@
+{
+ "id": "dark-dugtrio-hypno-team-rocket-test-prints-spectratech-6",
+ "name": "2000 Team Rocket - Test Prints English Uv Coated Spectratech Foil Dark Dugtrio Dark Hypno #6",
+ "game": "pokemon",
+ "match": [
+  "DARK DUGTRIO DARK HYPNO",
+  "TEAM ROCKET TEST PRINTS",
+  "6",
+  "SPECTRATECH"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-25",
+   "g": "CGC 7",
+   "usd": 5270,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 7",
+   "usd": 2562,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5c5728f3-d83f-4052-8d81-086e17d7c99a/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

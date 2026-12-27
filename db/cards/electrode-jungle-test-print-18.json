@@ -1,0 +1,33 @@
+{
+ "id": "electrode-jungle-test-print-18",
+ "name": "1999 Jungle - Unlimited - Test Print English White Border Electrode #18",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE",
+  "JUNGLE TEST PRINT",
+  "18"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "CGC 8",
+   "usd": 1025,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/36ec567b-49a7-4341-a6f3-eaf9c4c1f980/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

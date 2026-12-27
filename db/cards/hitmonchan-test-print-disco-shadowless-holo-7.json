@@ -1,0 +1,41 @@
+{
+ "id": "hitmonchan-test-print-disco-shadowless-holo-7",
+ "name": "1999 Pokémon Shadowless Base Set Disco Holo Test Print Hitmonchan #7",
+ "game": "pokemon",
+ "match": [
+  "HITMONCHAN",
+  "7",
+  "TEST PRINT",
+  "DISCO"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "CGC 8",
+   "usd": 7975,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "CGC 9",
+   "usd": 6900,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/38ccddf7-dba1-46d1-8c3d-388d2d4a620d/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

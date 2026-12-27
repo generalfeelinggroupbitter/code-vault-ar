@@ -5971,6 +5971,52 @@ tapu-koko-japanese-tag-team-gx-all-stars-49 | ERA SWEEP 2019
 zeraora-gx-japanese-tag-team-all-stars-51 | ERA SWEEP 2019
 top-player-japanese-old-maid | ERA SWEEP 2019
 raichu-gx-star-promo-sm213 | ERA SWEEP 2019
+zapdos-base-test-print-disco-partial-shadowless-holo-16 | SPECIALS SWEEP
+charizard-nidoking-japanese-test-print-no-opaque-layer | SPECIALS SWEEP
+blastoise-magneton-japanese-base-set-test-print-no-opaque-layer | SPECIALS SWEEP
+ninetales-base-set-cosmos-test-print-holo-12 | SPECIALS SWEEP
+poliwrath-zapdos-japanese-base-set-test-print-no-opaque-layer | SPECIALS SWEEP
+alakazam-base-set-test-print-disco-shadowless-holo-1 | SPECIALS SWEEP
+chancey-gyarados-japanese-test-print-no-opaque-layer | SPECIALS SWEEP
+dark-dragonite-team-rocket-test-prints-spectratech-5 | SPECIALS SWEEP
+dark-blastoise-team-rocket-test-prints-spectratech-3 | SPECIALS SWEEP
+dark-blastoise-vileplume-team-rocket-test-prints-spectratech-3 | SPECIALS SWEEP
+snorlax-jungle-test-print-27 | SPECIALS SWEEP
+mewtwo-base-set-test-print-disco-shadowless-holo-10 | SPECIALS SWEEP
+dark-charizard-rockets-sneak-attack-team-test-prints-spectratech-4 | SPECIALS SWEEP
+nidoking-base-set-test-print-cosmos-holo-11 | SPECIALS SWEEP
+hitmonchan-test-print-disco-shadowless-holo-7 | SPECIALS SWEEP
+dark-dragonite-machamp-team-rocket-test-prints-spectratech-5 | SPECIALS SWEEP
+dark-magneton-raichu-team-rocket-test-prints-spectratech-11 | SPECIALS SWEEP
+dark-raichu-dragonite-team-rocket-test-prints-spectratech-83 | SPECIALS SWEEP
+chansey-clefairy-japanese-base-set-test-print-no-opaque-layer | SPECIALS SWEEP
+chansey-test-print-disco-shadowless-holo-3 | SPECIALS SWEEP
+ninetales-disco-test-print-shadowless-holo-12 | SPECIALS SWEEP
+hitmonchan-base-set-test-print-cosmos-holo-7 | SPECIALS SWEEP
+dark-dugtrio-hypno-team-rocket-test-prints-spectratech-6 | SPECIALS SWEEP
+dark-alakazam-team-rocket-test-prints-spectratech-1 | SPECIALS SWEEP
+magneton-disco-test-print-shadowless-holo-9 | SPECIALS SWEEP
+zapdos-base-set-test-print-cosmos-holo-16 | SPECIALS SWEEP
+alakazam-base-set-test-print-cosmos-holo-1 | SPECIALS SWEEP
+clefairy-base-set-test-print-disco-shadowless-holo-5 | SPECIALS SWEEP
+gyarados-base-set-test-print-cosmos-holo-6 | SPECIALS SWEEP
+venusaur-disco-test-print-shadowless-holo-15 | SPECIALS SWEEP
+rainbow-energy-dark-gyarados-team-rocket-test-prints-spectratech-17 | SPECIALS SWEEP
+dark-magneton-weezing-team-rocket-test-prints-spectratech-11 | SPECIALS SWEEP
+jolteon-jungle-test-print-20 | SPECIALS SWEEP
+regigigas-ex-next-destinies-test-print-without-text | SPECIALS SWEEP
+darkness-energy-expedition-test-prints-oddities-matchprint-158 | SPECIALS SWEEP
+nidoqueen-jungle-test-print-23 | SPECIALS SWEEP
+electrode-jungle-test-print-18 | SPECIALS SWEEP
+wigglytuff-jungle-test-print-32 | SPECIALS SWEEP
+psychic-energy-unnumbered-cards-test-print-make-ready | SPECIALS SWEEP
+rattata-base-set-test-prints-oddities-matchprint-61 | SPECIALS SWEEP
+raihan-evolving-skies-test-print-spanish-make-ready-152 | SPECIALS SWEEP
+fighting-energy-base-set-test-prints-oddities-matchprint-97 | SPECIALS SWEEP
+pikachu-trick-or-trade-booster-test-print-holo-62 | SPECIALS SWEEP
+stormy-mountains-evolving-skies-test-print-spanish-make-ready-161 | SPECIALS SWEEP
+braviary-evolving-skies-spanish-test-print-make-ready-137 | SPECIALS SWEEP
+fletchinder-evolving-skies-test-print-spanish-make-ready-139 | SPECIALS SWEEP
 aerodactyl-ex-legend-maker-holo-1 | TESTED SET (owner 16:10): its set's names are proven, read every card
 aerodactyl-ex-legend-maker-reverse-holo-1 | TESTED SET (owner 16:10): its set's names are proven, read every card
 aerodactyl-japanese-vending-series-2-142 | TESTED SET (owner 16:10): its set's names are proven, read every card

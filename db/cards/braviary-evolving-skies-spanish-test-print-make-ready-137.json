@@ -1,0 +1,35 @@
+{
+ "id": "braviary-evolving-skies-spanish-test-print-make-ready-137",
+ "name": "2021 Pokémon Evolving Skies Spanish Make-Ready Test Print Braviary #137",
+ "game": "pokemon",
+ "match": [
+  "BRAVIARY",
+  "EVOLVING SKIES SPANISH",
+  "137",
+  "TEST PRINT",
+  "MAKE-READY"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "CGC 7",
+   "usd": 68,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b868de99-119f-4720-81c0-c06d421c2e23/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}

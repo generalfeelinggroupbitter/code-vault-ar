@@ -1,0 +1,34 @@
+{
+ "id": "rattata-base-set-test-prints-oddities-matchprint-61",
+ "name": "2000 Base Set - Test Prints/Oddities English Matchprint Starter Deck A Rattata #61",
+ "game": "pokemon",
+ "match": [
+  "RATTATA",
+  "BASE SET TEST PRINTS ODDITIES",
+  "61",
+  "MATCHPRINT"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "CGC 10",
+   "usd": 260,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b09d82ae-5bb4-4d87-97e7-39715dda8733/sold"
+ ],
+ "note": "Specials sweep: test prints ($50+)",
+ "asOf": "2026-12-27"
+}
