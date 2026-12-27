@@ -1,0 +1,49 @@
+{
+ "id": "pikachu-japanese-scarlet-violet-promo-74",
+ "name": "2022 Pokémon Scarlet and Violet Promo Japanese Tanto X Pokémon Campaign Pikachu #074SVP",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SCARLET VIOLET",
+  "74SVP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 238,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 222,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b8c3ee7a-d252-4dcb-bed7-b877ecfe8dfb/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

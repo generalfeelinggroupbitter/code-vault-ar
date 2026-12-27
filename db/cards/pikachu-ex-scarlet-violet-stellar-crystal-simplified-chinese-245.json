@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-ex-scarlet-violet-stellar-crystal-simplified-chinese-245",
+ "name": "2026 Pokémon Scarlet and Violet Stellar Crystal Simplified Chinese Special Art Rare Pikachu Ex #245",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU EX",
+  "SCARLET VIOLET STELLAR CRYSTAL SIMPLIFIED CHINESE",
+  "245"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 248,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "CGC 10",
+   "usd": 250,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/be64083d-20a7-4fdd-8910-cd8101496e10/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

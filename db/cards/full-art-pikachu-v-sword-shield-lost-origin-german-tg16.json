@@ -1,0 +1,46 @@
+{
+ "id": "full-art-pikachu-v-sword-shield-lost-origin-german-tg16",
+ "name": "2022 Pokémon Sword and Shield Lost Origin German Full Art/Pikachu V #TG16",
+ "game": "pokemon",
+ "match": [
+  "FULL ART PIKACHU V",
+  "SWORD SHIELD LOST ORIGIN",
+  "TG16",
+  "GERMAN"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 260,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 270,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 286,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/689533e0-5e96-4269-8a67-bad9d0dbf344/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

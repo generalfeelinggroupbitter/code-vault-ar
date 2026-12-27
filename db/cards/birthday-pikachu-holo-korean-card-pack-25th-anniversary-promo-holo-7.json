@@ -1,0 +1,40 @@
+{
+ "id": "birthday-pikachu-holo-korean-card-pack-25th-anniversary-promo-holo-7",
+ "name": "2021 Pokémon Korean Promo Card Pack 25th Anniversary Birthday Pikachu-Holo #7",
+ "game": "pokemon",
+ "match": [
+  "BIRTHDAY PIKACHU HOLO",
+  "KOREAN CARD PACK 25TH ANNIVERSARY",
+  "7"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 385,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 276,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/622c6383-11ba-4fc2-974d-6eb79bb79dcb/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

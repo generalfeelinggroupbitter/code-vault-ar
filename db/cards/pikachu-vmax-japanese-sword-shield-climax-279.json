@@ -1,0 +1,43 @@
+{
+ "id": "pikachu-vmax-japanese-sword-shield-climax-279",
+ "name": "2021 Pokémon Sword and Shield Vmax Climax Japanese Ultra Rare Pikachu Vmax #279",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU VMAX",
+  "SWORD SHIELD CLIMAX",
+  "279"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 325,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 254,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6dbc9f02-d9aa-4c09-881d-9383ea5c60ee/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

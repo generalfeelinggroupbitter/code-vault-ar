@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-sword-shield-traditional-chinese-promo-45",
+ "name": "2021 Pokémon Sword and Shield Promos Traditional Chinese Sword and Shield Joyful Collection Pack Pikachu #045",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SWORD SHIELD TRADITIONAL CHINESE",
+  "45"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 230,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 230,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6f258204-b28c-4b56-a35c-2445e13316a8/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

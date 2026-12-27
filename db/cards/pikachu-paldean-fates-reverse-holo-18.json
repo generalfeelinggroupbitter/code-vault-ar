@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-paldean-fates-reverse-holo-18",
+ "name": "2024 Pokémon Paldean Fates Reverse Holo Pikachu #018",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "PALDEAN FATES",
+  "18"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 235,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 301,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e93c8fbc-490b-4b23-9b5a-3c5d65769867/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

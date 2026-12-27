@@ -1,0 +1,41 @@
+{
+ "id": "birthday-pikachu-celebrations-german-holo-24",
+ "name": "2021 Pokémon Celebrations German Classic Collection Holo Birthday Pikachu #24",
+ "game": "pokemon",
+ "match": [
+  "BIRTHDAY PIKACHU",
+  "CELEBRATIONS",
+  "24",
+  "GERMAN"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 229,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 307,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d08c4944-8787-4d24-8fe7-c9ddbaaa4dd8/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}

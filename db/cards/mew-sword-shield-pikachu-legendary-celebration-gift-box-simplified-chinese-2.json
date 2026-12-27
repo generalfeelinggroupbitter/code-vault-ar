@@ -1,0 +1,39 @@
+{
+ "id": "mew-sword-shield-pikachu-legendary-celebration-gift-box-simplified-chinese-2",
+ "name": "2023 Pokémon TCG Sword & Shield Pikachu Legendary Celebration Gift Box Simplified Chinese Mew #002",
+ "game": "pokemon",
+ "match": [
+  "MEW",
+  "SWORD SHIELD PIKACHU LEGENDARY CELEBRATION GIFT BOX SIMPLIFIED CHINESE",
+  "2"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 227,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 425,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/06be5c6e-fd43-43e1-b84e-4df543fc462e/sold"
+ ],
+ "note": "Specials sweep: top modern Pikachu ($50+)",
+ "asOf": "2026-12-27"
+}
