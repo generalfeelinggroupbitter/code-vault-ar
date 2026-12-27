@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10253 cards, 670938 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10254 cards, 670943 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -157646,6 +157646,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `umbreon-ex-scarlet-violet-prismatic-evolutions-176` · checked 2026-12-28 · https://alt.xyz/itm/5c882886-712a-4edf-bf4d-434fb13e5177/sold
 
 - **BGS 10**: 2 sales, newest 2026-12-13 at $471
+
+## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Surprise Box Exclusive Umbreon Ex #060
+`umbreon-ex-scarlet-violet-prismatic-evolutions-60` · checked 2026-12-28 · https://alt.xyz/itm/74a64e8a-ba28-40f9-a03e-039c91511688/sold, https://alt.xyz/itm/442ef46e-21d0-4040-8830-9d1cfbeba52f/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $200
+- **BGS 10**: 3 sales, newest 2026-12-10 at $225
 
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Vaporeon Ex #23
 `vaporeon-ex-scarlet-violet-prismatic-evolutions-23` · checked 2026-12-27 · https://alt.xyz/itm/b677598b-7152-44cd-8d09-c8cd38bd08a5/sold
