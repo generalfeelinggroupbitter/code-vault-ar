@@ -15421,3 +15421,10 @@ zapdos-ex-scarlet-violet-151-192 | MACHINE-FAIL | 2026-12-29 | no sales on https
 mew-japanese-25th-anniversary-collection-2 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/1d197d1f-0773-4a7e-b3d2-afc3db494582/sold
 venusaur-ex-scarlet-violet-151-3 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/b310703c-6cd3-45c3-8859-e98115ae8e80/sold
 clefable-scarlet-violet-151-reverse-holo-36 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/3a0679e4-a188-4e53-ba03-db857d23c205/sold
+mew-japanese-start-deck-100-171 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/4f1f5f37-bdd0-49c7-a7d9-bf56ebb0c1b9/sold
+mew-v-9-colors-gather-yuan-cs4b-c-simplified-chinese-holo-138 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/cbdc1049-8aa1-4ab9-8031-f2803a0f21bc/sold
+mew-ex-scarlet-violet-151-simplified-chinese-192 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/6731a864-e9dd-4908-b612-53e7d26718a2/sold
+jynx-ex-scarlet-violet-151-191 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/a2fe36b5-a691-41de-949a-70ed19bff42f/sold
+mew-sword-shield-art-illustration-festival-scene-simplified-chinese-4 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/5ff73bcd-2dd3-4277-984e-b649d8acda9e/sold
+mew-ex-celebrations-german-holo-88 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/5dd91234-48e9-41f6-8a3e-55bdf5cba4ce/sold
+alakazam-ex-sir-scarlet-violet-151-german-201 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/e64a8673-8fd0-40d9-b3ac-a69117d460f4/sold
