@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10469 cards, 672210 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10472 cards, 672216 verified sales. Updated 2026-12-29. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147319,6 +147319,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-11-22 at $351
 
+## 2021 Pokémon 25th Anniversary Edition Promo Pack Chinese Traditional Mew Ex #14
+`mew-ex-25th-anniversary-pack-chinese-traditional-promo-14` · checked 2026-12-29 · https://alt.xyz/itm/e97c2237-9792-4e34-baac-fb7fb5292a4f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-28 at $79
+
 ## 2021 Pokémon 25th Anniversary Edition Promo Pack Japanese Holo Mew Ex #014
 `mew-ex-japanese-25th-anniversary-pack-promo-holo-14` · checked 2026-12-28 · https://alt.xyz/itm/dff0e2e0-aa50-4d58-9e72-ab0524e491c3/sold
 
@@ -156355,6 +156360,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-17 at $268
 
+## 2024 Pokémon TCG Sword & Shield Variety Treasure Gift Box Tin Simplified Chinese Mew Glitter #013
+`mew-glitter-sword-shield-variety-treasure-gift-box-tin-simplified-chinese-13` · checked 2026-12-29 · https://alt.xyz/itm/00d26255-daef-48ac-9c15-cc8c6d8d9738/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-15 at $75
+
 ## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
 `gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-16 · https://alt.xyz/itm/c94390bf-8e10-4f8f-b24f-39d37f0de328/sold
 
@@ -159426,6 +159436,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-10 at $248
 - **CGC 10**: 1 sale, newest 2026-10-15 at $250
+
+## 2026 Pokémon Simplified Chinese 30th C-30th Celebration Special Art Rare Mew Ex #129
+`mew-ex-simplified-chinese-30th-c-celebration-129` · checked 2026-12-29 · https://alt.xyz/itm/9fc475d7-af3e-4d4c-b31a-0cb161b7a64e/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-22 at $127
+- **CGC 10**: 1 sale, newest 2026-10-28 at $80
 
 ## 2026 Pokémon Simplified Chinese 30th C-30th Celebration Special Art Rare Pikachu Ex #126
 `pikachu-ex-simplified-chinese-30th-c-celebration-126` · checked 2026-12-28 · https://alt.xyz/itm/86c4591c-7047-4f3c-8e8c-5776bfa75e54/sold
