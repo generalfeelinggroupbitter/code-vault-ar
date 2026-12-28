@@ -5,9 +5,12 @@
  "match": [
   "RAYQUAZA",
   "MEGA DREAM EX HIGH CLASS EXPANSION",
-  "127"
+  "127",
+  "JAPANESE"
  ],
- "not": [],
+ "not": [
+  "REVERSE"
+ ],
  "lang": "ja",
  "nonHolo": false,
  "why": "set-sweep",
