@@ -1,0 +1,43 @@
+{
+ "id": "mega-rayquaza-ex-japanese-card-game-storm-emeralda-58",
+ "name": "2026 Pokémon Card Game Mega Storm Emeralda Japanese Mega Rayquaza Ex #058",
+ "game": "pokemon",
+ "match": [
+  "MEGA RAYQUAZA EX",
+  "CARD GAME STORM EMERALDA",
+  "58"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 133,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c5eb0365-e02d-4e15-bde5-fb61fd628733/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

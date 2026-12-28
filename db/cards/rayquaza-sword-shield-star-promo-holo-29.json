@@ -10,7 +10,8 @@
  "not": [
   "REVERSE",
   "JAPANESE",
-  "JUMBO"
+  "JUMBO",
+  "COSMOS"
  ],
  "lang": "en",
  "nonHolo": false,

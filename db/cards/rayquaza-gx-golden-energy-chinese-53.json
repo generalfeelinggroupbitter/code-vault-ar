@@ -1,0 +1,40 @@
+{
+ "id": "rayquaza-gx-golden-energy-chinese-53",
+ "name": "2023 Golden Energy S. Chinese Rayquaza Gx #53",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA GX",
+  "GOLDEN ENERGY",
+  "53",
+  "CHINESE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 127,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ea5a40b1-cbf7-46e3-991c-b2c7eb8f9e5f/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

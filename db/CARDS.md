@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10311 cards, 671397 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10324 cards, 671491 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146781,6 +146781,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2026-11-05 at $520
 
+## 2020 Pokémon Sword and Shield Black Star Promo Cosmos Holo Rayquaza #029
+`rayquaza-sword-shield-star-promo-cosmos-holo-29` · checked 2026-12-28 · https://alt.xyz/itm/3d456404-22b1-4ce8-8652-f48b87603475/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-08 at $110
+- **BGS 9.5**: 1 sale, newest 2026-10-21 at $130
+
 ## 2020 Pokémon Sword and Shield Black Star Promo Figure Collection Pikachu #020
 `pikachu-sword-shield-star-promo-20` · checked 2026-12-27 · https://alt.xyz/itm/c6dfb119-7623-4eb8-85a3-75c98305f0ef/sold
 
@@ -148539,6 +148545,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-05 at $1,439
 - **PSA 8**: 1 sale, newest 2026-10-22 at $1,950
 
+## 2021 Pokémon Promo Card Pack 25th Anniversary Japanese M Rayquaza Ex #024
+`m-rayquaza-ex-japanese-card-pack-25th-anniversary-promo-24` · checked 2026-12-28 · https://alt.xyz/itm/b2a92f42-d12c-4e31-b15c-3e12d08040b6/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-27 at $134
+
 ## 2021 Pokémon Promo Japanese Champion's League '22 Error Victini V #243
 `victini-v-japanese-promo-error-243` · checked 2026-12-27 · https://alt.xyz/itm/10dece3b-bd68-4d1d-a79e-ce78fe5848ff/sold
 
@@ -148854,6 +148865,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 16 sales, newest 2026-12-26 at $500
 
+## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #82
+`rayquaza-vmax-japanese-sword-shield-blue-sky-stream-82` · checked 2026-12-28 · https://alt.xyz/itm/64a2818d-e948-48ad-a9e6-9e50605dfabd/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-31 at $201
+
+## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Rayquaza V #76
+`rayquaza-v-sword-shield-blue-sky-stream-korean-76` · checked 2026-12-28 · https://alt.xyz/itm/10b8ced4-9c9a-4d21-82fc-28850f33fee2/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-26 at $153
+- **PSA 8**: 1 sale, newest 2026-10-11 at $125
+
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Rayquaza Vmax #83
 `rayquaza-vmax-sword-shield-blue-sky-stream-korean-83` · checked 2026-12-28 · https://alt.xyz/itm/e0d35c06-38c9-4bf7-9a41-558ceba2fa83/sold
 
@@ -149062,6 +149084,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-vmax-japanese-sword-shield-climax-279` · checked 2026-12-27 · https://alt.xyz/itm/6dbc9f02-d9aa-4c09-881d-9383ea5c60ee/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-10 at $325
+
+## 2021 Pokémon Sword and Shield Vmax Climax Japanese Ultra Rare Rayquaza Vmax #284
+`rayquaza-vmax-japanese-sword-shield-climax-284` · checked 2026-12-28 · https://alt.xyz/itm/4ed6c13f-deec-4f34-80a7-f9d248bc2890/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-23 at $180
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Umbreon V #100
 `umbreon-v-japanese-sword-shield-vmax-climax-100` · checked 2026-12-28 · https://alt.xyz/itm/7f1315d0-1dff-47ed-9123-88b4a5a5d3fa/sold
@@ -150678,6 +150705,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-02 at $298
 
+## 2022 Pokémon Sun and Moon Storming Emergence Verdant Simplified Chinese Rayquaza Gx #192
+`rayquaza-gx-storming-emergence-verdant-simplified-chinese-192` · checked 2026-12-28 · https://alt.xyz/itm/f84b5821-42ca-41bf-be7f-777c790b05c2/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-14 at $143
+
 ## 2022 Pokémon Sword and Shield Black Star Heroes Tins Promo Umbreon V #203
 `umbreon-v-sword-shield-star-heroes-tins-promo-203` · checked 2026-12-28 · https://alt.xyz/itm/ea8697e2-3399-41b0-9506-a45cab70525a/sold
 
@@ -151084,6 +151116,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-vmax-dynamax-clash-lei-chinese-202` · checked 2026-12-28 · https://alt.xyz/itm/b5cfdb79-0a2f-487f-9720-dabb5f3206be/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-06 at $95
+
+## 2023 Golden Energy S. Chinese Rayquaza Gx #53
+`rayquaza-gx-golden-energy-chinese-53` · checked 2026-12-28 · https://alt.xyz/itm/ea5a40b1-cbf7-46e3-991c-b2c7eb8f9e5f/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-24 at $127
 
 ## 2023 Lotte Pokémon Japanese Horizons Wafer Stickers Series 2 Umbreon #18
 `umbreon-japanese-lotte-horizons-wafer-stickers-series-2-18` · checked 2026-12-28 · https://alt.xyz/itm/41c0d81a-02db-4de6-b8c2-0d1782fb28b4/sold
@@ -153586,6 +153623,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-26 at $250
 
+## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza Vmax #101
+`rayquaza-vmax-sword-shield-crown-zenith-101` · checked 2026-12-28 · https://alt.xyz/itm/2392338f-e207-4e33-bbb1-5d5edfbf7516/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-26 at $124
+
+## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza Vmax #102
+`rayquaza-vmax-sword-shield-crown-zenith-102` · checked 2026-12-28 · https://alt.xyz/itm/5f3991d7-a9e7-4c81-b8f0-60bd3102915f/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-21 at $120
+
 ## 2023 Pokémon Sword and Shield Promo Chinese Precious Collector Box Pikachu #210
 `pikachu-sword-shield-chinese-promo-210` · checked 2026-12-27 · https://alt.xyz/itm/033603bb-4622-4882-a6ae-ff3d23419ba9/sold
 
@@ -155959,6 +156006,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 10**: 1 sale, newest 2026-11-10 at $52
 
+## 2024 Sword and Shield Polychromatic Gathering Source Simplified Chinese Rayquaza Vmax #156
+`rayquaza-vmax-sword-shield-polychromatic-gathering-source-simplified-chinese-156` · checked 2026-12-28 · https://alt.xyz/itm/e37f39c4-4c43-4894-8c0f-bd4f7dc729fe/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-08 at $200
+
+## 2024 Sword and Shield Return of the Dragon Simplified Chinese Rayquaza Vmax #25
+`rayquaza-vmax-sword-shield-return-of-dragon-simplified-chinese-25` · checked 2026-12-28 · https://alt.xyz/itm/a4e68bb7-a596-4e11-b20a-d701d2e37b96/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-17 at $147
+
 ## 2025 Black Star Promos - Mega Evolution Mep De - German Mega Charizard X Ex Ultra Premium Collection (Holo) Mega Charizard X Ex #023
 `mega-charizard-x-ex-star-evolution-mep-de-german-promo-holo-23` · checked 2026-12-27 · https://alt.xyz/itm/6da70bff-8261-4d9a-93a8-5282d8b77a9c/sold
 
@@ -158308,6 +158365,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 10**: 1 sale, newest 2026-10-11 at $62
 
+## 2026 Pokémon Card Game Mega Storm Emeralda Japanese Mega Rayquaza Ex #058
+`mega-rayquaza-ex-japanese-card-game-storm-emeralda-58` · checked 2026-12-28 · https://alt.xyz/itm/c5eb0365-e02d-4e15-bde5-fb61fd628733/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-24 at $133
+
 ## 2026 Pokémon Card Game Mega Storm Emeralda Japanese Mega Rayquaza Ex Mur #113
 `mega-rayquaza-ex-mur-japanese-card-game-storm-emeralda-113` · checked 2026-12-28 · https://alt.xyz/itm/1470bda1-9a96-4e5a-8260-e3b8a569aba3/sold
 
@@ -158318,6 +158380,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-05 at $473
 - **BGS 10**: 1 sale, newest 2026-11-15 at $1,327
 - **BGS 9.5**: 2 sales, newest 2026-12-06 at $400
+
+## 2026 Pokémon Dlr En-Delta Reign Mega Rayquaza Ex #84
+`mega-rayquaza-ex-dlr-en-delta-reign-84` · checked 2026-12-28 · https://alt.xyz/itm/036a55a8-d733-4dee-8554-60ab0dec509d/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-26 at $133
 
 ## 2026 Pokémon Feat. Hatsune Miku Voltage Live! Goods Sticker Set S/V Miku/Pikachu/Meloetta
 `miku-pikachu-meloetta-feat-hatsune-voltage-live-goods-sticker-set` · checked 2026-12-28 · https://alt.xyz/itm/7338ffc9-f74d-4206-ae39-9c2b0205b0c8/sold, https://alt.xyz/itm/44095d2a-45e1-4d10-99a2-2b83f2a71d76/sold

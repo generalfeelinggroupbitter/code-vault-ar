@@ -1,0 +1,41 @@
+{
+ "id": "rayquaza-sword-shield-star-promo-cosmos-holo-29",
+ "name": "2020 Pokémon Sword and Shield Black Star Promo Cosmos Holo Rayquaza #029",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA",
+  "SWORD SHIELD STAR",
+  "29",
+  "COSMOS"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "CGC 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "BGS 9.5",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3d456404-22b1-4ce8-8652-f48b87603475/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}
