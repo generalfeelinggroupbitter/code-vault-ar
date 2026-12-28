@@ -1,0 +1,81 @@
+{
+ "id": "mew-vmax-sword-shield-lost-origin-tg30",
+ "name": "2022 Pokémon Sword and Shield Lost Origin Trainer Gallery Mew Vmax #TG30",
+ "game": "pokemon",
+ "match": [
+  "MEW VMAX",
+  "SWORD SHIELD LOST ORIGIN",
+  "TG30"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 204,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 196,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 187,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 196,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 203,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 192,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f80bc592-5e48-44c1-b030-805064d7eb40/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

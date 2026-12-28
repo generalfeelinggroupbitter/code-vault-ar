@@ -1,0 +1,40 @@
+{
+ "id": "koffing-scarlet-violet-151-reverse-holo-109",
+ "name": "2023 Scarlet & Violet 151 - Mew En English Reverse Holo Koffing #109",
+ "game": "pokemon",
+ "match": [
+  "KOFFING",
+  "SCARLET VIOLET 151",
+  "109",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 315,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0e449e25-b8fb-469f-897e-8514caffa85f/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

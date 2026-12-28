@@ -1,0 +1,39 @@
+{
+ "id": "mewtwo-gx-chinese-legendary-clash-208",
+ "name": "2020 Pokémon Chinese Sun & Moon Legendary Clash Set A Mewtwo Gx #208",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO GX",
+  "CHINESE LEGENDARY CLASH",
+  "208"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "CGC 10",
+   "usd": 208,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "CGC 9",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5bd897df-6c4a-4a66-9067-d8b68e15b9fa/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

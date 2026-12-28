@@ -1,0 +1,39 @@
+{
+ "id": "mew-ex-japanese-25th-anniversary-pack-promo-holo-14",
+ "name": "2021 Pokémon 25th Anniversary Edition Promo Pack Japanese Holo Mew Ex #014",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "25TH ANNIVERSARY PACK",
+  "14"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-27",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 198,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/dff0e2e0-aa50-4d58-9e72-ab0524e491c3/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

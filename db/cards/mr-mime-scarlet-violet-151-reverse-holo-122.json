@@ -1,0 +1,40 @@
+{
+ "id": "mr-mime-scarlet-violet-151-reverse-holo-122",
+ "name": "2023 Pokémon Mew Reverse Holo Mr. Mime #122",
+ "game": "pokemon",
+ "match": [
+  "MR MIME",
+  "SCARLET VIOLET 151",
+  "122",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0cbbb658-46c7-46aa-9069-8de03a1c6bfb/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

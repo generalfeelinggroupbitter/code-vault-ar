@@ -1,0 +1,46 @@
+{
+ "id": "machoke-scarlet-violet-151-reverse-holo-67",
+ "name": "2023 Pokémon Scarlet and Violet 151 Reverse Foil Machoke #67",
+ "game": "pokemon",
+ "match": [
+  "MACHOKE",
+  "SCARLET VIOLET 151",
+  "67",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 228,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b44fa8c5-20bb-4337-87a4-7d7e4d219cc2/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

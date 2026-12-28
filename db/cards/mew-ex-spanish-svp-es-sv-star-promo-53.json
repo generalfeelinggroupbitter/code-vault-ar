@@ -1,0 +1,39 @@
+{
+ "id": "mew-ex-spanish-svp-es-sv-star-promo-53",
+ "name": "2023 Pokémon Spanish Svp Es-Sv Black Star Promo 151 Ultra-Premium Collection Mew #53",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "SPANISH SVP ES SV STAR",
+  "53"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "BGS 9.5",
+   "usd": 210,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "BGS 9.5",
+   "usd": 251,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e296709a-fe3b-43f0-8c5f-c67e7d8ea550/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

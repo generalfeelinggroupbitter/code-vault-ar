@@ -1,0 +1,41 @@
+{
+ "id": "mew-ex-celebrations-classic-collection-legend-maker-holo-88",
+ "name": "2021 Pokémon Celebrations Classic Collection Ex Legend Maker Holo Mew Ex #88",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "CELEBRATIONS CLASSIC COLLECTION LEGEND MAKER",
+  "88",
+  "CLASSIC COLLECTION"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9ba52101-aae4-4c6b-abc7-fa6ec39cef57/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

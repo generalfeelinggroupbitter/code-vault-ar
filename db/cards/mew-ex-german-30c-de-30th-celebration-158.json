@@ -1,0 +1,39 @@
+{
+ "id": "mew-ex-german-30c-de-30th-celebration-158",
+ "name": "2026 Pokémon German 30c De-30th Celebration Futuristic Rare Mew Ex #158",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "GERMAN 30C DE 30TH CELEBRATION",
+  "158"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/26caddf0-c3f9-4867-a8d0-326c526e4ead/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
