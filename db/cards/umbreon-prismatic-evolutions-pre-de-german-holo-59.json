@@ -1,0 +1,40 @@
+{
+ "id": "umbreon-prismatic-evolutions-pre-de-german-holo-59",
+ "name": "2024 Prismatic Evolutions - Pre De - German Master Ball Holo Umbreon #059",
+ "game": "pokemon",
+ "match": [
+  "UMBREON",
+  "PRISMATIC EVOLUTIONS PRE DE GERMAN",
+  "59"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4bf02adb-4793-46f4-8dea-f5ee695ee792/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}

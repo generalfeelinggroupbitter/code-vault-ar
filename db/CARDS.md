@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10273 cards, 671013 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10278 cards, 671023 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147401,6 +147401,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-12-07 at $699
 
+## 2021 Pokémon Celebrations Spanish Classic Collection Gold Star Holo Umbreon #17
+`umbreon-celebrations-spanish-gold-holo-17` · checked 2026-12-28 · https://alt.xyz/itm/6f98e573-5079-4cab-be98-8c2188c77bff/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $750
+- **BGS 9**: 1 sale, newest 2026-11-29 at $61
+
 ## 2021 Pokémon Center X Bear Walker - Bilingual Skateboard Coa World Championships Pikachu
 `pikachu-center-bear-walker-bilingual-world-championships` · checked 2026-12-27 · https://alt.xyz/itm/64232746-0734-452f-a4fe-1bfc5e567eca/sold
 
@@ -148874,6 +148880,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-12 at $569
 - **CGC 10**: 2 sales, newest 2026-10-19 at $760
 - **BGS 10**: 3 sales, newest 2026-12-17 at $664
+
+## 2021 Pokémon Sword and Shield Enhanced Expansion Pack Eevee Heroes Korean Umbreon Vmax #48
+`umbreon-vmax-sword-shield-enhanced-expansion-pack-eevee-heroes-korean-48` · checked 2026-12-28 · https://alt.xyz/itm/25a32245-25fe-4b2b-bc6a-cbd0e5de0cc2/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-04 at $71
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Italian Umbreon Vmax #215
 `umbreon-vmax-sword-shield-evolving-skies-italian-215` · checked 2026-12-28 · https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold
@@ -150998,6 +151009,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-vmax-dynamax-clash-lei-chinese-202` · checked 2026-12-28 · https://alt.xyz/itm/b5cfdb79-0a2f-487f-9720-dabb5f3206be/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-06 at $95
+
+## 2023 Lotte Pokémon Japanese Horizons Wafer Stickers Series 2 Umbreon #18
+`umbreon-japanese-lotte-horizons-wafer-stickers-series-2-18` · checked 2026-12-28 · https://alt.xyz/itm/41c0d81a-02db-4de6-b8c2-0d1782fb28b4/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $62
 
 ## 2023 Paldea Evolved - Pal En - English Regional Championships Staff Iono #185
 `iono-paldea-evolved-pal-en-staff-185` · checked 2026-12-27 · https://alt.xyz/itm/cd97157d-cadc-4dd1-829c-2f5f8b838f79/sold
@@ -155787,6 +155803,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-08 at $126
 - **PSA 9**: 1 sale, newest 2026-10-07 at $70
 
+## 2024 Prismatic Evolutions - Pre De - German Master Ball Holo Umbreon #059
+`umbreon-prismatic-evolutions-pre-de-german-holo-59` · checked 2026-12-28 · https://alt.xyz/itm/4bf02adb-4793-46f4-8dea-f5ee695ee792/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-08 at $67
+
 ## 2024 Scarlet and Violet Surging Sparks German Pikachu Ex Sir #238
 `pikachu-ex-sir-scarlet-violet-surging-sparks-german-238` · checked 2026-12-27 · https://alt.xyz/itm/faa9b9ed-6196-431e-9098-5b84d693d8b8/sold
 
@@ -158233,6 +158254,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-ex-japanese-m6a-30th-celebration-127` · checked 2026-12-27 · https://alt.xyz/itm/8776a419-d694-4230-b39b-134d08124d6f/sold
 
 - **PSA 10**: 5 sales, newest 2026-11-22 at $306
+
+## 2026 Pokémon Japanese M6a-30th Celebration Umbreon #77
+`umbreon-japanese-m6a-30th-celebration-77` · checked 2026-12-28 · https://alt.xyz/itm/ccc8d6e8-0fed-4e2c-baaa-98b5ddedacfe/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $63
 
 ## 2026 Pokémon Japanese Mf-30th Celebration Premium Deck Set Espeon & Umbreon Umbreon Ex #44
 `umbreon-ex-japanese-mf-30th-celebration-premium-deck-set-espeon-44` · checked 2026-12-28 · https://alt.xyz/itm/8d9d2e64-49e1-4c3d-a149-8f2afc26fb9f/sold
