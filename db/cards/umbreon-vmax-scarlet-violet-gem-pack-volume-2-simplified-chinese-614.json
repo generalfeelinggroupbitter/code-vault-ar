@@ -1,0 +1,39 @@
+{
+ "id": "umbreon-vmax-scarlet-violet-gem-pack-volume-2-simplified-chinese-614",
+ "name": "2025 Pokémon Scarlet and Violet Gem Pack Volume 2 Simplified Chinese Umbreon Vmax #0614",
+ "game": "pokemon",
+ "match": [
+  "UMBREON VMAX",
+  "SCARLET VIOLET GEM PACK VOLUME 2 SIMPLIFIED CHINESE",
+  "614"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/174ae7ad-02e2-4d75-be00-7f56860fc4c6/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}

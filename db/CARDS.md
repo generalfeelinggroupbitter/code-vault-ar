@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10278 cards, 671023 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10283 cards, 671033 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -152503,6 +152503,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-05-22 at $422
 - **TAG 10.5**: 1 sale, newest 2026-11-05 at $1,858
 
+## 2023 Pokémon Marumiya Stickers Japanese Espeon/Umbreon #39
+`espeon-umbreon-japanese-marumiya-stickers-39` · checked 2026-12-28 · https://alt.xyz/itm/846b7553-3f69-47d3-af84-5f009d8d0781/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-07 at $60
+
 ## 2023 Pokémon Mew 151 Charizard Ex #006
 `charizard-ex-mew-151-6` · checked 2026-12-27 · https://alt.xyz/itm/92f89390-b3ce-4250-a701-433918b334ea/sold
 
@@ -155513,6 +155518,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-18 at $239
 
+## 2024 Pokémon Sword and Shield Polychromatic Gathering Friends Simplified Chinese Umbreon Vmax #085
+`umbreon-vmax-sword-shield-polychromatic-gathering-friends-simplified-chinese-85` · checked 2026-12-28 · https://alt.xyz/itm/c4bc8c4a-9774-47a6-b0a8-1da3b62789de/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $56
+- **BGS 10**: 1 sale, newest 2026-12-22 at $227
+
 ## 2024 Pokémon Sword and Shield Promo Simplified Chinese Collection Gift Box Charizard Vstar #143
 `charizard-vstar-sword-shield-simplified-chinese-promo-143` · checked 2026-12-27 · https://alt.xyz/itm/93234112-090e-4594-b2d6-12d107759804/sold
 
@@ -157736,6 +157747,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-07 at $83
 
+## 2025 Pokémon Scarlet and Violet Gem Pack Vol.2 Simplified Chinese Umbreon V #0613
+`umbreon-v-scarlet-violet-gem-pack-vol-2-simplified-chinese-613` · checked 2026-12-28 · https://alt.xyz/itm/bb44bcb1-18bf-417f-94e7-5994e3d41042/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $125
+- **CGC 10**: 1 sale, newest 2026-11-17 at $51
+
+## 2025 Pokémon Scarlet and Violet Gem Pack Volume 2 Simplified Chinese Umbreon Vmax #0614
+`umbreon-vmax-scarlet-violet-gem-pack-volume-2-simplified-chinese-614` · checked 2026-12-28 · https://alt.xyz/itm/174ae7ad-02e2-4d75-be00-7f56860fc4c6/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-28 at $60
+
 ## 2025 Pokémon Scarlet and Violet Korean Playmat Set Umbreon Ex #143/SV-P
 `umbreon-ex-scarlet-violet-korean-143` · checked 2026-12-28 · https://alt.xyz/itm/f086a8f6-b9d1-474d-977b-768f7ed22294/sold
 
@@ -157968,6 +157990,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-12-19 at $116
 - **PSA 8**: 1 sale, newest 2026-12-12 at $100
+
+## 2026 30th Celebration Deck Set T. Chinese Umbreon Deck Umbreon Ex #44
+`umbreon-ex-30th-celebration-deck-set-chinese-44` · checked 2026-12-28 · https://alt.xyz/itm/1bcc95a6-83f2-40cd-a7c6-d08eb5ae8692/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-23 at $90
+- **PSA 9**: 1 sale, newest 2026-12-10 at $55
 
 ## 2026 30th Celebration Japanese Holo Pikachu #136
 `pikachu-japanese-30th-celebration-holo-136` · checked 2026-12-27 · https://alt.xyz/itm/1352c1f1-6f5a-4e38-ab76-48a075955807/sold
