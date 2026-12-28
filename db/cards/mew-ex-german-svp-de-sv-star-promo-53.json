@@ -1,0 +1,39 @@
+{
+ "id": "mew-ex-german-svp-de-sv-star-promo-53",
+ "name": "2023 Pokémon German Svp De-Sv Black Star Promo 151 Ultra-Premium Collection Mew Ex #53",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "GERMAN SVP DE SV STAR",
+  "53"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 475,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 518,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/52b3f639-faf2-439e-8fcd-de38d23532b3/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
