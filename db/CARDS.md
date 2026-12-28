@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10472 cards, 672216 verified sales. Updated 2026-12-29. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10476 cards, 672225 verified sales. Updated 2026-12-29. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151046,6 +151046,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **BBlack Label 10**: 8 sales, newest 2026-12-22 at $2,500
 
+## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Holo Mew #052
+`mew-japanese-sword-shield-high-class-pack-vstar-universe-holo-52` · checked 2026-12-29 · https://alt.xyz/itm/cf8fa067-c9ea-4b69-a379-348bf0da7876/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $75
+- **BGS 10**: 1 sale, newest 2026-11-25 at $86
+
 ## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Mew Vmax #054
 `mew-vmax-japanese-sword-shield-high-class-pack-vstar-universe-54` · checked 2026-12-28 · https://alt.xyz/itm/ff584a51-d83e-4c49-92ca-a44572a7f00f/sold
 
@@ -151312,6 +151318,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `paradise-resort-star-scarlet-violet-svp-es-spanish-promo-world-championships-224` · checked 2026-12-27 · https://alt.xyz/itm/529ee71a-49e4-48b8-b54e-cf224fb96901/sold
 
 - **CGC 10**: 3 sales, newest 2026-11-09 at $124
+
+## 2023 Crown Zenith German Galarian Gallery Holo Mew #GG10
+`mew-crown-zenith-german-holo-gg10` · checked 2026-12-29 · https://alt.xyz/itm/ff5d1606-14a0-4747-9f44-d4c7572e5fd7/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $325
+- **PSA 8**: 1 sale, newest 2026-11-16 at $72
 
 ## 2023 Dynamax Clash: Lei S. Chinese Pikachu Vmax #202
 `pikachu-vmax-dynamax-clash-lei-chinese-202` · checked 2026-12-28 · https://alt.xyz/itm/b5cfdb79-0a2f-487f-9720-dabb5f3206be/sold
@@ -153836,6 +153848,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-12-01 at $90
 
+## 2023 Pokémon Scarlet and Violet 151 Wigglytuff Ex #40
+`wigglytuff-ex-scarlet-violet-151-40` · checked 2026-12-29 · https://alt.xyz/itm/c980e5c1-0425-4b15-afd5-c808b06281e6/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-12 at $71
+
 ## 2023 Pokémon Scarlet and Violet Black Promos Traditional Chinese Pokémon Center Taipei Stamp Taipei's Pikachu #057SVP
 `taipeis-pikachu-scarlet-violet-traditional-chinese-promo-57` · checked 2026-12-27 · https://alt.xyz/itm/b0378c9e-b798-47db-bc55-f14b9aecdf7d/sold
 
@@ -154019,6 +154036,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-ex-scarlet-violet-strength-expansion-pack-151-korean-201` · checked 2026-12-27 · https://alt.xyz/itm/4d4a2d61-d30d-4428-8287-ca3b98bebd94/sold
 
 - **PSA 10**: 10 sales, newest 2026-12-14 at $340
+
+## 2023 Pokémon Shining Together: Kui Simplified Chinese Mewtwo Gx #034
+`mewtwo-gx-shining-together-kui-simplified-chinese-34` · checked 2026-12-29 · https://alt.xyz/itm/f643e5bd-4c13-4a00-82c2-4865e047014a/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $136
 
 ## 2023 Pokémon Simplified Chinese Vivid Portrayals: Obsidian Shiny Super Rare Charizard Vmax #134
 `charizard-vmax-simplified-chinese-vivid-portrayals-obsidian-134` · checked 2026-12-27 · https://alt.xyz/itm/edc2c3ff-284d-4dcf-b3af-f8353046b91d/sold

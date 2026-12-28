@@ -1,0 +1,45 @@
+{
+ "id": "mew-japanese-sword-shield-high-class-pack-vstar-universe-holo-52",
+ "name": "2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Holo Mew #052",
+ "game": "pokemon",
+ "match": [
+  "MEW",
+  "SWORD SHIELD HIGH CLASS PACK VSTAR UNIVERSE",
+  "52"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "BGS 10",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 74,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cf8fa067-c9ea-4b69-a379-348bf0da7876/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-29"
+}

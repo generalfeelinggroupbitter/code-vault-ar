@@ -1,0 +1,41 @@
+{
+ "id": "mew-crown-zenith-german-holo-gg10",
+ "name": "2023 Crown Zenith German Galarian Gallery Holo Mew #GG10",
+ "game": "pokemon",
+ "match": [
+  "MEW",
+  "CROWN ZENITH",
+  "GG10",
+  "GERMAN"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 325,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 8",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ff5d1606-14a0-4747-9f44-d4c7572e5fd7/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-29"
+}

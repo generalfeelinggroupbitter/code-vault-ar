@@ -1,0 +1,39 @@
+{
+ "id": "mewtwo-gx-shining-together-kui-simplified-chinese-34",
+ "name": "2023 Pokémon Shining Together: Kui Simplified Chinese Mewtwo Gx #034",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO GX",
+  "SHINING TOGETHER KUI SIMPLIFIED CHINESE",
+  "34"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 136,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f643e5bd-4c13-4a00-82c2-4865e047014a/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-29"
+}
