@@ -1,0 +1,39 @@
+{
+ "id": "rayquaza-gx-storming-emergence-verdant-simplified-chinese-104",
+ "name": "2022 Pokémon TCG Sun & Moon Storming Emergence: Verdant Simplified Chinese Rayquaza Gx #104",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA GX",
+  "STORMING EMERGENCE VERDANT SIMPLIFIED CHINESE",
+  "104"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f2a3e6e8-4412-4061-8655-329fa9f21a69/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

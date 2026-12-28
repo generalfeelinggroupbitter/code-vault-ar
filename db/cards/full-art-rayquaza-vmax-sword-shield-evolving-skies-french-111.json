@@ -1,0 +1,46 @@
+{
+ "id": "full-art-rayquaza-vmax-sword-shield-evolving-skies-french-111",
+ "name": "2021 Pokémon Sword & Shield Evolving Skies French Full Art/Rayquaza Vmax #111",
+ "game": "pokemon",
+ "match": [
+  "FULL ART RAYQUAZA VMAX",
+  "SWORD SHIELD EVOLVING SKIES",
+  "111",
+  "FRENCH"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 462,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 9",
+   "usd": 92,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

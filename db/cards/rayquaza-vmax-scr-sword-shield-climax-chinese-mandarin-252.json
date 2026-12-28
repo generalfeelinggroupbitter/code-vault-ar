@@ -1,0 +1,39 @@
+{
+ "id": "rayquaza-vmax-scr-sword-shield-climax-chinese-mandarin-252",
+ "name": "2021 Pokémon Sword and Shield Vmax Climax Chinese Mandarin Rayquaza Vmax Scr #252",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA VMAX SCR",
+  "SWORD SHIELD CLIMAX CHINESE MANDARIN",
+  "252"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0eb6b492-8ae1-47cd-a314-bf2185639b48/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

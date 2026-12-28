@@ -1,0 +1,37 @@
+{
+ "id": "rayquaza-v-japanese-sword-shield-blue-sky-stream-46",
+ "name": "2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza V #046",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA V",
+  "SWORD SHIELD BLUE SKY STREAM",
+  "46"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 132,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4a299b90-7280-4d1b-ab1c-5e6f0b60c225/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

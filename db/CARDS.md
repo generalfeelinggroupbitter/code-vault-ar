@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10324 cards, 671491 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10338 cards, 671586 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147147,6 +147147,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-08 at $55
 
+## 2021 Celebrations - Classic Collection French Roaring Skies Rayquaza Ex #76
+`rayquaza-ex-celebrations-classic-collection-french-76` · checked 2026-12-28 · https://alt.xyz/itm/19bc21fa-a23e-4134-ada4-4bffaf6047c3/sold
+
+- **BGS 10**: 1 sale, newest 2026-11-29 at $234
+- **BGS 9.5**: 3 sales, newest 2026-12-13 at $87
+
 ## 2021 Eevee Heroes - S6a Korean Umbreon V #47
 `umbreon-v-eevee-heroes-korean-s6a-47` · checked 2026-12-28 · https://alt.xyz/itm/be9e8e18-fd33-4abd-b11b-dd628674e7b3/sold
 
@@ -147641,6 +147647,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3.5**: 1 sale, newest 2026-05-07 at $50
 - **SGC 10**: 2 sales, newest 2026-10-09 at $25
 - **SGC 9.5**: 1 sale, newest 2026-10-06 at $51
+
+## 2021 Pokémon Chinese 25th Anniversary Classic Collection Top Collection Box-Rayquaza M Rayquaza Ex #24
+`m-rayquaza-ex-chinese-25th-anniversary-classic-collection-24` · checked 2026-12-28 · https://alt.xyz/itm/ceed4545-ba3c-45ab-b38e-3224ec76c510/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $118
 
 ## 2021 Pokémon Evolving Skies Dragonite V #192/203 Alternate Art
 `dragonite-v-evolving-skies-alt-art-192` · checked 2026-12-16 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), https://alt.xyz/itm/e8993852-51e1-45d8-af24-555d890b2fa3/sold
@@ -148751,6 +148762,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 15 sales, newest 2026-12-05 at $325
 
+## 2021 Pokémon Sword & Shield Evolving Skies French Full Art/Rayquaza Vmax #111
+`full-art-rayquaza-vmax-sword-shield-evolving-skies-french-111` · checked 2026-12-28 · https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-07 at $462
+- **PSA 9**: 2 sales, newest 2026-10-31 at $92
+
 ## 2021 Pokémon Sword & Shield Evolving Skies Inverted Back Error Full Art/Noivern V #196
 `full-art-noivern-v-sword-shield-evolving-skies-error-inverted-196` · checked 2026-12-27 · https://alt.xyz/itm/9fbda90d-b342-49c3-b1dc-670a7d5cc520/sold
 
@@ -148864,6 +148881,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `rayquaza-v-sword-shield-star-promo-147` · checked 2026-12-28 · https://alt.xyz/itm/ed698b9b-a8b3-4fe5-9de2-057e555f933e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-26 at $500
+
+## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza V #046
+`rayquaza-v-japanese-sword-shield-blue-sky-stream-46` · checked 2026-12-28 · https://alt.xyz/itm/4a299b90-7280-4d1b-ab1c-5e6f0b60c225/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $80
+
+## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #047
+`rayquaza-vmax-japanese-sword-shield-blue-sky-stream-47` · checked 2026-12-28 · https://alt.xyz/itm/69d21f03-431f-4b9b-9b44-599f2214aa62/sold
+
+- **PSA 10**: 11 sales, newest 2026-10-25 at $70
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #82
 `rayquaza-vmax-japanese-sword-shield-blue-sky-stream-82` · checked 2026-12-28 · https://alt.xyz/itm/64a2818d-e948-48ad-a9e6-9e50605dfabd/sold
@@ -149059,6 +149086,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-10-11 at $101
 
+## 2021 Pokémon Sword and Shield Vmax Climax Chinese Mandarin Rayquaza Vmax Scr #252
+`rayquaza-vmax-scr-sword-shield-climax-chinese-mandarin-252` · checked 2026-12-28 · https://alt.xyz/itm/0eb6b492-8ae1-47cd-a314-bf2185639b48/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $65
+- **PSA 9**: 1 sale, newest 2026-10-13 at $100
+
 ## 2021 Pokémon Sword and Shield Vmax Climax High Class Expansion Japanese Umbreon Vmax #245
 `umbreon-vmax-japanese-sword-shield-climax-high-class-expansion-245` · checked 2026-12-28 · https://alt.xyz/itm/51fd7fc4-cf97-41cc-9ed7-34e7c74a2486/sold
 
@@ -149079,6 +149112,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-vmax-japanese-sword-shield-climax-46` · checked 2026-12-28 · https://alt.xyz/itm/48deb0eb-3504-4a8c-b091-c691a855ddbf/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-15 at $88
+
+## 2021 Pokémon Sword and Shield Vmax Climax Japanese Rayquaza Vmax #120
+`rayquaza-vmax-japanese-sword-shield-climax-120` · checked 2026-12-28 · https://alt.xyz/itm/bd141708-f4e9-407c-b198-e72cc86e9e55/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-08 at $65
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Ultra Rare Pikachu Vmax #279
 `pikachu-vmax-japanese-sword-shield-climax-279` · checked 2026-12-27 · https://alt.xyz/itm/6dbc9f02-d9aa-4c09-881d-9383ea5c60ee/sold
@@ -149677,6 +149715,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-04-27 at $42
 - **SGC 9**: 1 sale, newest 2026-11-09 at $32
 
+## 2022 Pokémon Charizard Vstar Vs Rayquaza Vmax Deck Set Japanese Charizard V #1
+`charizard-v-japanese-vstar-rayquaza-vmax-deck-set-1` · checked 2026-12-28 · https://alt.xyz/itm/aa0f5a8d-7c23-478c-80e4-73f536a64919/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-22 at $70
+
 ## 2022 Pokémon Go Holo Charizard #10
 `charizard-go-holo-10` · checked 2026-12-27 · https://alt.xyz/itm/810967c1-fee8-4d64-8149-e556f8bd5268/sold
 
@@ -149735,6 +149778,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-vstar-indonesian-sword-shield-universe-212` · checked 2026-12-27 · https://alt.xyz/itm/13ddcdcb-8c2a-47a7-8dfa-1b06df58b484/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-13 at $234
+
+## 2022 Pokémon Japanese Charizard Vstar Vs Rayquaza Vmax Special Deck Set Holo Rayquaza Vmax #16
+`rayquaza-vmax-japanese-charizard-vstar-vs-special-deck-set-holo-16` · checked 2026-12-28 · https://alt.xyz/itm/3643d866-d1e1-49f4-ac52-78bb11965217/sold
+
+- **PSA 10**: 13 sales, newest 2026-10-29 at $64
+- **PSA 9**: 1 sale, newest 2026-12-07 at $65
 
 ## 2022 Pokémon Japanese Dark Phantasma Gengar #074/071 Character Rare Full Art
 `gengar-chr-japanese-dark-phantasma-full-art-074` · checked 2026-12-16 · https://alt.xyz/itm/1d714c1f-d5be-4550-96e9-c51d2ea6efef/sold
@@ -150883,6 +150932,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $398
 
+## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Rayquaza Vmax #108
+`rayquaza-vmax-japanese-sword-shield-high-class-pack-vstar-universe-108` · checked 2026-12-28 · https://alt.xyz/itm/133a4bf9-33fe-4f18-b700-a8cf95a3710b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-18 at $64
+- **BGS 10**: 1 sale, newest 2026-12-14 at $78
+- **BBlack Label 10**: 1 sale, newest 2026-12-20 at $1,230
+
 ## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Special Art Rare Mewtwo Vstar #221
 `mewtwo-vstar-japanese-sword-shield-high-class-pack-universe-221` · checked 2026-12-27 · https://alt.xyz/itm/abb76db1-50f6-4b24-ade8-75d61fdc9a15/sold
 
@@ -150977,6 +151033,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-v-japanese-sword-shield-start-deck-100-corocoro-comic-version-1` · checked 2026-12-27 · https://alt.xyz/itm/8443c9dd-d899-4c72-b331-195f7982883b/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-04 at $234
+
+## 2022 Pokémon TCG Sun & Moon Storming Emergence: Verdant Simplified Chinese Rayquaza Gx #104
+`rayquaza-gx-storming-emergence-verdant-simplified-chinese-104` · checked 2026-12-28 · https://alt.xyz/itm/f2a3e6e8-4412-4061-8655-329fa9f21a69/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-20 at $77
+
+## 2022 Pokémon TCG Sword and Shield Charizard Vstar Vs Rayquaza Vmax Special Deck Set Japanese Entei #008
+`entei-japanese-sword-shield-charizard-vstar-vs-rayquaza-vmax-special-deck-set-8` · checked 2026-12-28 · https://alt.xyz/itm/9438ae9a-e7e2-4414-a70e-e89c6a5949cf/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-03 at $64
 
 ## 2022 Pokémon World Championships Deck Adp Adp Flying Pikachu V #6
 `flying-pikachu-v-world-championships-deck-adp-6-2022` · checked 2026-12-27 · https://alt.xyz/itm/f3c6923a-9ffc-4609-a3e6-7e79a06ec93e/sold
@@ -157420,6 +157486,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-06 at $384
 - **BGS 10**: 1 sale, newest 2026-10-14 at $474
 
+## 2025 Pokémon Mega Dream Ex High Class Expansion Japanese Reverse Holo Rayquaza #127
+`rayquaza-japanese-mega-dream-ex-high-class-expansion-reverse-holo-127` · checked 2026-12-28 · https://alt.xyz/itm/a1330aba-8fe0-4976-9e24-f2c727d62962/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-24 at $75
+
 ## 2025 Pokémon Mega Dream Ex High Class Expansion Japanese Special Art Rare Pikachu Ex #234
 `pikachu-ex-japanese-mega-dream-high-class-expansion-234` · checked 2026-12-27 · https://alt.xyz/itm/a6ddd252-e967-49ba-bb4f-0041929dac25/sold
 
@@ -158431,6 +158502,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-japanese-m6a-30th-celebration-137` · checked 2026-12-27 · https://alt.xyz/itm/a63f73c4-b197-447c-8b46-f4b3bf01c726/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-05 at $727
+
+## 2026 Pokémon Japanese M6a-30th Celebration Classic Collection Rayquaza Ex #154
+`rayquaza-ex-japanese-m6a-30th-celebration-154` · checked 2026-12-28 · https://alt.xyz/itm/7c03b74f-8c21-443d-ba07-115ff2cea327/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-26 at $64
+- **CGC 10**: 1 sale, newest 2026-10-09 at $140
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #17
 `pikachu-japanese-m6a-30th-celebration-17` · checked 2026-12-28 · https://alt.xyz/itm/a756f48d-96bd-45aa-8093-da6f2aaae651/sold
