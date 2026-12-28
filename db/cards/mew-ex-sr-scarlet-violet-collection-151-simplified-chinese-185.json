@@ -1,0 +1,39 @@
+{
+ "id": "mew-ex-sr-scarlet-violet-collection-151-simplified-chinese-185",
+ "name": "2025 TCG Scarlet and Violet Collection 151 Simplified Chinese Mew Ex Sr #185",
+ "game": "pokemon",
+ "match": [
+  "MEW EX SR",
+  "SCARLET VIOLET COLLECTION 151 SIMPLIFIED CHINESE",
+  "185"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 144,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6f7fc8f7-9592-4058-906c-e0243aa1dc13/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

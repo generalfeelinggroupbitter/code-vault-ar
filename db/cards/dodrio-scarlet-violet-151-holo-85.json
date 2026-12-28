@@ -1,0 +1,41 @@
+{
+ "id": "dodrio-scarlet-violet-151-holo-85",
+ "name": "2023 Scarlet & Violet 151 - Mew En English Holo Dodrio #85",
+ "game": "pokemon",
+ "match": [
+  "DODRIO",
+  "SCARLET VIOLET 151",
+  "85"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE",
+  "COSMOS"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 145,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f09b0808-8884-4290-9cd0-234982cabc1d/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

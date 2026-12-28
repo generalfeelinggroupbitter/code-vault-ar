@@ -8,7 +8,9 @@
   "25"
  ],
  "not": [
-  "JAPANESE"
+  "JAPANESE",
+  "COSMOS",
+  "REVERSE"
  ],
  "lang": "en",
  "nonHolo": false,

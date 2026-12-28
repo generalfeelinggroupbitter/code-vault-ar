@@ -1,0 +1,40 @@
+{
+ "id": "beedrill-scarlet-violet-151-reverse-holo-15",
+ "name": "2023 Pokémon Scarlet and Violet 151 Reverse Foil Beedrill #15",
+ "game": "pokemon",
+ "match": [
+  "BEEDRILL",
+  "SCARLET VIOLET 151",
+  "15",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2351c9e8-4275-4cc7-8421-2dd17f5b92bd/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
