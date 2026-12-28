@@ -15408,3 +15408,16 @@ top-player-japanese-old-maid | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (las
 raichu-gx-star-promo-sm213 | ONEREAD-DONE | 2026-12-26 | replaced 2 sales (last 12 months + Alt's span per grade) with 227 from Alt; pop 33 grades
 murkrow-japanese-tag-team-gx-starter-set-12 | MACHINE-FAIL | 2026-12-26 | no exact match in Alt search; Alt showed: nothing
 magikarp-japanese-mistys-trainer-battle-deck-k-5 | MACHINE-FAIL | 2026-12-26 | no sales on https://alt.xyz/itm/bd2f080e-06b9-407d-a597-d766de888912/sold
+arbok-ex-scarlet-violet-151-185 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/5c927f08-e7b8-4ee3-8fc3-0d62db0d91cb/sold
+mew-ex-japanese-scarlet-violet-high-class-pack-shiny-treasure-76 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/b08e4791-e61f-498f-b83b-d0c80e11a4f2/sold
+mew-crown-zenith-german-holo-gg10 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/ff5d1606-14a0-4747-9f44-d4c7572e5fd7/sold
+wigglytuff-ex-scarlet-violet-151-40 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/c980e5c1-0425-4b15-afd5-c808b06281e6/sold
+mewtwo-gx-shining-together-kui-simplified-chinese-34 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/f643e5bd-4c13-4a00-82c2-4865e047014a/sold
+mew-japanese-sword-shield-high-class-pack-vstar-universe-holo-52 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/cf8fa067-c9ea-4b69-a379-348bf0da7876/sold
+mew-glitter-sword-shield-variety-treasure-gift-box-tin-simplified-chinese-13 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/00d26255-daef-48ac-9c15-cc8c6d8d9738/sold
+mew-ex-simplified-chinese-30th-c-celebration-129 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/9fc475d7-af3e-4d4c-b31a-0cb161b7a64e/sold
+mew-ex-25th-anniversary-pack-chinese-traditional-promo-14 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/e97c2237-9792-4e34-baac-fb7fb5292a4f/sold
+zapdos-ex-scarlet-violet-151-192 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/84aade26-8177-4a7b-b993-2d94b649d6d8/sold
+mew-japanese-25th-anniversary-collection-2 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/1d197d1f-0773-4a7e-b3d2-afc3db494582/sold
+venusaur-ex-scarlet-violet-151-3 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/b310703c-6cd3-45c3-8859-e98115ae8e80/sold
+clefable-scarlet-violet-151-reverse-holo-36 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/3a0679e4-a188-4e53-ba03-db857d23c205/sold
