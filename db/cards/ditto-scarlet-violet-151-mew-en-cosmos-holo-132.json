@@ -1,0 +1,60 @@
+{
+ "id": "ditto-scarlet-violet-151-mew-en-cosmos-holo-132",
+ "name": "2023 Scarlet & Violet 151 - Mew En - English Play! Pokémon Prize Pack #6 Cosmos Holo Ditto #132",
+ "game": "pokemon",
+ "match": [
+  "DITTO",
+  "151",
+  "132",
+  "COSMOS",
+  "PRIZE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 687,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 1350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 725,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 779,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 780,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9c74dc4e-503f-4ceb-91c8-7e3e1286b5c5/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

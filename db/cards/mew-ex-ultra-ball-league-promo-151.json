@@ -1,0 +1,40 @@
+{
+ "id": "mew-ex-ultra-ball-league-promo-151",
+ "name": "2024 Pokémon Ultra Ball League Promo Top Prize Mew Ex #151",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "ULTRA BALL LEAGUE",
+  "151",
+  "PRIZE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 11739,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 12008,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/514e6e79-3d80-4aeb-bf8d-f7268b411214/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
