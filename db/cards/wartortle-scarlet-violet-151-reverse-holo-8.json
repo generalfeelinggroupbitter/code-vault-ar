@@ -1,0 +1,46 @@
+{
+ "id": "wartortle-scarlet-violet-151-reverse-holo-8",
+ "name": "2023 Pokémon Scarlet and Violet 151 Reverse Foil Wartortle #8",
+ "game": "pokemon",
+ "match": [
+  "WARTORTLE",
+  "SCARLET VIOLET 151",
+  "8",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 172,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cd2bc1d7-98de-429d-9f40-3c01544f4fef/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "bulbasaur-scarlet-violet-151-promo-cosmos-reverse-holo-1",
+ "name": "2024 Pokémon Scarlet and Violet 151 Promo Costco Mini Tin 5 Pack Reverse Cosmos Holo Bulbasaur #001",
+ "game": "pokemon",
+ "match": [
+  "BULBASAUR",
+  "SCARLET VIOLET 151",
+  "1",
+  "COSMOS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/49a704ae-e215-4a56-ae80-a9d62671be44/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

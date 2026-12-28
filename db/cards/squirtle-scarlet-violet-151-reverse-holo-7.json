@@ -1,0 +1,46 @@
+{
+ "id": "squirtle-scarlet-violet-151-reverse-holo-7",
+ "name": "2023 Pokémon Scarlet and Violet 151 Reverse Holo Squirtle #007",
+ "game": "pokemon",
+ "match": [
+  "SQUIRTLE",
+  "SCARLET VIOLET 151",
+  "7",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 209,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3b48285e-4a7f-4418-9af2-f68fa4917e56/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "clefairy-scarlet-violet-151-reverse-holo-35",
+ "name": "2023 Pokémon Mew Reverse Holo Clefairy #35",
+ "game": "pokemon",
+ "match": [
+  "CLEFAIRY",
+  "SCARLET VIOLET 151",
+  "35",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2e3edf93-c8ac-49a5-8569-736b4967897d/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

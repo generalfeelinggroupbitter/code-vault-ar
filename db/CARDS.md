@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10420 cards, 672058 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10437 cards, 672109 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147070,6 +147070,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 3 sales, newest 2026-12-15 at $160
 
+## 2020 Pokémon TCG Sun & Moon Hidden Fates Promos Mew #32
+`mew-hidden-fates-promo-32` · checked 2026-12-28 · https://alt.xyz/itm/0cd4ffbe-9e65-44f8-98d3-7f6978752ef3/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-25 at $155
+
 ## 2020 Pokémon Vivid Voltage Pikachu V #170
 `pikachu-v-vivid-voltage-170` · checked 2026-12-27 · https://alt.xyz/itm/96b6c2f8-53ac-4673-94ff-c3d6b59f6a42/sold
 
@@ -149070,6 +149075,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-14 at $71
 
+## 2021 Pokémon Sword and Shield Fusion Arts Chinese Cantonese Mew Vmax #119
+`mew-vmax-sword-shield-fusion-arts-chinese-cantonese-119` · checked 2026-12-28 · https://alt.xyz/itm/c668ed65-4ffc-459b-a6cf-a9b0af0bb27c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $158
+
 ## 2021 Pokémon Sword and Shield Fusion Strike Mew V #113
 `mew-v-sword-shield-fusion-strike-113` · checked 2026-12-28 · https://alt.xyz/itm/aeac3ed7-acbc-4353-b5bf-ba9872bb3682/sold
 
@@ -149248,6 +149258,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-08 at $50
 - **CGC 10**: 1 sale, newest 2026-10-16 at $100
 - **CGC 9.5**: 1 sale, newest 2026-10-13 at $61
+
+## 2021 Pokémon Vmax Climax Japanese Ultra Rare Mew Vmax #280
+`mew-vmax-japanese-climax-280` · checked 2026-12-28 · https://alt.xyz/itm/e64c537e-3c46-4629-a9af-48dc64ebfad7/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $168
 
 ## 2021 Pokémon XY Sword and Shield Japanese Promos Season Championship Point Reward Celebration Fanfare #254
 `celebration-fanfare-japanese-sword-shield-promo-championships-254` · checked 2026-12-27 · https://alt.xyz/itm/74341fa5-936e-4f73-8f38-feef93ca61eb/sold
@@ -152821,6 +152836,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-12-08 at $494
 
+## 2023 Pokémon Mew Reverse Holo Bulbasaur #1
+`bulbasaur-scarlet-violet-151-reverse-holo-1` · checked 2026-12-28 · https://alt.xyz/itm/9861fd9a-1d61-4d22-956f-36194b13bd6e/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-20 at $179
+
+## 2023 Pokémon Mew Reverse Holo Clefairy #35
+`clefairy-scarlet-violet-151-reverse-holo-35` · checked 2026-12-28 · https://alt.xyz/itm/2e3edf93-c8ac-49a5-8569-736b4967897d/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-28 at $200
+
 ## 2023 Pokémon Mew Reverse Holo Magikarp #129
 `magikarp-scarlet-violet-151-reverse-holo-129` · checked 2026-12-28 · https://alt.xyz/itm/80ceb1c4-96db-4e88-a491-f947bacd54d9/sold
 
@@ -152840,6 +152865,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `psyduck-scarlet-violet-151-reverse-holo-54` · checked 2026-12-28 · https://alt.xyz/itm/af453299-4ba6-4813-bacb-06f09f6e1c8d/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-26 at $595
+
+## 2023 Pokémon Mew Ultra Rare Blastoise Ex #184
+`blastoise-ex-scarlet-violet-151-184` · checked 2026-12-28 · https://alt.xyz/itm/5838be8a-203c-41a1-9c3f-0ffd4c5b3c14/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $166
 
 ## 2023 Pokémon Mew Ultra Rare Charizard Ex #183
 `charizard-ex-mew-183` · checked 2026-12-27 · https://alt.xyz/itm/72a87501-df80-465c-8ccf-335c337de960/sold
@@ -153518,6 +153548,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 16 sales, newest 2026-11-01 at $62
 - **TAG 10**: 1 sale, newest 2026-09-10 at $310
 
+## 2023 Pokémon Scarlet and Violet 151 Blastoise Ex #009
+`blastoise-ex-scarlet-violet-151-9` · checked 2026-12-28 · https://alt.xyz/itm/67a46bdd-546f-4e95-bf20-bdbf9d71293b/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-20 at $190
+
 ## 2023 Pokémon Scarlet and Violet 151 Enhanced Expansion Japanese Special Art Rare Missing Texture Error Charizard Ex #201
 `charizard-ex-japanese-scarlet-violet-151-enhanced-expansion-error-missing-201` · checked 2026-12-27 · https://alt.xyz/itm/e0b8f4c7-883f-44f8-81e1-dfd1b9de7d51/sold
 
@@ -153528,6 +153563,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-25 at $610
 - **PSA 9**: 2 sales, newest 2026-10-11 at $402
+
+## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Caterpie #172
+`caterpie-scarlet-violet-151-172` · checked 2026-12-28 · https://alt.xyz/itm/bfcfcff0-b019-429c-a2ff-d89201db1e7e/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-10 at $154
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Charmeleon #169
 `charmeleon-scarlet-violet-151-169` · checked 2026-12-28 · https://alt.xyz/itm/43117462-c819-479e-8508-e1984d9b4b9f/sold
@@ -153543,6 +153583,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `machoke-scarlet-violet-151-177` · checked 2026-12-28 · https://alt.xyz/itm/f2d11c79-e0c3-4f7f-9f3c-c693aaac7c7e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-25 at $228
+
+## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Nidoking #174
+`nidoking-scarlet-violet-151-174` · checked 2026-12-28 · https://alt.xyz/itm/dd194265-91b2-41a8-833f-cf3b9a595743/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-04 at $166
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Squirtle #170
 `squirtle-scarlet-violet-151-170` · checked 2026-12-28 · https://alt.xyz/itm/0ab6f0d1-d9dc-41c5-b8fe-92d5836202e6/sold
@@ -153621,10 +153666,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-28 at $200
 
+## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Wartortle #8
+`wartortle-scarlet-violet-151-reverse-holo-8` · checked 2026-12-28 · https://alt.xyz/itm/cd2bc1d7-98de-429d-9f40-3c01544f4fef/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-13 at $172
+
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Abra #63
 `abra-scarlet-violet-151-reverse-holo-63` · checked 2026-12-28 · https://alt.xyz/itm/bc276b50-13b9-4903-8c66-65b2570a49ca/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-26 at $255
+
+## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Charmander #004
+`charmander-scarlet-violet-151-reverse-holo-4` · checked 2026-12-28 · https://alt.xyz/itm/f0220ae7-8f85-4a94-8757-75c493bdd2b8/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-17 at $153
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Gengar #094
 `gengar-scarlet-violet-151-reverse-holo-94` · checked 2026-12-28 · https://alt.xyz/itm/771b46df-874e-4ee9-8caa-c33c37fa0d0e/sold
@@ -153650,6 +153705,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `snorlax-scarlet-violet-151-reverse-holo-143` · checked 2026-12-28 · https://alt.xyz/itm/02399ffc-56c5-4985-bcbf-dda6ff2bc84c/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-21 at $275
+
+## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Squirtle #007
+`squirtle-scarlet-violet-151-reverse-holo-7` · checked 2026-12-28 · https://alt.xyz/itm/3b48285e-4a7f-4418-9af2-f68fa4917e56/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-17 at $160
 
 ## 2023 Pokémon Scarlet and Violet 151 Ultra Premium Collection Mew Ex #053
 `mew-ex-scarlet-violet-151-53` · checked 2026-12-28 · https://alt.xyz/itm/388c12ea-1596-4269-ae89-f059ec95fb2e/sold
@@ -153724,6 +153784,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-ex-japanese-scarlet-violet-starter-set-1` · checked 2026-12-28 · https://alt.xyz/itm/d7a677a0-a754-431c-a779-f961b47ba5f7/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-29 at $51
+
+## 2023 Pokémon Scarlet and Violet Expansion Pack 151 Japanese Ultra Rare Mew Ex #208
+`mew-ex-japanese-scarlet-violet-expansion-pack-151-208` · checked 2026-12-28 · https://alt.xyz/itm/1f4d6d45-5697-4c08-bfc7-e68603c4c928/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-25 at $200
 
 ## 2023 Pokémon Scarlet and Violet Gym Event Campaign Japanese Pikachu #120SVP
 `pikachu-japanese-scarlet-violet-gym-event-campaign-120` · checked 2026-12-27 · https://alt.xyz/itm/1201644c-e501-4335-bc27-a98fe7ead8f4/sold
@@ -153802,6 +153867,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-japanese-scarlet-violet-strength-expansion-pack-151-reverse-holo-25` · checked 2026-12-27 · https://alt.xyz/itm/46a6a6ac-16b3-41fb-88d1-6157cfb45bd0/sold
 
 - **PSA 10**: 6 sales, newest 2026-12-26 at $614
+
+## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Mew Ex #151
+`mew-ex-japanese-scarlet-violet-strength-expansion-pack-151-151` · checked 2026-12-28 · https://alt.xyz/itm/cc3d2fbb-4263-49ca-b8d1-fec786821d5d/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-28 at $160
 
 ## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Pikachu #25
 `pikachu-japanese-scarlet-violet-strength-expansion-pack-151-25` · checked 2026-12-28 · https://alt.xyz/itm/1cb04f68-5816-4426-a1d0-7167151e79a0/sold
@@ -155467,6 +155537,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-13 at $230
 
+## 2024 Pokémon Scarlet and Violet 151 Promo Costco Mini Tin 5 Pack Reverse Cosmos Holo Bulbasaur #001
+`bulbasaur-scarlet-violet-151-promo-cosmos-reverse-holo-1` · checked 2026-12-28 · https://alt.xyz/itm/49a704ae-e215-4a56-ae80-a9d62671be44/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $200
+
 ## 2024 Pokémon Scarlet and Violet Black Star Promo French World Championship Paradise Resort #150
 `paradise-resort-scarlet-violet-star-french-promo-world-championships-150` · checked 2026-12-27 · https://alt.xyz/itm/47a469ae-ef06-4412-902f-86ce3814c7ed/sold
 
@@ -155662,6 +155737,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-29 at $103
 - **CGC 10**: 1 sale, newest 2026-10-11 at $72
 
+## 2024 Pokémon Scarlet and Violet Promo Traditional Chinese 5th Anniversary Premium Set Mew Vmax #160
+`mew-vmax-scarlet-violet-traditional-chinese-promo-160` · checked 2026-12-28 · https://alt.xyz/itm/a8c0947a-3c1f-4730-8e08-a641e465e58c/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-17 at $166
+
 ## 2024 Pokémon Scarlet and Violet Promo Traditional Chinese Stamp Hong Kong Pizza Hut X Pokémon Collaboration Pikachu #172SVP
 `pikachu-scarlet-violet-traditional-chinese-promo-172` · checked 2026-12-27 · https://alt.xyz/itm/3d783185-898b-4a86-9bab-db75365ed6f1/sold
 
@@ -155788,6 +155868,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-09-27 at $26
 - **CGC 9**: 1 sale, newest 2026-05-08 at $18
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $17
+
+## 2024 Pokémon Simplified Chinese Cs4b C-Polychromatic Gathering Hyper Rare-5 Card Pack Mew Vmax #162
+`mew-vmax-simplified-chinese-cs4b-c-polychromatic-gathering-162` · checked 2026-12-28 · https://alt.xyz/itm/5eff80ea-bdc6-4412-87a7-c9505cc8dc08/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-27 at $155
 
 ## 2024 Pokémon Simplified Chinese Cs5a C-Brave Enchanting Stars: Enchanting Reverse Holo Charizard #3
 `charizard-simplified-chinese-cs5a-c-brave-enchanting-stars-reverse-holo-3` · checked 2026-12-27 · https://alt.xyz/itm/e8691236-9ff4-4371-96fb-91d39300c8bb/sold

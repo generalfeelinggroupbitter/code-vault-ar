@@ -1,0 +1,37 @@
+{
+ "id": "mew-vmax-japanese-climax-280",
+ "name": "2021 Pokémon Vmax Climax Japanese Ultra Rare Mew Vmax #280",
+ "game": "pokemon",
+ "match": [
+  "MEW VMAX",
+  "CLIMAX",
+  "280"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 168,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 162,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e64c537e-3c46-4629-a9af-48dc64ebfad7/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

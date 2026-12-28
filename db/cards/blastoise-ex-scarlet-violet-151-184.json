@@ -1,0 +1,39 @@
+{
+ "id": "blastoise-ex-scarlet-violet-151-184",
+ "name": "2023 Pokémon Mew Ultra Rare Blastoise Ex #184",
+ "game": "pokemon",
+ "match": [
+  "BLASTOISE EX",
+  "SCARLET VIOLET 151",
+  "184"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 166,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5838be8a-203c-41a1-9c3f-0ffd4c5b3c14/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

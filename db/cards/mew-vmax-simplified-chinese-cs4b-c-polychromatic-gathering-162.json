@@ -1,0 +1,45 @@
+{
+ "id": "mew-vmax-simplified-chinese-cs4b-c-polychromatic-gathering-162",
+ "name": "2024 Pokémon Simplified Chinese Cs4b C-Polychromatic Gathering Hyper Rare-5 Card Pack Mew Vmax #162",
+ "game": "pokemon",
+ "match": [
+  "MEW VMAX",
+  "SIMPLIFIED CHINESE CS4B C POLYCHROMATIC GATHERING",
+  "162"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-27",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 166,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 325,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5eff80ea-bdc6-4412-87a7-c9505cc8dc08/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
