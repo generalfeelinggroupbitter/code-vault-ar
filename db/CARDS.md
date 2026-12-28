@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10264 cards, 670983 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10273 cards, 671013 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147130,6 +147130,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-08 at $55
 
+## 2021 Eevee Heroes - S6a Korean Umbreon V #47
+`umbreon-v-eevee-heroes-korean-s6a-47` · checked 2026-12-28 · https://alt.xyz/itm/be9e8e18-fd33-4abd-b11b-dd628674e7b3/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-25 at $100
+
 ## 2021 Evolving Skies Test Print - Spanish "Make-Ready" Test Print Raihan #152
 `raihan-evolving-skies-test-print-spanish-make-ready-152` · checked 2026-12-27 · https://alt.xyz/itm/63bdf8ed-df99-469c-8192-054206610db5/sold
 
@@ -148852,6 +148857,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-22 at $66
 
+## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Umbreon V #047
+`umbreon-v-japanese-sword-shield-eevee-heroes-47` · checked 2026-12-28 · https://alt.xyz/itm/350e5a7f-0670-4555-afb1-592cbc4af25e/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-22 at $99
+
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Umbreon V #084
 `umbreon-v-japanese-sword-shield-eevee-heroes-84` · checked 2026-12-28 · https://alt.xyz/itm/0b7217fe-fd57-4442-b3de-b675fe91a92c/sold
 
@@ -148991,6 +149001,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-vmax-japanese-sword-shield-climax-279` · checked 2026-12-27 · https://alt.xyz/itm/6dbc9f02-d9aa-4c09-881d-9383ea5c60ee/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-10 at $325
+
+## 2021 Pokémon Sword and Shield Vmax Climax Japanese Umbreon V #100
+`umbreon-v-japanese-sword-shield-vmax-climax-100` · checked 2026-12-28 · https://alt.xyz/itm/7f1315d0-1dff-47ed-9123-88b4a5a5d3fa/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $100
+
+## 2021 Pokémon Sword and Shield Vmax Climax Japanese Umbreon Vmax #101
+`umbreon-vmax-japanese-sword-shield-climax-101` · checked 2026-12-28 · https://alt.xyz/itm/bf561042-d7f8-4d8d-be4b-77b0a453daf7/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-22 at $85
 
 ## 2021 Pokémon Sword Shield Eevee Heroes Korean Umbreon V #85
 `umbreon-v-sword-shield-eevee-heroes-korean-85` · checked 2026-12-28 · https://alt.xyz/itm/b75f01b3-21ac-40f7-80a1-6e4b95afa416/sold
@@ -153349,6 +153369,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-11-09 at $400
 
+## 2023 Pokémon Sun and Moon Shining Synergy Summon Tag Team Simplified Chinese Darkrai/Umbreon Gx #44
+`darkrai-umbreon-gx-shining-synergy-summon-tag-team-simplified-chinese-44` · checked 2026-12-28 · https://alt.xyz/itm/58938994-f8c2-425f-9e1f-069f11f9ea91/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-22 at $85
+
 ## 2023 Pokémon Sun and Moon Simplified Chinese Super Rare Pikachu/Zekrom Gx #166
 `pikachu-zekrom-gx-simplified-chinese-166` · checked 2026-12-27 · https://alt.xyz/itm/e1c77069-448f-47b9-b8a7-45ecd1bbb46f/sold
 
@@ -155093,6 +155118,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $147
 - **BGS 10**: 1 sale, newest 2026-12-17 at $190
+
+## 2024 Pokémon Scarlet and Violet Terastal Festival Ex Japanese Umbreon Ex #093
+`umbreon-ex-japanese-scarlet-violet-terastal-festival-93` · checked 2026-12-28 · https://alt.xyz/itm/90302a4c-ca15-4348-84de-f19fd31a55a3/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-11 at $81
+- **BGS 10**: 1 sale, newest 2026-10-08 at $100
 
 ## 2024 Pokémon Shrouded Fable Cassiopeia #94 Special Illustration Rare
 `cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-16 · https://alt.xyz/itm/499e4aee-5c77-4088-91dc-c8ab9679ddd7/sold
@@ -157679,6 +157710,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-15 at $70
 
+## 2025 Pokémon Scarlet and Violet Gem Pack 2 Simplified Chinese Master Ball Reverse Holo Umbreon #0609
+`umbreon-scarlet-violet-gem-pack-2-simplified-chinese-reverse-holo-609` · checked 2026-12-28 · https://alt.xyz/itm/73a67b01-caea-46ff-9c56-f5d83369c3c7/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-07 at $83
+
+## 2025 Pokémon Scarlet and Violet Korean Playmat Set Umbreon Ex #143/SV-P
+`umbreon-ex-scarlet-violet-korean-143` · checked 2026-12-28 · https://alt.xyz/itm/f086a8f6-b9d1-474d-977b-768f7ed22294/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $86
+- **PSA 9**: 1 sale, newest 2026-10-31 at $90
+
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Hyper Rare Pikachu Ex #179
 `pikachu-ex-scarlet-violet-prismatic-evolutions-179` · checked 2026-12-27 · https://alt.xyz/itm/68f5e2c9-f142-48dc-ae25-10256386ba2f/sold
 
@@ -158017,6 +158059,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-ex-30c-en-30th-celebration-54` · checked 2026-12-28 · https://alt.xyz/itm/bf182c61-486c-48df-a94d-13bdfaab8133/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-25 at $99
+
+## 2026 Pokémon 30c En-30th Celebration Umbreon Ex #92
+`umbreon-ex-30c-en-30th-celebration-92` · checked 2026-12-28 · https://alt.xyz/itm/bdb78618-7ea5-4472-b0db-36c2032c7439/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-22 at $80
 
 ## 2026 Pokémon 30th Anniversary Japanese Pikachu Rare #21 Pikachu #37
 `pikachu-japanese-30th-anniversary-37` · checked 2026-12-28 · https://alt.xyz/itm/c429ed77-1caf-41be-8e79-5905cc363731/sold

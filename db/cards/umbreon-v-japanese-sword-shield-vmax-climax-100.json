@@ -1,0 +1,37 @@
+{
+ "id": "umbreon-v-japanese-sword-shield-vmax-climax-100",
+ "name": "2021 Pokémon Sword and Shield Vmax Climax Japanese Umbreon V #100",
+ "game": "pokemon",
+ "match": [
+  "UMBREON V",
+  "SWORD SHIELD VMAX CLIMAX",
+  "100"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7f1315d0-1dff-47ed-9123-88b4a5a5d3fa/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}

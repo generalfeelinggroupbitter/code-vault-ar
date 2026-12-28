@@ -1,0 +1,49 @@
+{
+ "id": "umbreon-ex-japanese-scarlet-violet-terastal-festival-93",
+ "name": "2024 Pokémon Scarlet and Violet Terastal Festival Ex Japanese Umbreon Ex #093",
+ "game": "pokemon",
+ "match": [
+  "UMBREON EX",
+  "SCARLET VIOLET TERASTAL FESTIVAL",
+  "93"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "BGS 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/90302a4c-ca15-4348-84de-f19fd31a55a3/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}
