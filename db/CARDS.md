@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10338 cards, 671586 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10342 cards, 671597 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148897,11 +148897,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-10-31 at $201
 
+## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Holo Rayquaza Vmax #47
+`rayquaza-vmax-sword-shield-blue-sky-stream-korean-holo-47` · checked 2026-12-28 · https://alt.xyz/itm/fb22ce05-6aaf-4ac3-a65e-ee46e1bb876f/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-26 at $50
+- **CGC 10**: 1 sale, newest 2026-10-18 at $62
+
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Rayquaza V #76
 `rayquaza-v-sword-shield-blue-sky-stream-korean-76` · checked 2026-12-28 · https://alt.xyz/itm/10b8ced4-9c9a-4d21-82fc-28850f33fee2/sold
 
 - **PSA 10**: 8 sales, newest 2026-12-26 at $153
 - **PSA 8**: 1 sale, newest 2026-10-11 at $125
+
+## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Rayquaza Vmax #82
+`rayquaza-vmax-sword-shield-blue-sky-stream-korean-82` · checked 2026-12-28 · https://alt.xyz/itm/16c591dc-b7a1-4840-9635-03ff8f181caa/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-17 at $150
+- **BGS 9.5**: 1 sale, newest 2026-11-29 at $50
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Rayquaza Vmax #83
 `rayquaza-vmax-sword-shield-blue-sky-stream-korean-83` · checked 2026-12-28 · https://alt.xyz/itm/e0d35c06-38c9-4bf7-9a41-558ceba2fa83/sold
@@ -155170,6 +155182,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-12 at $70
 - **CGC 9.5**: 1 sale, newest 2026-11-08 at $65
 
+## 2024 Pokémon Scarlet and Violet Black Star Promo Traditional Chinese 5th Anniversary Premium Rayquaza Gx #156SVP
+`rayquaza-gx-scarlet-violet-star-traditional-chinese-promo-156` · checked 2026-12-28 · https://alt.xyz/itm/1cb3bdbe-c5e8-4c24-83e3-26136853f1fe/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $52
+
 ## 2024 Pokémon Scarlet and Violet Black Star Promo World Championships Paradise Resort #150
 `paradise-resort-scarlet-violet-star-promo-world-championships-150` · checked 2026-12-27 · https://alt.xyz/itm/d870d2f6-9c93-4474-953d-63a12c77c6e0/sold
 
@@ -157485,6 +157502,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-12-06 at $384
 - **BGS 10**: 1 sale, newest 2026-10-14 at $474
+
+## 2025 Pokémon Mega Dream Ex High Class Expansion Japanese Rayquaza #127
+`rayquaza-japanese-mega-dream-ex-high-class-expansion-127` · checked 2026-12-28 · https://alt.xyz/itm/2b2721a5-d988-461f-b1ca-2e02ba94f9d7/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-29 at $77
 
 ## 2025 Pokémon Mega Dream Ex High Class Expansion Japanese Reverse Holo Rayquaza #127
 `rayquaza-japanese-mega-dream-ex-high-class-expansion-reverse-holo-127` · checked 2026-12-28 · https://alt.xyz/itm/a1330aba-8fe0-4976-9e24-f2c727d62962/sold

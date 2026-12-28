@@ -1,0 +1,39 @@
+{
+ "id": "rayquaza-vmax-sword-shield-blue-sky-stream-korean-82",
+ "name": "2021 Pokémon Sword and Shield Blue Sky Stream Korean Rayquaza Vmax #82",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA VMAX",
+  "SWORD SHIELD BLUE SKY STREAM KOREAN",
+  "82"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "BGS 9.5",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/16c591dc-b7a1-4840-9635-03ff8f181caa/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}
