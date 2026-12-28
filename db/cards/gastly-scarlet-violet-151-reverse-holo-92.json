@@ -1,0 +1,40 @@
+{
+ "id": "gastly-scarlet-violet-151-reverse-holo-92",
+ "name": "2023 Pokémon Scarlet and Violet 151 Reverse Foil Gastly #92",
+ "game": "pokemon",
+ "match": [
+  "GASTLY",
+  "SCARLET VIOLET 151",
+  "92",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 385,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4c1da3b1-c601-4ce2-972e-8aec642c2c33/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
