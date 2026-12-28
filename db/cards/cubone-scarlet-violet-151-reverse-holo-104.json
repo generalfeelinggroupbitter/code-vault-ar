@@ -1,0 +1,40 @@
+{
+ "id": "cubone-scarlet-violet-151-reverse-holo-104",
+ "name": "2023 Pokémon Scarlet and Violet 151 Reverse Foil Cubone #104",
+ "game": "pokemon",
+ "match": [
+  "CUBONE",
+  "SCARLET VIOLET 151",
+  "104",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 338,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 258,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/448a5f4a-fd32-466b-b5ae-8f2750f3ab31/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "magikarp-scarlet-violet-151-reverse-holo-129",
+ "name": "2023 Pokémon Mew Reverse Holo Magikarp #129",
+ "game": "pokemon",
+ "match": [
+  "MAGIKARP",
+  "SCARLET VIOLET 151",
+  "129",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 265,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/80ceb1c4-96db-4e88-a491-f947bacd54d9/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

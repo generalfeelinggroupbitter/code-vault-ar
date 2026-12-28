@@ -1,0 +1,40 @@
+{
+ "id": "mewtwo-sword-shield-brilliant-stars-holo-56",
+ "name": "2022 Pokémon Sword and Shield Brilliant Stars Holo Mew V Box Mewtwo #56",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO",
+  "SWORD SHIELD BRILLIANT STARS",
+  "56"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-10",
+   "g": "PSA 9",
+   "usd": 320,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 279,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b106df7c-9655-499d-af82-47ea413129b6/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "sandshrew-scarlet-violet-151-reverse-holo-27",
+ "name": "2023 Scarlet & Violet 151 - Mew En English Reverse Holo Sandshrew #27",
+ "game": "pokemon",
+ "match": [
+  "SANDSHREW",
+  "151",
+  "27",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 242,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5302b0b2-c8df-4cae-9096-719e51c15f6b/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

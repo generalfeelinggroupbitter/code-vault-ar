@@ -1,0 +1,42 @@
+{
+ "id": "dodrio-scarlet-violet-151-cosmos-holo-85",
+ "name": "2023 Scarlet & Violet 151 - Mew En - English Play! Pokémon Prize Pack #5 (Cosmos Holo) Dodrio #085",
+ "game": "pokemon",
+ "match": [
+  "DODRIO",
+  "151",
+  "85",
+  "COSMOS",
+  "PRIZE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/19970744-0b08-4b63-80e6-99a5ac1d081b/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

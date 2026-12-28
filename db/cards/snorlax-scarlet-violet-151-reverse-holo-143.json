@@ -1,0 +1,40 @@
+{
+ "id": "snorlax-scarlet-violet-151-reverse-holo-143",
+ "name": "2023 Pokémon Scarlet and Violet 151 Reverse Holo Snorlax #143",
+ "game": "pokemon",
+ "match": [
+  "SNORLAX",
+  "SCARLET VIOLET 151",
+  "143",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/02399ffc-56c5-4985-bcbf-dda6ff2bc84c/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
