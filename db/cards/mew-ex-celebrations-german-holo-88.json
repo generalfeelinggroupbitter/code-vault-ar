@@ -1,0 +1,42 @@
+{
+ "id": "mew-ex-celebrations-german-holo-88",
+ "name": "2021 Pokémon Celebrations German Classic Collection Holo Mew Ex #88",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "CELEBRATIONS",
+  "88",
+  "GERMAN",
+  "CLASSIC COLLECTION"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 102,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 126,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5dd91234-48e9-41f6-8a3e-55bdf5cba4ce/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

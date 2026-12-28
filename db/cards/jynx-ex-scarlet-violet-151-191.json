@@ -1,0 +1,45 @@
+{
+ "id": "jynx-ex-scarlet-violet-151-191",
+ "name": "2023 Pokémon Scarlet and Violet 151 Ultra Rare Jynx Ex #191",
+ "game": "pokemon",
+ "match": [
+  "JYNX EX",
+  "SCARLET VIOLET 151",
+  "191"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a2fe36b5-a691-41de-949a-70ed19bff42f/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

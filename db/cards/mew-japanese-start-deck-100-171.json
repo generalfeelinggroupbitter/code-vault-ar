@@ -1,0 +1,37 @@
+{
+ "id": "mew-japanese-start-deck-100-171",
+ "name": "2022 Pokémon Start Deck 100 Japanese Mew #171",
+ "game": "pokemon",
+ "match": [
+  "MEW",
+  "START DECK 100",
+  "171"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 185,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4f1f5f37-bdd0-49c7-a7d9-bf56ebb0c1b9/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

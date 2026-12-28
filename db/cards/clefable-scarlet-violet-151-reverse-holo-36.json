@@ -1,0 +1,40 @@
+{
+ "id": "clefable-scarlet-violet-151-reverse-holo-36",
+ "name": "2023 Scarlet & Violet 151 - Mew En English Reverse Holo Clefable #36",
+ "game": "pokemon",
+ "match": [
+  "CLEFABLE",
+  "SCARLET VIOLET 151",
+  "36",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 215,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 104,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3a0679e4-a188-4e53-ba03-db857d23c205/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}

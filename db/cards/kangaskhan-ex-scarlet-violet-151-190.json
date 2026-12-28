@@ -1,0 +1,45 @@
+{
+ "id": "kangaskhan-ex-scarlet-violet-151-190",
+ "name": "2023 Pokémon Scarlet and Violet 151 Ultra Rare Kangaskhan Ex #190",
+ "game": "pokemon",
+ "match": [
+  "KANGASKHAN EX",
+  "SCARLET VIOLET 151",
+  "190"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a1631a3d-b15f-4fcd-9754-1b7efc089119/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
