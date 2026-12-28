@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10261 cards, 670974 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10264 cards, 670983 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146547,6 +146547,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-20 at $72
 - **CGC 10**: 1 sale, newest 2026-10-04 at $86
 
+## 2020 Jumbo Promo Cards English Tag Team Powers Coll. Umbreon Darkrai Tag Team Gx #SM241
+`umbreon-darkrai-tag-team-gx-jumbo-cards-promo-sm241` · checked 2026-12-28 · https://alt.xyz/itm/77a44af2-72fe-47f8-9e88-19cc09d20911/sold
+
+- **PSA 6**: 1 sale, newest 2026-12-13 at $141
+- **CGC 8**: 1 sale, newest 2026-12-22 at $122
+
 ## 2020 Pokémon Indonesian Sm Promo Tag Team Prerelease Pokémon Gym Prize Charizard #135
 `charizard-indonesian-promo-prerelease-135` · checked 2026-12-27 · https://alt.xyz/itm/44091459-b116-4798-baa1-b227a853ed06/sold
 
@@ -147342,6 +147348,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-06-30 at $115
 - **SGC 9**: 3 sales, newest 2026-07-02 at $160
 - **SGC 9.5**: 4 sales, newest 2026-10-06 at $250
+
+## 2021 Pokémon Celebrations Classic Collection German Gold Star Nachtara #17
+`nachtara-celebrations-classic-collection-german-gold-17` · checked 2026-12-28 · https://alt.xyz/itm/4e1a47c8-a720-4c24-be16-5e6a6f4a5e30/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-13 at $104
 
 ## 2021 Pokémon Celebrations Classic Collection Umbreon Gold Star #17/17 Holo
 `umbreon-gold-star-celebrations-classic-collection-holo-17` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/c24dd81b-7cdc-4d81-9181-c42e81eba419/sold
@@ -148830,6 +148841,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `surfing-pikachu-vmax-sword-shield-celebrations-9` · checked 2026-12-28 · https://alt.xyz/itm/0a5d4830-2b66-40f1-9f96-a49430f6df25/sold
 
 - **PSA 10**: 9 sales, newest 2026-12-15 at $105
+
+## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Hyper Rare Umbreon Vmax #94
+`umbreon-vmax-japanese-sword-shield-eevee-heroes-94` · checked 2026-12-28 · https://alt.xyz/itm/4c9638e5-1e88-4e6b-85f2-0ddb8b2069d0/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-22 at $112
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Pikachu #026
 `pikachu-japanese-sword-shield-eevee-heroes-26` · checked 2026-12-28 · https://alt.xyz/itm/5722f7fb-378f-44f4-8dda-23a1128cdfaa/sold

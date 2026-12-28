@@ -8,7 +8,8 @@
   "SM241"
  ],
  "not": [
-  "JAPANESE"
+  "JAPANESE",
+  "JUMBO"
  ],
  "lang": "en",
  "nonHolo": false,

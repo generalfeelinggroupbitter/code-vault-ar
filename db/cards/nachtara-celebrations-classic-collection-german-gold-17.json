@@ -1,0 +1,39 @@
+{
+ "id": "nachtara-celebrations-classic-collection-german-gold-17",
+ "name": "2021 Pokémon Celebrations Classic Collection German Gold Star Nachtara #17",
+ "game": "pokemon",
+ "match": [
+  "NACHTARA",
+  "CELEBRATIONS CLASSIC COLLECTION GERMAN",
+  "17"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 104,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 9",
+   "usd": 137,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4e1a47c8-a720-4c24-be16-5e6a6f4a5e30/sold"
+ ],
+ "note": "Specials sweep: top modern Umbreon ($50+)",
+ "asOf": "2026-12-28"
+}
