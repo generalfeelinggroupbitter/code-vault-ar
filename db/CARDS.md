@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10304 cards, 671355 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10311 cards, 671397 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146563,6 +146563,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-14 at $285
 
+## 2020 Pokémon Indonesian Sun & Moon Sky Ruler Set A Rayquaza Gx #208
+`rayquaza-gx-indonesian-sky-ruler-208` · checked 2026-12-28 · https://alt.xyz/itm/07fb65c2-9336-4538-b951-18fbd1f95bef/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-14 at $305
+
 ## 2020 Pokémon Indonesian Sun & Moon Tag Team Collection Set B Charizard Gx/Reshiram #1
 `charizard-gx-reshiram-indonesian-tag-team-collection-1` · checked 2026-12-27 · https://alt.xyz/itm/0bd9335c-27de-49eb-b435-1d064f2125ef/sold
 
@@ -146926,6 +146931,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-vmax-japanese-sword-shield-31` · checked 2026-12-28 · https://alt.xyz/itm/32be4a7b-2de1-4412-8e29-98ebba1c08ed/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-24 at $86
+
+## 2020 Pokémon Sword and Shield Legendary Heartbeat Japanese Rayquaza #056
+`rayquaza-japanese-sword-shield-legendary-heartbeat-56` · checked 2026-12-28 · https://alt.xyz/itm/e4adc5f7-98f1-410d-bde6-8f49b485955f/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $282
+- **BGS 10**: 1 sale, newest 2026-11-30 at $328
 
 ## 2020 Pokémon Sword and Shield Promo Japanese Ilustration Grand Prix Charizard #143
 `charizard-japanese-sword-shield-promo-143` · checked 2026-12-27 · https://alt.xyz/itm/39e3c15c-19b9-49ca-8f8e-2f33d83ba872/sold
@@ -148915,6 +148926,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-30 at $1,325
 - **BGS 8.5**: 1 sale, newest 2026-12-21 at $1,771
 
+## 2021 Pokémon Sword and Shield Evolving Skies Rayquaza V #110
+`rayquaza-v-sword-shield-evolving-skies-110` · checked 2026-12-28 · https://alt.xyz/itm/7213b2b0-7d7f-40b7-b59e-74151272cd69/sold
+
+- **PSA 10**: 10 sales, newest 2026-11-25 at $250
+
 ## 2021 Pokémon Sword and Shield Evolving Skies Rayquaza V #193
 `rayquaza-v-sword-shield-evolving-skies-193` · checked 2026-12-28 · https://alt.xyz/itm/750bb5be-b93d-46b3-a8ae-665650a3d325/sold
 
@@ -148925,6 +148941,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-12-15 at $75
 - **PSA 8**: 1 sale, newest 2026-10-10 at $70
+
+## 2021 Pokémon Sword and Shield Evolving Skies Secret Rare Rayquaza Vmax #217
+`rayquaza-vmax-sword-shield-evolving-skies-217` · checked 2026-12-28 · https://alt.xyz/itm/3debf3cb-82ea-45d2-a3f2-320ee750d98b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-26 at $241
+- **CGC 10**: 1 sale, newest 2026-10-23 at $235
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Secret Rare Umbreon Vmax #214
 `umbreon-vmax-sword-shield-evolving-skies-214` · checked 2026-12-28 · https://alt.xyz/itm/23b7e1bb-6faf-4506-9d7b-ce5e03109b1a/sold
@@ -150977,6 +150999,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-scarlet-violet-traditional-chinese-promo-holo-119` · checked 2026-12-28 · https://alt.xyz/itm/3236dd81-e0f5-43f7-b05f-01176bc11583/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-20 at $75
+
+## 2022 Silver Tempest German Trainer Gallery Holo Rayquaza Vmax #TG20
+`rayquaza-vmax-silver-tempest-german-holo-tg20` · checked 2026-12-28 · https://alt.xyz/itm/02c60e8c-220d-455a-afe1-f259c8b0c632/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $267
 
 ## 2022 Star Pokémon TCG Sword & Shield Black Promos Sunflora #SWSH269
 `sunflora-star-promo-swsh269` · checked 2026-12-27 · https://alt.xyz/itm/373c963a-741c-4a9c-acaf-1ffbb00e1e91/sold
@@ -153553,6 +153580,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `radiant-charizard-sword-shield-crown-zenith-20` · checked 2026-12-27 · https://alt.xyz/itm/30c68644-a092-45a7-a138-e3bcea6c8305/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-23 at $236
+
+## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza V #100
+`rayquaza-v-sword-shield-crown-zenith-100` · checked 2026-12-28 · https://alt.xyz/itm/dddd2fa2-ea92-47dd-ba7c-6e5671ba716f/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-26 at $250
 
 ## 2023 Pokémon Sword and Shield Promo Chinese Precious Collector Box Pikachu #210
 `pikachu-sword-shield-chinese-promo-210` · checked 2026-12-27 · https://alt.xyz/itm/033603bb-4622-4882-a6ae-ff3d23419ba9/sold
@@ -158496,6 +158528,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-10-24 at $355
 - **BGS 10**: 12 sales, newest 2026-12-02 at $700
 - **BGS 9.5**: 5 sales, newest 2026-12-11 at $475
+
+## 2026 Pokémon Mega Storm Emeralda Japanese Super Rare Mega Rayquaza Ex #095
+`mega-rayquaza-ex-japanese-storm-emeralda-95` · checked 2026-12-28 · https://alt.xyz/itm/ee85cab6-b29a-4cda-bd5c-108b2922f18b/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-17 at $250
 
 ## 2026 Pokémon Mep En-Me Black Star Promo Cri Prerelease Delphox #74
 `delphox-mep-en-me-star-promo-prerelease-74` · checked 2026-12-27 · https://alt.xyz/itm/0cccdcce-4f76-43e9-b79c-40adf920eb33/sold

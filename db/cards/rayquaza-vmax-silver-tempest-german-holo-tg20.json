@@ -1,0 +1,41 @@
+{
+ "id": "rayquaza-vmax-silver-tempest-german-holo-tg20",
+ "name": "2022 Silver Tempest German Trainer Gallery Holo Rayquaza Vmax #TG20",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA VMAX",
+  "SILVER TEMPEST",
+  "TG20",
+  "GERMAN"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 267,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 311,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/02c60e8c-220d-455a-afe1-f259c8b0c632/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}
