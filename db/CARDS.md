@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10466 cards, 672200 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10469 cards, 672210 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147262,6 +147262,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-10-15 at $131
 
+## 2021 Pokémon 25th Anniversary Collection Japanese Mew #002
+`mew-japanese-25th-anniversary-collection-2` · checked 2026-12-28 · https://alt.xyz/itm/1d197d1f-0773-4a7e-b3d2-afc3db494582/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-18 at $89
+
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu #001
 `pikachu-japanese-25th-anniversary-collection-1` · checked 2026-12-27 · https://alt.xyz/itm/a4fc19d7-e5ee-4756-8bae-c3e8f340fff8/sold
 
@@ -153815,6 +153820,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `wigglytuff-ex-scarlet-violet-151-187` · checked 2026-12-28 · https://alt.xyz/itm/ebec36a6-4118-47ec-a192-c19643547211/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-24 at $110
+
+## 2023 Pokémon Scarlet and Violet 151 Ultra Rare Zapdos Ex #192
+`zapdos-ex-scarlet-violet-151-192` · checked 2026-12-28 · https://alt.xyz/itm/84aade26-8177-4a7b-b993-2d94b649d6d8/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-25 at $120
+
+## 2023 Pokémon Scarlet and Violet 151 Venusaur Ex #3
+`venusaur-ex-scarlet-violet-151-3` · checked 2026-12-28 · https://alt.xyz/itm/b310703c-6cd3-45c3-8859-e98115ae8e80/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-01 at $90
 
 ## 2023 Pokémon Scarlet and Violet Black Promos Traditional Chinese Pokémon Center Taipei Stamp Taipei's Pikachu #057SVP
 `taipeis-pikachu-scarlet-violet-traditional-chinese-promo-57` · checked 2026-12-27 · https://alt.xyz/itm/b0378c9e-b798-47db-bc55-f14b9aecdf7d/sold
