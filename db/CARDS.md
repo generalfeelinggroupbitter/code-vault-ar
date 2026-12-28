@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10476 cards, 672225 verified sales. Updated 2026-12-29. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672231 verified sales. Updated 2026-12-29. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153818,6 +153818,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-11-16 at $125
 
+## 2023 Pokémon Scarlet and Violet 151 Ultra Rare Arbok Ex #185
+`arbok-ex-scarlet-violet-151-185` · checked 2026-12-29 · https://alt.xyz/itm/5c927f08-e7b8-4ee3-8fc3-0d62db0d91cb/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-16 at $69
+
 ## 2023 Pokémon Scarlet and Violet 151 Ultra Rare Golem Ex #189
 `golem-ex-scarlet-violet-151-189` · checked 2026-12-28 · https://alt.xyz/itm/674039f3-bba5-4b2b-bada-2d7ee014d91c/sold
 
@@ -153930,6 +153935,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-japanese-scarlet-violet-gym-event-campaign-120` · checked 2026-12-27 · https://alt.xyz/itm/1201644c-e501-4335-bc27-a98fe7ead8f4/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-01 at $169
+
+## 2023 Pokémon Scarlet and Violet High Class Pack Shiny Treasure Ex Japanese Mew Ex #076
+`mew-ex-japanese-scarlet-violet-high-class-pack-shiny-treasure-76` · checked 2026-12-29 · https://alt.xyz/itm/b08e4791-e61f-498f-b83b-d0c80e11a4f2/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-10 at $69
 
 ## 2023 Pokémon Scarlet and Violet High Class Pack Shiny Treasure Ex Japanese Pikachu #055
 `pikachu-japanese-scarlet-violet-high-class-pack-shiny-treasure-ex-55` · checked 2026-12-28 · https://alt.xyz/itm/b9be99c7-9571-484f-855f-792ef17d8d7e/sold
