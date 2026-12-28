@@ -1,0 +1,45 @@
+{
+ "id": "rayquaza-vmax-sword-shield-silver-tempest-tg29",
+ "name": "2022 Pokémon Sword and Shield Silver Tempest Trainer Gallery Rayquaza Vmax #TG29",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA VMAX",
+  "SWORD SHIELD SILVER TEMPEST",
+  "TG29"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "BBlack Label 10",
+   "usd": 2500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 336,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "BBlack Label 10",
+   "usd": 2916,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/547e333d-2ce2-453d-a8e5-bdff16eb9fc9/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "mega-rayquaza-ex-storm-emeralda-chinese-holo-110",
+ "name": "2026 Storm Emeralda T. Chinese Special Art Rare Holo Mega Rayquaza Ex #110",
+ "game": "pokemon",
+ "match": [
+  "MEGA RAYQUAZA EX",
+  "STORM EMERALDA",
+  "110",
+  "CHINESE"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "CGC 10",
+   "usd": 369,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4f78a06b-05c7-40b2-82bc-dfcdd29e180d/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

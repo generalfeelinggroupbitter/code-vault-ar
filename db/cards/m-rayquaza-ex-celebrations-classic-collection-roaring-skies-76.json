@@ -1,0 +1,40 @@
+{
+ "id": "m-rayquaza-ex-celebrations-classic-collection-roaring-skies-76",
+ "name": "2021 Pokémon Celebrations Classic Collection Roaring Skies M Rayquaza Ex #76",
+ "game": "pokemon",
+ "match": [
+  "M RAYQUAZA EX",
+  "CELEBRATIONS CLASSIC COLLECTION ROARING SKIES",
+  "76",
+  "CLASSIC COLLECTION"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 488,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "CGC 10",
+   "usd": 713,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4f071b1e-f824-4902-bdb0-3968c9a7ffe4/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

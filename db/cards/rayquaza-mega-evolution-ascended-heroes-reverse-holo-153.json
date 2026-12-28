@@ -1,0 +1,46 @@
+{
+ "id": "rayquaza-mega-evolution-ascended-heroes-reverse-holo-153",
+ "name": "2026 Pokémon TCG Mega Evolution Ascended Heroes Friend Poke Ball Reverse Holo Rayquaza #153",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA",
+  "MEGA EVOLUTION ASCENDED HEROES",
+  "153"
+ ],
+ "not": [
+  "JAPANESE",
+  "ENERGY"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 340,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/06e33533-e31e-4a28-9335-ccfd44a34c06/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}

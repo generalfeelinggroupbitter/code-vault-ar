@@ -8,7 +8,9 @@
   "76"
  ],
  "not": [
-  "JAPANESE"
+  "JAPANESE",
+  "CELEBRATIONS",
+  "CLASSIC COLLECTION"
  ],
  "lang": "en",
  "nonHolo": false,

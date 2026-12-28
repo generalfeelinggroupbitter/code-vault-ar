@@ -1,0 +1,39 @@
+{
+ "id": "rayquaza-v-jumbo-cards-promo-100",
+ "name": "2024 Jumbo Promo Cards English Sea and Sky Premium Collection Rayquaza V #100",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA V",
+  "JUMBO CARDS",
+  "100"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-24",
+   "g": "PSA 10",
+   "usd": 484,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 474,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a5b15e7b-ba91-4a42-a98b-031a35e98de9/sold"
+ ],
+ "note": "Specials sweep: top modern Rayquaza ($50+)",
+ "asOf": "2026-12-28"
+}
