@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10379 cards, 671870 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10387 cards, 671938 verified sales. Updated 2026-12-28. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146916,6 +146916,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **BGS 10**: 1 sale, newest 2026-10-25 at $1,155
 
+## 2020 Pokémon Sword and Shield Darkness Ablaze Mew V #69
+`mew-v-sword-shield-darkness-ablaze-69` · checked 2026-12-28 · https://alt.xyz/itm/50f890de-c69a-48b0-bf7d-83412718b2ef/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-28 at $395
+
 ## 2020 Pokémon Sword and Shield Darkness Ablaze Ultra Rare Charizard V #19
 `charizard-v-sword-shield-darkness-ablaze-19` · checked 2026-12-27 · https://alt.xyz/itm/e57406ca-cd46-4c46-837b-ff87bdd26210/sold
 
@@ -149049,6 +149054,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-14 at $71
 
+## 2021 Pokémon Sword and Shield Fusion Strike Mew V #113
+`mew-v-sword-shield-fusion-strike-113` · checked 2026-12-28 · https://alt.xyz/itm/aeac3ed7-acbc-4353-b5bf-ba9872bb3682/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-02 at $344
+
 ## 2021 Pokémon Sword and Shield Fusion Strike Mew V #250
 `mew-v-sword-shield-fusion-strike-250` · checked 2026-12-28 · https://alt.xyz/itm/46f2f196-ca10-4aae-b77a-c1bc1a2a7e90/sold
 
@@ -149063,6 +149073,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-v-sword-shield-fusion-strike-86` · checked 2026-12-27 · https://alt.xyz/itm/3bc84659-906d-4f73-978f-87519689f163/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-07 at $350
+
+## 2021 Pokémon Sword and Shield Fusion Strike Secret Rare Mew Vmax #268
+`mew-vmax-sword-shield-fusion-strike-268` · checked 2026-12-28 · https://alt.xyz/itm/e178aeac-a07a-438e-acd5-a950e07ba76c/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $310
+- **BGS 10**: 1 sale, newest 2026-11-29 at $295
 
 ## 2021 Pokémon Sword and Shield Golden Box Japanese 25th Anniversary Collection Promo Pikachu #003
 `pikachu-japanese-sword-shield-golden-box-promo-3` · checked 2026-12-28 · https://alt.xyz/itm/9c0e3d4c-b224-4b3b-8fa5-efab163e4efc/sold
@@ -152738,6 +152754,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-12-18 at $160
 
+## 2023 Pokémon Mew 151 Illustration Rare Poliwhirl #176
+`poliwhirl-scarlet-violet-151-176` · checked 2026-12-28 · https://alt.xyz/itm/993c605d-c5a0-4747-9a86-f99c946d33b2/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-26 at $299
+
 ## 2023 Pokémon Mew Illustration Rare Charmander #168
 `charmander-scarlet-violet-151-168` · checked 2026-12-28 · https://alt.xyz/itm/b3f042fc-76e7-474e-a994-cb8be0bb4cdf/sold
 
@@ -153451,6 +153472,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-12-16 at $475
 
+## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Ivysaur #167
+`ivysaur-scarlet-violet-151-167` · checked 2026-12-28 · https://alt.xyz/itm/1c6e9625-1944-4f78-a227-622ed17f533c/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-27 at $295
+
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Squirtle #170
 `squirtle-scarlet-violet-151-170` · checked 2026-12-28 · https://alt.xyz/itm/0ab6f0d1-d9dc-41c5-b8fe-92d5836202e6/sold
 
@@ -153596,6 +153622,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `squirtle-japanese-scarlet-violet-52` · checked 2026-12-27 · https://alt.xyz/itm/de758d7f-2118-48fe-ae91-c6f7d832d14d/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-16 at $123
+
+## 2023 Pokémon Scarlet and Violet Mew 151 Illustration Rare Bulbasaur #166
+`bulbasaur-scarlet-violet-151-166` · checked 2026-12-28 · https://alt.xyz/itm/02874192-e4b3-4d45-bed1-78a7a2157639/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-27 at $330
 
 ## 2023 Pokémon Scarlet and Violet Mew 151 Ultra Premium Collection Mew Ex #205
 `mew-ex-scarlet-violet-151-205` · checked 2026-12-28 · https://alt.xyz/itm/fe4a3f8b-b63c-45d0-90ea-dd53d5f0f9d8/sold
@@ -155400,6 +155431,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-scarlet-violet-paldean-fates-131` · checked 2026-12-27 · https://alt.xyz/itm/3918ae2c-2cca-4ef5-be3e-c988f286ad29/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $591
+
+## 2024 Pokémon Scarlet and Violet Paldean Fates Shiny Ultra Rare Mew Ex #216
+`mew-ex-scarlet-violet-paldean-fates-216` · checked 2026-12-28 · https://alt.xyz/itm/ccb212fa-e939-4776-9b5c-a5b481dd19fb/sold
+
+- **PSA 10**: 16 sales, newest 2026-11-13 at $300
 
 ## 2024 Pokémon Scarlet and Violet Paldean Fates Spanish Special Illustration Rare Mew Ex #232
 `mew-ex-scarlet-violet-paldean-fates-spanish-232` · checked 2026-12-28 · https://alt.xyz/itm/cb6d428d-0284-4bda-ae01-e8ba2a46df61/sold
@@ -158671,6 +158707,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `miku-pikachu-meloetta-feat-hatsune-voltage-live-goods-sticker-set` · checked 2026-12-28 · https://alt.xyz/itm/7338ffc9-f74d-4206-ae39-9c2b0205b0c8/sold, https://alt.xyz/itm/44095d2a-45e1-4d10-99a2-2b83f2a71d76/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-20 at $150
+
+## 2026 Pokémon German 30c De-30th Celebration Special Illustration Rare Mew Ex #152
+`mew-ex-german-30c-de-30th-celebration-152` · checked 2026-12-28 · https://alt.xyz/itm/3efddc79-df64-4a40-b015-f167aede7e96/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-20 at $308
 
 ## 2026 Pokémon German 30c De-30th Celebration Special Illustration Rare Pikachu Ex #149
 `pikachu-ex-german-30c-de-30th-celebration-149` · checked 2026-12-28 · https://alt.xyz/itm/61d5b3a7-b870-4554-b0d8-492527bf2695/sold
