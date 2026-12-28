@@ -1,0 +1,45 @@
+{
+ "id": "golem-ex-scarlet-violet-151-189",
+ "name": "2023 Pokémon Scarlet and Violet 151 Ultra Rare Golem Ex #189",
+ "game": "pokemon",
+ "match": [
+  "GOLEM EX",
+  "SCARLET VIOLET 151",
+  "189"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-20",
+   "g": "PSA 10",
+   "usd": 109,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/674039f3-bba5-4b2b-bada-2d7ee014d91c/sold"
+ ],
+ "note": "Specials sweep: top modern Mew ($50+)",
+ "asOf": "2026-12-28"
+}
