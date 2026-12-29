@@ -15432,3 +15432,7 @@ kangaskhan-ex-scarlet-violet-151-190 | MACHINE-FAIL | 2026-12-29 | no sales on h
 zapdos-ex-sir-scarlet-violet-151-german-202 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/64096f9f-d0db-4ae6-ae57-96a5462c3cf2/sold
 ditto-scarlet-violet-151-reverse-holo-132 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/bdc20fa2-d884-488c-bc43-1993b773877c/sold
 mew-ex-japanese-scarlet-violet-strength-expansion-pack-151-195 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/9a963441-abd7-47c7-9df8-ea423b76661d/sold
+charmeleon-scarlet-violet-151-reverse-holo-5 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/4aacf6e2-4efc-4e77-8d3c-92270541ec0c/sold (likely false: machine reads no sold rows, 4th shift running)
+mew-ex-30c-en-30th-celebration-66 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/0d7f9945-1c1d-48f5-bbb8-385ab8c6376f/sold (likely false: machine reads no sold rows, 4th shift running)
+mew-japanese-25th-anniversary-collection-reverse-holo-2 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/35ad58a5-a1cf-4fa1-aca0-f8e9dd092014/sold (likely false: machine reads no sold rows, 4th shift running)
+golem-ex-scarlet-violet-151-189 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/674039f3-bba5-4b2b-bada-2d7ee014d91c/sold (likely false: machine reads no sold rows, 4th shift running)
