@@ -15440,3 +15440,7 @@ mew-v-japanese-sword-shield-fusion-arts-105 | MACHINE-FAIL | 2026-12-29 | no sal
 ninetales-ex-scarlet-violet-151-38 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/f50902c4-0d51-4253-a8f5-404098f94fb9/sold (likely false: machine reads no sold rows, 5th shift running)
 alakazam-ex-scarlet-violet-151-188 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/a7c60ec8-32a9-4743-ac98-bd4e0df6071b/sold (likely false: machine reads no sold rows, 5th shift running)
 wigglytuff-ex-scarlet-violet-151-187 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/ebec36a6-4118-47ec-a192-c19643547211/sold (likely false: machine reads no sold rows, 5th shift running)
+mew-ex-scarlet-violet-collect-151-simplified-chinese-151 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/3b305427-1081-461c-90f4-896c1969587e/sold (likely false: machine reads no sold rows, 6th shift)
+beedrill-scarlet-violet-151-reverse-holo-15 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/2351c9e8-4275-4cc7-8421-2dd17f5b92bd/sold (likely false: machine reads no sold rows, 6th shift)
+dodrio-scarlet-violet-151-holo-85 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/f09b0808-8884-4290-9cd0-234982cabc1d/sold (likely false: machine reads no sold rows, 6th shift)
+omanyte-scarlet-violet-151-180 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/4a0d4521-fcb4-4540-8ca6-1a695dabb369/sold (likely false: machine reads no sold rows, 6th shift)
