@@ -15436,3 +15436,7 @@ charmeleon-scarlet-violet-151-reverse-holo-5 | MACHINE-FAIL | 2026-12-29 | no sa
 mew-ex-30c-en-30th-celebration-66 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/0d7f9945-1c1d-48f5-bbb8-385ab8c6376f/sold (likely false: machine reads no sold rows, 4th shift running)
 mew-japanese-25th-anniversary-collection-reverse-holo-2 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/35ad58a5-a1cf-4fa1-aca0-f8e9dd092014/sold (likely false: machine reads no sold rows, 4th shift running)
 golem-ex-scarlet-violet-151-189 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/674039f3-bba5-4b2b-bada-2d7ee014d91c/sold (likely false: machine reads no sold rows, 4th shift running)
+mew-v-japanese-sword-shield-fusion-arts-105 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/cfc8632c-0b21-48f5-a606-56a734810414/sold (likely false: machine reads no sold rows, 5th shift running)
+ninetales-ex-scarlet-violet-151-38 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/f50902c4-0d51-4253-a8f5-404098f94fb9/sold (likely false: machine reads no sold rows, 5th shift running)
+alakazam-ex-scarlet-violet-151-188 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/a7c60ec8-32a9-4743-ac98-bd4e0df6071b/sold (likely false: machine reads no sold rows, 5th shift running)
+wigglytuff-ex-scarlet-violet-151-187 | MACHINE-FAIL | 2026-12-29 | no sales on https://alt.xyz/itm/ebec36a6-4118-47ec-a192-c19643547211/sold (likely false: machine reads no sold rows, 5th shift running)
