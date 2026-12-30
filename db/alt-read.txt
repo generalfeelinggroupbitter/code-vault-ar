@@ -15540,3 +15540,7 @@ mew-ex-italian-paf-it-paldean-fates-232 | MACHINE-FAIL | 2026-12-31 | no sales o
 mew-ex-30th-celebration-158 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/29969552-473c-40cc-8312-9bd83307d2a5/sold (machine reads no sold rows; likely false)
 mew-ex-indonesian-sv4a-i-shiny-treasure-347 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/acd31e6f-53c1-49f1-8450-264bcb7a82bc/sold (machine reads no sold rows; likely false)
 ditto-scarlet-violet-151-mew-en-cosmos-holo-132 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/9c74dc4e-503f-4ceb-91c8-7e3e1286b5c5/sold (machine reads no sold rows; likely false)
+mew-ex-scarlet-violet-151-53 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/388c12ea-1596-4269-ae89-f059ec95fb2e/sold (machine reads no sold rows; likely false)
+ancient-mew-unnumbered-promo-korean | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/085e25ca-b1fc-472a-b6a7-177cf38709a2/sold (machine reads no sold rows; likely false)
+gengar-scarlet-violet-151-reverse-holo-94 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/771b46df-874e-4ee9-8caa-c33c37fa0d0e/sold (machine reads no sold rows; likely false)
+mew-ex-scarlet-violet-151-simplified-chinese-191 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/06f89964-1940-46e4-8ad1-a766b3963a2d/sold (machine reads no sold rows; likely false)
