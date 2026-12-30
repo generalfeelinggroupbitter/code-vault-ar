@@ -117,6 +117,15 @@ SKIP |= {
     "charizard-japanese-ex-battle-boost-11",            # copy of charizard-japanese-ex-battle-boost-holo-11 (same Alt link)
     "shaymin-ex-japanese-6-emerald-break-87",           # copy of shaymin-ex-japanese-emerald-break-xy6-holo-87 (same Alt link)
 }
+# 30 Dec 2026 deep dive (claude/picks-deep-dive-2026-12-30.md), for the Miners to fix
+SKIP |= {
+    "giratina-japanese-cry-from-mysterious-holo",          # loose match (GIRATINA+MYSTERIOUS): holds the DP Cry From the Mysterious file's 16 sales (same Alt link) plus $94-$115 PSA 10s from another Giratina
+    "pikachu-star-promo-sm234",                            # SM234 is a 2019 promo (modern) saved as "2016": same 28 sales and pop 196 as the 2019 Pikachu & Eevee GX box file
+    "poncho-wearing-pikachu-japanese-center-promo", "poncho-wearing-pikachu-japanese-promo-37",   # 2016 M Charizard X Poncho Pikachu vs 2017 SM-P #037 Poncho Pikachu: 28 shared sales, both pop 1,462
+    "mesprit-lv-x-japanese-cry-from-mysterious-1st-edition",   # copy of mesprit-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo (29 of 31 shared)
+    "gallade-4-lv-x-japanese-half-deck-holo",              # copy of gallade-4-lv-x-japanese-competitive-half-deck-1st-edition-holo-9 (29 of 31 shared) plus a stray $70 PSA 10
+    "porygon-z-lv-x-japanese-temple-of-anger-1st-edition",  # loose match (PORYGON): copy of the diamond-pearl Porygon-Z LV.X file (27 shared)
+}
 VINTAGE_UNTIL = 2007          # owner: vintage and modern are two different spectrums
 
 
