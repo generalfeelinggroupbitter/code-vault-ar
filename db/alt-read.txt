@@ -15533,3 +15533,10 @@ mew-v-sword-shield-fusion-strike-251 | MACHINE-FAIL | 2026-12-30 | no sales on h
 mew-ex-scarlet-violet-simplified-chinese-promo-3 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/05bf6ef6-c315-4db6-aa59-b6016708c8e1/sold
 mew-ex-30th-celebration-152 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/f8cc215f-0243-430e-a88d-c304db38df2c/sold
 mew-ex-ultra-ball-league-promo-151 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/514e6e79-3d80-4aeb-bf8d-f7268b411214/sold
+mew-ex-paldean-fates-paf-de-german-232 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/d2ce3e84-bf5f-464e-82ba-eeb252dd3836/sold (machine reads no sold rows; likely false)
+full-art-mew-vmax-play-prize-pack-series-2-114 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/954f73cf-87d1-40cc-9e37-f37125558279/sold (machine reads no sold rows; likely false)
+mew-vmax-japanese-sword-shield-high-class-pack-vstar-universe-54 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/ff584a51-d83e-4c49-92ca-a44572a7f00f/sold (machine reads no sold rows; likely false)
+mew-ex-italian-paf-it-paldean-fates-232 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/d7dc6fe0-d080-42b6-a381-fc37ce4e938d/sold (machine reads no sold rows; likely false)
+mew-ex-30th-celebration-158 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/29969552-473c-40cc-8312-9bd83307d2a5/sold (machine reads no sold rows; likely false)
+mew-ex-indonesian-sv4a-i-shiny-treasure-347 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/acd31e6f-53c1-49f1-8450-264bcb7a82bc/sold (machine reads no sold rows; likely false)
+ditto-scarlet-violet-151-mew-en-cosmos-holo-132 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/9c74dc4e-503f-4ceb-91c8-7e3e1286b5c5/sold (machine reads no sold rows; likely false)
