@@ -15522,3 +15522,7 @@ kadabra-scarlet-violet-151-promo-64 | MACHINE-FAIL | 2026-12-30 | no sales on ht
 charmander-scarlet-violet-151-168 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/b3f042fc-76e7-474e-a994-cb8be0bb4cdf/sold (likely false: Alt /sold now returns a client-rendered app shell with no sold rows; machine reads none since 28 Dec)
 mewtwo-scarlet-violet-151-reverse-holo-150 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/f358a003-f385-497e-8405-d1430d596879/sold (likely false: Alt /sold now returns a client-rendered app shell with no sold rows; machine reads none since 28 Dec)
 pikachu-scarlet-violet-151-173 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/0fd6a184-761b-40f5-a302-5253dfaef529/sold (likely false: Alt /sold now returns a client-rendered app shell with no sold rows; machine reads none since 28 Dec)
+psyduck-scarlet-violet-151-reverse-holo-54 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/af453299-4ba6-4813-bacb-06f09f6e1c8d/sold (machine likely broken)
+mew-ex-card-game-scarlet-violet-shiny-treasure-high-class-expansion-korean-347 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/d03de426-5f0e-4290-8cfb-dbdf38e0270f/sold (machine likely broken)
+mew-ex-german-svp-de-sv-star-promo-53 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/52b3f639-faf2-439e-8fcd-de38d23532b3/sold (machine likely broken)
+squirtle-scarlet-violet-151-170 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/0ab6f0d1-d9dc-41c5-b8fe-92d5836202e6/sold (machine likely broken)
