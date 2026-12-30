@@ -15503,3 +15503,7 @@ bulbasaur-scarlet-violet-151-166 | MACHINE-FAIL | 2026-12-30 | no sales on Alt s
 mew-vmax-sword-shield-fusion-strike-268 | MACHINE-FAIL | 2026-12-30 | no sales on Alt sold page (likely false: machine reads no sold rows) https://alt.xyz/itm/e178aeac-a07a-438e-acd5-a950e07ba76c/sold
 mew-v-sword-shield-darkness-ablaze-69 | MACHINE-FAIL | 2026-12-30 | no sales on Alt sold page (likely false: machine reads no sold rows) https://alt.xyz/itm/50f890de-c69a-48b0-bf7d-83412718b2ef/sold
 mew-ex-scarlet-violet-paldean-fates-216 | MACHINE-FAIL | 2026-12-30 | no sales on Alt sold page (likely false: machine reads no sold rows) https://alt.xyz/itm/ccb212fa-e939-4776-9b5c-a5b481dd19fb/sold
+mew-v-sword-shield-fusion-strike-113 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/aeac3ed7-acbc-4353-b5bf-ba9872bb3682/sold (likely false: machine reads no sold rows since 28 Dec)
+ivysaur-scarlet-violet-151-167 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/1c6e9625-1944-4f78-a227-622ed17f533c/sold (likely false: machine reads no sold rows since 28 Dec)
+poliwhirl-scarlet-violet-151-176 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/993c605d-c5a0-4747-9a86-f99c946d33b2/sold (likely false: machine reads no sold rows since 28 Dec)
+mew-ex-german-30c-de-30th-celebration-152 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/3efddc79-df64-4a40-b015-f167aede7e96/sold (likely false: machine reads no sold rows since 28 Dec)
