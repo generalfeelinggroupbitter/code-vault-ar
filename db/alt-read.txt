@@ -15499,3 +15499,7 @@ mewtwo-sword-shield-brilliant-stars-holo-56 | MACHINE-FAIL | 2026-12-30 | no sal
 snorlax-scarlet-violet-151-reverse-holo-143 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/02399ffc-56c5-4985-bcbf-dda6ff2bc84c/sold (likely false: machine reads no sold rows since 28 Dec)
 sandshrew-scarlet-violet-151-reverse-holo-27 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/5302b0b2-c8df-4cae-9096-719e51c15f6b/sold (likely false: machine reads no sold rows since 28 Dec)
 dragonair-scarlet-violet-151-181 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/a1890cdf-231b-4f8f-8725-8c7b245310d0/sold (likely false: machine reads no sold rows since 28 Dec)
+bulbasaur-scarlet-violet-151-166 | MACHINE-FAIL | 2026-12-30 | no sales on Alt sold page (likely false: machine reads no sold rows) https://alt.xyz/itm/02874192-e4b3-4d45-bed1-78a7a2157639/sold
+mew-vmax-sword-shield-fusion-strike-268 | MACHINE-FAIL | 2026-12-30 | no sales on Alt sold page (likely false: machine reads no sold rows) https://alt.xyz/itm/e178aeac-a07a-438e-acd5-a950e07ba76c/sold
+mew-v-sword-shield-darkness-ablaze-69 | MACHINE-FAIL | 2026-12-30 | no sales on Alt sold page (likely false: machine reads no sold rows) https://alt.xyz/itm/50f890de-c69a-48b0-bf7d-83412718b2ef/sold
+mew-ex-scarlet-violet-paldean-fates-216 | MACHINE-FAIL | 2026-12-30 | no sales on Alt sold page (likely false: machine reads no sold rows) https://alt.xyz/itm/ccb212fa-e939-4776-9b5c-a5b481dd19fb/sold
