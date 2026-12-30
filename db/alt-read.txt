@@ -15529,3 +15529,7 @@ squirtle-scarlet-violet-151-170 | MACHINE-FAIL | 2026-12-30 | no sales on https:
 charmeleon-scarlet-violet-151-169 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/43117462-c819-479e-8508-e1984d9b4b9f/sold
 psyduck-scarlet-violet-151-175 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/42b7d420-41e8-4e46-8b93-619c37c73d24/sold
 mew-mewtwo-gx-synergy-chinese-165 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/0ac4f01a-b688-4b6d-b817-b303b4bfcecb/sold
+mew-v-sword-shield-fusion-strike-251 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/176f1a76-20db-49c8-82cd-8d551f2c50f4/sold
+mew-ex-scarlet-violet-simplified-chinese-promo-3 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/05bf6ef6-c315-4db6-aa59-b6016708c8e1/sold
+mew-ex-30th-celebration-152 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/f8cc215f-0243-430e-a88d-c304db38df2c/sold
+mew-ex-ultra-ball-league-promo-151 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/514e6e79-3d80-4aeb-bf8d-f7268b411214/sold
