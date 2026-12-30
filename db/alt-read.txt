@@ -15495,3 +15495,7 @@ abra-scarlet-violet-151-reverse-holo-63 | MACHINE-FAIL | 2026-12-30 | no sales o
 dodrio-scarlet-violet-151-cosmos-holo-85 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/19970744-0b08-4b63-80e6-99a5ac1d081b/sold (likely false: machine reads no sold rows since 28 Dec)
 haunter-scarlet-violet-151-reverse-holo-93 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/3a8f5f6c-22e4-4879-a355-b5c08133e72a/sold (likely false: machine reads no sold rows since 28 Dec)
 cubone-scarlet-violet-151-reverse-holo-104 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/448a5f4a-fd32-466b-b5ae-8f2750f3ab31/sold (likely false: machine reads no sold rows since 28 Dec)
+mewtwo-sword-shield-brilliant-stars-holo-56 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/b106df7c-9655-499d-af82-47ea413129b6/sold (likely false: machine reads no sold rows since 28 Dec)
+snorlax-scarlet-violet-151-reverse-holo-143 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/02399ffc-56c5-4985-bcbf-dda6ff2bc84c/sold (likely false: machine reads no sold rows since 28 Dec)
+sandshrew-scarlet-violet-151-reverse-holo-27 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/5302b0b2-c8df-4cae-9096-719e51c15f6b/sold (likely false: machine reads no sold rows since 28 Dec)
+dragonair-scarlet-violet-151-181 | MACHINE-FAIL | 2026-12-30 | no sales on https://alt.xyz/itm/a1890cdf-231b-4f8f-8725-8c7b245310d0/sold (likely false: machine reads no sold rows since 28 Dec)
