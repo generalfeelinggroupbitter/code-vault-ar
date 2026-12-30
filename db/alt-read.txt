@@ -15547,3 +15547,7 @@ mew-ex-scarlet-violet-151-simplified-chinese-191 | MACHINE-FAIL | 2026-12-31 | n
 rayquaza-vmax-sword-shield-blue-sky-stream-korean-82 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/16c591dc-b7a1-4840-9635-03ff8f181caa/sold
 rayquaza-japanese-mega-dream-ex-high-class-expansion-127 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/2b2721a5-d988-461f-b1ca-2e02ba94f9d7/sold
 rayquaza-gx-scarlet-violet-star-traditional-chinese-promo-156 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/1cb3bdbe-c5e8-4c24-83e3-26136853f1fe/sold
+rayquaza-vmax-sword-shield-blue-sky-stream-korean-holo-47 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/fb22ce05-6aaf-4ac3-a65e-ee46e1bb876f/sold (machine reads no sold rows; likely false)
+rayquaza-vmax-japanese-sword-shield-high-class-pack-vstar-universe-108 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/133a4bf9-33fe-4f18-b700-a8cf95a3710b/sold (machine reads no sold rows; likely false)
+full-art-rayquaza-vmax-sword-shield-evolving-skies-french-111 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold (machine reads no sold rows; likely false)
+rayquaza-ex-celebrations-classic-collection-french-76 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/19bc21fa-a23e-4134-ada4-4bffaf6047c3/sold (machine reads no sold rows; likely false)
