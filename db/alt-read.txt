@@ -15547,3 +15547,16 @@ mew-ex-italian-paf-it-paldean-fates-232 | MACHINE-FAIL | 2026-12-31 | no sales i
 ditto-scarlet-violet-151-mew-en-cosmos-holo-132 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Reverse Foil Ditto #132
 mew-ex-scarlet-violet-151-53 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Ultra Premium Collection Promo Mew Ex #053
 ancient-mew-unnumbered-promo-korean | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2020 P.M. Korean Promo PSA 10 Ancient Mew Korean Mewtwo Strikes Back 1296428893
+rayquaza-vmax-sword-shield-blue-sky-stream-korean-holo-47 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/fb22ce05-6aaf-4ac3-a65e-ee46e1bb876f/sold (likely false: stale stored link)
+rayquaza-vmax-japanese-sword-shield-high-class-pack-vstar-universe-108 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/133a4bf9-33fe-4f18-b700-a8cf95a3710b/sold (likely false: stale stored link)
+full-art-rayquaza-vmax-sword-shield-evolving-skies-french-111 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold (likely false: stale stored link)
+rayquaza-ex-celebrations-classic-collection-french-76 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/19bc21fa-a23e-4134-ada4-4bffaf6047c3/sold (likely false: stale stored link)
+rayquaza-gx-storming-emergence-verdant-simplified-chinese-104 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/f2a3e6e8-4412-4061-8655-329fa9f21a69/sold (likely false: stale stored link)
+rayquaza-ex-japanese-m6a-30th-celebration-154 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/7c03b74f-8c21-443d-ba07-115ff2cea327/sold (likely false: stale stored link)
+rayquaza-v-japanese-sword-shield-blue-sky-stream-46 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/4a299b90-7280-4d1b-ab1c-5e6f0b60c225/sold (likely false: stale stored link)
+m-rayquaza-ex-chinese-25th-anniversary-classic-collection-24 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/ceed4545-ba3c-45ab-b38e-3224ec76c510/sold (likely false: stale stored link)
+entei-japanese-sword-shield-charizard-vstar-vs-rayquaza-vmax-special-deck-set-8 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/9438ae9a-e7e2-4414-a70e-e89c6a5949cf/sold (likely false: stale stored link)
+rayquaza-vmax-japanese-sword-shield-climax-120 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/bd141708-f4e9-407c-b198-e72cc86e9e55/sold (likely false: stale stored link)
+rayquaza-vmax-scr-sword-shield-climax-chinese-mandarin-252 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/0eb6b492-8ae1-47cd-a314-bf2185639b48/sold (likely false: stale stored link)
+rayquaza-vmax-japanese-sword-shield-blue-sky-stream-47 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/69d21f03-431f-4b9b-9b44-599f2214aa62/sold (likely false: stale stored link)
+rayquaza-japanese-mega-dream-ex-high-class-expansion-reverse-holo-127 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/a1330aba-8fe0-4976-9e24-f2c727d62962/sold (likely false: stale stored link)
