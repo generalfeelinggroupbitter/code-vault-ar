@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673522 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673547 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -154393,10 +154393,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-20 at $288
 
 ## 2023 Shining Together: Mu S. Chinese Pikachu/Zekrom Gx #165
-`pikachu-zekrom-gx-shining-together-mu-chinese-165` · checked 2026-12-28 · https://alt.xyz/itm/b7336ca8-71c5-4fde-aa89-27b4c8e6451f/sold
+`pikachu-zekrom-gx-shining-together-mu-chinese-165` · checked 2027-01-01 · https://alt.xyz/itm/b7336ca8-71c5-4fde-aa89-27b4c8e6451f/sold, https://alt.xyz/itm/c512356a-72f9-4686-83c5-144d6ee4501f/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-24 at $110
-- **CGC 9**: 1 sale, newest 2026-10-07 at $68
+- **PSA 10**: 14 sales, newest 2026-12-24 at $110
 
 ## 2023 Shiny Treasure Ex - Sv4a I - Indonesian Charizard Ex #349
 `charizard-ex-shiny-treasure-sv4a-i-indonesian-349` · checked 2026-12-27 · https://alt.xyz/itm/55b21e28-2426-4ac8-bb4e-1f195947d9b1/sold
@@ -158233,10 +158232,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-11-29 at $345
 
 ## 2025 Pokémon Nintendo Taruka Japanese Pikachu
-`pikachu-japanese-nintendo-taruka` · checked 2026-12-28 · https://alt.xyz/itm/3256ede9-06c7-4e5c-a433-961be016b270/sold, https://alt.xyz/itm/9f783e2f-0afe-41c9-9fb7-4e3d9100ab27/sold
+`pikachu-japanese-nintendo-taruka` · checked 2027-01-01 · https://alt.xyz/itm/3256ede9-06c7-4e5c-a433-961be016b270/sold, https://alt.xyz/itm/9f783e2f-0afe-41c9-9fb7-4e3d9100ab27/sold, https://alt.xyz/itm/f11ef4a0-0a8c-4aa4-b13d-d5b02ae8aac4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $70
-- **BBlack Label 10**: 1 sale, newest 2026-12-23 at $325
+- **CGC Pristine 10**: 16 sales, newest 2026-12-29 at $15
 
 ## 2025 Pokémon Paldean Fates Charizard Ex Special Collection Charmander #007
 `charmander-paldean-fates-7` · checked 2026-12-27 · https://alt.xyz/itm/60ec211a-3b9a-4daf-a7a3-1c902fb5f494/sold
