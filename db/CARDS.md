@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672936 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672951 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146548,10 +146548,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-04 at $86
 
 ## 2020 Jumbo Promo Cards English Tag Team Powers Coll. Umbreon Darkrai Tag Team Gx #SM241
-`umbreon-darkrai-tag-team-gx-jumbo-cards-promo-sm241` · checked 2026-12-28 · https://alt.xyz/itm/77a44af2-72fe-47f8-9e88-19cc09d20911/sold
+`umbreon-darkrai-tag-team-gx-jumbo-cards-promo-sm241` · checked 2027-01-01 · https://alt.xyz/itm/77a44af2-72fe-47f8-9e88-19cc09d20911/sold, https://alt.xyz/itm/0caf0061-e9b5-44cd-a7fc-373854c6de94/sold
 
-- **PSA 6**: 1 sale, newest 2026-12-13 at $141
-- **CGC 8**: 1 sale, newest 2026-12-22 at $122
+- **PSA 6**: 3 sales, newest 2026-12-13 at $141
 
 ## 2020 Pokémon Chinese Sun & Moon Legendary Clash Set A Mewtwo Gx #208
 `mewtwo-gx-chinese-legendary-clash-208` · checked 2026-12-31 · https://alt.xyz/itm/5bd897df-6c4a-4a66-9067-d8b68e15b9fa/sold, https://alt.xyz/itm/40789a91-13aa-4bf0-9f83-70b94a1b14a4/sold
@@ -154070,9 +154069,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-09 at $400
 
 ## 2023 Pokémon Sun and Moon Shining Synergy Summon Tag Team Simplified Chinese Darkrai/Umbreon Gx #44
-`darkrai-umbreon-gx-shining-synergy-summon-tag-team-simplified-chinese-44` · checked 2026-12-28 · https://alt.xyz/itm/58938994-f8c2-425f-9e1f-069f11f9ea91/sold
+`darkrai-umbreon-gx-shining-synergy-summon-tag-team-simplified-chinese-44` · checked 2027-01-01 · https://alt.xyz/itm/58938994-f8c2-425f-9e1f-069f11f9ea91/sold, https://alt.xyz/itm/c720e894-6cd8-4a37-b873-ac8ea8609537/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-22 at $85
+- **CGC 9**: 16 sales, newest 2026-12-22 at $25
 
 ## 2023 Pokémon Sun and Moon Simplified Chinese Super Rare Pikachu/Zekrom Gx #166
 `pikachu-zekrom-gx-simplified-chinese-166` · checked 2026-12-27 · https://alt.xyz/itm/e1c77069-448f-47b9-b8a7-45ecd1bbb46f/sold
