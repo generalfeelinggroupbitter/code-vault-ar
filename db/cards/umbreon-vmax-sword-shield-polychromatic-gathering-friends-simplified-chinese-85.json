@@ -22,9 +22,9 @@
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-12-13",
-   "g": "PSA 10",
-   "usd": 56,
+   "d": "2026-02-22",
+   "g": "BGS 10",
+   "usd": 58,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -32,8 +32,43 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/c4bc8c4a-9774-47a6-b0a8-1da3b62789de/sold"
+  "https://alt.xyz/itm/c4bc8c4a-9774-47a6-b0a8-1da3b62789de/sold",
+  "https://alt.xyz/itm/f016d594-ab9e-4fb9-9fe1-862e0d0627a2/sold"
  ],
  "note": "Specials sweep: top modern Umbreon ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   93
+  ],
+  [
+   "PSA 9",
+   23
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "BGS 10",
+   3
+  ],
+  [
+   "BGS 9.5",
+   4
+  ],
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8",
+   1
+  ]
+ ]
 }

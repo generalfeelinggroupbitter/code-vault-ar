@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672805 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672816 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -154583,9 +154583,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-12 at $116
 
 ## 2024 Pokémon 9 Colors Gather Peng Simplified Chinese Super Rare Rayquaza V #146
-`rayquaza-v-9-colors-gather-peng-simplified-chinese-146` · checked 2026-12-28 · https://alt.xyz/itm/7172341a-d20c-47c5-a891-83aec6670cac/sold
+`rayquaza-v-9-colors-gather-peng-simplified-chinese-146` · checked 2027-01-01 · https://alt.xyz/itm/7172341a-d20c-47c5-a891-83aec6670cac/sold, https://alt.xyz/itm/feb3ee6b-9e3a-482a-b7ab-a1aab3367e7f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-26 at $320
+- **BGS 9.5**: 14 sales, newest 2026-12-30 at $90
 
 ## 2024 Pokémon Black Star Promo Temporal Forces Prerelease Staff Feraligatr #89
 `feraligatr-star-promo-staff-prerelease-89` · checked 2026-12-27 · https://alt.xyz/itm/0ec50d17-b099-4355-a917-a9b5395f7d0d/sold
@@ -156343,10 +156343,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-18 at $239
 
 ## 2024 Pokémon Sword and Shield Polychromatic Gathering Friends Simplified Chinese Umbreon Vmax #085
-`umbreon-vmax-sword-shield-polychromatic-gathering-friends-simplified-chinese-85` · checked 2026-12-28 · https://alt.xyz/itm/c4bc8c4a-9774-47a6-b0a8-1da3b62789de/sold
+`umbreon-vmax-sword-shield-polychromatic-gathering-friends-simplified-chinese-85` · checked 2027-01-01 · https://alt.xyz/itm/c4bc8c4a-9774-47a6-b0a8-1da3b62789de/sold, https://alt.xyz/itm/f016d594-ab9e-4fb9-9fe1-862e0d0627a2/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $56
-- **BGS 10**: 1 sale, newest 2026-12-22 at $227
+- **BGS 10**: 2 sales, newest 2026-12-22 at $227
 
 ## 2024 Pokémon Sword and Shield Polychromatic Gathering Source Simplified Chinese Hyper Rare 25 Card Pack Rayquaza Vmax #165
 `rayquaza-vmax-sword-shield-polychromatic-gathering-source-simplified-chinese-165` · checked 2027-01-01 · https://alt.xyz/itm/02ede73d-7a49-41e2-a848-9cf0d7608e01/sold, https://alt.xyz/itm/962c4ffd-8bf6-49fd-9768-0e850a9b266a/sold
