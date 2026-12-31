@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672951 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672968 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148992,9 +148992,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-15 at $105
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Hyper Rare Umbreon Vmax #94
-`umbreon-vmax-japanese-sword-shield-eevee-heroes-94` · checked 2026-12-28 · https://alt.xyz/itm/4c9638e5-1e88-4e6b-85f2-0ddb8b2069d0/sold
+`umbreon-vmax-japanese-sword-shield-eevee-heroes-94` · checked 2027-01-01 · https://alt.xyz/itm/4c9638e5-1e88-4e6b-85f2-0ddb8b2069d0/sold, https://alt.xyz/itm/579256cb-f43b-42bf-a82f-6cd6fdb76760/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-22 at $112
+- **PSA 10**: 16 sales, newest 2026-12-29 at $130
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Pikachu #026
 `pikachu-japanese-sword-shield-eevee-heroes-26` · checked 2026-12-28 · https://alt.xyz/itm/5722f7fb-378f-44f4-8dda-23a1128cdfaa/sold
@@ -158090,9 +158090,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $79
 
 ## 2025 Pokémon Mega 100 Battle Collection Start Deck Japanese Reverse Holo Umbreon Ex #446
-`umbreon-ex-japanese-mega-100-battle-collection-start-deck-reverse-holo-446` · checked 2026-12-28 · https://alt.xyz/itm/1ecbd20e-d65b-41cb-8563-e041e8a064bc/sold
+`umbreon-ex-japanese-mega-100-battle-collection-start-deck-reverse-holo-446` · checked 2027-01-01 · https://alt.xyz/itm/1ecbd20e-d65b-41cb-8563-e041e8a064bc/sold, https://alt.xyz/itm/c3590c0f-a742-40bb-a228-c0b916fe2a64/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-22 at $150
+- **PSA 10**: 8 sales, newest 2026-12-30 at $167
 
 ## 2025 Pokémon Mega Dream Ex High Class Expansion Japanese Mega Attack Rare Mega Charizard X Ex #223
 `mega-charizard-x-ex-japanese-dream-high-class-expansion-223` · checked 2026-12-27 · https://alt.xyz/itm/5b42423d-3cb8-4dc9-ab0c-b7b061c8d9b1/sold

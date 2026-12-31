@@ -15601,3 +15601,5 @@ umbreon-ex-japanese-scarlet-violet-terastal-festival-93 | ONEREAD-DONE | 2027-01
 umbreon-ex-scarlet-violet-korean-143 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 19 grades
 darkrai-umbreon-gx-shining-synergy-summon-tag-team-simplified-chinese-44 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
 umbreon-darkrai-tag-team-gx-jumbo-cards-promo-sm241 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 16 grades
+umbreon-vmax-japanese-sword-shield-eevee-heroes-94 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 20 grades
+umbreon-ex-japanese-mega-100-battle-collection-start-deck-reverse-holo-446 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 8 grades
