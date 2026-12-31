@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672653 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672670 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148953,10 +148953,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-31 at $201
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Holo Rayquaza Vmax #47
-`rayquaza-vmax-sword-shield-blue-sky-stream-korean-holo-47` · checked 2026-12-28 · https://alt.xyz/itm/fb22ce05-6aaf-4ac3-a65e-ee46e1bb876f/sold
+`rayquaza-vmax-sword-shield-blue-sky-stream-korean-holo-47` · checked 2027-01-01 · https://alt.xyz/itm/fb22ce05-6aaf-4ac3-a65e-ee46e1bb876f/sold, https://alt.xyz/itm/277c4de6-9d17-4d63-b41e-2bca8d6db025/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $50
-- **CGC 10**: 1 sale, newest 2026-10-18 at $62
+- **CGC 10**: 7 sales, newest 2026-10-18 at $62
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Rayquaza V #76
 `rayquaza-v-sword-shield-blue-sky-stream-korean-76` · checked 2026-12-28 · https://alt.xyz/itm/10b8ced4-9c9a-4d21-82fc-28850f33fee2/sold
@@ -153799,9 +153798,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 7 sales, newest 2026-12-22 at $19
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Squirtle #007
-`squirtle-scarlet-violet-151-reverse-holo-7` · checked 2026-12-28 · https://alt.xyz/itm/3b48285e-4a7f-4418-9af2-f68fa4917e56/sold
+`squirtle-scarlet-violet-151-reverse-holo-7` · checked 2027-01-01 · https://alt.xyz/itm/3b48285e-4a7f-4418-9af2-f68fa4917e56/sold, https://alt.xyz/itm/2a625a02-74bf-4b65-979f-be622ce0933b/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-17 at $160
+- **CGC 9**: 16 sales, newest 2026-12-13 at $6
 
 ## 2023 Pokémon Scarlet and Violet 151 Ultra Premium Collection Mew Ex #053
 `mew-ex-scarlet-violet-151-53` · checked 2026-12-28 · https://alt.xyz/itm/388c12ea-1596-4269-ae89-f059ec95fb2e/sold
