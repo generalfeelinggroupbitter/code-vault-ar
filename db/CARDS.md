@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672761 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672730 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -159036,11 +159036,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-12-09 at $2,950
 
 ## 2026 Pokémon 30th Celebration Classic Collection Rayquaza Ex #85
-`rayquaza-ex-30th-celebration-classic-collection-85` · checked 2026-12-28 · https://alt.xyz/itm/f9bfc51b-3c38-4813-9ead-ecd154b0e715/sold
+`rayquaza-ex-30th-celebration-classic-collection-85` · checked 2027-01-01 · https://alt.xyz/itm/f9bfc51b-3c38-4813-9ead-ecd154b0e715/sold, https://alt.xyz/itm/0d2bc2d5-1e41-4273-873f-5a7dc46c6906/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-25 at $513
-- **BGS 10**: 3 sales, newest 2026-11-21 at $430
-- **BBlack Label 10**: 4 sales, newest 2026-12-22 at $2,515
+- **CGC Pristine 10**: 16 sales, newest 2026-12-26 at $49
 
 ## 2026 Pokémon 30th Celebration Japanese Holo Pikachu Ex #47
 `pikachu-ex-japanese-30th-celebration-holo-47` · checked 2026-12-28 · https://alt.xyz/itm/2f643678-3e3d-4295-837c-b1b10c0457c1/sold
@@ -159116,15 +159114,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-24 at $133
 
 ## 2026 Pokémon Card Game Mega Storm Emeralda Japanese Mega Rayquaza Ex Mur #113
-`mega-rayquaza-ex-mur-japanese-card-game-storm-emeralda-113` · checked 2026-12-28 · https://alt.xyz/itm/1470bda1-9a96-4e5a-8260-e3b8a569aba3/sold
+`mega-rayquaza-ex-mur-japanese-card-game-storm-emeralda-113` · checked 2027-01-01 · https://alt.xyz/itm/1470bda1-9a96-4e5a-8260-e3b8a569aba3/sold, https://alt.xyz/itm/466ea782-b59d-4f14-84dc-904cbad62e2b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-25 at $1,020
-- **PSA 9**: 16 sales, newest 2026-12-23 at $400
-- **PSA 8**: 1 sale, newest 2026-10-13 at $365
-- **CGC 10**: 3 sales, newest 2026-12-27 at $400
-- **CGC 9.5**: 1 sale, newest 2026-10-05 at $473
-- **BGS 10**: 1 sale, newest 2026-11-15 at $1,327
-- **BGS 9.5**: 2 sales, newest 2026-12-06 at $400
+- **CGC 10**: 4 sales, newest 2026-12-27 at $360
 
 ## 2026 Pokémon Dlr En-Delta Reign Mega Rayquaza Ex #84
 `mega-rayquaza-ex-dlr-en-delta-reign-84` · checked 2027-01-01 · https://alt.xyz/itm/036a55a8-d733-4dee-8554-60ab0dec509d/sold, https://alt.xyz/itm/9b338b33-4693-4a23-81d7-67bd5139d342/sold
