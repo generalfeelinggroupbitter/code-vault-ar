@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673092 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673117 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149232,9 +149232,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-30 at $200
 
 ## 2021 Pokémon Sword Shield Eevee Heroes Korean Umbreon V #85
-`umbreon-v-sword-shield-eevee-heroes-korean-85` · checked 2026-12-28 · https://alt.xyz/itm/b75f01b3-21ac-40f7-80a1-6e4b95afa416/sold
+`umbreon-v-sword-shield-eevee-heroes-korean-85` · checked 2027-01-01 · https://alt.xyz/itm/b75f01b3-21ac-40f7-80a1-6e4b95afa416/sold, https://alt.xyz/itm/cb578804-087b-4fc4-9c3b-a5e95f8f5bf4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $305
+- **CGC 10**: 16 sales, newest 2026-12-12 at $110
 
 ## 2021 Pokémon Swsh Black Star Promo Prerelease Houndoom #90
 `houndoom-swsh-star-promo-prerelease-90` · checked 2026-12-27 · https://alt.xyz/itm/81b4dba6-c1a6-4acc-937f-4057f7ffed21/sold
@@ -159242,9 +159242,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-30 at $39
 
 ## 2026 Pokémon Mega 30th Celebration Premium Deck Set Espeon and Umbreon Japanese Espeon #43
-`espeon-japanese-mega-30th-celebration-premium-deck-set-umbreon-43` · checked 2026-12-28 · https://alt.xyz/itm/c18c0fa5-009f-4f92-8f56-e4c542b6f946/sold
+`espeon-japanese-mega-30th-celebration-premium-deck-set-umbreon-43` · checked 2027-01-01 · https://alt.xyz/itm/c18c0fa5-009f-4f92-8f56-e4c542b6f946/sold, https://alt.xyz/itm/a160c330-1140-4364-8be6-707a3296632f/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-09 at $390
+- **CGC Pristine 10**: 16 sales, newest 2026-12-29 at $78
 
 ## 2026 Pokémon Mega Evolution Ascended Heroes Mega Charizard Y Ex #022
 `mega-charizard-y-ex-evolution-ascended-heroes-22` · checked 2026-12-27 · https://alt.xyz/itm/2a49550b-3088-4696-88f5-313a5100bc54/sold
