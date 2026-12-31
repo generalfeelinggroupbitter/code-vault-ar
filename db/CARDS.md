@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673140 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673164 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -150860,9 +150860,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-14 at $143
 
 ## 2022 Pokémon Sword and Shield Black Star Heroes Tins Promo Umbreon V #203
-`umbreon-v-sword-shield-star-heroes-tins-promo-203` · checked 2026-12-28 · https://alt.xyz/itm/ea8697e2-3399-41b0-9506-a45cab70525a/sold
+`umbreon-v-sword-shield-star-heroes-tins-promo-203` · checked 2027-01-01 · https://alt.xyz/itm/ea8697e2-3399-41b0-9506-a45cab70525a/sold, https://alt.xyz/itm/ea9b9cea-264e-44fa-b74c-9058230539cc/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-24 at $400
+- **PSA 10**: 16 sales, newest 2026-12-29 at $220
 
 ## 2022 Pokémon Sword and Shield Black Star Promo Brilliant Stars Prerelease Holo Lucario #SWSH186
 `lucario-sword-shield-star-brilliant-promo-prerelease-holo-swsh186` · checked 2026-12-27 · https://alt.xyz/itm/5e57218c-d611-4c12-a10f-c9dfa0330f31/sold
@@ -154062,9 +154062,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $358
 
 ## 2023 Pokémon Sun and Moon Shining Synergy Summon Simplified Chinese Darkrai/Umbreon Gx #158
-`darkrai-umbreon-gx-shining-synergy-summon-simplified-chinese-158` · checked 2026-12-28 · https://alt.xyz/itm/248c24a6-a9cc-4df8-bd69-1b2c59cb656b/sold
+`darkrai-umbreon-gx-shining-synergy-summon-simplified-chinese-158` · checked 2027-01-01 · https://alt.xyz/itm/248c24a6-a9cc-4df8-bd69-1b2c59cb656b/sold, https://alt.xyz/itm/f7bf2693-753e-4285-b98d-aee8399a0046/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $400
+- **PSA 10**: 16 sales, newest 2026-12-23 at $348
 
 ## 2023 Pokémon Sun and Moon Shining Synergy Summon Tag Team Simplified Chinese Darkrai/Umbreon Gx #44
 `darkrai-umbreon-gx-shining-synergy-summon-tag-team-simplified-chinese-44` · checked 2027-01-01 · https://alt.xyz/itm/58938994-f8c2-425f-9e1f-069f11f9ea91/sold, https://alt.xyz/itm/c720e894-6cd8-4a37-b873-ac8ea8609537/sold
