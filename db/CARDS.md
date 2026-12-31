@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672778 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672805 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -154530,9 +154530,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $590
 
 ## 2024 Jumbo Promo Cards English Sea and Sky Premium Collection Rayquaza V #100
-`rayquaza-v-jumbo-cards-promo-100` · checked 2026-12-28 · https://alt.xyz/itm/a5b15e7b-ba91-4a42-a98b-031a35e98de9/sold
+`rayquaza-v-jumbo-cards-promo-100` · checked 2027-01-01 · https://alt.xyz/itm/a5b15e7b-ba91-4a42-a98b-031a35e98de9/sold, https://alt.xyz/itm/a03446d7-2bd5-4437-8d4d-4111d918f7fe/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-24 at $484
+- **PSA 10**: 16 sales, newest 2026-12-24 at $484
 
 ## 2024 Paldean Fates - Paf De German Charizard Ex #234
 `charizard-ex-paldean-fates-paf-de-german-234` · checked 2026-12-27 · https://alt.xyz/itm/63bcc0f5-8925-4540-9816-2389957548a4/sold
@@ -159479,9 +159479,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $411
 
 ## 2026 Pokémon TCG Mega Evolution Ascended Heroes Friend Poke Ball Reverse Holo Rayquaza #153
-`rayquaza-mega-evolution-ascended-heroes-reverse-holo-153` · checked 2026-12-28 · https://alt.xyz/itm/06e33533-e31e-4a28-9335-ccfd44a34c06/sold
+`rayquaza-mega-evolution-ascended-heroes-reverse-holo-153` · checked 2027-01-01 · https://alt.xyz/itm/06e33533-e31e-4a28-9335-ccfd44a34c06/sold, https://alt.xyz/itm/04754fce-0e2e-4f25-897b-fef8357e2c09/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $340
+- **PSA 9**: 16 sales, newest 2026-12-30 at $19
 
 ## 2026 Pokémon TCG Mega Evolution Ascended Heroes German Pikachu Ex Sir #277
 `pikachu-ex-sir-mega-evolution-ascended-heroes-german-277` · checked 2026-12-27 · https://alt.xyz/itm/890de6bf-7ee6-4fed-a5d4-b25d9ef3f74c/sold

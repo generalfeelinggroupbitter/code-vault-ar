@@ -15583,3 +15583,5 @@ rayquaza-energy-reverse-mega-evolution-ascended-heroes-reverse-holo-153 | ONEREA
 rayquaza-sword-shield-star-promo-holo-29 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
 rayquaza-vmax-sword-shield-polychromatic-gathering-source-simplified-chinese-165 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
 m-rayquaza-ex-celebrations-classic-collection-roaring-skies-76 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 35 grades
+rayquaza-mega-evolution-ascended-heroes-reverse-holo-153 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
+rayquaza-v-jumbo-cards-promo-100 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
