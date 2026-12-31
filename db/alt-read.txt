@@ -15609,3 +15609,4 @@ umbreon-v-japanese-sword-shield-eevee-heroes-84 | ONEREAD-DONE | 2027-01-01 | re
 umbreon-ex-scarlet-violet-prismatic-evolutions-60 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades
 umbreon-ex-star-promo-110 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt
 umbreon-v-japanese-sword-shield-vmax-climax-244 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
+umbreon-japanese-gym-pack-promo-161 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 24 grades

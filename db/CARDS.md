@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673033 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673045 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148071,9 +148071,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $405
 
 ## 2021 Pokémon Gym Pack Promo Japanese Umbreon #161
-`umbreon-japanese-gym-pack-promo-161` · checked 2026-12-28 · https://alt.xyz/itm/7001201f-c949-4303-8a22-86eee2f42d77/sold
+`umbreon-japanese-gym-pack-promo-161` · checked 2027-01-01 · https://alt.xyz/itm/7001201f-c949-4303-8a22-86eee2f42d77/sold, https://alt.xyz/itm/c4715b46-f786-4db0-9947-e1d769f34c35/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $200
+- **PSA 10**: 16 sales, newest 2026-12-27 at $100
 
 ## 2021 Pokémon Japanese Blue Sky Stream Dragonite V #074/067 Alt Art
 `dragonite-v-japanese-blue-sky-stream-alt-art-074` · checked 2026-12-16 · https://alt.xyz/itm/0bcd5d74-3a20-4c97-bff8-89b9b7af5796/sold
