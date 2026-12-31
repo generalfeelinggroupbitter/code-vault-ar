@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673273 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673296 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -157757,9 +157757,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-12-03 at $51
 
 ## 2025 Pokémon Japanese Start Deck 100 Battle Collection Corociao Version Pikachu Ex #006
-`pikachu-ex-japanese-start-deck-100-battle-collection-corociao-version-6` · checked 2026-12-28 · https://alt.xyz/itm/b6b670f1-b7f9-4de1-bb33-9bab3d971765/sold
+`pikachu-ex-japanese-start-deck-100-battle-collection-corociao-version-6` · checked 2027-01-01 · https://alt.xyz/itm/b6b670f1-b7f9-4de1-bb33-9bab3d971765/sold, https://alt.xyz/itm/070ecc2a-5aa1-4739-b944-c8fccacd5a12/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $53
+- **PSA 10**: 16 sales, newest 2026-12-27 at $47
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Fukuoka's Pikachu #289
 `fukuoka-pikachu-special-box-promo-center-289` · checked 2026-12-11 · https://alt.xyz/itm/c690009e-1658-4024-80b8-ba17debc32be/sold
@@ -158739,10 +158739,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-18 at $215
 
 ## 2025 Pokémon Scarlet and Violet Terastal Fest Ex Korean Special Art Rare Umbreon Ex #217
-`umbreon-ex-scarlet-violet-terastal-fest-korean-217` · checked 2026-12-28 · https://alt.xyz/itm/e0a2c6a0-4f98-4d18-8da1-0aad822e31f7/sold
+`umbreon-ex-scarlet-violet-terastal-fest-korean-217` · checked 2027-01-01 · https://alt.xyz/itm/e0a2c6a0-4f98-4d18-8da1-0aad822e31f7/sold, https://alt.xyz/itm/477397f3-6d2e-4211-8cd4-41a101eb5e74/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $441
-- **BGS 10**: 2 sales, newest 2026-10-21 at $481
+- **PSA 10**: 16 sales, newest 2026-12-29 at $298
 
 ## 2025 Pokémon Simplified Chinese Csvl1 C-Departure Special Pack Charizard Ex #120
 `charizard-ex-simplified-chinese-csvl1-c-departure-special-pack-120` · checked 2026-12-27 · https://alt.xyz/itm/ee4f4ab7-a927-462a-b83b-a2390a9c7e7e/sold
