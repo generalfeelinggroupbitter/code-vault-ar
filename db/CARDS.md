@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672285 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672293 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149121,9 +149121,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-19 at $473
 
 ## 2021 Pokémon Sword and Shield Fusion Strike Mew Vmax #114
-`mew-vmax-sword-shield-fusion-strike-114` · checked 2026-12-28 · https://alt.xyz/itm/12bb3490-f0c5-43e8-9982-e60637e9b311/sold
+`mew-vmax-sword-shield-fusion-strike-114` · checked 2026-12-31 · https://alt.xyz/itm/12bb3490-f0c5-43e8-9982-e60637e9b311/sold, https://alt.xyz/itm/99175957-9ffb-4e34-9e81-7ce96127bb05/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-07 at $210
+- **PSA 10**: 16 sales, newest 2026-12-30 at $113
 
 ## 2021 Pokémon Sword and Shield Fusion Strike Pikachu V #086
 `pikachu-v-sword-shield-fusion-strike-86` · checked 2026-12-27 · https://alt.xyz/itm/3bc84659-906d-4f73-978f-87519689f163/sold
@@ -153738,9 +153738,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $385
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Growlithe #58
-`growlithe-scarlet-violet-151-reverse-holo-58` · checked 2026-12-28 · https://alt.xyz/itm/eeaa2d30-19f2-4ec0-8710-1e46adbb6111/sold
+`growlithe-scarlet-violet-151-reverse-holo-58` · checked 2026-12-31 · https://alt.xyz/itm/eeaa2d30-19f2-4ec0-8710-1e46adbb6111/sold, https://alt.xyz/itm/f5a9583e-5ad2-4b02-b33a-6400219e6fb1/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $300
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $7
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Haunter #93
 `haunter-scarlet-violet-151-reverse-holo-93` · checked 2026-12-28 · https://alt.xyz/itm/3a8f5f6c-22e4-4879-a355-b5c08133e72a/sold
