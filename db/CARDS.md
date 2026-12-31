@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673494 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673522 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147277,9 +147277,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-26 at $90
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu V-Union #26
-`pikachu-v-union-japanese-25th-anniversary-collection-26` · checked 2026-12-28 · https://alt.xyz/itm/54269053-ca6a-4c07-a90a-6fc09b3997d3/sold
+`pikachu-v-union-japanese-25th-anniversary-collection-26` · checked 2027-01-01 · https://alt.xyz/itm/54269053-ca6a-4c07-a90a-6fc09b3997d3/sold, https://alt.xyz/itm/46f837a0-57ab-485c-a1d2-5478e5209d1a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-02 at $62
+- **PSA 9**: 16 sales, newest 2026-12-23 at $16
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu V-Union #27
 `pikachu-v-union-japanese-25th-anniversary-collection-27` · checked 2026-12-28 · https://alt.xyz/itm/dcc80682-c2aa-4af4-bfa3-1e5e50a98ed2/sold
@@ -148994,9 +148994,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-29 at $130
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Pikachu #026
-`pikachu-japanese-sword-shield-eevee-heroes-26` · checked 2026-12-28 · https://alt.xyz/itm/5722f7fb-378f-44f4-8dda-23a1128cdfaa/sold
+`pikachu-japanese-sword-shield-eevee-heroes-26` · checked 2027-01-01 · https://alt.xyz/itm/5722f7fb-378f-44f4-8dda-23a1128cdfaa/sold, https://alt.xyz/itm/f32d57d2-5535-47d2-8b85-3e3d75468902/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $66
+- **CGC Pristine 10**: 16 sales, newest 2026-12-27 at $27
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Umbreon V #047
 `umbreon-v-japanese-sword-shield-eevee-heroes-47` · checked 2027-01-01 · https://alt.xyz/itm/350e5a7f-0670-4555-afb1-592cbc4af25e/sold, https://alt.xyz/itm/d9e95ea3-71ed-4a62-b8ce-c75bebf411b6/sold
