@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672502 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672523 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151052,9 +151052,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-25 at $86
 
 ## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Mew Vmax #054
-`mew-vmax-japanese-sword-shield-high-class-pack-vstar-universe-54` · checked 2026-12-28 · https://alt.xyz/itm/ff584a51-d83e-4c49-92ca-a44572a7f00f/sold
+`mew-vmax-japanese-sword-shield-high-class-pack-vstar-universe-54` · checked 2026-12-31 · https://alt.xyz/itm/ff584a51-d83e-4c49-92ca-a44572a7f00f/sold, https://alt.xyz/itm/c3dc4ae0-61fa-4e1d-8198-552da596c700/sold
 
-- **BBlack Label 10**: 2 sales, newest 2026-11-12 at $1,892
+- **PSA 10**: 16 sales, newest 2026-12-30 at $65
 
 ## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Pikachu #205
 `pikachu-japanese-sword-shield-high-class-pack-vstar-universe-205` · checked 2026-12-27 · https://alt.xyz/itm/06c1d755-3d15-4fcc-8762-106ac701eb79/sold
@@ -153369,10 +153369,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-14 at $635
 
 ## 2023 Pokémon Play! Pokémon Prize Pack: Series 2 Full Art/Mew Vmax #114
-`full-art-mew-vmax-play-prize-pack-series-2-114` · checked 2026-12-28 · https://alt.xyz/itm/954f73cf-87d1-40cc-9e37-f37125558279/sold
+`full-art-mew-vmax-play-prize-pack-series-2-114` · checked 2026-12-31 · https://alt.xyz/itm/954f73cf-87d1-40cc-9e37-f37125558279/sold, https://alt.xyz/itm/2728bca0-bc2e-4366-a3b5-7eb387aa3166/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $2,550
-- **PSA 8**: 3 sales, newest 2026-12-17 at $760
+- **PSA 8**: 11 sales, newest 2026-12-17 at $760
 
 ## 2023 Pokémon Playing Cards Super High Tension Japanese Blank Spare Card
 `spare-card-japanese-playing-super-high-tension` · checked 2026-12-27 · https://alt.xyz/itm/f796ef55-059b-4ff9-ab5a-76a68a894425/sold
