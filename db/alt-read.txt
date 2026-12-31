@@ -15567,3 +15567,5 @@ rayquaza-gx-golden-energy-chinese-53 | ONEREAD-DONE | 2027-01-01 | replaced 2 sa
 rayquaza-sword-shield-star-promo-cosmos-holo-29 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
 rayquaza-gx-indonesian-sky-ruler-208 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 2 grades
 rayquaza-v-sword-shield-evolving-skies-110 | ONEREAD-DONE | 2027-01-01 | replaced 10 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades
+rayquaza-japanese-sword-shield-legendary-heartbeat-56 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 26 grades
+rayquaza-vmax-sword-shield-evolving-skies-217 | ONEREAD-DONE | 2027-01-01 | replaced 17 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 34 grades

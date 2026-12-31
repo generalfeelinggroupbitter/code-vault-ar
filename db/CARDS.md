@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672773 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672761 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146948,10 +146948,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-24 at $86
 
 ## 2020 Pokémon Sword and Shield Legendary Heartbeat Japanese Rayquaza #056
-`rayquaza-japanese-sword-shield-legendary-heartbeat-56` · checked 2026-12-28 · https://alt.xyz/itm/e4adc5f7-98f1-410d-bde6-8f49b485955f/sold
+`rayquaza-japanese-sword-shield-legendary-heartbeat-56` · checked 2027-01-01 · https://alt.xyz/itm/e4adc5f7-98f1-410d-bde6-8f49b485955f/sold, https://alt.xyz/itm/4aaabfad-a34a-4060-94a9-6c97281a7acf/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $282
-- **BGS 10**: 1 sale, newest 2026-11-30 at $328
+- **CGC 9.5**: 1 sale, newest 2024-03-01 at $26
 
 ## 2020 Pokémon Sword and Shield Promo Japanese Ilustration Grand Prix Charizard #143
 `charizard-japanese-sword-shield-promo-143` · checked 2026-12-27 · https://alt.xyz/itm/39e3c15c-19b9-49ca-8f8e-2f33d83ba872/sold
@@ -149056,10 +149055,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-10 at $70
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Secret Rare Rayquaza Vmax #217
-`rayquaza-vmax-sword-shield-evolving-skies-217` · checked 2026-12-28 · https://alt.xyz/itm/3debf3cb-82ea-45d2-a3f2-320ee750d98b/sold
+`rayquaza-vmax-sword-shield-evolving-skies-217` · checked 2027-01-01 · https://alt.xyz/itm/3debf3cb-82ea-45d2-a3f2-320ee750d98b/sold, https://alt.xyz/itm/db2b2115-e824-4196-8edb-ca3a85d1a16a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-26 at $241
-- **CGC 10**: 1 sale, newest 2026-10-23 at $235
+- **CGC 8.5**: 6 sales, newest 2026-12-30 at $55
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Secret Rare Umbreon Vmax #214
 `umbreon-vmax-sword-shield-evolving-skies-214` · checked 2026-12-28 · https://alt.xyz/itm/23b7e1bb-6faf-4506-9d7b-ce5e03109b1a/sold
