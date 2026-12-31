@@ -18,24 +18,135 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-09",
-   "g": "PSA 10",
-   "usd": 900,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2026-11-01",
+   "g": "CGC 10",
+   "usd": 132,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 10",
+   "usd": 260,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 10",
+   "usd": 98,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 168,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 162,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-01",
    "g": "CGC 10",
    "usd": 369,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC 10",
+   "usd": 186,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC 10",
+   "usd": 180,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC 10",
+   "usd": 180,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC 10",
+   "usd": 168,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC 10",
+   "usd": 360,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC 10",
+   "usd": 336,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC 10",
+   "usd": 204,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC 10",
+   "usd": 204,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/4f78a06b-05c7-40b2-82bc-dfcdd29e180d/sold"
+  "https://alt.xyz/itm/4f78a06b-05c7-40b2-82bc-dfcdd29e180d/sold",
+  "https://alt.xyz/itm/e42f3a82-d04e-47d1-bd34-b666907ab876/sold"
  ],
  "note": "Specials sweep: top modern Rayquaza ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   39
+  ],
+  [
+   "PSA 9",
+   5
+  ],
+  [
+   "PSA 8",
+   1
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "CGC 10",
+   30
+  ],
+  [
+   "CGC 9",
+   13
+  ],
+  [
+   "CGC 8.5",
+   3
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   35
+  ]
+ ]
 }

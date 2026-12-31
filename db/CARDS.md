@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672742 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672754 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149027,10 +149027,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-04 at $71
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Italian Rayquaza Vmax #218
-`rayquaza-vmax-sword-shield-evolving-skies-italian-218` · checked 2026-12-28 · https://alt.xyz/itm/7f082fdd-a1dc-40a7-b853-e732bbd86c6b/sold
+`rayquaza-vmax-sword-shield-evolving-skies-italian-218` · checked 2027-01-01 · https://alt.xyz/itm/7f082fdd-a1dc-40a7-b853-e732bbd86c6b/sold, https://alt.xyz/itm/c707bf12-3f4a-4bba-917a-1f143eb01896/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-06 at $1,094
-- **BGS 6.5**: 1 sale, newest 2026-11-08 at $563
+- **PSA 9**: 2 sales, newest 2026-12-06 at $1,094
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Italian Umbreon Vmax #215
 `umbreon-vmax-sword-shield-evolving-skies-italian-215` · checked 2026-12-28 · https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold
@@ -159596,10 +159595,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-20 at $710
 
 ## 2026 Storm Emeralda T. Chinese Special Art Rare Holo Mega Rayquaza Ex #110
-`mega-rayquaza-ex-storm-emeralda-chinese-holo-110` · checked 2026-12-28 · https://alt.xyz/itm/4f78a06b-05c7-40b2-82bc-dfcdd29e180d/sold
+`mega-rayquaza-ex-storm-emeralda-chinese-holo-110` · checked 2027-01-01 · https://alt.xyz/itm/4f78a06b-05c7-40b2-82bc-dfcdd29e180d/sold, https://alt.xyz/itm/e42f3a82-d04e-47d1-bd34-b666907ab876/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $900
-- **CGC 10**: 1 sale, newest 2026-10-01 at $369
+- **CGC 10**: 14 sales, newest 2026-11-01 at $132
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-08 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year), https://alt.xyz/itm/b0c4fa69-8e18-4cb3-875f-cc1184acbc99/external
