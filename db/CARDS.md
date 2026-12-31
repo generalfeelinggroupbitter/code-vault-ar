@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673333 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673348 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -150832,9 +150832,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-08-31 at $549
 
 ## 2022 Pokémon Start Deck 100 Chinese Pikachu V #415
-`pikachu-v-start-deck-100-chinese-415` · checked 2026-12-28 · https://alt.xyz/itm/4e80282f-0ca8-48d9-85b9-a6e8a2eb9ddd/sold
+`pikachu-v-start-deck-100-chinese-415` · checked 2027-01-01 · https://alt.xyz/itm/4e80282f-0ca8-48d9-85b9-a6e8a2eb9ddd/sold, https://alt.xyz/itm/cae888a9-32c2-45d2-afe9-5159ac6a4b16/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $55
+- **PSA 10**: 3 sales, newest 2026-12-20 at $79
 
 ## 2022 Pokémon Start Deck 100 Japanese Mew #171
 `mew-japanese-start-deck-100-171` · checked 2026-12-28 · https://alt.xyz/itm/4f1f5f37-bdd0-49c7-a7d9-bf56ebb0c1b9/sold
@@ -159194,9 +159194,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-08 at $130
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #33
-`pikachu-japanese-m6a-30th-celebration-33` · checked 2026-12-28 · https://alt.xyz/itm/47f74cfb-7a32-4f2d-aa16-2a07dca2dcb3/sold
+`pikachu-japanese-m6a-30th-celebration-33` · checked 2027-01-01 · https://alt.xyz/itm/47f74cfb-7a32-4f2d-aa16-2a07dca2dcb3/sold, https://alt.xyz/itm/e852dac8-d4b8-47b6-a7b5-b6ad51899cbf/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $55
+- **CGC Pristine 10**: 16 sales, newest 2026-12-28 at $26
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #34
 `pikachu-japanese-m6a-30th-celebration-34` · checked 2026-12-27 · https://alt.xyz/itm/b81a35b5-eae0-467c-881f-7464a9942e53/sold
