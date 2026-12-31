@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672488 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672502 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -152867,9 +152867,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $550
 
 ## 2023 Pokémon Mew Illustration Rare Pikachu #173
-`pikachu-scarlet-violet-151-173` · checked 2026-12-28 · https://alt.xyz/itm/0fd6a184-761b-40f5-a302-5253dfaef529/sold
+`pikachu-scarlet-violet-151-173` · checked 2026-12-31 · https://alt.xyz/itm/0fd6a184-761b-40f5-a302-5253dfaef529/sold, https://alt.xyz/itm/c0d904cc-83e5-4ad3-b43c-5802db92ef66/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-21 at $500
+- **PSA 9**: 16 sales, newest 2026-12-31 at $65
 
 ## 2023 Pokémon Mew Illustration Rare Psyduck #175
 `psyduck-scarlet-violet-151-175` · checked 2026-12-28 · https://alt.xyz/itm/42b7d420-41e8-4e46-8b93-619c37c73d24/sold
@@ -153696,9 +153696,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-09 at $120
 
 ## 2023 Pokémon Scarlet and Violet 151 Promo Alakazam Ex Box Kadabra #064
-`kadabra-scarlet-violet-151-promo-64` · checked 2026-12-28 · https://alt.xyz/itm/37d58838-32e4-46ca-85b0-d7c10c770d58/sold
+`kadabra-scarlet-violet-151-promo-64` · checked 2026-12-31 · https://alt.xyz/itm/37d58838-32e4-46ca-85b0-d7c10c770d58/sold, https://alt.xyz/itm/c44d1e9a-38be-4a3d-b2d4-e0618b942a8e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $370
+- **PSA 10**: 16 sales, newest 2026-12-24 at $241
 
 ## 2023 Pokémon Scarlet and Violet 151 Promo Pokémon Center Pre Order Squirtle #007
 `squirtle-scarlet-violet-151-promo-7` · checked 2026-12-31 · https://alt.xyz/itm/a4e5f24c-5e44-4b74-aa8c-54e6916d5541/sold, https://alt.xyz/itm/fc9a3a66-4585-4e26-bfb3-3ee5136339bc/sold
