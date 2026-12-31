@@ -15555,3 +15555,7 @@ rayquaza-gx-storming-emergence-verdant-simplified-chinese-104 | MACHINE-FAIL | 2
 rayquaza-ex-japanese-m6a-30th-celebration-154 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/7c03b74f-8c21-443d-ba07-115ff2cea327/sold (machine reads no sold rows; likely false)
 rayquaza-v-japanese-sword-shield-blue-sky-stream-46 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/4a299b90-7280-4d1b-ab1c-5e6f0b60c225/sold (machine reads no sold rows; likely false)
 m-rayquaza-ex-chinese-25th-anniversary-classic-collection-24 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/ceed4545-ba3c-45ab-b38e-3224ec76c510/sold (machine reads no sold rows; likely false)
+entei-japanese-sword-shield-charizard-vstar-vs-rayquaza-vmax-special-deck-set-8 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/9438ae9a-e7e2-4414-a70e-e89c6a5949cf/sold (machine reads no sold rows; likely false)
+rayquaza-vmax-japanese-sword-shield-climax-120 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/bd141708-f4e9-407c-b198-e72cc86e9e55/sold (machine reads no sold rows; likely false)
+rayquaza-vmax-scr-sword-shield-climax-chinese-mandarin-252 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/0eb6b492-8ae1-47cd-a314-bf2185639b48/sold (machine reads no sold rows; likely false)
+rayquaza-vmax-japanese-sword-shield-blue-sky-stream-47 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/69d21f03-431f-4b9b-9b44-599f2214aa62/sold (machine reads no sold rows; likely false)
