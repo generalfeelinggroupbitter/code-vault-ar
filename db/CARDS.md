@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673734 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673760 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147235,9 +147235,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-19 at $1,002
 
 ## 2021 Pokémon 25th Anniversary Collection Golden Box Japanese Pikachu Vmax #6
-`pikachu-vmax-japanese-25th-anniversary-collection-golden-box-6` · checked 2026-12-28 · https://alt.xyz/itm/9889b85d-272d-4787-9537-21da0ab976e6/sold
+`pikachu-vmax-japanese-25th-anniversary-collection-golden-box-6` · checked 2027-01-01 · https://alt.xyz/itm/9889b85d-272d-4787-9537-21da0ab976e6/sold, https://alt.xyz/itm/ff9b71a6-0137-4a59-9a03-d6a93755dd0d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $80
+- **PSA 10**: 16 sales, newest 2026-12-28 at $63
 
 ## 2021 Pokémon 25th Anniversary Collection Golden Box Traditional Chinese Pikachu V #1
 `pikachu-v-25th-anniversary-collection-golden-box-traditional-chinese-1` · checked 2026-12-27 · https://alt.xyz/itm/69646807-da15-4632-8bf0-2033dbaf8732/sold
@@ -147302,9 +147302,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-26 at $375
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Surfing Pikachu Vmax #22
-`surfing-pikachu-vmax-japanese-25th-anniversary-collection-22` · checked 2026-12-28 · https://alt.xyz/itm/1b9c5855-93ba-4b6e-8a42-9301f7d94f0f/sold
+`surfing-pikachu-vmax-japanese-25th-anniversary-collection-22` · checked 2027-01-01 · https://alt.xyz/itm/1b9c5855-93ba-4b6e-8a42-9301f7d94f0f/sold, https://alt.xyz/itm/399e1cbf-930f-4a4d-a911-8fdf90f71c5e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $110
+- **CGC 10**: 16 sales, newest 2026-12-24 at $23
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Ultra Rare Mew #030
 `mew-japanese-25th-anniversary-collection-30` · checked 2026-12-31 · https://alt.xyz/itm/1e9a13e5-71ca-483e-baa2-982dd2e40cfa/sold, https://alt.xyz/itm/73903e7e-1926-4973-8270-28a55ff1c18f/sold

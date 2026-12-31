@@ -15732,3 +15732,5 @@ pikachu-japanese-30th-celebration-holo-36 | ONEREAD-DONE | 2027-01-01 | replaced
 flying-pikachu-vmax-japanese-25th-anniversary-collection-24 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 27 grades
 pikachu-japanese-uno | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 5 grades
 pikachu-v-union-japanese-25th-anniversary-collection-28 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades
+surfing-pikachu-vmax-japanese-25th-anniversary-collection-22 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 26 grades
+pikachu-vmax-japanese-25th-anniversary-collection-golden-box-6 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
