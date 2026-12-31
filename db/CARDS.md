@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673215 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673228 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149027,10 +149027,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $1,094
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Italian Umbreon Vmax #215
-`umbreon-vmax-sword-shield-evolving-skies-italian-215` · checked 2026-12-28 · https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold
+`umbreon-vmax-sword-shield-evolving-skies-italian-215` · checked 2027-01-01 · https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold, https://alt.xyz/itm/b10466d6-79ee-4c95-9c00-c38f186a3d27/sold
 
 - **CGC 8**: 1 sale, newest 2026-11-30 at $1,325
-- **BGS 8.5**: 1 sale, newest 2026-12-21 at $1,771
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Rayquaza V #110
 `rayquaza-v-sword-shield-evolving-skies-110` · checked 2027-01-01 · https://alt.xyz/itm/7213b2b0-7d7f-40b7-b59e-74151272cd69/sold, https://alt.xyz/itm/b31a43b1-4c2e-48b3-9254-da2a4ab0bf2f/sold
@@ -155670,9 +155669,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-11 at $6,300
 
 ## 2024 Pokémon Polychromatic Gathering Simplified Chinese Hyper Rare 5 Card Pack Umbreon Vmax #173
-`umbreon-vmax-polychromatic-gathering-simplified-chinese-173` · checked 2026-12-28 · https://alt.xyz/itm/55187805-80a4-4125-955a-81365c67ac6f/sold
+`umbreon-vmax-polychromatic-gathering-simplified-chinese-173` · checked 2027-01-01 · https://alt.xyz/itm/55187805-80a4-4125-955a-81365c67ac6f/sold, https://alt.xyz/itm/d00baca2-e502-4c29-a3fb-4d240781c970/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $1,300
+- **PSA 10**: 16 sales, newest 2026-12-30 at $850
 
 ## 2024 Pokémon Scarlet and Violet 151 Promo Charizard Ex Super Premium Collection Charmander #4
 `charmander-scarlet-violet-151-charizard-ex-super-premium-collection-promo-4` · checked 2026-12-27 · https://alt.xyz/itm/f1ea8cd8-f112-4fb9-b608-7fbd115b784c/sold

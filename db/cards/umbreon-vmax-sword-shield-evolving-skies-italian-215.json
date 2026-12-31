@@ -17,12 +17,6 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-21",
-   "g": "BGS 8.5",
-   "usd": 1771,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-11-30",
    "g": "CGC 8",
    "usd": 1325,
@@ -33,8 +27,103 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold"
+  "https://alt.xyz/itm/76cfa026-b351-425e-98a3-1933fe193b97/sold",
+  "https://alt.xyz/itm/b10466d6-79ee-4c95-9c00-c38f186a3d27/sold"
  ],
  "note": "Specials sweep: top modern Umbreon ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   60
+  ],
+  [
+   "PSA 9",
+   61
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   15
+  ],
+  [
+   "PSA 7",
+   5
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   4
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "BGS 10",
+   9
+  ],
+  [
+   "BGS 9.5",
+   80
+  ],
+  [
+   "BGS 9",
+   58
+  ],
+  [
+   "BGS 8.5",
+   13
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "BGS 7.5",
+   4
+  ],
+  [
+   "BGS 6.5",
+   1
+  ],
+  [
+   "BGS 6",
+   2
+  ],
+  [
+   "BGS 4.5",
+   1
+  ],
+  [
+   "CGC 9",
+   1
+  ],
+  [
+   "CGC 8",
+   1
+  ]
+ ]
 }
