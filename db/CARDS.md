@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672672 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672689 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147704,9 +147704,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-10-06 at $51
 
 ## 2021 Pokémon Chinese 25th Anniversary Classic Collection Top Collection Box-Rayquaza M Rayquaza Ex #24
-`m-rayquaza-ex-chinese-25th-anniversary-classic-collection-24` · checked 2026-12-28 · https://alt.xyz/itm/ceed4545-ba3c-45ab-b38e-3224ec76c510/sold
+`m-rayquaza-ex-chinese-25th-anniversary-classic-collection-24` · checked 2027-01-01 · https://alt.xyz/itm/ceed4545-ba3c-45ab-b38e-3224ec76c510/sold, https://alt.xyz/itm/33a4c385-4902-4416-b735-e4463dfa7c54/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $118
+- **CGC 10**: 5 sales, newest 2026-11-22 at $49
 
 ## 2021 Pokémon Evolving Skies Dragonite V #192/203 Alternate Art
 `dragonite-v-evolving-skies-alt-art-192` · checked 2026-12-16 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), https://alt.xyz/itm/e8993852-51e1-45d8-af24-555d890b2fa3/sold
@@ -148937,9 +148937,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-26 at $500
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza V #046
-`rayquaza-v-japanese-sword-shield-blue-sky-stream-46` · checked 2026-12-28 · https://alt.xyz/itm/4a299b90-7280-4d1b-ab1c-5e6f0b60c225/sold
+`rayquaza-v-japanese-sword-shield-blue-sky-stream-46` · checked 2027-01-01 · https://alt.xyz/itm/4a299b90-7280-4d1b-ab1c-5e6f0b60c225/sold, https://alt.xyz/itm/6ae5166b-1b2e-4ad7-a09a-209ecc85ccb2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $80
+- **CGC Pristine 10**: 16 sales, newest 2026-12-16 at $20
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #047
 `rayquaza-vmax-japanese-sword-shield-blue-sky-stream-47` · checked 2026-12-28 · https://alt.xyz/itm/69d21f03-431f-4b9b-9b44-599f2214aa62/sold

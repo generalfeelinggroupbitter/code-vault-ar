@@ -15551,3 +15551,5 @@ rayquaza-vmax-japanese-sword-shield-high-class-pack-vstar-universe-108 | ONEREAD
 full-art-rayquaza-vmax-sword-shield-evolving-skies-french-111 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 6 grades
 rayquaza-gx-storming-emergence-verdant-simplified-chinese-104 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 6 grades
 rayquaza-ex-japanese-m6a-30th-celebration-154 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
+rayquaza-v-japanese-sword-shield-blue-sky-stream-46 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+m-rayquaza-ex-chinese-25th-anniversary-classic-collection-24 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 10 grades
