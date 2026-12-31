@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673583 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673599 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147272,9 +147272,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $18
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu V-Union #025
-`pikachu-v-union-japanese-25th-anniversary-collection-25` · checked 2026-12-28 · https://alt.xyz/itm/5fa9758e-9dcf-4c63-a634-7f8a5da5ccde/sold
+`pikachu-v-union-japanese-25th-anniversary-collection-25` · checked 2027-01-01 · https://alt.xyz/itm/5fa9758e-9dcf-4c63-a634-7f8a5da5ccde/sold, https://alt.xyz/itm/7e27f3fe-dd2c-4dfb-a97b-4e9cb993fd6f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $90
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $30
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu V-Union #26
 `pikachu-v-union-japanese-25th-anniversary-collection-26` · checked 2027-01-01 · https://alt.xyz/itm/54269053-ca6a-4c07-a90a-6fc09b3997d3/sold, https://alt.xyz/itm/46f837a0-57ab-485c-a1d2-5478e5209d1a/sold
@@ -151212,9 +151212,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $13
 
 ## 2022 Scarlet & Violet Promos - Traditional Chinese Mcdonald's Collection (Holo) Pikachu #119
-`pikachu-scarlet-violet-traditional-chinese-promo-holo-119` · checked 2026-12-28 · https://alt.xyz/itm/3236dd81-e0f5-43f7-b05f-01176bc11583/sold
+`pikachu-scarlet-violet-traditional-chinese-promo-holo-119` · checked 2027-01-01 · https://alt.xyz/itm/3236dd81-e0f5-43f7-b05f-01176bc11583/sold, https://alt.xyz/itm/a966fbc5-8a8e-4c4a-98e8-eb5f976d7ce4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $75
+- **PSA 10**: 4 sales, newest 2026-12-20 at $75
 
 ## 2022 Silver Tempest German Trainer Gallery Holo Rayquaza Vmax #TG20
 `rayquaza-vmax-silver-tempest-german-holo-tg20` · checked 2026-12-28 · https://alt.xyz/itm/02c60e8c-220d-455a-afe1-f259c8b0c632/sold
