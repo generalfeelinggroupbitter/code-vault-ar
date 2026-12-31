@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672400 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672405 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153796,9 +153796,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $200
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Snorlax #143
-`snorlax-scarlet-violet-151-reverse-holo-143` · checked 2026-12-28 · https://alt.xyz/itm/02399ffc-56c5-4985-bcbf-dda6ff2bc84c/sold
+`snorlax-scarlet-violet-151-reverse-holo-143` · checked 2026-12-31 · https://alt.xyz/itm/02399ffc-56c5-4985-bcbf-dda6ff2bc84c/sold, https://alt.xyz/itm/788570ca-5a35-44ec-b9ff-80e26de0dd1a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-21 at $275
+- **PSA 8**: 7 sales, newest 2026-12-22 at $19
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Squirtle #007
 `squirtle-scarlet-violet-151-reverse-holo-7` · checked 2026-12-28 · https://alt.xyz/itm/3b48285e-4a7f-4418-9af2-f68fa4917e56/sold
@@ -153955,9 +153955,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-16 at $123
 
 ## 2023 Pokémon Scarlet and Violet Mew 151 Illustration Rare Bulbasaur #166
-`bulbasaur-scarlet-violet-151-166` · checked 2026-12-28 · https://alt.xyz/itm/02874192-e4b3-4d45-bed1-78a7a2157639/sold
+`bulbasaur-scarlet-violet-151-166` · checked 2026-12-31 · https://alt.xyz/itm/02874192-e4b3-4d45-bed1-78a7a2157639/sold, https://alt.xyz/itm/4f8baadb-b71d-4c76-84f3-909e8f8faf22/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-27 at $330
+- **PSA 10**: 16 sales, newest 2026-12-31 at $250
 
 ## 2023 Pokémon Scarlet and Violet Mew 151 Illustration Rare Dragonair #181
 `dragonair-scarlet-violet-151-181` · checked 2026-12-28 · https://alt.xyz/itm/a1890cdf-231b-4f8f-8725-8c7b245310d0/sold
