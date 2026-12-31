@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673682 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673709 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147251,9 +147251,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-08 at $325
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Flying Pikachu Vmax #024
-`flying-pikachu-vmax-japanese-25th-anniversary-collection-24` · checked 2026-12-28 · https://alt.xyz/itm/d2f135fd-c104-4fc0-9005-6a2c980c28e1/sold
+`flying-pikachu-vmax-japanese-25th-anniversary-collection-24` · checked 2027-01-01 · https://alt.xyz/itm/d2f135fd-c104-4fc0-9005-6a2c980c28e1/sold, https://alt.xyz/itm/8a57fca0-884e-4726-85e6-9c123f0115a9/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-15 at $131
+- **PSA 9**: 16 sales, newest 2026-12-16 at $25
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Mew #002
 `mew-japanese-25th-anniversary-collection-2` · checked 2026-12-28 · https://alt.xyz/itm/1d197d1f-0773-4a7e-b3d2-afc3db494582/sold
@@ -159028,9 +159028,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-30 at $17
 
 ## 2026 Pokémon 30th Celebration Japanese Pikachu Rare #20 Holo Pikachu #36
-`pikachu-japanese-30th-celebration-holo-36` · checked 2026-12-28 · https://alt.xyz/itm/b9fc1703-3641-4ed3-8c74-bc571f976e13/sold
+`pikachu-japanese-30th-celebration-holo-36` · checked 2027-01-01 · https://alt.xyz/itm/b9fc1703-3641-4ed3-8c74-bc571f976e13/sold, https://alt.xyz/itm/ee7fa3ff-b1c7-47c5-a81a-530f4edd4d3a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $76
+- **CGC Pristine 10**: 16 sales, newest 2026-12-29 at $30
 
 ## 2026 Pokémon 30th Celebration Japanese Pikachu Rare #30 Holo Pikachu #046
 `pikachu-japanese-30th-celebration-holo-46` · checked 2027-01-01 · https://alt.xyz/itm/a43dd4b7-a965-438b-aa50-280eb322a0af/sold, https://alt.xyz/itm/fa90d7ae-926a-40f1-8393-b736525bd4d8/sold

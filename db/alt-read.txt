@@ -15728,3 +15728,5 @@ pikachu-sword-shield-evolving-skies-reverse-holo-49 | ONEREAD-DONE | 2027-01-01 
 eevee-v-japanese-sword-shield-start-deck-100-corocoro-comic-version-7 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
 pikachu-japanese-scarlet-violet-cyber-judge-23 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
 2nd-place-pikachu-japanese-nintendo-taruka | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 14 grades
+pikachu-japanese-30th-celebration-holo-36 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
+flying-pikachu-vmax-japanese-25th-anniversary-collection-24 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 27 grades
