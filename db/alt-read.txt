@@ -15661,3 +15661,5 @@ pikachu-ex-japanese-30th-celebration-holo-47 | ONEREAD-DONE | 2027-01-01 | repla
 flying-pikachu-v-25th-anniversary-collection-chinese-23 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 4 grades
 flying-pikachu-japanese-okica-transport-cards-2021 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
 pikachu-ex-simplified-chinese-30th-c-celebration-127 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 8 grades
+pikachu-ex-japanese-scarlet-violet-starter-set-1 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades
+pikachu-japanese-old-maid-super-high-tension | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 20 grades

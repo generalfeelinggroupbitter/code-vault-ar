@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673247 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673273 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153141,9 +153141,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-05-30 at $12
 
 ## 2023 Pokémon Old Maid Super High Tension Japanese Pikachu
-`pikachu-japanese-old-maid-super-high-tension` · checked 2026-12-28 · https://alt.xyz/itm/cc9952ef-522b-45a4-99b8-81cdfe1cc3cd/sold
+`pikachu-japanese-old-maid-super-high-tension` · checked 2027-01-01 · https://alt.xyz/itm/cc9952ef-522b-45a4-99b8-81cdfe1cc3cd/sold, https://alt.xyz/itm/f72cce1c-3ef8-464b-882b-badc9ca76a30/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $51
+- **CGC Pristine 10**: 16 sales, newest 2026-12-27 at $16
 
 ## 2023 Pokémon Paldea Evolved Chien-Pao ex #261 Special Illustration Rare
 `chien-pao-ex-paldea-evolved-special-illustration-rare-261` · checked 2026-12-16 · https://alt.xyz/itm/33acd0a9-5287-489b-b2c2-28b7dad849f2/sold
@@ -153898,9 +153898,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-11-12 at $420
 
 ## 2023 Pokémon Scarlet and Violet Ex Starter Set Japanese Pikachu Ex #001
-`pikachu-ex-japanese-scarlet-violet-starter-set-1` · checked 2026-12-28 · https://alt.xyz/itm/d7a677a0-a754-431c-a779-f961b47ba5f7/sold
+`pikachu-ex-japanese-scarlet-violet-starter-set-1` · checked 2027-01-01 · https://alt.xyz/itm/d7a677a0-a754-431c-a779-f961b47ba5f7/sold, https://alt.xyz/itm/4911402c-525c-4ff3-abea-dccc9ab6a1d7/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $51
+- **PSA 10**: 16 sales, newest 2026-12-18 at $37
 
 ## 2023 Pokémon Scarlet and Violet Expansion Pack 151 Japanese Ultra Rare Mew Ex #208
 `mew-ex-japanese-scarlet-violet-expansion-pack-151-208` · checked 2026-12-28 · https://alt.xyz/itm/1f4d6d45-5697-4c08-bfc7-e68603c4c928/sold

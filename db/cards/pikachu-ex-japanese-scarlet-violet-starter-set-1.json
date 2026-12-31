@@ -14,9 +14,39 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 37,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 35,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "PSA 10",
    "usd": 51,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 43,
    "v": "Alt-reported CardHobby (auction)"
   },
   {
@@ -26,24 +56,153 @@
    "v": "Alt-reported CardHobby (auction)"
   },
   {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 43,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 40,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 48,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
    "d": "2026-11-07",
    "g": "PSA 10",
    "usd": 64,
    "v": "Alt-reported CardHobby (auction)"
   },
   {
-   "d": "2026-10-23",
+   "d": "2026-11-01",
    "g": "PSA 10",
-   "usd": 52,
+   "usd": 46,
    "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 12,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 29,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/d7a677a0-a754-431c-a779-f961b47ba5f7/sold"
+  "https://alt.xyz/itm/d7a677a0-a754-431c-a779-f961b47ba5f7/sold",
+  "https://alt.xyz/itm/4911402c-525c-4ff3-abea-dccc9ab6a1d7/sold"
  ],
  "note": "Specials sweep: top modern Pikachu ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   2285
+  ],
+  [
+   "PSA 9",
+   129
+  ],
+  [
+   "PSA 8",
+   20
+  ],
+  [
+   "PSA 7",
+   12
+  ],
+  [
+   "PSA 6",
+   15
+  ],
+  [
+   "PSA 5",
+   7
+  ],
+  [
+   "BGS 10",
+   16
+  ],
+  [
+   "BGS 9.5",
+   47
+  ],
+  [
+   "BGS 9",
+   4
+  ],
+  [
+   "BGS Black Label 10",
+   3
+  ],
+  [
+   "CGC 10",
+   209
+  ],
+  [
+   "CGC 9.5",
+   10
+  ],
+  [
+   "CGC 9",
+   28
+  ],
+  [
+   "CGC 8.5",
+   13
+  ],
+  [
+   "CGC 8",
+   8
+  ],
+  [
+   "CGC 7.5",
+   4
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   237
+  ]
+ ]
 }
