@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673117 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673140 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153119,9 +153119,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-07-11 at $42
 
 ## 2023 Pokémon Obsidian Flames Promo Eb Games Exclusive Umbreon #130
-`umbreon-obsidian-flames-promo-130` · checked 2026-12-28 · https://alt.xyz/itm/d7fdbc1b-dde9-4250-9594-c29d8a1f1925/sold
+`umbreon-obsidian-flames-promo-130` · checked 2027-01-01 · https://alt.xyz/itm/d7fdbc1b-dde9-4250-9594-c29d8a1f1925/sold, https://alt.xyz/itm/193359f7-251a-4715-9d90-79189566c536/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-13 at $408
+- **PSA 9**: 16 sales, newest 2026-12-24 at $25
 
 ## 2023 Pokémon Obsidian Flames Tyranitar ex #211 Full Art Ultra Rare
 `tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/c4397444-3608-4656-8bf3-179406b96e9f/sold
@@ -159412,9 +159412,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-13 at $206
 
 ## 2026 Pokémon Scarlet and Violet Simplified Chinese Terrastal Gathering Enhanced Expansion Umbreon Ex #239
-`umbreon-ex-scarlet-violet-simplified-chinese-239` · checked 2026-12-28 · https://alt.xyz/itm/52b9f13e-6bb2-4076-9163-f8a1c81fdb41/sold
+`umbreon-ex-scarlet-violet-simplified-chinese-239` · checked 2027-01-01 · https://alt.xyz/itm/52b9f13e-6bb2-4076-9163-f8a1c81fdb41/sold, https://alt.xyz/itm/0f4a78ce-cbd9-4ba1-a6ab-bbfec447c0c0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-11 at $398
+- **CGC 10**: 16 sales, newest 2026-12-12 at $155
 
 ## 2026 Pokémon Scarlet and Violet Stellar Crystal Simplified Chinese Special Art Rare Pikachu Ex #245
 `pikachu-ex-scarlet-violet-stellar-crystal-simplified-chinese-245` · checked 2026-12-27 · https://alt.xyz/itm/be64083d-20a7-4fdd-8910-cd8101496e10/sold

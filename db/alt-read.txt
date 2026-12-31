@@ -15643,3 +15643,5 @@ umbreon-ex-scarlet-violet-prismatic-evolutions-176 | ONEREAD-DONE | 2027-01-01 |
 umbreon-v-sword-shield-evolving-skies-94 | ONEREAD-DONE | 2027-01-01 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 33 grades
 umbreon-v-sword-shield-eevee-heroes-korean-85 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 19 grades
 espeon-japanese-mega-30th-celebration-premium-deck-set-umbreon-43 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+umbreon-obsidian-flames-promo-130 | ONEREAD-DONE | 2027-01-01 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades
+umbreon-ex-scarlet-violet-simplified-chinese-239 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 19 grades
