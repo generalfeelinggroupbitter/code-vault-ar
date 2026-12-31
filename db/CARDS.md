@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672761 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672784 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -154197,9 +154197,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-23 at $236
 
 ## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza V #100
-`rayquaza-v-sword-shield-crown-zenith-100` · checked 2026-12-28 · https://alt.xyz/itm/dddd2fa2-ea92-47dd-ba7c-6e5671ba716f/sold
+`rayquaza-v-sword-shield-crown-zenith-100` · checked 2027-01-01 · https://alt.xyz/itm/dddd2fa2-ea92-47dd-ba7c-6e5671ba716f/sold, https://alt.xyz/itm/6427d58d-e9f9-4927-b963-064c09b47d5a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-26 at $250
+- **PSA 9**: 16 sales, newest 2026-12-25 at $22
 
 ## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza Vmax #101
 `rayquaza-vmax-sword-shield-crown-zenith-101` · checked 2027-01-01 · https://alt.xyz/itm/2392338f-e207-4e33-bbb1-5d5edfbf7516/sold, https://alt.xyz/itm/7fac4fba-c205-4b07-8246-573002f82b13/sold
@@ -159372,9 +159372,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 5 sales, newest 2026-12-11 at $475
 
 ## 2026 Pokémon Mega Storm Emeralda Japanese Super Rare Mega Rayquaza Ex #095
-`mega-rayquaza-ex-japanese-storm-emeralda-95` · checked 2026-12-28 · https://alt.xyz/itm/ee85cab6-b29a-4cda-bd5c-108b2922f18b/sold
+`mega-rayquaza-ex-japanese-storm-emeralda-95` · checked 2027-01-01 · https://alt.xyz/itm/ee85cab6-b29a-4cda-bd5c-108b2922f18b/sold, https://alt.xyz/itm/3c1f7624-9414-478a-84b0-aa05008939ca/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-17 at $250
+- **CGC Pristine 10**: 16 sales, newest 2026-12-30 at $124
 
 ## 2026 Pokémon Mep En-Me Black Star Promo Cri Prerelease Delphox #74
 `delphox-mep-en-me-star-promo-prerelease-74` · checked 2026-12-27 · https://alt.xyz/itm/0cccdcce-4f76-43e9-b79c-40adf920eb33/sold

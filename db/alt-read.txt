@@ -15569,3 +15569,5 @@ rayquaza-gx-indonesian-sky-ruler-208 | ONEREAD-DONE | 2027-01-01 | replaced 2 sa
 rayquaza-v-sword-shield-evolving-skies-110 | ONEREAD-DONE | 2027-01-01 | replaced 10 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades
 rayquaza-japanese-sword-shield-legendary-heartbeat-56 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 26 grades
 rayquaza-vmax-sword-shield-evolving-skies-217 | ONEREAD-DONE | 2027-01-01 | replaced 17 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 34 grades
+mega-rayquaza-ex-japanese-storm-emeralda-95 | ONEREAD-DONE | 2027-01-01 | replaced 7 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+rayquaza-v-sword-shield-crown-zenith-100 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades

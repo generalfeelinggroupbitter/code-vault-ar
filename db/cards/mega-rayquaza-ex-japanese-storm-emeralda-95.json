@@ -14,54 +14,175 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-17",
-   "g": "PSA 10",
-   "usd": 250,
+   "d": "2026-12-30",
+   "g": "CGC Pristine 10",
+   "usd": 124,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-15",
-   "g": "PSA 10",
-   "usd": 215,
+   "d": "2026-12-25",
+   "g": "CGC Pristine 10",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-24",
+   "g": "CGC Pristine 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-21",
+   "g": "CGC Pristine 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "CGC Pristine 10",
+   "usd": 90,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-11-09",
-   "g": "PSA 10",
-   "usd": 221,
+   "d": "2026-12-19",
+   "g": "CGC Pristine 10",
+   "usd": 108,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-03",
-   "g": "PSA 10",
-   "usd": 221,
+   "d": "2026-12-19",
+   "g": "CGC Pristine 10",
+   "usd": 100,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-02",
-   "g": "PSA 10",
-   "usd": 226,
+   "d": "2026-12-13",
+   "g": "CGC Pristine 10",
+   "usd": 130,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-01",
-   "g": "PSA 10",
-   "usd": 229,
+   "d": "2026-12-13",
+   "g": "CGC Pristine 10",
+   "usd": 88,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC Pristine 10",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC Pristine 10",
+   "usd": 49,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC Pristine 10",
+   "usd": 49,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-09",
+   "g": "CGC Pristine 10",
+   "usd": 81,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-30",
-   "g": "PSA 10",
-   "usd": 305,
+   "d": "2026-12-08",
+   "g": "CGC Pristine 10",
+   "usd": 83,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "CGC Pristine 10",
+   "usd": 41,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC Pristine 10",
+   "usd": 69,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/ee85cab6-b29a-4cda-bd5c-108b2922f18b/sold"
+  "https://alt.xyz/itm/ee85cab6-b29a-4cda-bd5c-108b2922f18b/sold",
+  "https://alt.xyz/itm/3c1f7624-9414-478a-84b0-aa05008939ca/sold"
  ],
  "note": "Specials sweep: top modern Rayquaza ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   438
+  ],
+  [
+   "PSA 9",
+   37
+  ],
+  [
+   "PSA 8",
+   4
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "BGS 9.5",
+   26
+  ],
+  [
+   "BGS 9",
+   6
+  ],
+  [
+   "CGC 10",
+   334
+  ],
+  [
+   "CGC 9.5",
+   20
+  ],
+  [
+   "CGC 9",
+   64
+  ],
+  [
+   "CGC 8.5",
+   12
+  ],
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   251
+  ]
+ ]
 }
