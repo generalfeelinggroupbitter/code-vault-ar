@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672832 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672847 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -156653,9 +156653,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-07 at $70
 
 ## 2024 Prismatic Evolutions - Pre De - German Master Ball Holo Umbreon #059
-`umbreon-prismatic-evolutions-pre-de-german-holo-59` · checked 2026-12-28 · https://alt.xyz/itm/4bf02adb-4793-46f4-8dea-f5ee695ee792/sold
+`umbreon-prismatic-evolutions-pre-de-german-holo-59` · checked 2027-01-01 · https://alt.xyz/itm/4bf02adb-4793-46f4-8dea-f5ee695ee792/sold, https://alt.xyz/itm/35a9377c-9dc4-4ee5-9b0f-66b8eb36926c/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-08 at $67
+- **CGC 9**: 3 sales, newest 2026-11-15 at $21
 
 ## 2024 Scarlet and Violet Surging Sparks German Pikachu Ex Sir #238
 `pikachu-ex-sir-scarlet-violet-surging-sparks-german-238` · checked 2026-12-27 · https://alt.xyz/itm/faa9b9ed-6196-431e-9098-5b84d693d8b8/sold
@@ -159228,9 +159228,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-22 at $306
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Umbreon #77
-`umbreon-japanese-m6a-30th-celebration-77` · checked 2026-12-28 · https://alt.xyz/itm/ccc8d6e8-0fed-4e2c-baaa-98b5ddedacfe/sold
+`umbreon-japanese-m6a-30th-celebration-77` · checked 2027-01-01 · https://alt.xyz/itm/ccc8d6e8-0fed-4e2c-baaa-98b5ddedacfe/sold, https://alt.xyz/itm/b7338434-5807-41fa-af2c-0e0297d19dfc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $63
+- **CGC 10**: 16 sales, newest 2026-12-23 at $9
 
 ## 2026 Pokémon Japanese Mf-30th Celebration Premium Deck Set Espeon & Umbreon Umbreon Ex #44
 `umbreon-ex-japanese-mf-30th-celebration-premium-deck-set-espeon-44` · checked 2026-12-28 · https://alt.xyz/itm/8d9d2e64-49e1-4c3d-a149-8f2afc26fb9f/sold
