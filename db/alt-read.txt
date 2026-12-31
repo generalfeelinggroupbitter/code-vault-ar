@@ -15513,3 +15513,37 @@ mew-ex-30th-celebration-158 | ONEREAD-DONE | 2026-12-31 | replaced 9 sales (last
 mew-ex-indonesian-sv4a-i-shiny-treasure-347 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 5 grades
 gengar-scarlet-violet-151-reverse-holo-94 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades
 mew-ex-scarlet-violet-151-simplified-chinese-191 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades
+clefairy-scarlet-violet-151-reverse-holo-35 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Mew Reverse Holo Clefairy #35
+bulbasaur-scarlet-violet-151-promo-cosmos-reverse-holo-1 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Black Star Promo 151 Poster Collection Bulbasaur #046
+bulbasaur-scarlet-violet-151-reverse-holo-1 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Enhanced Expansion Japanese Poke Ball Reverse Holo Bulbasaur #001 / 2024 Pokemon Scarlet and Violet 151 Promo Costco Mini Tin 5 Pack Reverse Cosmos Holo Bulbasaur #001
+mew-ex-japanese-scarlet-violet-expansion-pack-151-208 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/7de5f2df-9efd-4d0f-b58b-c9ca4937ba61/sold
+caterpie-scarlet-violet-151-172 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Mew Illustration Rare Caterpie #172
+blastoise-ex-scarlet-violet-151-184 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Mew Ultra Rare Blastoise Ex #184
+koffing-scarlet-violet-151-reverse-holo-109 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/6a6cf1fa-89d8-42a3-ba93-8df4133d8d62/sold
+mew-ex-german-30c-de-30th-celebration-158 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/a7cce346-81d6-4366-bbbc-9fb6ca09a133/sold
+mew-ex-spanish-svp-es-sv-star-promo-53 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: nothing
+mr-mime-scarlet-violet-151-reverse-holo-122 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Strength Expansion Pack 151 Japanese Master Ball Reverse Holo Mr. Mime #122
+meowth-scarlet-violet-151-reverse-holo-52 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Japanese Poke Ball Reverse Holo Meowth #52
+raichu-scarlet-violet-151-reverse-holo-26 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Strength Expansion Pack 151 Japanese Master Ball Reverse Holo Raichu #026
+rapidash-scarlet-violet-151-reverse-holo-78 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/e937377d-8840-4fe6-b5cf-636a27d71827/sold
+mew-ex-scarlet-violet-151-korean-205 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/8fe3fe3c-3ede-4462-a8c2-864cebf3b7e8/sold
+mew-japanese-card-game-scarlet-violet-ruler-of-flame-deck-build-box-5 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Ruler of the Black Flame Deck Build Box Japanese Radiant Charizard #001
+magikarp-scarlet-violet-151-reverse-holo-129 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Mew Reverse Holo Magikarp #129
+abra-scarlet-violet-151-reverse-holo-63 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Strength Expansion Pack 151 Japanese Master Ball Reverse Holo Abra #063
+sandshrew-scarlet-violet-151-reverse-holo-27 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Strength Expansion Pack 151 Japanese Poke Ball Reverse Holo Sandshrew #27
+dragonair-scarlet-violet-151-181 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/fe21b070-d967-4583-9a5f-44384a798688/sold
+mew-vmax-sword-shield-fusion-strike-268 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/c9c24e24-be69-4ec6-b5b3-736135412259/sold
+ivysaur-scarlet-violet-151-167 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/af4af9af-047f-429d-b228-fd17fe2034f1/sold
+poliwhirl-scarlet-violet-151-176 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/f96e16d4-8e03-49c9-841e-f76dd1e0cc11/sold
+mew-ex-german-30c-de-30th-celebration-152 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/eff1f73a-8693-4f1a-bd15-eebde47f1ccb/sold
+mew-ex-scarlet-violet-paldean-fates-spanish-232 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: nothing
+mew-v-sword-shield-fusion-strike-250 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/b89f0afc-a7b0-4893-8c2d-894de22dbc6e/sold
+mew-ex-italian-svp-it-sv-star-promo-53 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: nothing
+wartortle-scarlet-violet-151-171 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/cf21deb3-35ba-4b65-9aec-f5adeec4cb1c/sold
+charmander-scarlet-violet-151-168 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Mew 151 Illustration Rare Charmander #168
+mewtwo-scarlet-violet-151-reverse-holo-150 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Japanese Poke Ball Reverse Holo Mewtwo #150
+mew-ex-paldean-fates-paf-de-german-232 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2002 Yu-Gi-Oh Legend of Blue Eyes White Dragon Ultra Rare Blue-Eyes White Dragon #LOB-001
+mew-ex-italian-paf-it-paldean-fates-232 | MACHINE-FAIL | 2026-12-31 | no sales in the last 12 months on https://alt.xyz/itm/ef8f9a6b-776a-417e-885e-b48bdbcf5203/sold
+ditto-scarlet-violet-151-mew-en-cosmos-holo-132 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Reverse Foil Ditto #132
+mew-ex-scarlet-violet-151-53 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Ultra Premium Collection Promo Mew Ex #053
+ancient-mew-unnumbered-promo-korean | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2020 P.M. Korean Promo PSA 10 Ancient Mew Korean Mewtwo Strikes Back 1296428893
