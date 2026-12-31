@@ -15511,3 +15511,5 @@ full-art-mew-vmax-play-prize-pack-series-2-114 | ONEREAD-DONE | 2026-12-31 | rep
 mew-vmax-japanese-sword-shield-high-class-pack-vstar-universe-54 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades
 mew-ex-30th-celebration-158 | ONEREAD-DONE | 2026-12-31 | replaced 9 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
 mew-ex-indonesian-sv4a-i-shiny-treasure-347 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 5 grades
+gengar-scarlet-violet-151-reverse-holo-94 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades
+mew-ex-scarlet-violet-151-simplified-chinese-191 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades

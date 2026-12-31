@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672543 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672570 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153775,9 +153775,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-17 at $153
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Gengar #094
-`gengar-scarlet-violet-151-reverse-holo-94` · checked 2026-12-28 · https://alt.xyz/itm/771b46df-874e-4ee9-8caa-c33c37fa0d0e/sold
+`gengar-scarlet-violet-151-reverse-holo-94` · checked 2026-12-31 · https://alt.xyz/itm/771b46df-874e-4ee9-8caa-c33c37fa0d0e/sold, https://alt.xyz/itm/2dc28eec-cdad-426a-81bf-92cbbb2bd74f/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-20 at $860
+- **PSA 10**: 16 sales, newest 2026-12-09 at $574
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Meowth #52
 `meowth-scarlet-violet-151-reverse-holo-52` · checked 2026-12-28 · https://alt.xyz/itm/4430b4a4-3d92-4353-83d3-32512edcaf19/sold
@@ -158538,9 +158538,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-28 at $99
 
 ## 2025 Pokémon Scarlet and Violet 151 Simplified Chinese Special Art Rare Mew Ex #191
-`mew-ex-scarlet-violet-151-simplified-chinese-191` · checked 2026-12-28 · https://alt.xyz/itm/06f89964-1940-46e4-8ad1-a766b3963a2d/sold
+`mew-ex-scarlet-violet-151-simplified-chinese-191` · checked 2026-12-31 · https://alt.xyz/itm/06f89964-1940-46e4-8ad1-a766b3963a2d/sold, https://alt.xyz/itm/1f71c831-93ec-42f7-af57-777ec6cc2e36/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $700
+- **CGC Pristine 10**: 16 sales, newest 2026-12-11 at $355
 
 ## 2025 Pokémon Scarlet and Violet Black Star Promo Illustration Contest '24 Pikachu #214
 `pikachu-scarlet-violet-star-promo-214` · checked 2026-12-27 · https://alt.xyz/itm/2720bc3c-49e8-4f36-925a-4926ce49546f/sold
