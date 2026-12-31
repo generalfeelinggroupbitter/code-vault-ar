@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673164 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673177 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -158807,11 +158807,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-11 at $801
 
 ## 2025 Prismatic Evolutions - Pre Es - Spanish Special Illustration Rare (Holo) Umbreon Ex #161
-`umbreon-ex-prismatic-evolutions-pre-es-spanish-holo-161` · checked 2026-12-28 · https://alt.xyz/itm/18c5f3db-f8ce-4242-a9b2-d8e9d43d652b/sold
+`umbreon-ex-prismatic-evolutions-pre-es-spanish-holo-161` · checked 2027-01-01 · https://alt.xyz/itm/18c5f3db-f8ce-4242-a9b2-d8e9d43d652b/sold, https://alt.xyz/itm/40dc5019-5ba9-4f93-a99f-8ac74a80af4a/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $1,725
-- **PSA 9**: 2 sales, newest 2026-12-14 at $840
-- **PSA 8.5**: 1 sale, newest 2026-10-25 at $710
+- **PSA 8.5**: 4 sales, newest 2026-11-05 at $413
 
 ## 2025 Star Pokémon TCG Scarlet & Violet Black Promos Hop's Snorlax #184
 `hops-snorlax-star-promo-184` · checked 2026-12-27 · https://alt.xyz/itm/37765cf1-b1be-46b0-9918-9a0601cc9764/sold
@@ -159303,9 +159301,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-24 at $1,125
 
 ## 2026 Pokémon Mega Evolution Black Star Promo Ultra Premium Collection Night 30th Celebration Umbreon Ex #110
-`umbreon-ex-mega-evolution-star-ultra-premium-collection-night-promo-110` · checked 2026-12-28 · https://alt.xyz/itm/2e6df3be-e886-4a91-ba58-ab607a3850d9/sold
+`umbreon-ex-mega-evolution-star-ultra-premium-collection-night-promo-110` · checked 2027-01-01 · https://alt.xyz/itm/2e6df3be-e886-4a91-ba58-ab607a3850d9/sold, https://alt.xyz/itm/cf4e1302-04f3-4075-b198-508b7397f04a/sold
 
-- **BGS 10**: 3 sales, newest 2026-12-21 at $600
+- **CGC Pristine 10**: 16 sales, newest 2026-12-29 at $285
 
 ## 2026 Pokémon Mega Evolution Black Star Promos 30th Celebration Ultra Premium Collection Night Pikachu Ex #109
 `pikachu-ex-mega-evolution-star-promo-109` · checked 2026-12-27 · https://alt.xyz/itm/9cbcf88e-1c4a-401c-a97a-95f3dd1e9d5d/sold
