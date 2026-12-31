@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673547 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673571 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149124,9 +149124,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-29 at $295
 
 ## 2021 Pokémon Sword and Shield Golden Box Japanese 25th Anniversary Collection Promo Pikachu #003
-`pikachu-japanese-sword-shield-golden-box-promo-3` · checked 2026-12-28 · https://alt.xyz/itm/9c0e3d4c-b224-4b3b-8fa5-efab163e4efc/sold
+`pikachu-japanese-sword-shield-golden-box-promo-3` · checked 2027-01-01 · https://alt.xyz/itm/9c0e3d4c-b224-4b3b-8fa5-efab163e4efc/sold, https://alt.xyz/itm/d101da13-97fb-41b9-af48-a994ce01cd83/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $70
+- **PSA 9**: 16 sales, newest 2026-12-24 at $15
 
 ## 2021 Pokémon Sword and Shield Promo Evolving Skies Prerelease Holo Galarian Zapdos #SWSH124
 `galarian-zapdos-sword-shield-promo-prerelease-holo-swsh124` · checked 2026-12-27 · https://alt.xyz/itm/82c19159-bc18-42d8-86d5-04e46713f28b/sold
@@ -155877,10 +155877,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-11-04 at $13,600
 
 ## 2024 Pokémon Scarlet and Violet Promo Traditional Chinese 5th Anniversary Premium Card Set Pikachu/Zekrom Gx #157
-`pikachu-zekrom-gx-scarlet-violet-traditional-chinese-promo-157` · checked 2026-12-28 · https://alt.xyz/itm/23785bfb-755a-4929-9167-b513ac243948/sold
+`pikachu-zekrom-gx-scarlet-violet-traditional-chinese-promo-157` · checked 2027-01-01 · https://alt.xyz/itm/23785bfb-755a-4929-9167-b513ac243948/sold, https://alt.xyz/itm/c8debc50-2399-40b6-9c7e-32cd89e14039/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $103
-- **CGC 10**: 1 sale, newest 2026-10-11 at $72
+- **PSA 10**: 13 sales, newest 2026-12-29 at $125
 
 ## 2024 Pokémon Scarlet and Violet Promo Traditional Chinese 5th Anniversary Premium Set Mew Vmax #160
 `mew-vmax-scarlet-violet-traditional-chinese-promo-160` · checked 2027-01-01 · https://alt.xyz/itm/a8c0947a-3c1f-4730-8e08-a641e465e58c/sold, https://alt.xyz/itm/f33bf008-171e-4dc4-8e30-a35e045918a1/sold
