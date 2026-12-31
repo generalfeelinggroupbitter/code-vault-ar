@@ -60,6 +60,8 @@
     [/cracked-ice/, ["cracked", "ice"], null],
     [/tohoku-poke-center-grand-opening/, ["poke", "grand", "opening"], /\btohoku\b/],   // Alt: "Black and White Promo Tohoku Pokemon Center Pikachu #120"
     [/yokohama-reopening/, ["reopening"], /\byokohama\b/],   // Alt: "Pokemon Center Yokohama Yokohama's Pikachu #283SM"
+    // 31 Dec 23:40 (owner: "the miners are now dead"): Alt names the English Scarlet & Violet 151 cards "2023 Pokemon Mew Clefairy #..." or "Scarlet and Violet Mew 151 ...".
+    [/scarlet-violet-151|-mew-151-/, ["scarlet", "violet"], /\b(mew|151)\b/],
     [/mask-of-change/, ["mask", "change"], /\b(transformation mask|mask of change)\b/],   // Alt: "Transformation Mask Japanese Art Rare Holo Tatsugiri"               // Alt: "Ex Hidden Legends Holo Regirock Ex #98"
   ];
   const JP_ONLY = /\b(topsun|top sun|carddass|vending|quick starters?|coro ?coro|neo [1-4]|awakening legends|crossing the ruins|to a new world|darkness and to light|legend promos?)\b/;   // Alt leaves "Japanese" off these
@@ -88,7 +90,7 @@
     if (wn.reverse !== /reverse/.test(n)) return false;
     if (wn.holo && !wn.reverse && !wn.japanese && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos|legend|theme deck)\b/.test(n)) return false;
     const id = card.id.toLowerCase();
-    for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "1st edition r", "holo r "])
+    for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "poke ball", "master ball", "pokeball", "masterball", "1st edition r", "holo r "])
       if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-")) && !(w === "promo" && /southern-islands|corocoro|vending|topsun|-sp-|get-challenge|center/.test(id))) return false;
     if (/ r #/.test(n) && !/-r-/.test(id) && !/vs-series/.test(id)) return false;
     if (/base-set-2/.test(id) && !/base set 2|base 2/.test(n)) return false;

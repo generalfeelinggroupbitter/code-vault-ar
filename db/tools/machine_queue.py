@@ -26,6 +26,7 @@ for cid in ids:
     txt = open(f"db/cards/{cid}.json").read()
     url = next(iter(re.findall(r'https://alt\.xyz/itm/[0-9a-f-]+/(?:sold|external)', txt)), "")
     if cid in sweep or cid in altn or cid in deadlink: url = ""
+    url = ""   # 31 Dec 2026: Alt changed its item addresses; every stored /itm/<id>/sold link now answers "This listing could not be found". Always search.
     w = [x for x in cid.split("-") if x not in ("holo", "unlimited")]
     # 8 Dec 21:50 (owner): search first by the card's official name, e.g. "2000 Pokemon Gym Challenge 1st Edition Blaine's Charizard #2 Holo"
     nm = json.loads(txt).get("name", "")
