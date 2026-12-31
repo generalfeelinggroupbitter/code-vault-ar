@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672882 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672910 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149225,9 +149225,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-23 at $180
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Umbreon V #100
-`umbreon-v-japanese-sword-shield-vmax-climax-100` · checked 2026-12-28 · https://alt.xyz/itm/7f1315d0-1dff-47ed-9123-88b4a5a5d3fa/sold
+`umbreon-v-japanese-sword-shield-vmax-climax-100` · checked 2027-01-01 · https://alt.xyz/itm/7f1315d0-1dff-47ed-9123-88b4a5a5d3fa/sold, https://alt.xyz/itm/8bce17bc-b54a-4dda-b939-1e39302559b2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $100
+- **PSA 10**: 16 sales, newest 2026-12-30 at $41
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Umbreon Vmax #101
 `umbreon-vmax-japanese-sword-shield-climax-101` · checked 2027-01-01 · https://alt.xyz/itm/bf561042-d7f8-4d8d-be4b-77b0a453daf7/sold, https://alt.xyz/itm/39c94b5a-c8e8-4df9-9327-c4c7aeaabd32/sold
@@ -159007,9 +159007,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-25 at $99
 
 ## 2026 Pokémon 30c En-30th Celebration Umbreon Ex #92
-`umbreon-ex-30c-en-30th-celebration-92` · checked 2026-12-28 · https://alt.xyz/itm/bdb78618-7ea5-4472-b0db-36c2032c7439/sold
+`umbreon-ex-30c-en-30th-celebration-92` · checked 2027-01-01 · https://alt.xyz/itm/bdb78618-7ea5-4472-b0db-36c2032c7439/sold, https://alt.xyz/itm/fd87a04b-351b-402c-8b0b-b525b5038d92/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-22 at $80
+- **CGC Pristine 10**: 16 sales, newest 2026-12-30 at $30
 
 ## 2026 Pokémon 30th Anniversary Japanese Pikachu Rare #21 Pikachu #37
 `pikachu-japanese-30th-anniversary-37` · checked 2026-12-28 · https://alt.xyz/itm/c429ed77-1caf-41be-8e79-5905cc363731/sold
