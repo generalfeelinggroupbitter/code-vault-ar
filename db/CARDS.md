@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673800 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673827 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147007,9 +147007,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 2 sales, newest 2026-12-20 at $1,250
 
 ## 2020 Pokémon Sword and Shield V Starter Deck Japanese Pikachu V #028
-`pikachu-v-japanese-sword-shield-starter-deck-28` · checked 2026-12-28 · https://alt.xyz/itm/ae26b156-6e99-43f5-8d5b-c052f9878c74/sold
+`pikachu-v-japanese-sword-shield-starter-deck-28` · checked 2027-01-01 · https://alt.xyz/itm/ae26b156-6e99-43f5-8d5b-c052f9878c74/sold, https://alt.xyz/itm/de01e951-9ad4-4e72-8eb3-c0bc382ec1fb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $82
+- **PSA 10**: 16 sales, newest 2026-12-27 at $97
 
 ## 2020 Pokémon Sword and Shield Vivid Voltage Pikachu V #043
 `pikachu-v-sword-shield-vivid-voltage-43` · checked 2026-12-28 · https://alt.xyz/itm/1c56be20-9f6e-4048-af00-c097163e3d88/sold
@@ -158072,9 +158072,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-18 at $348
 
 ## 2025 Pokémon Mega 100 Battle Collection Start Deck Japanese Pikachu Ex #227
-`pikachu-ex-japanese-mega-100-battle-collection-start-deck-227` · checked 2026-12-28 · https://alt.xyz/itm/4ec0f9dd-d276-4081-9560-6be763571d28/sold
+`pikachu-ex-japanese-mega-100-battle-collection-start-deck-227` · checked 2027-01-01 · https://alt.xyz/itm/4ec0f9dd-d276-4081-9560-6be763571d28/sold, https://alt.xyz/itm/e2762d33-6e6e-40c7-84dc-01c83db86ca2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $79
+- **PSA 10**: 16 sales, newest 2026-12-27 at $75
 
 ## 2025 Pokémon Mega 100 Battle Collection Start Deck Japanese Reverse Holo Umbreon Ex #446
 `umbreon-ex-japanese-mega-100-battle-collection-start-deck-reverse-holo-446` · checked 2027-01-01 · https://alt.xyz/itm/1ecbd20e-d65b-41cb-8563-e041e8a064bc/sold, https://alt.xyz/itm/c3590c0f-a742-40bb-a228-c0b916fe2a64/sold
