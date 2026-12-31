@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673787 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673800 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149196,9 +149196,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-26 at $184
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Pikachu Vmax #046
-`pikachu-vmax-japanese-sword-shield-climax-46` · checked 2026-12-28 · https://alt.xyz/itm/48deb0eb-3504-4a8c-b091-c691a855ddbf/sold
+`pikachu-vmax-japanese-sword-shield-climax-46` · checked 2027-01-01 · https://alt.xyz/itm/48deb0eb-3504-4a8c-b091-c691a855ddbf/sold, https://alt.xyz/itm/9f0aa07d-4deb-4639-b602-01d775b446ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $88
+- **CGC 9**: 16 sales, newest 2026-12-20 at $7
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Rayquaza Vmax #120
 `rayquaza-vmax-japanese-sword-shield-climax-120` · checked 2027-01-01 · https://alt.xyz/itm/bd141708-f4e9-407c-b198-e72cc86e9e55/sold, https://alt.xyz/itm/55e8d991-cace-4bf6-8305-66cf31ca7ca1/sold
@@ -149848,9 +149848,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-02 at $1,101
 
 ## 2022 Pokémon Go Reverse Holo Pikachu #028
-`pikachu-go-reverse-holo-28` · checked 2026-12-28 · https://alt.xyz/itm/97f8dc88-476b-4a05-beb4-6925e4291675/sold
+`pikachu-go-reverse-holo-28` · checked 2027-01-01 · https://alt.xyz/itm/97f8dc88-476b-4a05-beb4-6925e4291675/sold, https://alt.xyz/itm/2abdf236-8fe9-4c23-ae7a-1c07d12645cb/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-06 at $89
 - **CGC 10**: 1 sale, newest 2026-12-20 at $75
 
 ## 2022 Pokémon Indonesian S Promo Beginner's Classroom Pikachu #328

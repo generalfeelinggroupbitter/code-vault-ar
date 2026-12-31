@@ -15736,3 +15736,5 @@ surfing-pikachu-vmax-japanese-25th-anniversary-collection-22 | ONEREAD-DONE | 20
 pikachu-vmax-japanese-25th-anniversary-collection-golden-box-6 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 charizard-flygon-japanese-center-sticker-wakuwaku-online-prize-holo | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 pikachu-ex-japanese-mega-dream-44 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 28 grades
+pikachu-go-reverse-holo-28 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 19 grades
+pikachu-vmax-japanese-sword-shield-climax-46 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 32 grades
