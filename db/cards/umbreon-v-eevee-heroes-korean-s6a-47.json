@@ -17,24 +17,135 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-25",
-   "g": "PSA 10",
-   "usd": 100,
+   "d": "2026-12-13",
+   "g": "CGC Pristine 10",
+   "usd": 20,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "CGC Pristine 10",
+   "usd": 13,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-08",
-   "g": "PSA 10",
-   "usd": 110,
+   "d": "2026-10-11",
+   "g": "CGC Pristine 10",
+   "usd": 22,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "CGC Pristine 10",
+   "usd": 60,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "CGC Pristine 10",
+   "usd": 22,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-12-18",
+   "g": "CGC Pristine 10",
+   "usd": 30,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-11-24",
+   "g": "CGC Pristine 10",
+   "usd": 32,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-10-27",
+   "g": "CGC Pristine 10",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-09-18",
+   "g": "CGC Pristine 10",
+   "usd": 34,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-08-09",
+   "g": "CGC Pristine 10",
+   "usd": 35,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/be9e8e18-fd33-4abd-b11b-dd628674e7b3/sold"
+  "https://alt.xyz/itm/be9e8e18-fd33-4abd-b11b-dd628674e7b3/sold",
+  "https://alt.xyz/itm/b5aaf81c-79c4-4a67-a54c-26a14a5f953e/sold"
  ],
  "note": "Specials sweep: top modern Umbreon ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   72
+  ],
+  [
+   "PSA 9",
+   50
+  ],
+  [
+   "PSA 8",
+   10
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "CGC 10",
+   60
+  ],
+  [
+   "CGC 9.5",
+   4
+  ],
+  [
+   "CGC 9",
+   11
+  ],
+  [
+   "CGC 8.5",
+   5
+  ],
+  [
+   "CGC 8",
+   3
+  ],
+  [
+   "CGC 7.5",
+   3
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   23
+  ]
+ ]
 }

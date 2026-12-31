@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672869 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672882 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147172,9 +147172,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-12-13 at $87
 
 ## 2021 Eevee Heroes - S6a Korean Umbreon V #47
-`umbreon-v-eevee-heroes-korean-s6a-47` · checked 2026-12-28 · https://alt.xyz/itm/be9e8e18-fd33-4abd-b11b-dd628674e7b3/sold
+`umbreon-v-eevee-heroes-korean-s6a-47` · checked 2027-01-01 · https://alt.xyz/itm/be9e8e18-fd33-4abd-b11b-dd628674e7b3/sold, https://alt.xyz/itm/b5aaf81c-79c4-4a67-a54c-26a14a5f953e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-25 at $100
+- **CGC Pristine 10**: 10 sales, newest 2026-12-13 at $20
 
 ## 2021 Evolving Skies Test Print - Spanish "Make-Ready" Test Print Raihan #152
 `raihan-evolving-skies-test-print-spanish-make-ready-152` · checked 2026-12-27 · https://alt.xyz/itm/63bdf8ed-df99-469c-8192-054206610db5/sold
@@ -149003,9 +149003,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-22 at $66
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Umbreon V #047
-`umbreon-v-japanese-sword-shield-eevee-heroes-47` · checked 2026-12-28 · https://alt.xyz/itm/350e5a7f-0670-4555-afb1-592cbc4af25e/sold
+`umbreon-v-japanese-sword-shield-eevee-heroes-47` · checked 2027-01-01 · https://alt.xyz/itm/350e5a7f-0670-4555-afb1-592cbc4af25e/sold, https://alt.xyz/itm/d9e95ea3-71ed-4a62-b8ce-c75bebf411b6/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-22 at $99
+- **PSA 10**: 16 sales, newest 2026-12-29 at $69
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Umbreon V #084
 `umbreon-v-japanese-sword-shield-eevee-heroes-84` · checked 2026-12-28 · https://alt.xyz/itm/0b7217fe-fd57-4442-b3de-b675fe91a92c/sold

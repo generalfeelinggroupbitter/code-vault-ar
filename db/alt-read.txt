@@ -15593,3 +15593,5 @@ umbreon-japanese-m6a-30th-celebration-77 | ONEREAD-DONE | 2027-01-01 | replaced 
 umbreon-prismatic-evolutions-pre-de-german-holo-59 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 11 grades
 umbreon-japanese-lotte-horizons-wafer-stickers-series-2-18 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades
 umbreon-vmax-japanese-sword-shield-climax-101 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 28 grades
+umbreon-v-eevee-heroes-korean-s6a-47 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 15 grades
+umbreon-v-japanese-sword-shield-eevee-heroes-47 | ONEREAD-DONE | 2027-01-01 | replaced 11 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades
