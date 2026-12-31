@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673190 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673215 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147345,9 +147345,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-11-19 at $1,621
 
 ## 2021 Pokémon 25th Anniversary Promo Japanese Gold Star Umbreon #012
-`umbreon-japanese-25th-anniversary-promo-gold-12` · checked 2026-12-28 · https://alt.xyz/itm/77f62e2f-c133-4dd4-a87f-e48751952119/sold
+`umbreon-japanese-25th-anniversary-promo-gold-12` · checked 2027-01-01 · https://alt.xyz/itm/77f62e2f-c133-4dd4-a87f-e48751952119/sold, https://alt.xyz/itm/8a9162cb-d2be-49a2-9946-387f7a5dc3f8/sold
 
-- **BBlack Label 10**: 5 sales, newest 2026-12-16 at $5,000
+- **PSA 10**: 16 sales, newest 2026-12-29 at $277
 
 ## 2021 Pokémon 25th Anniversary Promo Pack Japanese Holo Birthday Pikachu #007
 `birthday-pikachu-japanese-25th-anniversary-pack-promo-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/20cba0a1-6aef-4327-8f26-4d7becdd2d34/sold
@@ -153987,9 +153987,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-11-11 at $86
 
 ## 2023 Pokémon Scarlet and Violet Promo Japanese Yu Nagaba X Pokémon Center Campaign Umbreon #067
-`umbreon-japanese-scarlet-violet-promo-67` · checked 2026-12-28 · https://alt.xyz/itm/9edfa325-2cff-4edc-95c8-528c7600a4f2/sold
+`umbreon-japanese-scarlet-violet-promo-67` · checked 2027-01-01 · https://alt.xyz/itm/9edfa325-2cff-4edc-95c8-528c7600a4f2/sold, https://alt.xyz/itm/8cb44a25-5029-4454-a84c-3b0c76d0b7aa/sold
 
-- **BBlack Label 10**: 2 sales, newest 2026-11-22 at $1,710
+- **PSA 10**: 16 sales, newest 2026-12-30 at $297
 
 ## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Master Ball Reverse Holo Pikachu #025
 `pikachu-japanese-scarlet-violet-strength-expansion-pack-151-reverse-holo-25` · checked 2026-12-27 · https://alt.xyz/itm/46a6a6ac-16b3-41fb-88d1-6157cfb45bd0/sold

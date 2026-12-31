@@ -15653,3 +15653,5 @@ umbreon-sword-shield-star-evolving-skies-promo-holo-129 | ONEREAD-DONE | 2027-01
 umbreon-vmax-play-95 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 15 grades
 darkrai-umbreon-gx-star-promo-sm241 | ONEREAD-DONE | 2027-01-01 | replaced 20 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 36 grades
 umbreon-ex-scarlet-violet-terastal-festival-high-class-expansion-indonesian-217 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+umbreon-japanese-25th-anniversary-promo-gold-12 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 30 grades
+umbreon-japanese-scarlet-violet-promo-67 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 28 grades
