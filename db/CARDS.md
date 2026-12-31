@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672784 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672761 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151138,11 +151138,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-22 at $264
 
 ## 2022 Pokémon Sword and Shield Silver Tempest Trainer Gallery Rayquaza Vmax #TG20
-`rayquaza-vmax-sword-shield-silver-tempest-tg20` · checked 2026-12-28 · https://alt.xyz/itm/2bc421eb-de30-47b4-80b4-0440f9a55559/sold, https://alt.xyz/itm/8ba5e47a-9f2e-4c14-a2b4-bd5bb65f1e74/sold
+`rayquaza-vmax-sword-shield-silver-tempest-tg20` · checked 2027-01-01 · https://alt.xyz/itm/2bc421eb-de30-47b4-80b4-0440f9a55559/sold, https://alt.xyz/itm/8ba5e47a-9f2e-4c14-a2b4-bd5bb65f1e74/sold, https://alt.xyz/itm/bca635c4-cfd2-47e1-8ee8-7d46b860f4fa/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-24 at $388
-- **BGS 10**: 6 sales, newest 2026-12-20 at $750
-- **BBlack Label 10**: 1 sale, newest 2026-12-01 at $8,868
+- **PSA 9**: 16 sales, newest 2026-12-22 at $101
 
 ## 2022 Pokémon Sword and Shield Silver Tempest Trainer Gallery Rayquaza Vmax #TG29
 `rayquaza-vmax-sword-shield-silver-tempest-tg29` · checked 2026-12-28 · https://alt.xyz/itm/547e333d-2ce2-453d-a8e5-bdff16eb9fc9/sold
@@ -154627,17 +154625,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-02 at $70
 
 ## 2024 Pokémon Gift Box Emerald Japanese Rayquaza Half Deck Rayquaza Ex #18
-`rayquaza-ex-japanese-gift-box-emerald-18` · checked 2026-12-28 · https://alt.xyz/itm/14912d30-80db-4981-a0bb-f26776e7691d/sold
+`rayquaza-ex-japanese-gift-box-emerald-18` · checked 2027-01-01 · https://alt.xyz/itm/14912d30-80db-4981-a0bb-f26776e7691d/sold, https://alt.xyz/itm/33768ab5-096f-4582-b768-826fb1a053ab/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $9,624
-- **PSA 9**: 3 sales, newest 2026-11-28 at $1,800
-- **PSA 8**: 1 sale, newest 2026-10-29 at $2,025
-- **PSA 6**: 5 sales, newest 2026-12-15 at $569
-- **PSA 5**: 3 sales, newest 2026-12-11 at $367
-- **PSA 4**: 2 sales, newest 2026-10-29 at $399
-- **PSA 3**: 1 sale, newest 2026-11-25 at $315
-- **CGC 8**: 1 sale, newest 2026-11-05 at $1,600
-- **CGC 7**: 1 sale, newest 2026-12-02 at $465
+- **PSA 1**: 4 sales, newest 2026-12-31 at $180
 
 ## 2024 Pokémon Holiday Calendar Pikachu Ex #63
 `pikachu-ex-holiday-calendar-63` · checked 2026-12-27 · https://alt.xyz/itm/23ea1520-cc7f-43e3-a57f-725bd79d75f7/sold
