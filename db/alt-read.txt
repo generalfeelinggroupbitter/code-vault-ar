@@ -15471,3 +15471,5 @@ mew-ex-japanese-scarlet-violet-strength-expansion-pack-151-151 | MACHINE-FAIL | 
 squirtle-scarlet-violet-151-reverse-holo-7 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/3b48285e-4a7f-4418-9af2-f68fa4917e56/sold (stored link dead; likely false)
 mew-hidden-fates-promo-32 | ONEREAD-DONE | 2026-12-31 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 blastoise-ex-scarlet-violet-151-9 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades
+wartortle-scarlet-violet-151-reverse-holo-8 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 13 grades
+mew-vmax-japanese-climax-280 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 19 grades

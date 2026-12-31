@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672257 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672275 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149285,9 +149285,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-13 at $61
 
 ## 2021 Pokémon Vmax Climax Japanese Ultra Rare Mew Vmax #280
-`mew-vmax-japanese-climax-280` · checked 2026-12-28 · https://alt.xyz/itm/e64c537e-3c46-4629-a9af-48dc64ebfad7/sold
+`mew-vmax-japanese-climax-280` · checked 2026-12-31 · https://alt.xyz/itm/e64c537e-3c46-4629-a9af-48dc64ebfad7/sold, https://alt.xyz/itm/372dd646-52fe-462e-8f5c-dfcb193b8e79/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $168
+- **PSA 10**: 16 sales, newest 2026-12-26 at $90
 
 ## 2021 Pokémon XY Sword and Shield Japanese Promos Season Championship Point Reward Celebration Fanfare #254
 `celebration-fanfare-japanese-sword-shield-promo-championships-254` · checked 2026-12-27 · https://alt.xyz/itm/74341fa5-936e-4f73-8f38-feef93ca61eb/sold
@@ -153763,9 +153763,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-28 at $200
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Wartortle #8
-`wartortle-scarlet-violet-151-reverse-holo-8` · checked 2026-12-28 · https://alt.xyz/itm/cd2bc1d7-98de-429d-9f40-3c01544f4fef/sold
+`wartortle-scarlet-violet-151-reverse-holo-8` · checked 2026-12-31 · https://alt.xyz/itm/cd2bc1d7-98de-429d-9f40-3c01544f4fef/sold, https://alt.xyz/itm/291cb5c5-3df3-46ab-852d-955d61b46d0e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $172
+- **PSA 8**: 7 sales, newest 2026-12-30 at $25
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Holo Abra #63
 `abra-scarlet-violet-151-reverse-holo-63` · checked 2026-12-28 · https://alt.xyz/itm/bc276b50-13b9-4903-8c66-65b2570a49ca/sold
