@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673296 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673320 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153959,9 +153959,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-26 at $123
 
 ## 2023 Pokémon Scarlet and Violet Paldea Evolved Clay Burst Japanese Pikachu #17
-`pikachu-japanese-scarlet-violet-paldea-evolved-clay-burst-17` · checked 2026-12-28 · https://alt.xyz/itm/c7b34307-ea33-4204-beb2-61584b4c5e9c/sold
+`pikachu-japanese-scarlet-violet-paldea-evolved-clay-burst-17` · checked 2027-01-01 · https://alt.xyz/itm/c7b34307-ea33-4204-beb2-61584b4c5e9c/sold, https://alt.xyz/itm/595d70e6-8fcd-4276-9679-2ef5c4af95eb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $55
+- **CGC 9.5**: 12 sales, newest 2026-12-20 at $6
 
 ## 2023 Pokémon Scarlet and Violet Paldea Evolved Pikachu Ex #63
 `pikachu-ex-scarlet-violet-paldea-evolved-63` · checked 2026-12-27 · https://alt.xyz/itm/ce159026-bccd-431a-a0d0-d873ccfb859b/sold
@@ -158776,9 +158776,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-31 at $124
 
 ## 2025 Pokémon Taruka Japanese First Round 4th Place Pikachu #NNO
-`4th-place-pikachu-japanese-taruka` · checked 2026-12-28 · https://alt.xyz/itm/ba7469a6-0d69-49f5-86b7-9042b5e53746/sold
+`4th-place-pikachu-japanese-taruka` · checked 2027-01-01 · https://alt.xyz/itm/ba7469a6-0d69-49f5-86b7-9042b5e53746/sold, https://alt.xyz/itm/ad88137f-4aca-4cbe-9bfc-31666e13b38f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $51
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $13
 
 ## 2025 Pokémon TCG Scarlet & Violet Ardent Obsidian Simplified Chinese Charizard Ex Sr #145
 `charizard-ex-sr-scarlet-violet-ardent-obsidian-simplified-chinese-145` · checked 2026-12-27 · https://alt.xyz/itm/374b8c76-faed-4d55-b7ff-ca34b5a75ec6/sold

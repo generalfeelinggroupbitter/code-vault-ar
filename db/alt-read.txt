@@ -15678,3 +15678,5 @@ pikachu-v-union-25th-anniversary-collection-s8a-f-chinese-27 | MACHINE-FAIL | 20
 pikachu-v-union-25th-anniversary-collection-s8a-f-chinese-28 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon 25th Anniversary Collection Japanese Pikachu V-Union #28
 umbreon-ex-scarlet-violet-terastal-fest-korean-217 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 26 grades
 pikachu-ex-japanese-start-deck-100-battle-collection-corociao-version-6 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+pikachu-japanese-scarlet-violet-paldea-evolved-clay-burst-17 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 26 grades
+4th-place-pikachu-japanese-taruka | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 12 grades
