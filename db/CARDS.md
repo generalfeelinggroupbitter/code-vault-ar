@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672433 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672440 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147314,9 +147314,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-01 at $110
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Ultra Rare Mew #030
-`mew-japanese-25th-anniversary-collection-30` · checked 2026-12-28 · https://alt.xyz/itm/1e9a13e5-71ca-483e-baa2-982dd2e40cfa/sold
+`mew-japanese-25th-anniversary-collection-30` · checked 2026-12-31 · https://alt.xyz/itm/1e9a13e5-71ca-483e-baa2-982dd2e40cfa/sold, https://alt.xyz/itm/73903e7e-1926-4973-8270-28a55ff1c18f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $351
+- **CGC 10**: 16 sales, newest 2026-12-13 at $77
 
 ## 2021 Pokémon 25th Anniversary Edition Promo Pack Chinese Traditional Mew Ex #14
 `mew-ex-25th-anniversary-pack-chinese-traditional-promo-14` · checked 2026-12-29 · https://alt.xyz/itm/e97c2237-9792-4e34-baac-fb7fb5292a4f/sold
@@ -159281,10 +159281,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-02 at $213
 
 ## 2026 Pokémon Mega 30th Celebration Enhanced Expansion Japanese Special Art Rare Mew Ex #129
-`mew-ex-japanese-mega-30th-celebration-enhanced-expansion-129` · checked 2026-12-28 · https://alt.xyz/itm/da786181-9a14-49cb-8672-78d30149fa82/sold
+`mew-ex-japanese-mega-30th-celebration-enhanced-expansion-129` · checked 2026-12-31 · https://alt.xyz/itm/da786181-9a14-49cb-8672-78d30149fa82/sold, https://alt.xyz/itm/ff977648-1bf3-4685-8def-71be8e6c5adb/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $355
-- **BGS 10**: 1 sale, newest 2026-11-27 at $395
+- **PSA 7**: 2 sales, newest 2026-12-30 at $39
 
 ## 2026 Pokémon Mega 30th Celebration Premium Deck Set Espeon and Umbreon Japanese Espeon #43
 `espeon-japanese-mega-30th-celebration-premium-deck-set-umbreon-43` · checked 2026-12-28 · https://alt.xyz/itm/c18c0fa5-009f-4f92-8f56-e4c542b6f946/sold
