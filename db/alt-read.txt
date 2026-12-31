@@ -15639,3 +15639,5 @@ umbreon-japanese-scarlet-violet-terastal-festival-ex-holo-92 | MACHINE-FAIL | 20
 umbreon-vmax-sword-shield-evolving-skies-95 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/5aa1cdcd-3907-4050-8ecf-6ba0235790c9/sold
 umbreon-vmax-japanese-sword-shield-climax-high-class-expansion-245 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
 umbreon-gold-star-25th-anniversary-classic-collection-traditional-chinese-12 | ONEREAD-DONE | 2027-01-01 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+umbreon-ex-scarlet-violet-prismatic-evolutions-176 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 34 grades
+umbreon-v-sword-shield-evolving-skies-94 | ONEREAD-DONE | 2027-01-01 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 33 grades

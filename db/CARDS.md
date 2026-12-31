@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673068 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673092 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149066,9 +149066,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-16 at $3,379
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Umbreon V #094
-`umbreon-v-sword-shield-evolving-skies-94` · checked 2026-12-28 · https://alt.xyz/itm/212c98fc-981e-4943-ba87-d08698a94061/sold
+`umbreon-v-sword-shield-evolving-skies-94` · checked 2027-01-01 · https://alt.xyz/itm/212c98fc-981e-4943-ba87-d08698a94061/sold, https://alt.xyz/itm/3c190470-eeba-4fba-985e-6699adcda80c/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-04 at $350
+- **CGC 10**: 16 sales, newest 2026-12-21 at $45
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Umbreon V #188
 `umbreon-v-sword-shield-evolving-skies-188` · checked 2026-12-28 · https://alt.xyz/itm/67c9aacd-f1b8-4f58-91fc-958208289809/sold
@@ -158643,9 +158643,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-01 at $541
 
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Umbreon Ex #176
-`umbreon-ex-scarlet-violet-prismatic-evolutions-176` · checked 2026-12-28 · https://alt.xyz/itm/5c882886-712a-4edf-bf4d-434fb13e5177/sold
+`umbreon-ex-scarlet-violet-prismatic-evolutions-176` · checked 2027-01-01 · https://alt.xyz/itm/5c882886-712a-4edf-bf4d-434fb13e5177/sold, https://alt.xyz/itm/f8b23aae-4ee7-4de0-866a-460542638c62/sold
 
-- **BGS 10**: 2 sales, newest 2026-12-13 at $471
+- **PSA 9**: 16 sales, newest 2026-12-29 at $38
 
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Surprise Box Exclusive Umbreon Ex #060
 `umbreon-ex-scarlet-violet-prismatic-evolutions-60` · checked 2027-01-01 · https://alt.xyz/itm/74a64e8a-ba28-40f9-a03e-039c91511688/sold, https://alt.xyz/itm/442ef46e-21d0-4040-8830-9d1cfbeba52f/sold, https://alt.xyz/itm/e2e409d8-b5ed-4cec-9a70-1b1285c36d79/sold
