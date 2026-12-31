@@ -16,36 +16,109 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-12",
-   "g": "CGC 10",
-   "usd": 193,
+   "d": "2026-12-31",
+   "g": "Factory Sealed",
+   "usd": 52,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-28",
-   "g": "CGC 10",
-   "usd": 450,
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 64,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-24",
-   "g": "CGC 10",
-   "usd": 208,
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 55,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-22",
-   "g": "CGC 10",
-   "usd": 208,
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 50,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 48,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 47,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 43,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "Factory Sealed",
+   "usd": 40,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-29",
+   "g": "Factory Sealed",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-29",
+   "g": "Factory Sealed",
+   "usd": 57,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-29",
+   "g": "Factory Sealed",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-29",
+   "g": "Factory Sealed",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-29",
+   "g": "Factory Sealed",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-29",
+   "g": "Factory Sealed",
+   "usd": 48,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/9266c25c-159c-48b5-a71a-3534a7bcd429/sold"
+  "https://alt.xyz/itm/9266c25c-159c-48b5-a71a-3534a7bcd429/sold",
+  "https://alt.xyz/itm/e40d9a06-7f68-4e72-99ee-8a29bfc3513c/sold"
  ],
  "note": "Specials sweep: top modern Umbreon ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01"
 }

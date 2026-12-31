@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673008 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673033 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149193,10 +149193,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-27 at $186
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Character Super Rare Umbreon V #244
-`umbreon-v-japanese-sword-shield-vmax-climax-244` · checked 2026-12-28 · https://alt.xyz/itm/8dc73bfc-d052-44de-8358-b8d34684b9ae/sold
+`umbreon-v-japanese-sword-shield-vmax-climax-244` · checked 2027-01-01 · https://alt.xyz/itm/8dc73bfc-d052-44de-8358-b8d34684b9ae/sold, https://alt.xyz/itm/4962f28c-0f34-4493-92b0-c3ee88683a21/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $234
-- **BGS 9**: 1 sale, newest 2026-12-22 at $250
+- **CGC 10**: 16 sales, newest 2026-12-31 at $92
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Pikachu V #045
 `pikachu-v-japanese-sword-shield-vmax-climax-45` · checked 2026-12-27 · https://alt.xyz/itm/ffa34756-ad9b-495d-aeea-1452119e34dc/sold
@@ -158912,9 +158911,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $1,271
 
 ## 2026 Black Star Promos English 30th Celebration Upc - Night Umbreon Ex #110
-`umbreon-ex-star-promo-110` · checked 2026-12-28 · https://alt.xyz/itm/9266c25c-159c-48b5-a71a-3534a7bcd429/sold
+`umbreon-ex-star-promo-110` · checked 2027-01-01 · https://alt.xyz/itm/9266c25c-159c-48b5-a71a-3534a7bcd429/sold, https://alt.xyz/itm/e40d9a06-7f68-4e72-99ee-8a29bfc3513c/sold
 
-- **CGC 10**: 4 sales, newest 2026-11-12 at $193
+- **Factory Sealed**: 16 sales, newest 2026-12-31 at $52
 
 ## 2026 Black Star Promos English Perfect Order Prerelease Tyrantrum #66
 `tyrantrum-star-promo-prerelease-66` · checked 2026-12-27 · https://alt.xyz/itm/d5733057-3488-4f79-ab81-b5f353221a77/sold

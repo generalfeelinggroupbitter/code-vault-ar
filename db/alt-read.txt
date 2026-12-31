@@ -15607,3 +15607,5 @@ umbreon-gx-eevee-gift-box-simplified-chinese-4 | ONEREAD-DONE | 2027-01-01 | rep
 umbreon-ex-simplified-chinese-30th-p-promo-29 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
 umbreon-v-japanese-sword-shield-eevee-heroes-84 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 12 grades
 umbreon-ex-scarlet-violet-prismatic-evolutions-60 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades
+umbreon-ex-star-promo-110 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt
+umbreon-v-japanese-sword-shield-vmax-climax-244 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
