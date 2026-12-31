@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673376 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673403 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148424,9 +148424,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-08 at $55
 
 ## 2021 Pokémon Japanese Sword & Shield Family Game Pikachu V #19
-`pikachu-v-japanese-sword-shield-family-game-19` · checked 2026-12-28 · https://alt.xyz/itm/08379d1d-1bec-4efe-820f-ccb45b35998b/sold
+`pikachu-v-japanese-sword-shield-family-game-19` · checked 2027-01-01 · https://alt.xyz/itm/08379d1d-1bec-4efe-820f-ccb45b35998b/sold, https://alt.xyz/itm/3dfffd04-d826-4fc5-b281-d1a1aa300c03/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $55
+- **CGC Pristine 10**: 16 sales, newest 2026-11-15 at $19
 
 ## 2021 Pokémon Japanese Sword & Shield Vmax Climax Incorrect Holo Error Snorlax-Holo #126
 `snorlax-holo-japanese-sword-shield-vmax-climax-error-holo-126` · checked 2026-12-27 · https://alt.xyz/itm/5771b292-df84-4e88-8fb1-ebecfb4ec011/sold
@@ -149078,9 +149078,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-18 at $200
 
 ## 2021 Pokémon Sword and Shield Family Game Japanese Pikachu V Deck Greninja V #014
-`greninja-v-japanese-sword-shield-family-game-14` · checked 2026-12-28 · https://alt.xyz/itm/8c0758d4-175f-480f-bc76-b860dead576a/sold
+`greninja-v-japanese-sword-shield-family-game-14` · checked 2027-01-01 · https://alt.xyz/itm/8c0758d4-175f-480f-bc76-b860dead576a/sold, https://alt.xyz/itm/8ca3c11b-08c0-4353-b495-369054b2db93/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $71
+- **CGC 10**: 16 sales, newest 2026-12-21 at $14
 
 ## 2021 Pokémon Sword and Shield Fusion Arts Chinese Cantonese Mew Vmax #119
 `mew-vmax-sword-shield-fusion-arts-chinese-cantonese-119` · checked 2027-01-01 · https://alt.xyz/itm/c668ed65-4ffc-459b-a6cf-a9b0af0bb27c/sold, https://alt.xyz/itm/ab766d3b-5946-4b27-b01f-0a7eb8fbd617/sold

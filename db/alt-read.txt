@@ -15686,3 +15686,5 @@ pikachu-japanese-m6a-30th-celebration-33 | ONEREAD-DONE | 2027-01-01 | replaced 
 pikachu-v-start-deck-100-chinese-415 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 4 grades
 pikachu-japanese-m6a-30th-celebration-21 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 14 grades
 pikachu-japanese-30th-celebration-holo-28 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
+greninja-v-japanese-sword-shield-family-game-14 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+pikachu-v-japanese-sword-shield-family-game-19 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 17 grades
