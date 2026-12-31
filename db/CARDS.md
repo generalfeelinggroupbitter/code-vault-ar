@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673045 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673068 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147207,10 +147207,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-22 at $1,690
 
 ## 2021 Pokémon 25th Anniversary Classic Collection Traditional Chinese Umbreon Gold Star #12
-`umbreon-gold-star-25th-anniversary-classic-collection-traditional-chinese-12` · checked 2026-12-28 · https://alt.xyz/itm/bf646616-870e-4f9d-9d8d-c4a7f08d8b5d/sold
+`umbreon-gold-star-25th-anniversary-classic-collection-traditional-chinese-12` · checked 2027-01-01 · https://alt.xyz/itm/bf646616-870e-4f9d-9d8d-c4a7f08d8b5d/sold, https://alt.xyz/itm/f39b212f-f0db-42a1-a18d-fb5c9b9ee2ba/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-21 at $250
-- **BBlack Label 10**: 1 sale, newest 2026-10-31 at $1,800
+- **PSA 10**: 16 sales, newest 2026-12-28 at $235
 
 ## 2021 Pokémon 25th Anniversary Collection Cantonese Surfing Pikachu V #21
 `surfing-pikachu-v-25th-anniversary-collection-cantonese-21` · checked 2026-12-28 · https://alt.xyz/itm/4d9aa0b9-c043-4b29-81f0-076662a02c4f/sold
@@ -149188,9 +149187,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-13 at $100
 
 ## 2021 Pokémon Sword and Shield Vmax Climax High Class Expansion Japanese Umbreon Vmax #245
-`umbreon-vmax-japanese-sword-shield-climax-high-class-expansion-245` · checked 2026-12-28 · https://alt.xyz/itm/51fd7fc4-cf97-41cc-9ed7-34e7c74a2486/sold
+`umbreon-vmax-japanese-sword-shield-climax-high-class-expansion-245` · checked 2027-01-01 · https://alt.xyz/itm/51fd7fc4-cf97-41cc-9ed7-34e7c74a2486/sold, https://alt.xyz/itm/f8d4da2c-5b21-4e70-aa85-c88078204a24/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-27 at $186
+- **PSA 9**: 16 sales, newest 2026-12-28 at $60
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Character Super Rare Umbreon V #244
 `umbreon-v-japanese-sword-shield-vmax-climax-244` · checked 2027-01-01 · https://alt.xyz/itm/8dc73bfc-d052-44de-8358-b8d34684b9ae/sold, https://alt.xyz/itm/4962f28c-0f34-4493-92b0-c3ee88683a21/sold
