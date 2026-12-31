@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672754 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672764 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -156318,9 +156318,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-12 at $564
 
 ## 2024 Pokémon Sword and Shield Black Star Promo Holo Premium Collection Sea and Sky Rayquaza #029
-`rayquaza-sword-shield-star-promo-holo-29` · checked 2026-12-28 · https://alt.xyz/itm/d7fa3cc2-ba2a-4396-9429-dc299c5c67d6/sold
+`rayquaza-sword-shield-star-promo-holo-29` · checked 2027-01-01 · https://alt.xyz/itm/d7fa3cc2-ba2a-4396-9429-dc299c5c67d6/sold, https://alt.xyz/itm/f64251e9-5533-45d7-99c2-74014b1ca843/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-24 at $330
+- **PSA 8**: 16 sales, newest 2026-12-30 at $26
 
 ## 2024 Pokémon Sword and Shield Brave Stars Charm Simplified Chinese Pikachu #017
 `pikachu-sword-shield-brave-stars-charm-simplified-chinese-17` · checked 2026-12-28 · https://alt.xyz/itm/17750087-e978-48ff-b689-6428b851b3c1/sold
@@ -159501,9 +159501,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-17 at $250
 
 ## 2026 Pokémon TCG Mega Evolution Ascended Heroes Rayquaza Energy Reverse #153
-`rayquaza-energy-reverse-mega-evolution-ascended-heroes-reverse-holo-153` · checked 2026-12-28 · https://alt.xyz/itm/1ebfe2bc-e926-41ef-b2dd-de3edccbfa42/sold
+`rayquaza-energy-reverse-mega-evolution-ascended-heroes-reverse-holo-153` · checked 2027-01-01 · https://alt.xyz/itm/1ebfe2bc-e926-41ef-b2dd-de3edccbfa42/sold, https://alt.xyz/itm/04754fce-0e2e-4f25-897b-fef8357e2c09/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-23 at $650
+- **PSA 9**: 16 sales, newest 2026-12-30 at $19
 
 ## 2026 Pokémon TCG Mega Evolution Ascended Heroes Spanish Pikachu Ex #277
 `pikachu-ex-mega-evolution-ascended-heroes-spanish-277` · checked 2026-12-27 · https://alt.xyz/itm/91c3a604-157f-482e-89d3-9ba0792cd495/sold
