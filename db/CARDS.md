@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672643 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672653 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149095,9 +149095,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-14 at $71
 
 ## 2021 Pokémon Sword and Shield Fusion Arts Chinese Cantonese Mew Vmax #119
-`mew-vmax-sword-shield-fusion-arts-chinese-cantonese-119` · checked 2026-12-28 · https://alt.xyz/itm/c668ed65-4ffc-459b-a6cf-a9b0af0bb27c/sold
+`mew-vmax-sword-shield-fusion-arts-chinese-cantonese-119` · checked 2027-01-01 · https://alt.xyz/itm/c668ed65-4ffc-459b-a6cf-a9b0af0bb27c/sold, https://alt.xyz/itm/ab766d3b-5946-4b27-b01f-0a7eb8fbd617/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $158
+- **PSA 10**: 3 sales, newest 2026-11-08 at $158
 
 ## 2021 Pokémon Sword and Shield Fusion Arts Japanese Mew V #105
 `mew-v-japanese-sword-shield-fusion-arts-105` · checked 2026-12-28 · https://alt.xyz/itm/cfc8632c-0b21-48f5-a606-56a734810414/sold
@@ -154016,9 +154016,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-26 at $614
 
 ## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Mew Ex #151
-`mew-ex-japanese-scarlet-violet-strength-expansion-pack-151-151` · checked 2026-12-28 · https://alt.xyz/itm/cc3d2fbb-4263-49ca-b8d1-fec786821d5d/sold
+`mew-ex-japanese-scarlet-violet-strength-expansion-pack-151-151` · checked 2027-01-01 · https://alt.xyz/itm/cc3d2fbb-4263-49ca-b8d1-fec786821d5d/sold, https://alt.xyz/itm/6c3aa30e-8789-4a5e-b008-810aa4fa135b/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-28 at $160
+- **PSA 10**: 16 sales, newest 2026-12-30 at $268
 
 ## 2023 Pokémon Scarlet and Violet Strength Expansion Pack 151 Japanese Pikachu #25
 `pikachu-japanese-scarlet-violet-strength-expansion-pack-151-25` · checked 2026-12-28 · https://alt.xyz/itm/1cb04f68-5816-4426-a1d0-7167151e79a0/sold

@@ -15543,3 +15543,5 @@ ninetales-ex-scarlet-violet-151-186 | ONEREAD-DONE | 2027-01-01 | replaced 6 sal
 mew-vmax-scarlet-violet-traditional-chinese-promo-160 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 12 grades
 mew-ex-sr-scarlet-violet-collection-151-simplified-chinese-185 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet 151 Simplified Chinese Special Art Rare Mew Ex #191
 mew-vmax-simplified-chinese-cs4b-c-polychromatic-gathering-162 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/c5e5cfc1-670d-473f-bab7-bcbe950781b8/sold
+mew-vmax-sword-shield-fusion-arts-chinese-cantonese-119 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 7 grades
+mew-ex-japanese-scarlet-violet-strength-expansion-pack-151-151 | ONEREAD-DONE | 2027-01-01 | replaced 7 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 30 grades

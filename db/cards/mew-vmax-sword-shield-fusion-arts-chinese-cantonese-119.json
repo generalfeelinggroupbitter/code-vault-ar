@@ -26,14 +26,51 @@
    "g": "PSA 10",
    "usd": 250,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 195,
+   "v": "Alt-reported Goldin (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/c668ed65-4ffc-459b-a6cf-a9b0af0bb27c/sold"
+  "https://alt.xyz/itm/c668ed65-4ffc-459b-a6cf-a9b0af0bb27c/sold",
+  "https://alt.xyz/itm/ab766d3b-5946-4b27-b01f-0a7eb8fbd617/sold"
  ],
  "note": "Specials sweep: top modern Mew ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   88
+  ],
+  [
+   "PSA 9",
+   4
+  ],
+  [
+   "PSA 8",
+   4
+  ],
+  [
+   "BGS 10",
+   2
+  ],
+  [
+   "BGS 9.5",
+   5
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS Black Label 10",
+   1
+  ]
+ ]
 }
