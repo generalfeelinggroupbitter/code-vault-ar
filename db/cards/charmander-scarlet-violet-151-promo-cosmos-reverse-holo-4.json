@@ -18,6 +18,48 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-29",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-29",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 129,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 168,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-10-13",
    "g": "PSA 10",
    "usd": 230,
@@ -28,14 +70,151 @@
    "g": "PSA 10",
    "usd": 189,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-25",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "PSA 10",
+   "usd": 128,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-09",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-01",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "PSA 10",
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 141,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/eedf17f9-49ff-4cf8-87ce-a781e0c1373d/sold"
+  "https://alt.xyz/itm/eedf17f9-49ff-4cf8-87ce-a781e0c1373d/sold",
+  "https://alt.xyz/itm/646e2867-46d1-4032-b5b3-c8a6f682376d/sold"
  ],
  "note": "Specials sweep: top modern Mew ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2026-12-31",
+ "pop": [
+  [
+   "PSA 10",
+   287
+  ],
+  [
+   "PSA 9",
+   491
+  ],
+  [
+   "PSA 8.5",
+   2
+  ],
+  [
+   "PSA 8",
+   99
+  ],
+  [
+   "PSA 7",
+   12
+  ],
+  [
+   "PSA 6",
+   7
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "BGS 9.5",
+   2
+  ],
+  [
+   "BGS 9",
+   3
+  ],
+  [
+   "CGC 10",
+   1121
+  ],
+  [
+   "CGC 9.5",
+   17
+  ],
+  [
+   "CGC 9",
+   793
+  ],
+  [
+   "CGC 8.5",
+   153
+  ],
+  [
+   "CGC 8",
+   60
+  ],
+  [
+   "CGC 7.5",
+   14
+  ],
+  [
+   "CGC 7",
+   9
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 5.5",
+   7
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   5
+  ],
+  [
+   "CGC Pristine 10",
+   118
+  ]
+ ]
 }

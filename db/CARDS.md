@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672310 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672328 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153753,9 +153753,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 6 sales, newest 2026-12-26 at $24
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Machoke #67
-`machoke-scarlet-violet-151-reverse-holo-67` · checked 2026-12-28 · https://alt.xyz/itm/b44fa8c5-20bb-4337-87a4-7d7e4d219cc2/sold
+`machoke-scarlet-violet-151-reverse-holo-67` · checked 2026-12-31 · https://alt.xyz/itm/b44fa8c5-20bb-4337-87a4-7d7e4d219cc2/sold, https://alt.xyz/itm/4cab1f45-6c3a-4242-89d8-032314700fb1/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $200
+- **CGC 9**: 7 sales, newest 2026-10-13 at $11
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Persian #53
 `persian-scarlet-violet-151-reverse-holo-53` · checked 2026-12-28 · https://alt.xyz/itm/ac5d18c4-c17c-4c51-8509-6c585d4006f9/sold
@@ -155713,9 +155713,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-22 at $225
 
 ## 2024 Pokémon Scarlet and Violet 151 Promo Costco 5 Pack Mini Tins Reverse Cosmos Holo Charmander #004
-`charmander-scarlet-violet-151-promo-cosmos-reverse-holo-4` · checked 2026-12-28 · https://alt.xyz/itm/eedf17f9-49ff-4cf8-87ce-a781e0c1373d/sold
+`charmander-scarlet-violet-151-promo-cosmos-reverse-holo-4` · checked 2026-12-31 · https://alt.xyz/itm/eedf17f9-49ff-4cf8-87ce-a781e0c1373d/sold, https://alt.xyz/itm/646e2867-46d1-4032-b5b3-c8a6f682376d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $230
+- **PSA 10**: 16 sales, newest 2026-12-29 at $250
 
 ## 2024 Pokémon Scarlet and Violet 151 Promo Costco Mini Tin 5 Pack Reverse Cosmos Holo Bulbasaur #001
 `bulbasaur-scarlet-violet-151-promo-cosmos-reverse-holo-1` · checked 2026-12-28 · https://alt.xyz/itm/49a704ae-e215-4a56-ae80-a9d62671be44/sold
