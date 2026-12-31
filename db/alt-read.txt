@@ -15700,3 +15700,18 @@ pikachu-japanese-sword-shield-eevee-heroes-26 | ONEREAD-DONE | 2027-01-01 | repl
 pikachu-v-union-japanese-25th-anniversary-collection-26 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 24 grades
 pikachu-japanese-nintendo-taruka | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 18 grades
 pikachu-zekrom-gx-shining-together-mu-chinese-165 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 13 grades
+umbreon-v-sword-shield-polychromatic-gathering-friends-simplified-chinese-152 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/1626c740-91b5-4fed-a4ea-af6e8a97b50a/sold
+umbreon-ex-japanese-mf-30th-celebration-premium-deck-set-espeon-44 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Card Game Mega 30th Celebration Premium Deck Set Espeon & Umbreon Japanese Umbreon Ex Full Art Stamp Th #44
+marshtomp-center-pikachu-award-delivery-sticker-holo | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-m6a-30th-celebration-24 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Japanese M6a-30th Celebration Pikachu Rare Pikachu #40
+lucario-center-pikachu-award-delivery-sticker-holo | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+mew-sword-shield-pikachu-legendary-celebration-gift-box-simplified-chinese-25 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-m6a-30th-celebration-41 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Japanese M6a-30th Celebration Pikachu Rare Pikachu #44
+pikachu-japanese-scarlet-violet-high-class-pack-shiny-treasure-ex-55 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet High Class Pack Shiny Treasure Ex Japanese Reverse Holo Artazon #185 / 2023 Pokemon Scarlet and Violet High Class Pack Shiny Treasure Ex Japanese Special Art Rare Mew Ex #347 / 2023 Pokemon Scarlet and Violet High Class Pack Shiny Treasure Ex Japanese Shiny Super Rare Mew Ex #327
+pikachu-star-scarlet-violet-svp-de-german-promo-holo-27 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-ex-german-30c-de-30th-celebration-149 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon German 30c De-30th Celebration Special Illustration Rare Pikachu Ex #150
+pikachu-japanese-m6a-30th-celebration-26 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Japanese M6a-30th Celebration Pikachu Rare Pikachu #42
+pikachu-ex-simplified-chinese-30th-c-celebration-126 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/dd2e8611-c99a-42c6-8bd1-1beff81d3cc4/sold
+pikachu-ex-ur-scarlet-violet-surging-sparks-german-219 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Surging Sparks Hyper Rare Pikachu Ex #247 / 2024 Pokemon Scarlet and Violet Surging Sparks Ultra Rare Pikachu Ex #219 / 2024 Pokemon Scarlet and Violet Surging Sparks Ultra Rare Pikachu Ex #219
+pikachu-japanese-scarlet-violet-strength-expansion-pack-151-25 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Strength Expansion Pack 151 Japanese Reverse Holo Pikachu #25
+pikachu-indonesian-s-promo-353 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/34b338d5-7562-49fc-88d0-db36044dbdc0/sold
