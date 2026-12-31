@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673177 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673181 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148893,9 +148893,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-09 at $60
 
 ## 2021 Pokémon Sword and Shield Black Star Promo Evolving Skies Three Pack Blisters Holo Umbreon #129
-`umbreon-sword-shield-star-evolving-skies-promo-holo-129` · checked 2026-12-28 · https://alt.xyz/itm/c4a01b34-f0e4-4328-8af0-07cfe86ebad0/sold
+`umbreon-sword-shield-star-evolving-skies-promo-holo-129` · checked 2027-01-01 · https://alt.xyz/itm/c4a01b34-f0e4-4328-8af0-07cfe86ebad0/sold, https://alt.xyz/itm/f3370903-dbe2-4912-8922-036a325e7dad/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $710
+- **PSA 9**: 16 sales, newest 2026-12-30 at $45
 
 ## 2021 Pokémon Sword and Shield Black Star Promo Fusion Strike Prerelease Holo Pyukumuku #SWSH169
 `pyukumuku-sword-shield-star-promo-prerelease-holo-swsh169` · checked 2026-12-27 · https://alt.xyz/itm/155d6872-e199-47d2-8de9-c357009550a6/sold
@@ -150775,9 +150775,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-05 at $2,500
 
 ## 2022 Pokémon Play! Pokémon Prize Pack 1 Umbreon Vmax #095
-`umbreon-vmax-play-95` · checked 2026-12-28 · https://alt.xyz/itm/293602c7-021e-4f38-a37f-f7bb55d8c3dd/sold
+`umbreon-vmax-play-95` · checked 2027-01-01 · https://alt.xyz/itm/293602c7-021e-4f38-a37f-f7bb55d8c3dd/sold, https://alt.xyz/itm/418a745d-9a8d-4045-a4ca-1762083f4af0/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-06 at $608
+- **PSA 8**: 9 sales, newest 2026-10-04 at $490
 
 ## 2022 Pokémon Scarlet and Violet Black Star Promo Japanese Video Game Early Purchase Bonus Pikachu #001SVP
 `pikachu-japanese-scarlet-violet-star-promo-1` · checked 2026-12-27 · https://alt.xyz/itm/cb61994f-55ed-46ba-8eef-8e1d8467c774/sold
