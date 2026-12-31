@@ -15663,3 +15663,16 @@ flying-pikachu-japanese-okica-transport-cards-2021 | ONEREAD-DONE | 2027-01-01 |
 pikachu-ex-simplified-chinese-30th-c-celebration-127 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 8 grades
 pikachu-ex-japanese-scarlet-violet-starter-set-1 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades
 pikachu-japanese-old-maid-super-high-tension | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 20 grades
+espeon-lunatone-solrock-umbreon-astronomical-observatory-hologram-postcards | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+umbreon-vmax-sword-shield-evolving-skies-214 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/bf089248-9094-4258-b1d5-ff81e8ac6eae/sold
+umbreon-ex-prismatic-evolutions-play-prize-pack-series-7-60 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/219679bc-56eb-44dc-9706-f843b1d95c96/sold
+umbreon-vmax-sword-shield-enhanced-expansion-pack-eevee-heroes-korean-holo-95 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2022 Pokemon Sword and Shield High Class Pack Vstar Universe Japanese Special Art Rare Charizard V #211
+umbreon-ex-prismatic-evolutions-pre-de-german-holo-161 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon German Pre De-Prismatic Evolutions Umbreon Ex #060
+umbreon-v-sword-shield-evolving-skies-188 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/d02de9ae-4511-457c-8593-f45535823b71/sold
+umbreon-scarlet-violet-prismatic-evolutions-reverse-holo-59 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Prismatic Evolutions Master Ball Reverse Holo Umbreon #59
+umbreon-ex-sir-scarlet-violet-prismatic-evolutions-portuguese-161 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Umbreon Ex #176
+umbreon-vmax-sword-shield-evolving-skies-spanish-215 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+umbreon-scarlet-violet-prismatic-evolutions-promo-59 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Prismatic Evolutions Holo Umbreon #059
+pikachu-sword-shield-brave-stars-charm-simplified-chinese-17 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-v-union-25th-anniversary-collection-s8a-f-chinese-27 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon 25th Anniversary Collection Japanese Pikachu V-Union #28
+pikachu-v-union-25th-anniversary-collection-s8a-f-chinese-28 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon 25th Anniversary Collection Japanese Pikachu V-Union #28
