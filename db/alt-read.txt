@@ -15539,3 +15539,5 @@ omanyte-scarlet-violet-151-180 | ONEREAD-DONE | 2027-01-01 | replaced 7 sales (l
 tangela-scarlet-violet-151-178 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
 venusaur-ex-scarlet-violet-151-182 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 24 grades
 mr-mime-scarlet-violet-151-179 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 27 grades
+ninetales-ex-scarlet-violet-151-186 | ONEREAD-DONE | 2027-01-01 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 30 grades
+mew-vmax-scarlet-violet-traditional-chinese-promo-160 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 12 grades

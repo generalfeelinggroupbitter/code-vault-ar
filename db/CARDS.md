@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672630 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672643 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -152922,10 +152922,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 16 sales, newest 2026-12-30 at $40
 
 ## 2023 Pokémon Mew Ultra Rare Ninetales Ex #186
-`ninetales-ex-scarlet-violet-151-186` · checked 2026-12-28 · https://alt.xyz/itm/9f9be23d-baea-4995-b0d2-3bd87c85dd73/sold
+`ninetales-ex-scarlet-violet-151-186` · checked 2027-01-01 · https://alt.xyz/itm/9f9be23d-baea-4995-b0d2-3bd87c85dd73/sold, https://alt.xyz/itm/ea48602f-f8e3-407a-88e4-07354eeffe7f/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $135
-- **CGC 10**: 1 sale, newest 2026-12-08 at $134
+- **PSA 10**: 16 sales, newest 2026-12-30 at $110
 
 ## 2023 Pokémon Mew Zapdos Ex Box Electabuzz #125
 `electabuzz-scarlet-violet-151-125` · checked 2026-12-31 · https://alt.xyz/itm/14c80406-f5ff-452f-922e-e1924d4e4a61/sold, https://alt.xyz/itm/fe5bddfa-7e7d-4098-98ba-5de6e72c12f5/sold
@@ -155913,9 +155912,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $72
 
 ## 2024 Pokémon Scarlet and Violet Promo Traditional Chinese 5th Anniversary Premium Set Mew Vmax #160
-`mew-vmax-scarlet-violet-traditional-chinese-promo-160` · checked 2026-12-28 · https://alt.xyz/itm/a8c0947a-3c1f-4730-8e08-a641e465e58c/sold
+`mew-vmax-scarlet-violet-traditional-chinese-promo-160` · checked 2027-01-01 · https://alt.xyz/itm/a8c0947a-3c1f-4730-8e08-a641e465e58c/sold, https://alt.xyz/itm/f33bf008-171e-4dc4-8e30-a35e045918a1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $166
+- **PSA 8**: 5 sales, newest 2026-12-26 at $14
 
 ## 2024 Pokémon Scarlet and Violet Promo Traditional Chinese Stamp Hong Kong Pizza Hut X Pokémon Collaboration Pikachu #172SVP
 `pikachu-scarlet-violet-traditional-chinese-promo-172` · checked 2026-12-27 · https://alt.xyz/itm/3d783185-898b-4a86-9bab-db75365ed6f1/sold
