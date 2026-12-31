@@ -13,24 +13,65 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-04",
-   "g": "CGC 10",
-   "usd": 51,
+   "d": "2026-11-01",
+   "g": "CGC Pristine 10",
+   "usd": 138,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC Pristine 10",
+   "usd": 213,
    "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-25",
-   "g": "CGC 10",
-   "usd": 85,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+   "g": "CGC Pristine 10",
+   "usd": 156,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC Pristine 10",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC Pristine 10",
+   "usd": 101,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/0c1a470c-2f7f-4813-9c39-953cffbc5d8f/sold"
+  "https://alt.xyz/itm/0c1a470c-2f7f-4813-9c39-953cffbc5d8f/sold",
+  "https://alt.xyz/itm/b6c5b324-0e0e-467c-9eaf-d9c04e97874e/sold"
  ],
  "note": "Specials sweep: top modern Pikachu ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "CGC 10",
+   12
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   4
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   9
+  ]
+ ]
 }

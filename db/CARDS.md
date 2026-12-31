@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673243 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673247 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147194,9 +147194,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-04 at $300
 
 ## 2021 Okica Transport Cards (2021) - Japanese Pokémon Air Adventure Flying Pikachu
-`flying-pikachu-japanese-okica-transport-cards-2021` · checked 2026-12-28 · https://alt.xyz/itm/0c1a470c-2f7f-4813-9c39-953cffbc5d8f/sold
+`flying-pikachu-japanese-okica-transport-cards-2021` · checked 2027-01-01 · https://alt.xyz/itm/0c1a470c-2f7f-4813-9c39-953cffbc5d8f/sold, https://alt.xyz/itm/b6c5b324-0e0e-467c-9eaf-d9c04e97874e/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-04 at $51
+- **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $138
 
 ## 2021 Pokémon 25th Anniversary Classic Collection Chinese Anniversary Events Holo Birthday Pikachu #007
 `birthday-pikachu-25th-anniversary-classic-collection-chinese-holo-7` · checked 2026-12-27 · https://alt.xyz/itm/607355d0-b1b9-4b09-b07d-9a5857058066/sold
@@ -159428,10 +159428,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-19 at $63
 
 ## 2026 Pokémon Simplified Chinese 30th C-30th Celebration Special Art Rare Pikachu Ex #127
-`pikachu-ex-simplified-chinese-30th-c-celebration-127` · checked 2026-12-28 · https://alt.xyz/itm/8f1f38e7-072b-4031-85f4-784d7df2ffa7/sold
+`pikachu-ex-simplified-chinese-30th-c-celebration-127` · checked 2027-01-01 · https://alt.xyz/itm/8f1f38e7-072b-4031-85f4-784d7df2ffa7/sold, https://alt.xyz/itm/8450ce39-0ca8-405a-b46b-c61a83eb0ac2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-24 at $77
-- **CGC 10**: 1 sale, newest 2026-10-26 at $51
+- **PSA 10**: 4 sales, newest 2026-12-29 at $62
 
 ## 2026 Pokémon Simplified Chinese 30th-P Promo Collector's Display Gift Box Umbreon Ex #29
 `umbreon-ex-simplified-chinese-30th-p-promo-29` · checked 2027-01-01 · https://alt.xyz/itm/cda44eb1-0159-4873-9d0a-e60c65347e14/sold, https://alt.xyz/itm/c23dc7a7-8a0a-4803-9a5c-0959568537a2/sold
