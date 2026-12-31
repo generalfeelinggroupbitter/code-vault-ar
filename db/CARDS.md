@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672463 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672488 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153965,11 +153965,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-16 at $239
 
 ## 2023 Pokémon Scarlet and Violet Mew 151 Ultra Premium Collection Mew Ex #205
-`mew-ex-scarlet-violet-151-205` · checked 2026-12-28 · https://alt.xyz/itm/fe4a3f8b-b63c-45d0-90ea-dd53d5f0f9d8/sold
+`mew-ex-scarlet-violet-151-205` · checked 2026-12-31 · https://alt.xyz/itm/fe4a3f8b-b63c-45d0-90ea-dd53d5f0f9d8/sold, https://alt.xyz/itm/e19dbae3-82fb-4ddb-92ec-aea6bb7781fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $360
-- **CGC 10**: 1 sale, newest 2026-10-08 at $96
-- **BGS 9.5**: 1 sale, newest 2026-11-05 at $101
+- **PSA 9**: 16 sales, newest 2026-12-30 at $50
 
 ## 2023 Pokémon Scarlet and Violet Mew 151 Ultra Rare Venusaur Ex #182
 `venusaur-ex-scarlet-violet-151-182` · checked 2026-12-28 · https://alt.xyz/itm/d83f2b27-098a-4f18-a989-632bef0d12dd/sold
@@ -154199,9 +154197,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-07 at $184
 
 ## 2023 Pokémon Sword and Shield Crown Zenith Holo Mew V #060
-`mew-v-sword-shield-crown-zenith-holo-60` · checked 2026-12-28 · https://alt.xyz/itm/4d96d18b-c3fc-47fc-816f-959c99e030f8/sold
+`mew-v-sword-shield-crown-zenith-holo-60` · checked 2026-12-31 · https://alt.xyz/itm/4d96d18b-c3fc-47fc-816f-959c99e030f8/sold, https://alt.xyz/itm/3de69c80-a53a-4071-869a-60fcc2b74aed/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-21 at $399
+- **CGC 10**: 16 sales, newest 2026-12-30 at $26
 
 ## 2023 Pokémon Sword and Shield Crown Zenith Radiant Charizard #020
 `radiant-charizard-sword-shield-crown-zenith-20` · checked 2026-12-27 · https://alt.xyz/itm/30c68644-a092-45a7-a138-e3bcea6c8305/sold

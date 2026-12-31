@@ -15503,3 +15503,5 @@ mew-ex-japanese-mega-30th-celebration-enhanced-expansion-129 | ONEREAD-DONE | 20
 mew-japanese-25th-anniversary-collection-30 | ONEREAD-DONE | 2026-12-31 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 28 grades
 mew-ex-japanese-card-game-mega-30th-celebration-enhanced-expansion-135 | ONEREAD-DONE | 2026-12-31 | replaced 7 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
 squirtle-scarlet-violet-151-promo-7 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades
+mew-ex-scarlet-violet-151-205 | ONEREAD-DONE | 2026-12-31 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+mew-v-sword-shield-crown-zenith-holo-60 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
