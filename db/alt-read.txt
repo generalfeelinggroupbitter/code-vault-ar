@@ -15657,3 +15657,5 @@ umbreon-japanese-25th-anniversary-promo-gold-12 | ONEREAD-DONE | 2027-01-01 | re
 umbreon-japanese-scarlet-violet-promo-67 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 28 grades
 umbreon-vmax-sword-shield-evolving-skies-italian-215 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 23 grades
 umbreon-vmax-polychromatic-gathering-simplified-chinese-173 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 17 grades
+pikachu-ex-japanese-30th-celebration-holo-47 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
+flying-pikachu-v-25th-anniversary-collection-chinese-23 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 4 grades

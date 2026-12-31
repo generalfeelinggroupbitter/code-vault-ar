@@ -16,24 +16,49 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-21",
-   "g": "PSA 10",
-   "usd": 105,
+   "d": "2026-12-10",
+   "g": "PSA 9",
+   "usd": 16,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-08",
-   "g": "PSA 10",
-   "usd": 53,
-   "v": "Alt-reported Alt (auction)"
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 15,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/00320e4f-302a-474a-b532-aea92c2f7f65/sold"
+  "https://alt.xyz/itm/00320e4f-302a-474a-b532-aea92c2f7f65/sold",
+  "https://alt.xyz/itm/9a58977c-4252-4628-ad05-c7bd8c113357/sold"
  ],
  "note": "Specials sweep: top modern Pikachu ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   74
+  ],
+  [
+   "PSA 9",
+   15
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "BGS 9",
+   3
+  ]
+ ]
 }
