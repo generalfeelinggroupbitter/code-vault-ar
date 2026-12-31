@@ -16,6 +16,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-30",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "PSA 10",
+   "usd": 124,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-26",
    "g": "PSA 10",
    "usd": 133,
@@ -25,6 +37,12 @@
    "d": "2026-12-18",
    "g": "PSA 10",
    "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 101,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -38,8 +56,39 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/036a55a8-d733-4dee-8554-60ab0dec509d/sold"
+  "https://alt.xyz/itm/036a55a8-d733-4dee-8554-60ab0dec509d/sold",
+  "https://alt.xyz/itm/9b338b33-4693-4a23-81d7-67bd5139d342/sold"
  ],
  "note": "Specials sweep: top modern Rayquaza ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   23
+  ],
+  [
+   "PSA 9",
+   8
+  ],
+  [
+   "PSA 8",
+   1
+  ],
+  [
+   "CGC 10",
+   12
+  ],
+  [
+   "CGC 9",
+   5
+  ],
+  [
+   "CGC 8.5",
+   4
+  ],
+  [
+   "CGC Pristine 10",
+   15
+  ]
+ ]
 }

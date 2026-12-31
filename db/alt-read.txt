@@ -15561,3 +15561,5 @@ rayquaza-vmax-japanese-charizard-vstar-vs-special-deck-set-holo-16 | ONEREAD-DON
 rayquaza-vmax-japanese-sword-shield-blue-sky-stream-82 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
 m-rayquaza-ex-japanese-card-pack-25th-anniversary-promo-24 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
 rayquaza-vmax-sword-shield-crown-zenith-102 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 30 grades
+rayquaza-vmax-sword-shield-crown-zenith-101 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 26 grades
+mega-rayquaza-ex-dlr-en-delta-reign-84 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 7 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672725 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672728 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -154205,9 +154205,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-26 at $250
 
 ## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza Vmax #101
-`rayquaza-vmax-sword-shield-crown-zenith-101` · checked 2026-12-28 · https://alt.xyz/itm/2392338f-e207-4e33-bbb1-5d5edfbf7516/sold
+`rayquaza-vmax-sword-shield-crown-zenith-101` · checked 2027-01-01 · https://alt.xyz/itm/2392338f-e207-4e33-bbb1-5d5edfbf7516/sold, https://alt.xyz/itm/7fac4fba-c205-4b07-8246-573002f82b13/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-26 at $124
+- **CGC 10**: 16 sales, newest 2026-12-28 at $30
 
 ## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza Vmax #102
 `rayquaza-vmax-sword-shield-crown-zenith-102` · checked 2027-01-01 · https://alt.xyz/itm/5f3991d7-a9e7-4c81-b8f0-60bd3102915f/sold, https://alt.xyz/itm/ee989651-3574-4c5b-9d9f-5a0344285bc3/sold
@@ -159140,9 +159140,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-12-06 at $400
 
 ## 2026 Pokémon Dlr En-Delta Reign Mega Rayquaza Ex #84
-`mega-rayquaza-ex-dlr-en-delta-reign-84` · checked 2026-12-28 · https://alt.xyz/itm/036a55a8-d733-4dee-8554-60ab0dec509d/sold
+`mega-rayquaza-ex-dlr-en-delta-reign-84` · checked 2027-01-01 · https://alt.xyz/itm/036a55a8-d733-4dee-8554-60ab0dec509d/sold, https://alt.xyz/itm/9b338b33-4693-4a23-81d7-67bd5139d342/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-26 at $133
+- **PSA 10**: 6 sales, newest 2026-12-30 at $125
 
 ## 2026 Pokémon Feat. Hatsune Miku Voltage Live! Goods Sticker Set S/V Miku/Pikachu/Meloetta
 `miku-pikachu-meloetta-feat-hatsune-voltage-live-goods-sticker-set` · checked 2026-12-28 · https://alt.xyz/itm/7338ffc9-f74d-4206-ae39-9c2b0205b0c8/sold, https://alt.xyz/itm/44095d2a-45e1-4d10-99a2-2b83f2a71d76/sold
