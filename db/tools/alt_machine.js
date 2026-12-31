@@ -115,6 +115,11 @@
   // so night shifts saw "nothing" for cards that are on Alt (Raikou Neo Revelation and more).
   const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("a[href*='/itm/'][href$='/sold']")) { const href = img.getAttribute("href");
       const fk = Object.keys(img).find((k) => k.startsWith("__reactFiber")); let f = fk && img[fk], nm = "";
+      // 31 Dec 2026: Alt changed its search results (~29 Dec). The hit's "name" is now the SELLER'S listing title (e.g. "1999 POKEMON GAME
+      // 1ST EDITION-SHADOWLESS #8 MACHAMP-HOLO PSA 7"), so no card matched and every shift failed. Alt's own card name is now built from
+      // the result's attributes: yearBrand + variety + subjectCardNumber ("1999 Pokemon Base Set" "Shadowless 1st Edition Holo" "Machamp #8").
+      for (let i = 0; f && i < 25 && !nm; i++, f = f.return) { const a = (f.memoizedProps || {}).attributes; if (a && typeof a === "object" && typeof a.yearBrand === "string" && typeof a.subjectCardNumber === "string" && /#/.test(a.subjectCardNumber)) nm = [a.yearBrand, a.variety, a.subjectCardNumber].filter(Boolean).join(" ").replace(/\s+/g, " ").trim(); }
+      f = fk && img[fk];
       for (let i = 0; f && i < 25 && !nm; i++, f = f.return) { const p = f.memoizedProps || {}; for (const v of Object.values(p)) { if (v && typeof v === "object" && typeof v.name === "string" && (/#/.test(v.name) || /^(19|20)\d\d /.test(v.name))) { nm = v.name; break; } } }
       if (!hits.has(href) || (!hits.get(href)[1] && nm)) hits.set(href, ["https://alt.xyz" + href, nm || ""]); } return [...hits.values()]; };
   const read = (doc) => { const out = new Map(), pop = new Map();
