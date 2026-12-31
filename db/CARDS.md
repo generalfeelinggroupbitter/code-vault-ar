@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672728 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672756 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146787,10 +146787,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-05 at $520
 
 ## 2020 Pokémon Sword and Shield Black Star Promo Cosmos Holo Rayquaza #029
-`rayquaza-sword-shield-star-promo-cosmos-holo-29` · checked 2026-12-28 · https://alt.xyz/itm/3d456404-22b1-4ce8-8652-f48b87603475/sold
+`rayquaza-sword-shield-star-promo-cosmos-holo-29` · checked 2027-01-01 · https://alt.xyz/itm/3d456404-22b1-4ce8-8652-f48b87603475/sold, https://alt.xyz/itm/f64251e9-5533-45d7-99c2-74014b1ca843/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-08 at $110
-- **BGS 9.5**: 1 sale, newest 2026-10-21 at $130
+- **PSA 8**: 16 sales, newest 2026-12-30 at $26
 
 ## 2020 Pokémon Sword and Shield Black Star Promo Figure Collection Pikachu #020
 `pikachu-sword-shield-star-promo-20` · checked 2026-12-27 · https://alt.xyz/itm/c6dfb119-7623-4eb8-85a3-75c98305f0ef/sold
@@ -151324,9 +151323,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $95
 
 ## 2023 Golden Energy S. Chinese Rayquaza Gx #53
-`rayquaza-gx-golden-energy-chinese-53` · checked 2026-12-28 · https://alt.xyz/itm/ea5a40b1-cbf7-46e3-991c-b2c7eb8f9e5f/sold
+`rayquaza-gx-golden-energy-chinese-53` · checked 2027-01-01 · https://alt.xyz/itm/ea5a40b1-cbf7-46e3-991c-b2c7eb8f9e5f/sold, https://alt.xyz/itm/7699bd0d-2622-4602-9e50-4c96503e8371/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $127
+- **PSA 10**: 16 sales, newest 2026-10-24 at $127
 
 ## 2023 Lotte Pokémon Japanese Horizons Wafer Stickers Series 2 Umbreon #18
 `umbreon-japanese-lotte-horizons-wafer-stickers-series-2-18` · checked 2026-12-28 · https://alt.xyz/itm/41c0d81a-02db-4de6-b8c2-0d1782fb28b4/sold
