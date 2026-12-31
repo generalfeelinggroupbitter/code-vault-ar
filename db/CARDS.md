@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672330 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672343 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147423,9 +147423,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2026-10-06 at $250
 
 ## 2021 Pokémon Celebrations Classic Collection Ex Legend Maker Holo Mew Ex #88
-`mew-ex-celebrations-classic-collection-legend-maker-holo-88` · checked 2026-12-28 · https://alt.xyz/itm/9ba52101-aae4-4c6b-abc7-fa6ec39cef57/sold
+`mew-ex-celebrations-classic-collection-legend-maker-holo-88` · checked 2026-12-31 · https://alt.xyz/itm/9ba52101-aae4-4c6b-abc7-fa6ec39cef57/sold, https://alt.xyz/itm/d49d6d9f-b98a-4696-8a0a-b863ab2d2d73/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $250
+- **PSA 10**: 16 sales, newest 2026-12-29 at $90
 
 ## 2021 Pokémon Celebrations Classic Collection German Gold Star Nachtara #17
 `nachtara-celebrations-classic-collection-german-gold-17` · checked 2026-12-28 · https://alt.xyz/itm/4e1a47c8-a720-4c24-be16-5e6a6f4a5e30/sold
@@ -153757,9 +153757,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 7 sales, newest 2026-10-13 at $11
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Persian #53
-`persian-scarlet-violet-151-reverse-holo-53` · checked 2026-12-28 · https://alt.xyz/itm/ac5d18c4-c17c-4c51-8509-6c585d4006f9/sold
+`persian-scarlet-violet-151-reverse-holo-53` · checked 2026-12-31 · https://alt.xyz/itm/ac5d18c4-c17c-4c51-8509-6c585d4006f9/sold, https://alt.xyz/itm/7fefe6d4-5a40-46d2-ace4-de99fc03a396/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $200
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $7
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Wartortle #8
 `wartortle-scarlet-violet-151-reverse-holo-8` · checked 2026-12-31 · https://alt.xyz/itm/cd2bc1d7-98de-429d-9f40-3c01544f4fef/sold, https://alt.xyz/itm/291cb5c5-3df3-46ab-852d-955d61b46d0e/sold
