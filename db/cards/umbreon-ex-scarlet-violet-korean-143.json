@@ -16,24 +16,187 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 64,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-21",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 45,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-23",
    "g": "PSA 10",
    "usd": 86,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-10-31",
-   "g": "PSA 9",
-   "usd": 90,
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 49,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 42,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 60,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 48,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/f086a8f6-b9d1-474d-977b-768f7ed22294/sold"
+  "https://alt.xyz/itm/f086a8f6-b9d1-474d-977b-768f7ed22294/sold",
+  "https://alt.xyz/itm/e0adbb55-ca68-4679-8867-ca1c21fb37be/sold"
  ],
  "note": "Specials sweep: top modern Umbreon ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   1090
+  ],
+  [
+   "PSA 9",
+   108
+  ],
+  [
+   "PSA 8",
+   39
+  ],
+  [
+   "PSA 7",
+   9
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "CGC 10",
+   46
+  ],
+  [
+   "CGC 9.5",
+   4
+  ],
+  [
+   "CGC 9",
+   20
+  ],
+  [
+   "CGC 8.5",
+   3
+  ],
+  [
+   "CGC 8",
+   3
+  ],
+  [
+   "CGC 7.5",
+   1
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   11
+  ]
+ ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672910 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672936 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -155955,10 +155955,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-12-17 at $190
 
 ## 2024 Pokémon Scarlet and Violet Terastal Festival Ex Japanese Umbreon Ex #093
-`umbreon-ex-japanese-scarlet-violet-terastal-festival-93` · checked 2026-12-28 · https://alt.xyz/itm/90302a4c-ca15-4348-84de-f19fd31a55a3/sold
+`umbreon-ex-japanese-scarlet-violet-terastal-festival-93` · checked 2027-01-01 · https://alt.xyz/itm/90302a4c-ca15-4348-84de-f19fd31a55a3/sold, https://alt.xyz/itm/66dcbc27-e2de-44a9-b908-abe15b6322fe/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-11 at $81
-- **BGS 10**: 1 sale, newest 2026-10-08 at $100
+- **CGC 10**: 16 sales, newest 2026-12-29 at $16
 
 ## 2024 Pokémon Shrouded Fable Cassiopeia #94 Special Illustration Rare
 `cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-16 · https://alt.xyz/itm/499e4aee-5c77-4088-91dc-c8ab9679ddd7/sold
@@ -158627,10 +158626,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-28 at $60
 
 ## 2025 Pokémon Scarlet and Violet Korean Playmat Set Umbreon Ex #143/SV-P
-`umbreon-ex-scarlet-violet-korean-143` · checked 2026-12-28 · https://alt.xyz/itm/f086a8f6-b9d1-474d-977b-768f7ed22294/sold
+`umbreon-ex-scarlet-violet-korean-143` · checked 2027-01-01 · https://alt.xyz/itm/f086a8f6-b9d1-474d-977b-768f7ed22294/sold, https://alt.xyz/itm/e0adbb55-ca68-4679-8867-ca1c21fb37be/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $86
-- **PSA 9**: 1 sale, newest 2026-10-31 at $90
+- **PSA 10**: 16 sales, newest 2026-12-21 at $64
 
 ## 2025 Pokémon Scarlet and Violet Mew 151 Simplified Chinese Ultra Rare Mew Ex #192
 `mew-ex-scarlet-violet-151-simplified-chinese-192` · checked 2026-12-28 · https://alt.xyz/itm/6731a864-e9dd-4908-b612-53e7d26718a2/sold
