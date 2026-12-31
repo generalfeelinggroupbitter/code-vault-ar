@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673835 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673862 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151104,9 +151104,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $336
 
 ## 2022 Pokémon Sword and Shield Paradigm Trigger Japanese Pikachu #24
-`pikachu-japanese-sword-shield-paradigm-trigger-24` · checked 2026-12-28 · https://alt.xyz/itm/f4eb5e0a-852e-4181-8302-fc63f5ce9df5/sold
+`pikachu-japanese-sword-shield-paradigm-trigger-24` · checked 2027-01-01 · https://alt.xyz/itm/f4eb5e0a-852e-4181-8302-fc63f5ce9df5/sold, https://alt.xyz/itm/18ecd42d-66db-4275-98f5-aa5668243bb4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $75
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $18
 
 ## 2022 Pokémon Sword and Shield Promo Indonesian Celebration Fanfare #374
 `celebration-fanfare-sword-shield-indonesian-promo-374` · checked 2027-01-01 · https://alt.xyz/itm/2fc20ed7-7337-450d-99e5-caca4aba9062/sold, https://alt.xyz/itm/6349b73f-9aad-458e-83d2-a0f2d016831e/sold
@@ -158651,9 +158651,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-12-12 at $1,400
 
 ## 2025 Pokémon Scarlet and Violet Promo Japanese Gym Event Participation Pikachu #291
-`pikachu-japanese-scarlet-violet-promo-291` · checked 2026-12-28 · https://alt.xyz/itm/9042d25c-3e72-4bda-a85c-8ed0ad9c3246/sold
+`pikachu-japanese-scarlet-violet-promo-291` · checked 2027-01-01 · https://alt.xyz/itm/9042d25c-3e72-4bda-a85c-8ed0ad9c3246/sold, https://alt.xyz/itm/80176e9c-7d9c-4586-bc78-c7d01e1a8513/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-24 at $79
+- **CGC 10**: 16 sales, newest 2026-12-27 at $14
 
 ## 2025 Pokémon Scarlet and Violet Promo Japanese Illustration Contest '24 Pikachu #242
 `pikachu-japanese-scarlet-violet-promo-242` · checked 2026-12-28 · https://alt.xyz/itm/872e8879-605d-4468-a44b-8909d71e7b9c/sold

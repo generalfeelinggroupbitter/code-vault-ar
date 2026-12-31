@@ -14,24 +14,203 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-11",
-   "g": "PSA 10",
-   "usd": 75,
+   "d": "2026-12-13",
+   "g": "CGC Pristine 10",
+   "usd": 18,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "CGC Pristine 10",
+   "usd": 15,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-12-05",
-   "g": "PSA 10",
-   "usd": 76,
+   "d": "2026-10-25",
+   "g": "CGC Pristine 10",
+   "usd": 26,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC Pristine 10",
+   "usd": 22,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC Pristine 10",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC Pristine 10",
+   "usd": 18,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "CGC Pristine 10",
+   "usd": 24,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "CGC Pristine 10",
+   "usd": 38,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "CGC Pristine 10",
+   "usd": 30,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "CGC Pristine 10",
+   "usd": 31,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC Pristine 10",
+   "usd": 29,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC Pristine 10",
+   "usd": 22,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "CGC Pristine 10",
+   "usd": 31,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC Pristine 10",
+   "usd": 32,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC Pristine 10",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "CGC Pristine 10",
+   "usd": 40,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/f4eb5e0a-852e-4181-8302-fc63f5ce9df5/sold"
+  "https://alt.xyz/itm/f4eb5e0a-852e-4181-8302-fc63f5ce9df5/sold",
+  "https://alt.xyz/itm/18ecd42d-66db-4275-98f5-aa5668243bb4/sold"
  ],
  "note": "Specials sweep: top modern Pikachu ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   3659
+  ],
+  [
+   "PSA 9",
+   431
+  ],
+  [
+   "PSA 8",
+   90
+  ],
+  [
+   "PSA 7",
+   20
+  ],
+  [
+   "PSA 6",
+   16
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "BGS 10",
+   5
+  ],
+  [
+   "BGS 9.5",
+   34
+  ],
+  [
+   "BGS 9",
+   17
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS Black Label 10",
+   2
+  ],
+  [
+   "CGC 10",
+   908
+  ],
+  [
+   "CGC 9.5",
+   105
+  ],
+  [
+   "CGC 9",
+   394
+  ],
+  [
+   "CGC 8.5",
+   165
+  ],
+  [
+   "CGC 8",
+   65
+  ],
+  [
+   "CGC 7.5",
+   14
+  ],
+  [
+   "CGC 7",
+   7
+  ],
+  [
+   "CGC 6.5",
+   9
+  ],
+  [
+   "CGC 6",
+   3
+  ],
+  [
+   "CGC Pristine 10",
+   822
+  ],
+  [
+   "CGC Authentic",
+   2
+  ]
+ ]
 }
