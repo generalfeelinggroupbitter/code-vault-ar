@@ -15651,3 +15651,5 @@ umbreon-ex-mega-evolution-star-ultra-premium-collection-night-promo-110 | ONEREA
 umbreon-ex-prismatic-evolutions-pre-es-spanish-holo-161 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 9 grades
 umbreon-sword-shield-star-evolving-skies-promo-holo-129 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades
 umbreon-vmax-play-95 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 15 grades
+darkrai-umbreon-gx-star-promo-sm241 | ONEREAD-DONE | 2027-01-01 | replaced 20 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 36 grades
+umbreon-ex-scarlet-violet-terastal-festival-high-class-expansion-indonesian-217 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673181 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673190 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146739,11 +146739,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-08 at $255
 
 ## 2020 Pokémon Sun and Moon Black Star Promo Tag Team Powers Collection Darkrai/Umbreon Gx #SM241
-`darkrai-umbreon-gx-star-promo-sm241` · checked 2026-12-28 · https://alt.xyz/itm/abaeb00b-aec7-47df-be4b-23f44fdf246e/sold
+`darkrai-umbreon-gx-star-promo-sm241` · checked 2027-01-01 · https://alt.xyz/itm/abaeb00b-aec7-47df-be4b-23f44fdf246e/sold, https://alt.xyz/itm/b468fc51-b911-4965-b76c-d31bc5f5adc4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-24 at $4,250
-- **CGC 10**: 1 sale, newest 2026-11-27 at $2,499
-- **BGS 9.5**: 3 sales, newest 2026-11-16 at $1,725
+- **PSA 8**: 16 sales, newest 2026-12-31 at $170
 
 ## 2020 Pokémon Sun and Moon Double Burst Set A Cantonese Pikachu/Zekrom Gx #194
 `pikachu-zekrom-gx-double-burst-set-a-cantonese-194` · checked 2026-12-27 · https://alt.xyz/itm/4bbbb1a0-3ece-4fbf-9995-66d4d05029c2/sold
@@ -155940,10 +155938,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-11 at $187
 
 ## 2024 Pokémon Scarlet and Violet Terastal Festival Ex High Class Expansion Indonesian Special Art Rare Umbreon Ex #217
-`umbreon-ex-scarlet-violet-terastal-festival-high-class-expansion-indonesian-217` · checked 2026-12-28 · https://alt.xyz/itm/4b6dbbc6-4a66-4e6f-af6c-6b8bc0db5f79/sold
+`umbreon-ex-scarlet-violet-terastal-festival-high-class-expansion-indonesian-217` · checked 2027-01-01 · https://alt.xyz/itm/4b6dbbc6-4a66-4e6f-af6c-6b8bc0db5f79/sold, https://alt.xyz/itm/a60fabd4-0bf1-43ab-86c9-e1e4b76d4e28/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-26 at $1,301
-- **BBlack Label 10**: 1 sale, newest 2026-11-16 at $7,000
+- **PSA 10**: 16 sales, newest 2026-12-29 at $3,500
 
 ## 2024 Pokémon Scarlet and Violet Terastal Festival Ex Japanese Master Ball Holo Umbreon #092
 `umbreon-japanese-scarlet-violet-terastal-festival-ex-holo-92` · checked 2026-12-28 · https://alt.xyz/itm/cf69b96e-b485-4ec8-965d-ed6bc5e29e98/sold
