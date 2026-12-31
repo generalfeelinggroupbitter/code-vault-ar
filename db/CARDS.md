@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673709 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673734 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147148,9 +147148,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-18 at $899
 
 ## 2020 Uno Pokémon Japanese Back-Green-#0 Pikachu
-`pikachu-japanese-uno` · checked 2026-12-28 · https://alt.xyz/itm/06e57c4c-223d-4dfb-a8a3-7470452c3462/sold
+`pikachu-japanese-uno` · checked 2027-01-01 · https://alt.xyz/itm/06e57c4c-223d-4dfb-a8a3-7470452c3462/sold, https://alt.xyz/itm/77ec8d5d-54a3-43d9-994a-e6650ea45744/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $80
+- **PSA 10**: 16 sales, newest 2026-10-31 at $65
 
 ## 2021 25th Anniversary Collection - S8a F Traditional Chinese Bottom Left Pikachu V-Union #27
 `pikachu-v-union-25th-anniversary-collection-s8a-f-chinese-27` · checked 2026-12-28 · https://alt.xyz/itm/403799dc-c1f0-4f13-babe-e913553b45f9/sold
@@ -147287,10 +147287,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-15 at $90
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu V-Union #28
-`pikachu-v-union-japanese-25th-anniversary-collection-28` · checked 2026-12-28 · https://alt.xyz/itm/c86e8482-d687-4823-b5ba-d811c8541e72/sold
+`pikachu-v-union-japanese-25th-anniversary-collection-28` · checked 2027-01-01 · https://alt.xyz/itm/c86e8482-d687-4823-b5ba-d811c8541e72/sold, https://alt.xyz/itm/cfeb7cb3-501b-443c-9ed9-6732020c9cf9/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-25 at $78
-- **PSA 9**: 1 sale, newest 2026-11-28 at $76
+- **CGC 9**: 16 sales, newest 2026-12-20 at $8
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Reverse Holo Mew #2
 `mew-japanese-25th-anniversary-collection-reverse-holo-2` · checked 2026-12-28 · https://alt.xyz/itm/35ad58a5-a1cf-4fa1-aca0-f8e9dd092014/sold
