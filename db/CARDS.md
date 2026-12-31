@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672847 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672869 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149230,9 +149230,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $100
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Umbreon Vmax #101
-`umbreon-vmax-japanese-sword-shield-climax-101` · checked 2026-12-28 · https://alt.xyz/itm/bf561042-d7f8-4d8d-be4b-77b0a453daf7/sold
+`umbreon-vmax-japanese-sword-shield-climax-101` · checked 2027-01-01 · https://alt.xyz/itm/bf561042-d7f8-4d8d-be4b-77b0a453daf7/sold, https://alt.xyz/itm/39c94b5a-c8e8-4df9-9327-c4c7aeaabd32/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $85
+- **CGC Pristine 10**: 16 sales, newest 2026-12-30 at $200
 
 ## 2021 Pokémon Sword Shield Eevee Heroes Korean Umbreon V #85
 `umbreon-v-sword-shield-eevee-heroes-korean-85` · checked 2026-12-28 · https://alt.xyz/itm/b75f01b3-21ac-40f7-80a1-6e4b95afa416/sold
@@ -151320,9 +151320,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-10-24 at $127
 
 ## 2023 Lotte Pokémon Japanese Horizons Wafer Stickers Series 2 Umbreon #18
-`umbreon-japanese-lotte-horizons-wafer-stickers-series-2-18` · checked 2026-12-28 · https://alt.xyz/itm/41c0d81a-02db-4de6-b8c2-0d1782fb28b4/sold
+`umbreon-japanese-lotte-horizons-wafer-stickers-series-2-18` · checked 2027-01-01 · https://alt.xyz/itm/41c0d81a-02db-4de6-b8c2-0d1782fb28b4/sold, https://alt.xyz/itm/760bd024-0ed3-477d-9b2b-95bb548143ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $62
+- **PSA 10**: 11 sales, newest 2026-11-15 at $62
 
 ## 2023 Paldea Evolved - Pal En - English Regional Championships Staff Iono #185
 `iono-paldea-evolved-pal-en-staff-185` · checked 2026-12-27 · https://alt.xyz/itm/cd97157d-cadc-4dd1-829c-2f5f8b838f79/sold
