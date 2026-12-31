@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672690 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672712 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149822,9 +149822,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-11-09 at $32
 
 ## 2022 Pokémon Charizard Vstar Vs Rayquaza Vmax Deck Set Japanese Charizard V #1
-`charizard-v-japanese-vstar-rayquaza-vmax-deck-set-1` · checked 2026-12-28 · https://alt.xyz/itm/aa0f5a8d-7c23-478c-80e4-73f536a64919/sold
+`charizard-v-japanese-vstar-rayquaza-vmax-deck-set-1` · checked 2027-01-01 · https://alt.xyz/itm/aa0f5a8d-7c23-478c-80e4-73f536a64919/sold, https://alt.xyz/itm/2d71b6a5-87d5-483e-b47c-a4b2e33d08c2/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-22 at $70
+- **PSA 10**: 16 sales, newest 2026-12-22 at $70
 
 ## 2022 Pokémon Go Holo Charizard #10
 `charizard-go-holo-10` · checked 2026-12-27 · https://alt.xyz/itm/810967c1-fee8-4d64-8149-e556f8bd5268/sold
@@ -158128,9 +158128,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-29 at $77
 
 ## 2025 Pokémon Mega Dream Ex High Class Expansion Japanese Reverse Holo Rayquaza #127
-`rayquaza-japanese-mega-dream-ex-high-class-expansion-reverse-holo-127` · checked 2026-12-28 · https://alt.xyz/itm/a1330aba-8fe0-4976-9e24-f2c727d62962/sold
+`rayquaza-japanese-mega-dream-ex-high-class-expansion-reverse-holo-127` · checked 2027-01-01 · https://alt.xyz/itm/a1330aba-8fe0-4976-9e24-f2c727d62962/sold, https://alt.xyz/itm/e784d599-bed4-4bd9-a357-05a02c4ab278/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-24 at $75
+- **PSA 10**: 16 sales, newest 2026-12-25 at $50
 
 ## 2025 Pokémon Mega Dream Ex High Class Expansion Japanese Special Art Rare Pikachu Ex #234
 `pikachu-ex-japanese-mega-dream-high-class-expansion-234` · checked 2026-12-27 · https://alt.xyz/itm/a6ddd252-e967-49ba-bb4f-0041929dac25/sold
