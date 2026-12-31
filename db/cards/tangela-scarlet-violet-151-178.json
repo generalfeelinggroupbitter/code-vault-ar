@@ -16,27 +16,99 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-15",
-   "g": "PSA 10",
-   "usd": 150,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-10-26",
-   "g": "PSA 10",
-   "usd": 133,
+   "d": "2026-12-30",
+   "g": "CGC 10",
+   "usd": 23,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-26",
-   "g": "PSA 10",
-   "usd": 135,
+   "d": "2026-12-20",
+   "g": "CGC 10",
+   "usd": 20,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "CGC 10",
+   "usd": 17,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-24",
-   "g": "PSA 10",
-   "usd": 150,
+   "d": "2026-11-05",
+   "g": "CGC 10",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 10",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-31",
+   "g": "CGC 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "CGC 10",
+   "usd": 42,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-12",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "CGC 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "CGC 10",
+   "usd": 31,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "CGC 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "CGC 10",
+   "usd": 26,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-14",
+   "g": "CGC 10",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-11",
+   "g": "CGC 10",
+   "usd": 47,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -44,8 +116,99 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/eb0711d0-b5f6-4dbf-af4d-c9b6260ce506/sold"
+  "https://alt.xyz/itm/eb0711d0-b5f6-4dbf-af4d-c9b6260ce506/sold",
+  "https://alt.xyz/itm/97102543-c932-4cf5-aa5f-d8717e95e681/sold"
  ],
  "note": "Specials sweep: top modern Mew ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   1527
+  ],
+  [
+   "PSA 9",
+   3176
+  ],
+  [
+   "PSA 8.5",
+   14
+  ],
+  [
+   "PSA 8",
+   958
+  ],
+  [
+   "PSA 7",
+   126
+  ],
+  [
+   "PSA 6",
+   14
+  ],
+  [
+   "PSA 5",
+   7
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "BGS 9.5",
+   21
+  ],
+  [
+   "BGS 9",
+   46
+  ],
+  [
+   "BGS 8.5",
+   16
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "CGC 10",
+   299
+  ],
+  [
+   "CGC 9.5",
+   123
+  ],
+  [
+   "CGC 9",
+   278
+  ],
+  [
+   "CGC 8.5",
+   118
+  ],
+  [
+   "CGC 8",
+   29
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   29
+  ],
+  [
+   "CGC Authentic",
+   14
+  ]
+ ]
 }

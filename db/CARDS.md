@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672585 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672606 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153653,9 +153653,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 16 sales, newest 2026-12-30 at $21
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Omanyte #180
-`omanyte-scarlet-violet-151-180` · checked 2026-12-28 · https://alt.xyz/itm/4a0d4521-fcb4-4540-8ca6-1a695dabb369/sold
+`omanyte-scarlet-violet-151-180` · checked 2027-01-01 · https://alt.xyz/itm/4a0d4521-fcb4-4540-8ca6-1a695dabb369/sold, https://alt.xyz/itm/70d75079-dd63-4279-aba0-c22beb5a18a1/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $128
+- **CGC 10**: 16 sales, newest 2026-12-30 at $38
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Squirtle #170
 `squirtle-scarlet-violet-151-170` · checked 2026-12-28 · https://alt.xyz/itm/0ab6f0d1-d9dc-41c5-b8fe-92d5836202e6/sold
@@ -153663,9 +153663,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-09 at $465
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Tangela #178
-`tangela-scarlet-violet-151-178` · checked 2026-12-28 · https://alt.xyz/itm/eb0711d0-b5f6-4dbf-af4d-c9b6260ce506/sold
+`tangela-scarlet-violet-151-178` · checked 2027-01-01 · https://alt.xyz/itm/eb0711d0-b5f6-4dbf-af4d-c9b6260ce506/sold, https://alt.xyz/itm/97102543-c932-4cf5-aa5f-d8717e95e681/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $150
+- **CGC 10**: 16 sales, newest 2026-12-30 at $23
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Wartortle #171
 `wartortle-scarlet-violet-151-171` · checked 2026-12-28 · https://alt.xyz/itm/b3dbf579-bab3-47de-a486-55de7edc8a89/sold
