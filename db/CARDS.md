@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672419 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672433 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149105,9 +149105,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-06 at $124
 
 ## 2021 Pokémon Sword and Shield Fusion Strike Mew V #113
-`mew-v-sword-shield-fusion-strike-113` · checked 2026-12-28 · https://alt.xyz/itm/aeac3ed7-acbc-4353-b5bf-ba9872bb3682/sold
+`mew-v-sword-shield-fusion-strike-113` · checked 2026-12-31 · https://alt.xyz/itm/aeac3ed7-acbc-4353-b5bf-ba9872bb3682/sold, https://alt.xyz/itm/c2f65dfe-4bad-4351-b0f2-cb3f246bf6d3/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-02 at $344
+- **PSA 8**: 16 sales, newest 2026-12-30 at $16
 
 ## 2021 Pokémon Sword and Shield Fusion Strike Mew V #250
 `mew-v-sword-shield-fusion-strike-250` · checked 2026-12-28 · https://alt.xyz/itm/46f2f196-ca10-4aae-b77a-c1bc1a2a7e90/sold
@@ -153731,9 +153731,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $203
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Gastly #92
-`gastly-scarlet-violet-151-reverse-holo-92` · checked 2026-12-28 · https://alt.xyz/itm/4c1da3b1-c601-4ce2-972e-8aec642c2c33/sold
+`gastly-scarlet-violet-151-reverse-holo-92` · checked 2026-12-31 · https://alt.xyz/itm/4c1da3b1-c601-4ce2-972e-8aec642c2c33/sold, https://alt.xyz/itm/ce68a91d-4ec4-46c2-b0b9-70f1b610efe4/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $385
+- **CGC 9**: 3 sales, newest 2026-12-06 at $8
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Growlithe #58
 `growlithe-scarlet-violet-151-reverse-holo-58` · checked 2026-12-31 · https://alt.xyz/itm/eeaa2d30-19f2-4ec0-8710-1e46adbb6111/sold, https://alt.xyz/itm/f5a9583e-5ad2-4b02-b33a-6400219e6fb1/sold

@@ -15497,3 +15497,5 @@ snorlax-scarlet-violet-151-reverse-holo-143 | ONEREAD-DONE | 2026-12-31 | replac
 bulbasaur-scarlet-violet-151-166 | ONEREAD-DONE | 2026-12-31 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 32 grades
 mew-v-sword-shield-darkness-ablaze-69 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 27 grades
 mew-ex-scarlet-violet-paldean-fates-216 | ONEREAD-DONE | 2026-12-31 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 30 grades
+mew-v-sword-shield-fusion-strike-113 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 33 grades
+gastly-scarlet-violet-151-reverse-holo-92 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 14 grades
