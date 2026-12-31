@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672328 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672330 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146554,10 +146554,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-22 at $122
 
 ## 2020 Pokémon Chinese Sun & Moon Legendary Clash Set A Mewtwo Gx #208
-`mewtwo-gx-chinese-legendary-clash-208` · checked 2026-12-28 · https://alt.xyz/itm/5bd897df-6c4a-4a66-9067-d8b68e15b9fa/sold
+`mewtwo-gx-chinese-legendary-clash-208` · checked 2026-12-31 · https://alt.xyz/itm/5bd897df-6c4a-4a66-9067-d8b68e15b9fa/sold, https://alt.xyz/itm/40789a91-13aa-4bf0-9f83-70b94a1b14a4/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-11 at $208
-- **CGC 9**: 1 sale, newest 2026-10-09 at $200
+- **CGC 9**: 2 sales, newest 2026-11-22 at $94
 
 ## 2020 Pokémon Indonesian Sm Promo Tag Team Prerelease Pokémon Gym Prize Charizard #135
 `charizard-indonesian-promo-prerelease-135` · checked 2026-12-27 · https://alt.xyz/itm/44091459-b116-4798-baa1-b227a853ed06/sold
@@ -151108,9 +151107,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-24 at $398
 
 ## 2022 Pokémon Sword and Shield Lost Origin Trainer Gallery Mew Vmax #TG30
-`mew-vmax-sword-shield-lost-origin-tg30` · checked 2026-12-28 · https://alt.xyz/itm/f80bc592-5e48-44c1-b030-805064d7eb40/sold
+`mew-vmax-sword-shield-lost-origin-tg30` · checked 2026-12-31 · https://alt.xyz/itm/f80bc592-5e48-44c1-b030-805064d7eb40/sold, https://alt.xyz/itm/fc9efebd-2bc0-4ba7-abeb-0bda21e0bb52/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-30 at $201
+- **CGC 8**: 11 sales, newest 2026-12-13 at $16
 
 ## 2022 Pokémon Sword and Shield Lost Origin Trainer Gallery Pikachu #TG05
 `pikachu-sword-shield-lost-origin-tg05` · checked 2026-12-27 · https://alt.xyz/itm/ab922abc-ba75-445b-ae5e-acb546afdc62/sold

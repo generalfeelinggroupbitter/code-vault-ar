@@ -15483,3 +15483,5 @@ mew-ex-japanese-25th-anniversary-pack-promo-holo-14 | ONEREAD-DONE | 2026-12-31 
 mew-ex-scarlet-violet-151-193 | ONEREAD-DONE | 2026-12-31 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 32 grades
 charmander-scarlet-violet-151-promo-cosmos-reverse-holo-4 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades
 machoke-scarlet-violet-151-reverse-holo-67 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
+mewtwo-gx-chinese-legendary-clash-208 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 20 grades
+mew-vmax-sword-shield-lost-origin-tg30 | ONEREAD-DONE | 2026-12-31 | replaced 9 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 34 grades
