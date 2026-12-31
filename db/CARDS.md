@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673627 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673653 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -155856,9 +155856,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-13 at $290
 
 ## 2024 Pokémon Scarlet and Violet Promo Summer Is Here Campaign Japanese Pikachu #216
-`pikachu-japanese-scarlet-violet-summer-is-here-campaign-promo-216` · checked 2026-12-28 · https://alt.xyz/itm/81b6c780-0103-40a8-8e4a-858389f4b716/sold
+`pikachu-japanese-scarlet-violet-summer-is-here-campaign-promo-216` · checked 2027-01-01 · https://alt.xyz/itm/81b6c780-0103-40a8-8e4a-858389f4b716/sold, https://alt.xyz/itm/ace05382-c6fc-421d-90b7-439fa53ac10d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $75
+- **PSA 10**: 16 sales, newest 2026-12-27 at $12
 
 ## 2024 Pokémon Scarlet and Violet Promo Thai Oishi Green Tea Purchase Campaign Pikachu #094SVP
 `pikachu-scarlet-violet-thai-promo-94` · checked 2026-12-27 · https://alt.xyz/itm/ad5d318e-93e7-4bb3-b3cb-8e114136a811/sold
@@ -159036,9 +159036,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-10 at $76
 
 ## 2026 Pokémon 30th Celebration Japanese Pikachu Rare #30 Holo Pikachu #046
-`pikachu-japanese-30th-celebration-holo-46` · checked 2026-12-28 · https://alt.xyz/itm/a43dd4b7-a965-438b-aa50-280eb322a0af/sold
+`pikachu-japanese-30th-celebration-holo-46` · checked 2027-01-01 · https://alt.xyz/itm/a43dd4b7-a965-438b-aa50-280eb322a0af/sold, https://alt.xyz/itm/fa90d7ae-926a-40f1-8393-b736525bd4d8/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $70
+- **CGC Pristine 10**: 16 sales, newest 2026-12-26 at $15
 
 ## 2026 Pokémon 30th Celebration Japanese Rare 07 Holo Pikachu #023
 `pikachu-japanese-30th-celebration-holo-23` · checked 2026-12-28 · https://alt.xyz/itm/e7b98adf-4894-41f1-82f5-3a56667d6c2f/sold
