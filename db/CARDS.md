@@ -148612,9 +148612,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-22 at $1,950
 
 ## 2021 Pokémon Promo Card Pack 25th Anniversary Japanese M Rayquaza Ex #024
-`m-rayquaza-ex-japanese-card-pack-25th-anniversary-promo-24` · checked 2026-12-28 · https://alt.xyz/itm/b2a92f42-d12c-4e31-b15c-3e12d08040b6/sold
+`m-rayquaza-ex-japanese-card-pack-25th-anniversary-promo-24` · checked 2027-01-01 · https://alt.xyz/itm/b2a92f42-d12c-4e31-b15c-3e12d08040b6/sold, https://alt.xyz/itm/bc08a2b9-82ee-4280-bcf9-d72d11f90588/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-27 at $134
+- **PSA 10**: 16 sales, newest 2026-12-30 at $125
 
 ## 2021 Pokémon Promo Japanese Champion's League '22 Error Victini V #243
 `victini-v-japanese-promo-error-243` · checked 2026-12-27 · https://alt.xyz/itm/10dece3b-bd68-4d1d-a79e-ce78fe5848ff/sold
@@ -154210,9 +154210,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-26 at $124
 
 ## 2023 Pokémon Sword and Shield Crown Zenith Rayquaza Vmax #102
-`rayquaza-vmax-sword-shield-crown-zenith-102` · checked 2026-12-28 · https://alt.xyz/itm/5f3991d7-a9e7-4c81-b8f0-60bd3102915f/sold
+`rayquaza-vmax-sword-shield-crown-zenith-102` · checked 2027-01-01 · https://alt.xyz/itm/5f3991d7-a9e7-4c81-b8f0-60bd3102915f/sold, https://alt.xyz/itm/ee989651-3574-4c5b-9d9f-5a0344285bc3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $120
+- **PSA 10**: 16 sales, newest 2026-12-30 at $115
 
 ## 2023 Pokémon Sword and Shield Promo Chinese Precious Collector Box Pikachu #210
 `pikachu-sword-shield-chinese-promo-210` · checked 2026-12-27 · https://alt.xyz/itm/033603bb-4622-4882-a6ae-ff3d23419ba9/sold
