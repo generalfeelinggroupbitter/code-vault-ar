@@ -15720,3 +15720,5 @@ pikachu-japanese-sword-shield-golden-box-promo-3 | ONEREAD-DONE | 2027-01-01 | r
 pikachu-japanese-start-deck-100-reverse-holo-127 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades
 pikachu-scarlet-violet-traditional-chinese-promo-holo-119 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 9 grades
 pikachu-v-union-japanese-25th-anniversary-collection-25 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades
+flying-pikachu-vmax-25th-anniversary-collection-chinese-24 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
+pikachu-ex-japanese-generations-start-decks-snorlax-holo-38 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades

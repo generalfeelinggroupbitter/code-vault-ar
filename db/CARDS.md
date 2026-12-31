@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673599 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673627 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147220,9 +147220,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-10 at $16
 
 ## 2021 Pokémon 25th Anniversary Collection Chinese Flying Pikachu Vmax #024
-`flying-pikachu-vmax-25th-anniversary-collection-chinese-24` · checked 2026-12-28 · https://alt.xyz/itm/d553f5d7-6d64-48be-8fcb-547417dc72c4/sold
+`flying-pikachu-vmax-25th-anniversary-collection-chinese-24` · checked 2027-01-01 · https://alt.xyz/itm/d553f5d7-6d64-48be-8fcb-547417dc72c4/sold, https://alt.xyz/itm/725efdfe-1748-499d-a138-5f21710695e6/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $71
+- **PSA 10**: 16 sales, newest 2026-12-12 at $26
 
 ## 2021 Pokémon 25th Anniversary Collection Golden Box Japanese Pikachu V #005
 `pikachu-v-japanese-25th-anniversary-collection-golden-box-5` · checked 2027-01-01 · https://alt.xyz/itm/f246a046-65fe-43fd-8fc6-2a8c4aedf0ed/sold, https://alt.xyz/itm/40b6f870-b32d-4045-ba9f-35ee0b380364/sold
@@ -154608,9 +154608,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-20 at $2,000
 
 ## 2024 Pokémon Generations Start Decks Pikachu and Snorlax Ex Deck Japanese Holo Pikachu Ex #038
-`pikachu-ex-japanese-generations-start-decks-snorlax-holo-38` · checked 2026-12-28 · https://alt.xyz/itm/ae5ec026-e2b7-4ebe-9228-05215e65f8da/sold
+`pikachu-ex-japanese-generations-start-decks-snorlax-holo-38` · checked 2027-01-01 · https://alt.xyz/itm/ae5ec026-e2b7-4ebe-9228-05215e65f8da/sold, https://alt.xyz/itm/d801eaed-ac22-4cd7-9342-d6b65f23044c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $70
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $19
 
 ## 2024 Pokémon Gift Box Emerald Japanese Rayquaza Half Deck Rayquaza Ex #18
 `rayquaza-ex-japanese-gift-box-emerald-18` · checked 2027-01-01 · https://alt.xyz/itm/14912d30-80db-4981-a0bb-f26776e7691d/sold, https://alt.xyz/itm/33768ab5-096f-4582-b768-826fb1a053ab/sold
