@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672689 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672690 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148942,9 +148942,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-16 at $20
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #047
-`rayquaza-vmax-japanese-sword-shield-blue-sky-stream-47` · checked 2026-12-28 · https://alt.xyz/itm/69d21f03-431f-4b9b-9b44-599f2214aa62/sold
+`rayquaza-vmax-japanese-sword-shield-blue-sky-stream-47` · checked 2027-01-01 · https://alt.xyz/itm/69d21f03-431f-4b9b-9b44-599f2214aa62/sold, https://alt.xyz/itm/e020ec73-7c54-4317-a53c-ed50257bd660/sold
 
-- **PSA 10**: 11 sales, newest 2026-10-25 at $70
+- **CGC 8.5**: 5 sales, newest 2026-12-26 at $13
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #82
 `rayquaza-vmax-japanese-sword-shield-blue-sky-stream-82` · checked 2026-12-28 · https://alt.xyz/itm/64a2818d-e948-48ad-a9e6-9e50605dfabd/sold
@@ -149215,9 +149215,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $88
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Rayquaza Vmax #120
-`rayquaza-vmax-japanese-sword-shield-climax-120` · checked 2026-12-28 · https://alt.xyz/itm/bd141708-f4e9-407c-b198-e72cc86e9e55/sold
+`rayquaza-vmax-japanese-sword-shield-climax-120` · checked 2027-01-01 · https://alt.xyz/itm/bd141708-f4e9-407c-b198-e72cc86e9e55/sold, https://alt.xyz/itm/55e8d991-cace-4bf6-8305-66cf31ca7ca1/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-08 at $65
+- **PSA 10**: 16 sales, newest 2026-12-29 at $35
 
 ## 2021 Pokémon Sword and Shield Vmax Climax Japanese Ultra Rare Pikachu Vmax #279
 `pikachu-vmax-japanese-sword-shield-climax-279` · checked 2026-12-27 · https://alt.xyz/itm/6dbc9f02-d9aa-4c09-881d-9383ea5c60ee/sold
