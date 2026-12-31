@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673403 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673412 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151113,9 +151113,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-11 at $75
 
 ## 2022 Pokémon Sword and Shield Promo Indonesian Celebration Fanfare #374
-`celebration-fanfare-sword-shield-indonesian-promo-374` · checked 2026-12-28 · https://alt.xyz/itm/2fc20ed7-7337-450d-99e5-caca4aba9062/sold
+`celebration-fanfare-sword-shield-indonesian-promo-374` · checked 2027-01-01 · https://alt.xyz/itm/2fc20ed7-7337-450d-99e5-caca4aba9062/sold, https://alt.xyz/itm/6349b73f-9aad-458e-83d2-a0f2d016831e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $63
+- **CGC 10**: 12 sales, newest 2026-12-27 at $26
 
 ## 2022 Pokémon Sword and Shield Promo Japanese Corocoro Comic January Pikachu Vmax #265
 `pikachu-vmax-japanese-sword-shield-promo-265` · checked 2026-12-27 · https://alt.xyz/itm/0a9740da-38db-4d31-9a2c-e17e971a9d81/sold
@@ -151208,9 +151208,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-04 at $265
 
 ## 2022 Scarlet & Violet Promos - Traditional Chinese Familymart Pack Pikachu #236
-`pikachu-scarlet-violet-traditional-chinese-promo-236` · checked 2026-12-28 · https://alt.xyz/itm/253984b1-0c29-4675-9b8e-9b5e05311add/sold
+`pikachu-scarlet-violet-traditional-chinese-promo-236` · checked 2027-01-01 · https://alt.xyz/itm/253984b1-0c29-4675-9b8e-9b5e05311add/sold, https://alt.xyz/itm/dbf27633-9588-49c5-a8d9-312dba3557c0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $63
+- **CGC 9**: 1 sale, newest 2026-12-06 at $13
 
 ## 2022 Scarlet & Violet Promos - Traditional Chinese Mcdonald's Collection (Holo) Pikachu #119
 `pikachu-scarlet-violet-traditional-chinese-promo-holo-119` · checked 2026-12-28 · https://alt.xyz/itm/3236dd81-e0f5-43f7-b05f-01176bc11583/sold
