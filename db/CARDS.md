@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672756 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672773 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146569,9 +146569,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-14 at $285
 
 ## 2020 Pokémon Indonesian Sun & Moon Sky Ruler Set A Rayquaza Gx #208
-`rayquaza-gx-indonesian-sky-ruler-208` · checked 2026-12-28 · https://alt.xyz/itm/07fb65c2-9336-4538-b951-18fbd1f95bef/sold
+`rayquaza-gx-indonesian-sky-ruler-208` · checked 2027-01-01 · https://alt.xyz/itm/07fb65c2-9336-4538-b951-18fbd1f95bef/sold, https://alt.xyz/itm/c463d6d7-e238-4d77-a96f-ce61229690d3/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $305
+- **PSA 10**: 13 sales, newest 2026-12-14 at $305
 
 ## 2020 Pokémon Indonesian Sun & Moon Tag Team Collection Set B Charizard Gx/Reshiram #1
 `charizard-gx-reshiram-indonesian-tag-team-collection-1` · checked 2026-12-27 · https://alt.xyz/itm/0bd9335c-27de-49eb-b435-1d064f2125ef/sold
@@ -149040,9 +149040,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-12-21 at $1,771
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Rayquaza V #110
-`rayquaza-v-sword-shield-evolving-skies-110` · checked 2026-12-28 · https://alt.xyz/itm/7213b2b0-7d7f-40b7-b59e-74151272cd69/sold
+`rayquaza-v-sword-shield-evolving-skies-110` · checked 2027-01-01 · https://alt.xyz/itm/7213b2b0-7d7f-40b7-b59e-74151272cd69/sold, https://alt.xyz/itm/b31a43b1-4c2e-48b3-9254-da2a4ab0bf2f/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-25 at $250
+- **CGC 10**: 16 sales, newest 2026-12-24 at $39
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Rayquaza V #193
 `rayquaza-v-sword-shield-evolving-skies-193` · checked 2026-12-28 · https://alt.xyz/itm/750bb5be-b93d-46b3-a8ae-665650a3d325/sold
