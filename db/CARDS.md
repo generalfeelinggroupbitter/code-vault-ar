@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673440 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673466 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147225,9 +147225,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $71
 
 ## 2021 Pokémon 25th Anniversary Collection Golden Box Japanese Pikachu V #005
-`pikachu-v-japanese-25th-anniversary-collection-golden-box-5` · checked 2026-12-28 · https://alt.xyz/itm/f246a046-65fe-43fd-8fc6-2a8c4aedf0ed/sold
+`pikachu-v-japanese-25th-anniversary-collection-golden-box-5` · checked 2027-01-01 · https://alt.xyz/itm/f246a046-65fe-43fd-8fc6-2a8c4aedf0ed/sold, https://alt.xyz/itm/40b6f870-b32d-4045-ba9f-35ee0b380364/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-28 at $68
+- **PSA 10**: 16 sales, newest 2026-12-28 at $39
 
 ## 2021 Pokémon 25th Anniversary Collection Golden Box Japanese Pikachu V #1
 `pikachu-v-japanese-25th-anniversary-collection-golden-box-1` · checked 2026-12-27 · https://alt.xyz/itm/09bbf150-ad38-4200-93d0-ba2c2bd35d6d/sold
@@ -158598,9 +158598,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-01 at $50
 
 ## 2025 Pokémon Scarlet and Violet Gem Pack 1 Simplified Chinese Energy Symbol Reverse Holo Captain Pikachu #0701
-`captain-pikachu-scarlet-violet-gem-pack-1-simplified-chinese-reverse-holo-701` · checked 2026-12-28 · https://alt.xyz/itm/1d43b813-6ce3-477c-9880-89fdb7344030/sold
+`captain-pikachu-scarlet-violet-gem-pack-1-simplified-chinese-reverse-holo-701` · checked 2027-01-01 · https://alt.xyz/itm/1d43b813-6ce3-477c-9880-89fdb7344030/sold, https://alt.xyz/itm/40860e79-b65c-4dd7-ae7b-4d5ef656efb8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $70
+- **PSA 10**: 16 sales, newest 2026-12-31 at $50
 
 ## 2025 Pokémon Scarlet and Violet Gem Pack 2 Simplified Chinese Master Ball Reverse Holo Umbreon #0609
 `umbreon-scarlet-violet-gem-pack-2-simplified-chinese-reverse-holo-609` · checked 2026-12-28 · https://alt.xyz/itm/73a67b01-caea-46ff-9c56-f5d83369c3c7/sold
