@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673320 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673333 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147469,9 +147469,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $102
 
 ## 2021 Pokémon Celebrations German Flying Pikachu Vmax #7
-`flying-pikachu-vmax-celebrations-german-7` · checked 2026-12-28 · https://alt.xyz/itm/7c139317-d684-4713-85ff-65cbc0bf17eb/sold
+`flying-pikachu-vmax-celebrations-german-7` · checked 2027-01-01 · https://alt.xyz/itm/7c139317-d684-4713-85ff-65cbc0bf17eb/sold, https://alt.xyz/itm/fef59eed-9de2-4b98-82bd-c74486d37650/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $58
+- **CGC 8**: 1 sale, newest 2026-11-15 at $12
 
 ## 2021 Pokémon Celebrations Portuguese Full Art/Pikachu #5
 `full-art-pikachu-celebrations-portuguese-5` · checked 2026-12-27 · https://alt.xyz/itm/73b966d5-28e5-4446-a941-c80c7e137366/sold
@@ -158973,10 +158973,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-15 at $103
 
 ## 2026 Mega Evolution Promos Thai Sushrio Exclusive Pikachu #53
-`pikachu-mega-evolution-promo-53` · checked 2026-12-28 · https://alt.xyz/itm/89f9809f-b0c6-4e9d-a026-33bcccfd88d1/sold
+`pikachu-mega-evolution-promo-53` · checked 2027-01-01 · https://alt.xyz/itm/89f9809f-b0c6-4e9d-a026-33bcccfd88d1/sold, https://alt.xyz/itm/f17b2cf8-cbda-4dac-b146-7c9eb8188990/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-11 at $100
-- **CGC 7**: 1 sale, newest 2026-10-02 at $59
+- **PSA 9**: 16 sales, newest 2026-12-30 at $91
 
 ## 2026 Pokémon 30c En-30th Celebration Mew Ex #66
 `mew-ex-30c-en-30th-celebration-66` · checked 2026-12-28 · https://alt.xyz/itm/0d7f9945-1c1d-48f5-bbb8-385ab8c6376f/sold

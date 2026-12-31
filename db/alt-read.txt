@@ -15680,3 +15680,5 @@ umbreon-ex-scarlet-violet-terastal-fest-korean-217 | ONEREAD-DONE | 2027-01-01 |
 pikachu-ex-japanese-start-deck-100-battle-collection-corociao-version-6 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
 pikachu-japanese-scarlet-violet-paldea-evolved-clay-burst-17 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 26 grades
 4th-place-pikachu-japanese-taruka | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 12 grades
+pikachu-mega-evolution-promo-53 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 38 grades
+flying-pikachu-vmax-celebrations-german-7 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 12 grades
