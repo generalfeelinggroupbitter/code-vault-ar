@@ -148818,10 +148818,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 15 sales, newest 2026-12-05 at $325
 
 ## 2021 Pokémon Sword & Shield Evolving Skies French Full Art/Rayquaza Vmax #111
-`full-art-rayquaza-vmax-sword-shield-evolving-skies-french-111` · checked 2026-12-28 · https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold
+`full-art-rayquaza-vmax-sword-shield-evolving-skies-french-111` · checked 2027-01-01 · https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold, https://alt.xyz/itm/db55c978-43eb-4a27-bd30-a343ff1b7134/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-07 at $462
-- **PSA 9**: 2 sales, newest 2026-10-31 at $92
+- **PSA 9**: 5 sales, newest 2026-10-31 at $92
 
 ## 2021 Pokémon Sword & Shield Evolving Skies Inverted Back Error Full Art/Noivern V #196
 `full-art-noivern-v-sword-shield-evolving-skies-error-inverted-196` · checked 2026-12-27 · https://alt.xyz/itm/9fbda90d-b342-49c3-b1dc-670a7d5cc520/sold
@@ -151061,11 +151060,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-20 at $398
 
 ## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Rayquaza Vmax #108
-`rayquaza-vmax-japanese-sword-shield-high-class-pack-vstar-universe-108` · checked 2026-12-28 · https://alt.xyz/itm/133a4bf9-33fe-4f18-b700-a8cf95a3710b/sold
+`rayquaza-vmax-japanese-sword-shield-high-class-pack-vstar-universe-108` · checked 2027-01-01 · https://alt.xyz/itm/133a4bf9-33fe-4f18-b700-a8cf95a3710b/sold, https://alt.xyz/itm/44eb3793-e5ee-4d39-926c-cc2a96b2720e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $64
-- **BGS 10**: 1 sale, newest 2026-12-14 at $78
-- **BBlack Label 10**: 1 sale, newest 2026-12-20 at $1,230
+- **CGC Pristine 10**: 16 sales, newest 2026-12-31 at $45
 
 ## 2022 Pokémon Sword and Shield High Class Pack Vstar Universe Japanese Special Art Rare Mewtwo Vstar #221
 `mewtwo-vstar-japanese-sword-shield-high-class-pack-universe-221` · checked 2026-12-27 · https://alt.xyz/itm/abb76db1-50f6-4b24-ade8-75d61fdc9a15/sold

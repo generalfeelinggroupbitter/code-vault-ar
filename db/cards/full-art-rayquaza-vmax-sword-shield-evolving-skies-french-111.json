@@ -17,12 +17,6 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-07",
-   "g": "PSA 10",
-   "usd": 462,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
    "d": "2026-10-31",
    "g": "PSA 9",
    "usd": 92,
@@ -33,14 +27,59 @@
    "g": "PSA 9",
    "usd": 80,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 9",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-07-13",
+   "g": "PSA 9",
+   "usd": 21,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-24",
+   "g": "PSA 9",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold"
+  "https://alt.xyz/itm/2768aeee-aaf1-4dfe-9669-65d0d66ec02f/sold",
+  "https://alt.xyz/itm/db55c978-43eb-4a27-bd30-a343ff1b7134/sold"
  ],
  "note": "Specials sweep: top modern Rayquaza ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   56
+  ],
+  [
+   "PSA 9",
+   25
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   3
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 3",
+   1
+  ]
+ ]
 }
