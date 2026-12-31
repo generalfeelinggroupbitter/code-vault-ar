@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672712 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672725 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148947,9 +148947,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 5 sales, newest 2026-12-26 at $13
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #82
-`rayquaza-vmax-japanese-sword-shield-blue-sky-stream-82` · checked 2026-12-28 · https://alt.xyz/itm/64a2818d-e948-48ad-a9e6-9e50605dfabd/sold
+`rayquaza-vmax-japanese-sword-shield-blue-sky-stream-82` · checked 2027-01-01 · https://alt.xyz/itm/64a2818d-e948-48ad-a9e6-9e50605dfabd/sold, https://alt.xyz/itm/4a3bc6dc-c23c-4989-95b8-81ee90960fe0/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-31 at $201
+- **PSA 10**: 16 sales, newest 2026-10-31 at $201
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Korean Holo Rayquaza Vmax #47
 `rayquaza-vmax-sword-shield-blue-sky-stream-korean-holo-47` · checked 2027-01-01 · https://alt.xyz/itm/fb22ce05-6aaf-4ac3-a65e-ee46e1bb876f/sold, https://alt.xyz/itm/277c4de6-9d17-4d63-b41e-2bca8d6db025/sold
@@ -149886,10 +149886,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-13 at $234
 
 ## 2022 Pokémon Japanese Charizard Vstar Vs Rayquaza Vmax Special Deck Set Holo Rayquaza Vmax #16
-`rayquaza-vmax-japanese-charizard-vstar-vs-special-deck-set-holo-16` · checked 2026-12-28 · https://alt.xyz/itm/3643d866-d1e1-49f4-ac52-78bb11965217/sold
+`rayquaza-vmax-japanese-charizard-vstar-vs-special-deck-set-holo-16` · checked 2027-01-01 · https://alt.xyz/itm/3643d866-d1e1-49f4-ac52-78bb11965217/sold, https://alt.xyz/itm/ac777233-fdb3-49f3-8205-36cab162d136/sold
 
-- **PSA 10**: 13 sales, newest 2026-10-29 at $64
-- **PSA 9**: 1 sale, newest 2026-12-07 at $65
+- **PSA 10**: 16 sales, newest 2026-12-28 at $39
 
 ## 2022 Pokémon Japanese Dark Phantasma Gengar #074/071 Character Rare Full Art
 `gengar-chr-japanese-dark-phantasma-full-art-074` · checked 2026-12-16 · https://alt.xyz/itm/1d714c1f-d5be-4550-96e9-c51d2ea6efef/sold
