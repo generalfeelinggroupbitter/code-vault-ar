@@ -16,15 +16,21 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-26",
+   "d": "2026-12-27",
    "g": "PSA 10",
-   "usd": 500,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+   "usd": 480,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-12-26",
    "g": "PSA 10",
    "usd": 795,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-12-26",
+   "g": "PSA 10",
+   "usd": 500,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
@@ -72,14 +78,14 @@
   {
    "d": "2026-12-15",
    "g": "PSA 10",
-   "usd": 350,
-   "v": "Alt-reported eBay (best offer)"
+   "usd": 405,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-12-15",
    "g": "PSA 10",
-   "usd": 405,
-   "v": "Alt-reported eBay (auction)"
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-12-06",
@@ -102,12 +108,6 @@
   {
    "d": "2026-12-03",
    "g": "PSA 10",
-   "usd": 530,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-03",
-   "g": "PSA 10",
    "usd": 576,
    "v": "Alt-reported Alt (auction)"
   }
@@ -116,8 +116,123 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/ed698b9b-a8b3-4fe5-9de2-057e555f933e/sold"
+  "https://alt.xyz/itm/ed698b9b-a8b3-4fe5-9de2-057e555f933e/sold",
+  "https://alt.xyz/itm/5f03114d-2723-4909-aa9d-7e4e8f2dafa3/sold"
  ],
  "note": "Specials sweep: top modern Rayquaza ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   375
+  ],
+  [
+   "PSA 9",
+   642
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   128
+  ],
+  [
+   "PSA 7",
+   24
+  ],
+  [
+   "PSA 6",
+   18
+  ],
+  [
+   "PSA 5",
+   6
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   3
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "BGS 9.5",
+   8
+  ],
+  [
+   "BGS 9",
+   14
+  ],
+  [
+   "BGS 8.5",
+   5
+  ],
+  [
+   "BGS 8",
+   6
+  ],
+  [
+   "CGC 10",
+   30
+  ],
+  [
+   "CGC 9.5",
+   13
+  ],
+  [
+   "CGC 9",
+   53
+  ],
+  [
+   "CGC 8.5",
+   27
+  ],
+  [
+   "CGC 8",
+   21
+  ],
+  [
+   "CGC 7.5",
+   7
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 3.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   2
+  ]
+ ]
 }

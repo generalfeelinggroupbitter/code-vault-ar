@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672730 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672742 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148930,9 +148930,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-12-13 at $60
 
 ## 2021 Pokémon Sword and Shield Black Star Promo V Battle Deck Rayquaza V #147
-`rayquaza-v-sword-shield-star-promo-147` · checked 2026-12-28 · https://alt.xyz/itm/ed698b9b-a8b3-4fe5-9de2-057e555f933e/sold
+`rayquaza-v-sword-shield-star-promo-147` · checked 2027-01-01 · https://alt.xyz/itm/ed698b9b-a8b3-4fe5-9de2-057e555f933e/sold, https://alt.xyz/itm/5f03114d-2723-4909-aa9d-7e4e8f2dafa3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-26 at $500
+- **PSA 10**: 16 sales, newest 2026-12-27 at $480
 
 ## 2021 Pokémon Sword and Shield Blue Sky Stream Japanese Rayquaza V #046
 `rayquaza-v-japanese-sword-shield-blue-sky-stream-46` · checked 2027-01-01 · https://alt.xyz/itm/4a299b90-7280-4d1b-ab1c-5e6f0b60c225/sold, https://alt.xyz/itm/6ae5166b-1b2e-4ad7-a09a-209ecc85ccb2/sold
@@ -149366,11 +149366,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $1,175
 
 ## 2022 Evolving Skies English Play! Pokémon Prize Pack #1 Rayquaza Vmax #111
-`rayquaza-vmax-evolving-skies-111` · checked 2026-12-28 · https://alt.xyz/itm/f74f55d0-c70e-48c4-8262-6be312ff1e51/sold
+`rayquaza-vmax-evolving-skies-111` · checked 2027-01-01 · https://alt.xyz/itm/f74f55d0-c70e-48c4-8262-6be312ff1e51/sold, https://alt.xyz/itm/a9952545-edd1-4976-b246-e894fcca900f/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-10 at $610
-- **PSA 8**: 1 sale, newest 2026-10-30 at $594
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $421
+- **PSA 10**: 16 sales, newest 2026-12-30 at $162
 
 ## 2022 Pokemo Go Cosmos Pokémon Go Tins Holo Pikachu #027
 `pikachu-pokemo-go-cosmos-holo-27` · checked 2026-12-27 · https://alt.xyz/itm/5ad3e56d-ac10-4dbe-88a1-19502ac3187d/sold
