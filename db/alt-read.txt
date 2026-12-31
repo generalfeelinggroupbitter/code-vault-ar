@@ -15605,3 +15605,5 @@ umbreon-vmax-japanese-sword-shield-eevee-heroes-94 | ONEREAD-DONE | 2027-01-01 |
 umbreon-ex-japanese-mega-100-battle-collection-start-deck-reverse-holo-446 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 8 grades
 umbreon-gx-eevee-gift-box-simplified-chinese-4 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades
 umbreon-ex-simplified-chinese-30th-p-promo-29 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
+umbreon-v-japanese-sword-shield-eevee-heroes-84 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 12 grades
+umbreon-ex-scarlet-violet-prismatic-evolutions-60 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 29 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672983 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673008 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149007,9 +149007,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-29 at $69
 
 ## 2021 Pokémon Sword and Shield Eevee Heroes Japanese Umbreon V #084
-`umbreon-v-japanese-sword-shield-eevee-heroes-84` · checked 2026-12-28 · https://alt.xyz/itm/0b7217fe-fd57-4442-b3de-b675fe91a92c/sold
+`umbreon-v-japanese-sword-shield-eevee-heroes-84` · checked 2027-01-01 · https://alt.xyz/itm/0b7217fe-fd57-4442-b3de-b675fe91a92c/sold, https://alt.xyz/itm/e8066de2-54df-4fd6-b2f8-b10070e970a5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $134
+- **CGC Pristine 10**: 16 sales, newest 2026-12-20 at $56
 
 ## 2021 Pokémon Sword and Shield Enhanced Expansion Pack Eevee Heroes Korean Hyper Rare Holo Umbreon Vmax #095
 `umbreon-vmax-sword-shield-enhanced-expansion-pack-eevee-heroes-korean-holo-95` · checked 2026-12-28 · https://alt.xyz/itm/90ecb2ff-1f2d-4d7a-a29b-94987ba42c36/sold
@@ -158650,10 +158650,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2026-12-13 at $471
 
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Surprise Box Exclusive Umbreon Ex #060
-`umbreon-ex-scarlet-violet-prismatic-evolutions-60` · checked 2026-12-28 · https://alt.xyz/itm/74a64e8a-ba28-40f9-a03e-039c91511688/sold, https://alt.xyz/itm/442ef46e-21d0-4040-8830-9d1cfbeba52f/sold
+`umbreon-ex-scarlet-violet-prismatic-evolutions-60` · checked 2027-01-01 · https://alt.xyz/itm/74a64e8a-ba28-40f9-a03e-039c91511688/sold, https://alt.xyz/itm/442ef46e-21d0-4040-8830-9d1cfbeba52f/sold, https://alt.xyz/itm/e2e409d8-b5ed-4cec-9a70-1b1285c36d79/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $200
-- **BGS 10**: 3 sales, newest 2026-12-10 at $225
+- **PSA 9**: 16 sales, newest 2026-12-28 at $30
 
 ## 2025 Pokémon Scarlet and Violet Prismatic Evolutions Vaporeon Ex #23
 `vaporeon-ex-scarlet-violet-prismatic-evolutions-23` · checked 2026-12-27 · https://alt.xyz/itm/b677598b-7152-44cd-8d09-c8cd38bd08a5/sold
