@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672670 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672672 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151170,9 +151170,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-04 at $234
 
 ## 2022 Pokémon TCG Sun & Moon Storming Emergence: Verdant Simplified Chinese Rayquaza Gx #104
-`rayquaza-gx-storming-emergence-verdant-simplified-chinese-104` · checked 2026-12-28 · https://alt.xyz/itm/f2a3e6e8-4412-4061-8655-329fa9f21a69/sold
+`rayquaza-gx-storming-emergence-verdant-simplified-chinese-104` · checked 2027-01-01 · https://alt.xyz/itm/f2a3e6e8-4412-4061-8655-329fa9f21a69/sold, https://alt.xyz/itm/709b63e1-45d6-47fa-9438-cfa0916e1d5a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $77
+- **PSA 10**: 4 sales, newest 2026-11-20 at $77
 
 ## 2022 Pokémon TCG Sword and Shield Charizard Vstar Vs Rayquaza Vmax Special Deck Set Japanese Entei #008
 `entei-japanese-sword-shield-charizard-vstar-vs-rayquaza-vmax-special-deck-set-8` · checked 2026-12-28 · https://alt.xyz/itm/9438ae9a-e7e2-4414-a70e-e89c6a5949cf/sold
@@ -159202,10 +159202,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-05 at $727
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Classic Collection Rayquaza Ex #154
-`rayquaza-ex-japanese-m6a-30th-celebration-154` · checked 2026-12-28 · https://alt.xyz/itm/7c03b74f-8c21-443d-ba07-115ff2cea327/sold
+`rayquaza-ex-japanese-m6a-30th-celebration-154` · checked 2027-01-01 · https://alt.xyz/itm/7c03b74f-8c21-443d-ba07-115ff2cea327/sold, https://alt.xyz/itm/49051089-c86b-4e7c-9596-60a32c35aaf4/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-26 at $64
-- **CGC 10**: 1 sale, newest 2026-10-09 at $140
+- **CGC 10**: 16 sales, newest 2026-12-30 at $40
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #17
 `pikachu-japanese-m6a-30th-celebration-17` · checked 2026-12-28 · https://alt.xyz/itm/a756f48d-96bd-45aa-8093-da6f2aaae651/sold
