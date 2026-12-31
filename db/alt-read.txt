@@ -15690,3 +15690,5 @@ greninja-v-japanese-sword-shield-family-game-14 | ONEREAD-DONE | 2027-01-01 | re
 pikachu-v-japanese-sword-shield-family-game-19 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 17 grades
 celebration-fanfare-sword-shield-indonesian-promo-374 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 24 grades
 pikachu-scarlet-violet-traditional-chinese-promo-236 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 14 grades
+pikachu-v-japanese-25th-anniversary-collection-20 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 24 grades
+pikachu-v-japanese-sword-shield-amazing-volt-tackle-30 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673412 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673440 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146764,9 +146764,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-23 at $290
 
 ## 2020 Pokémon Sword and Shield Amazing Volt Tackle Japanese Pikachu V #30
-`pikachu-v-japanese-sword-shield-amazing-volt-tackle-30` · checked 2026-12-28 · https://alt.xyz/itm/0a2952a0-9c87-48b8-892a-49eeff738ba2/sold
+`pikachu-v-japanese-sword-shield-amazing-volt-tackle-30` · checked 2027-01-01 · https://alt.xyz/itm/0a2952a0-9c87-48b8-892a-49eeff738ba2/sold, https://alt.xyz/itm/a9b70890-140f-4edd-95bf-c2adde47e5cf/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $75
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $15
 
 ## 2020 Pokémon Sword and Shield Black Star Promo 2021 General Mills 25th Anniversary Holo Pikachu #SWSH039
 `pikachu-sword-shield-star-promo-holo-swsh039` · checked 2026-12-27 · https://alt.xyz/itm/6db48686-ea97-4913-bdfa-a31f9ed12315/sold
@@ -147267,9 +147267,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-11-05 at $986
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu V #020
-`pikachu-v-japanese-25th-anniversary-collection-20` · checked 2026-12-28 · https://alt.xyz/itm/09d3ff90-5f51-479f-8255-56833d25ab41/sold
+`pikachu-v-japanese-25th-anniversary-collection-20` · checked 2027-01-01 · https://alt.xyz/itm/09d3ff90-5f51-479f-8255-56833d25ab41/sold, https://alt.xyz/itm/c2ba0399-039e-40af-a46d-53f244ed972a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $81
+- **CGC Pristine 10**: 16 sales, newest 2026-12-21 at $18
 
 ## 2021 Pokémon 25th Anniversary Collection Japanese Pikachu V-Union #025
 `pikachu-v-union-japanese-25th-anniversary-collection-25` · checked 2026-12-28 · https://alt.xyz/itm/5fa9758e-9dcf-4c63-a634-7f8a5da5ccde/sold
