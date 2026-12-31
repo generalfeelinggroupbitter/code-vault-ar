@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672440 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672463 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153701,9 +153701,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-20 at $370
 
 ## 2023 Pokémon Scarlet and Violet 151 Promo Pokémon Center Pre Order Squirtle #007
-`squirtle-scarlet-violet-151-promo-7` · checked 2026-12-28 · https://alt.xyz/itm/a4e5f24c-5e44-4b74-aa8c-54e6916d5541/sold
+`squirtle-scarlet-violet-151-promo-7` · checked 2026-12-31 · https://alt.xyz/itm/a4e5f24c-5e44-4b74-aa8c-54e6916d5541/sold, https://alt.xyz/itm/fc9a3a66-4585-4e26-bfb3-3ee5136339bc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $355
+- **PSA 10**: 16 sales, newest 2026-12-27 at $270
 
 ## 2023 Pokémon Scarlet and Violet 151 Promo Pokémon Together Pikachu #025
 `pikachu-scarlet-violet-151-promo-25` · checked 2026-12-27 · https://alt.xyz/itm/49bc3a56-e798-479e-b04e-42543b8862a1/sold
@@ -159128,9 +159128,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $62
 
 ## 2026 Pokémon Card Game Mega 30th Celebration Enhanced Expansion Japanese Mew Ex #135
-`mew-ex-japanese-card-game-mega-30th-celebration-enhanced-expansion-135` · checked 2026-12-28 · https://alt.xyz/itm/c9b133b1-0ea8-43e0-8e72-ad162db3eb24/sold
+`mew-ex-japanese-card-game-mega-30th-celebration-enhanced-expansion-135` · checked 2026-12-31 · https://alt.xyz/itm/c9b133b1-0ea8-43e0-8e72-ad162db3eb24/sold, https://alt.xyz/itm/ed71beeb-b643-4fca-b1b6-82f5e4d47843/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-07 at $444
+- **PSA 10**: 16 sales, newest 2026-12-30 at $124
 
 ## 2026 Pokémon Card Game Mega Storm Emeralda Japanese Mega Rayquaza Ex #058
 `mega-rayquaza-ex-japanese-card-game-storm-emeralda-58` · checked 2026-12-28 · https://alt.xyz/itm/c5eb0365-e02d-4e15-bde5-fb61fd628733/sold
