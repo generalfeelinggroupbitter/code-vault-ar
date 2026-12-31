@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672293 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672296 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -152930,9 +152930,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-08 at $134
 
 ## 2023 Pokémon Mew Zapdos Ex Box Electabuzz #125
-`electabuzz-scarlet-violet-151-125` · checked 2026-12-28 · https://alt.xyz/itm/14c80406-f5ff-452f-922e-e1924d4e4a61/sold
+`electabuzz-scarlet-violet-151-125` · checked 2026-12-31 · https://alt.xyz/itm/14c80406-f5ff-452f-922e-e1924d4e4a61/sold, https://alt.xyz/itm/fe5bddfa-7e7d-4098-98ba-5de6e72c12f5/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $206
+- **CGC 10**: 4 sales, newest 2026-12-01 at $18
 
 ## 2023 Pokémon Obsidian Flames Absol ex #214 Full Art Ultra Rare
 `absol-ex-obsidian-flames-full-art-ultra-rare-214` · checked 2026-12-16 · Fanatics, https://alt.xyz/itm/4ae50d2d-7e98-4bbb-9f82-15d96d1269ec/sold
@@ -153748,9 +153748,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-26 at $277
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Jigglypuff #39
-`jigglypuff-scarlet-violet-151-reverse-holo-39` · checked 2026-12-28 · https://alt.xyz/itm/618436c6-d81f-4942-9dc9-5adec1c2b105/sold
+`jigglypuff-scarlet-violet-151-reverse-holo-39` · checked 2026-12-31 · https://alt.xyz/itm/618436c6-d81f-4942-9dc9-5adec1c2b105/sold, https://alt.xyz/itm/57ed5247-c973-4d23-b7cc-75b9fb653e42/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $225
+- **CGC 10**: 6 sales, newest 2026-12-26 at $24
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Machoke #67
 `machoke-scarlet-violet-151-reverse-holo-67` · checked 2026-12-28 · https://alt.xyz/itm/b44fa8c5-20bb-4337-87a4-7d7e4d219cc2/sold
