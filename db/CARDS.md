@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673653 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673669 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149041,10 +149041,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-06 at $330
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Reverse Holo Pikachu #49
-`pikachu-sword-shield-evolving-skies-reverse-holo-49` · checked 2026-12-28 · https://alt.xyz/itm/beabaefa-60f8-4b30-9c50-961ec5e51ebd/sold
+`pikachu-sword-shield-evolving-skies-reverse-holo-49` · checked 2027-01-01 · https://alt.xyz/itm/beabaefa-60f8-4b30-9c50-961ec5e51ebd/sold, https://alt.xyz/itm/84d37be9-25e2-4a42-a1ee-77fffe5a0de4/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-15 at $75
-- **PSA 8**: 1 sale, newest 2026-10-10 at $70
+- **CGC 9.5**: 4 sales, newest 2026-11-30 at $12
 
 ## 2021 Pokémon Sword and Shield Evolving Skies Secret Rare Rayquaza Vmax #217
 `rayquaza-vmax-sword-shield-evolving-skies-217` · checked 2027-01-01 · https://alt.xyz/itm/3debf3cb-82ea-45d2-a3f2-320ee750d98b/sold, https://alt.xyz/itm/db2b2115-e824-4196-8edb-ca3a85d1a16a/sold
@@ -151143,9 +151142,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $162
 
 ## 2022 Pokémon Sword and Shield Start Deck 100 Corocoro Comic Version Japanese Eevee V #007
-`eevee-v-japanese-sword-shield-start-deck-100-corocoro-comic-version-7` · checked 2026-12-28 · https://alt.xyz/itm/ca09561f-da2d-49e2-8a82-cdc9455e4292/sold
+`eevee-v-japanese-sword-shield-start-deck-100-corocoro-comic-version-7` · checked 2027-01-01 · https://alt.xyz/itm/ca09561f-da2d-49e2-8a82-cdc9455e4292/sold, https://alt.xyz/itm/c38ad397-1df7-4279-b4be-cec1ca1169a4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-22 at $70
+- **PSA 10**: 16 sales, newest 2026-12-30 at $56
 
 ## 2022 Pokémon Sword and Shield Start Deck 100 Corocoro Comic Version Japanese Pikachu V #001
 `pikachu-v-japanese-sword-shield-start-deck-100-corocoro-comic-version-1` · checked 2026-12-27 · https://alt.xyz/itm/8443c9dd-d899-4c72-b331-195f7982883b/sold
