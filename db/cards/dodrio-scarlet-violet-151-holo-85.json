@@ -18,24 +18,65 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-29",
-   "g": "PSA 10",
-   "usd": 175,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-11-24",
+   "g": "CGC 9.5",
+   "usd": 11,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-11-23",
-   "g": "PSA 10",
-   "usd": 145,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-10-18",
+   "g": "CGC 9.5",
+   "usd": 8,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "CGC 9.5",
+   "usd": 15,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/f09b0808-8884-4290-9cd0-234982cabc1d/sold"
+  "https://alt.xyz/itm/f09b0808-8884-4290-9cd0-234982cabc1d/sold",
+  "https://alt.xyz/itm/5f84aeaa-e4de-4008-b08a-114bf8e79d5a/sold"
  ],
  "note": "Specials sweep: top modern Mew ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   40
+  ],
+  [
+   "PSA 9",
+   49
+  ],
+  [
+   "PSA 8",
+   14
+  ],
+  [
+   "CGC 10",
+   11
+  ],
+  [
+   "CGC 9.5",
+   6
+  ],
+  [
+   "CGC 9",
+   9
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   1
+  ]
+ ]
 }

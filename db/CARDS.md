@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672570 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672585 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153710,9 +153710,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $631
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Beedrill #15
-`beedrill-scarlet-violet-151-reverse-holo-15` · checked 2026-12-28 · https://alt.xyz/itm/2351c9e8-4275-4cc7-8421-2dd17f5b92bd/sold
+`beedrill-scarlet-violet-151-reverse-holo-15` · checked 2027-01-01 · https://alt.xyz/itm/2351c9e8-4275-4cc7-8421-2dd17f5b92bd/sold, https://alt.xyz/itm/aab0ead6-f862-43e3-83ef-bfd61261b045/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $200
+- **PSA 10**: 16 sales, newest 2026-11-28 at $200
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Charmeleon #5
 `charmeleon-scarlet-violet-151-reverse-holo-5` · checked 2026-12-28 · https://alt.xyz/itm/4aacf6e2-4efc-4e77-8d3c-92270541ec0c/sold
@@ -154359,9 +154359,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-20 at $687
 
 ## 2023 Scarlet & Violet 151 - Mew En English Holo Dodrio #85
-`dodrio-scarlet-violet-151-holo-85` · checked 2026-12-28 · https://alt.xyz/itm/f09b0808-8884-4290-9cd0-234982cabc1d/sold
+`dodrio-scarlet-violet-151-holo-85` · checked 2027-01-01 · https://alt.xyz/itm/f09b0808-8884-4290-9cd0-234982cabc1d/sold, https://alt.xyz/itm/5f84aeaa-e4de-4008-b08a-114bf8e79d5a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $175
+- **CGC 9.5**: 3 sales, newest 2026-11-24 at $11
 
 ## 2023 Scarlet & Violet 151 - Mew En English Reverse Holo Clefable #36
 `clefable-scarlet-violet-151-reverse-holo-36` · checked 2026-12-28 · https://alt.xyz/itm/3a0679e4-a188-4e53-ba03-db857d23c205/sold

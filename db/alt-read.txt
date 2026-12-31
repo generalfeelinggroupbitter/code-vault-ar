@@ -15533,3 +15533,5 @@ mew-ex-italian-paf-it-paldean-fates-232 | MACHINE-FAIL | 2026-12-31 | no sales i
 ditto-scarlet-violet-151-mew-en-cosmos-holo-132 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Reverse Foil Ditto #132
 mew-ex-scarlet-violet-151-53 | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet 151 Ultra Premium Collection Promo Mew Ex #053
 ancient-mew-unnumbered-promo-korean | MACHINE-FAIL | 2026-12-31 | no exact match in Alt search; Alt showed: 2020 P.M. Korean Promo PSA 10 Ancient Mew Korean Mewtwo Strikes Back 1296428893
+beedrill-scarlet-violet-151-reverse-holo-15 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 9 grades
+dodrio-scarlet-violet-151-holo-85 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 8 grades
