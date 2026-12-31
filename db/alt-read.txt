@@ -15479,3 +15479,5 @@ mew-vmax-sword-shield-fusion-strike-114 | ONEREAD-DONE | 2026-12-31 | replaced 7
 growlithe-scarlet-violet-151-reverse-holo-58 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 10 grades
 electabuzz-scarlet-violet-151-125 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 12 grades
 jigglypuff-scarlet-violet-151-reverse-holo-39 | ONEREAD-DONE | 2026-12-31 | replaced 4 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 13 grades
+mew-ex-japanese-25th-anniversary-pack-promo-holo-14 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 28 grades
+mew-ex-scarlet-violet-151-193 | ONEREAD-DONE | 2026-12-31 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 32 grades

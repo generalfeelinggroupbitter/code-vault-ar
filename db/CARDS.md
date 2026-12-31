@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672296 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672310 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147325,9 +147325,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-28 at $79
 
 ## 2021 Pokémon 25th Anniversary Edition Promo Pack Japanese Holo Mew Ex #014
-`mew-ex-japanese-25th-anniversary-pack-promo-holo-14` · checked 2026-12-28 · https://alt.xyz/itm/dff0e2e0-aa50-4d58-9e72-ab0524e491c3/sold
+`mew-ex-japanese-25th-anniversary-pack-promo-holo-14` · checked 2026-12-31 · https://alt.xyz/itm/dff0e2e0-aa50-4d58-9e72-ab0524e491c3/sold, https://alt.xyz/itm/20a710a5-3abf-45ce-89d8-cd711e2bd8a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-27 at $250
+- **PSA 10**: 16 sales, newest 2026-12-29 at $121
 
 ## 2021 Pokémon 25th Anniversary Edition Promo Pack Korean Charizard #1
 `charizard-25th-anniversary-pack-korean-promo-1` · checked 2026-12-27 · https://alt.xyz/itm/a0556069-8cc6-477e-a478-bee037772dac/sold
@@ -152919,9 +152919,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-27 at $250
 
 ## 2023 Pokémon Mew Ultra Rare Mew Ex #193
-`mew-ex-scarlet-violet-151-193` · checked 2026-12-28 · https://alt.xyz/itm/6f5fbe14-990b-4a80-a9c1-0c97dc5bff91/sold
+`mew-ex-scarlet-violet-151-193` · checked 2026-12-31 · https://alt.xyz/itm/6f5fbe14-990b-4a80-a9c1-0c97dc5bff91/sold, https://alt.xyz/itm/e0314adf-fd50-4734-9a24-efb41ed1c05b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $188
+- **PSA 8**: 16 sales, newest 2026-12-30 at $40
 
 ## 2023 Pokémon Mew Ultra Rare Ninetales Ex #186
 `ninetales-ex-scarlet-violet-151-186` · checked 2026-12-28 · https://alt.xyz/itm/9f9be23d-baea-4995-b0d2-3bd87c85dd73/sold
