@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673760 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673787 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151398,9 +151398,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-28 at $128
 
 ## 2023 Pokémon Center Sticker Wakuwaku Online Prize Japanese Holo Charizard/Flygon
-`charizard-flygon-japanese-center-sticker-wakuwaku-online-prize-holo` · checked 2026-12-28 · https://alt.xyz/itm/5d4c1269-e760-4e82-82fa-d12e74a3a9a7/sold
+`charizard-flygon-japanese-center-sticker-wakuwaku-online-prize-holo` · checked 2027-01-01 · https://alt.xyz/itm/5d4c1269-e760-4e82-82fa-d12e74a3a9a7/sold, https://alt.xyz/itm/52cefaf0-b9de-46aa-a3dc-ba602ee6c1f9/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $82
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $47
 
 ## 2023 Pokémon Center Stickers Japanese Wakuwaku Online Prize (Open Doorway) Holo Sylveon
 `sylveon-japanese-center-stickers-holo` · checked 2026-12-28 · https://alt.xyz/itm/ee296a9b-5589-4e57-bf14-afb52c1de0e5/sold
@@ -158109,9 +158109,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-20 at $99
 
 ## 2025 Pokémon Mega Dream Ex Japanese Pikachu Ex #044
-`pikachu-ex-japanese-mega-dream-44` · checked 2026-12-28 · https://alt.xyz/itm/1453ee1a-1b3a-445d-b436-f09617a0a0fe/sold
+`pikachu-ex-japanese-mega-dream-44` · checked 2027-01-01 · https://alt.xyz/itm/1453ee1a-1b3a-445d-b436-f09617a0a0fe/sold, https://alt.xyz/itm/2d3265b1-742b-401d-83c5-0e6630fd7216/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-21 at $90
+- **CGC 10**: 16 sales, newest 2026-12-30 at $18
 
 ## 2025 Pokémon Mega Dream Ex Traditional Chinese Special Art Rare Pikachu Ex #234
 `pikachu-ex-mega-dream-traditional-chinese-234` · checked 2026-12-27 · https://alt.xyz/itm/9dc7ca93-8d5a-4676-b92b-33715c597f00/sold
