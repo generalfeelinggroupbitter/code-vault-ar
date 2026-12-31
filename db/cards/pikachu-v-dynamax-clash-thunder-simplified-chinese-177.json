@@ -16,24 +16,109 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-22",
-   "g": "PSA 10",
-   "usd": 79,
-   "v": "Alt-reported Alt (auction)"
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 28,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-20",
-   "g": "PSA 10",
-   "usd": 80,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-10-21",
+   "g": "PSA 9",
+   "usd": 11,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 24,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 9",
+   "usd": 42,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 9",
+   "usd": 18,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "PSA 9",
+   "usd": 21,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-05-24",
+   "g": "PSA 9",
+   "usd": 8,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 9",
+   "usd": 17,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/9853a322-2d12-46b3-a6ac-519d3e04e430/sold"
+  "https://alt.xyz/itm/9853a322-2d12-46b3-a6ac-519d3e04e430/sold",
+  "https://alt.xyz/itm/05af794e-48fd-444e-b134-6b327e5624fc/sold"
  ],
  "note": "Specials sweep: top modern Pikachu ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   240
+  ],
+  [
+   "PSA 9",
+   109
+  ],
+  [
+   "PSA 8",
+   14
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "CGC 10",
+   14
+  ],
+  [
+   "CGC 9",
+   8
+  ],
+  [
+   "CGC 8.5",
+   4
+  ],
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC 7",
+   3
+  ],
+  [
+   "CGC Pristine 10",
+   5
+  ]
+ ]
 }

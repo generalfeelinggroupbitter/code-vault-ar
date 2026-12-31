@@ -16,24 +16,97 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-28",
-   "g": "CGC 10",
-   "usd": 80,
+   "d": "2026-12-05",
+   "g": "Factory Sealed",
+   "usd": 75,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-28",
-   "g": "CGC 10",
-   "usd": 81,
+   "d": "2026-12-02",
+   "g": "Factory Sealed",
+   "usd": 85,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "Factory Sealed",
+   "usd": 153,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/7cce8c85-f148-40db-884c-f535ba1a408f/sold"
+  "https://alt.xyz/itm/7cce8c85-f148-40db-884c-f535ba1a408f/sold",
+  "https://alt.xyz/itm/fd7ffb92-c9eb-4b20-bae4-ee7b7f581b0d/sold"
  ],
  "note": "Specials sweep: top modern Pikachu ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   96
+  ],
+  [
+   "PSA 9",
+   12
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "CGC 10",
+   12
+  ],
+  [
+   "CGC 9",
+   24
+  ],
+  [
+   "CGC 8.5",
+   20
+  ],
+  [
+   "CGC 8",
+   6
+  ],
+  [
+   "CGC 7.5",
+   6
+  ],
+  [
+   "CGC 7",
+   4
+  ],
+  [
+   "CGC 6",
+   3
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   36
+  ]
+ ]
 }

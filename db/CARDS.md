@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673827 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673835 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151880,9 +151880,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-14 at $315
 
 ## 2023 Pokémon Dynamax Clash Thunder Simplified Chinese Super Rare Pikachu V #177
-`pikachu-v-dynamax-clash-thunder-simplified-chinese-177` · checked 2026-12-28 · https://alt.xyz/itm/9853a322-2d12-46b3-a6ac-519d3e04e430/sold
+`pikachu-v-dynamax-clash-thunder-simplified-chinese-177` · checked 2027-01-01 · https://alt.xyz/itm/9853a322-2d12-46b3-a6ac-519d3e04e430/sold, https://alt.xyz/itm/05af794e-48fd-444e-b134-6b327e5624fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $79
+- **PSA 9**: 9 sales, newest 2026-12-13 at $28
 
 ## 2023 Pokémon German Svp De-Sv Black Star Promo 151 Ultra-Premium Collection Mew Ex #53
 `mew-ex-german-svp-de-sv-star-promo-53` · checked 2026-12-28 · https://alt.xyz/itm/52b3f639-faf2-439e-8fcd-de38d23532b3/sold
@@ -159505,9 +159505,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-25 at $100
 
 ## 2026 Pokémon Traditional Chinese M-P Promo Pokémon Run 30 Pokémon Run Pikachu #216
-`pokemon-run-pikachu-traditional-chinese-m-p-promo-216` · checked 2026-12-28 · https://alt.xyz/itm/7cce8c85-f148-40db-884c-f535ba1a408f/sold
+`pokemon-run-pikachu-traditional-chinese-m-p-promo-216` · checked 2027-01-01 · https://alt.xyz/itm/7cce8c85-f148-40db-884c-f535ba1a408f/sold, https://alt.xyz/itm/fd7ffb92-c9eb-4b20-bae4-ee7b7f581b0d/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-28 at $80
+- **Factory Sealed**: 3 sales, newest 2026-12-05 at $75
 
 ## 2026 Pokémon Traditional Chinese M6a F-30th Celebration Special Art Rare Pikachu Ex #127
 `pikachu-ex-traditional-chinese-m6a-f-30th-celebration-127` · checked 2026-12-28 · https://alt.xyz/itm/3f3689d1-16cf-4bc7-b723-7dff404e8723/sold

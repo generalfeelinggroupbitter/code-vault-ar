@@ -15740,3 +15740,5 @@ pikachu-go-reverse-holo-28 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 
 pikachu-vmax-japanese-sword-shield-climax-46 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 32 grades
 pikachu-ex-japanese-mega-100-battle-collection-start-deck-227 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 21 grades
 pikachu-v-japanese-sword-shield-starter-deck-28 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
+pokemon-run-pikachu-traditional-chinese-m-p-promo-216 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 16 grades
+pikachu-v-dynamax-clash-thunder-simplified-chinese-177 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 10 grades
