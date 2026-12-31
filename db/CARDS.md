@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672381 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672400 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151004,9 +151004,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $290
 
 ## 2022 Pokémon Sword and Shield Brilliant Stars Holo Mew V Box Mewtwo #56
-`mewtwo-sword-shield-brilliant-stars-holo-56` · checked 2026-12-28 · https://alt.xyz/itm/b106df7c-9655-499d-af82-47ea413129b6/sold
+`mewtwo-sword-shield-brilliant-stars-holo-56` · checked 2026-12-31 · https://alt.xyz/itm/b106df7c-9655-499d-af82-47ea413129b6/sold, https://alt.xyz/itm/a0c68298-4a5b-4568-8006-1d3555c302f4/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-10 at $320
+- **CGC 10**: 16 sales, newest 2026-12-24 at $35
 
 ## 2022 Pokémon Sword and Shield Brilliant Stars Italian Full Art/Charizard V #154
 `full-art-charizard-v-sword-shield-brilliant-stars-italian-154` · checked 2026-12-27 · https://alt.xyz/itm/46b2ff59-e609-4082-a663-d5a7ad9c061e/sold
@@ -153721,9 +153721,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $152
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Cubone #104
-`cubone-scarlet-violet-151-reverse-holo-104` · checked 2026-12-28 · https://alt.xyz/itm/448a5f4a-fd32-466b-b5ae-8f2750f3ab31/sold
+`cubone-scarlet-violet-151-reverse-holo-104` · checked 2026-12-31 · https://alt.xyz/itm/448a5f4a-fd32-466b-b5ae-8f2750f3ab31/sold, https://alt.xyz/itm/19484809-fff7-42c6-babc-fb355726e2f5/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $338
+- **CGC 9**: 7 sales, newest 2026-12-22 at $10
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Ditto #132
 `ditto-scarlet-violet-151-reverse-holo-132` · checked 2026-12-28 · https://alt.xyz/itm/bdc20fa2-d884-488c-bc43-1993b773877c/sold

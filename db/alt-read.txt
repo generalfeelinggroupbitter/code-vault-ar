@@ -15491,3 +15491,5 @@ mew-vmax-30th-celebration-114 | ONEREAD-DONE | 2026-12-31 | replaced 5 sales (la
 mew-japanese-sword-shield-promo-343 | ONEREAD-DONE | 2026-12-31 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 20 grades
 dodrio-scarlet-violet-151-cosmos-holo-85 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 12 grades
 haunter-scarlet-violet-151-reverse-holo-93 | ONEREAD-DONE | 2026-12-31 | replaced 4 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 13 grades
+cubone-scarlet-violet-151-reverse-holo-104 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 12 grades
+mewtwo-sword-shield-brilliant-stars-holo-56 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 26 grades
