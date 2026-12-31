@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672275 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672285 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153641,9 +153641,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-27 at $295
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Machoke #177
-`machoke-scarlet-violet-151-177` · checked 2026-12-28 · https://alt.xyz/itm/f2d11c79-e0c3-4f7f-9f3c-c693aaac7c7e/sold
+`machoke-scarlet-violet-151-177` · checked 2026-12-31 · https://alt.xyz/itm/f2d11c79-e0c3-4f7f-9f3c-c693aaac7c7e/sold, https://alt.xyz/itm/d5872393-ce1c-4f79-bfa1-d26fbdfa557c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-25 at $228
+- **BGS 9**: 13 sales, newest 2026-12-30 at $30
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Mr. Mime #179
 `mr-mime-scarlet-violet-151-179` · checked 2026-12-28 · https://alt.xyz/itm/e1faa659-2020-4789-87f6-17e97685db11/sold
@@ -153651,9 +153651,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-09 at $128
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Nidoking #174
-`nidoking-scarlet-violet-151-174` · checked 2026-12-28 · https://alt.xyz/itm/dd194265-91b2-41a8-833f-cf3b9a595743/sold
+`nidoking-scarlet-violet-151-174` · checked 2026-12-31 · https://alt.xyz/itm/dd194265-91b2-41a8-833f-cf3b9a595743/sold, https://alt.xyz/itm/8a02c1b2-ae0f-475f-bd82-2e05cda2b34a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $166
+- **CGC 9.5**: 16 sales, newest 2026-12-30 at $21
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Omanyte #180
 `omanyte-scarlet-violet-151-180` · checked 2026-12-28 · https://alt.xyz/itm/4a0d4521-fcb4-4540-8ca6-1a695dabb369/sold
