@@ -15581,3 +15581,5 @@ rayquaza-vmax-sword-shield-evolving-skies-italian-218 | ONEREAD-DONE | 2027-01-0
 mega-rayquaza-ex-storm-emeralda-chinese-holo-110 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 9 grades
 rayquaza-energy-reverse-mega-evolution-ascended-heroes-reverse-holo-153 | ONEREAD-DONE | 2027-01-01 | replaced 6 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
 rayquaza-sword-shield-star-promo-holo-29 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
+rayquaza-vmax-sword-shield-polychromatic-gathering-source-simplified-chinese-165 | ONEREAD-DONE | 2027-01-01 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+m-rayquaza-ex-celebrations-classic-collection-roaring-skies-76 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 35 grades

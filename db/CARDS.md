@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672764 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672778 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147431,10 +147431,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-13 at $104
 
 ## 2021 Pokémon Celebrations Classic Collection Roaring Skies M Rayquaza Ex #76
-`m-rayquaza-ex-celebrations-classic-collection-roaring-skies-76` · checked 2026-12-28 · https://alt.xyz/itm/4f071b1e-f824-4902-bdb0-3968c9a7ffe4/sold
+`m-rayquaza-ex-celebrations-classic-collection-roaring-skies-76` · checked 2027-01-01 · https://alt.xyz/itm/4f071b1e-f824-4902-bdb0-3968c9a7ffe4/sold, https://alt.xyz/itm/aae523b6-80e3-411b-abd9-ea92c03038c3/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $488
-- **CGC 10**: 1 sale, newest 2026-10-28 at $713
+- **PSA 10**: 16 sales, newest 2026-12-29 at $111
 
 ## 2021 Pokémon Celebrations Classic Collection Umbreon Gold Star #17/17 Holo
 `umbreon-gold-star-celebrations-classic-collection-holo-17` · checked 2026-12-16 · eBay (3-year), https://alt.xyz/itm/c24dd81b-7cdc-4d81-9181-c42e81eba419/sold
@@ -156350,10 +156349,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-12-22 at $227
 
 ## 2024 Pokémon Sword and Shield Polychromatic Gathering Source Simplified Chinese Hyper Rare 25 Card Pack Rayquaza Vmax #165
-`rayquaza-vmax-sword-shield-polychromatic-gathering-source-simplified-chinese-165` · checked 2026-12-28 · https://alt.xyz/itm/02ede73d-7a49-41e2-a848-9cf0d7608e01/sold
+`rayquaza-vmax-sword-shield-polychromatic-gathering-source-simplified-chinese-165` · checked 2027-01-01 · https://alt.xyz/itm/02ede73d-7a49-41e2-a848-9cf0d7608e01/sold, https://alt.xyz/itm/962c4ffd-8bf6-49fd-9768-0e850a9b266a/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-18 at $530
-- **BGS 10**: 2 sales, newest 2026-11-15 at $520
+- **PSA 10**: 16 sales, newest 2026-12-30 at $500
 
 ## 2024 Pokémon Sword and Shield Promo Simplified Chinese Collection Gift Box Charizard Vstar #143
 `charizard-vstar-sword-shield-simplified-chinese-promo-143` · checked 2026-12-27 · https://alt.xyz/itm/93234112-090e-4594-b2d6-12d107759804/sold
