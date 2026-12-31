@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672523 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672543 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -154659,9 +154659,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-16 at $175
 
 ## 2024 Pokémon Indonesian Sv4a I-Shiny Treasure Ex Special Art Rare Mew Ex #347
-`mew-ex-indonesian-sv4a-i-shiny-treasure-347` · checked 2026-12-28 · https://alt.xyz/itm/acd31e6f-53c1-49f1-8450-264bcb7a82bc/sold
+`mew-ex-indonesian-sv4a-i-shiny-treasure-347` · checked 2026-12-31 · https://alt.xyz/itm/acd31e6f-53c1-49f1-8450-264bcb7a82bc/sold, https://alt.xyz/itm/43d304d1-3a35-4670-9d8f-e1688ca1d824/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $1,070
+- **PSA 10**: 16 sales, newest 2026-12-23 at $456
 
 ## 2024 Pokémon Indonesian Sv8s I-Stellar Lightning Special Art Rare Pikachu Ex #230
 `pikachu-ex-indonesian-sv8s-i-stellar-lightning-230` · checked 2026-12-27 · https://alt.xyz/itm/c1adec47-60d5-4024-b4d2-8c9632b91bfa/sold
@@ -159492,10 +159492,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-30 at $71
 
 ## 2026 Pokémon TCG 30th Celebration Mew Ex #158
-`mew-ex-30th-celebration-158` · checked 2026-12-28 · https://alt.xyz/itm/29969552-473c-40cc-8312-9bd83307d2a5/sold
+`mew-ex-30th-celebration-158` · checked 2026-12-31 · https://alt.xyz/itm/29969552-473c-40cc-8312-9bd83307d2a5/sold, https://alt.xyz/itm/ffb5a228-b2d5-441e-8e06-5af04e7b1c85/sold
 
-- **PSA 10**: 8 sales, newest 2026-10-17 at $1,300
-- **BGS 10**: 1 sale, newest 2026-10-13 at $910
+- **PSA 10**: 16 sales, newest 2026-12-30 at $205
 
 ## 2026 Pokémon TCG 30th Celebration Mew Vmax #114
 `mew-vmax-30th-celebration-114` · checked 2026-12-31 · https://alt.xyz/itm/d26a6b15-8d9e-4742-aeb9-c1f56ba1fcf4/sold, https://alt.xyz/itm/beb3f093-7ecf-461a-860c-1cdb9604c06b/sold

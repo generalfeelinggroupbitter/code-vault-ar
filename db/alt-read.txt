@@ -15509,3 +15509,5 @@ kadabra-scarlet-violet-151-promo-64 | ONEREAD-DONE | 2026-12-31 | replaced 2 sal
 pikachu-scarlet-violet-151-173 | ONEREAD-DONE | 2026-12-31 | replaced 16 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 32 grades
 full-art-mew-vmax-play-prize-pack-series-2-114 | ONEREAD-DONE | 2026-12-31 | replaced 4 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 4 grades
 mew-vmax-japanese-sword-shield-high-class-pack-vstar-universe-54 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades
+mew-ex-30th-celebration-158 | ONEREAD-DONE | 2026-12-31 | replaced 9 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+mew-ex-indonesian-sv4a-i-shiny-treasure-347 | ONEREAD-DONE | 2026-12-31 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 5 grades
