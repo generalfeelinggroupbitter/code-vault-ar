@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672816 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672832 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -152828,9 +152828,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10.5**: 1 sale, newest 2026-11-05 at $1,858
 
 ## 2023 Pokémon Marumiya Stickers Japanese Espeon/Umbreon #39
-`espeon-umbreon-japanese-marumiya-stickers-39` · checked 2026-12-28 · https://alt.xyz/itm/846b7553-3f69-47d3-af84-5f009d8d0781/sold
+`espeon-umbreon-japanese-marumiya-stickers-39` · checked 2027-01-01 · https://alt.xyz/itm/846b7553-3f69-47d3-af84-5f009d8d0781/sold, https://alt.xyz/itm/903263e4-e119-407a-bf08-33e04ebe2b48/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-07 at $60
+- **CGC Pristine 10**: 16 sales, newest 2026-09-21 at $45
 
 ## 2023 Pokémon Mew 151 Charizard Ex #006
 `charizard-ex-mew-151-6` · checked 2026-12-27 · https://alt.xyz/itm/92f89390-b3ce-4250-a701-433918b334ea/sold
@@ -158885,10 +158885,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-12 at $100
 
 ## 2026 30th Celebration Deck Set T. Chinese Umbreon Deck Umbreon Ex #44
-`umbreon-ex-30th-celebration-deck-set-chinese-44` · checked 2026-12-28 · https://alt.xyz/itm/1bcc95a6-83f2-40cd-a7c6-d08eb5ae8692/sold
+`umbreon-ex-30th-celebration-deck-set-chinese-44` · checked 2027-01-01 · https://alt.xyz/itm/1bcc95a6-83f2-40cd-a7c6-d08eb5ae8692/sold, https://alt.xyz/itm/c9860746-6835-49c7-ac16-3ef281c6fcfa/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-23 at $90
-- **PSA 9**: 1 sale, newest 2026-12-10 at $55
+- **CGC Pristine 10**: 4 sales, newest 2026-11-13 at $115
 
 ## 2026 30th Celebration Japanese Holo Pikachu #136
 `pikachu-japanese-30th-celebration-holo-136` · checked 2026-12-27 · https://alt.xyz/itm/1352c1f1-6f5a-4e38-ab76-48a075955807/sold
