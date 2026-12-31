@@ -15726,3 +15726,5 @@ pikachu-japanese-scarlet-violet-summer-is-here-campaign-promo-216 | ONEREAD-DONE
 pikachu-japanese-30th-celebration-holo-46 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
 pikachu-sword-shield-evolving-skies-reverse-holo-49 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 23 grades
 eevee-v-japanese-sword-shield-start-deck-100-corocoro-comic-version-7 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
+pikachu-japanese-scarlet-violet-cyber-judge-23 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
+2nd-place-pikachu-japanese-nintendo-taruka | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 14 grades

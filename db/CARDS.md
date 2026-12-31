@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673669 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673682 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -155776,10 +155776,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-17 at $258
 
 ## 2024 Pokémon Scarlet and Violet Cyber Judge Japanese Pikachu #023
-`pikachu-japanese-scarlet-violet-cyber-judge-23` · checked 2026-12-28 · https://alt.xyz/itm/2baff896-be3d-46fc-b1f1-6770930c5ef7/sold
+`pikachu-japanese-scarlet-violet-cyber-judge-23` · checked 2027-01-01 · https://alt.xyz/itm/2baff896-be3d-46fc-b1f1-6770930c5ef7/sold, https://alt.xyz/itm/dd412bd8-7857-40a5-aa65-0d18e2bf4e2c/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-07 at $85
-- **BBlack Label 10**: 1 sale, newest 2026-10-25 at $432
+- **CGC 8.5**: 16 sales, newest 2026-12-22 at $8
 
 ## 2024 Pokémon Scarlet and Violet Good Day Coffee Promo Indonesian Pikachu #148
 `pikachu-scarlet-violet-good-day-coffee-indonesian-promo-148` · checked 2026-12-28 · https://alt.xyz/itm/770b022a-cf0f-4883-b947-6659beebbcb8/sold
@@ -158223,10 +158222,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-09 at $53
 
 ## 2025 Pokémon Nintendo Taruka Japanese 2nd Place Pikachu
-`2nd-place-pikachu-japanese-nintendo-taruka` · checked 2026-12-28 · https://alt.xyz/itm/b96fad47-9bcf-4fb2-82b0-c4cab6a22f26/sold
+`2nd-place-pikachu-japanese-nintendo-taruka` · checked 2027-01-01 · https://alt.xyz/itm/b96fad47-9bcf-4fb2-82b0-c4cab6a22f26/sold, https://alt.xyz/itm/689e48c7-9583-4d92-b155-9d9da68a1d10/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-10 at $77
-- **BBlack Label 10**: 1 sale, newest 2026-11-29 at $345
+- **BGS Black Label 10**: 1 sale, newest 2026-12-23 at $325
 
 ## 2025 Pokémon Nintendo Taruka Japanese Pikachu
 `pikachu-japanese-nintendo-taruka` · checked 2027-01-01 · https://alt.xyz/itm/3256ede9-06c7-4e5c-a433-961be016b270/sold, https://alt.xyz/itm/9f783e2f-0afe-41c9-9fb7-4e3d9100ab27/sold, https://alt.xyz/itm/f11ef4a0-0a8c-4aa4-b13d-d5b02ae8aac4/sold
