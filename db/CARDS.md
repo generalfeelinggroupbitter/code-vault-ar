@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672405 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672419 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -146922,9 +146922,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-25 at $1,155
 
 ## 2020 Pokémon Sword and Shield Darkness Ablaze Mew V #69
-`mew-v-sword-shield-darkness-ablaze-69` · checked 2026-12-28 · https://alt.xyz/itm/50f890de-c69a-48b0-bf7d-83412718b2ef/sold
+`mew-v-sword-shield-darkness-ablaze-69` · checked 2026-12-31 · https://alt.xyz/itm/50f890de-c69a-48b0-bf7d-83412718b2ef/sold, https://alt.xyz/itm/aa6d4d94-3386-4e98-99cd-746fbea41b81/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $395
+- **CGC 10**: 16 sales, newest 2026-12-27 at $20
 
 ## 2020 Pokémon Sword and Shield Darkness Ablaze Ultra Rare Charizard V #19
 `charizard-v-sword-shield-darkness-ablaze-19` · checked 2026-12-27 · https://alt.xyz/itm/e57406ca-cd46-4c46-837b-ff87bdd26210/sold
@@ -155843,9 +155843,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-16 at $591
 
 ## 2024 Pokémon Scarlet and Violet Paldean Fates Shiny Ultra Rare Mew Ex #216
-`mew-ex-scarlet-violet-paldean-fates-216` · checked 2026-12-28 · https://alt.xyz/itm/ccb212fa-e939-4776-9b5c-a5b481dd19fb/sold
+`mew-ex-scarlet-violet-paldean-fates-216` · checked 2026-12-31 · https://alt.xyz/itm/ccb212fa-e939-4776-9b5c-a5b481dd19fb/sold, https://alt.xyz/itm/e21de697-712f-4607-ac31-e8149acb0d74/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-13 at $300
+- **PSA 9**: 16 sales, newest 2026-12-30 at $61
 
 ## 2024 Pokémon Scarlet and Violet Paldean Fates Spanish Special Illustration Rare Mew Ex #232
 `mew-ex-scarlet-violet-paldean-fates-spanish-232` · checked 2026-12-28 · https://alt.xyz/itm/cb6d428d-0284-4bda-ae01-e8ba2a46df61/sold
