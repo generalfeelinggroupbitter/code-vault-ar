@@ -16,9 +16,9 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-24",
+   "d": "2026-12-09",
    "g": "PSA 10",
-   "usd": 147,
+   "usd": 79,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -26,14 +26,35 @@
    "g": "PSA 10",
    "usd": 168,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 147,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/cda44eb1-0159-4873-9d0a-e60c65347e14/sold"
+  "https://alt.xyz/itm/cda44eb1-0159-4873-9d0a-e60c65347e14/sold",
+  "https://alt.xyz/itm/c23dc7a7-8a0a-4803-9a5c-0959568537a2/sold"
  ],
  "note": "Specials sweep: top modern Umbreon ($50+)",
- "asOf": "2026-12-28"
+ "asOf": "2027-01-01",
+ "pop": [
+  [
+   "PSA 10",
+   64
+  ],
+  [
+   "PSA 9",
+   4
+  ],
+  [
+   "PSA 8",
+   2
+  ]
+ ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672968 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672983 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -154446,9 +154446,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-23 at $489
 
 ## 2023 TCG Sun & Moon Eevee Gx Gift Box Simplified Chinese Umbreon Gx #004
-`umbreon-gx-eevee-gift-box-simplified-chinese-4` · checked 2026-12-28 · https://alt.xyz/itm/732efae2-3521-4576-9d23-9cb6e764e3be/sold
+`umbreon-gx-eevee-gift-box-simplified-chinese-4` · checked 2027-01-01 · https://alt.xyz/itm/732efae2-3521-4576-9d23-9cb6e764e3be/sold, https://alt.xyz/itm/2f1fdc2f-dfae-40bb-ba4f-c14b83f5fefe/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $218
+- **PSA 10**: 16 sales, newest 2026-12-30 at $103
 
 ## 2023 Trick Or Trade Booster Test Print English Test Print Holo Pikachu #62
 `pikachu-trick-or-trade-booster-test-print-holo-62` · checked 2026-12-27 · https://alt.xyz/itm/2fcf223d-f34a-426f-b933-fc8a3993f6a6/sold
@@ -159443,9 +159443,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-26 at $51
 
 ## 2026 Pokémon Simplified Chinese 30th-P Promo Collector's Display Gift Box Umbreon Ex #29
-`umbreon-ex-simplified-chinese-30th-p-promo-29` · checked 2026-12-28 · https://alt.xyz/itm/cda44eb1-0159-4873-9d0a-e60c65347e14/sold
+`umbreon-ex-simplified-chinese-30th-p-promo-29` · checked 2027-01-01 · https://alt.xyz/itm/cda44eb1-0159-4873-9d0a-e60c65347e14/sold, https://alt.xyz/itm/c23dc7a7-8a0a-4803-9a5c-0959568537a2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $147
+- **PSA 10**: 3 sales, newest 2026-12-09 at $79
 
 ## 2026 Pokémon Simplified Chinese Csv9 C-Starry Crystal Ultra Rare Pikachu Ex #260
 `pikachu-ex-simplified-chinese-csv9-c-starry-crystal-260` · checked 2026-12-28 · https://alt.xyz/itm/c1dc6290-d27e-4dd6-b96a-5340bbcfe555/sold
