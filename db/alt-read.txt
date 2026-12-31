@@ -15610,3 +15610,30 @@ umbreon-ex-scarlet-violet-prismatic-evolutions-60 | ONEREAD-DONE | 2027-01-01 | 
 umbreon-ex-star-promo-110 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt
 umbreon-v-japanese-sword-shield-vmax-climax-244 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
 umbreon-japanese-gym-pack-promo-161 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 24 grades
+charmander-scarlet-violet-151-reverse-holo-4 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet 151 Promo Costco 5 Pack Mini Tins Reverse Cosmos Holo Charmander #004
+rayquaza-ex-celebrations-classic-collection-french-76 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+entei-japanese-sword-shield-charizard-vstar-vs-rayquaza-vmax-special-deck-set-8 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+rayquaza-vmax-scr-sword-shield-climax-chinese-mandarin-252 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+rayquaza-v-sword-shield-blue-sky-stream-korean-76 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/c21cc880-b98a-451f-a4e9-49b7bf35aab3/sold
+rayquaza-vmax-sword-shield-polychromatic-gathering-source-simplified-chinese-156 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/e9d20bf4-d6f3-4ad3-b995-f098f93e5c6e/sold
+mega-rayquaza-ex-japanese-card-game-storm-emeralda-58 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Card Game Mega Storm Emeralda Japanese Mega Golurk Ex #093 / 2026 Pokemon Mega Evolution Storm Emerald Japanese Special Art Rare Mega Rayquaza Ex #110 / 2026 Pokemon Mega Storm Emeralda Japanese Super Rare Mega Rayquaza Ex #095
+rayquaza-vmax-japanese-sword-shield-climax-284 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/4d0ed8aa-6fd6-4050-a622-1d4dbb7b7cbf/sold
+rayquaza-gx-storming-emergence-verdant-simplified-chinese-192 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/54c103dd-66af-4331-b05c-5d7325f6bf95/sold
+rayquaza-vmax-sword-shield-return-of-dragon-simplified-chinese-25 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon Sword and Shield Promo Japanese Dragon V Campaign Rayquaza V #210SP
+rayquaza-vmax-silver-tempest-german-holo-tg20 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/4952cfbe-0b09-4563-bb23-69319ce51ed4/sold
+mega-rayquaza-ex-evolution-delta-reign-141 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/2a00ff96-04f1-4fa1-bfaa-f5442009cbdf/sold
+mega-rayquaza-ex-evolution-delta-reign-138 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/c8fbb981-80b0-4efb-87f0-bc38c64a4704/sold
+rayquaza-vmax-sword-shield-silver-tempest-tg29 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/f653ee50-ca09-4fc8-b20d-e50ca2652543/sold
+mega-rayquaza-ex-japanese-evolution-storm-emeralda-110 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Mega Evolution Storm Emerald Japanese Special Art Rare Mega Rayquaza Ex #110
+rayquaza-vmax-sword-shield-blue-sky-stream-korean-83 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon Sword and Shield Blue Sky Stream Japanese Rayquaza Vmax #047
+rayquaza-v-sword-shield-evolving-skies-193 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/73dfb3ae-bded-41fe-b9d3-13dc8dcd6856/sold
+umbreon-v-scarlet-violet-gem-pack-vol-2-simplified-chinese-613 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Gem Pack Volume 2 Simplified Chinese Umbreon #0615
+umbreon-vmax-scarlet-violet-gem-pack-volume-2-simplified-chinese-614 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Gem Pack Volume 2 Simplified Chinese Umbreon #0615 / 2026 Pokemon Scarlet and Violet Gem Pack Volume 4 Simplified Chinese Ponyta #0107 / 2024 Pokemon Scarlet and Violet 151 Costco Exclusive 5 Pack Mini Tins Pikachu #025
+umbreon-celebrations-spanish-gold-holo-17 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+umbreon-vmax-sword-shield-enhanced-expansion-pack-eevee-heroes-korean-48 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2022 Pokemon Sword and Shield High Class Pack Vstar Universe Japanese Special Art Rare Charizard V #211
+umbreon-scarlet-violet-gem-pack-2-simplified-chinese-reverse-holo-609 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Gem Pack Volume 2 Simplified Chinese Umbreon #0615
+nachtara-celebrations-classic-collection-german-gold-17 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon Celebrations German Classic Collection Gold Star Holo Umbreon #17
+umbreon-gold-star-25th-anniversary-pack-korean-promo-12 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon 25th Anniversary Edition Promo Pack Korean Shining Magikarp #10
+umbreon-ex-star-scarlet-violet-svp-de-german-promo-holo-176 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Umbreon Ex #176 (x3)
+umbreon-japanese-scarlet-violet-terastal-festival-ex-holo-92 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Terastal Festival Ex Japanese Master Ball Holo Umbreon #092
+umbreon-vmax-sword-shield-evolving-skies-95 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/5aa1cdcd-3907-4050-8ecf-6ba0235790c9/sold
