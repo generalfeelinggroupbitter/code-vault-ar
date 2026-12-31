@@ -15717,3 +15717,4 @@ pikachu-japanese-scarlet-violet-strength-expansion-pack-151-25 | MACHINE-FAIL | 
 pikachu-indonesian-s-promo-353 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/34b338d5-7562-49fc-88d0-db36044dbdc0/sold
 pikachu-zekrom-gx-scarlet-violet-traditional-chinese-promo-157 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 17 grades
 pikachu-japanese-sword-shield-golden-box-promo-3 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+pikachu-japanese-start-deck-100-reverse-holo-127 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades

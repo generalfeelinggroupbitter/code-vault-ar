@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673571 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673583 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -148790,10 +148790,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-25 at $30
 
 ## 2021 Pokémon Start Deck 100 Japanese Reverse Holo Pikachu #127
-`pikachu-japanese-start-deck-100-reverse-holo-127` · checked 2026-12-28 · https://alt.xyz/itm/0228fd84-6f35-47d6-a669-ee75d6ac666b/sold
+`pikachu-japanese-start-deck-100-reverse-holo-127` · checked 2027-01-01 · https://alt.xyz/itm/0228fd84-6f35-47d6-a669-ee75d6ac666b/sold, https://alt.xyz/itm/769baaf0-524f-442a-a1b8-91ff564581cf/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $71
-- **BGS 9.5**: 1 sale, newest 2026-10-10 at $100
+- **PSA 10**: 16 sales, newest 2026-12-30 at $25
 
 ## 2021 Pokémon Sun and Moon Black Star Promo Premium Collection Charizard/Reshiram Gx #SM247
 `charizard-reshiram-gx-star-promo-sm247` · checked 2026-12-27 · https://alt.xyz/itm/647fe0f8-da7d-43e7-9048-eea3f09f2478/sold, https://alt.xyz/itm/4b9237b9-643b-4494-93a7-edb77bb89c42/sold
