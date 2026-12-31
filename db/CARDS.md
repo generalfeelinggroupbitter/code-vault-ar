@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672366 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672381 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153741,9 +153741,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-29 at $7
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Haunter #93
-`haunter-scarlet-violet-151-reverse-holo-93` · checked 2026-12-28 · https://alt.xyz/itm/3a8f5f6c-22e4-4879-a355-b5c08133e72a/sold
+`haunter-scarlet-violet-151-reverse-holo-93` · checked 2026-12-31 · https://alt.xyz/itm/3a8f5f6c-22e4-4879-a355-b5c08133e72a/sold, https://alt.xyz/itm/94106cbf-e7f2-4603-aec2-017ae78ad77c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-26 at $277
+- **CGC 10**: 13 sales, newest 2026-12-17 at $42
 
 ## 2023 Pokémon Scarlet and Violet 151 Reverse Foil Jigglypuff #39
 `jigglypuff-scarlet-violet-151-reverse-holo-39` · checked 2026-12-31 · https://alt.xyz/itm/618436c6-d81f-4942-9dc9-5adec1c2b105/sold, https://alt.xyz/itm/57ed5247-c973-4d23-b7cc-75b9fb653e42/sold
@@ -154352,9 +154352,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-18 at $405
 
 ## 2023 Scarlet & Violet 151 - Mew En - English Play! Pokémon Prize Pack #5 (Cosmos Holo) Dodrio #085
-`dodrio-scarlet-violet-151-cosmos-holo-85` · checked 2026-12-28 · https://alt.xyz/itm/19970744-0b08-4b63-80e6-99a5ac1d081b/sold
+`dodrio-scarlet-violet-151-cosmos-holo-85` · checked 2026-12-31 · https://alt.xyz/itm/19970744-0b08-4b63-80e6-99a5ac1d081b/sold, https://alt.xyz/itm/87d9a090-6e61-4483-9bb7-0c889980f944/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $275
+- **PSA 9**: 8 sales, newest 2026-12-04 at $20
 
 ## 2023 Scarlet & Violet 151 - Mew En - English Play! Pokémon Prize Pack #6 Cosmos Holo Ditto #132
 `ditto-scarlet-violet-151-mew-en-cosmos-holo-132` · checked 2026-12-28 · https://alt.xyz/itm/9c74dc4e-503f-4ceb-91c8-7e3e1286b5c5/sold
