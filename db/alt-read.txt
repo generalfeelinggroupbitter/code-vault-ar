@@ -15459,3 +15459,7 @@ beedrill-scarlet-violet-151-reverse-holo-15 | MACHINE-FAIL | 2026-12-31 | no sal
 dodrio-scarlet-violet-151-holo-85 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/f09b0808-8884-4290-9cd0-234982cabc1d/sold (stored link dead; likely false)
 omanyte-scarlet-violet-151-180 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/4a0d4521-fcb4-4540-8ca6-1a695dabb369/sold (stored link dead; likely false)
 tangela-scarlet-violet-151-178 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/eb0711d0-b5f6-4dbf-af4d-c9b6260ce506/sold (stored link dead; likely false)
+mew-ex-sr-scarlet-violet-collection-151-simplified-chinese-185 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/6f7fc8f7-9592-4058-906c-e0243aa1dc13/sold (stored link dead; likely false)
+venusaur-ex-scarlet-violet-151-182 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/d83f2b27-098a-4f18-a989-632bef0d12dd/sold (stored link dead; likely false)
+mr-mime-scarlet-violet-151-179 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/e1faa659-2020-4789-87f6-17e97685db11/sold (stored link dead; likely false)
+ninetales-ex-scarlet-violet-151-186 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/9f9be23d-baea-4995-b0d2-3bd87c85dd73/sold (stored link dead; likely false)
