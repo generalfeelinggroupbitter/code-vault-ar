@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672231 verified sales. Updated 2026-12-29. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672257 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -147071,9 +147071,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-15 at $160
 
 ## 2020 Pokémon TCG Sun & Moon Hidden Fates Promos Mew #32
-`mew-hidden-fates-promo-32` · checked 2026-12-28 · https://alt.xyz/itm/0cd4ffbe-9e65-44f8-98d3-7f6978752ef3/sold
+`mew-hidden-fates-promo-32` · checked 2026-12-31 · https://alt.xyz/itm/0cd4ffbe-9e65-44f8-98d3-7f6978752ef3/sold, https://alt.xyz/itm/92c10e00-a3db-4900-95a3-28847cf7f7e6/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-25 at $155
+- **PSA 10**: 16 sales, newest 2026-12-25 at $155
 
 ## 2020 Pokémon Vivid Voltage Pikachu V #170
 `pikachu-v-vivid-voltage-170` · checked 2026-12-27 · https://alt.xyz/itm/96b6c2f8-53ac-4673-94ff-c3d6b59f6a42/sold
@@ -153597,9 +153597,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-09-10 at $310
 
 ## 2023 Pokémon Scarlet and Violet 151 Blastoise Ex #009
-`blastoise-ex-scarlet-violet-151-9` · checked 2026-12-28 · https://alt.xyz/itm/67a46bdd-546f-4e95-bf20-bdbf9d71293b/sold
+`blastoise-ex-scarlet-violet-151-9` · checked 2026-12-31 · https://alt.xyz/itm/67a46bdd-546f-4e95-bf20-bdbf9d71293b/sold, https://alt.xyz/itm/05ba9ae3-14eb-4139-b583-20f0a432d07e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $190
+- **PSA 7**: 16 sales, newest 2026-12-30 at $9
 
 ## 2023 Pokémon Scarlet and Violet 151 Enhanced Expansion Japanese Special Art Rare Missing Texture Error Charizard Ex #201
 `charizard-ex-japanese-scarlet-violet-151-enhanced-expansion-error-missing-201` · checked 2026-12-27 · https://alt.xyz/itm/e0b8f4c7-883f-44f8-81e1-dfd1b9de7d51/sold

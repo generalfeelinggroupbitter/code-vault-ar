@@ -15469,3 +15469,5 @@ mew-vmax-sword-shield-fusion-arts-chinese-cantonese-119 | MACHINE-FAIL | 2026-12
 charmander-scarlet-violet-151-reverse-holo-4 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/f0220ae7-8f85-4a94-8757-75c493bdd2b8/sold (stored link dead; likely false)
 mew-ex-japanese-scarlet-violet-strength-expansion-pack-151-151 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/cc3d2fbb-4263-49ca-b8d1-fec786821d5d/sold (stored link dead; likely false)
 squirtle-scarlet-violet-151-reverse-holo-7 | MACHINE-FAIL | 2026-12-31 | no sales on https://alt.xyz/itm/3b48285e-4a7f-4418-9af2-f68fa4917e56/sold (stored link dead; likely false)
+mew-hidden-fates-promo-32 | ONEREAD-DONE | 2026-12-31 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+blastoise-ex-scarlet-violet-151-9 | ONEREAD-DONE | 2026-12-31 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades
