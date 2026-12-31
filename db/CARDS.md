@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673348 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673376 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -159050,9 +159050,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $100
 
 ## 2026 Pokémon 30th Celebration Japanese Rare 12 Holo Pikachu #028
-`pikachu-japanese-30th-celebration-holo-28` · checked 2026-12-28 · https://alt.xyz/itm/17338678-4428-46fa-af72-4f7549569669/sold
+`pikachu-japanese-30th-celebration-holo-28` · checked 2027-01-01 · https://alt.xyz/itm/17338678-4428-46fa-af72-4f7549569669/sold, https://alt.xyz/itm/e6c42600-5f88-425f-b1fd-9ae67c0d7d20/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $59
+- **CGC Pristine 10**: 16 sales, newest 2026-12-29 at $21
 
 ## 2026 Pokémon 30th Celebration Pikachu Rare #05 Holo Pikachu #27
 `pikachu-30th-celebration-holo-27` · checked 2026-12-27 · https://alt.xyz/itm/b8922279-5f92-4d89-b02b-5fdd1f29accc/sold
@@ -159169,9 +159169,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-07 at $109
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #21
-`pikachu-japanese-m6a-30th-celebration-21` · checked 2026-12-28 · https://alt.xyz/itm/18d72aff-da98-4daa-91ad-02bf8c5aad6b/sold
+`pikachu-japanese-m6a-30th-celebration-21` · checked 2027-01-01 · https://alt.xyz/itm/18d72aff-da98-4daa-91ad-02bf8c5aad6b/sold, https://alt.xyz/itm/f6622036-f6bd-407a-9d5d-1b2a42d144d3/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $56
+- **CGC Pristine 10**: 16 sales, newest 2026-12-28 at $16
 
 ## 2026 Pokémon Japanese M6a-30th Celebration Pikachu Rare Pikachu #22
 `pikachu-japanese-m6a-30th-celebration-22` · checked 2026-12-28 · https://alt.xyz/itm/b8695639-85bd-4399-80f5-c2e211f7bdf1/sold
