@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672343 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672366 verified sales. Updated 2026-12-31. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -151074,10 +151074,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-13 at $195
 
 ## 2022 Pokémon Sword and Shield Japanese Extra Battle Day Promo Card Pack Mew #343
-`mew-japanese-sword-shield-promo-343` · checked 2026-12-28 · https://alt.xyz/itm/7793a0ef-8dbd-44ec-9cab-25443e5434b7/sold
+`mew-japanese-sword-shield-promo-343` · checked 2026-12-31 · https://alt.xyz/itm/7793a0ef-8dbd-44ec-9cab-25443e5434b7/sold, https://alt.xyz/itm/5129a145-778d-40fa-a094-2f19b5a4d22a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-07 at $254
-- **PSA 8**: 1 sale, newest 2026-11-16 at $500
+- **PSA 10**: 16 sales, newest 2026-12-26 at $203
 
 ## 2022 Pokémon Sword and Shield Lost Origin German Full Art/Pikachu V #TG16
 `full-art-pikachu-v-sword-shield-lost-origin-german-tg16` · checked 2026-12-27 · https://alt.xyz/itm/689533e0-5e96-4269-8a67-bad9d0dbf344/sold
@@ -159503,9 +159502,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-13 at $910
 
 ## 2026 Pokémon TCG 30th Celebration Mew Vmax #114
-`mew-vmax-30th-celebration-114` · checked 2026-12-28 · https://alt.xyz/itm/d26a6b15-8d9e-4742-aeb9-c1f56ba1fcf4/sold
+`mew-vmax-30th-celebration-114` · checked 2026-12-31 · https://alt.xyz/itm/d26a6b15-8d9e-4742-aeb9-c1f56ba1fcf4/sold, https://alt.xyz/itm/beb3f093-7ecf-461a-860c-1cdb9604c06b/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-21 at $235
+- **CGC Pristine 10**: 16 sales, newest 2026-12-25 at $49
 
 ## 2026 Pokémon TCG 30th Celebration Pikachu Ex #150
 `pikachu-ex-30th-celebration-150` · checked 2026-12-27 · https://alt.xyz/itm/63eaf2e0-43bb-4a17-be77-32826982ec01/sold
