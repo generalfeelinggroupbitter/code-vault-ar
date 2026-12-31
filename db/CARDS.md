@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 672606 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 672630 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -153643,9 +153643,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 13 sales, newest 2026-12-30 at $30
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Mr. Mime #179
-`mr-mime-scarlet-violet-151-179` · checked 2026-12-28 · https://alt.xyz/itm/e1faa659-2020-4789-87f6-17e97685db11/sold
+`mr-mime-scarlet-violet-151-179` · checked 2027-01-01 · https://alt.xyz/itm/e1faa659-2020-4789-87f6-17e97685db11/sold, https://alt.xyz/itm/3ed59b0d-ea8c-4dcd-905e-23d51144e15b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $128
+- **CGC 10**: 16 sales, newest 2026-12-30 at $22
 
 ## 2023 Pokémon Scarlet and Violet 151 Illustration Rare Nidoking #174
 `nidoking-scarlet-violet-151-174` · checked 2026-12-31 · https://alt.xyz/itm/dd194265-91b2-41a8-833f-cf3b9a595743/sold, https://alt.xyz/itm/8a02c1b2-ae0f-475f-bd82-2e05cda2b34a/sold
@@ -153969,9 +153969,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 16 sales, newest 2026-12-30 at $50
 
 ## 2023 Pokémon Scarlet and Violet Mew 151 Ultra Rare Venusaur Ex #182
-`venusaur-ex-scarlet-violet-151-182` · checked 2026-12-28 · https://alt.xyz/itm/d83f2b27-098a-4f18-a989-632bef0d12dd/sold
+`venusaur-ex-scarlet-violet-151-182` · checked 2027-01-01 · https://alt.xyz/itm/d83f2b27-098a-4f18-a989-632bef0d12dd/sold, https://alt.xyz/itm/6a41f2a2-0276-4359-a2fa-de08baf5b9c8/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-01 at $128
+- **PSA 10**: 16 sales, newest 2026-12-29 at $98
 
 ## 2023 Pokémon Scarlet and Violet Obsidian Flames German Charizard Ex #223
 `charizard-ex-scarlet-violet-obsidian-flames-german-223` · checked 2026-12-27 · https://alt.xyz/itm/3c39f606-ebe7-48cf-89ea-d91c50e6b6e9/sold

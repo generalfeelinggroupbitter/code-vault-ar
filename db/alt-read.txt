@@ -15537,3 +15537,5 @@ beedrill-scarlet-violet-151-reverse-holo-15 | ONEREAD-DONE | 2027-01-01 | replac
 dodrio-scarlet-violet-151-holo-85 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 8 grades
 omanyte-scarlet-violet-151-180 | ONEREAD-DONE | 2027-01-01 | replaced 7 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 25 grades
 tangela-scarlet-violet-151-178 | ONEREAD-DONE | 2027-01-01 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 22 grades
+venusaur-ex-scarlet-violet-151-182 | ONEREAD-DONE | 2027-01-01 | replaced 5 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 24 grades
+mr-mime-scarlet-violet-151-179 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 27 grades
