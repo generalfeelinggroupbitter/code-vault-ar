@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673466 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673494 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -159025,14 +159025,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 16 sales, newest 2026-12-13 at $6
 
 ## 2026 Pokémon 30th Celebration Japanese Pikachu Rare #11 Holo Pikachu #27
-`pikachu-japanese-30th-celebration-holo-27` · checked 2026-12-28 · https://alt.xyz/itm/5c5fe9b8-d003-47fb-9c66-2613db6a6099/sold
+`pikachu-japanese-30th-celebration-holo-27` · checked 2027-01-01 · https://alt.xyz/itm/5c5fe9b8-d003-47fb-9c66-2613db6a6099/sold, https://alt.xyz/itm/d7b63b71-ddbb-437b-ad7e-0b6dd0b76cdf/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-24 at $68
+- **CGC Pristine 10**: 16 sales, newest 2026-12-27 at $41
 
 ## 2026 Pokémon 30th Celebration Japanese Pikachu Rare #13 Holo Pikachu #29
-`pikachu-japanese-30th-celebration-holo-29` · checked 2026-12-28 · https://alt.xyz/itm/d053a22b-40b7-4775-8150-4e7376fae63b/sold
+`pikachu-japanese-30th-celebration-holo-29` · checked 2027-01-01 · https://alt.xyz/itm/d053a22b-40b7-4775-8150-4e7376fae63b/sold, https://alt.xyz/itm/a90d76ff-dd02-4787-b854-cc2daa79e8f4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-20 at $67
+- **CGC Pristine 10**: 16 sales, newest 2026-12-30 at $17
 
 ## 2026 Pokémon 30th Celebration Japanese Pikachu Rare #20 Holo Pikachu #36
 `pikachu-japanese-30th-celebration-holo-36` · checked 2026-12-28 · https://alt.xyz/itm/b9fc1703-3641-4ed3-8c74-bc571f976e13/sold
