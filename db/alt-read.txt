@@ -15864,3 +15864,6 @@ pikachu-scarlet-violet-traditional-chinese-promo-98 | MACHINE-FAIL | 2027-01-01 
 pikachu-scarlet-violet-star-promo-214 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/cd10e7c7-9613-46dc-b6ac-7b21179bfafc/sold
 full-art-pikachu-v-sword-shield-lost-origin-german-tg16 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/de6354f0-ff78-4ffa-bcd7-88c7c9ae2b8d/sold
 pikachu-30th-celebration-holo-38 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/405dd687-23f2-474c-9900-df75ad075953/sold
+pikachu-v-sword-shield-promo-swsh063 | MACHINE-FAIL | 2027-01-01 | no sales on Alt sold page (likely false: Alt sold pages now load sales client-side; machine broken since 1 Jan ~08:00 SGT)
+pikachu-simplified-chinese-promo-37 | MACHINE-FAIL | 2027-01-01 | no sales on Alt sold page (likely false: Alt sold pages now load sales client-side; machine broken since 1 Jan ~08:00 SGT)
+pikachu-v-sword-shield-brilliant-stars-157 | MACHINE-FAIL | 2027-01-01 | no sales on Alt sold page (likely false: Alt sold pages now load sales client-side; machine broken since 1 Jan ~08:00 SGT)
