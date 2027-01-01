@@ -15793,3 +15793,68 @@ pikachu-vmax-sword-shield-vivid-voltage-44 | MACHINE-FAIL | 2027-01-01 | no sale
 pikachu-scarlet-violet-simplified-chinese-promo-90 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Promo Simplified Chinese Nuzzle Plush Card Display Gift Box Pawmot #95
 gengar-center-sticker-holo | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/59789ab8-36ab-4b25-9e41-4b24471b6a8f/sold
 pikachu-japanese-sword-shield-promo-126 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/6feacf32-1b9c-49b0-82f6-7c5e64ec756a/sold
+pikachu-ex-mega-evolution-ascended-heroes-57 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/41673b31-5cfa-4f9c-a4d1-2b00f13e5e12/sold
+miku-pikachu-meloetta-feat-hatsune-voltage-live-goods-sticker-set | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2020 Pokemon Sword and Shield Vivid Voltage Secret Rare Pikachu Vmax #188 / 2020 Pokemon Sword and Shield Vivid Voltage Secret Rare Pikachu Vmax #188 / 2020 Pokemon Vivid Voltage Ultra Rare Holo Pikachu V #170
+pikachu-japanese-m6a-30th-celebration-30 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Japanese M6a-30th Celebration Pikachu Rare Pikachu #44
+pikachu-japanese-scarlet-violet-promo-242 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/218e8d64-85e9-42bd-aa50-275b820cf625/sold
+pikachu-zekrom-gx-shining-shower-simplified-chinese-186 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/de45e6fa-6f94-48b6-bca8-56be27440c3e/sold
+pikachu-v-union-sword-shield-star-celebrations-collection-promo-140 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e7490e64-9373-44af-bb5f-5a470f2f5615/sold
+pikachu-v-union-sword-shield-star-promo-swsh139 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/cd3bec4a-0254-4d1c-8f57-67a9032885bf/sold
+pikachu-japanese-scarlet-violet-promo-197 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/b61f3dfc-5135-4025-af39-646b10b08570/sold
+pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-155 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/b52fe0e9-a45b-4cdd-8344-b4a8d9df1403/sold
+pikachu-japanese-go-holo-28 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/cc0962d4-537b-4ef7-bf4c-2a68a439b029/sold
+pikachu-sword-shield-vstar-universe-booster-box-purchase-campaign-thai-promo-144 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-scarlet-violet-star-traditional-chinese-promo-1 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/fbf134db-999c-4da8-b3ab-4a71ce9fc1eb/sold
+flying-pikachu-vmax-sword-shield-celebrations-7 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/4ca64fe6-21be-4fea-b7fd-9ebeff1ebc1d/sold
+magikarp-sword-shield-rebel-clash-reverse-holo-39 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/f85024d4-f429-4e5d-823f-c75ce13e9dd6/sold
+spare-card-japanese-playing-super-high-tension | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/82c74739-68b4-4241-bc1b-532b47f893f4/sold
+pikachu-sword-shield-chinese-promo-210 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/8aaa330a-5054-4eb3-ad38-f436b8895933/sold
+pikachu-japanese-scarlet-violet-promo-218 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/7e561eef-2aac-46a9-ad7b-ce14d5606387/sold
+pikachu-japanese-scarlet-violet-gym-event-campaign-120 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/39905562-b488-4c89-94f3-45f43b6bccb7/sold
+pikachu-japanese-sword-shield-promo-125 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/d6415e3b-d71d-4d9a-a72e-55587acd2186/sold
+pokemon-run-pikachu-mep-en-mega-evolution-star-promo-131 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/dcb391d6-6655-44b6-8b2f-bd5bd82eab1f/sold
+flying-pikachu-v-sword-shield-celebrations-holo-6 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/a8ed8874-aece-499f-a98c-bceae5590a3d/sold
+pikachu-ex-indonesian-sv-p-promo-195 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/2a91a08c-8076-43b1-aa83-6ce2cf063b63/sold
+pikachu-indonesian-s-promo-328 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/025ace38-b109-46a6-bb1c-a4536dc5ae63/sold
+pikachu-v-japanese-sword-shield-vmax-climax-45 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/d9d18c25-e54e-4eb0-93b6-3d2f29545eb6/sold
+pikachu-japanese-30th-celebration-holo-136 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/b2634c32-1a19-493e-b081-72bba4803e73/sold
+tohoku-store-renewal-japanese-sticker-set-center | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 1998 Pokemon Japanese Topsun Sticker Set Prism Holo Squirtle Wartortle Blastoise CGC 4.5 VGEX+
+pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-101 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/c7328e15-94cd-4ff0-b783-85c1d729d033/sold
+pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-154 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/770dd77f-eb22-453a-b4d2-ba83bf84ed03/sold
+pikachu-lost-origin-reverse-holo-52 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/f7d4a74a-e40c-4fc2-9f01-d541439272ca/sold
+pikachu-p-vstar-universe-box-purchase-campaign-sword-shield-indonesian-promo-379 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2020 Pokemon Sword and Shield Promo Vstar Universe Booster Box Purchase Campaign Thai Pikachu #144SP
+pikachu-zekrom-gx-double-burst-set-a-cantonese-194 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2020 Pokemon Chinese Sun & Moon Double Burst Set A Pikachu & Zekrom Gx #66 / 2020 Pokemon Thai Sun & Moon Double Burst Set A Pikachu/Zekrom Gx #194
+pikachu-v-battle-academy-deck-60 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e3e80ce1-e4b7-43a6-9812-d448f42a1cea/sold
+pikachu-ex-super-electric-breaker-sv8-korean-holo-132 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/22599d64-ef1e-4467-a609-c7034f896759/sold
+pikachu-ex-portuguese-asc-ascended-heroes-277 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/da7382ed-48b3-468b-8ccc-60a068250bed/sold
+pikachu-japanese-25th-anniversary-collection-reverse-holo-1 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/f5a77e5a-6a3c-49c9-ac26-92d0b87bb014/sold
+pikachu-vmax-sword-shield-lost-origin-tg29 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/f971829e-1f05-44f2-8f7a-b5e339b5bd8a/sold
+pikachu-ex-mega-evolution-ascended-heroes-spanish-277 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-v-jumbo-cards-promo-swsh061 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/74251c5c-e3ed-40c5-b82d-2d1e6c759a99/sold
+pikachu-ex-mega-dream-traditional-chinese-234 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/dfe026ec-9307-4dd1-901b-9d2b99028a74/sold
+pikachu-v-union-sword-shield-star-promo-swsh141 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/4573e884-caa3-40cc-8d73-2cf5e35cff29/sold
+pikachu-ex-sar-card-game-mega-dream-high-class-expansion-korean-234 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Mega Dream Ex Japanese Pikachu Ex #044
+pikachu-japanese-m6a-30th-celebration-34 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/b80c2701-a8be-40e2-8adf-04de0d49f431/sold
+pikachu-vmax-ur-sword-shield-lost-origin-german-trainer-gallery-tg17 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2022 Pokemon Sword and Shield Lost Origin Pikachu Vmax #TG17
+pikachu-v-japanese-start-deck-100-415 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/66593f94-5020-4be0-8fb1-48512d4d413d/sold
+pikachu-zekrom-gx-tag-team-collection-set-a-ac3a-holo-32 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/a5e3673b-75a8-4391-b73d-6372b51cd847/sold
+pikachu-ex-japanese-mega-30th-celebration-enhanced-expansion-126 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/b21b1e7c-2f13-4b02-947e-6d4560aa6367/sold
+pikachu-japanese-sword-shield-pikapika-campaign-promo-holo-124 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e568af27-e57f-49ff-ac44-a23a3c045756/sold
+surfing-pikachu-v-sword-shield-celebrations-8 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/84730e21-ba82-400c-8699-f75004b86128/sold
+pikachu-v-union-sword-shield-star-promo-142 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/3cd2f481-8329-4724-9c96-79bfed648dcd/sold
+pikachu-ex-mega-dream-holo-234 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/42de33fb-0b12-4226-b8b5-3f18d9e040f7/sold
+pikachu-japanese-scarlet-violet-high-class-pack-shiny-treasure-ex-236 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/cafa9081-a710-45df-81a8-c37efa2b1632/sold
+pikachu-in-a-batik-shirt-scarlet-violet-indonesian-promo-190 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/dee92976-55d2-4f0a-902e-b6a08dee6f5d/sold
+pikachu-ex-japanese-scarlet-violet-terastal-fest-236 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/21ddc4bb-5400-41eb-b709-f04b06d8eefb/sold
+pikachu-vmax-japanese-sword-shield-promo-265 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/316996eb-09a5-452c-815a-54ee2b7369a3/sold
+pikachu-v-sword-shield-star-promo-61 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/c7aaf8aa-fbfd-4567-8d2f-f5f97e37dbfc/sold
+pikachu-vmax-sword-shield-star-promo-swsh062 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/bce9d563-db99-4c2a-a57a-115b3aa0e027/sold
+pikachu-zekrom-gx-30th-celebration-classic-collection-33 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/448adee0-3ba2-4c74-b851-2e01d4298504/sold
+mew-sword-shield-pikachu-legendary-celebration-gift-box-simplified-chinese-2 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+birthday-pikachu-holo-korean-card-pack-25th-anniversary-promo-holo-7 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2021 Pokemon 25th Anniversary Edition Promo Pack Korean Shining Magikarp #10
+detective-pikachu-scarlet-violet-sv-p-korean-promo-holo-51 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-sword-shield-traditional-chinese-promo-45 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/a0dfd56a-d8eb-48e9-a57e-a18fb6e0ca65/sold
+pikachu-v-sword-shield-fusion-strike-86 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/d0d13d39-9498-44ca-91c7-1c80f2804ca5/sold
+pikachu-ex-holiday-calendar-63 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e15122de-b980-41cf-8168-c7e9514a9350/sold
+pikachu-vmax-japanese-sword-shield-climax-279 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/acd4d6bb-2b30-4b8c-af5b-96626c235f9c/sold
+pikachu-scarlet-violet-traditional-chinese-promo-243 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/83622708-adc4-491b-ad24-de3492b2f280/sold
