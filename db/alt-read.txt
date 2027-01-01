@@ -15745,3 +15745,51 @@ pikachu-v-dynamax-clash-thunder-simplified-chinese-177 | ONEREAD-DONE | 2027-01-
 pikachu-japanese-scarlet-violet-promo-291 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades
 pikachu-japanese-sword-shield-paradigm-trigger-24 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades
 pikachu-go-reverse-holo-27 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 22 grades
+pikachu-ex-simplified-chinese-csv9-c-starry-crystal-260 | MACHINE-FAIL | 2027-01-01 | no sales in the last 12 months on https://alt.xyz/itm/54d8c996-b488-45d9-a72a-4f8eeb7ab361/sold
+umbreon-center-pikachu-award-delivery-sticker-holo | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-high-class-pack-terastal-fest-ex-sv8a-korean-holo-236 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2024 Pokemon High Class Pack Terastal Fest Ex Japanese Holo Morpeko #098 / 2024 Pokemon High Class Pack Terastal Fest Ex Japanese Master Ball Reverse Holo Seaking #029
+pikachu-scarlet-violet-sv-p-indonesian-promo-100 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Promo Japanese Gym Event Campaign Pikachu #197 / 2023 Pokemon Scarlet and Violet Paldea Evolved Elite Trainer Box Pikachu #027 / 2023 Pokemon Scarlet and Violet Promo Japanese Early Purchase Bonus Detective Pikachu #098SVP
+pikachu-scarlet-violet-sv-p-korean-promo-holo-160 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Promos Korean Illustration Contest 2024 Pikachu #165
+pikachu-simplified-chinese-sv-p-promo-2 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Promo Gem Pack Volume 1 Simplified Chinese Pikachu #004
+pikachu-scarlet-violet-sv-p-indonesian-promo-25 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Promo Japanese Gym Event Campaign Pikachu #197
+pikachu-vmax-dynamax-clash-lei-chinese-202 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/45eaf615-d751-41a1-a116-e039fd0dc868/sold
+pikachu-red-daniel-arsham-a-ripple-in-time-sticker | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/3dfb85cd-4fe0-4292-a493-4aa33b63ae64/sold
+sylveon-japanese-center-stickers-holo | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/dc4d3265-6b2f-46dd-8837-553d6d8f27a7/sold
+surfing-pikachu-v-25th-anniversary-collection-cantonese-21 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/4d367c17-7879-4fe4-bcb2-cc715774b1ee/sold
+pikachu-scarlet-violet-good-day-coffee-indonesian-promo-148 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/038fb9ae-be57-4689-bb65-7054648e0f61/sold
+pikachu-japanese-m6a-30th-celebration-22 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2026 Pokemon Japanese M6a-30th Celebration Pikachu Rare Pikachu #38
+pikachu-japanese-30th-celebration-holo-23 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/ed06659a-b47b-446c-879c-95ab5a85a462/sold
+luffy-pikachu-weekly-shonen-jump-mega-evolution-present-postcards | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-vmax-sword-shield-traditional-chinese-promo-62 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/8545ae1c-1f76-4def-a2c7-3c9beb1780dc/sold
+mimikyu-sword-shield-darkness-ablaze-promo-cosmos-holo-81 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2020 Pokemon Darkness Ablaze '21 Cosmos Holographic Mimikyu #081
+captain-pikachu-scarlet-violet-gem-pack-vol-5-simplified-chinese-106 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Gem Pack Volume 2 Simplified Chinese Prismatic Holo Jolteon #0307 / 2025 Pokemon Scarlet and Violet Gem Pack Volume 2 Simplified Chinese Umbreon #0615 / 2026 Pokemon Scarlet and Violet Gem Pack Volume 4 Simplified Chinese Ponyta #0107
+pikachu-ex-30c-en-30th-celebration-53 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/c7641bb0-d1e7-41ce-9993-4fff771e176f/sold
+pikachu-v-union-japanese-25th-anniversary-collection-27 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/a2302a1e-fe18-4a87-9dd4-5348a0aec9c6/sold
+pikachu-japanese-sword-shield-dark-phantasma-14 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/7d8deff1-8f57-4df6-a8a8-a30cfd117f1a/sold
+pikachu-vmax-japanese-sword-shield-31 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e1ad31e6-550b-4c30-bb57-1275235e7ca1/sold
+sylveon-center-pikachu-award-delivery-sticker-holo | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-scarlet-violet-151-simplified-chinese-reverse-holo-25 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet 151 Simplified Chinese Art Rare Pikachu #173
+pikachu-ex-30c-en-30th-celebration-54 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/a80d653e-78e3-4544-96f4-087e21ab04b8/sold
+flying-pikachu-v-japanese-25th-anniversary-collection-23 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/c95692c7-f682-4b19-a517-662412460e02/sold
+pikachu-japanese-taruka | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/ff329924-c4c8-41eb-8b50-e959e33f3f27/sold
+pikachu-ex-japanese-battle-academy-holo-18 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/5b51fc35-c490-476b-9091-48e06c2cc098/sold
+pikachu-japanese-30th-anniversary-37 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e50b836f-f453-4eae-9288-8b71dc22095a/sold
+pikachu-ex-traditional-chinese-m6a-f-30th-celebration-127 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/cbe8e1fa-e447-46d0-bd9e-2d95013ff08a/sold
+pikachu-v-japanese-sword-shield-start-deck-100-129 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/5fc13bfd-56f7-408b-a415-cac812d2a4ef/sold
+pikachu-center-award-delivery-sticker-holo | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: nothing
+pikachu-v-japanese-sword-shield-promo-122 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/b2484da2-0d3b-4efb-a770-3c26118ecc11/sold
+surfing-pikachu-v-japanese-sword-shield-25th-anniversary-collection-21 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/23eb93d6-12d9-4c38-a5d6-8a5420216c13/sold
+pikachu-japanese-m6a-30th-celebration-17 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/f07e2f7a-a9df-4369-b251-01c99e5dff33/sold
+pikachu-v-sword-shield-vivid-voltage-43 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/49cec31a-b0f8-4695-96eb-3bb85d781b0f/sold
+pikachu-japanese-mega-evolution-promo-133 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/721ddba4-abe3-41be-b68c-f7b986a8dbc8/sold
+pikachu-ex-scarlet-violet-surging-sparks-57 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/d386dcbb-dd08-44c6-932d-ab266bd51128/sold
+surfing-pikachu-vmax-sword-shield-celebrations-9 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/9156ef3f-5646-43d5-b4ae-06de15f85f12/sold
+pikachu-scarlet-violet-gem-pack-volume-1-simplified-chinese-promo-4 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/79f67b64-c962-4896-92a3-b2e052217c9c/sold
+pikachu-japanese-sword-shield-promo-holo-272 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/b83a298b-b381-48eb-8b09-1c17eafb1a55/sold
+pikachu-ex-prismatic-evolutions-28 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/c3c8960a-c712-4426-8e83-ee6619d77962/sold
+pikachu-tag-team-collection-set-a-ac3a-206 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2020 Tag Team Collection - Set A - Ac3a Indonesian Holo Pikachu/Zekrom Gx #32
+pikachu-sword-shield-simplified-chinese-promo-28 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e3d1f8ba-da1d-4384-8a7a-6d7455674333/sold
+pikachu-vmax-sword-shield-vivid-voltage-44 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e9cb654b-dd75-4443-9290-846d01efeba1/sold
+pikachu-scarlet-violet-simplified-chinese-promo-90 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Promo Simplified Chinese Nuzzle Plush Card Display Gift Box Pawmot #95
+gengar-center-sticker-holo | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/59789ab8-36ab-4b25-9e41-4b24471b6a8f/sold
+pikachu-japanese-sword-shield-promo-126 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/6feacf32-1b9c-49b0-82f6-7c5e64ec756a/sold
