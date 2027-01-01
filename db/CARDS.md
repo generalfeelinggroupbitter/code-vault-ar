@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-10478 cards, 673862 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+10478 cards, 673869 verified sales. Updated 2027-01-01. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -149837,10 +149837,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-04 at $999
 
 ## 2022 Pokémon Go Reverse Foil Pikachu #27
-`pikachu-go-reverse-holo-27` · checked 2026-12-28 · https://alt.xyz/itm/dbd20ee2-6a11-4a9d-af15-f686bccfba92/sold
+`pikachu-go-reverse-holo-27` · checked 2027-01-01 · https://alt.xyz/itm/dbd20ee2-6a11-4a9d-af15-f686bccfba92/sold, https://alt.xyz/itm/e0aa99b1-6851-43fa-9bc6-1b0a1c887f8d/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $800
-- **CGC 10**: 1 sale, newest 2026-10-05 at $100
+- **CGC 9**: 9 sales, newest 2026-12-06 at $8
 
 ## 2022 Pokémon Go Reverse Holo Charizard #010
 `charizard-go-reverse-holo-10` · checked 2026-12-27 · https://alt.xyz/itm/535f12b3-f95e-4f63-88c0-64c28d1cbb17/sold

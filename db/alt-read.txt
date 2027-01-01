@@ -15744,3 +15744,4 @@ pokemon-run-pikachu-traditional-chinese-m-p-promo-216 | ONEREAD-DONE | 2027-01-0
 pikachu-v-dynamax-clash-thunder-simplified-chinese-177 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 10 grades
 pikachu-japanese-scarlet-violet-promo-291 | ONEREAD-DONE | 2027-01-01 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 31 grades
 pikachu-japanese-sword-shield-paradigm-trigger-24 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 23 grades
+pikachu-go-reverse-holo-27 | ONEREAD-DONE | 2027-01-01 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 22 grades
