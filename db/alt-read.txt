@@ -15858,3 +15858,9 @@ pikachu-v-sword-shield-fusion-strike-86 | MACHINE-FAIL | 2027-01-01 | no sales o
 pikachu-ex-holiday-calendar-63 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/e15122de-b980-41cf-8168-c7e9514a9350/sold
 pikachu-vmax-japanese-sword-shield-climax-279 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/acd4d6bb-2b30-4b8c-af5b-96626c235f9c/sold
 pikachu-scarlet-violet-traditional-chinese-promo-243 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/83622708-adc4-491b-ad24-de3492b2f280/sold
+birthday-pikachu-celebrations-german-holo-24 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/953adc7c-5da9-4399-93c9-ba2b8139a52d/sold
+pikachu-paldean-fates-reverse-holo-18 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/fd3a731b-4399-4162-9bf0-d3cbf26d0246/sold
+pikachu-scarlet-violet-traditional-chinese-promo-98 | MACHINE-FAIL | 2027-01-01 | no exact match in Alt search; Alt showed: 2022 Pokemon Scarlet and Violet Black Star Promo Traditional Chinese Pre Order Pikachu #001
+pikachu-scarlet-violet-star-promo-214 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/cd10e7c7-9613-46dc-b6ac-7b21179bfafc/sold
+full-art-pikachu-v-sword-shield-lost-origin-german-tg16 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/de6354f0-ff78-4ffa-bcd7-88c7c9ae2b8d/sold
+pikachu-30th-celebration-holo-38 | MACHINE-FAIL | 2027-01-01 | no sales on https://alt.xyz/itm/405dd687-23f2-474c-9900-df75ad075953/sold
